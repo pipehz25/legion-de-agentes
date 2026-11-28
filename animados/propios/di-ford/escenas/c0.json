@@ -1,0 +1,20 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-barato": { "plantilla": "titular", "datos": { "lineas": ["¿Un carro tan barato", "que todos lo compren?"], "resalta": 1, "insignia": "Así nacieron · Ford", "dibujo": "balanza", "palabra_dibujo": "barato" } },
+    "c0-lujo": { "plantilla": "cifra", "datos": { "cifra": "Un lujo", "contar": false, "antes": "Antes era", "rotulo": "Hoy lo ves en cada calle", "dibujo": "moneda", "palabra": "lujo?", "palabra_rotulo": "Piénsalo" } },
+    "c0-serie": { "plantilla": "titular", "datos": { "lineas": ["Así nacieron", "Parte 3"], "resalta": 1, "calendario": { "arriba": "Serie", "numero": "3", "abajo": "Parte", "lado": "derecha", "palabra": "tres" } } },
+    "c0-hoy": { "plantilla": "titular", "datos": { "lineas": ["Empresas que conoces,", "desde su primer día:", "Ford"], "resalta": 2, "todo_al_inicio": false } },
+    "c0-regla": { "plantilla": "cita", "datos": { "texto": "Cada vez que oigas una pregunta, respóndela en voz alta", "autor": "La regla de siempre", "fuente": "Aunque nadie te escuche" } },
+    "c0-juegos": { "plantilla": "fichas", "datos": { "titulo": "Esto vas a encontrar", "fichas": [ { "texto": "Adivinanzas", "dibujo": "pluma", "palabra": "adivinanzas" }, { "texto": "¿Mito o realidad?", "dibujo": "balanza", "palabra": "mito" }, { "texto": "Una cifra tras la pausa", "dibujo": "documento", "palabra": "cifra", "resalta": true } ] } },
+    "c0-fechas": { "plantilla": "linea-tiempo", "datos": { "titulo": "Guarda cuatro fechas", "hitos": [ { "anio": "1903", "texto": "¿Qué pasó?", "palabra": "1903," }, { "anio": "1908", "texto": "¿Qué pasó?", "palabra": "1908," }, { "anio": "1913", "texto": "¿Qué pasó?", "palabra": "1913" }, { "anio": "1927", "texto": "¿Qué pasó?", "palabra": "1927." } ] } },
+    "c0-pido": { "plantilla": "titular", "datos": { "lineas": ["Al final,", "te las pido"], "resalta": 1, "insignia": "Prepárate" } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-barato", "cortes": [ { "escena": "c0-lujo", "palabra": 13 } ] },
+    { "id": "f2", "escena": "c0-serie", "cortes": [ { "escena": "c0-hoy", "palabra": 14 } ] },
+    { "id": "f3", "escena": "c0-regla" },
+    { "id": "f4", "escena": "c0-juegos" },
+    { "id": "f5", "escena": "c0-fechas", "cortes": [ { "escena": "c0-pido", "palabra": 8 } ] }
+  ]
+}

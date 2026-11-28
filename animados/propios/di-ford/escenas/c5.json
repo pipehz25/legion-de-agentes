@@ -1,0 +1,26 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-viejo": { "plantilla": "recorte", "datos": { "foto": "File:1912 Ford Model T (25886330714).jpg", "pie": "Un Modelo T de 1912 (CC BY 2.0, GPS 56)", "insignia": "Modelo T, 1912", "titulo": "Un diseño que envejeció", "texto": "Los rivales fueron mejorando los suyos", "palabras": { "titulo": "Modelo", "texto": "anticuado" } } },
+    "c5-terreno": { "plantilla": "cifra", "datos": { "cifra": "Pierde terreno", "contar": false, "rotulo": "Los rivales avanzaron y Ford perdió cuota", "dibujo": "derrumbe", "en": 0.05 } },
+    "c5-pesa": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["¿Lo barato", "o lo moderno?"], "resalta": 1, "insignia": "Después de veinte años", "dibujo": "balanza", "palabra_dibujo": "pesa" } },
+    "c5-adivina": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["Adivina antes", "de que lo diga"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "antes" } },
+    "c5-obrero": { "plantilla": "personaje", "datos": { "personaje": "obrero", "expresion": "pensativo", "anios": "1927", "rol": "Obrero de Ford", "palabra_rol": "obreros" } },
+    "c5-cuantos": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["¿Cuántos quedaron", "sin trabajo?"], "resalta": 1, "insignia": "Ford cierra sus fábricas, 1927", "dibujo": "documento", "palabra_dibujo": "cerró" } },
+    "c5-sesenta": { "plantilla": "cifra", "datos": { "valor": 60000, "antes": "cerca de", "rotulo": "obreros sin trabajo en 1927", "en": 0.02 } },
+    "c5-fecha": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["El Modelo T", "número 15 millones"], "resalta": 1, "calendario": { "arriba": "May", "numero": "26", "abajo": "1927", "lado": "derecha", "palabra": "salió" } } },
+    "c5-sucesor": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Para el T", "palabra": "paró" }, { "texto": "Viene el A", "palabra": "preparar" }], "anios": ["1908", "1927"], "palabra_atras": "sucesor", "rotulo_atras": "Del T al A" } },
+    "c5-meses": { "plantilla": "cifra", "datos": { "cifra": "Varios meses", "contar": false, "rotulo": "con las fábricas cerradas", "dibujo": "calendario", "palabra": "cerradas" } },
+    "c5-diciembre": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["Diciembre", "de 1927"], "resalta": 1, "insignia": "Se presenta el Modelo A", "dibujo": "pluma", "palabra_dibujo": "presentó" } },
+    "c5-vuelve": { "plantilla": "fichas", "datos": { "titulo": "Con el Modelo A", "fichas": [
+      { "texto": "Vuelve a vender carros", "dibujo": "tren", "palabra": "vender" },
+      { "texto": "Vuelve a competir", "dibujo": "balanza", "palabra": "competir", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f28", "escena": "c5-viejo", "cortes": [{ "escena": "c5-terreno", "palabra": 15 }] },
+    { "id": "f29", "escena": "c5-pesa" },
+    { "id": "f30", "escena": "c5-adivina", "cortes": [{ "escena": "c5-obrero", "palabra": 8 }, { "escena": "c5-cuantos", "palabra": 15 }] },
+    { "id": "f31", "escena": "c5-sesenta", "cortes": [{ "escena": "c5-fecha", "palabra": 10 }, { "escena": "c5-sucesor", "palabra": 17 }] },
+    { "id": "f32", "escena": "c5-meses", "cortes": [{ "escena": "c5-diciembre", "palabra": 9 }, { "escena": "c5-vuelve", "palabra": 18 }] }
+  ]
+}

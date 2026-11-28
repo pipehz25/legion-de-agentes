@@ -1,0 +1,20 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-siglo": { "plantilla": "titular", "datos": { "lineas": ["Estados Unidos,", "comienzos del siglo veinte"], "resalta": 1, "calendario": { "arriba": "Siglo", "numero": "20", "abajo": "comienzos", "lado": "derecha", "palabra": "veinte." } } },
+    "c1-caros": { "plantilla": "fichas", "datos": { "titulo": "Los automóviles ya existen", "fichas": [ { "texto": "Caros", "dibujo": "balanza", "palabra": "caros", "resalta": true }, { "texto": "Pocos por año", "dibujo": "documento", "palabra": "cantidades" } ] } },
+    "c1-intentos": { "plantilla": "personaje", "datos": { "personaje": "ford", "pose": "pensar", "anios": "1899 y 1901", "rol": "Dos empresas de carros que terminaron mal", "palabra_anios": "intentado", "palabra_rol": "terminaron" } },
+    "c1-junio": { "plantilla": "titular", "datos": { "lineas": ["La tercera", "empresa de carros"], "resalta": 1, "calendario": { "arriba": "Jun", "numero": "16", "abajo": "1903", "lado": "derecha", "palabra": "dieciséis", "sello": "FIRMA", "palabra_sello": "firmó" } } },
+    "c1-capital": { "plantilla": "cifra", "datos": { "valor": 28000, "moneda": "US$", "rotulo": "en efectivo, puestos por sus socios", "dibujo": "documento", "palabra": "veintiocho", "palabra_rotulo": "efectivo," } },
+    "c1-pregunta": { "plantilla": "titular", "datos": { "lineas": ["Abaratar un carro:", "¿qué cambiarías?"], "resalta": 1, "insignia": "Piénsalo", "dibujo": "reloj", "palabra_dibujo": "abaratar" } },
+    "c1-opciones": { "plantilla": "fichas", "datos": { "titulo": "¿Qué cambiarías?", "fichas": [ { "texto": "El material", "dibujo": "montana", "palabra": "material," }, { "texto": "El diseño", "dibujo": "pluma", "palabra": "diseño" }, { "texto": "La forma de armarlo", "dibujo": "tren", "palabra": "forma" } ] } },
+    "c1-dos-pasos": { "plantilla": "titular", "datos": { "lineas": ["Ford responde", "en dos pasos"], "resalta": 1, "calendario": { "arriba": "Paso", "numero": "1", "abajo": "un carro", "lado": "derecha", "palabra": "primero" } } }
+  },
+  "frases": [
+    { "id": "f6", "escena": "c1-siglo", "cortes": [ { "escena": "c1-caros", "palabra": 6 } ] },
+    { "id": "f7", "escena": "c1-intentos", "cortes": [ { "escena": "c1-junio", "palabra": 17 } ] },
+    { "id": "f8", "escena": "c1-capital" },
+    { "id": "f9", "escena": "c1-pregunta", "cortes": [ { "escena": "c1-opciones", "palabra": 8 } ] },
+    { "id": "f10", "escena": "c1-dos-pasos" }
+  ]
+}

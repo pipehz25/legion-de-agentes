@@ -1,0 +1,36 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-mito": { "plantilla": "titular", "datos": { "lineas": ["¿Mito o", "realidad?"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "realidad" } },
+    "c4-votar": { "plantilla": "fichas", "datos": { "titulo": "«Henry Ford inventó el automóvil»", "fichas": [
+      { "texto": "Mito", "dibujo": "cruz", "en": 0.1 },
+      { "texto": "Realidad", "dibujo": "documento", "en": 0.5 } ] } },
+    "c4-veredicto": { "plantilla": "cifra", "datos": { "cifra": "Mito", "contar": false, "rotulo": "Karl Benz patentó el suyo en 1886", "dibujo": "documento", "en": 0.02 } },
+    "c4-benz": { "plantilla": "linea-tiempo", "datos": { "titulo": "Del primer automóvil al Modelo T", "actual": 2, "palabra_actual": "veinte", "hitos": [
+      { "anio": "1886", "texto": "Benz patenta su automóvil de gasolina", "palabra": "patentado" },
+      { "anio": "1903", "texto": "Nace Ford Motor Company", "palabra": "más" },
+      { "anio": "1908", "texto": "Sale el Modelo T de Ford", "palabra": "veinte" } ] } },
+    "c4-accesible": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["Ford lo hizo", "accesible"], "resalta": 1, "dibujo": "tren", "palabra_dibujo": "accesible" } },
+    "c4-mitad": { "plantilla": "cifra", "datos": { "cifra": "Casi la mitad", "contar": false, "antes": "Comienzos de los años 20", "rotulo": "de los carros de EE. UU. eran Modelo T", "en": 0.05, "palabra_rotulo": "carros" } },
+    "c4-quince": { "plantilla": "recorte", "datos": { "foto": "File:The Fifteen Millionth Ford in Greenfield Village.jpg", "pie": "El Modelo T número 15 millones (CC0)", "insignia": "Modelo T, 1908-1927", "titulo": "Más de quince millones", "texto": "Modelos T fabricados al final", "palabras": { "titulo": "final", "texto": "quince" } } },
+    "c4-tension": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "ford", "rol": "Quería reinvertir", "pose": "brazos-cruzados" },
+      "derecha": { "personaje": "dodge", "rol": "Querían dividendos", "pose": "senalar" } } },
+    "c4-dodge": { "plantilla": "personaje", "datos": { "personaje": "dodge", "pose": "brazos-cruzados", "anios": "Accionista", "rol": "Socio de Ford: quería dividendos" } },
+    "c4-vieja": { "plantilla": "fichas", "datos": { "titulo": "Una discusión vieja en los negocios", "fichas": [
+      { "texto": "Repartir las ganancias", "dibujo": "documento", "en": 0.2 },
+      { "texto": "Reinvertirlas", "dibujo": "tren", "en": 0.6 } ] } },
+    "c4-corte": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["Corte Suprema", "de Michigan, 1919"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "Corte" } },
+    "c4-extra": { "plantilla": "cifra", "datos": { "cifra": "Dividendo", "contar": false, "rotulo": "Extra, ordenado por el tribunal", "dibujo": "documento", "en": 0.05 } },
+    "c4-frase": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["Una frase", "muy citada"], "resalta": 1, "insignia": "En la sentencia de 1919", "dibujo": "pluma", "palabra_dibujo": "frase" } },
+    "c4-cita": { "plantilla": "cita", "datos": { "texto": "Una empresa se dirige, ante todo, en beneficio de sus accionistas", "fuente": "Dodge v. Ford, 1919 (paráfrasis)" } },
+    "c4-discuten": { "plantilla": "cifra", "datos": { "cifra": "En debate", "contar": false, "rotulo": "Los juristas discuten cuánto pesa", "dibujo": "balanza", "en": 0.05 } }
+  },
+  "frases": [
+    { "id": "f23", "escena": "c4-mito", "cortes": [{ "escena": "c4-votar", "palabra": 6 }] },
+    { "id": "f24", "escena": "c4-veredicto", "cortes": [{ "escena": "c4-benz", "palabra": 7 }, { "escena": "c4-accesible", "palabra": 24 }] },
+    { "id": "f25", "escena": "c4-mitad", "cortes": [{ "escena": "c4-quince", "palabra": 18 }] },
+    { "id": "f26", "escena": "c4-tension", "cortes": [{ "escena": "c4-dodge", "palabra": 15 }, { "escena": "c4-vieja", "palabra": 23 }] },
+    { "id": "f27", "escena": "c4-corte", "cortes": [{ "escena": "c4-extra", "palabra": 14 }, { "escena": "c4-frase", "palabra": 21 }, { "escena": "c4-cita", "palabra": 30 }, { "escena": "c4-discuten", "palabra": 41 }] }
+  ]
+}
