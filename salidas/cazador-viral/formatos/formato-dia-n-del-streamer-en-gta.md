@@ -1,6 +1,11 @@
 # Día N del streamer en GTA VI
 
-> **Estado (26-nov, 21:30, ciclo 24): baja a 63 y la ventana se acorta al 28-nov. En español pasa a pico; solo vale como arbitraje hacia Westcol y La Ganga, donde está en semilla.** Lo nuevo:
+> **Estado (28-nov, 16:15, ciclo 25): vencida. El patrón pasa a saturación (puntaje 33) y sale de las listas; la ventana cerró el 28-nov.** Por qué:
+> - **Todas las réplicas recientes rinden por debajo de su media:** ['MEJORES MOMENTOS GTA 6 #10'](https://www.youtube.com/watch?v=BIjxXDmhA5I) de PeseticasVFX va a unas 1.980/h (3.051/h el #8); la serie de Peereira7 baja de 93.000 vistas (#2) a 40.000 (#5), bajo su mediana de 69.000; las recopilaciones de "momentos graciosos" van de 0 a 322/h.
+> - **Tampoco queda arbitraje en Colombia:** el GTA VI de Westcol editado por su canal ([ZgUDWal5jzA](https://www.youtube.com/watch?v=ZgUDWal5jzA)) va a 0,81 veces su mediana, la serie de Leandro a 0,63-0,93 y The Chanty a 0,1 en YouTube.
+> - **Lo que queda de GTA VI son fuentes, no un formato:** el GTA VI de Westcol (tramos limpios en `oportunidades.json`), IlloJuan #6 y los finales de DjMaRiiO, por el enfoque del orquestador.
+>
+> **Estado anterior (26-nov, 21:30, ciclo 24): baja a 63 y la ventana se acorta al 28-nov. En español pasa a pico; solo vale como arbitraje hacia Westcol y La Ganga, donde está en semilla.** Lo nuevo:
 > - **El Clipero no sacó ningún clip de las fuentes de GTA VI del ciclo 23** (informe 2026-11-26_1538): el día 8 de DjMaRiiO es diálogo del juego en inglés y cinemáticas, con spoilers, y sin picos de repetición no se puede leer; 'EL GOLPE MÁS DIFICIL…' de The Chanty, groserías, amenazas y comentarios sexuales. Para esta ficha valen los directos donde el streamer habla más de lo que juega.
 > - **Las copias del 'Día N' de las últimas 36 h no rinden** (de 1 a 35/h; solo [Paconi Ediciones](https://www.youtube.com/watch?v=ef96T8thMP8), 1.649/h) y El Baúl de Juan no siguió con el día 7.
 > - **Los grandes llegan al final y el final no dispara:** el [día 9 de DjMaRiiO](https://www.youtube.com/watch?v=ILUB3-uYx4M) ('¿LLEGAMOS AL FINAL?', 107.776/h) va a 0,73 veces su día 8 a la misma altura; The Chanty lo termina en Kick a 0,77 veces su mediana de VOD.

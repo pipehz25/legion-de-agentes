@@ -1,6 +1,14 @@
 # Lo que no se vio (el día después, contado por el protagonista)
 
-> **Estado (26-nov, 21:30, ciclo 24): vigente hasta el 30-nov, con puntaje 80 (78 en el ciclo 23).** Lo nuevo:
+> **Estado (28-nov, 16:15, ciclo 25): vigente hasta el 05-dic, con puntaje 83 (80 en el ciclo 24).** Lo nuevo:
+> - **La señal más fuerte desde el video de Herrera, y llega 13 días después del evento.** Leandro sube el vlog de su pelea de Stream Fighters 5, ['Así viví mi PELEA contra SEBASTUCHO | Lo que no se vió en SF5'](https://www.youtube.com/watch?v=i6VMT-aoqfQ), y va a 14,6 veces su mediana por hora (2.618/h a las 23 h, con una mediana de 179/h). Su GTA VI de la misma semana se queda en 0,63-0,93 veces.
+>   - Cuando el protagonista tiene su propia cámara (aquí, un filmmaker), "lo que no se vio" no caduca a las 72 h. Contexto nuevo: `vlog-del-protagonista-semanas-despues-co` (emergente).
+>   - Tramos limpios: 4:00-5:30 (la estrategia contra un zurdo y "¿cómo creen que va a acabar la pelea?"), 6:00-7:00 (los llevan a la dirección equivocada: "por eso yo me encargo de todo"), 22:00-23:00 (el discurso al ganar) y 24:00-25:00 (el profe explica el "abajo y arriba"). Fuera la publicidad (12:00-13:30) y las imágenes de la transmisión del evento (18:00-21:30).
+>   - Gancho: "Lo que no se vio de mi pelea" con su cara en el segundo 0; participación: "¿Cómo crees que acabó?" antes del resultado.
+> - **En contra:** la multa de 54 millones contada en el canal de Westcol ([cmc2_uDXbQo](https://www.youtube.com/watch?v=cmc2_uDXbQo)) se queda en 0,79 veces su mediana a las 42 h, y el recorte de terceros que iba a 8.742/h (al1S2G8wdzk) fue retirado por su canal. Los dos clips que el Clipero sacó de la multa el 27-nov son la prueba que falta para el contexto `revelacion-del-costo-co`.
+> - **Ajuste de la ficha:** la regla "pasado el plazo de 24-72 h, la pieza no rinde" vale para los videos sobre el evento, no para los vlogs del protagonista con material propio. Busca esos vlogs aunque el evento esté quemado.
+>
+> **Estado anterior (26-nov, 21:30, ciclo 24): vigente hasta el 30-nov, con puntaje 80 (78 en el ciclo 23).** Lo nuevo:
 > - **Llega la revelación que faltaba de las 72 horas: la cuenta.** En su directo de hoy (Kick, hacia las 14:00), Westcol cuenta que les cobraron 54 millones por los daños de la mansión de Guatapé y por qué es justo ("los colchones de la última pieza estaban abajo y llenos de agua… si la casa no se arregla, se pierden rentas").
 >   - El recorte de un canal de terceros, ['Me MULTARON con $54 MILLONES por la MANSIÓN en GUATAPÉ'](https://www.youtube.com/watch?v=al1S2G8wdzk) (Aida Victoria Stream, 17,6 K), va a 8.742/h y en 6,8 h ya suma 0,89 veces la mediana de vistas totales del canal. Es señal, no fuente.
 >   - **La pieza propia sale del VOD de Kick** de '10 HORITAS EN EL SETEO RESCATANDO GTA VI' en cuanto termine el directo (hacia las 23:00). Gancho: "$54.000.000" en pantalla y "¿Quién crees que pagó?". Cruza con la ficha [formato-la-cifra-del-negocio](formato-la-cifra-del-negocio.md).

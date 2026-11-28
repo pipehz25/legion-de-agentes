@@ -1,6 +1,8 @@
 # El streamer en el poder: la pregunta inocente y el dato que nadie sabía
 
-> **Estado (26-nov, 21:30, ciclo 24): baja a 64 (bajo el umbral de hibridación) y pasa a crecimiento; vigente hasta el 28-nov.** Lo nuevo:
+> **Estado (28-nov, 16:15, ciclo 25): vencida. `tema-westcol-senador-por-un-dia` pasa a saturación (puntaje 26) y la ventana cerró el 28-nov.** "Westcol" ya no está en X Colombia y su video siguiente sobre política ('Un POLITICO me quería COMPAR para HACER un STREAM con EL', [wo0RF06SBMg](https://www.youtube.com/watch?v=wo0RF06SBMg)) va a 0,31 veces su mediana. El Clipero ya cortó lo que se podía usar. La estructura (el pez fuera del agua en un sitio de poder) vuelve si un perfil hace otro "por un día" que sobre-rinda (candidato `formato-irl-oficio-por-un-dia`).
+>
+> **Estado anterior (26-nov, 21:30, ciclo 24): baja a 64 (bajo el umbral de hibridación) y pasa a crecimiento; vigente hasta el 28-nov.** Lo nuevo:
 > - **El video sigue subiendo:** ['FUI SENADOR DE COLOMBIA POR UN DÍA'](https://www.youtube.com/watch?v=affDfigv4uo), 2,96 veces la mediana de Westcol a las 12,8 h; "Westcol" sigue 24 h en X Colombia (#7).
 > - **Pero el tema se vuelve político:** lo toman canales de comentario ([Hassan Nassar](https://www.youtube.com/watch?v=CMLh8lmSxPg), 3.290/h; LibreMente Política, 1.842/h; el cruce entre JP Hernández y Duvalier Sánchez en su directo). Nada de eso se corta.
 > - **Y aparece una polémica que no se toca:** en el directo del Capitolio dijo que el asalto en el Éxito de Cartagena "fue culpa del GTA 6" (hoy lo explica como un chiste; "Éxito" #1 en X Colombia). Es un hecho violento con víctimas. No está en el video editado (subtítulos revisados): los tramos de la lista siguen limpios.

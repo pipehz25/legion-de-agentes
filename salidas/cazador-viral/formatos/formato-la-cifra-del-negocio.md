@@ -1,6 +1,12 @@
 # ¿Cuánto te deja? La cifra del negocio, dicha por el dueño
 
-> **Estado (26-nov, 21:30, ciclo 24): vuelve a oportunidad, con puntaje 70 (65 en los ciclos 22 y 23), y llega al umbral de hibridación. Vigente hasta el 03-dic.** Lo nuevo:
+> **Estado (28-nov, 16:15, ciclo 25): sigue como oportunidad, pero baja a 68 (70 en el ciclo 24), bajo el umbral de hibridación. Vigente hasta el 03-dic.** Lo nuevo:
+> - **La prueba principal del ciclo 24 ya no existe:** el recorte 'Me MULTARON con $54 MILLONES…' de Aida Victoria Stream (al1S2G8wdzk) fue retirado por su canal ("removed by the uploader", 28-nov).
+> - **En el canal de Westcol, la cifra en el título no rinde:** ['ME PUSIERON una MULTA por 54 MILLONES de PESOS por DAÑAR una MANSIÓN'](https://www.youtube.com/watch?v=cmc2_uDXbQo) va a 0,79 veces su mediana a las 42 h, como su mes de 2 millones de dólares (0,57). La cifra va en el gancho del corto, no en el título del video largo.
+> - **Material nuevo de un empresario del enfoque:** Diego RR explica en cámara el precio de una G63 ("les voy a explicar algo de la G63 que muy pocas personas entienden": desde 1.180 millones, la versión básica y lo que suma la configuración), del 10:30 al 11:40 de ['NUEVO INGRESO: Lamborghini Temerario 2027'](https://www.youtube.com/watch?v=tLLBYKnFFZ4) (0,72 veces la mediana de su canal a las 18 h). Gancho: "¿Cuánto crees que cuesta una G63?" y la cifra al golpe.
+> - **Lo que decide la ficha:** los dos cortos de la multa que el Clipero cortó el 27-nov (`westcol-multa-la-cagamos` y `westcol-multa-cuenta`). Si al 03-dic no pasan la mediana de la cuenta, el patrón vuelve a apuestas.
+>
+> **Estado anterior (26-nov, 21:30, ciclo 24): vuelve a oportunidad, con puntaje 70 (65 en los ciclos 22 y 23), y llega al umbral de hibridación. Vigente hasta el 03-dic.** Lo nuevo:
 > - **Por fin una cifra dicha y explicada en cámara que rinde en Colombia.** En su directo de hoy, Westcol cuenta la multa de 54 millones por los daños de la mansión de Guatapé y explica de dónde sale: los colchones mojados, las puertas de arriba dañadas, "el dueño tiene razón" y "si la casa no se arregla, se pierden rentas".
 >   - ['Me MULTARON con $54 MILLONES por la MANSIÓN en GUATAPÉ | WESTCOL'](https://www.youtube.com/watch?v=al1S2G8wdzk) (Aida Victoria Stream, 17,6 K): 59.444 vistas a las 6,8 h (8.742/h), 0,89 veces la mediana de vistas totales de sus 14 videos anteriores. El 08-nov, su directo de los barrios con Samulx iba a 286/h. Es una re-subida: señal, no fuente.
 >   - Con el outfit de Jorge Andrés (2,09 veces), son dos señales independientes de que la cifra en el título y en cámara rinde con los perfiles.
