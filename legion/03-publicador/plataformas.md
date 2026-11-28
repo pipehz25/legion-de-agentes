@@ -28,11 +28,26 @@ Estos pasos activan la cuenta `principal` de cada plataforma. Para añadir más 
 
 ## 3. YouTube
 
+> **Manual obligatorio (D-22, 2026-11-28).** Toda subida a YouTube, de cualquier canal y espacio, por la API o a mano en YouTube Studio, sigue `legion/03-publicador/manual-youtube.md` (Manual maestro de publicación v1.1). `publicar.ps1` bloquea (`invalido`) el envío que no lo cumpla:
+> - **Aviso educativo** (`youtube.aviso` de `config.json`) exactamente una vez, en su propio párrafo y antes de los hashtags (§10.1). En otro idioma, su traducción fiel y revisada.
+> - **Exactamente 25 etiquetas** (`etiquetas_exactas`), sin repetir, sin `#` ni comas y como mucho 500 caracteres contados como la API, con comas y comillas (§11.2-11.3).
+> - **Decisiones expresas** en el envío: `para_ninos`, `ia_realista`, `promocion_pagada` y `restriccion_edad` (`true` o `false`). La restricción de edad solo se pone en Studio, así que con `true` no sube por la API (§13.6-13.9).
+> - **`formato`** `short` (vertical o cuadrado, como mucho `short_max_seg` = 60 s) o `largo` (horizontal) (§5).
+> - **`miniatura`** aprobada (JPG o PNG, 16:9 en largos y 9:16 en Shorts, al menos 640 px, 50 MB como máximo) o `miniatura_automatica: true` aprobada por el usuario (§4.3, §12).
+> - **`canal_id`** (UC...) de la cuenta en `config.json`, igual al del token (§13.1). Sale en `estado`.
+> - Sin marcadores sin reemplazar (`PENDIENTE`, `[ENLACE]`...) ni caracteres de control (§18.3).
+>
+> **Flujo:** `subir` sube **siempre privado** (estado `subido_privado`) con las decisiones dichas de forma expresa, incluida `hasPaidProductPlacement` (desde el 2026-11-16 YouTube ya no supone `false`). Después, `completar` espera a que YouTube lo procese, pone la miniatura, comprueba que en YouTube quedó lo aprobado y solo entonces publica o programa (`programado`, al menos una hora después de subir). Si algo no cuadra, queda `en_espera` y privado. Para eso cada cuenta se autoriza con el permiso `auth/youtube`: las autorizadas antes del 2026-11-28 tienen que **volver a autorizarse** (`estado` lo avisa).
+>
+> **Antes de subir a mano** por Studio: `publicar.ps1 revisar -Plataforma youtube -Datos <envío.json>` comprueba el paquete sin usar la red (el `archivo` puede ser una ruta absoluta) y da el SHA-256 del video. Lo demás, en el manual §15.
+>
+> **Traducción del aviso para el espacio `gta` (inglés de EE. UU.), para que Santiago la revise:** «This content is solely and exclusively educational and informational. It does not constitute medical, psychological, legal, financial or any other kind of advice, nor does it replace the advice, diagnosis or treatment of a qualified professional.»
+
 1. En https://console.cloud.google.com crea un proyecto y activa **YouTube Data API v3**.
 2. **Pantalla de consentimiento OAuth:** tipo Externo. Añade tu cuenta como usuario de prueba y después pasa la app a **En producción**. En modo de prueba, el refresh token caduca a los 7 días y el loop dejaría de subir. Google mostrará el aviso de "app no verificada" al autorizar; es normal para uso propio.
 3. **Credenciales → Crear ID de cliente OAuth → Aplicación de escritorio.** Copia el client_id y el client_secret.
 4. Ejecuta `autorizar -Plataforma youtube`: pide los dos datos, abre el navegador y vuelve a `http://127.0.0.1:8765` (`puerto_oauth`). Para lanzarlo sin preguntas, por ejemplo desde Claude, pasa el client_id en `LEGION_CLIENT_KEY` y el client_secret en `LEGION_CLIENT_SECRET`.
-5. **Privacidad:** desde el 2026-11-02 Google ya no deja en privado lo que suben los proyectos sin auditar (antes lo hacía con los creados después del 2020-07-28). Lo subido sale con `youtube.privacidad` de `config.json`.
+5. **Privacidad:** desde el 2026-11-02 Google ya no deja en privado lo que suben los proyectos sin auditar (antes lo hacía con los creados después del 2020-07-28). Por eso el script manda siempre `privacyStatus: private` al subir, y `youtube.privacidad` de `config.json` es la visibilidad final que pone `completar` (manual §13.20).
 6. **Cupo:** desde el 2026-06-01 las subidas (`videos.insert`) tienen su propio cupo de **100 al día por proyecto**, a 1 unidad cada una, aparte de las 10 000 unidades diarias del resto de llamadas (leer vistas, comprobar). Se reinicia a medianoche, hora del Pacífico. Para más, el formulario de ampliación de cupo de YouTube API Services, que exige pasar una auditoría.
 7. **Límite del canal:** aparte del cupo del proyecto, cada canal tiene un tope propio de subidas al día. El 2026-11-21, el canal nuevo Getaway Kings Chases devolvió `HTTP 400 uploadLimitExceeded` en la subida 11 de ese día. Así que no conviene subir de golpe varios días de videos programados: lo seguro es unas 10 subidas al día por canal. Verificar el canal con teléfono (youtube.com/verify) puede subir ese tope.
 

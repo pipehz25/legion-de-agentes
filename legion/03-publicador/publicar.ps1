@@ -5,8 +5,16 @@
 #       -> valida el envio y sube el clip a la cuenta que diga el envio ("cuenta"; sin ella, principal).
 #          Con -Simular solo valida (no usa la red). Guarda <envio>.resultado.json junto al envio y nunca sube dos
 #          veces el mismo envio, ni el mismo video a dos cuentas de la misma plataforma.
-#          YouTube: si el envio trae "programado" (fecha ISO 8601 futura), sube el video privado y YouTube lo hace
-#          publico solo a esa hora (status.publishAt).
+#          YouTube sigue el manual (legion/03-publicador/manual-youtube.md, D-22): el envio pasa antes las reglas del
+#          manual (aviso educativo, 25 etiquetas, decisiones de audiencia, IA y promocion, canal_id, miniatura) y el
+#          video SIEMPRE sube privado (estado "subido_privado"). Se publica o se programa despues, con completar.
+#   revisar -Plataforma youtube -Datos <envio.json>
+#       -> solo comprueba un envio contra el manual de YouTube, sin usar la red. Sirve tambien antes de subir a mano
+#          por YouTube Studio (el "archivo" puede ser una ruta absoluta, p. ej. en Descargas).
+#   completar -Plataforma youtube -Datos <envio.json>
+#       -> termina una subida de YouTube (manual sec. 17.2): espera a que YouTube procese el video, pone la miniatura
+#          aprobada, comprueba que en YouTube quedo lo aprobado (canal, titulo, aviso, etiquetas, audiencia, IA) y
+#          solo entonces lo hace publico o lo programa ("programado": status.publishAt), segun el envio.
 #   videos -Plataforma youtube [-Cuenta <alias>]
 #       -> JSON con los videos del canal (tambien los privados y los programados): titulo, privacidad, hora programada,
 #          vistas, me gusta y comentarios.
@@ -27,7 +35,7 @@
 # Uso: powershell -NoProfile -ExecutionPolicy Bypass -File legion/03-publicador/publicar.ps1 <accion> ...
 
 param(
-    [Parameter(Mandatory = $true, Position = 0)][ValidateSet('estado', 'subir', 'videos', 'comprobar', 'panel', 'autorizar')][string]$Accion,
+    [Parameter(Mandatory = $true, Position = 0)][ValidateSet('estado', 'subir', 'revisar', 'completar', 'videos', 'comprobar', 'panel', 'autorizar')][string]$Accion,
     [ValidateSet('youtube', 'tiktok', 'instagram', 'facebook')][string]$Plataforma,
     [string]$Datos,
     [string]$IdPublicacion,
@@ -110,6 +118,8 @@ function CredDe([string]$p) {
 }
 # Tokens de acceso ya pedidos en esta ejecucion, por cuenta (panel consulta muchas publicaciones seguidas)
 $cacheTok = @{}
+# Permisos (scopes) con que se autorizo cada cuenta; Google los devuelve al renovar el token
+$cacheAlc = @{}
 function LeerSecreto([string]$texto) {
     $s = Read-Host $texto -AsSecureString
     $p = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($s)
@@ -221,35 +231,151 @@ function TokenYoutube {
     $k = ClaveCred 'youtube'
     if ($cacheTok[$k]) { return $cacheTok[$k] }
     $c = CredDe 'youtube'
-    $tok = (Api Post 'https://oauth2.googleapis.com/token' (Formulario @{ client_id = $c.client_id; client_secret = $c.client_secret; refresh_token = $c.refresh_token; grant_type = 'refresh_token' }) @{} $tipoForm).access_token
-    $cacheTok[$k] = $tok
-    $tok
+    $t = Api Post 'https://oauth2.googleapis.com/token' (Formulario @{ client_id = $c.client_id; client_secret = $c.client_secret; refresh_token = $c.refresh_token; grant_type = 'refresh_token' }) @{} $tipoForm
+    $cacheTok[$k] = $t.access_token
+    $cacheAlc[$k] = [string](Campo $t 'scope')
+    $t.access_token
+}
+# El permiso amplio (auth/youtube) hace falta para terminar la publicacion con videos.update (manual sec. 16.8)
+$alcanceYoutube = 'https://www.googleapis.com/auth/youtube'
+function AlcanceCompletoYoutube { $null = TokenYoutube; @(($cacheAlc[(ClaveCred 'youtube')] -split '\s+')) -contains $alcanceYoutube }
+function CanalYoutube { @((Api Get 'https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true' $null @{ Authorization = "Bearer $(TokenYoutube)" }).items)[0] }
+function UrlYoutube([string]$id, [string]$formato) { if ($formato -eq 'largo') { "https://www.youtube.com/watch?v=$id" } else { "https://www.youtube.com/shorts/$id" } }
+# Lo que manda el manual de YouTube (legion/03-publicador/manual-youtube.md, D-22) y se configura en config.json
+function AvisoYoutube { ([string](Campo $config.plataformas.youtube 'aviso')).Trim() }
+function Veces([string]$texto, [string]$buscar) {
+    if (-not $buscar) { return 0 }
+    $n = 0; $i = 0
+    while (($i = $texto.IndexOf($buscar, $i, [StringComparison]::Ordinal)) -ge 0) { $n++; $i += $buscar.Length }
+    $n
+}
+# Largo de las etiquetas como lo cuenta la API (manual sec. 11.3): comas entre ellas y comillas en las que llevan espacio
+function LargoEtiquetas([string[]]$tags) {
+    $t = 0
+    foreach ($e in $tags) { $t += $e.Length; if ($e -match '\s') { $t += 2 } }
+    $t + [Math]::Max(0, $tags.Count - 1)
+}
+function RutaDe([string]$ruta) { if ([IO.Path]::IsPathRooted($ruta)) { $ruta } else { Join-Path $raiz $ruta } }
+function DimImagen([string]$ruta) {
+    try {
+        Add-Type -AssemblyName System.Drawing
+        $img = [System.Drawing.Image]::FromFile($ruta)
+        try { [pscustomobject]@{ ancho = $img.Width; alto = $img.Height } } finally { $img.Dispose() }
+    } catch { $null }
+}
+function DimVideo([string]$archivo) {
+    if (-not (Test-Path -LiteralPath $ffprobe)) { return $null }
+    try {
+        $s = & $ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of 'csv=p=0:s=x' $archivo
+        $p = ([string]@($s)[0]).Trim() -split 'x'
+        [pscustomobject]@{ ancho = [int]$p[0]; alto = [int]$p[1] }
+    } catch { $null }
 }
 function SubirYoutube($envio, [string]$archivo) {
     $cfg = $config.plataformas.youtube
+    $cta = CfgCuenta 'youtube' $cuentaAct
     $tok = TokenYoutube
-    $priv = if ($envio.privacidad) { $envio.privacidad } else { $cfg.privacidad }
-    $snippet = [ordered]@{ title = $envio.titulo; description = $envio.texto; categoryId = [string]$cfg.categoria; defaultLanguage = $cfg.idioma; defaultAudioLanguage = $cfg.idioma }
-    $etiquetas = @($envio.etiquetas | Where-Object { $_ })
-    if ($etiquetas.Count) { $snippet.tags = $etiquetas }
-    $status = [ordered]@{ privacyStatus = $priv; selfDeclaredMadeForKids = $false }
-    # Programado: YouTube exige que el video suba privado; a la hora de publishAt lo hace publico solo
-    $cuando = FechaProgramada $envio
-    if ($cuando) { $status.privacyStatus = 'private'; $status.publishAt = $cuando.UtcDateTime.ToString("yyyy-MM-dd'T'HH:mm:ss'Z'", $cultura) }
-    $meta = [ordered]@{ snippet = $snippet; status = $status }
+    # Sin el permiso de gestionar videos, el video quedaria privado sin poder publicarse ni llevar su miniatura
+    if (-not (AlcanceCompletoYoutube)) { throw "La cuenta $cuentaAct se autorizo sin el permiso de gestionar videos (auth/youtube), que el manual necesita para publicar despues de revisar. Vuelve a autorizarla: publicar.ps1 autorizar -Plataforma youtube -Cuenta $cuentaAct" }
+    # Manual sec. 13.1: el canal del token tiene que ser el canal_id de config.json; el nombre no basta
+    $canal = CanalYoutube
+    if (-not $canal -or [string]$canal.id -ne [string](Campo $cta 'canal_id')) { throw "HOLD_CHANNEL_ID: el token de la cuenta $cuentaAct es del canal '$($canal.snippet.title)' ($($canal.id)), no del canal_id de config.json ($(Campo $cta 'canal_id')). No se sube nada (manual sec. 13.1)." }
+    $categoria = if (Campo $cta 'categoria') { [string]$cta.categoria } else { [string]$cfg.categoria }
+    $idioma = if (Campo $cta 'idioma') { [string]$cta.idioma } else { [string]$cfg.idioma }
+    $snippet = [ordered]@{ title = $envio.titulo; description = $envio.texto; tags = @($envio.etiquetas | ForEach-Object { [string]$_ }); categoryId = $categoria; defaultLanguage = $idioma; defaultAudioLanguage = $idioma }
+    # Manual sec. 13.20 y sec. 16.3: SIEMPRE privado al subir, con las decisiones de audiencia, IA y promocion dichas de forma expresa
+    $status = [ordered]@{ privacyStatus = 'private'; selfDeclaredMadeForKids = [bool]$envio.para_ninos; containsSyntheticMedia = [bool]$envio.ia_realista; embeddable = $true; license = 'youtube' }
+    $meta = [ordered]@{ snippet = $snippet; status = $status; paidProductPlacementDetails = [ordered]@{ hasPaidProductPlacement = [bool]$envio.promocion_pagada } }
+    $hash = (Get-FileHash -Algorithm SHA256 -LiteralPath $archivo).Hash.ToLowerInvariant()
     $tam = (Get-Item -LiteralPath $archivo).Length
+    $url = 'https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status,paidProductPlacementDetails'
+    if ((Campo $envio 'notificar') -eq $false) { $url += '&notifySubscribers=false' }
     try {
-        $r = Invoke-WebRequest -UseBasicParsing -Method Post -TimeoutSec 120 `
-            -Uri 'https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status' `
+        $r = Invoke-WebRequest -UseBasicParsing -Method Post -TimeoutSec 120 -Uri $url `
             -Headers @{ Authorization = "Bearer $tok"; 'X-Upload-Content-Length' = "$tam"; 'X-Upload-Content-Type' = 'video/mp4' } `
             -ContentType 'application/json; charset=UTF-8' -Body $utf8.GetBytes((ConvertTo-Json -InputObject $meta -Depth 6 -Compress))
     } catch { throw (ErrorHttp $_) }
     $destino = Cabecera $r 'Location'
     if (-not $destino) { throw 'YouTube no devolvio la direccion de subida' }
     $v = SubirPartesYoutube $destino $archivo $tok
-    $r = [ordered]@{ id_publicacion = $v.id; url = "https://www.youtube.com/shorts/$($v.id)"; estado = 'publicado'; privacidad = $v.status.privacyStatus }
-    if ($cuando) { $r.programado = $cuando.ToString("yyyy-MM-dd'T'HH:mm:sszzz", $cultura) }
-    $r
+    $objetivo = if (FechaProgramada $envio) { 'programado' } elseif ($envio.privacidad) { [string]$envio.privacidad } else { [string]$cfg.privacidad }
+    [ordered]@{ id_publicacion = $v.id; url = (UrlYoutube $v.id ([string]$envio.formato)); estado = 'subido_privado'; privacidad = $v.status.privacyStatus
+        canal_id = [string]$canal.id; canal = [string]$canal.snippet.title; sha256 = $hash; objetivo = $objetivo; programado = $envio.programado; miniatura_aplicada = $false }
+}
+# Manual sec. 17.2 y sec. 21.1: despues de subir privado. Espera el procesamiento, pone la miniatura aprobada, comprueba que en
+# YouTube quedo lo aprobado y solo entonces publica o programa. Devuelve estado: procesando | en_espera | privado |
+# programado | publicado | error, con el detalle y lo comprobado.
+function CompletarYoutube($envio, $previo) {
+    $cfg = $config.plataformas.youtube
+    $cta = CfgCuenta 'youtube' $cuentaAct
+    $h = @{ Authorization = "Bearer $(TokenYoutube)" }
+    $id = [string]$previo.id_publicacion
+    $hechos = New-Object Collections.Generic.List[string]
+    $q = [Uri]::EscapeDataString($id)
+    try { $v = @((Api Get "https://www.googleapis.com/youtube/v3/videos?part=snippet,status,processingDetails,paidProductPlacementDetails&id=$q" $null $h).items)[0] }
+    catch { $v = @((Api Get "https://www.googleapis.com/youtube/v3/videos?part=snippet,status,processingDetails&id=$q" $null $h).items)[0]; $hechos.Add('no se pudo leer paidProductPlacementDetails') }
+    if (-not $v) { return [ordered]@{ estado = 'error'; detalle = 'YouTube no encuentra el video (borrado o de otra cuenta)'; comprobado = @($hechos) } }
+    # 1. Canal (sec. 13.1)
+    if ([string]$v.snippet.channelId -ne [string](Campo $cta 'canal_id')) { return [ordered]@{ estado = 'en_espera'; detalle = "HOLD_CHANNEL_ID: el video esta en el canal $($v.snippet.channelId), no en $(Campo $cta 'canal_id')"; comprobado = @($hechos) } }
+    $hechos.Add('canal correcto')
+    # 2. Procesamiento (sec. 16.4)
+    $proc = [string](Campo $v.processingDetails 'processingStatus')
+    $subida = [string]$v.status.uploadStatus
+    if (@('failed', 'rejected', 'deleted') -contains $subida -or @('failed', 'terminated') -contains $proc) {
+        return [ordered]@{ estado = 'error'; detalle = "YouTube no pudo procesarlo: $subida $proc $($v.status.failureReason) $($v.status.rejectionReason)".Trim(); comprobado = @($hechos) }
+    }
+    if ($subida -ne 'processed' -or ($proc -and $proc -ne 'succeeded')) { return [ordered]@{ estado = 'procesando'; detalle = "YouTube todavia lo procesa ($subida $proc)".Trim(); comprobado = @($hechos) } }
+    $hechos.Add('procesado')
+    # 3. Lo que quedo en YouTube es lo aprobado (sec. 18.5)
+    $mal = New-Object Collections.Generic.List[string]
+    if (([string]$v.snippet.title).Trim() -ne ([string]$envio.titulo).Trim()) { $mal.Add('el titulo no es el aprobado') }
+    if ((Veces ([string]$v.snippet.description) (AvisoYoutube)) -ne 1) { $mal.Add('la descripcion guardada no lleva el aviso educativo una sola vez') }
+    if (@($v.snippet.tags).Count -ne @($envio.etiquetas).Count) { $mal.Add("quedaron $(@($v.snippet.tags).Count) etiquetas, no $(@($envio.etiquetas).Count)") }
+    if ([bool](Campo $v.status 'selfDeclaredMadeForKids') -ne [bool]$envio.para_ninos) { $mal.Add('la audiencia (creado para ninos) no es la decidida') }
+    $sint = Campo $v.status 'containsSyntheticMedia'
+    if ($null -ne $sint -and [bool]$sint -ne [bool]$envio.ia_realista) { $mal.Add('la declaracion de IA realista no es la decidida') }
+    $pp = Campo (Campo $v 'paidProductPlacementDetails') 'hasPaidProductPlacement'
+    if ($null -ne $pp -and [bool]$pp -ne [bool]$envio.promocion_pagada) { $mal.Add('la promocion pagada no es la decidida') }
+    if ([string]$v.status.privacyStatus -ne 'private') { $mal.Add("ya no esta privado ($($v.status.privacyStatus)): alguien lo cambio a mano") }
+    if ($mal.Count) { return [ordered]@{ estado = 'en_espera'; detalle = "No se publica: $($mal -join '; ') (manual sec. 18.5)"; comprobado = @($hechos) } }
+    $hechos.Add('titulo, aviso, etiquetas, audiencia, IA y promocion como se aprobaron')
+    # 4. Miniatura aprobada, despues del procesamiento (sec. 12.3 y sec. 12.7)
+    $mini = [string](Campo $envio 'miniatura')
+    $miniAplicada = [bool](Campo $previo 'miniatura_aplicada')
+    if ($mini -and -not $miniAplicada) {
+        $rutaMini = RutaDe $mini
+        $tipo = if ($rutaMini -match '\.png$') { 'image/png' } else { 'image/jpeg' }
+        try { $t = Invoke-RestMethod -Method Post -Uri "https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=$q&uploadType=media" -Headers $h -ContentType $tipo -InFile $rutaMini -TimeoutSec 300 }
+        catch { return [ordered]@{ estado = 'en_espera'; detalle = "No se pudo poner la miniatura aprobada: $(ErrorHttp $_). No se publica sin ella (manual sec. 12.7)"; comprobado = @($hechos) } }
+        if (-not @($t.items).Count) { return [ordered]@{ estado = 'en_espera'; detalle = 'YouTube no confirmo la miniatura. No se publica sin ella (manual sec. 12.7)'; comprobado = @($hechos) } }
+        $miniAplicada = $true
+    }
+    if ($mini) { $hechos.Add('miniatura aprobada puesta (revisarla a ojo en Studio)') } else { $hechos.Add('miniatura automatica, aprobada por el usuario') }
+    # 5. Publicar o programar (sec. 17.2, sec. 21.5); un status incompleto borra lo que falte, asi que va entero
+    $st = [ordered]@{ privacyStatus = 'private'; embeddable = [bool](Campo $v.status 'embeddable'); license = [string]$v.status.license
+        publicStatsViewable = [bool](Campo $v.status 'publicStatsViewable'); selfDeclaredMadeForKids = [bool]$envio.para_ninos; containsSyntheticMedia = [bool]$envio.ia_realista }
+    $cuando = FechaProgramada $envio
+    $base = [ordered]@{ miniatura_aplicada = $miniAplicada; comprobado = @($hechos) }
+    if ($cuando) {
+        if ($cuando -lt [DateTimeOffset]::Now.AddMinutes(5)) { $base.estado = 'en_espera'; $base.detalle = "La hora programada ($($envio.programado)) ya paso. No se publica por fecha vencida (manual sec. 13.21): hace falta una hora nueva"; return $base }
+        $st.publishAt = $cuando.UtcDateTime.ToString("yyyy-MM-dd'T'HH:mm:ss'Z'", $cultura)
+    } else {
+        $obj = if ($envio.privacidad) { [string]$envio.privacidad } else { [string]$cfg.privacidad }
+        if ($obj -eq 'private') { $base.estado = 'privado'; $base.detalle = 'Queda privado, como pide el envio'; $base.privacidad = 'private'; return $base }
+        $st.privacyStatus = $obj
+    }
+    try { Api Put 'https://www.googleapis.com/youtube/v3/videos?part=status' ([ordered]@{ id = $id; status = $st }) $h | Out-Null }
+    catch { $base.estado = 'en_espera'; $base.detalle = "YouTube no acepto publicar o programar: $_"; return $base }
+    # Se relee: lo que vale es lo que YouTube dice, no la respuesta del cambio
+    $v2 = @((Api Get "https://www.googleapis.com/youtube/v3/videos?part=status&id=$q" $null $h).items)[0]
+    $base.privacidad = [string]$v2.status.privacyStatus
+    if ($cuando) {
+        $pa = Campo $v2.status 'publishAt'
+        if ($base.privacidad -eq 'private' -and $pa -and ([DateTimeOffset]::Parse([string]$pa, $cultura) -eq $cuando)) { $base.estado = 'programado'; $base.programado = $cuando.ToString("yyyy-MM-dd'T'HH:mm:sszzz", $cultura); $base.detalle = "Programado para $($base.programado)" }
+        else { $base.estado = 'en_espera'; $base.detalle = "YouTube no muestra la hora programada (privacidad $($base.privacidad), publishAt $pa)" }
+    } elseif ($base.privacidad -eq $st.privacyStatus) { $base.estado = 'publicado'; $base.detalle = "Visibilidad $($base.privacidad) confirmada" }
+    else { $base.estado = 'en_espera'; $base.detalle = "YouTube muestra $($base.privacidad), no $($st.privacyStatus)" }
+    $base
 }
 # Un PUT a la direccion de subida reanudable: con $n bytes de $buf desde el byte $desde, o con $n = 0 solo pregunta
 # cuanto ha recibido YouTube (Content-Range: bytes */total). Devuelve el codigo HTTP, la cabecera Range y el cuerpo.
@@ -330,8 +456,13 @@ function ComprobarYoutube([string]$id) {
     $r = Api Get "https://www.googleapis.com/youtube/v3/videos?part=status&id=$([Uri]::EscapeDataString($id))" $null @{ Authorization = "Bearer $(TokenYoutube)" }
     $v = @($r.items)[0]
     if (-not $v) { return [ordered]@{ estado = 'error'; detalle = 'YouTube no encuentra el video (borrado o de otra cuenta)' } }
-    $estado = switch ($v.status.uploadStatus) { 'processed' { 'publicado' } 'uploaded' { 'procesando' } default { 'error' } }
-    [ordered]@{ estado = $estado; url = "https://www.youtube.com/shorts/$id"; privacidad = $v.status.privacyStatus; detalle = "$($v.status.uploadStatus) $($v.status.rejectionReason) $($v.status.failureReason)".Trim() }
+    # Procesado no es publicado (manual sec. 8.2): depende de la privacidad y de si tiene hora programada
+    $estado = switch ($v.status.uploadStatus) {
+        'processed' { if ($v.status.privacyStatus -ne 'private') { 'publicado' } elseif (Campo $v.status 'publishAt') { 'programado' } else { 'privado' } }
+        'uploaded' { 'procesando' }
+        default { 'error' }
+    }
+    [ordered]@{ estado = $estado; url = "https://www.youtube.com/shorts/$id"; privacidad = $v.status.privacyStatus; programado = (Campo $v.status 'publishAt'); detalle = "$($v.status.uploadStatus) $($v.status.rejectionReason) $($v.status.failureReason)".Trim() }
 }
 
 # --- TikTok (Content Posting API) ---
@@ -575,18 +706,86 @@ function Validar($envio, [string]$p, [string]$archivo) {
     $hashtags = [regex]::Matches($texto, '#[\p{L}\p{N}_]+').Count
     switch ($p) {
         'youtube' {
+            # Reglas del manual de YouTube (legion/03-publicador/manual-youtube.md, D-22). Ninguna subida se las salta.
+            $cfgY = $config.plataformas.youtube
+            $aliasY = AliasDe $envio
+            $ctaY = CfgCuenta 'youtube' $aliasY
             $titulo = [string]$envio.titulo
             if (-not $titulo.Trim()) { $err.Add('Falta el titulo') }
             elseif ($titulo.Length -gt 100) { $err.Add("Titulo de $($titulo.Length) caracteres; YouTube admite 100") }
             if (($titulo + $texto) -match '[<>]') { $err.Add('YouTube no admite < ni > en el titulo ni en la descripcion') }
             if ($utf8.GetByteCount($texto) -gt 5000) { $err.Add('Descripcion de mas de 5000 bytes') }
-            if ((@($envio.etiquetas | Where-Object { $_ }) -join ',').Length -gt 500) { $err.Add('Las etiquetas pasan de 500 caracteres') }
+            if (($titulo + $texto) -match '[\x00-\x08\x0B\x0C\x0E-\x1F]') { $err.Add('Hay caracteres de control en el titulo o la descripcion') }
+            foreach ($m in 'PENDIENTE', '[ENLACE]', '[TEMA]', '[NOMBRE', '{TEMA}', 'TODO: ', 'REEMPLAZAR') {
+                if ($titulo.Contains($m) -or $texto.Contains($m)) { $err.Add("Queda un marcador sin reemplazar en el titulo o la descripcion: $m (manual sec. 18.3)") }
+            }
+            # sec. 10.1: el aviso educativo, exactamente una vez, en su propio parrafo y antes de los hashtags
+            $aviso = AvisoYoutube
+            if (-not $aviso) { $err.Add('Falta youtube.aviso en config.json: sin el aviso educativo no se sube nada (manual sec. 10.1)') }
+            else {
+                $n = Veces $texto $aviso
+                if ($n -ne 1) { $err.Add("El aviso educativo tiene que ir exactamente una vez en la descripcion; va $n (manual sec. 10.1)") }
+                else {
+                    $pos = $texto.IndexOf($aviso, [StringComparison]::Ordinal)
+                    $antes = $texto.Substring(0, $pos)
+                    $despues = $texto.Substring($pos + $aviso.Length)
+                    if ($antes.Trim() -and $antes -notmatch '\n[ \t]*\r?\n[ \t]*$') { $err.Add('El aviso educativo va en su propio parrafo: deja una linea en blanco antes (manual sec. 10.1)') }
+                    if ($despues.Trim() -and $despues -notmatch '^[ \t]*\r?\n[ \t]*\r?\n') { $err.Add('El aviso educativo va en su propio parrafo: deja una linea en blanco despues (manual sec. 10.1)') }
+                    if ([regex]::IsMatch($antes, '(^|\s)#[\p{L}\p{N}_]+')) { $err.Add('Hay hashtags antes del aviso educativo; van despues (manual sec. 10.1)') }
+                }
+            }
+            # sec. 11.2 y sec. 11.3: exactamente 25 etiquetas, sin repetir, sin # ni comas, y 500 caracteres contados como la API
+            $tags = @($envio.etiquetas | ForEach-Object { [string]$_ })
+            $exactas = Campo $cfgY 'etiquetas_exactas'
+            if ($null -eq $exactas) { $exactas = 25 }
+            if ($tags.Count -ne [int]$exactas) { $err.Add("Van $($tags.Count) etiquetas; el manual pide exactamente $exactas (manual sec. 11.2)") }
+            if (@($tags | Where-Object { -not $_.Trim() -or $_ -ne $_.Trim() }).Count) { $err.Add('Hay etiquetas vacias o con espacios al principio o al final') }
+            if (@($tags | Where-Object { $_ -match '[#,]' }).Count) { $err.Add('Las etiquetas no llevan # ni comas (manual sec. 11.2)') }
+            if (@($tags | ForEach-Object { $_.Trim().ToLowerInvariant() } | Select-Object -Unique).Count -ne $tags.Count) { $err.Add('Hay etiquetas repetidas (manual sec. 11.3)') }
+            $largoTags = LargoEtiquetas $tags
+            if ($largoTags -gt 500) { $err.Add("Las etiquetas suman $largoTags caracteres contados como la API (con comas y comillas); el maximo es 500 (manual sec. 11.3)") }
+            # sec. 13.6 a sec. 13.9 y sec. 20.2: decisiones que no pueden quedar sin responder
+            foreach ($d in 'para_ninos', 'ia_realista', 'promocion_pagada', 'restriccion_edad') {
+                if ((Campo $envio $d) -isnot [bool]) { $err.Add("Falta la decision '$d' (true o false) en el envio (manual sec. 13.6 a sec. 13.9)") }
+            }
+            if ((Campo $envio 'restriccion_edad') -eq $true) { $err.Add('El envio pide restriccion de edad, que solo se pone en YouTube Studio: se sube a mano (manual sec. 15) o se corrige la decision') }
+            # sec. 13.1: el canal se confirma por su ID, no por el nombre
+            if (-not $ctaY) { $err.Add("La cuenta '$aliasY' no esta en config.json -> plataformas.youtube.cuentas") }
+            elseif ([string](Campo $ctaY 'canal_id') -notmatch '^UC[\w-]{22}$') { $err.Add("La cuenta '$aliasY' no tiene canal_id (UC...) en config.json: sin el canal confirmado no se sube nada (manual sec. 13.1). El ID sale en 'estado'.") }
+            # sec. 5 y sec. 20.2: formato, orientacion y duracion
+            $formato = [string](Campo $envio 'formato')
+            if (@('short', 'largo') -notcontains $formato) { $err.Add("Falta 'formato' (short o largo) en el envio (manual sec. 5)") }
+            if ($dur -ne $null -and (Test-Path -LiteralPath $archivo)) {
+                $dv = DimVideo $archivo
+                if ($dv -and $formato -eq 'short' -and $dv.ancho -gt $dv.alto) { $err.Add("Un Short va vertical o cuadrado; este video es $($dv.ancho)x$($dv.alto) (manual sec. 5)") }
+                if ($dv -and $formato -eq 'largo' -and $dv.ancho -le $dv.alto) { $err.Add("Un video largo va horizontal (16:9); este es $($dv.ancho)x$($dv.alto) (manual sec. 5)") }
+            }
+            $maxShort = Campo $cfgY 'short_max_seg'
+            if ($null -eq $maxShort) { $maxShort = 60 }
+            if ($formato -eq 'short' -and $null -ne $dur -and $dur -gt [double]$maxShort) { $err.Add("Short de $dur s; el maximo del proyecto es $maxShort s (manual sec. 5 y sec. 14.3)") }
+            if ($formato -eq 'largo' -and $null -ne $dur -and $dur -le 180) { $avi.Add('Dura 3 minutos o menos: si queda vertical o cuadrado, YouTube lo trata como Short') }
+            # sec. 4.3 y sec. 12: la miniatura aprobada, o la automatica aprobada de forma expresa
+            $mini = [string](Campo $envio 'miniatura')
+            if ($mini) {
+                $rutaMini = RutaDe $mini
+                if (-not (Test-Path -LiteralPath $rutaMini)) { $err.Add("No existe la miniatura: $mini") }
+                elseif ($rutaMini -notmatch '\.(jpe?g|png)$') { $err.Add('La miniatura va en JPG o PNG (manual sec. 12.2)') }
+                elseif ((Get-Item -LiteralPath $rutaMini).Length -gt 50MB) { $err.Add('La miniatura pasa de 50 MB (manual sec. 12.2)') }
+                else {
+                    $dm = DimImagen $rutaMini
+                    if ($dm) {
+                        $rel = $dm.ancho / [double]$dm.alto
+                        if ($formato -eq 'largo' -and ([math]::Abs($rel - 16 / 9) -gt 0.02 -or $dm.ancho -lt 640)) { $err.Add("Miniatura de $($dm.ancho)x$($dm.alto): un video largo pide 16:9 y al menos 640 px de ancho (manual sec. 12.2)") }
+                        if ($formato -eq 'short' -and ([math]::Abs($rel - 9 / 16) -gt 0.02 -or $dm.alto -lt 640)) { $err.Add("Miniatura de $($dm.ancho)x$($dm.alto): un Short pide 9:16 y al menos 640 px de alto (manual sec. 12.2)") }
+                    } else { $avi.Add('No se pudieron medir las dimensiones de la miniatura') }
+                }
+            } elseif ((Campo $envio 'miniatura_automatica') -ne $true) { $err.Add("Falta 'miniatura' (ruta de la aprobada) o 'miniatura_automatica': true aprobada por el usuario (manual sec. 4.3)") }
+            # sec. 13.20 y sec. 13.21: visibilidad final y hora; el video sube privado y se publica o programa despues de revisar
             if ($envio.privacidad -and @('private', 'unlisted', 'public') -notcontains $envio.privacidad) { $err.Add("Privacidad no valida para YouTube: $($envio.privacidad)") }
             try {
                 $cuando = FechaProgramada $envio
-                if ($cuando -and $cuando -lt [DateTimeOffset]::Now.AddMinutes(10)) { $err.Add("La hora programada ($($envio.programado)) ya paso o falta menos de 10 minutos") }
+                if ($cuando -and $cuando -lt [DateTimeOffset]::Now.AddMinutes(60)) { $err.Add("La hora programada ($($envio.programado)) ya paso o falta menos de una hora: el video sube privado y se programa despues de procesarse y de poner la miniatura (manual sec. 17.2)") }
             } catch { $err.Add("Hora programada no valida: $($envio.programado). Usa ISO 8601 con zona, p. ej. 2026-11-22T17:00:00-05:00") }
-            if ($dur -gt 180) { $avi.Add('Dura mas de 3 minutos: YouTube no lo tratara como Short') }
         }
         'tiktok' {
             if ($texto.Length -gt 2200) { $err.Add("Texto de $($texto.Length) caracteres; TikTok admite 2200") }
@@ -856,7 +1055,18 @@ switch ($Accion) {
             if ($c) {
                 try {
                     switch ($p) {
-                        'youtube' { $o.nombre = @((Api Get 'https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true' $null @{ Authorization = "Bearer $(TokenYoutube)" }).items)[0].snippet.title }
+                        'youtube' {
+                            # El ID del canal es el que manda (manual sec. 13.1): va en config.json como canal_id
+                            $ch = CanalYoutube
+                            $o.nombre = $ch.snippet.title
+                            $o.canal_id = [string]$ch.id
+                            $notas = @()
+                            $idCfg = [string](Campo $cta 'canal_id')
+                            if (-not $idCfg) { $notas += 'falta canal_id en config.json (copia el de esta fila)' }
+                            elseif ($idCfg -ne $o.canal_id) { $notas += "OJO: el canal_id de config.json ($idCfg) no es el de este token" }
+                            if (-not (AlcanceCompletoYoutube)) { $notas += 'falta el permiso de gestionar videos: vuelve a autorizar esta cuenta' }
+                            $o.detalle = $notas -join '; '
+                        }
                         'tiktok' {
                             # Nombre visible de la cuenta conectada (user.info.basic), para saber adonde van los videos
                             $hTk = @{ Authorization = "Bearer $(TokenTiktok)" }
@@ -935,6 +1145,71 @@ switch ($Accion) {
             $res.ok = $true
             EscribirJson $rutaRes $res
             Salir $res $true
+        } catch {
+            $res.error = "$_"
+            if (-not $res.estado) { $res.estado = 'error' }
+            Salir $res $false
+        }
+    }
+
+    'revisar' {
+        # Solo comprueba un envio contra las reglas (en YouTube, el manual). No usa la red ni sube nada.
+        # El archivo puede estar fuera del proyecto (ruta absoluta): sirve antes de subir a mano por YouTube Studio.
+        $res = [ordered]@{ ok = $false; plataforma = $Plataforma; cuenta = $null; clip = $null; formato = $null; duracion_seg = $null; sha256 = $null; etiquetas = $null; caracteres_etiquetas = $null; errores = @(); avisos = @(); error = $null; fecha = (Ahora) }
+        try {
+            if (-not $Plataforma -or -not $Datos) { throw 'Uso: revisar -Plataforma <p> -Datos <envio.json>' }
+            $envio = LeerJson (RutaDe $Datos)
+            $res.clip = $envio.clip
+            if ($envio.plataforma -and $envio.plataforma -ne $Plataforma) { throw "El envio es para $($envio.plataforma), no para $Plataforma" }
+            $res.cuenta = AliasDe $envio
+            $res.formato = Campo $envio 'formato'
+            $archivo = RutaDe ([string]$envio.archivo)
+            $v = Validar $envio $Plataforma $archivo
+            $res.errores = @($v.errores)
+            $res.avisos = @($v.avisos)
+            $res.duracion_seg = $v.duracion
+            $res.etiquetas = @($envio.etiquetas).Count
+            if ($Plataforma -eq 'youtube') { $res.caracteres_etiquetas = LargoEtiquetas @($envio.etiquetas | ForEach-Object { [string]$_ }) }
+            if ($envio.archivo -and (Test-Path -LiteralPath $archivo)) { $res.sha256 = (Get-FileHash -Algorithm SHA256 -LiteralPath $archivo).Hash.ToLowerInvariant() }
+            $res.ok = ($v.errores.Count -eq 0)
+            Salir $res $res.ok
+        } catch {
+            $res.error = "$_"
+            Salir $res $false
+        }
+    }
+
+    'completar' {
+        $res = [ordered]@{ ok = $false; plataforma = $Plataforma; cuenta = $null; clip = $null; estado = $null; id_publicacion = $null; url = $null; privacidad = $null; programado = $null; detalle = $null; comprobado = @(); error = $null; fecha = (Ahora) }
+        try {
+            if ($Plataforma -ne 'youtube' -or -not $Datos) { throw 'Uso: completar -Plataforma youtube -Datos <envio.json>' }
+            $rutaDatos = [IO.Path]::GetFullPath((RutaDe $Datos))
+            if (-not (EsDeAqui $rutaDatos)) { $res.estado = 'invalido'; throw "Ese envio no es de esta PC, que trabaja en $dondeTrabaja." }
+            $envio = LeerJson $rutaDatos
+            $res.clip = $envio.clip
+            $alias = AliasDe $envio
+            $res.cuenta = $alias
+            UsarCuenta 'youtube' $alias
+            $rutaRes = $rutaDatos -replace '\.json$', '.resultado.json'
+            if (-not (Test-Path -LiteralPath $rutaRes)) { $res.estado = 'invalido'; throw 'Ese envio todavia no se ha subido (no hay .resultado.json)' }
+            $previo = LeerJson $rutaRes
+            $res.id_publicacion = $previo.id_publicacion
+            $res.url = $previo.url
+            if (@('publicado', 'programado', 'privado') -contains [string]$previo.estado) {
+                $res.ok = $true; $res.estado = $previo.estado; $res.privacidad = $previo.privacidad; $res.programado = Campo $previo 'programado'; $res.detalle = 'Ya estaba completado'
+                Salir $res $true
+            }
+            if (-not $previo.id_publicacion) { throw 'El resultado no tiene id_publicacion' }
+            $r = CompletarYoutube $envio $previo
+            foreach ($k in @($r.Keys)) { $res[$k] = $r[$k] }
+            # El resultado guardado es el registro de la publicacion (manual sec. 17.3): se actualiza en cada paso
+            foreach ($k in 'estado', 'privacidad', 'programado', 'miniatura_aplicada', 'detalle', 'comprobado') {
+                if ($r.Contains($k)) { $previo | Add-Member -NotePropertyName $k -NotePropertyValue $r[$k] -Force }
+            }
+            $previo | Add-Member -NotePropertyName 'completado' -NotePropertyValue (Ahora) -Force
+            EscribirJson $rutaRes $previo
+            $res.ok = @('procesando', 'privado', 'programado', 'publicado') -contains $res.estado
+            Salir $res $res.ok
         } catch {
             $res.error = "$_"
             if (-not $res.estado) { $res.estado = 'error' }
@@ -1129,7 +1404,8 @@ switch ($Accion) {
                 $estadoOauth = Aleatorio 24
                 $url = 'https://accounts.google.com/o/oauth2/v2/auth?' + (Formulario ([ordered]@{
                     client_id = $id; redirect_uri = $redir; response_type = 'code'; access_type = 'offline'; prompt = 'select_account consent'
-                    scope = 'https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly'
+                    # auth/youtube: publicar o programar despues de revisar el video privado (manual sec. 17.2, videos.update)
+                    scope = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly $alcanceYoutube"
                     code_challenge = (Base64Url (Sha256 $verif)); code_challenge_method = 'S256'; state = $estadoOauth
                 }))
                 $codigo = PedirCodigo $url $redir $estadoOauth

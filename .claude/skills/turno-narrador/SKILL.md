@@ -41,8 +41,9 @@ Si pasa del tope, no lo subas más: avísalo en el informe y deja el tema para r
 3. Saca 6 cuadros repartidos del MP4 (con `herramientas/bin/ffmpeg.exe -ss <s> -frames:v 1 -vf scale=480:-1`) y míralos con Read.
    - Si algo se ve mal (texto cortado, escena vacía, cosas encimadas), anótalo.
    - Si es grave, relanza el subagente de escenas de ese capítulo y vuelve a producir: solo se rehace ese capítulo.
-4. Copia `<id>.mp4`, `miniatura.jpg`, `descripcion.txt`, `<id>.srt`, `fuentes.md`, `creditos-imagenes.md` y, si existe, `comentario-fuentes.txt` a `%USERPROFILE%\Downloads\Narrador-videos\<id>\`. Marca el tema en `temas.json` como `guion` con una nota de la fecha y la ruta del MP4.
-5. Borra las copias `animados/propios/<id>-tmp-*` y `salidas/narrador/<id>-tmp-*`.
+4. **Paquete de YouTube (obligatorio, D-22):** lanza un Agent `subagent_type: narrador` con `model: "sonnet"` y el prompt `Encargo: youtube <id>. El MP4 está en <ruta>.` Espera a que `publicar.ps1 revisar` quede sin errores (los que no dependen del agente, como un canal sin conectar, van al informe). Sin ese paquete el video no se sube.
+5. Copia `<id>.mp4`, `miniatura.jpg`, `descripcion.txt`, `<id>.srt`, `fuentes.md`, `creditos-imagenes.md`, `youtube.json`, `ficha-maestra.md` y, si existe, `comentario-fuentes.txt` a `%USERPROFILE%\Downloads\Narrador-videos\<id>\`. Marca el tema en `temas.json` como `guion` con una nota de la fecha y la ruta del MP4.
+6. Borra las copias `animados/propios/<id>-tmp-*` y `salidas/narrador/<id>-tmp-*`.
 
 ## 6. Subir a GitHub
 - `git add animados/propios/<id> datos/narrador salidas/narrador/<id> salidas/narrador/videos.json`.
@@ -52,6 +53,7 @@ Si pasa del tope, no lo subas más: avísalo en el informe y deja el tema para r
 ## 7. Informe (10 líneas como máximo)
 Por video:
 - título, duración y ruta del MP4 en Descargas;
+- el paquete de YouTube: `revisar` sin errores o lo que falta;
 - caracteres de voz;
 - tokens de cada subagente y su total;
 - tiempo total.

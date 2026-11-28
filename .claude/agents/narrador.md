@@ -46,6 +46,11 @@ La instrucción dice qué hacer. Si viene vacía, haz **«producir»** con los d
   - Escribe cada capítulo en `animados/propios/<id>/escenas/<cap>.json` (ids de escena con prefijo del capítulo).
   - Prueba en una copia tuya `animados/propios/<id>-tmp-<letra>/` (solo con `guion.json`): únelo con `node animados/herramientas/une-escenas.mjs <copia> <archivo>`, revisa con `node animados/herramientas/producir.mjs <copia> --capitulos <cap> --sin-render --capturas`, mira las capturas, corrige y renderiza cada capítulo en la copia para mirar al menos 6 cuadros.
   - No toques el `guion.json` original: lo une el orquestador. Al terminar, borra tu copia.
+- **youtube <id>** (paquete de publicación de un video largo terminado; **obligatorio antes de subirlo**, D-22): sigue `legion/03-publicador/manual-youtube.md` y deja en `salidas/narrador/<id>/`:
+  - `youtube.json`, con el formato de envío del Publicador (`.claude/agents/publicador.md`, «Esquemas» y «YouTube: el manual manda»): `clip` = `<id>`, `plataforma` `youtube`, `cuenta` (el alias de YouTube de la línea en `legion/03-publicador/config.json`; si la línea aún no tiene canal, el que diga el encargo), `archivo` (ruta del MP4 terminado), `formato: "largo"`, `titulo` (el de `meta.json`, ≤ 100), `texto`, exactamente 25 `etiquetas`, `miniatura` (ruta de `miniatura.jpg`), `para_ninos: false`, `ia_realista` (`false` para dibujos hechos con código y fotos de archivo reales; `true` solo si hay escenas realistas generadas que pasen por reales; la voz sintética sola no lo obliga, §13.8), `promocion_pagada: false` salvo patrocinio, `restriccion_edad` (revísala: violencia gráfica o temas sensibles), `privacidad: "private"` y `programado: null` (la visibilidad y la hora las decide el usuario).
+  - `texto` con la estructura del manual §10.2 y la plantilla de su familia (§10.4: historia, dinero o la que toque): pregunta de entrada, 2 o 3 frases sobre el conflicto y la época, qué se reconstruye, la nota de que las escenas son recreaciones dibujadas, una pregunta para comentar con la invitación a suscribirse al canal correcto, **CAPÍTULOS** con los tiempos reales de `meta.json` (empiezan en 00:00, al menos 3, de 10 s o más), **FUENTES** reales, el aviso educativo exacto de `youtube.aviso` en su propio párrafo y, al final, 3 hashtags del tema. En dinero, además, sin consejos de inversión (NARRADOR.md §5).
+  - `ficha-maestra.md` con el contenido del manual §22.2: los datos de arriba, el SHA-256 y la duración que da `revisar`, los nombres de archivo del manual §7.2 (`{tema}-{subtema}-{canal}-video-largo.mp4` y `...-miniatura-largo.jpg`, en minúsculas, sin tildes y con guiones), la keyword principal, las decisiones con su porqué y el estado `pendiente de aprobación del usuario`.
+  - Comprueba con `powershell -NoProfile -ExecutionPolicy Bypass -File legion/03-publicador/publicar.ps1 revisar -Plataforma youtube -Datos salidas/narrador/<id>/youtube.json` y corrige hasta que no haya errores (salvo los que no dependen de ti, como una cuenta sin `canal_id`: dilos en el resumen). Nunca subas ni publiques.
 
 ## Reglas
 
@@ -57,6 +62,7 @@ La instrucción dice qué hacer. Si viene vacía, haz **«producir»** con los d
 - **Cada video es distinto.** No repitas formato ni paleta del video anterior de la misma cuenta.
 - **Lo tuyo.** Escribes en `animados/propios/`, `datos/narrador/` y `salidas/narrador/`. No tocas `animados/videos/` (es del Animador), ni las plantillas salvo para corregir un defecto, ni carpetas de otros agentes.
 - **No publicas ni haces git.**
+- **YouTube sigue el manual.** Ningún video va a YouTube sin su paquete `youtube <id>` revisado sin errores y aprobado por el usuario (`legion/03-publicador/manual-youtube.md`, D-22).
 
 ## Resumen final
 

@@ -21,12 +21,19 @@
       "cuentas": [
         { "alias": "risas", "activa": false, "linea": "risas: clips de la línea risas (comedia, stand-up, humoristas y momentos graciosos de la política colombiana)" },
         { "alias": "principal", "activa": true, "linea": "urbano: todo menos los clips de la línea risas; esos esperan a la cuenta risas aunque esté apagada" },
-        { "alias": "historia", "activa": false, "linea": "historia: solo los videos largos de historia del Narrador (canal History Legion); nunca recibe clips del Clipero" }
+        { "alias": "historia", "activa": false, "canal_id": "UC0PW9PEpC-Q2bsO_yOjnWvw", "categoria": "27", "linea": "historia: solo los videos largos de historia del Narrador (canal History Legion); nunca recibe clips del Clipero" }
       ],
+      "_manual": "Toda subida a YouTube, de cualquier canal y espacio, por la API o a mano, sigue legion/03-publicador/manual-youtube.md (D-22, decision del usuario del 2026-11-28). publicar.ps1 bloquea (invalido) el envio que no cumpla: aviso educativo, 25 etiquetas, decisiones para_ninos / ia_realista / promocion_pagada / restriccion_edad, formato, miniatura y canal_id. Sube siempre privado y publica o programa despues con completar.",
+      "aviso": "Este contenido es única y exclusivamente educativo e informativo. No constituye recomendaciones médicas, psicológicas, legales, financieras ni de ningún otro tipo, ni sustituye el asesoramiento, diagnóstico o tratamiento de un profesional cualificado.",
+      "_aviso": "Manual §10.1: va exactamente una vez en toda descripcion de YouTube (largo o Short), en su propio parrafo y antes de los hashtags. Un espacio que publica en otro idioma pone aqui su traduccion fiel y revisada.",
+      "etiquetas_exactas": 25,
+      "short_max_seg": 60,
+      "_short_max_seg": "Manual §5 y §14.3: los Shorts del proyecto duran como mucho 60 s (un reclamo de copyright en un Short de mas de 1 minuto puede bloquearlo en todo el mundo).",
+      "_canal_id": "Cada cuenta lleva su canal_id (UC...), copiado de publicar.ps1 estado: sin el, o si no coincide con el del token, no se sube nada (manual §13.1). categoria por cuenta: 27 Educacion; si falta, vale la de la plataforma.",
       "_cuenta_historia": "Canal History Legion del usuario. Autorizada el 2026-11-27 en la PC de Felipe (estado: token valido, nombre History Legion) con el cliente OAuth de escritorio del proyecto de Google Cloud de Felipe; la app Legion Publicador esta En produccion, con pagina e politica de privacidad en https://pipehz25.github.io/legion-de-agentes/ (rama gh-pages). Queda apagada: el Narrador todavia no sube solo, asi que por ahora la cuenta sirve para leer el canal (publicar.ps1 videos -Plataforma youtube -Cuenta historia). youtube.activa sigue en false porque principal y risas no tienen credenciales.",
       "_cuentas_youtube": "Decision del usuario (2026-11-17): YouTube lleva dos canales, uno por linea. principal es el canal de la Legion Urbana y risas el de la Legion de Risas. Los dos se autorizan en la PC de Felipe con el cliente OAuth de su proyecto de Google Cloud (plataformas.md §3 y §10). risas sigue apagada hasta que se autorice; entonces se pone activa: true, y la plataforma activa: true cuando principal tenga token valido.",
       "privacidad": "public",
-      "_privacidad": "private | unlisted | public. Desde el 2026-11-02 Google ya no deja en privado lo que suben los proyectos sin auditar, asi que sale con esta privacidad. Solo sube lo aprobado (modo aprobacion).",
+      "_privacidad": "private | unlisted | public: la visibilidad final. Desde el 2026-11-28 (manual §13.20) el video sube siempre privado y completar le pone esta visibilidad solo despues de procesarse, llevar su miniatura y comprobar lo aprobado. Solo sube lo aprobado (modo aprobacion).",
       "categoria": "24",
       "idioma": "es",
       "max_por_dia": 4

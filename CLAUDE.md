@@ -29,6 +29,16 @@ Una legión de agentes autónomos, cada uno controlado por un loop. Esta sesión
 
 **Varias cuentas:** se declaran en el `config.json` del Publicador (`legion/03-publicador/config.json` o, en un espacio, `espacios/<nombre>/legion/03-publicador/config.json`; `plataformas.<p>.cuentas`) y cada una se autoriza con `publicar.ps1 autorizar -Plataforma <p> -Cuenta <alias>` (`plataformas.md` §10). Un video va a una sola cuenta por plataforma; para que un momento salga en varias, el Clipero corta variantes reales (`legion/02-clipero/metodologia.md` §7). No se disfrazan videos para esquivar el control de duplicados de las plataformas ni se automatizan cuentas fuera de sus APIs oficiales.
 
+**YouTube: manual obligatorio (D-22, desde el 2026-11-28).** Toda subida a YouTube sigue `legion/03-publicador/manual-youtube.md`, sin excepción: cualquier canal (Urbana, Risas, History Legion, GTA, Lalo y los propios), cualquier espacio, por la API o a mano en Studio. Lo esencial:
+- el aviso educativo exacto (`youtube.aviso` de `config.json`) una sola vez, antes de los hashtags;
+- exactamente 25 etiquetas (como mucho 500 caracteres contados como la API);
+- decisiones expresas de audiencia, IA realista, promoción pagada y restricción de edad;
+- Shorts de 60 s como máximo y miniatura aprobada;
+- el canal confirmado por su `canal_id`;
+- **siempre privado primero**: se publica o programa solo después de revisar, con `publicar.ps1 completar`.
+
+`publicar.ps1` bloquea lo que no cumple; antes de subir a mano se pasa `publicar.ps1 revisar`. Ante la duda, el video se queda privado y se pregunta.
+
 **Líneas de contenido** (desde el 2026-11-10): `urbano`, que lleva el Cazador Urbano, y `risas`, que lleva el Cazador de Risas. El Clipero marca cada clip con su línea y el Publicador lo manda a las cuentas de esa línea (`risas` tiene cuenta propia en TikTok e Instagram).
 
 **Cadena:** `/legion` ejecuta la cadena completa en la PC de Felipe: baja de GitHub, corre 01 Cazador Urbano, 04 Cazador de Risas, 02 Clipero y 03 Publicador, y sube todo. Es lo que corre el loop. Cada agente nuevo que dependa de otro se añade como paso en `.claude/skills/legion/SKILL.md`.
