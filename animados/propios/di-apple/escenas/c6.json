@@ -1,0 +1,32 @@
+{
+  "capitulo": "c6",
+  "escenas": {
+    "c6-repaso": { "plantilla": "titular", "datos": { "lineas": ["Repasemos", "las fechas"], "resalta": 1, "calendario": { "arriba": "Cuatro", "numero": "4", "abajo": "fechas", "lado": "derecha", "palabra": "fechas." } } },
+    "c6-fechas": { "plantilla": "linea-tiempo", "datos": { "titulo": "Las primeras fechas", "actual": 2, "palabra_actual": "1985:", "hitos": [
+      { "anio": "1976", "texto": "Nace Apple", "palabra": "1976:" },
+      { "anio": "1977", "texto": "Llega el Apple II", "palabra": "1977:" },
+      { "anio": "1985", "texto": "Jobs se va", "palabra": "1985:" } ] } },
+    "c6-1997": { "plantilla": "personaje", "datos": { "personaje": "jobs", "pose": "discurso", "expresion": "sonrisa", "anios": "1997", "rol": "Jobs vuelve, y Microsoft invierte", "palabra_rol": "vuelve," } },
+    "c6-leccion": { "plantilla": "titular", "datos": { "lineas": ["La lección de", "historia económica"], "resalta": 1 } },
+    "c6-ideas": { "plantilla": "fichas", "datos": { "titulo": "Tres ideas de esta historia", "fichas": [
+      { "texto": "Un éxito no es garantía", "dibujo": "derrumbe", "palabra": "garantiza" },
+      { "texto": "Crisis: hora de rehacer", "dibujo": "tren", "palabra": "crisis" },
+      { "texto": "Aliados inesperados", "dibujo": "bandera", "palabra": "aliados", "resalta": true } ] } },
+    "c6-aviso": { "plantilla": "cifra", "datos": { "cifra": "Educativo", "contar": false, "rotulo": "No es asesoría financiera", "en": 0.05 } },
+    "c6-cuatro": { "plantilla": "linea-tiempo", "datos": { "titulo": "Así nacieron", "actual": 3, "palabra_actual": "computador.", "hitos": [
+      { "anio": "Parte 1", "texto": "Avianca: un vuelo", "palabra": "vuelo," },
+      { "anio": "Parte 2", "texto": "Juan Valdez: un café", "palabra": "café," },
+      { "anio": "Parte 3", "texto": "Ford: un carro", "palabra": "carro" },
+      { "anio": "Parte 4", "texto": "Apple: un computador", "palabra": "computador." } ] } },
+    "c6-gracias": { "plantilla": "titular", "datos": { "lineas": ["Gracias por", "acompañarnos"], "resalta": 1, "insignia": "Hasta aquí" } },
+    "c6-cierre": { "plantilla": "cifra", "datos": { "cifra": "Así nacieron", "contar": false, "antes": "Cerramos la serie", "rotulo": "Avianca, Juan Valdez, Ford y Apple", "palabra": "cerramos", "palabra_rotulo": "Avianca," } },
+    "c6-comentar": { "plantilla": "titular", "datos": { "lineas": ["¿Qué empresa", "quieres después?"], "resalta": 1, "insignia": "Dímelo en los comentarios", "todo_al_inicio": true } }
+  },
+  "frases": [
+    { "id": "f32", "escena": "c6-repaso", "cortes": [{ "escena": "c6-fechas", "palabra": 3 }, { "escena": "c6-1997", "palabra": 15 }] },
+    { "id": "f33", "escena": "c6-leccion", "cortes": [{ "escena": "c6-ideas", "palabra": 8 }] },
+    { "id": "f34", "escena": "c6-aviso" },
+    { "id": "f34b", "escena": "c6-cuatro", "cortes": [{ "escena": "c6-gracias", "palabra": 13 }] },
+    { "id": "f35", "escena": "c6-cierre", "cortes": [{ "escena": "c6-comentar", "palabra": 11 }] }
+  ]
+}

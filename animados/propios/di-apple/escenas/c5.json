@@ -1,0 +1,27 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-susto": { "plantilla": "titular", "datos": { "lineas": ["Después del susto,", "nuevos productos"], "resalta": 1, "insignia": "Apple vuelve a lanzar" } },
+    "c5-imac": { "plantilla": "cifra", "datos": { "cifra": "1998", "contar": false, "antes": "Llega el iMac", "rotulo": "primer computador de escritorio de esta etapa", "palabra": "1998", "palabra_rotulo": "primer" } },
+    "c5-ruta": { "plantilla": "linea-tiempo", "datos": { "titulo": "Del susto a los productos", "actual": 2, "palabra_actual": "iPod,", "hitos": [
+      { "anio": "1997", "texto": "Jobs vuelve a mandar en Apple" },
+      { "anio": "1998", "texto": "Llega el iMac" },
+      { "anio": "2001", "texto": "Llega el iPod" } ] } },
+    "c5-mil": { "plantilla": "cifra", "datos": { "valor": 1000, "antes": "Hasta", "unidad": "canciones", "rotulo": "según Apple, en 2001", "palabra": "mil" } },
+    "c5-cambio": { "plantilla": "titular", "datos": { "lineas": ["Fíjate en", "el cambio"], "resalta": 1, "insignia": "De la crisis a los productos" } },
+    "c5-antes": { "plantilla": "fichas", "datos": { "titulo": "Antes y después", "fichas": [
+      { "texto": "Parecía a punto de caer", "dibujo": "lluvia", "en": 0.05 },
+      { "texto": "Productos que la gente conocía", "dibujo": "montana", "palabra": "volvía", "resalta": true } ] } },
+    "c5-secuencia": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "La crisis", "palabra": "crisis," }, { "texto": "La ayuda", "palabra": "ayuda," }, { "texto": "Productos", "palabra": "productos." }] } },
+    "c5-sola": { "plantilla": "titular", "datos": { "lineas": ["Ninguna parte sola", "explica el regreso"], "resalta": 1, "todo_al_inicio": true } },
+    "c5-cuidado": { "plantilla": "cifra", "datos": { "cifra": "Sin garantías", "contar": false, "antes": "Con cuidado", "rotulo": "No toda empresa en problemas se salva", "palabra": "cuidado." } },
+    "c5-logro": { "plantilla": "titular", "datos": { "lineas": ["Con ayuda y con", "decisiones difíciles"], "resalta": 1, "insignia": "Esta sí lo logró" } }
+  },
+  "frases": [
+    { "id": "f28", "escena": "c5-susto", "cortes": [{ "escena": "c5-imac", "palabra": 8 }] },
+    { "id": "f29", "escena": "c5-ruta", "cortes": [{ "escena": "c5-mil", "palabra": 10 }] },
+    { "id": "f30", "escena": "c5-cambio", "cortes": [{ "escena": "c5-antes", "palabra": 9 }] },
+    { "id": "f30b", "escena": "c5-secuencia", "cortes": [{ "escena": "c5-sola", "palabra": 12 }] },
+    { "id": "f31", "escena": "c5-cuidado", "cortes": [{ "escena": "c5-logro", "palabra": 21 }] }
+  ]
+}

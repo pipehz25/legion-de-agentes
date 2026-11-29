@@ -1,0 +1,31 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Del borde de la", "quiebra a la fama?"], "resalta": 1, "insignia": "La pregunta de hoy", "palabra_dibujo": "quebrar" } },
+    "c0-respuesta": { "plantilla": "cifra", "datos": { "cifra": "Tu respuesta", "contar": false, "rotulo": "Guárdala: al final la comprobamos", "en": 0.05 } },
+    "c0-serie": { "plantilla": "titular", "datos": { "lineas": ["Parte 4 de 4", "Así nacieron"], "resalta": 1, "insignia": "La última de la serie" } },
+    "c0-serie-lista": { "plantilla": "linea-tiempo", "datos": { "titulo": "Empresas contadas desde su primer día", "actual": 3, "palabra_actual": "Hoy:", "hitos": [
+      { "anio": "Parte 1", "texto": "Avianca", "palabra": "empresas" },
+      { "anio": "Parte 2", "texto": "Juan Valdez", "palabra": "conoces," },
+      { "anio": "Parte 3", "texto": "Ford", "palabra": "contadas" },
+      { "anio": "Parte 4", "texto": "Apple", "palabra": "primer" } ] } },
+    "c0-regla": { "plantilla": "titular", "datos": { "lineas": ["Cada pregunta:", "en voz alta"], "resalta": 1, "insignia": "La regla de siempre", "palabra_dibujo": "voz" } },
+    "c0-promesas": { "plantilla": "fichas", "datos": { "titulo": "Lo que viene en el video", "fichas": [
+      { "texto": "Una adivinanza", "dibujo": "montana", "palabra": "adivinanza," },
+      { "texto": "¿Mito o realidad?", "dibujo": "bandera", "palabra": "mito" },
+      { "texto": "Una cifra tras la pausa", "dibujo": "calendario", "palabra": "cifra", "resalta": true } ] } },
+    "c0-guarda": { "plantilla": "titular", "datos": { "lineas": ["Guarda cuatro", "fechas"], "resalta": 1, "insignia": "Al final te las pido" } },
+    "c0-fechas": { "plantilla": "linea-tiempo", "datos": { "titulo": "Las cuatro fechas", "hitos": [
+      { "anio": "1976", "texto": "¿Qué pasó?", "palabra": "1976," },
+      { "anio": "1977", "texto": "¿Qué pasó?", "palabra": "1977," },
+      { "anio": "1985", "texto": "¿Qué pasó?", "palabra": "1985" },
+      { "anio": "1997", "texto": "¿Qué pasó?", "palabra": "1997." } ] } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-pregunta", "cortes": [{ "escena": "c0-respuesta", "palabra": 19 }] },
+    { "id": "f2", "escena": "c0-serie", "cortes": [{ "escena": "c0-serie-lista", "palabra": 10 }] },
+    { "id": "f3", "escena": "c0-regla" },
+    { "id": "f4", "escena": "c0-promesas" },
+    { "id": "f5", "escena": "c0-guarda", "cortes": [{ "escena": "c0-fechas", "palabra": 3 }] }
+  ]
+}

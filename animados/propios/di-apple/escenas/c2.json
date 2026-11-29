@@ -1,0 +1,33 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-abril": { "plantilla": "titular", "datos": { "lineas": ["Abril de 1977:", "llega el Apple II"], "resalta": 1, "insignia": "Feria de computadores, California" } },
+    "c2-trae": { "plantilla": "fichas", "datos": { "titulo": "Lo que traía el Apple II", "fichas": [
+      { "texto": "Gráficos en color", "dibujo": "bandera", "palabra": "gráficos" },
+      { "texto": "Espacio para piezas", "dibujo": "montana", "palabra": "espacio" } ] } },
+    "c2-exito": { "plantilla": "cifra", "datos": { "cifra": "Primer éxito", "contar": false, "rotulo": "comercial de la empresa", "palabra": "primer", "palabra_rotulo": "gran" } },
+    "c2-linea": { "plantilla": "linea-tiempo", "datos": { "titulo": "Del nacimiento a la empresa formal", "actual": 1, "palabra_actual": "enero", "hitos": [
+      { "anio": "Abr 1976", "texto": "Nace la sociedad de tres socios" },
+      { "anio": "Ene 1977", "texto": "Se constituye como empresa, en Cupertino", "palabra": "constituyó" },
+      { "anio": "Abr 1977", "texto": "Se presenta el Apple II" } ] } },
+    "c2-mito": { "plantilla": "titular", "datos": { "lineas": ["¿Mito o", "realidad?"], "resalta": 1, "insignia": "Ahora toca votar" } },
+    "c2-votar": { "plantilla": "fichas", "datos": { "titulo": "«Apple nació en un garaje»", "fichas": [
+      { "texto": "Mito", "dibujo": "derrumbe", "en": 0.1 },
+      { "texto": "Realidad", "dibujo": "bandera", "en": 0.5 } ] } },
+    "c2-veredicto": { "plantilla": "cifra", "datos": { "cifra": "Más mito", "contar": false, "antes": "Todo empezó en Los Altos", "rotulo": "en la casa de los padres de Jobs", "en": 0.05, "palabra_rotulo": "casa" } },
+    "c2-wozniak": { "plantilla": "cita", "datos": { "personaje": "wozniak", "pose": "pensar", "texto": "Esa historia del garaje es un poco un mito", "autor": "Steve Wozniak", "fuente": "Según Wikipedia (paráfrasis)", "rol": "Cofundador de Apple" } },
+    "c2-tamano": { "plantilla": "fichas", "datos": { "titulo": "El tamaño del comienzo", "fichas": [
+      { "texto": "Una sociedad recién firmada", "dibujo": "calendario", "palabra": "sociedad" },
+      { "texto": "Un producto nacido en una casa", "dibujo": "montana", "palabra": "producto", "resalta": true } ] } },
+    "c2-verdadera": { "plantilla": "titular", "datos": { "lineas": ["Verdadera en", "lo importante"], "resalta": 1, "insignia": "La historia, en su esencia" } },
+    "c2-resumen": { "plantilla": "cadena", "datos": { "eslabones": [ { "texto": "Dos jóvenes", "palabra": "jóvenes," }, { "texto": "Poco dinero", "palabra": "poco" }, { "texto": "Una máquina", "palabra": "máquina" } ] } }
+  },
+  "frases": [
+    { "id": "f12", "escena": "c2-abril", "cortes": [{ "escena": "c2-trae", "palabra": 15 }, { "escena": "c2-exito", "palabra": 24 }] },
+    { "id": "f13", "escena": "c2-linea" },
+    { "id": "f14", "escena": "c2-mito", "cortes": [{ "escena": "c2-votar", "palabra": 6 }] },
+    { "id": "f15", "escena": "c2-veredicto", "cortes": [{ "escena": "c2-wozniak", "palabra": 17 }] },
+    { "id": "f16b", "escena": "c2-tamano" },
+    { "id": "f16", "escena": "c2-verdadera", "cortes": [{ "escena": "c2-resumen", "palabra": 9 }] }
+  ]
+}

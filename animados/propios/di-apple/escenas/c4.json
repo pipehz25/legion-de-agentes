@@ -1,0 +1,32 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-busca": { "plantilla": "titular", "datos": { "lineas": ["Apple necesitaba", "tecnología nueva"], "resalta": 1, "insignia": "La buscó en la empresa de Jobs" } },
+    "c4-next": { "plantilla": "linea-tiempo", "datos": { "titulo": "NeXT, la empresa de Jobs", "actual": 2, "palabra_actual": "febrero", "hitos": [
+      { "anio": "Sep 1985", "texto": "Jobs deja Apple y funda NeXT" },
+      { "anio": "Dic 1996", "texto": "Apple anuncia la compra de NeXT", "palabra": "diciembre" },
+      { "anio": "Feb 1997", "texto": "Apple completa la compra", "palabra": "febrero" } ] } },
+    "c4-400": { "plantilla": "cifra", "datos": { "valor": 400, "moneda": "US$", "unidad": "millones", "antes": "Más de", "rotulo": "pagó Apple por NeXT", "palabra": "cuatrocientos", "palabra_rotulo": "millones" } },
+    "c4-vuelve": { "plantilla": "personaje", "datos": { "personaje": "jobs", "pose": "saludar", "expresion": "sonrisa", "anios": "Regresa", "rol": "Vuelve a Apple, la empresa que fundó" } },
+    "c4-1997": { "plantilla": "cifra", "datos": { "cifra": "1997", "contar": false, "antes": "A lo largo de", "rotulo": "Jobs vuelve a mandar en Apple", "palabra": "1997", "palabra_rotulo": "mandar" } },
+    "c4-giro": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Funda Apple", "palabra": "fundador" }, { "texto": "Se va", "palabra": "dejado" }, { "texto": "Compra NeXT", "palabra": "compraba" }] } },
+    "c4-rival": { "plantilla": "cifra", "datos": { "cifra": "Un rival", "contar": false, "antes": "La ayuda llegó de", "rotulo": "cuando la crisis seguía", "palabra": "inesperada:" } },
+    "c4-adivina": { "plantilla": "titular", "datos": { "lineas": ["Adivina antes", "de que lo diga"], "resalta": 1, "insignia": "Piénsalo y respóndelo en voz alta" } },
+    "c4-agosto": { "plantilla": "fichas", "datos": { "titulo": "Agosto de 1997", "fichas": [
+      { "texto": "Microsoft compra acciones", "dibujo": "calendario", "en": 0.05 },
+      { "texto": "¿Cuántos millones?", "dibujo": "moneda", "en": 0.33, "resalta": true } ] } },
+    "c4-150": { "plantilla": "cifra", "datos": { "valor": 150, "moneda": "US$", "unidad": "millones", "rotulo": "en acciones sin derecho a voto", "palabra": "Ciento", "palabra_rotulo": "acciones" } },
+    "c4-demanda": { "plantilla": "titular", "datos": { "lineas": ["Apple retira", "su demanda"], "resalta": 1, "insignia": "La que tenía contra Microsoft", "todo_al_inicio": true } },
+    "c4-oficina": { "plantilla": "cifra", "datos": { "cifra": "Office", "contar": false, "antes": "Microsoft promete seguir con", "rotulo": "su paquete de oficina para Mac", "en": 0.1 } },
+    "c4-cinco": { "plantilla": "titular", "datos": { "lineas": ["Al menos", "cinco años"], "resalta": 1, "calendario": { "arriba": "Mínimo", "numero": "5", "abajo": "años", "lado": "derecha", "palabra": "cinco" } } }
+  },
+  "frases": [
+    { "id": "f22", "escena": "c4-busca", "cortes": [{ "escena": "c4-next", "palabra": 15 }, { "escena": "c4-400", "palabra": 33 }] },
+    { "id": "f23", "escena": "c4-vuelve", "cortes": [{ "escena": "c4-1997", "palabra": 12 }] },
+    { "id": "f23b", "escena": "c4-giro" },
+    { "id": "f24", "escena": "c4-rival" },
+    { "id": "f25", "escena": "c4-adivina", "cortes": [{ "escena": "c4-agosto", "palabra": 11 }] },
+    { "id": "f26", "escena": "c4-150", "cortes": [{ "escena": "c4-demanda", "palabra": 9 }] },
+    { "id": "f27", "escena": "c4-oficina", "cortes": [{ "escena": "c4-cinco", "palabra": 12 }] }
+  ]
+}

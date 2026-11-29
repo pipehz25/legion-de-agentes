@@ -1,0 +1,31 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-tensiones": { "plantilla": "titular", "datos": { "lineas": ["Apple creció", "y las tensiones"], "resalta": 1, "dibujo": "derrumbe", "palabra_dibujo": "tensiones." } },
+    "c3-macintosh": { "plantilla": "personaje", "datos": { "personaje": "jobs", "pose": "brazos-cruzados", "anios": "1985", "rol": "Dirigía la división Macintosh", "palabra_anios": "1985,", "palabra_rol": "dirigía" } },
+    "c3-choque": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "jobs", "rol": "División Macintosh", "pose": "senalar", "expresion": "enojado" },
+      "derecha": { "personaje": "sculley", "rol": "Director ejecutivo", "pose": "brazos-cruzados", "expresion": "serio" } } },
+    "c3-poder": { "plantilla": "titular", "datos": { "lineas": ["Una pelea", "de poder"], "resalta": 1, "insignia": "Querían rumbos distintos" } },
+    "c3-apartado": { "plantilla": "personaje", "datos": { "personaje": "sculley", "pose": "senalar", "anios": "Abril de 1985", "rol": "Apartó a Jobs de Macintosh", "palabra_anios": "abril", "palabra_rol": "Sculley" } },
+    "c3-junta": { "plantilla": "cifra", "datos": { "cifra": "Sin éxito", "contar": false, "rotulo": "Jobs intentó recuperar poder en la junta", "palabra": "intentó", "palabra_rotulo": "junta" } },
+    "c3-renuncia": { "plantilla": "titular", "datos": { "lineas": ["Septiembre", "de 1985"], "resalta": 1, "insignia": "Jobs renuncia a Apple", "dibujo": "calendario", "palabra_dibujo": "septiembre" } },
+    "c3-next": { "plantilla": "cifra", "datos": { "cifra": "NeXT", "contar": false, "antes": "Su nueva empresa:", "rotulo": "otra empresa de computadores", "en": 0.05 } },
+    "c3-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Qué le pasa a", "una empresa sin", "quien la imaginó?"], "resalta": 2, "insignia": "Piensa en esto" } },
+    "c3-responde": { "plantilla": "fichas", "datos": { "titulo": "Respóndelo antes de seguir", "fichas": [
+      { "texto": "Sigue adelante", "dibujo": "tren", "en": 0.2 },
+      { "texto": "Se debilita", "dibujo": "derrumbe", "en": 0.5 } ] } },
+    "c3-crisis": { "plantilla": "linea-tiempo", "datos": { "titulo": "Apple sin su fundador", "actual": 1, "palabra_actual": "pérdidas", "hitos": [
+      { "anio": "1985", "texto": "Jobs renuncia a Apple", "palabra": "sin" },
+      { "anio": "Años 90", "texto": "Pérdidas importantes", "palabra": "pérdidas" },
+      { "anio": "¿?", "texto": "Dudas sobre su futuro", "palabra": "dudaba" } ] } }
+  },
+  "frases": [
+    { "id": "f17", "escena": "c3-tensiones", "cortes": [{ "escena": "c3-macintosh", "palabra": 10 }, { "escena": "c3-choque", "palabra": 17 }] },
+    { "id": "f17b", "escena": "c3-poder" },
+    { "id": "f18", "escena": "c3-apartado", "cortes": [{ "escena": "c3-junta", "palabra": 11 }] },
+    { "id": "f19", "escena": "c3-renuncia", "cortes": [{ "escena": "c3-next", "palabra": 9 }] },
+    { "id": "f20", "escena": "c3-pregunta", "cortes": [{ "escena": "c3-responde", "palabra": 17 }] },
+    { "id": "f21", "escena": "c3-crisis" }
+  ]
+}
