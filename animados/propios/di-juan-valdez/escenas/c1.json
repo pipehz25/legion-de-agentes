@@ -1,0 +1,34 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-mapa": { "plantilla": "mapa", "datos": {
+      "vistas": [ { "centro": [-74, 6.5], "ancho": 22 }, { "caja": [-77.5, 7.5, -73.0, 3.5], "palabra": "productores" } ],
+      "paises": [ { "id": "colombia", "color": "acento2", "opacidad": 0.3, "en": 0 } ],
+      "marcas": [ { "texto": "Manizales", "lugar": [-75.52, 5.07], "lado": "izquierda", "tam": 36, "palabra": "familia" } ],
+      "rotulos": [ { "texto": "Mar Caribe", "lugar": [-77.2, 12.2], "estilo": "mar", "tam": 34, "en": 0 } ],
+      "cartela": { "titulo": "Colombia, 1927", "sub": "El café, un producto clave" } } },
+    "c1-fincas": { "plantilla": "titular", "datos": { "lineas": ["Fincas de familia,", "miles de cafeteros"], "resalta": 1, "dibujo": "montana", "palabra_dibujo": "familia" } },
+    "c1-solo": { "plantilla": "personaje", "datos": { "personaje": "caficultor", "expresion": "serio", "pose": "pensar", "anios": "Año 1927", "rol": "Solo frente a la caída de precios", "palabra_anios": "Cuando", "palabra_rol": "precios" } },
+    "c1-federacion": { "plantilla": "cifra", "datos": { "cifra": "1927", "contar": false, "rotulo": "nace la Federación de Cafeteros", "dibujo": "documento", "palabra": "unieron", "palabra_rotulo": "fundaron" } },
+    "c1-unidos": { "plantilla": "titular", "datos": { "lineas": ["Unidos: proteger,", "estudiar, defender"], "resalta": 1, "dibujo": "bandera", "palabra_dibujo": "Unidos" } },
+    "c1-quinientos": { "plantilla": "cifra", "datos": { "valor": 500000, "antes": "más de", "unidad": "productores", "rotulo": "casi todos con fincas pequeñas", "dibujo": "montana", "palabra": "quinientos", "palabra_rotulo": "mayoría" } },
+    "c1-lejano": { "plantilla": "titular", "datos": { "lineas": ["Un problema", "más lejano"], "resalta": 1, "dibujo": "barco", "palabra_dibujo": "lejano." } },
+    "c1-export": { "plantilla": "mapa", "datos": {
+      "vistas": [ { "centro": [-86, 14], "ancho": 62 } ],
+      "paises": [ { "id": "colombia", "color": "acento2", "opacidad": 0.35, "en": 0 } ],
+      "rutas": [ { "puntos": [[-74, 5], [-79, 11.5], [-88, 18], [-97, 26], [-102, 31]], "estilo": "flecha", "grosor": 8, "palabra": "comprador", "dur": 2.2 } ],
+      "banderas": [ { "pais": "colombia", "lugar": [-72.5, 3], "tam": 70, "en": 0.2 } ],
+      "cartela": { "titulo": "Café sin etiqueta", "sub": "¿Cómo se distingue en otro país?" } } },
+    "c1-piensa": { "plantilla": "titular", "datos": { "lineas": ["Piénsalo", "antes de seguir"], "resalta": 0, "insignia": "Tu turno", "dibujo": "reloj", "palabra_dibujo": "seguir." } },
+    "c1-mezcla": { "plantilla": "fichas", "datos": { "titulo": "Granos mezclados", "foto": "File:NP colombia coffee drying (5867167147).jpg", "foto_pie": "Secado de café en el Cauca (actual)", "fichas": [ { "texto": "Café colombiano", "dibujo": "bandera", "palabra": "colombiano" }, { "texto": "Granos de otros países", "dibujo": "barco", "palabra": "otros", "resalta": true } ] } },
+    "c1-cual": { "plantilla": "titular", "datos": { "lineas": ["¿Cuál era cuál?", "Imposible saberlo"], "resalta": 1, "insignia": "Sin etiqueta de origen", "todo_al_inicio": false } }
+  },
+  "frases": [
+    { "id": "f6", "escena": "c1-mapa", "cortes": [ { "escena": "c1-fincas", "palabra": "pero" } ] },
+    { "id": "f7", "escena": "c1-solo", "cortes": [ { "escena": "c1-federacion", "palabra": 15 } ] },
+    { "id": "f8", "escena": "c1-unidos" },
+    { "id": "f9", "escena": "c1-quinientos" },
+    { "id": "f10", "escena": "c1-lejano", "cortes": [ { "escena": "c1-export", "palabra": 6 }, { "escena": "c1-piensa", "palabra": 25 } ] },
+    { "id": "f11", "escena": "c1-mezcla", "cortes": [ { "escena": "c1-cual", "palabra": "y" } ] }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-quienes": { "plantilla": "titular", "datos": { "lineas": ["Quienes producen", "y quienes compran"], "resalta": 1, "dibujo": "barco", "palabra_dibujo": "compraban" } },
+    "c3-pacto": { "plantilla": "fichas", "datos": { "titulo": "El pacto del café", "fichas": [ { "texto": "Cuotas de exportación", "dibujo": "documento", "palabra": "pacto" }, { "texto": "Precios sostenidos", "dibujo": "balanza", "palabra": "sostener", "resalta": true } ] } },
+    "c3-londres": { "plantilla": "titular", "datos": { "lineas": ["Londres,", "lunes 3 de julio"], "resalta": 1, "calendario": { "arriba": "Jul", "numero": "3", "abajo": "1989", "lado": "derecha", "palabra": "julio" } } },
+    "c3-oic": { "plantilla": "fichas", "datos": { "titulo": "Organización Internacional del Café", "fichas": [ { "texto": "Países miembros", "dibujo": "bandera", "palabra": "Organización" }, { "texto": "No lograron mantener", "dibujo": "reloj", "palabra": "mantener" }, { "texto": "Cláusulas económicas", "dibujo": "documento", "palabra": "cláusulas", "resalta": true } ] } },
+    "c3-acabaron": { "plantilla": "titular", "datos": { "lineas": ["Se acabaron", "las cuotas"], "resalta": 1, "dibujo": "derrumbe", "palabra_dibujo": "acabaron." } },
+    "c3-adivina": { "plantilla": "titular", "datos": { "lineas": ["¿Subieron o", "bajaron los", "precios?"], "resalta": 2, "insignia": "Adivina antes de que lo diga", "dibujo": "reloj", "palabra_dibujo": "subieron" } },
+    "c3-desplome": { "plantilla": "cadena", "datos": { "eslabones": [ { "texto": "Más café", "palabra": "café" }, { "texto": "Cotizaciones", "palabra": "cotizaciones" }, { "texto": "Desplome", "palabra": "desplomaron." } ] } },
+    "c3-crisis": { "plantilla": "titular", "datos": { "lineas": ["Una crisis larga", "para las familias"], "resalta": 0, "dibujo": "calendario", "palabra_dibujo": "crisis" } },
+    "c3-familia": { "plantilla": "personaje", "datos": { "personaje": "caficultor", "pose": "pensar", "expresion": "pensativo", "anios": "Finca familiar", "rol": "Ingreso atado al precio de la cosecha", "palabra_anios": "familia", "palabra_rol": "ingreso" } },
+    "c3-mas-bajo": { "plantilla": "titular", "datos": { "lineas": ["Ese precio estaba", "mucho más bajo"], "resalta": 1, "insignia": "Ilustración: sin cifras", "dibujo": "moneda", "palabra_dibujo": "bajo." } },
+    "c3-defendia": { "plantilla": "fichas", "datos": { "titulo": "La propia Federación", "fichas": [ { "texto": "Defendía las cuotas", "dibujo": "documento", "palabra": "defendía" }, { "texto": "Siguió insistiendo", "dibujo": "reloj", "palabra": "insistiendo", "resalta": true } ] } },
+    "c3-leccion": { "plantilla": "titular", "datos": { "lineas": ["Lección de los", "productos básicos"], "resalta": 1, "dibujo": "montana", "palabra_dibujo": "básicos:" } },
+    "c3-grano": { "plantilla": "cadena", "datos": { "eslabones": [ { "texto": "Solo grano", "palabra": "grano," }, { "texto": "Ingreso", "palabra": "ingreso" }, { "texto": "Precio ajeno", "palabra": "precio" } ] } },
+    "c3-si-fueras": { "plantilla": "titular", "datos": { "lineas": ["Si fueras", "la Federación"], "resalta": 1, "dibujo": "bandera", "palabra_dibujo": "Federación," } },
+    "c3-que-harias": { "plantilla": "titular", "datos": { "lineas": ["¿Qué harías", "para no depender", "solo del grano?"], "resalta": 2, "insignia": "Respóndelo antes de seguir" } }
+  },
+  "frases": [
+    { "id": "f19", "escena": "c3-quienes", "cortes": [ { "escena": "c3-pacto", "palabra": 11 } ] },
+    { "id": "f20", "escena": "c3-londres", "cortes": [ { "escena": "c3-oic", "palabra": 14 }, { "escena": "c3-acabaron", "palabra": 25 } ] },
+    { "id": "f21", "escena": "c3-adivina" },
+    { "id": "f22", "escena": "c3-desplome", "cortes": [ { "escena": "c3-crisis", "palabra": 13 } ] },
+    { "id": "f23", "escena": "c3-familia", "cortes": [ { "escena": "c3-mas-bajo", "palabra": 21 } ] },
+    { "id": "f24", "escena": "c3-defendia" },
+    { "id": "f25", "escena": "c3-leccion", "cortes": [ { "escena": "c3-grano", "palabra": 8 } ] },
+    { "id": "f26", "escena": "c3-si-fueras", "cortes": [ { "escena": "c3-que-harias", "palabra": 6 } ] }
+  ]
+}

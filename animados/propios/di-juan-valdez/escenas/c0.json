@@ -1,0 +1,25 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Un personaje", "inventado?"], "resalta": 1, "insignia": "Así nacieron · Café", "dibujo": "bandera", "palabra_dibujo": "Colombia" } },
+    "c0-guarda": { "plantilla": "cita", "datos": { "texto": "Guarda tu respuesta: al final la comprobamos", "autor": "Pregunta del video", "fuente": "Respóndela en voz alta" } },
+    "c0-serie": { "plantilla": "titular", "datos": { "lineas": ["Así nacieron", "Parte 2"], "resalta": 1, "calendario": { "arriba": "Serie", "numero": "2", "abajo": "Parte", "lado": "derecha", "palabra": "dos" } } },
+    "c0-partes": { "plantilla": "fichas", "datos": { "titulo": "En cada parte vemos", "fichas": [ { "texto": "El problema", "dibujo": "derrumbe", "palabra": "problema," }, { "texto": "La decisión", "dibujo": "documento", "palabra": "decisión" }, { "texto": "El golpe más duro", "dibujo": "lluvia", "palabra": "golpe", "resalta": true } ] } },
+    "c0-mapa": { "plantilla": "mapa", "datos": {
+      "vistas": [ { "centro": [-74, 6.5], "ancho": 22 } ],
+      "paises": [ { "id": "colombia", "color": "acento2", "opacidad": 0.3, "en": 0 } ],
+      "marcas": [ { "texto": "Bogotá", "lugar": "bogota", "lado": "derecha", "tam": 34, "en": 0.3 } ],
+      "rotulos": [ { "texto": "Mar Caribe", "lugar": [-77.2, 12.2], "estilo": "mar", "tam": 34, "en": 0 }, { "texto": "Eje Cafetero", "lugar": [-76.9, 5.1], "estilo": "titulo", "tam": 34, "palabra": "Juan" } ],
+      "cartela": { "titulo": "Juan Valdez y el café", "sub": "Colombia, de 1927 a 2002" } } },
+    "c0-regla": { "plantilla": "cita", "datos": { "personaje": "caficultor", "expresion": "pensativo", "texto": "Cada pregunta, una respuesta en voz alta", "autor": "La regla del video", "fuente": "Aunque nadie te escuche", "rol": "Tu turno" } },
+    "c0-juegos": { "plantilla": "fichas", "datos": { "titulo": "Esto vas a encontrar", "fichas": [ { "texto": "Adivinanzas", "dibujo": "reloj", "palabra": "adivinanzas," }, { "texto": "¿Mito o realidad?", "dibujo": "documento", "palabra": "mito" }, { "texto": "Una cifra tras la pausa", "dibujo": "calendario", "palabra": "cifra", "resalta": true } ] } },
+    "c0-fechas": { "plantilla": "linea-tiempo", "datos": { "titulo": "Guarda tres fechas", "hitos": [ { "anio": "1927", "texto": "Fecha uno", "palabra": "1927," }, { "anio": "1989", "texto": "Fecha dos", "palabra": "1989" }, { "anio": "2002", "texto": "Fecha tres", "palabra": "2002." } ] } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-pregunta", "cortes": [ { "escena": "c0-guarda", "palabra": "Piénsalo" } ] },
+    { "id": "f2", "escena": "c0-serie", "cortes": [ { "escena": "c0-partes", "palabra": 14 }, { "escena": "c0-mapa", "palabra": "Hoy:" } ] },
+    { "id": "f3", "escena": "c0-regla" },
+    { "id": "f4", "escena": "c0-juegos" },
+    { "id": "f5", "escena": "c0-fechas" }
+  ]
+}
