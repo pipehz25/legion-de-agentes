@@ -1,0 +1,26 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-violencia": { "plantilla": "titular", "datos": { "lineas": ["Detrás de los", "dividendos,", "violencia"], "resalta": 2, "insignia": "El lado oscuro" } },
+    "c4-banda": { "plantilla": "cifra", "datos": { "cifra": "Islas Banda", "contar": false, "antes": "Actual Indonesia", "rotulo": "Clave para la nuez moscada", "dibujo": "volcan", "palabra": "Banda,", "palabra_rotulo": "clave" } },
+    "c4-nuez": { "plantilla": "fichas", "datos": { "titulo": "La nuez moscada", "fichas": [
+      { "texto": "Carísima en Europa", "dibujo": "moneda", "palabra": "carísima" },
+      { "texto": "La VOC, única compradora", "dibujo": "barco", "palabra": "VOC", "resalta": true } ] } },
+
+    "c4-coen": { "plantilla": "personaje", "datos": { "personaje": "coen", "pose": "brazos-cruzados", "anios": "Banda, 1621", "palabra_anios": "1621,", "palabra_rol": "Coen," } },
+    "c4-hubo": { "plantilla": "titular", "datos": { "lineas": ["Torturas,", "ejecuciones y", "aldeas destruidas"], "resalta": 2, "dibujo": "derrumbe", "palabra_dibujo": "aldeas" } },
+    "c4-miles": { "plantilla": "cifra", "datos": { "cifra": "Miles", "contar": false, "antes": "Cifras discutidas:", "rotulo": "de personas muertas, esclavizadas o en fuga", "en": 0.05, "palabra_rotulo": "miles" } },
+
+    "c4-tierras": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Tierras", "palabra": "tierras" }, { "texto": "Colonos", "palabra": "colonos" }, { "texto": "Esclavizados", "palabra": "esclavizadas" }], "anios": ["1621"], "palabra_atras": "para", "rotulo_atras": "Tras la conquista" } },
+    "c4-siglos": { "plantilla": "cifra", "datos": { "cifra": "2 siglos", "contar": false, "antes": "Casi", "rotulo": "de monopolio de la nuez moscada", "dibujo": "calendario", "en": 0.05 } },
+
+    "c4-pregunta-a": { "plantilla": "titular", "datos": { "lineas": ["¿Se puede contar", "la historia", "de la bolsa?"], "resalta": 2, "insignia": "Piénsalo" } },
+    "c4-pregunta-b": { "plantilla": "titular", "datos": { "lineas": ["¿Sin contar de", "dónde venían", "esas ganancias?"], "resalta": 2, "dibujo": "barco", "palabra_dibujo": "venían" } }
+  },
+  "frases": [
+    { "id": "f22", "escena": "c4-violencia", "cortes": [{ "escena": "c4-banda", "palabra": 7 }, { "escena": "c4-nuez", "palabra": 22 }] },
+    { "id": "f23", "escena": "c4-coen", "cortes": [{ "escena": "c4-hubo", "palabra": 14 }, { "escena": "c4-miles", "palabra": 20 }] },
+    { "id": "f24", "escena": "c4-tierras", "cortes": [{ "escena": "c4-siglos", "palabra": 14 }] },
+    { "id": "f25", "escena": "c4-pregunta-a", "cortes": [{ "escena": "c4-pregunta-b", "palabra": 9 }] }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-problema": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Pero había",
+          "un problema"
+        ],
+        "resalta": 1,
+        "calendario": {
+          "arriba": "Carta de",
+          "numero": "21",
+          "abajo": "años",
+          "lado": "derecha",
+          "palabra": "veintiún"
+        }
+      }
+    },
+    "c2-atrapado": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "Cuentas al final",
+        "contar": false,
+        "rotulo": "y nadie podía retirar su dinero antes",
+        "palabra_rotulo": "retirar"
+      }
+    },
+    "c2-harias": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Qué",
+          "harías?"
+        ],
+        "resalta": 1,
+        "insignia": "Piénsalo"
+      }
+    },
+    "c2-traspaso": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": {
+          "nombre": "Quien vende",
+          "rol": "Pasa su parte",
+          "piel": "#dcb08a",
+          "pelo": "#5a4030",
+          "peinado": "corto",
+          "barba": "bigote",
+          "ropa": "#3a2e3c",
+          "detalle": "#b8955a",
+          "corbata": "#e8e4d8",
+          "cuello": "lazo",
+          "sombrero": "ala",
+          "expresion": "serio",
+          "pose": "neutral"
+        },
+        "derecha": {
+          "nombre": "Quien compra",
+          "rol": "La recibe",
+          "piel": "#e0b894",
+          "pelo": "#2e2a2a",
+          "peinado": "raya",
+          "barba": "ninguna",
+          "ropa": "#243a4a",
+          "detalle": "#c9b27a",
+          "corbata": "#d9d2c0",
+          "cuello": "lazo",
+          "sombrero": "ninguno",
+          "expresion": "astuto",
+          "pose": "neutral"
+        },
+        "firma": "izquierda",
+        "palabra_firma": "pasara"
+      }
+    },
+    "c2-libros": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Anotado en los",
+          "libros de la VOC"
+        ],
+        "resalta": 1,
+        "insignia": "Y la empresa, igual"
+      }
+    },
+    "c2-lados": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Vende",
+            "palabra": "vendía"
+          },
+          {
+            "texto": "Compra",
+            "palabra": "compraba."
+          }
+        ]
+      }
+    },
+    "c2-dueno": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "La empresa igual,",
+          "otro dueño"
+        ],
+        "resalta": 1,
+        "insignia": "Solo cambia el papel"
+      }
+    },
+    "c2-papel": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:VOC aandeel 9 september 1606.jpg",
+        "pie": "Acción de la VOC (cámara de Enkhuizen, 1606)",
+        "insignia": "Una acción",
+        "titulo": "Una parte de una empresa",
+        "texto": "El papel que pasaba de mano en mano",
+        "marca": {
+          "x": 0.5,
+          "y": 0.2,
+          "r": 0.2,
+          "palabra": "acción:"
+        },
+        "palabras": {
+          "foto": "papel",
+          "titulo": "acción:",
+          "texto": "parte"
+        }
+      }
+    },
+    "c2-dividendo": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "Dividendo",
+        "contar": false,
+        "rotulo": "la porción de las ganancias del dueño",
+        "palabra_rotulo": "porción"
+      }
+    },
+    "c2-viaje": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Tu dinero en un barco",
+        "actual": 2,
+        "palabra_actual": "mañana",
+        "hitos": [
+          {
+            "anio": "Hoy",
+            "texto": "Tu dinero zarpa",
+            "palabra": "dinero"
+          },
+          {
+            "anio": "Años",
+            "texto": "Sigue en el mar",
+            "palabra": "tarda"
+          },
+          {
+            "anio": "Mañana",
+            "texto": "Lo necesitas",
+            "palabra": "mañana"
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f12",
+      "escena": "c2-problema",
+      "cortes": [
+        {
+          "escena": "c2-atrapado",
+          "palabra": 9
+        }
+      ]
+    },
+    {
+      "id": "f13",
+      "escena": "c2-viaje",
+      "cortes": [
+        {
+          "escena": "c2-harias",
+          "palabra": 16
+        }
+      ]
+    },
+    {
+      "id": "f14",
+      "escena": "c2-traspaso",
+      "cortes": [
+        {
+          "escena": "c2-libros",
+          "palabra": 15
+        }
+      ]
+    },
+    {
+      "id": "f15",
+      "escena": "c2-lados",
+      "cortes": [
+        {
+          "escena": "c2-dueno",
+          "palabra": 12
+        }
+      ]
+    },
+    {
+      "id": "f16",
+      "escena": "c2-papel",
+      "cortes": [
+        {
+          "escena": "c2-dividendo",
+          "palabra": 10
+        }
+      ]
+    }
+  ]
+}

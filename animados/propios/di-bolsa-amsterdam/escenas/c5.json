@@ -1,0 +1,26 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-problemas": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Deudas", "palabra": "deudas," }, { "texto": "Contrabando", "palabra": "contrabando," }, { "texto": "Corrupción", "palabra": "corrupción" }] } },
+    "c5-costos": { "plantilla": "cifra", "datos": { "cifra": "Costos", "contar": false, "rotulo": "de administrar tantos territorios", "dibujo": "bandera", "en": 0.05 } },
+    "c5-guerra": { "plantilla": "titular", "datos": { "lineas": ["La guerra con", "Inglaterra, 1780"], "resalta": 1, "dibujo": "canon", "palabra_dibujo": "guerra" } },
+
+    "c5-adivina": { "plantilla": "titular", "datos": { "lineas": ["Adivina antes", "de que lo diga"], "resalta": 1, "insignia": "Una adivinanza" } },
+    "c5-fechas": { "plantilla": "cifra", "datos": { "titulo": "La VOC", "barras": false, "cifras": [
+      { "cifra": "1602", "rotulo": "Nace", "palabra": "1602" },
+      { "cifra": "1799", "rotulo": "Se acaba", "palabra": "1799.", "resalta": true } ] } },
+    "c5-cuantos": { "plantilla": "titular", "datos": { "lineas": ["¿Cuántos", "años duró?"], "resalta": 1, "dibujo": "calendario", "palabra_dibujo": "años" } },
+
+    "c5-197": { "plantilla": "cifra", "datos": { "valor": 197, "unidad": "años", "rotulo": "de 1602 al 31 de diciembre de 1799", "palabra": "Ciento", "palabra_rotulo": "diciembre" } },
+    "c5-estado": { "plantilla": "titular", "datos": { "lineas": ["El Estado se", "queda con", "bienes y deudas"], "resalta": 2, "dibujo": "bandera", "palabra_dibujo": "Estado" } },
+
+    "c5-siguio": { "plantilla": "recorte", "datos": { "foto": "File:Job Adriaensz. Berckheyde - The Old Exchange of Amsterdam - with frame.jpg", "pie": "Patio de la Bolsa Vieja, h. 1670 (pintura)", "insignia": "Ámsterdam", "titulo": "La bolsa siguió", "texto": "Pintura de Job Berckheyde, h. 1670", "palabras": { "titulo": "bolsa", "texto": "Ámsterdam," } } },
+    "c5-euronext": { "plantilla": "cifra", "datos": { "valor": 400, "antes": "Más de", "unidad": "años", "rotulo": "Hoy: Euronext Ámsterdam", "palabra": "Euronext", "palabra_rotulo": "Euronext" } }
+  },
+  "frases": [
+    { "id": "f26", "escena": "c5-problemas", "cortes": [{ "escena": "c5-costos", "palabra": 12 }, { "escena": "c5-guerra", "palabra": 19 }] },
+    { "id": "f27", "escena": "c5-adivina", "cortes": [{ "escena": "c5-fechas", "palabra": 6 }, { "escena": "c5-cuantos", "palabra": 16 }] },
+    { "id": "f28", "escena": "c5-197", "cortes": [{ "escena": "c5-estado", "palabra": 14 }] },
+    { "id": "f29", "escena": "c5-siguio", "cortes": [{ "escena": "c5-euronext", "palabra": 7 }] }
+  ]
+}

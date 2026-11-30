@@ -1,0 +1,41 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-aire": { "plantilla": "titular", "datos": { "lineas": ["Al aire libre,", "en el Puente Nuevo"], "resalta": 1, "insignia": "Ámsterdam, al principio" } },
+    "c3-1611": { "plantilla": "recorte", "datos": { "foto": "File:Engraving depicting the Amsterdam Stock Exchange, built by Hendrik de Keyser c. 1612.jpg", "pie": "Grabado de la bolsa, h. 1612 (Visscher)", "insignia": "Ámsterdam, 1611", "titulo": "Un edificio para negociar", "texto": "Obra de Hendrick de Keyser", "palabras": { "titulo": "edificio", "texto": "Hendrick" } } },
+    "c3-sectores": { "plantilla": "fichas", "datos": { "titulo": "Dos sectores", "fichas": [
+      { "texto": "Mercancías", "dibujo": "barco", "palabra": "mercancías" },
+      { "texto": "Valores de la VOC", "dibujo": "bandera", "palabra": "valores", "resalta": true } ] } },
+
+    "c3-quien": { "plantilla": "titular", "datos": { "lineas": ["¿Quién compró", "la primera?"], "resalta": 1, "insignia": "Nadie lo sabe", "dibujo": "calendario", "palabra_dibujo": "primera" } },
+    "c3-pieter": { "plantilla": "personaje", "datos": { "personaje": "pieter", "pose": "neutral", "anios": "Enkhuizen", "rol": "Una de las acciones más antiguas", "palabra_anios": "Enkhuizen:", "palabra_rol": "antiguas" } },
+    "c3-150": { "plantilla": "cifra", "datos": { "valor": 150, "unidad": "florines", "rotulo": "en cuotas; recibo final: 9 sept. 1606", "dibujo": "calendario", "palabra": "ciento", "palabra_rotulo": "recibo" } },
+
+    "c3-recibo": { "plantilla": "recorte", "datos": { "foto": "File:VOC aandeel 9 september 1606.jpg", "pie": "Acción de Enkhuizen, 9 de septiembre de 1606", "insignia": "Archivo de Hoorn", "titulo": "Un papel de 1606", "texto": "Técnicamente, un recibo", "palabras": { "titulo": "papel", "texto": "Técnicamente" } } },
+    "c3-1604": { "plantilla": "linea-tiempo", "datos": { "titulo": "Tres fechas", "actual": 2, "palabra_actual": "recibo,", "hitos": [
+      { "anio": "1602", "texto": "Pieter compra su parte" },
+      { "anio": "1604", "texto": "Certificado de transferencia" },
+      { "anio": "1606", "texto": "Recibo del pago final" } ] } },
+    "c3-antiguas": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["Las más antiguas", "que se conservan"], "resalta": 1, "insignia": "No «la primera»", "dibujo": "calendario", "palabra_dibujo": "antiguas" } },
+
+    "c3-votar-t": { "plantilla": "titular", "datos": { "lineas": ["¿Mito o", "realidad?"], "resalta": 1, "insignia": "Ahora toca votar" } },
+    "c3-afirma": { "plantilla": "cita", "datos": { "texto": "La bolsa de Ámsterdam fue el primer mercado donde se negociaron acciones", "fuente": "La afirmación que vas a juzgar" } },
+    "c3-urna": { "plantilla": "cifra", "datos": { "titulo": "Tú decides", "barras": false, "cifras": [
+      { "cifra": "Mito", "rotulo": "Opción 1", "en": 0.1 },
+      { "cifra": "Realidad", "rotulo": "Opción 2", "en": 0.4 } ] } },
+
+    "c3-mito": { "plantilla": "cifra", "datos": { "cifra": "Mito", "contar": false, "rotulo": "o al menos, con matices", "en": 0.02 } },
+    "c3-antes": { "plantilla": "fichas", "datos": { "titulo": "Antes ya había", "fichas": [
+      { "texto": "Inversionistas privados", "dibujo": "barco", "palabra": "inversionistas" },
+      { "texto": "Mercados de títulos", "dibujo": "bandera", "palabra": "mercados" } ] } },
+    "c3-braudel": { "plantilla": "cita", "datos": { "texto": "Lo nuevo fue el volumen y la fluidez", "autor": "Fernand Braudel, historiador", "fuente": "Idea resumida, no cita textual" } },
+    "c3-moderna": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["La bolsa moderna", "más antigua"], "resalta": 1, "insignia": "Ámsterdam" } }
+  },
+  "frases": [
+    { "id": "f17", "escena": "c3-aire", "cortes": [{ "escena": "c3-1611", "palabra": 15 }, { "escena": "c3-sectores", "palabra": 29 }] },
+    { "id": "f18", "escena": "c3-quien", "cortes": [{ "escena": "c3-pieter", "palabra": 10 }, { "escena": "c3-150", "palabra": 24 }] },
+    { "id": "f19", "escena": "c3-recibo", "cortes": [{ "escena": "c3-1604", "palabra": 13 }, { "escena": "c3-antiguas", "palabra": 23 }] },
+    { "id": "f20", "escena": "c3-votar-t", "cortes": [{ "escena": "c3-afirma", "palabra": 6 }, { "escena": "c3-urna", "palabra": "fin" }] },
+    { "id": "f21", "escena": "c3-mito", "cortes": [{ "escena": "c3-antes", "palabra": 9 }, { "escena": "c3-braudel", "palabra": 16 }, { "escena": "c3-moderna", "palabra": 29 }] }
+  ]
+}
