@@ -1,6 +1,16 @@
 # Lo que no se vio (el día después, contado por el protagonista)
 
-> **Estado (28-nov, 16:15, ciclo 25): vigente hasta el 05-dic, con puntaje 83 (80 en el ciclo 24).** Lo nuevo:
+> **Estado (29-nov, 23:40, ciclo 26): vigente hasta el 05-dic, con puntaje 82 (83 en el ciclo 25).** Lo nuevo:
+> - **Sin evento nuevo, lo que hay aguanta.** El vlog de Leandro de Stream Fighters 5 sigue a 8,9 veces su mediana por hora a las 54 h (85.776 vistas). Ojo: su mediana (179/h) la hunden sus capítulos de GTA VI; frente a sus vlogs sin evento (119-150/h), va a unas 11-13 veces.
+> - **Variante nueva, "la cuenta de anoche":** The Chanty cuenta la noche del sábado con La Ganga y lo que le costó el Cartier que le compró a Westcol, en ['ESTO ME COSTÓ EL CARTIER DE WESTCOL'](https://www.youtube.com/watch?v=-dU3OLXXvtQ). Va a 3,1 veces su mediana a las 3 h; es muy joven, así que hay que medirlo a las 24 h.
+>   - Une esta ficha con [formato-la-cifra-del-negocio](formato-la-cifra-del-negocio.md). Gancho: "50 cuotas de 200 dólares" en pantalla y "¿Cuánto crees que le costó?".
+>   - Tramo: 5:00-6:00. Fuera 2:40-3:00 y 7:30-9:40 (sexual).
+> - **Lo que no rinde:** los freestyles y las bombas que La Ganga sube de la misma noche son casi enteros sexuales, aunque las bombas de The Chanty vayan a 7,9 veces. No son "lo que no se vio": son el directo recortado.
+> - **Próximos eventos de los perfiles,** donde la ficha vuelve a aplicarse al día siguiente:
+>   - La Naviganga de La Ganga, en diciembre y sin fecha ("Navig ya oficial… para diciembre", The Chanty).
+>   - Las 24 horas de La Ganga en Argentina, en enero (Tomás Mazza en el directo con Leandro, 24:30-26:00).
+>
+> **Estado anterior (28-nov, 16:15, ciclo 25): vigente hasta el 05-dic, con puntaje 83 (80 en el ciclo 24).** Lo nuevo:
 > - **La señal más fuerte desde el video de Herrera, y llega 13 días después del evento.** Leandro sube el vlog de su pelea de Stream Fighters 5, ['Así viví mi PELEA contra SEBASTUCHO | Lo que no se vió en SF5'](https://www.youtube.com/watch?v=i6VMT-aoqfQ), y va a 14,6 veces su mediana por hora (2.618/h a las 23 h, con una mediana de 179/h). Su GTA VI de la misma semana se queda en 0,63-0,93 veces.
 >   - Cuando el protagonista tiene su propia cámara (aquí, un filmmaker), "lo que no se vio" no caduca a las 72 h. Contexto nuevo: `vlog-del-protagonista-semanas-despues-co` (emergente).
 >   - Tramos limpios: 4:00-5:30 (la estrategia contra un zurdo y "¿cómo creen que va a acabar la pelea?"), 6:00-7:00 (los llevan a la dirección equivocada: "por eso yo me encargo de todo"), 22:00-23:00 (el discurso al ganar) y 24:00-25:00 (el profe explica el "abajo y arriba"). Fuera la publicidad (12:00-13:30) y las imágenes de la transmisión del evento (18:00-21:30).
