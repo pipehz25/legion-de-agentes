@@ -1,46 +1,46 @@
 # Pendientes del Publicador
 
-Generado: 2026-11-30T20:45:00-05:00 · ciclo 25 · entrada: `salidas/clipero/clips.json` (ciclo 28 del Clipero, generado el 2026-11-30 a las 20:30): 12 clips nuevos, 6 urbanos y 6 de risas.
+Generado: 2026-11-30T22:30:41-05:00 · ciclo 26 · entrada: `salidas/clipero/clips.json` (ciclo 28 del Clipero, generado el 2026-11-30 a las 20:30, el mismo del ciclo 25): sin clips nuevos.
 
 **Cómo leer esta página**
 
-- **TikTok, hoy (20:33): 2 borradores nuevos en la bandeja**, 1 por cuenta. No son públicos hasta que los publicas desde la app. La API solo manda el video: al publicar cada uno, **pega el texto de TikTok** de su sección.
-  - **`principal` (Legión Urbana):** `westcol-gta-boton-r`. Vence hoy y ya lleva «SEDAL» corregido en los subtítulos.
-  - **`risas` (@legion.risas):** `rubius-coche-ruina`. Vence el 1-dic.
-- **Por qué solo 1 por cuenta:** los 8 borradores de ayer salieron entre las 22:16 y las 22:19, y TikTok acepta 5 por API en 24 h. **Entre las 22:19 y las 23:00 de hoy** cada cuenta admite 3 más, si corre otro paso del Publicador:
-  - **`principal`:** `westcol-ganga-china`, `westcol-batalla-acapela` y `westcol-ganga-finca` (vencen hoy).
-  - **`risas`:** `rubius-conspiranoicos-gta` (vence el 1-dic), `juanpis-selena-gomez` y `juanpis-natalia-sin-carro`.
-- **No caben antes de que venzan hoy:** `westcol-gta-rancho`, `westcol-gta-gym-fiebre`, `westcol-arcangel-la-10`, `westcol-batalla-reto` y `westcol-gta-pechitos`. Si quieres alguno, apruébalo expresamente (`/publicador aprobar <clip-id>:tiktok`) y ocupará un hueco de otro día.
+- **TikTok, esta noche (22:25-22:26): 6 borradores nuevos en la bandeja**, 3 por cuenta. Con los 2 de las 20:33, cada cuenta va **4 de 4 hoy**. No son públicos hasta que los publicas desde la app. La API solo manda el video: al publicar cada uno, **pega el texto de TikTok** de su sección.
+  - **`principal` (Legión Urbana):** `westcol-ganga-china`, `westcol-batalla-acapela` y `westcol-ganga-finca`. **Vencen hoy**: si los quieres, publícalos antes de que acabe el día.
+  - **`risas` (@legion.risas):** `rubius-conspiranoicos-gta` (vence el 1-dic), `juanpis-selena-gomez` y `juanpis-natalia-sin-carro` (vencen el 2-dic).
+- **No cupieron antes de que vencieran hoy:** `westcol-gta-rancho`, `westcol-gta-gym-fiebre`, `westcol-arcangel-la-10`, `westcol-batalla-reto` y `westcol-gta-pechitos`. El próximo ciclo los cierra como vencidos. Si quieres alguno, apruébalo expresamente (`/publicador aprobar <clip-id>:tiktok`) y ocupará un hueco de otro día.
 - **En cola desde el 1-dic** (aprobados automáticamente como borradores). Todo cabe antes de su ventana:
   - **`principal`:** `westcol-samulx-arcangel` (vence el 2-dic); `ganga-24-horas-argentina`, `chanty-cartier-cuotas` y `westcol-helipuerto` (3-dic); y los de Leandro y Mazza (5-dic): `leandro-prediccion-sf5`, `leandro-reto-viruzz`, `leandro-abajo-y-arriba`, `leandro-asado-argentina`, `leandro-direccion-equivocada` y `mazza-gimnasio-24-horas`.
-  - **`risas`:** los de risas que no salgan esta noche (vencen el 2-dic): `cotorrisa-yaks`, `natalia-reyes-scorsese`, `juanpis-zapatos-2000` y `cotorrisa-george-harrison`.
+  - **`risas`:** `cotorrisa-yaks`, `natalia-reyes-scorsese`, `juanpis-zapatos-2000` y `cotorrisa-george-harrison` (vencen el 2-dic).
+  - **Huecos del 1-dic:** por los borradores de hoy (20:33 y 22:25-22:26), cada cuenta admite **1 antes de las 20:33** y el resto **después de las 22:27**, hasta 4 en el día (5 por API en 24 h). El mejor momento para el paso del Publicador es hacia las 22:30 del 1-dic.
 - **Qué publicar y cuándo** (ventana y fichas del Clipero):
-  - **Antes de que acabe hoy (vencen el 30-nov), en la bandeja de `principal`:** `westcol-gta-boton-r` (llegó hoy), `westcol-moto-no-se-vio`, `westcol-multa-la-cagamos`, `westcol-hijos`, `westcol-batalla-veredicto` y `westcol-multa-cuenta`. Separa los dos de la multa.
-  - **Hasta el 1-dic, en la de `risas`:** `rubius-coche-ruina` (llegó hoy), `payasonicos-danna-paola`, `rubius-backflip-gta` y `payasonicos-tigre`.
-- **Revisa estos antes de publicar** (avisos del Clipero). Primero, los nuevos de hoy:
-  - **Los tres de Juanpis** (`juanpis-selena-gomez`, `juanpis-natalia-sin-carro` y `juanpis-zapatos-2000`): Juanpis es un personaje satírico. Sus insultos a Selena Gómez («perra, hijo de ***»), su clasismo de niño rico («esclavos» y la frase del chofer) y la «explotación infantil» son del personaje, no de Natalia Reyes ni de Alejandro Riaño. Los textos no los citan.
-  - **`leandro-asado-argentina`:** Leandro dice el nombre de la mamá de Tomás Mazza y sale en los subtítulos. Es una persona privada que escribió en el chat del directo: decide si se deja. Los textos no la nombran.
-  - **`chanty-cartier-cuotas`:** la cifra de cada cuota no está clara (los subtítulos automáticos ponen «$200», sin moneda segura), así que los textos no la citan. Escucha también «este (…) lo tiene muy apretado».
-  - **`ganga-24-horas-argentina`** y **`leandro-reto-viruzz`:** son planes y dichos de un directo, no anuncios. No hay un 24 horas confirmado ni una pelea anunciada. En el primero no se distingue quién habla y «Jelty» está sin comprobar.
-  - **`westcol-samulx-arcangel`:** no se sabe quién hace el freestyle. Es un clip de relleno.
-  - **`cotorrisa-george-harrison`:** arranca con la noticia de la muerte de Harrison, aunque la broma es la confusión con Ringo.
-  - **Groserías que se oyen:** los tres de Juanpis, `cotorrisa-yaks`, `cotorrisa-george-harrison` y `chanty-cartier-cuotas` («hijue…»). En `leandro-reto-viruzz` van con asteriscos.
-  - **Copas o vino en imagen**, sin hablar de alcohol: `ganga-24-horas-argentina`, `leandro-asado-argentina` y `mazza-gimnasio-24-horas`.
+  - **Antes de que acabe hoy (vencen el 30-nov), en la bandeja de `principal`:** los 3 que llegaron esta noche (`westcol-ganga-china`, `westcol-batalla-acapela` y `westcol-ganga-finca`), `westcol-gta-boton-r` (llegó a las 20:33), `westcol-moto-no-se-vio`, `westcol-multa-la-cagamos`, `westcol-hijos`, `westcol-batalla-veredicto` y `westcol-multa-cuenta`. Separa los dos de la multa y los dos de la batalla.
+  - **Hasta el 1-dic, en la de `risas`:** `rubius-conspiranoicos-gta` (llegó esta noche), `rubius-coche-ruina`, `payasonicos-danna-paola`, `rubius-backflip-gta` y `payasonicos-tigre`.
+  - **Hasta el 2-dic, en la de `risas`:** `juanpis-selena-gomez` (la ficha lo pedía hoy hacia las 21:00 o el 1-dic hacia las 13:00) y `juanpis-natalia-sin-carro`. Separa los dos de Juanpis.
+- **Revisa estos antes de publicar** (avisos del Clipero). Primero, los que llegaron esta noche:
+  - **`westcol-ganga-china`:** una palabra va como «(…)» («en todos los (…), en todos los túneles»); escúchala. Es un deseo, no un plan cerrado; los textos no nombran a «Sami».
+  - **`westcol-ganga-finca`:** dos palabras van pitadas en la fuente y duda en voz alta con las horas («82… 78… 72 horas, perdón»). Es una idea, no un plan anunciado. Se oyen groserías.
+  - **`westcol-batalla-acapela`:** no se pudo comprobar quién rapea por Colombia (todo apunta a Westcol); los textos dicen «Colombia». Las barras se burlan del físico de los rivales («míralos, feos»; los textos no lo citan). La ficha pedía publicarlo en otro día que `westcol-batalla-veredicto`.
+  - **`rubius-conspiranoicos-gta`:** una frase despectiva («como un virgen») va en el audio; los textos no la citan. Comprueba que no suena la radio del juego. Es el más flojo de los tres de esa fuente.
+  - **Los tres de Juanpis** (`juanpis-selena-gomez`, `juanpis-natalia-sin-carro` y, en cola, `juanpis-zapatos-2000`): Juanpis es un personaje satírico. Sus insultos a Selena Gómez («perra, hijo de ***»), su clasismo de niño rico («esclavos» y la frase del chofer) y la «explotación infantil» son del personaje, no de Natalia Reyes ni de Alejandro Riaño. Los textos no los citan. Se oyen groserías. En `juanpis-natalia-sin-carro`, si la frase del chofer suena mal, no lo publiques: no hay otro corte limpio.
 - **Revisa también** (avisos de ciclos anteriores):
+  - **`leandro-asado-argentina`** (en cola): Leandro dice el nombre de la mamá de Tomás Mazza y sale en los subtítulos. Es una persona privada que escribió en el chat del directo: decide si se deja. Los textos no la nombran.
   - **`leandro-direccion-equivocada`** (en cola): míralo a tamaño completo y comprueba que en el mapa del celular no se lee ninguna dirección (el conductor es una persona privada). Si se lee, recházalo antes de que se envíe (`/publicador rechazar 2026-11-28-leandro-direccion-equivocada <motivo>`) o descártalo desde la app.
+  - **`chanty-cartier-cuotas`** (en cola): la cifra de cada cuota no está clara (los subtítulos automáticos ponen «$200», sin moneda segura), así que los textos no la citan. Escucha también «este (…) lo tiene muy apretado».
+  - **`ganga-24-horas-argentina`** y **`leandro-reto-viruzz`** (en cola): son planes y dichos de un directo, no anuncios. En el primero no se distingue quién habla y «Jelty» está sin comprobar.
+  - **`westcol-samulx-arcangel`** (en cola): no se sabe quién hace el freestyle. Es un clip de relleno.
+  - **`cotorrisa-george-harrison`** (en cola): arranca con la noticia de la muerte de Harrison, aunque la broma es la confusión con Ringo.
   - **Música con posibles derechos:** `rubius-backflip-gta` marca «[música]» hacia 9:23 en la fuente; si suena una canción reconocible (y no la radio del juego), no se publica. En los de GTA VI de Westcol y Rubius, comprueba que no suena la radio del juego.
-  - **Batalla Colombia vs. España:** no se pudo comprobar quién rapea o lanza el reto por Colombia (Westcol o Samulx), ni quién dice «todo el mundo está diciendo robo»; los textos no lo atribuyen. La ronda a capela lleva barras que se burlan del físico de los rivales («míralos, feos»).
   - **`westcol-multa-cuenta`** (en la bandeja): en los primeros segundos Westcol enseña a cámara el móvil con el documento de la reclamación. **Míralo a tamaño completo:** si se lee el nombre, el teléfono o la dirección del dueño de la casa (una persona privada), no lo publiques.
-  - **Groserías:** `payasonicos-danna-paola` («a chingar»), `rubius-coche-ruina`, `westcol-gta-rancho`, `westcol-gta-pechitos`, `leandro-abajo-y-arriba` («cabrón»), `westcol-hijos`, `westcol-ganga-finca` y `westcol-multa-la-cagamos`.
-  - **Palabras dudosas de los subtítulos automáticos:** «basallar» (predicción de Leandro), «eso fue no técnico» (abajo y arriba), «jet ski» (rancho) y «doler» (gym). Escúchalos antes de publicar; ningún texto cita esas palabras. El «SEDAR» del botón R ya está corregido.
+  - **Groserías:** `payasonicos-danna-paola` («a chingar»), `rubius-coche-ruina`, `leandro-abajo-y-arriba` («cabrón»), `westcol-hijos`, `westcol-multa-la-cagamos`, `cotorrisa-yaks`, `cotorrisa-george-harrison` y `chanty-cartier-cuotas` («hijue…»). En `leandro-reto-viruzz` van con asteriscos.
+  - **Copas o vino en imagen**, sin hablar de alcohol: `ganga-24-horas-argentina`, `leandro-asado-argentina` y `mazza-gimnasio-24-horas`.
+  - **Palabras dudosas de los subtítulos automáticos:** «basallar» (predicción de Leandro) y «eso fue no técnico» (abajo y arriba). Escúchalos antes de publicar; ningún texto cita esas palabras.
   - **`ganga-bote-ferrari`** y **`westcol-mejor-mes`** (en la bandeja con la ventana cerrada): ver la tabla de abajo.
 - **Caso Herrera** (pasa a lo legal; Cazador Urbano, 17-nov). Nada se reabre:
   - **`westcol-disculpa-pelea-jh` está en la bandeja de Legión Urbana: no lo publiques.** Descártalo desde la app.
   - **`westcol-herrera-no-planeado`:** el envío del 17-nov dio HTTP 500 y no se sabe si llegó. Si está en la bandeja, descártalo.
-- **Bandeja según la API: 102 borradores sin publicar** (54 en `principal` y 48 en `risas`), todos `SEND_TO_USER_INBOX` a las 20:28-20:35. **Publica o descarta** desde la app los que ya no quieras: así TikTok acepta mejor los siguientes.
-- **Vencieron sin aprobarse en este ciclo:** las 6 entradas de Instagram y YouTube de `parenlamano-padre-acompanante`, `rubius-gym-gta` y `parenlamano-casi-me-matas` (ventana 29-nov). Sus TikTok siguen en la bandeja (tabla «Borradores con la ventana cerrada»). Para reabrir una: `/publicador aprobar <clip-id>:<plataforma>`.
-- **YouTube (D-22):** toda subida sigue `legion/03-publicador/manual-youtube.md` (aviso educativo, 25 etiquetas, decisiones de audiencia, IA, promoción y edad, Shorts de 60 s como máximo, miniatura aprobada y canal confirmado por `canal_id`; sube siempre privado y se publica después de revisar). Las cuentas `principal` y `risas` de YouTube no tienen `canal_id` ni credenciales, así que los 12 clips nuevos no se prepararon para YouTube; además, `cotorrisa-yaks` (65,1 s) y `ganga-24-horas-argentina` (67,2 s) pasan de 60 s. Las 8 entradas de YouTube que siguen pendientes son de antes del cambio y **no cumplen el manual**: aprobarlas no las deja listas para subir.
-- **Instagram:** 35 entradas pendientes de aprobación, 12 de ellas nuevas. Sigue sin activar y sin credenciales: aprobar ahora solo deja el envío listo. Los urbanos van a `principal` y los de risas a la cuenta `risas` (apagada), nunca a la urbana. Instagram publica al subir. Las 14 de Instagram y las 7 de YouTube de los clips que vencen hoy se cierran al acabar el día.
+- **Bandeja según la API: 108 borradores sin publicar** (57 en `principal` y 51 en `risas`), todos `SEND_TO_USER_INBOX` a las 22:27-22:29. **Publica o descarta** desde la app los que ya no quieras: así TikTok acepta mejor los siguientes.
+- **YouTube (D-22):** toda subida sigue `legion/03-publicador/manual-youtube.md` (aviso educativo, 25 etiquetas, decisiones de audiencia, IA, promoción y edad, Shorts de 60 s como máximo, miniatura aprobada y canal confirmado por `canal_id`; sube siempre privado y se publica después de revisar). Las cuentas `principal` y `risas` de YouTube no tienen `canal_id` ni credenciales, así que no se prepara ningún clip nuevo para YouTube. Las 8 entradas de YouTube que siguen pendientes son de antes del cambio y **no cumplen el manual**: aprobarlas no las deja listas para subir.
+- **Instagram:** 35 entradas pendientes de aprobación. Sigue sin activar y sin credenciales: aprobar ahora solo deja el envío listo. Los urbanos van a `principal` y los de risas a la cuenta `risas` (apagada), nunca a la urbana. Instagram publica al subir. Las 14 de Instagram y las 7 de YouTube de los clips que vencen hoy se cierran en el próximo ciclo.
 - **Clips subidos a mano** (`legion/03-publicador/subidos-a-mano.json`): no aparecen aquí.
 - **Derechos:** todos los clips de esta página son `sin_verificar`: contenido de terceros sin permiso confirmado. Solo se publica con aprobación expresa (en TikTok, tu publicación desde la bandeja) y siempre con el crédito a la fuente. Riesgos: reclamaciones de Content ID (los ingresos pasan al titular), bloqueo del video o avisos por derechos de autor que pueden llevar al cierre de la cuenta.
 
@@ -56,24 +56,24 @@ Línea **urbano**: 24 clips.
 | 4 | `2026-11-28-westcol-batalla-veredicto` | 76 | 2026-11-30 | en la bandeja desde 2026-11-29 22:17 (borrador) | pendiente de aprobación; vence al acabar hoy | no preparado (D-22: la cuenta no tiene `canal_id`) |
 | 5 | `2026-11-27-westcol-multa-cuenta` | 75 | 2026-11-30 | en la bandeja desde 2026-11-29 22:17 (borrador) | pendiente de aprobación; vence al acabar hoy | pendiente de aprobación; vence al acabar hoy; no cumple el manual (D-22) |
 | 6 | `2026-11-28-westcol-gta-boton-r` | 74 | 2026-11-30 | en la bandeja desde 2026-11-30 20:33 (borrador), **enviado hoy** | pendiente de aprobación; vence al acabar hoy | no preparado (D-22: la cuenta no tiene `canal_id`) |
-| 7 | `2026-11-27-westcol-ganga-china` | 72 | 2026-11-30 | aprobado automáticamente; en cola | pendiente de aprobación; vence al acabar hoy | pendiente de aprobación; vence al acabar hoy; no cumple el manual (D-22) |
-| 8 | `2026-11-28-westcol-batalla-acapela` | 72 | 2026-11-30 | aprobado automáticamente; en cola | pendiente de aprobación; vence al acabar hoy | no preparado (dura más de 60 s; además, la cuenta no tiene `canal_id`) |
-| 9 | `2026-11-27-westcol-ganga-finca` | 70 | 2026-11-30 | aprobado automáticamente; en cola | pendiente de aprobación; vence al acabar hoy | pendiente de aprobación; vence al acabar hoy; no cumple el manual (D-22) |
+| 7 | `2026-11-27-westcol-ganga-china` | 72 | 2026-11-30 | en la bandeja desde 2026-11-30 22:25 (borrador), **enviado hoy** | pendiente de aprobación; vence al acabar hoy | pendiente de aprobación; vence al acabar hoy; no cumple el manual (D-22) |
+| 8 | `2026-11-28-westcol-batalla-acapela` | 72 | 2026-11-30 | en la bandeja desde 2026-11-30 22:25 (borrador), **enviado hoy** | pendiente de aprobación; vence al acabar hoy | no preparado (dura más de 60 s; además, la cuenta no tiene `canal_id`) |
+| 9 | `2026-11-27-westcol-ganga-finca` | 70 | 2026-11-30 | en la bandeja desde 2026-11-30 22:26 (borrador), **enviado hoy** | pendiente de aprobación; vence al acabar hoy | pendiente de aprobación; vence al acabar hoy; no cumple el manual (D-22) |
 | 10 | `2026-11-28-westcol-gta-rancho` | 70 | 2026-11-30 | aprobado automáticamente; en cola | pendiente de aprobación; vence al acabar hoy | no preparado (D-22: la cuenta no tiene `canal_id`) |
 | 11 | `2026-11-28-westcol-gta-gym-fiebre` | 68 | 2026-11-30 | aprobado automáticamente; en cola | pendiente de aprobación; vence al acabar hoy | no preparado (D-22: la cuenta no tiene `canal_id`) |
 | 12 | `2026-11-27-westcol-arcangel-la-10` | 66 | 2026-11-30 | aprobado automáticamente; en cola | pendiente de aprobación; vence al acabar hoy | pendiente de aprobación; vence al acabar hoy; no cumple el manual (D-22) |
 | 13 | `2026-11-28-westcol-batalla-reto` | 66 | 2026-11-30 | aprobado automáticamente; en cola | pendiente de aprobación; vence al acabar hoy | no preparado (D-22: la cuenta no tiene `canal_id`) |
 | 14 | `2026-11-28-westcol-gta-pechitos` | 66 | 2026-11-30 | aprobado automáticamente; en cola | pendiente de aprobación; vence al acabar hoy | no preparado (D-22: la cuenta no tiene `canal_id`) |
-| 26 | `2026-11-30-westcol-samulx-arcangel` | 66 | 2026-12-02 | aprobado automáticamente; en cola, **nuevo** | pendiente de aprobación, **nuevo** | no preparado (D-22: la cuenta no tiene `canal_id`) |
-| 27 | `2026-11-30-ganga-24-horas-argentina` | 77 | 2026-12-03 | aprobado automáticamente; en cola, **nuevo** | pendiente de aprobación, **nuevo** | no preparado (dura más de 60 s; además, la cuenta no tiene `canal_id`) |
-| 28 | `2026-11-30-chanty-cartier-cuotas` | 76 | 2026-12-03 | aprobado automáticamente; en cola, **nuevo** | pendiente de aprobación, **nuevo** | no preparado (D-22: la cuenta no tiene `canal_id`) |
+| 26 | `2026-11-30-westcol-samulx-arcangel` | 66 | 2026-12-02 | aprobado automáticamente; en cola | pendiente de aprobación | no preparado (D-22: la cuenta no tiene `canal_id`) |
+| 27 | `2026-11-30-ganga-24-horas-argentina` | 77 | 2026-12-03 | aprobado automáticamente; en cola | pendiente de aprobación | no preparado (dura más de 60 s; además, la cuenta no tiene `canal_id`) |
+| 28 | `2026-11-30-chanty-cartier-cuotas` | 76 | 2026-12-03 | aprobado automáticamente; en cola | pendiente de aprobación | no preparado (D-22: la cuenta no tiene `canal_id`) |
 | 29 | `2026-11-27-westcol-helipuerto` | 74 | 2026-12-03 | aprobado automáticamente; en cola | pendiente de aprobación | pendiente de aprobación; no cumple el manual (D-22) |
 | 30 | `2026-11-28-leandro-prediccion-sf5` | 82 | 2026-12-05 | aprobado automáticamente; en cola | pendiente de aprobación | no preparado (D-22: la cuenta no tiene `canal_id`) |
-| 31 | `2026-11-30-leandro-reto-viruzz` | 72 | 2026-12-05 | aprobado automáticamente; en cola, **nuevo** | pendiente de aprobación, **nuevo** | no preparado (D-22: la cuenta no tiene `canal_id`) |
+| 31 | `2026-11-30-leandro-reto-viruzz` | 72 | 2026-12-05 | aprobado automáticamente; en cola | pendiente de aprobación | no preparado (D-22: la cuenta no tiene `canal_id`) |
 | 32 | `2026-11-28-leandro-abajo-y-arriba` | 70 | 2026-12-05 | aprobado automáticamente; en cola | pendiente de aprobación | no preparado (D-22: la cuenta no tiene `canal_id`) |
-| 33 | `2026-11-30-leandro-asado-argentina` | 69 | 2026-12-05 | aprobado automáticamente; en cola, **nuevo** | pendiente de aprobación, **nuevo** | no preparado (D-22: la cuenta no tiene `canal_id`) |
+| 33 | `2026-11-30-leandro-asado-argentina` | 69 | 2026-12-05 | aprobado automáticamente; en cola | pendiente de aprobación | no preparado (D-22: la cuenta no tiene `canal_id`) |
 | 34 | `2026-11-28-leandro-direccion-equivocada` | 68 | 2026-12-05 | aprobado automáticamente; en cola | pendiente de aprobación | no preparado (D-22: la cuenta no tiene `canal_id`) |
-| 35 | `2026-11-30-mazza-gimnasio-24-horas` | 68 | 2026-12-05 | aprobado automáticamente; en cola, **nuevo** | pendiente de aprobación, **nuevo** | no preparado (D-22: la cuenta no tiene `canal_id`) |
+| 35 | `2026-11-30-mazza-gimnasio-24-horas` | 68 | 2026-12-05 | aprobado automáticamente; en cola | pendiente de aprobación | no preparado (D-22: la cuenta no tiene `canal_id`) |
 
 Línea **risas**: 11 clips.
 
@@ -83,13 +83,13 @@ Línea **risas**: 11 clips.
 | 16 | `2026-11-28-rubius-backflip-gta` | 76 | 2026-12-01 | en la bandeja desde 2026-11-29 22:18 (borrador) | pendiente de aprobación (cuenta apagada) | no preparado (D-22: la cuenta no tiene `canal_id`) |
 | 17 | `2026-11-28-payasonicos-tigre` | 74 | 2026-12-01 | en la bandeja desde 2026-11-29 22:18 (borrador) | pendiente de aprobación (cuenta apagada) | no preparado (D-22: la cuenta no tiene `canal_id`) |
 | 18 | `2026-11-28-rubius-coche-ruina` | 71 | 2026-12-01 | en la bandeja desde 2026-11-30 20:33 (borrador), **enviado hoy** | pendiente de aprobación (cuenta apagada) | no preparado (D-22: la cuenta no tiene `canal_id`) |
-| 19 | `2026-11-28-rubius-conspiranoicos-gta` | 65 | 2026-12-01 | aprobado automáticamente; en cola | pendiente de aprobación (cuenta apagada) | no preparado (D-22: la cuenta no tiene `canal_id`) |
-| 20 | `2026-11-30-juanpis-selena-gomez` | 81 | 2026-12-02 | aprobado automáticamente; en cola, **nuevo** | pendiente de aprobación (cuenta apagada), **nuevo** | no preparado (D-22: la cuenta no tiene `canal_id`) |
-| 21 | `2026-11-30-juanpis-natalia-sin-carro` | 78 | 2026-12-02 | aprobado automáticamente; en cola, **nuevo** | pendiente de aprobación (cuenta apagada), **nuevo** | no preparado (D-22: la cuenta no tiene `canal_id`) |
-| 22 | `2026-11-30-cotorrisa-yaks` | 76 | 2026-12-02 | aprobado automáticamente; en cola, **nuevo** | pendiente de aprobación (cuenta apagada), **nuevo** | no preparado (dura más de 60 s; además, la cuenta no tiene `canal_id`) |
-| 23 | `2026-11-30-natalia-reyes-scorsese` | 73 | 2026-12-02 | aprobado automáticamente; en cola, **nuevo** | pendiente de aprobación (cuenta apagada), **nuevo** | no preparado (D-22: la cuenta no tiene `canal_id`) |
-| 24 | `2026-11-30-juanpis-zapatos-2000` | 71 | 2026-12-02 | aprobado automáticamente; en cola, **nuevo** | pendiente de aprobación (cuenta apagada), **nuevo** | no preparado (D-22: la cuenta no tiene `canal_id`) |
-| 25 | `2026-11-30-cotorrisa-george-harrison` | 68 | 2026-12-02 | aprobado automáticamente; en cola, **nuevo** | pendiente de aprobación (cuenta apagada), **nuevo** | no preparado (D-22: la cuenta no tiene `canal_id`) |
+| 19 | `2026-11-28-rubius-conspiranoicos-gta` | 65 | 2026-12-01 | en la bandeja desde 2026-11-30 22:25 (borrador), **enviado hoy** | pendiente de aprobación (cuenta apagada) | no preparado (D-22: la cuenta no tiene `canal_id`) |
+| 20 | `2026-11-30-juanpis-selena-gomez` | 81 | 2026-12-02 | en la bandeja desde 2026-11-30 22:25 (borrador), **enviado hoy** | pendiente de aprobación (cuenta apagada) | no preparado (D-22: la cuenta no tiene `canal_id`) |
+| 21 | `2026-11-30-juanpis-natalia-sin-carro` | 78 | 2026-12-02 | en la bandeja desde 2026-11-30 22:26 (borrador), **enviado hoy** | pendiente de aprobación (cuenta apagada) | no preparado (D-22: la cuenta no tiene `canal_id`) |
+| 22 | `2026-11-30-cotorrisa-yaks` | 76 | 2026-12-02 | aprobado automáticamente; en cola | pendiente de aprobación (cuenta apagada) | no preparado (dura más de 60 s; además, la cuenta no tiene `canal_id`) |
+| 23 | `2026-11-30-natalia-reyes-scorsese` | 73 | 2026-12-02 | aprobado automáticamente; en cola | pendiente de aprobación (cuenta apagada) | no preparado (D-22: la cuenta no tiene `canal_id`) |
+| 24 | `2026-11-30-juanpis-zapatos-2000` | 71 | 2026-12-02 | aprobado automáticamente; en cola | pendiente de aprobación (cuenta apagada) | no preparado (D-22: la cuenta no tiene `canal_id`) |
+| 25 | `2026-11-30-cotorrisa-george-harrison` | 68 | 2026-12-02 | aprobado automáticamente; en cola | pendiente de aprobación (cuenta apagada) | no preparado (D-22: la cuenta no tiene `canal_id`) |
 
 **Borradores con la ventana cerrada** (91; siguen en la bandeja de TikTok según la API; publícalos solo si aún te sirven, si no, descártalos desde la app para liberar sitio). El texto de cada uno está en su archivo de envío.
 
@@ -490,7 +490,7 @@ Desde D-22 (2026-11-28) toda subida a YouTube sigue `legion/03-publicador/manual
 - **Video:** [clip.mp4](../clipero/clips/2026-11-27-westcol-ganga-china/clip.mp4) (62,6 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-27-westcol-ganga-china/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=zcYV0CZF3K4
 - **Revisar antes de publicar:** Escúchalo antes: una palabra va como «(…)» («en todos los (…), en todos los túneles»). Es un deseo, no un plan cerrado; los textos no nombran a «Sami». Ficha: TikTok el 30-nov hacia las 19:00.
 
-### TikTok · cuenta `principal` (Legión Urbana) · aprobado automáticamente; en cola (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `principal` (Legión Urbana) · en la bandeja desde 2026-11-30 22:25 (borrador), **enviado hoy**: pega este texto al publicarlo
 
 ```
 Westcol quiere llevar a toda La Ganga a China 🇨🇳
@@ -542,7 +542,7 @@ Crédito: WestCOL (YouTube), «¿VOY a TENER HIJOS? | RESPONDIENDO PREGUNTAS del
 - **Video:** [clip.mp4](../clipero/clips/2026-11-28-westcol-batalla-acapela/clip.mp4) (66 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-28-westcol-batalla-acapela/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=2SY8AMNT880
 - **Revisar antes de publicar:** Escúchalo antes: no se pudo comprobar quién rapea por Colombia (todo apunta a Westcol); los textos dicen «Colombia». Las barras se burlan del físico de los rivales («míralos, feos»; los textos no lo citan), como es normal en una batalla; lo que sigue en la fuente (una barra sexual y un insulto con el síndrome de Down) queda fuera. Dura 66 s. Ficha: TikTok el 29-nov hacia las 21:00, en otro día que el veredicto si se puede.
 
-### TikTok · cuenta `principal` (Legión Urbana) · aprobado automáticamente; en cola (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `principal` (Legión Urbana) · en la bandeja desde 2026-11-30 22:25 (borrador), **enviado hoy**: pega este texto al publicarlo
 
 ```
 Ronda a capela, Colombia vs. España: «usan Ford» 🔥
@@ -582,7 +582,7 @@ Dura 66 s y los Shorts del proyecto no pasan de 60 s (`youtube.short_max_seg`, m
 - **Video:** [clip.mp4](../clipero/clips/2026-11-27-westcol-ganga-finca/clip.mp4) (54,5 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-27-westcol-ganga-finca/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=zcYV0CZF3K4
 - **Revisar antes de publicar:** Escúchalo antes: dos palabras van pitadas en la fuente y duda en voz alta con las horas («82… 78… 72 horas, perdón»). Es una idea, no un plan anunciado. Ficha: TikTok el 1-dic hacia las 12:00, si queda hueco, aunque la ventana acaba el 30-nov.
 
-### TikTok · cuenta `principal` (Legión Urbana) · aprobado automáticamente; en cola (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `principal` (Legión Urbana) · en la bandeja desde 2026-11-30 22:26 (borrador), **enviado hoy**: pega este texto al publicarlo
 
 ```
 La Ganga 72 horas en una finca… ordeñando 🐄😂
@@ -1006,7 +1006,7 @@ Desde D-22 (2026-11-28) toda subida a YouTube sigue `legion/03-publicador/manual
 - **Video:** [clip.mp4](../clipero/clips/2026-11-28-rubius-conspiranoicos-gta/clip.mp4) (31,5 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-28-rubius-conspiranoicos-gta/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=wlKkpUHcw3o
 - **Revisar antes de publicar:** Cuenta cómo se desbloquea una misión del juego (no destripa la historia). Una frase despectiva («como un virgen») va en el audio; los textos no la citan. Imágenes del juego: GTA VI, Rockstar Games. Ficha: solo si sobra hueco antes del 1-dic; es el más flojo de los tres de esta fuente.
 
-### TikTok · cuenta `risas` (@legion.risas) · aprobado automáticamente; en cola (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `risas` (@legion.risas) · en la bandeja desde 2026-11-30 22:25 (borrador), **enviado hoy**: pega este texto al publicarlo
 
 ```
 En GTA 6 hay un grupo de WhatsApp de conspiranoicos… y Rubius entró 👽
@@ -1046,7 +1046,7 @@ Desde D-22 (2026-11-28) toda subida a YouTube sigue `legion/03-publicador/manual
 - **Video:** [clip.mp4](../clipero/clips/2026-11-30-juanpis-selena-gomez/clip.mp4) (36,8 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-30-juanpis-selena-gomez/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=GS9z6TLD65c
 - **Revisar antes de publicar:** Escúchalo antes: se oyen groserías del personaje de Juanpis («perra, hijo de ***»), que son suyas y no de la invitada; los textos no las citan ni se las atribuyen a ella. No se pudo comprobar quién dice «Yo hablo mejor español que ella» (parece Natalia Reyes): los textos no lo citan. El nombre de la película (Emilia Pérez) se dice antes del tramo; lo ponen los textos. Una palabra cortada va como «(…)». El tramo empieza después de una frase sobre el color de piel, que queda fuera. Ficha: TikTok el 30-nov hacia las 21:00 o el 1-dic hacia las 13:00.
 
-### TikTok · cuenta `risas` (@legion.risas) · aprobado automáticamente; en cola, **nuevo** (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `risas` (@legion.risas) · en la bandeja desde 2026-11-30 22:25 (borrador), **enviado hoy**: pega este texto al publicarlo
 
 ```
 Natalia Reyes perdió el papel de Emilia Pérez contra Selena Gómez 😬 y Juanpis no lo deja pasar
@@ -1060,7 +1060,7 @@ Crédito: The Juanpis Live Show (Alejandro Riaño), canal Juanpis González (You
 #Juanpis #JuanpisGonzalez #NataliaReyes #SelenaGomez #EmiliaPerez
 ```
 
-### Instagram · cuenta `risas` · pendiente de aprobación (cuenta apagada), **nuevo**
+### Instagram · cuenta `risas` · pendiente de aprobación (cuenta apagada)
 
 ```
 «Me hubiera gustado que fuera una actriz que hablara español»: Natalia Reyes, Selena Gómez y Juanpis 😬
@@ -1086,7 +1086,7 @@ Desde D-22 (2026-11-28) toda subida a YouTube sigue `legion/03-publicador/manual
 - **Video:** [clip.mp4](../clipero/clips/2026-11-30-juanpis-natalia-sin-carro/clip.mp4) (56,8 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-30-juanpis-natalia-sin-carro/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=GS9z6TLD65c
 - **Revisar antes de publicar:** Es la sátira del personaje (clasismo de niño rico), no una opinión de Alejandro Riaño: los textos lo presentan como Juanpis y no citan «esclavos» ni la frase del chofer («llévela, ***. Bótela, ya, empújela»), que el Clipero dejó por absurda (si suena mal, no se publica: no hay otro corte limpio). Dos palabras van como «(…)». Empieza con un «¿no?» de la frase anterior. Ficha: TikTok el 1-dic hacia las 19:00, un día después de juanpis-selena-gomez.
 
-### TikTok · cuenta `risas` (@legion.risas) · aprobado automáticamente; en cola, **nuevo** (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `risas` (@legion.risas) · en la bandeja desde 2026-11-30 22:26 (borrador), **enviado hoy**: pega este texto al publicarlo
 
 ```
 Natalia Reyes no tiene carro y Juanpis no lo puede entender 😂🚲
@@ -1100,7 +1100,7 @@ Crédito: The Juanpis Live Show (Alejandro Riaño), canal Juanpis González (You
 #Juanpis #JuanpisGonzalez #NataliaReyes #Transmilenio #Comedia
 ```
 
-### Instagram · cuenta `risas` · pendiente de aprobación (cuenta apagada), **nuevo**
+### Instagram · cuenta `risas` · pendiente de aprobación (cuenta apagada)
 
 ```
 «Tocaría acabar ya el programa»: Juanpis manda a Natalia Reyes en Transmilenio 😂🚲
@@ -1126,7 +1126,7 @@ Desde D-22 (2026-11-28) toda subida a YouTube sigue `legion/03-publicador/manual
 - **Video:** [clip.mp4](../clipero/clips/2026-11-30-cotorrisa-yaks/clip.mp4) (65,1 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-30-cotorrisa-yaks/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=cyRxC0YJGMo
 - **Revisar antes de publicar:** Escúchalo antes: se oyen groserías sueltas («güey», «le valió ***»; los textos no las citan). «Es Pocahontas» se corrigió en los subtítulos (decían «Es poca gonda»): escuchar. Nadie canta la canción en el tramo; escuchar igual por Content ID. Susana no sale en imagen; solo se la nombra. Dura 65,1 s: sin YouTube. Ficha: TikTok el 1-dic hacia las 13:00.
 
-### TikTok · cuenta `risas` (@legion.risas) · aprobado automáticamente; en cola, **nuevo** (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `risas` (@legion.risas) · aprobado automáticamente; en cola (orden y huecos en «En cola», arriba)
 
 ```
 Le cantaron «Colores en el viento» a unos yaks salvajes y pasó esto 😂🦬
@@ -1140,7 +1140,7 @@ Crédito: Ricardo Pérez (La Cotorrisa), canal Ricardo Pérez (YouTube), «Anecd
 #LaCotorrisa #Anecdotario #RicardoPerez #Slobotzky #Comedia
 ```
 
-### Instagram · cuenta `risas` · pendiente de aprobación (cuenta apagada), **nuevo**
+### Instagram · cuenta `risas` · pendiente de aprobación (cuenta apagada)
 
 ```
 «Esa señora se sabe esa»: la historia de los yaks de Ricardo Pérez 😂🦬
@@ -1166,7 +1166,7 @@ Dura 65,1 s y los Shorts del proyecto no pasan de 60 s (`youtube.short_max_seg`,
 - **Video:** [clip.mp4](../clipero/clips/2026-11-30-natalia-reyes-scorsese/clip.mp4) (48,0 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-30-natalia-reyes-scorsese/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=GS9z6TLD65c
 - **Revisar antes de publicar:** El arranque («Me fui…») viene de una frase anterior en la que dice que era un casting de extras de Scorsese: lo pone el gancho. «Juan Pedro» es su esposo y ella misma lo nombra (los textos no lo citan). Se quitó una palabra suelta que no se entiende. Ficha: TikTok el 2-dic hacia las 13:00, si hay hueco.
 
-### TikTok · cuenta `risas` (@legion.risas) · aprobado automáticamente; en cola, **nuevo** (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `risas` (@legion.risas) · aprobado automáticamente; en cola (orden y huecos en «En cola», arriba)
 
 ```
 La prueba para salir en una peli de Scorsese era… correr en tacones 👠😂
@@ -1180,7 +1180,7 @@ Crédito: The Juanpis Live Show (Alejandro Riaño), canal Juanpis González (You
 #NataliaReyes #Juanpis #Scorsese #Casting #Comedia
 ```
 
-### Instagram · cuenta `risas` · pendiente de aprobación (cuenta apagada), **nuevo**
+### Instagram · cuenta `risas` · pendiente de aprobación (cuenta apagada)
 
 ```
 «No corrí lo suficientemente bien»: Natalia Reyes y su casting con Scorsese 👠😂
@@ -1206,7 +1206,7 @@ Desde D-22 (2026-11-28) toda subida a YouTube sigue `legion/03-publicador/manual
 - **Video:** [clip.mp4](../clipero/clips/2026-11-30-juanpis-zapatos-2000/clip.mp4) (32,4 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-30-juanpis-zapatos-2000/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=GS9z6TLD65c
 - **Revisar antes de publicar:** Arranca después de una pregunta de Juanpis sobre el color de piel («embetunarse»), que queda fuera. «Explotación infantil» es la broma del personaje sobre una anécdota familiar sin nada grave. La voz del remate es la de Juanpis, que no sale en imagen. Sale algo más bajo que el resto (-15,0 LUFS). Ficha: TikTok solo si sobra hueco antes del 2-dic.
 
-### TikTok · cuenta `risas` (@legion.risas) · aprobado automáticamente; en cola, **nuevo** (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `risas` (@legion.risas) · aprobado automáticamente; en cola (orden y huecos en «En cola», arriba)
 
 ```
 A Natalia Reyes le pagaban 2.000 pesos por embolar zapatos… y Juanpis lo llamó «explotación infantil» 😂
@@ -1220,7 +1220,7 @@ Crédito: The Juanpis Live Show (Alejandro Riaño), canal Juanpis González (You
 #Juanpis #JuanpisGonzalez #NataliaReyes #Comedia #Colombia
 ```
 
-### Instagram · cuenta `risas` · pendiente de aprobación (cuenta apagada), **nuevo**
+### Instagram · cuenta `risas` · pendiente de aprobación (cuenta apagada)
 
 ```
 «Mira cómo lo romantizan»: Juanpis y los zapatos de Natalia Reyes 😂
@@ -1246,7 +1246,7 @@ Desde D-22 (2026-11-28) toda subida a YouTube sigue `legion/03-publicador/manual
 - **Video:** [clip.mp4](../clipero/clips/2026-11-30-cotorrisa-george-harrison/clip.mp4) (43,6 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-30-cotorrisa-george-harrison/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=cyRxC0YJGMo
 - **Revisar antes de publicar:** Con el plano general no se distingue quién habla: los textos no lo nombran. La broma es sobre la confusión con Ringo, no sobre la muerte de Harrison (2001), aunque el clip arranca con esa noticia; si se prefiere evitar, no hay otro corte que se entienda. La efeméride era del 29-nov. Se oyen groserías sueltas («No ***, güey»). Ficha: TikTok solo si sobra hueco.
 
-### TikTok · cuenta `risas` (@legion.risas) · aprobado automáticamente; en cola, **nuevo** (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `risas` (@legion.risas) · aprobado automáticamente; en cola (orden y huecos en «En cola», arriba)
 
 ```
 Pensaba que George Harrison seguía vivo… y luego lo confundió con Ringo 🥁😂
@@ -1260,7 +1260,7 @@ Crédito: Ricardo Pérez (La Cotorrisa), canal Ricardo Pérez (YouTube), «Anecd
 #LaCotorrisa #Anecdotario #Beatles #GeorgeHarrison #Comedia
 ```
 
-### Instagram · cuenta `risas` · pendiente de aprobación (cuenta apagada), **nuevo**
+### Instagram · cuenta `risas` · pendiente de aprobación (cuenta apagada)
 
 ```
 «No, pero ese es Ringo»: la confusión beatle de La Cotorrisa 🥁😂
@@ -1286,7 +1286,7 @@ Desde D-22 (2026-11-28) toda subida a YouTube sigue `legion/03-publicador/manual
 - **Video:** [clip.mp4](../clipero/clips/2026-11-30-westcol-samulx-arcangel/clip.mp4) (38,7 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-30-westcol-samulx-arcangel/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=s5nN_NZIHtA
 - **Revisar antes de publicar:** Escúchalo antes: no se pudo comprobar quién hace el freestyle de Arcángel (el Cazador decía que Westcol); los textos no lo dicen. Las barras del tramo son limpias (las del resto del video no). No suena música de fondo. Es un clip de relleno: el video salió de la ventana del Cazador y rinde poco. Subtítulos sin corregir (orig). Ficha: TikTok solo si sobra hueco.
 
-### TikTok · cuenta `principal` (Legión Urbana) · aprobado automáticamente; en cola, **nuevo** (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `principal` (Legión Urbana) · aprobado automáticamente; en cola (orden y huecos en «En cola», arriba)
 
 ```
 Westcol y Samulx imitando a Arcángel… y a «uno de los dos» de Chino y Nacho 😂🎤
@@ -1300,7 +1300,7 @@ Crédito: WestCOL (YouTube), «IMITAMOS ARTISTAS FAMOSOS con SAMULX | Westcol».
 #Westcol #Samulx #Arcangel #LaGanga #Freestyle
 ```
 
-### Instagram · cuenta `principal` · pendiente de aprobación, **nuevo**
+### Instagram · cuenta `principal` · pendiente de aprobación
 
 ```
 «¿Eres Chino o Nacho?»: Westcol y Samulx imitan artistas 😂🎤
@@ -1326,7 +1326,7 @@ Desde D-22 (2026-11-28) toda subida a YouTube sigue `legion/03-publicador/manual
 - **Video:** [clip.mp4](../clipero/clips/2026-11-30-ganga-24-horas-argentina/clip.mp4) (67,2 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-30-ganga-24-horas-argentina/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=WOQi_RGwUcY
 - **Revisar antes de publicar:** Escúchalo antes: con la imagen no se puede asegurar quién es Leandro y quién Tomás Mazza, así que los textos no les atribuyen las frases. El nombre que los subtítulos automáticos escribían «Shelty», «Yelty» y «gelty» se dejó como «Jelty» (streamer argentino): escuchar; los textos no lo citan. Se ven copas y vasos (en el tramo no se habla de alcohol). Es un plan dicho en un directo, no un anuncio oficial: los textos no lo dan por confirmado. Los textos llevan #Argentina en vez del #Westcol de la ficha (Westcol no sale). Dura 67,2 s: sin YouTube. Ficha: TikTok el 1-dic hacia las 19:00.
 
-### TikTok · cuenta `principal` (Legión Urbana) · aprobado automáticamente; en cola, **nuevo** (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `principal` (Legión Urbana) · aprobado automáticamente; en cola (orden y huecos en «En cola», arriba)
 
 ```
 ¿24 horas de La Ganga en Argentina? «Todo real» 🇦🇷🔥
@@ -1340,7 +1340,7 @@ Crédito: Leandro La Sapa (YouTube), «TOMAS MAZZA se esta HOSPEDANDO en mi APAR
 #LaGanga #LeandroLaSapa #TomasMazza #Argentina #Streamers
 ```
 
-### Instagram · cuenta `principal` · pendiente de aprobación, **nuevo**
+### Instagram · cuenta `principal` · pendiente de aprobación
 
 ```
 Willito, Lonche… ¿La Ganga se va 24 horas a Argentina? 🇦🇷🔥
@@ -1366,7 +1366,7 @@ Dura 67,2 s y los Shorts del proyecto no pasan de 60 s (`youtube.short_max_seg`,
 - **Video:** [clip.mp4](../clipero/clips/2026-11-30-chanty-cartier-cuotas/clip.mp4) (28,9 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-30-chanty-cartier-cuotas/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=-dU3OLXXvtQ
 - **Revisar antes de publicar:** Escúchalo antes: al principio se oye un «hijue…». La cifra de cada cuota va en los subtítulos como la escribieron los automáticos («$200»); por el contexto parecen dólares, pero no se pudo comprobar, así que los textos no la citan (la ficha decía «200 dólares»). «este (…) lo tiene muy apretado»: los subtítulos decían «mica»; escuchar (los textos no lo citan). Acaba con el arranque de «Es que…». Ficha: TikTok el 30-nov hacia las 21:00 o el 1-dic hacia las 13:00.
 
-### TikTok · cuenta `principal` (Legión Urbana) · aprobado automáticamente; en cola, **nuevo** (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `principal` (Legión Urbana) · aprobado automáticamente; en cola (orden y huecos en «En cola», arriba)
 
 ```
 The Chanty le compró el Cartier a Westcol… en 50 cuotas 😂⌚
@@ -1380,7 +1380,7 @@ Crédito: The Chanty (YouTube), «ESTO ME COSTÓ EL CARTIER DE WESTCOL». Video 
 #TheChanty #Westcol #LaGanga #Cartier #Streamers
 ```
 
-### Instagram · cuenta `principal` · pendiente de aprobación, **nuevo**
+### Instagram · cuenta `principal` · pendiente de aprobación
 
 ```
 «Lo compré a 50 cuotas»: The Chanty y el Cartier de Westcol ⌚😂
@@ -1498,7 +1498,7 @@ Desde D-22 (2026-11-28) toda subida a YouTube sigue `legion/03-publicador/manual
 - **Video:** [clip.mp4](../clipero/clips/2026-11-30-leandro-reto-viruzz/clip.mp4) (25,9 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-30-leandro-reto-viruzz/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=WOQi_RGwUcY
 - **Revisar antes de publicar:** Escúchalo antes: en los subtítulos, «(…) que Mazza subió una historia» se corrigió desde «E pen que Mar»; los textos no dicen quién la subió. La respuesta de Leandro («A la *** cabrón») va con asteriscos. El reto es lo que cuentan ellos: no hay pelea anunciada y los textos no la dan por hecha. Quien graba y pregunta es Tomás Mazza (por el acento). Empieza con un «pam» de la frase anterior. Ficha: TikTok el 1-dic hacia las 13:00.
 
-### TikTok · cuenta `principal` (Legión Urbana) · aprobado automáticamente; en cola, **nuevo** (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `principal` (Legión Urbana) · aprobado automáticamente; en cola (orden y huecos en «En cola», arriba)
 
 ```
 Viruzz quiere pelear con Leandro La Sapa 👀🥊 «Mensaje enviado»
@@ -1512,7 +1512,7 @@ Crédito: Leandro La Sapa (YouTube), «TOMAS MAZZA se esta HOSPEDANDO en mi APAR
 #LeandroLaSapa #Viruzz #TomasMazza #StreamFighters #LaGanga
 ```
 
-### Instagram · cuenta `principal` · pendiente de aprobación, **nuevo**
+### Instagram · cuenta `principal` · pendiente de aprobación
 
 ```
 «Dile a él que yo quiero pelear con él»: el mensaje de Viruzz a Leandro La Sapa 👀🥊
@@ -1578,7 +1578,7 @@ Desde D-22 (2026-11-28) toda subida a YouTube sigue `legion/03-publicador/manual
 - **Video:** [clip.mp4](../clipero/clips/2026-11-30-leandro-asado-argentina/clip.mp4) (31,6 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-30-leandro-asado-argentina/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=WOQi_RGwUcY
 - **Revisar antes de publicar:** Míralo antes: Leandro llama a la mamá de Tomás Mazza por su nombre y sale en los subtítulos. Es una persona privada que escribió en el chat público del directo: decide si se deja (los textos no la nombran). «(…) es el 18»: los subtítulos decían «Párense de manos» (¿Paren la Mano?), sin comprobar. Hay otros dos «(…)». Se ven copas (en el tramo no se habla de alcohol). Ficha: TikTok el 2-dic, si hay hueco.
 
-### TikTok · cuenta `principal` (Legión Urbana) · aprobado automáticamente; en cola, **nuevo** (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `principal` (Legión Urbana) · aprobado automáticamente; en cola (orden y huecos en «En cola», arriba)
 
 ```
 La mamá de Tomás Mazza ya invitó a Leandro al asado en Argentina 🇦🇷🥩
@@ -1592,7 +1592,7 @@ Crédito: Leandro La Sapa (YouTube), «TOMAS MAZZA se esta HOSPEDANDO en mi APAR
 #LeandroLaSapa #TomasMazza #LaGanga #Argentina #Streamers
 ```
 
-### Instagram · cuenta `principal` · pendiente de aprobación, **nuevo**
+### Instagram · cuenta `principal` · pendiente de aprobación
 
 ```
 «¿Vos querés que papá haga el asado?»: Leandro La Sapa, invitado a Argentina 🇦🇷🥩
@@ -1658,7 +1658,7 @@ Desde D-22 (2026-11-28) toda subida a YouTube sigue `legion/03-publicador/manual
 - **Video:** [clip.mp4](../clipero/clips/2026-11-30-mazza-gimnasio-24-horas/clip.mp4) (48,4 s) · **Ficha:** [ficha.md](../clipero/clips/2026-11-30-mazza-gimnasio-24-horas/ficha.md) · **Fuente:** https://www.youtube.com/watch?v=WOQi_RGwUcY
 - **Revisar antes de publicar:** Escúchalo antes: «millón y medio de dólares» se completó en los subtítulos (decían «de dó.»); los textos no citan la cifra. Dos palabras van como «(…)». Se ve una copa de vino en primer plano (en el tramo no se habla de alcohol). Es una idea dicha en un directo, no un evento anunciado. Ficha: TikTok solo si sobra hueco.
 
-### TikTok · cuenta `principal` (Legión Urbana) · aprobado automáticamente; en cola, **nuevo** (orden y huecos en «En cola», arriba)
+### TikTok · cuenta `principal` (Legión Urbana) · aprobado automáticamente; en cola (orden y huecos en «En cola», arriba)
 
 ```
 Tomás Mazza quiere hacer 24 horas en un gimnasio 🏋️‍♂️🔥
@@ -1672,7 +1672,7 @@ Crédito: Leandro La Sapa (YouTube), «TOMAS MAZZA se esta HOSPEDANDO en mi APAR
 #TomasMazza #LeandroLaSapa #LaGanga #Gym #Streamers
 ```
 
-### Instagram · cuenta `principal` · pendiente de aprobación, **nuevo**
+### Instagram · cuenta `principal` · pendiente de aprobación
 
 ```
 Un gimnasio en Bolivia y una idea: 24 horas entrenando 🏋️‍♂️
