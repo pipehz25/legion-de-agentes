@@ -1,0 +1,89 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-repaso": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Repasemos las fechas",
+        "actual": 0,
+        "palabra_actual": "1929:",
+        "hitos": [
+          { "anio": "1929", "texto": "Máximo en septiembre; pánico en octubre" },
+          { "anio": "1932", "texto": "Punto más bajo: pérdida de 89 %" },
+          { "anio": "1933", "texto": "Uno de cada cuatro, sin empleo en EE. UU." }
+        ]
+      }
+    },
+    "c5-1932": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "1932",
+        "lineas": ["Toca su", "punto más bajo,", "pérdida de 89 %"],
+        "resalta": 2
+      }
+    },
+    "c5-1933": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "En 1933",
+        "cifra": "1 de cada 4",
+        "rotulo": "trabajadores estadounidenses sin empleo",
+        "palabra": "uno"
+      }
+    },
+    "c5-leccion": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "La lección es histórica",
+        "lineas": ["Las grandes caídas", "no suelen ser", "de un solo día"],
+        "resalta": 2
+      }
+    },
+    "c5-casi-tres": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "casi",
+        "valor": 3,
+        "unidad": "años",
+        "rotulo": "duró la caída de la bolsa de 1929"
+      }
+    },
+    "c5-cadena": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Deudas", "palabra": "deudas" },
+          { "texto": "Bancos rotos", "palabra": "bancos" },
+          { "texto": "Menos dinero", "palabra": "dinero" }
+        ]
+      }
+    },
+    "c5-aviso": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Aviso",
+        "fichas": [
+          { "texto": "Contenido educativo", "dibujo": "documento", "palabra": "educativo" },
+          { "texto": "No es asesoría financiera", "dibujo": "balanza", "palabra": "asesoría", "resalta": true }
+        ]
+      }
+    },
+    "c5-comentar": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Dímelo en los comentarios",
+        "lineas": ["¿Qué otra crisis", "del dinero quieres", "que revisemos?"],
+        "resalta": 2,
+        "dibujo": "pluma",
+        "lado_dibujo": "derecha",
+        "palabra_dibujo": "Dímelo"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f31", "escena": "c5-repaso", "cortes": [{ "escena": "c5-1932", "palabra": 17 }, { "escena": "c5-1933", "palabra": 32 }] },
+    { "id": "f32", "escena": "c5-leccion", "cortes": [{ "escena": "c5-casi-tres", "palabra": 14 }, { "escena": "c5-cadena", "palabra": 25 }] },
+    { "id": "f33", "escena": "c5-aviso" },
+    { "id": "f34", "escena": "c5-comentar" }
+  ]
+}

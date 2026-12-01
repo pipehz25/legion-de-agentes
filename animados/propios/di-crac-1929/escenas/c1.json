@@ -1,0 +1,154 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-veinte": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Las acciones", "parecían subir", "sin parar"],
+        "resalta": 2,
+        "calendario": { "arriba": "Los años", "numero": "20", "abajo": "1920s", "lado": "derecha" }
+      }
+    },
+    "c1-dow": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "El índice Dow Jones",
+        "cifras": [
+          { "valor": 63, "unidad": "puntos", "rotulo": "Agosto de 1921", "palabra": "sesenta" },
+          { "valor": 381, "unidad": "puntos", "rotulo": "Septiembre de 1929", "palabra": "trescientos", "resalta": true }
+        ]
+      }
+    },
+    "c1-seis": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Dow Jones, de 1921 a 1929",
+        "lineas": ["De 63 a 381:", "seis veces más"],
+        "resalta": 1
+      }
+    },
+    "c1-credito": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "inversionista",
+        "pose": "senalar",
+        "expresion": "sonrisa",
+        "anios": "Año 1929",
+        "rol": "Ilustración genérica: compraba a crédito",
+        "palabra_anios": "gente",
+        "palabra_rol": "compraba"
+      }
+    },
+    "c1-diez": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Comprar a crédito",
+        "cifras": [
+          { "valor": 10, "unidad": "%", "rotulo": "Lo que ponía el comprador", "palabra": "diez" },
+          { "valor": 90, "unidad": "%", "rotulo": "El resto: prestado", "palabra": "prestado", "resalta": true }
+        ]
+      }
+    },
+    "c1-garantia": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Las acciones", "quedaban como", "garantía"],
+        "resalta": 2,
+        "dibujo": "pluma",
+        "lado_dibujo": "derecha",
+        "palabra_dibujo": "garantía"
+      }
+    },
+    "c1-inventado": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "No es un dato histórico",
+        "lineas": ["Un ejemplo", "inventado"],
+        "resalta": 1
+      }
+    },
+    "c1-cien": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Una compra de cien dólares",
+        "cifras": [
+          { "valor": 100, "moneda": "US$", "rotulo": "En acciones", "palabra": "cien" },
+          { "valor": 10, "moneda": "US$", "rotulo": "De tu bolsillo", "palabra": "diez", "resalta": true },
+          { "valor": 90, "moneda": "US$", "rotulo": "Prestados", "palabra": "noventa" }
+        ]
+      }
+    },
+    "c1-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Ejemplo inventado: piénsalo",
+        "lineas": ["Si el precio baja", "diez por ciento,", "¿cuánto queda?"],
+        "resalta": 2
+      }
+    },
+    "c1-nada": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 0,
+        "contar": false,
+        "moneda": "US$",
+        "rotulo": "Lo que queda de lo que pusiste tú",
+        "palabra": "Nada"
+      }
+    },
+    "c1-deuda": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["La deuda", "sigue ahí"],
+        "resalta": 1,
+        "dibujo": "reloj",
+        "lado_dibujo": "izquierda",
+        "palabra_dibujo": "deuda"
+      }
+    },
+    "c1-arruinado": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "inversionista",
+        "pose": "brazos-cruzados",
+        "expresion": "sorprendido",
+        "anios": "Año 1929",
+        "rol": "Una baja lo arruinaba"
+      }
+    },
+    "c1-gente": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["La bolsa", "estaba llena", "de gente así"],
+        "resalta": 2,
+        "todo_al_inicio": true
+      }
+    },
+    "c1-alza": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Mientras todo subía",
+        "fichas": [
+          { "texto": "Precios al alza", "dibujo": "montana", "palabra": "precios" },
+          { "texto": "Pedir prestado", "dibujo": "documento", "palabra": "pedir" },
+          { "texto": "Parecía seguro", "dibujo": "balanza", "palabra": "parecía", "resalta": true }
+        ]
+      }
+    },
+    "c1-hasta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Sin riesgo,", "hasta que", "dejaron de subir"],
+        "resalta": 2,
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-veinte", "cortes": [{ "escena": "c1-dow", "palabra": 10 }, { "escena": "c1-seis", "palabra": 31 }] },
+    { "id": "f6", "escena": "c1-credito", "cortes": [{ "escena": "c1-diez", "palabra": 8 }, { "escena": "c1-garantia", "palabra": 18 }] },
+    { "id": "f7", "escena": "c1-inventado", "cortes": [{ "escena": "c1-cien", "palabra": 6 }, { "escena": "c1-pregunta", "palabra": 18 }] },
+    { "id": "f8", "escena": "c1-nada", "cortes": [{ "escena": "c1-deuda", "palabra": 16 }, { "escena": "c1-arruinado", "palabra": 26 }] },
+    { "id": "f9", "escena": "c1-gente", "cortes": [{ "escena": "c1-alza", "palabra": 8 }, { "escena": "c1-hasta", "palabra": 17 }] }
+  ]
+}

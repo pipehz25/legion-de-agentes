@@ -1,0 +1,115 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Cómo se pierde", "una fortuna", "en un solo día?"],
+        "resalta": 2
+      }
+    },
+    "c0-piensa": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "inversionista",
+        "pose": "pensar",
+        "expresion": "pensativo",
+        "anios": "Año 1929",
+        "rol": "Ilustración genérica, no una persona real",
+        "palabra_anios": "momento",
+        "palabra_rol": "voz"
+      }
+    },
+    "c0-bolsa": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Crowd outside nyse.jpg",
+        "pie": "Frente a la bolsa, 1929",
+        "insignia": "Nueva York, 1929",
+        "titulo": "La bolsa se derrumbó",
+        "texto": "En pocos días de octubre",
+        "lado": "izquierda",
+        "palabras": { "titulo": "bolsa", "texto": "días" }
+      }
+    },
+    "c0-cafe": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [{ "centro": [-74, 5.5], "ancho": 24 }],
+        "paises": [{ "id": "colombia", "color": "acento2", "opacidad": 0.4, "en": 0.05 }],
+        "rutas": [
+          {
+            "puntos": [[-74, 15], [-74.2, 8.5]],
+            "estilo": "flecha",
+            "color": "alerta",
+            "grosor": 9,
+            "palabra": "llegando",
+            "dur": 0.9
+          }
+        ],
+        "marcas": [
+          { "texto": "Bogotá", "lugar": "bogota", "lado": "derecha", "tam": 38, "en": 0.1 }
+        ],
+        "rotulos": [
+          { "texto": "Los cafetales", "lugar": [-75.6, 3.2], "estilo": "titulo", "tam": 40, "palabra": "cafetales" }
+        ],
+        "cartela": { "titulo": "El golpe de octubre", "sub": "De Wall Street a Colombia", "en": 0.1 }
+      }
+    },
+    "c0-tres-pasos": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Hoy, en tres pasos",
+        "fichas": [
+          { "texto": "Cómo creció", "dibujo": "montana", "palabra": "creció" },
+          { "texto": "Cómo cayó", "dibujo": "derrumbe", "palabra": "cayó", "resalta": true },
+          { "texto": "Cómo cruzó el continente", "dibujo": "tren", "palabra": "cruzó" }
+        ]
+      }
+    },
+    "c0-juegos": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Una adivinanza,", "dos rondas de", "mito o realidad"],
+        "resalta": 2,
+        "dibujo": "balanza",
+        "lado_dibujo": "derecha",
+        "palabra_dibujo": "mito"
+      }
+    },
+    "c0-pausa": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "?",
+        "rotulo": "Una cifra que llega tras una pausa"
+      }
+    },
+    "c0-regla": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "La regla de siempre",
+        "lineas": ["Cada pregunta,", "respóndela", "en voz alta"],
+        "resalta": 2,
+        "dibujo": "reloj",
+        "lado_dibujo": "derecha",
+        "palabra_dibujo": "pregunta,"
+      }
+    },
+    "c0-aviso": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Al final lo repetimos",
+        "fichas": [
+          { "texto": "Esto es historia", "dibujo": "calendario", "palabra": "historia," },
+          { "texto": "No es un consejo", "dibujo": "documento", "palabra": "consejo:", "resalta": true }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-pregunta", "cortes": [{ "escena": "c0-piensa", "palabra": 9 }] },
+    { "id": "f2", "escena": "c0-bolsa", "cortes": [{ "escena": "c0-cafe", "palabra": 20 }] },
+    { "id": "f3", "escena": "c0-tres-pasos", "cortes": [{ "escena": "c0-juegos", "palabra": 19 }, { "escena": "c0-pausa", "palabra": 29 }] },
+    { "id": "f4", "escena": "c0-regla", "cortes": [{ "escena": "c0-aviso", "palabra": 14 }] }
+  ]
+}

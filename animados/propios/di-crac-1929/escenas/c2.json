@@ -1,0 +1,162 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-jueves": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["El jueves", "24 de octubre", "de 1929"],
+        "resalta": 1,
+        "calendario": { "arriba": "Oct", "numero": "24", "abajo": "1929", "lado": "izquierda", "palabra": "24" }
+      }
+    },
+    "c2-doce": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "más de",
+        "valor": 12,
+        "unidad": "millones",
+        "rotulo": "de acciones en un solo día",
+        "palabra": "doce"
+      }
+    },
+    "c2-panico": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Un récord:", "el primer día", "de pánico"],
+        "resalta": 2,
+        "dibujo": "derrumbe",
+        "lado_dibujo": "derecha",
+        "todo_al_inicio": true
+      }
+    },
+    "c2-lunes": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["El Dow cayó", "casi trece", "por ciento"],
+        "resalta": 1,
+        "calendario": { "arriba": "Oct", "numero": "28", "abajo": "lunes", "lado": "derecha", "palabra": "28," }
+      }
+    },
+    "c2-dos-caidas": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Lo que cayó el Dow Jones",
+        "decimales": 1,
+        "cifras": [
+          { "valor": 12.8, "unidad": "% menos", "rotulo": "Lunes 28 de octubre", "en": 0.1, "resalta": true },
+          { "valor": 11.7, "unidad": "% menos", "rotulo": "Martes 29 de octubre", "palabra": "doce", "resalta": true }
+        ]
+      }
+    },
+    "c2-dieciseis": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Martes 29 de octubre",
+        "lineas": ["Más de dieciséis", "millones de", "acciones"],
+        "resalta": 2,
+        "todo_al_inicio": true
+      }
+    },
+    "c2-noviembre": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["A mediados", "de noviembre"],
+        "resalta": 1,
+        "dibujo": "calendario",
+        "lado_dibujo": "derecha",
+        "palabra_dibujo": "noviembre,"
+      }
+    },
+    "c2-mitad": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "casi",
+        "valor": 50,
+        "unidad": "%",
+        "rotulo": "de su valor, a mediados de noviembre",
+        "palabra": "casi"
+      }
+    },
+    "c2-todo": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Perderlo todo", "en cuestión", "de días"],
+        "resalta": 0,
+        "todo_al_inicio": true
+      }
+    },
+    "c2-adivina": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Adivinanza",
+        "lineas": ["Adivina antes", "de que lo diga"],
+        "resalta": 1
+      }
+    },
+    "c2-maxmin": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "El Dow Jones",
+        "actual": 2,
+        "palabra_actual": "punto",
+        "hitos": [
+          { "anio": "Sep 1929", "texto": "Su máximo: unos 381 puntos", "palabra": "máximo" },
+          { "anio": "Oct 1929", "texto": "Estalla el pánico", "palabra": "1929" },
+          { "anio": "Jul 1932", "texto": "Su punto más bajo", "palabra": "punto" }
+        ]
+      }
+    },
+    "c2-porcentaje": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Adivina antes de que lo diga",
+        "lineas": ["¿Qué porcentaje", "de su valor", "había perdido?"],
+        "resalta": 2
+      }
+    },
+    "c2-ochenta": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 89,
+        "unidad": "%",
+        "rotulo": "de su valor, en total",
+        "palabra": "Ochenta"
+      }
+    },
+    "c2-cuarenta": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Su cierre más bajo del siglo veinte",
+        "lineas": ["Cerró en", "41 puntos"],
+        "resalta": 1,
+        "calendario": { "arriba": "Jul", "numero": "8", "abajo": "1932", "lado": "derecha" }
+      }
+    },
+    "c2-dos-extremos": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "El Dow Jones, de 1929 a 1932",
+        "cifras": [
+          { "valor": 381, "unidad": "puntos", "rotulo": "Septiembre de 1929", "en": 0.1 },
+          { "valor": 41, "unidad": "puntos", "rotulo": "Julio de 1932", "palabra": "solo", "resalta": true }
+        ]
+      }
+    },
+    "c2-tres-anos": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Casi tres años,", "y octubre fue", "el primer golpe"],
+        "resalta": 2,
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    { "id": "f10", "escena": "c2-jueves", "cortes": [{ "escena": "c2-doce", "palabra": 9 }, { "escena": "c2-panico", "palabra": 19 }] },
+    { "id": "f11", "escena": "c2-lunes", "cortes": [{ "escena": "c2-dos-caidas", "palabra": 10 }, { "escena": "c2-dieciseis", "palabra": 21 }] },
+    { "id": "f12", "escena": "c2-noviembre", "cortes": [{ "escena": "c2-mitad", "palabra": 8 }, { "escena": "c2-todo", "palabra": 20 }] },
+    { "id": "f13", "escena": "c2-adivina", "cortes": [{ "escena": "c2-maxmin", "palabra": 8 }, { "escena": "c2-porcentaje", "palabra": 24 }] },
+    { "id": "f14", "escena": "c2-ochenta", "cortes": [{ "escena": "c2-cuarenta", "palabra": 8 }] },
+    { "id": "f15", "escena": "c2-dos-extremos", "cortes": [{ "escena": "c2-tres-anos", "palabra": 12 }] }
+  ]
+}
