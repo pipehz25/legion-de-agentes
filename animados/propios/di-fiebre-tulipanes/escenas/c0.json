@@ -1,0 +1,27 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-valia": { "plantilla": "titular", "datos": { "lineas": ["¿Valía un bulbo", "lo que una casa?"], "resalta": 1 } },
+    "c0-pensalo": { "plantilla": "cifra", "datos": { "cifra": "Piénsalo", "contar": false, "rotulo": "La respuesta es más rara que un sí o un no", "palabra": "Piénsalo", "palabra_rotulo": "respuesta" } },
+    "c0-holanda": { "plantilla": "titular", "datos": { "lineas": ["Holanda,", "1637"], "resalta": 1, "insignia": "Una flor, tabernas y un derrumbe" } },
+    "c0-derrumbe": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Derrumbe", "palabra": "derrumbe" },
+      { "texto": "Leyenda", "palabra": "leyenda." },
+      { "texto": "Hechos", "palabra": "pasó" } ] } },
+    "c0-regla": { "plantilla": "titular", "datos": { "lineas": ["Cada pregunta,", "en voz alta"], "resalta": 1, "insignia": "La regla de siempre" } },
+    "c0-hoy": { "plantilla": "linea-tiempo", "datos": { "titulo": "Hoy habrá", "hitos": [
+      { "anio": "1", "texto": "Una adivinanza", "palabra": "adivinanza," },
+      { "anio": "2", "texto": "Un mito o realidad", "palabra": "mito" },
+      { "anio": "3", "texto": "Una cifra tras una pausa", "palabra": "cifra" } ] } },
+    "c0-mackay": { "plantilla": "personaje", "datos": { "personaje": "mackay", "pose": "discurso", "anios": "Libro, 1841", "rol": "Escritor escocés", "palabra_anios": "escritor", "palabra_rol": "escocés" } },
+    "c0-versiones": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "mackay", "pose": "discurso" },
+      "derecha": { "personaje": "goldgar", "pose": "senalar" } } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-valia", "cortes": [{ "escena": "c0-pensalo", "palabra": 13 }] },
+    { "id": "f2", "escena": "c0-holanda", "cortes": [{ "escena": "c0-derrumbe", "palabra": 9 }] },
+    { "id": "f3", "escena": "c0-regla", "cortes": [{ "escena": "c0-hoy", "palabra": 14 }] },
+    { "id": "f4", "escena": "c0-mackay", "cortes": [{ "escena": "c0-versiones", "palabra": 11 }] }
+  ]
+}

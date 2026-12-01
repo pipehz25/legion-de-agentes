@@ -1,0 +1,39 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-invierno": { "plantilla": "titular", "datos": { "lineas": ["¿Cómo se vendían", "en invierno?"], "resalta": 1, "insignia": "Con los bulbos bajo tierra" } },
+    "c2-contratos": { "plantilla": "cifra", "datos": { "cifra": "Contratos", "contar": false, "rotulo": "Entregar en verano, a cierto precio", "palabra": "contratos", "palabra_rotulo": "promesa" } },
+    "c2-donde": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Notario", "palabra": "notario" },
+      { "texto": "Taberna", "palabra": "taberna" },
+      { "texto": "Colegio", "palabra": "colegios." } ] } },
+    "c2-cuota": { "plantilla": "cifra", "datos": { "valor": 2.5, "decimales": 1, "unidad": "por ciento", "antes": "Casi nadie pagó más de", "rotulo": "una pequeña cuota", "palabra": "nadie", "palabra_rotulo": "medio" } },
+    "c2-cadenas": { "plantilla": "titular", "datos": { "lineas": ["Cadenas", "de promesas"], "resalta": 1, "insignia": "Diciembre de 1636 a febrero de 1637" } },
+    "c2-subida": { "plantilla": "cifra", "datos": { "cifra": "Se multiplicaron", "contar": false, "antes": "Las más buscadas", "rotulo": "los precios de esas variedades", "palabra": "precios" } },
+    "c2-adivina": { "plantilla": "titular", "datos": { "lineas": ["Adivina antes", "de que lo diga"], "resalta": 1, "insignia": "Artesano: unos 300 florines al año" } },
+    "c2-escala": { "plantilla": "cifra", "datos": { "titulo": "Artesano contra Viceroy", "cifras": [
+      { "valor": 300, "unidad": "florines", "rotulo": "Sueldo anual de un artesano", "en": 0.05 },
+      { "valor": 3000, "unidad": "florines", "rotulo": "Viceroy, desde", "palabra": "tres" },
+      { "valor": 4200, "unidad": "florines", "rotulo": "Viceroy, hasta", "palabra": "cuatro", "resalta": true } ] } },
+    "c2-cuantos": { "plantilla": "titular", "datos": { "lineas": ["¿Cuántos años", "de sueldo?"], "resalta": 1, "todo_al_inicio": true, "insignia": "Piénsalo en voz alta" } },
+    "c2-diez": { "plantilla": "cifra", "datos": { "valor": 10, "antes": "Más de", "unidad": "años", "rotulo": "de sueldo de un artesano", "palabra": "diez" } },
+    "c2-semper": { "plantilla": "recorte", "datos": { "foto": "File:Semper Augustus Tulip 17th century.jpg", "lado": "derecha", "pie": "Semper Augustus (siglo XVII)", "insignia": "Semper Augustus", "titulo": "El bulbo más famoso", "marca": { "x": 0.5, "y": 0.5, "r": 0.3, "palabra": "famoso," }, "palabras": { "foto": "Semper", "titulo": "famoso," } } },
+    "c2-precios": { "plantilla": "cifra", "datos": { "titulo": "Semper Augustus, según las fuentes", "cifras": [
+      { "valor": 5500, "unidad": "florines", "rotulo": "Venta citada", "palabra": "cinco" },
+      { "valor": 10000, "unidad": "florines", "rotulo": "Hasta, según otras fuentes", "palabra": "diez", "resalta": true } ] } },
+    "c2-ofertas": { "plantilla": "titular", "datos": { "lineas": ["Ofertas y casos", "excepcionales"], "resalta": 1, "insignia": "Las cifras cambian según la fuente" } },
+    "c2-rayadas": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Rayada", "palabra": "rayadas" },
+      { "texto": "Virus", "palabra": "virus," },
+      { "texto": "Casi extinta", "palabra": "casi" } ] } },
+    "c2-mato": { "plantilla": "titular", "datos": { "lineas": ["El virus que las", "hacía hermosas", "terminó matándolas"], "resalta": 2 } }
+  },
+  "frases": [
+    { "id": "f9", "escena": "c2-invierno", "cortes": [{ "escena": "c2-contratos", "palabra": 11 }, { "escena": "c2-donde", "palabra": 24 }] },
+    { "id": "f10", "escena": "c2-cuota", "cortes": [{ "escena": "c2-cadenas", "palabra": 14 }, { "escena": "c2-subida", "palabra": 27 }] },
+    { "id": "f11", "escena": "c2-adivina", "cortes": [{ "escena": "c2-escala", "palabra": 16 }, { "escena": "c2-cuantos", "palabra": 34 }] },
+    { "id": "f12", "escena": "c2-diez" },
+    { "id": "f13", "escena": "c2-semper", "cortes": [{ "escena": "c2-precios", "palabra": 10 }, { "escena": "c2-ofertas", "palabra": 19 }] },
+    { "id": "f14", "escena": "c2-rayadas", "cortes": [{ "escena": "c2-mato", "palabra": 12 }] }
+  ]
+}

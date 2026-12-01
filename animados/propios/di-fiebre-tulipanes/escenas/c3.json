@@ -1,0 +1,31 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-febrero": { "plantilla": "titular", "datos": { "lineas": ["A comienzos de", "febrero de 1637"], "resalta": 1, "dibujo": "derrumbe", "palabra_dibujo": "derrumbaron." } },
+    "c3-tres-feb": { "plantilla": "cifra", "datos": { "cifra": "3 de febrero", "contar": false, "antes": "Una sátira lo ubica el", "rotulo": "en Haarlem, según esa sátira", "en": 0.1, "palabra_rotulo": "Haarlem," } },
+    "c3-subasta": { "plantilla": "fichas", "datos": { "titulo": "En esa subasta", "fichas": [
+      { "texto": "Nadie quiso comprar", "dibujo": "moneda", "palabra": "nadie" },
+      { "texto": "Qué pasó: no se sabe", "dibujo": "calendario", "palabra": "Qué", "resalta": true } ] } },
+
+    "c3-negaron": { "plantilla": "titular", "datos": { "lineas": ["Se negaron a pagar", "lo prometido"], "resalta": 1, "insignia": "Los compradores" } },
+    "c3-dificiles": { "plantilla": "cifra", "datos": { "cifra": "Difíciles", "contar": false, "antes": "Esos contratos eran", "rotulo": "de hacer cumplir", "en": 0.1, "palabra_rotulo": "hacer" } },
+
+    "c3-arreglos": { "plantilla": "titular", "datos": { "lineas": ["Floricultores y", "autoridades"], "resalta": 1, "insignia": "Buscaron arreglos" } },
+    "c3-anular": { "plantilla": "fichas", "datos": { "titulo": "Un arreglo posible", "fichas": [
+      { "texto": "Anular contratos recientes", "dibujo": "documento", "palabra": "anular" },
+      { "texto": "Pagar parte del precio", "dibujo": "moneda", "palabra": "pagando" } ] } },
+    "c3-mayoria": { "plantilla": "cifra", "datos": { "cifra": "La mayoría", "contar": false, "antes": "En la práctica", "rotulo": "nunca se cumplió", "en": 0.1, "palabra_rotulo": "nunca" } },
+    "c3-1639": { "plantilla": "linea-tiempo", "datos": { "titulo": "De la fiebre a los tribunales", "actual": 2, "palabra_actual": "1639.", "hitos": [
+      { "anio": "Dic. 1636", "texto": "Los precios se multiplican" },
+      { "anio": "Feb. 1637", "texto": "Los precios se derrumban" },
+      { "anio": "1639", "texto": "Los tribunales aún ven disputas" } ] } },
+
+    "c3-fin": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Sin entregar", "palabra": "entregar," }, { "texto": "Sin cumplir", "palabra": "incumplidas" }, { "texto": "Reputación", "palabra": "reputaciones" }] } }
+  },
+  "frases": [
+    { "id": "f15", "escena": "c3-febrero", "cortes": [{ "escena": "c3-tres-feb", "palabra": 10 }, { "escena": "c3-subasta", "palabra": 23 }] },
+    { "id": "f16", "escena": "c3-negaron", "cortes": [{ "escena": "c3-dificiles", "palabra": 14 }] },
+    { "id": "f17", "escena": "c3-arreglos", "cortes": [{ "escena": "c3-anular", "palabra": 7 }, { "escena": "c3-mayoria", "palabra": 19 }, { "escena": "c3-1639", "palabra": 27 }] },
+    { "id": "f18", "escena": "c3-fin" }
+  ]
+}
