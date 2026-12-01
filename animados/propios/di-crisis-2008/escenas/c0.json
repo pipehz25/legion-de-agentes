@@ -1,0 +1,31 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Casas que hacen", "temblar bancos?"], "resalta": 1, "insignia": "Una pregunta para ti", "dibujo": "derrumbe", "palabra_dibujo": "temblar" } },
+    "c0-piensa": { "plantilla": "titular", "datos": { "lineas": ["Piénsalo y", "respóndelo", "en voz alta"], "resalta": 2, "insignia": "Tienes unos segundos" } },
+    "c0-fecha": { "plantilla": "titular", "datos": { "lineas": ["El 15 de", "septiembre", "de 2008"], "resalta": 2, "calendario": { "arriba": "Sep", "numero": "15", "abajo": "2008", "lado": "derecha", "palabra": "15" } } },
+    "c0-banco": { "plantilla": "personaje", "datos": { "personaje": "banquero", "pose": "brazos-cruzados", "anios": "Banco de inversión", "rol": "De Nueva York, se declaró en quiebra", "palabra_anios": "banco", "palabra_rol": "Nueva" } },
+    "c0-colombia": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-80, 4.5], "ancho": 34 }],
+      "paises": [{ "id": "colombia", "color": "alerta", "opacidad": 0.45, "palabra": "llegaron" }],
+      "rutas": [{ "puntos": [[-74, 13.5], [-74.08, 5.2]], "estilo": "flecha", "color": "alerta", "grosor": 7, "en": 0.05, "dur": 1.4 }],
+      "marcas": [{ "texto": "Bogotá", "lugar": "bogota", "lado": "derecha", "palabra": "Colombia" }],
+      "cartela": { "titulo": "Las sacudidas llegan", "sub": "Hasta Colombia", "en": 0.05 } } },
+    "c0-pasos": { "plantilla": "fichas", "datos": { "titulo": "Hoy, en tres pasos", "fichas": [
+      { "texto": "Se armó la cadena", "dibujo": "documento", "palabra": "cómo" },
+      { "texto": "Se rompió", "dibujo": "derrumbe", "palabra": "rompió", "resalta": true },
+      { "texto": "Qué vino después", "dibujo": "reloj", "palabra": "vino" } ] } },
+    "c0-promesas": { "plantilla": "cifra", "datos": { "titulo": "Lo que viene", "barras": false, "cifras": [
+      { "valor": 1, "unidad": "adivinanza", "rotulo": "Piensa un número", "palabra": "adivinanza" },
+      { "valor": 2, "unidad": "rondas", "rotulo": "¿Mito o realidad?", "palabra": "dos" },
+      { "valor": 1, "unidad": "cifra", "rotulo": "Llega tras una pausa", "palabra": "cifra" } ] } },
+    "c0-regla": { "plantilla": "titular", "datos": { "lineas": ["Cada pregunta,", "en voz alta"], "resalta": 1, "insignia": "La regla de siempre" } },
+    "c0-historia": { "plantilla": "personaje", "datos": { "personaje": "analista", "pose": "pensar", "anios": "Solo historia", "rol": "No es un consejo de inversión", "palabra_anios": "historia", "palabra_rol": "no" } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-pregunta", "cortes": [{ "escena": "c0-piensa", "palabra": 13 }] },
+    { "id": "f2", "escena": "c0-fecha", "cortes": [{ "escena": "c0-banco", "palabra": 6 }, { "escena": "c0-colombia", "palabra": 17 }] },
+    { "id": "f3", "escena": "c0-pasos", "cortes": [{ "escena": "c0-promesas", "palabra": 20 }] },
+    { "id": "f4", "escena": "c0-regla", "cortes": [{ "escena": "c0-historia", "palabra": 10 }] }
+  ]
+}

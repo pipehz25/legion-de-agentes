@@ -1,0 +1,37 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-hipoteca": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "prestatario", "rol": "Compra una casa con un préstamo", "pose": "neutral", "expresion": "sonrisa" },
+      "derecha": { "personaje": "banquero", "rol": "Presta con la casa de garantía", "pose": "neutral", "expresion": "serio" },
+      "firma": "izquierda", "palabra_firma": "préstamo" } },
+    "c1-doble": { "plantilla": "cifra", "datos": { "cifra": "Más del doble", "contar": false, "antes": "Entre 1998 y 2006", "rotulo": "el precio promedio de las casas en EE. UU." } },
+    "c1-subiendo": { "plantilla": "titular", "datos": { "lineas": ["Los precios", "siguen subiendo"], "resalta": 1, "insignia": "Estados Unidos, años 2000" } },
+    "c1-historial": { "plantilla": "fichas", "datos": { "titulo": "Los bancos también prestaron a...", "fichas": [
+      { "texto": "Poco historial", "dibujo": "documento", "palabra": "poco" },
+      { "texto": "Poca capacidad de pago", "dibujo": "balanza", "palabra": "poca", "resalta": true } ] } },
+    "c1-subprime": { "plantilla": "titular", "datos": { "lineas": ["Préstamos", "subprime"], "resalta": 1, "insignia": "Según la comisión de la crisis", "dibujo": "pluma", "palabra_dibujo": "subprime" } },
+    "c1-600": { "plantilla": "cifra", "datos": { "valor": 600000, "moneda": "US$", "unidad": "millones", "antes": "Unos", "rotulo": "en préstamos subprime, 2006" } },
+    "c1-cadena": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Préstamo", "palabra": "cadena" },
+      { "texto": "Se junta", "palabra": "junt" },
+      { "texto": "Se vende", "palabra": "vend" } ] } },
+    "c1-bonos": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["Bonos respaldados", "por hipotecas"], "resalta": 1, "insignia": "Paquetes de préstamos" } },
+    "c1-calif": { "plantilla": "personaje", "datos": { "personaje": "analista", "pose": "senalar", "anios": "Agencias", "rol": "Calificadoras de riesgo: notas muy altas", "palabra_anios": "agencias", "palabra_rol": "calificadoras" } },
+    "c1-notas": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["Notas de seguridad", "muy altas"], "resalta": 1, "insignia": "A muchos de esos paquetes" } },
+    "c1-cita-calif": { "plantilla": "cita", "datos": { "texto": "Engranajes esenciales de la rueda de la destrucción financiera", "autor": "Comisión (FCIC)", "fuente": "Informe final, 2011 (traducción)" } },
+    "c1-pregunta": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "prestatario", "rol": "Pide el préstamo", "pose": "neutral", "expresion": "pensativo" },
+      "derecha": { "personaje": "banquero", "rol": "Vende el préstamo", "pose": "brazos-cruzados", "expresion": "astuto" } } },
+    "c1-quien": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["¿A quién le", "preocupa que la", "familia pague?"], "resalta": 2, "insignia": "Piénsalo y responde" } },
+    "c1-colapso": { "plantilla": "cita", "datos": { "texto": "Colapso de las normas de crédito", "autor": "Comisión de la crisis (FCIC)", "fuente": "Informe final, 2011 (traducción)" } }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-hipoteca", "cortes": [{ "escena": "c1-doble", "palabra": 17 }] },
+    { "id": "f6", "escena": "c1-subiendo", "cortes": [{ "escena": "c1-historial", "palabra": 8 }, { "escena": "c1-subprime", "palabra": 18 }, { "escena": "c1-600", "palabra": 29 }] },
+    { "id": "f7", "escena": "c1-cadena", "cortes": [{ "escena": "c1-bonos", "palabra": 25 }] },
+    { "id": "f8", "escena": "c1-calif", "cortes": [{ "escena": "c1-notas", "palabra": 11 }, { "escena": "c1-cita-calif", "palabra": 16 }] },
+    { "id": "f9", "escena": "c1-pregunta", "cortes": [{ "escena": "c1-quien", "palabra": 17 }] },
+    { "id": "f10", "escena": "c1-colapso" }
+  ]
+}

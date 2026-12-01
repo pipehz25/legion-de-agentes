@@ -1,0 +1,108 @@
+{
+  "capitulo": "c6",
+  "escenas": {
+    "c6-crac": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Comparado con", "el crac de 1929"],
+        "resalta": 1,
+        "dibujo": "calendario",
+        "palabra_dibujo": "1929:"
+      }
+    },
+    "c6-dinero": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 30,
+        "antes": "cerca de",
+        "unidad": "por ciento",
+        "rotulo": "menos dinero en la economía, de 1930 a 1933",
+        "dibujo": "derrumbe"
+      }
+    },
+    "c6-fed": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "La Reserva Federal, en 2008",
+        "fichas": [
+          { "texto": "Tasa casi a cero", "dibujo": "reloj", "palabra": "bajó" },
+          { "texto": "Compró activos", "dibujo": "documento", "palabra": "compró" }
+        ]
+      }
+    },
+    "c6-fechas": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Repasemos las fechas",
+        "actual": 2,
+        "palabra_actual": "quiebra",
+        "hitos": [
+          { "anio": "2006", "texto": "Los precios de las casas llegan a su máximo", "palabra": "2006:" },
+          { "anio": "mar. 2008", "texto": "Bear Stearns, vendido a JPMorgan Chase", "palabra": "Marzo" },
+          { "anio": "sep. 2008", "texto": "Quiebra de Lehman Brothers (día 15)", "palabra": "septiembre" }
+        ]
+      }
+    },
+    "c6-fechas2": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Y después",
+        "barras": false,
+        "cifras": [
+          { "cifra": "3 oct. 2008", "rotulo": "El rescate", "palabra": "3" },
+          { "cifra": "Jun. 2009", "rotulo": "Termina la recesión", "palabra": "Junio", "resalta": true }
+        ]
+      }
+    },
+    "c6-leccion": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["La lección", "es histórica"],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c6-cadena": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Préstamo", "palabra": "préstamo" },
+          { "texto": "Paquete", "palabra": "empaqueta" },
+          { "texto": "Reventa", "palabra": "revende" }
+        ]
+      }
+    },
+    "c6-aviso": {
+      "plantilla": "cita",
+      "datos": {
+        "texto": "Contenido educativo, no es asesoría financiera",
+        "autor": "Aviso",
+        "medallon": false
+      }
+    },
+    "c6-comentar": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Qué otra crisis", "o historia del", "dinero revisamos?"],
+        "resalta": 2,
+        "insignia": "Con datos"
+      }
+    },
+    "c6-turno": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "Tu turno",
+        "contar": false,
+        "rotulo": "Dímelo en los comentarios",
+        "en": 0.05
+      }
+    }
+  },
+  "frases": [
+    { "id": "f28", "escena": "c6-crac", "cortes": [{ "escena": "c6-dinero", "palabra": 7 }, { "escena": "c6-fed", "palabra": 23 }] },
+    { "id": "f29", "escena": "c6-fechas", "cortes": [{ "escena": "c6-fechas2", "palabra": 26 }] },
+    { "id": "f30", "escena": "c6-leccion", "cortes": [{ "escena": "c6-cadena", "palabra": 5 }] },
+    { "id": "f31", "escena": "c6-aviso" },
+    { "id": "f32", "escena": "c6-comentar", "cortes": [{ "escena": "c6-turno", "palabra": 12 }] }
+  ]
+}

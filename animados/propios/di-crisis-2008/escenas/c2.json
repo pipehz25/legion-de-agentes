@@ -1,0 +1,28 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-max": { "plantilla": "linea-tiempo", "datos": { "titulo": "Precios de las casas en EE. UU.", "actual": 1, "palabra_actual": "tocaron", "hitos": [
+      { "anio": "1998", "texto": "Los precios empiezan a subir" },
+      { "anio": "2006", "texto": "Máximo de los precios de las casas" },
+      { "anio": "2007-2011", "texto": "Caen más de una quinta parte" } ] } },
+    "c2-cae": { "plantilla": "cifra", "datos": { "valor": 20, "unidad": "%", "antes": "Más de una quinta parte", "rotulo": "cayeron los precios de 2007 a 2011", "dibujo": "derrumbe" } },
+    "c2-salida": { "plantilla": "titular", "datos": { "lineas": ["Contaba con vender", "más caro:", "sin salida"], "resalta": 2, "insignia": "Precios a la baja" } },
+    "c2-casa": { "plantilla": "recorte", "datos": { "foto": "File:Foreclosure Deserted House.jpeg", "pie": "Casa abandonada tras una ejecución", "insignia": "Ejecución hipotecaria", "titulo": "Aumentan las ejecuciones", "texto": "Los bonos respaldados por ellas pierden valor", "lado": "izquierda", "palabras": { "foto": "ejecuciones", "titulo": "ejecuciones", "texto": "bonos" } } },
+    "c2-nadie": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["Nadie sabía", "cuántos bonos", "tenía cada banco"], "resalta": 2, "insignia": "La duda se extiende" } },
+    "c2-congelo": { "plantilla": "fichas", "datos": { "titulo": "La cadena se traba", "fichas": [
+      { "texto": "Desconfianza", "dibujo": "balanza", "palabra": "desconfianza" },
+      { "texto": "Crédito congelado", "dibujo": "reloj", "palabra": "congel", "resalta": true },
+      { "texto": "Préstamos de emergencia", "dibujo": "documento", "palabra": "creó" } ] } },
+    "c2-marzo": { "plantilla": "titular", "datos": { "lineas": ["En marzo", "de 2008"], "resalta": 1, "calendario": { "arriba": "Mar", "numero": "16", "abajo": "2008", "lado": "derecha", "palabra": "marzo" } } },
+    "c2-venta": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "banquero", "nombre": "Bear Stearns", "rol": "Banco de inversión, vendido", "expresion": "serio" },
+      "derecha": { "personaje": "analista", "nombre": "JPMorgan Chase", "rol": "Comprador, con ayuda de la Fed", "expresion": "neutral" },
+      "firma": "izquierda", "palabra_firma": "vendido" } }
+  },
+  "frases": [
+    { "id": "f11", "escena": "c2-max", "cortes": [{ "escena": "c2-cae", "palabra": 16 }] },
+    { "id": "f12", "escena": "c2-salida", "cortes": [{ "escena": "c2-casa", "palabra": 10 }] },
+    { "id": "f13", "escena": "c2-nadie", "cortes": [{ "escena": "c2-congelo", "palabra": 11 }] },
+    { "id": "f14", "escena": "c2-marzo", "cortes": [{ "escena": "c2-venta", "palabra": 8 }] }
+  ]
+}

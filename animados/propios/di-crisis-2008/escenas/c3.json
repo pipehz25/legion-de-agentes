@@ -1,0 +1,30 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-verano": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["Verano de 2008:", "el gobierno toma", "el control"], "resalta": 2, "insignia": "Estados Unidos" } },
+    "c3-control": { "plantilla": "cifra", "datos": { "titulo": "Las dos grandes hipotecarias", "barras": false, "cifras": [
+      { "cifra": "Fannie Mae", "contar": false, "rotulo": "Bajo control del gobierno", "palabra": "Fannie" },
+      { "cifra": "Freddie Mac", "contar": false, "rotulo": "Bajo control del gobierno", "palabra": "Freddie", "resalta": true } ] } },
+    "c3-lunes": { "plantilla": "titular", "datos": { "lineas": ["Lunes", "15 de septiembre"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "lunes" } },
+    "c3-r1-titulo": { "plantilla": "titular", "datos": { "lineas": ["¿Mito o", "realidad?"], "resalta": 1, "insignia": "Primera ronda" } },
+    "c3-r1-afirma": { "plantilla": "cita", "datos": { "personaje": "banquero", "expresion": "serio", "texto": "El gobierno rescató a Lehman Brothers, como ayudó con Bear Stearns", "autor": "Ronda 1", "fuente": "Afirmación a verificar", "rol": "Ilustración genérica" } },
+    "c3-r1-urna": { "plantilla": "cifra", "datos": { "titulo": "Ronda 1: tú decides", "barras": false, "cifras": [
+      { "cifra": "Mito", "rotulo": "Opción 1", "en": 0.15 },
+      { "cifra": "Realidad", "rotulo": "Opción 2", "en": 0.55 } ] } },
+    "c3-r1-veredicto": { "plantilla": "titular", "datos": { "lineas": ["Veredicto:", "mito"], "resalta": 1, "insignia": "Primera ronda" } },
+    "c3-activos": { "plantilla": "cifra", "datos": { "valor": 600000, "moneda": "US$", "unidad": "millones", "antes": "Más de", "rotulo": "en activos de Lehman Brothers", "palabra": "600.000" } },
+    "c3-sin-rescate": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["La mayor quiebra", "de la historia", "de EE. UU."], "resalta": 0, "insignia": "Sin rescate federal" } },
+    "c3-dow": { "plantilla": "cifra", "datos": { "valor": 500, "antes": "Más de", "unidad": "puntos", "rotulo": "cayó el Dow Jones ese día" } },
+    "c3-semana": { "plantilla": "linea-tiempo", "datos": { "titulo": "La semana de Lehman", "actual": 2, "palabra_actual": "Reserva", "hitos": [
+      { "anio": "Marzo", "texto": "Bear Stearns, vendido a JPMorgan Chase" },
+      { "anio": "15 sept.", "texto": "Lehman Brothers se declara en quiebra" },
+      { "anio": "16 sept.", "texto": "La Reserva Federal sostiene a AIG" } ] } },
+    "c3-sistema": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["Unas hipotecas,", "una crisis", "de todo el sistema"], "resalta": 2 } }
+  },
+  "frases": [
+    { "id": "f15", "escena": "c3-verano", "cortes": [{ "escena": "c3-control", "palabra": 10 }, { "escena": "c3-lunes", "palabra": 21 }] },
+    { "id": "f16", "escena": "c3-r1-titulo", "cortes": [{ "escena": "c3-r1-afirma", "palabra": 6 }, { "escena": "c3-r1-urna", "palabra": "fin" }] },
+    { "id": "f17", "escena": "c3-r1-veredicto", "cortes": [{ "escena": "c3-activos", "palabra": 6 }, { "escena": "c3-sin-rescate", "palabra": 16 }, { "escena": "c3-dow", "palabra": 30 }] },
+    { "id": "f18", "escena": "c3-semana", "cortes": [{ "escena": "c3-sistema", "palabra": 15 }] }
+  ]
+}

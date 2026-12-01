@@ -1,0 +1,114 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-congreso": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["El Congreso", "aprueba el rescate"],
+        "resalta": 1,
+        "calendario": { "arriba": "Octubre", "numero": "3", "abajo": "2008", "lado": "derecha", "palabra": "octubre" }
+      }
+    },
+    "c4-tarp": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Programa TARP, en dólares",
+        "cifras": [
+          { "valor": 700000, "moneda": "US$", "unidad": "millones", "rotulo": "Autorizado en octubre de 2008", "en": 0.02 },
+          { "valor": 475000, "moneda": "US$", "unidad": "millones", "rotulo": "Después de la reducción", "palabra": "475.000", "resalta": true }
+        ]
+      }
+    },
+    "c4-fed": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["La Reserva Federal", "baja su tasa"],
+        "resalta": 1,
+        "dibujo": "reloj",
+        "palabra_dibujo": "Reserva"
+      }
+    },
+    "c4-tasa": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Tasa de la Reserva Federal",
+        "decimales": 1,
+        "barras": false,
+        "cifras": [
+          { "valor": 4.5, "unidad": "por ciento", "rotulo": "Finales de 2007", "en": 0.02 },
+          { "cifra": "Casi cero", "rotulo": "Finales de 2008", "palabra": "casi", "resalta": true }
+        ]
+      }
+    },
+    "c4-adivina": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "analista",
+        "nombre": "Analista",
+        "pose": "pensar",
+        "expresion": "pensativo",
+        "anios": "Desempleo",
+        "rol": "Adivina el número"
+      }
+    },
+    "c4-menos5": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "Menos de 5 %",
+        "contar": false,
+        "rotulo": "Desempleo antes de la crisis",
+        "en": 0.05
+      }
+    },
+    "c4-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Hasta qué", "porcentaje llegó", "a subir?"],
+        "resalta": 2,
+        "insignia": "Piensa un número",
+        "dibujo": "reloj",
+        "palabra_dibujo": "Piensa"
+      }
+    },
+    "c4-diez": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 10,
+        "unidad": "por ciento",
+        "rotulo": "Desempleo en su punto más alto",
+        "palabra": "Diez",
+        "palabra_rotulo": "ciento"
+      }
+    },
+    "c4-meses": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "La recesión",
+        "actual": 2,
+        "palabra_actual": "junio",
+        "hitos": [
+          { "anio": "2007", "texto": "Empieza en diciembre", "palabra": "diciembre" },
+          { "anio": "18 meses", "texto": "Duró en total", "palabra": "2007" },
+          { "anio": "2009", "texto": "Termina en junio", "palabra": "junio" }
+        ]
+      }
+    },
+    "c4-pib": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 4.3,
+        "decimales": 1,
+        "antes": "cayó",
+        "unidad": "por ciento",
+        "rotulo": "La más honda desde la Segunda Guerra",
+        "dibujo": "derrumbe"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f19", "escena": "c4-congreso", "cortes": [{ "escena": "c4-tarp", "palabra": 13 }] },
+    { "id": "f20", "escena": "c4-fed", "cortes": [{ "escena": "c4-tasa", "palabra": 8 }] },
+    { "id": "f21", "escena": "c4-adivina", "cortes": [{ "escena": "c4-menos5", "palabra": 14 }, { "escena": "c4-pregunta", "palabra": 22 }] },
+    { "id": "f22", "escena": "c4-diez", "cortes": [{ "escena": "c4-meses", "palabra": 8 }, { "escena": "c4-pib", "palabra": 16 }] }
+  ]
+}
