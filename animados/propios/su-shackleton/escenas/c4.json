@@ -1,0 +1,52 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-elefante": { "plantilla": "recorte", "datos": {
+      "foto": "File:South - the story of Shackleton's last expedition, 1914-1917 - The first landing ever made on Elephant Island, April 15, 1916.jpg",
+      "pie": "Primer desembarco en la isla Elefante (1916)", "insignia": "Isla Elefante, 1916",
+      "titulo": "Nadie los iba a encontrar", "texto": "Un islote helado, lejos de todas las rutas",
+      "lado": "izquierda", "palabras": { "foto": "isla", "titulo": "nadie", "texto": "nadie" } } },
+    "c4-shackleton": { "plantilla": "personaje", "datos": {
+      "personaje": "shackleton", "anios": "1916", "rol": "Fue a buscar ayuda" } },
+    "c4-bote": { "plantilla": "fichas", "datos": {
+      "titulo": "Salida del James Caird",
+      "foto": "File:LaunchingTheJamesCaird2.jpg", "foto_pie": "El James Caird sale de la isla Elefante (1916)",
+      "fichas": [
+        { "texto": "24 de abril de 1916", "dibujo": "calendario", "palabra": "24" },
+        { "texto": "James Caird: 7 metros", "dibujo": "barco", "palabra": "James" },
+        { "texto": "Seis hombres a bordo", "dibujo": "bandera", "palabra": "cinco", "resalta": true } ] } },
+    "c4-wild": { "plantilla": "personaje", "datos": {
+      "personaje": "wild", "anios": "1916", "rol": "Al mando de los 22", "palabra_rol": "Los" } },
+    "c4-distancia": { "plantilla": "cifra", "datos": {
+      "valor": 1300, "unidad": "kilómetros", "antes": "unos", "rotulo": "de océano helado", "dibujo": "barco",
+      "contar": true } },
+    "c4-pregunta": { "plantilla": "titular", "datos": {
+      "lineas": ["¿Cuánto", "tardaron?"], "resalta": 1, "insignia": "Adivina antes de que lo diga",
+      "dibujo": "reloj", "palabra_dibujo": "tardaron" } },
+    "c4-dias": { "plantilla": "linea-tiempo", "datos": {
+      "titulo": "Más de dos semanas en el mar", "actual": 2, "palabra_actual": "10",
+      "hitos": [
+        { "anio": "15 abr", "texto": "Los 28 llegan a la isla Elefante" },
+        { "anio": "24 abr", "texto": "El James Caird sale con seis hombres" },
+        { "anio": "10 may", "texto": "Tocan tierra en Georgia del Sur, del lado equivocado" } ] } },
+    "c4-montanas": { "plantilla": "fichas", "datos": {
+      "titulo": "Entre ellos y la ayuda",
+      "fichas": [
+        { "texto": "Balleneras: costa norte", "dibujo": "barco", "palabra": "balleneras" },
+        { "texto": "Montañas", "dibujo": "montana", "palabra": "montañas" },
+        { "texto": "Glaciares sin cruzar", "dibujo": "derrumbe", "palabra": "glaciares", "resalta": true } ] } },
+    "c4-tres": { "plantilla": "cifra", "datos": {
+      "valor": 36, "unidad": "horas", "rotulo": "a pie: Shackleton, Worsley y Crean", "dibujo": "montana" } },
+    "c4-stromness": { "plantilla": "titular", "datos": {
+      "lineas": ["Llegan a", "Stromness"], "resalta": 1,
+      "calendario": { "arriba": "Mayo", "numero": "20", "abajo": "1916", "lado": "derecha", "palabra": "20" } } }
+  },
+  "frases": [
+    { "id": "f22", "escena": "c4-elefante", "cortes": [ { "escena": "c4-shackleton", "palabra": 11 } ] },
+    { "id": "f23", "escena": "c4-bote", "cortes": [ { "escena": "c4-wild", "palabra": 19 } ] },
+    { "id": "f24", "escena": "c4-distancia", "cortes": [ { "escena": "c4-pregunta", "palabra": 10 } ] },
+    { "id": "f25", "escena": "c4-dias" },
+    { "id": "f26", "escena": "c4-montanas" },
+    { "id": "f27", "escena": "c4-tres", "cortes": [ { "escena": "c4-stromness", "palabra": 15 } ] }
+  ]
+}

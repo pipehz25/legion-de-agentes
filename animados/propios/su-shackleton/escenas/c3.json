@@ -1,0 +1,26 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-oceano": { "plantilla": "titular", "datos": { "lineas": ["Campamento", "Océano"], "resalta": 1, "insignia": "Junto al barco", "todo_al_inicio": true, "dibujo": "bandera", "palabra_dibujo": "Primero" } },
+    "c3-botes": { "plantilla": "fichas", "datos": { "titulo": "Caminar hacia tierra", "fichas": [ { "texto": "Arrastrar los botes", "dibujo": "barco", "palabra": "caminar" }, { "texto": "No lo lograron", "dibujo": "montana", "palabra": "no", "resalta": true } ] } },
+    "c3-jefe": { "plantilla": "personaje", "datos": { "personaje": "shackleton", "pose": "senalar", "anios": "Plan B", "rol": "Monta el Campamento Paciencia", "palabra_anios": "Entonces", "palabra_rol": "Campamento" } },
+    "c3-norte": { "plantilla": "titular", "datos": { "lineas": ["Dejar que el", "hielo los lleve", "al norte"], "resalta": 2, "insignia": "Campamento Paciencia", "todo_al_inicio": true, "dibujo": "reloj", "palabra_dibujo": "simple" } },
+    "c3-tres-meses": { "plantilla": "cifra", "datos": { "valor": 3, "antes": "más de", "unidad": "meses", "rotulo": "en el Campamento Paciencia", "dibujo": "calendario", "decimales": 0 } },
+    "c3-dormir": { "plantilla": "titular", "datos": { "lineas": ["¿Dormir sobre", "un pedazo", "de hielo?"], "resalta": 2, "insignia": "Piénsalo un momento", "dibujo": "montana", "palabra_dibujo": "hielo" } },
+    "c3-botes-mar": { "plantilla": "vehiculo", "datos": { "tipo": "barco", "anio": "1916", "rotulo": "Tres botes salvavidas", "detalle": "Al mar el 9 de abril", "palabras": { "anio": "1916", "entra": "abril", "rotulo": "subieron", "detalle": "tres" } } },
+    "c3-bloques": { "plantilla": "titular", "datos": { "lineas": ["Entre bloques", "de hielo"], "resalta": 1, "insignia": "Abril de 1916", "dibujo": "barco", "palabra_dibujo": "bloques" } },
+    "c3-elefante": { "plantilla": "recorte", "datos": { "foto": "File:South - the story of Shackleton's last expedition, 1914-1917 - The first landing ever made on Elephant Island, April 15, 1916.jpg", "pie": "Primer desembarco en la isla Elefante (Hurley)", "insignia": "15 de abril de 1916", "titulo": "Isla Elefante", "texto": "Deshabitada y lejos de las rutas de los barcos", "lado": "derecha", "palabras": { "foto": "llegaron", "titulo": "Elefante", "texto": "deshabitada" } } },
+    "c3-cuantos-dias": { "plantilla": "titular", "datos": { "lineas": ["¿Cuántos días", "sin pisar", "tierra firme?"], "resalta": 0, "insignia": "Adivina", "dibujo": "reloj", "palabra_dibujo": "días" } },
+    "c3-recorrido": { "plantilla": "linea-tiempo", "datos": { "titulo": "Desde Georgia del Sur", "actual": 2,"hitos": [ { "anio": "5 dic 1914", "texto": "Salen de Georgia del Sur" }, { "anio": "27 oct 1915", "texto": "Abandonan el barco" }, { "anio": "15 abr 1916", "texto": "Llegan a la isla Elefante" } ] } },
+    "c3-497": { "plantilla": "cifra", "datos": { "valor": 497, "unidad": "días", "rotulo": "sin tocar tierra firme", "dibujo": "calendario", "decimales": 0 } }
+  },
+  "frases": [
+    { "id": "f15", "escena": "c3-oceano", "cortes": [ { "escena": "c3-botes", "palabra": 9 } ] },
+    { "id": "f16", "escena": "c3-jefe", "cortes": [ { "escena": "c3-norte", "palabra": 6 } ] },
+    { "id": "f17", "escena": "c3-tres-meses" },
+    { "id": "f18", "escena": "c3-dormir" },
+    { "id": "f19", "escena": "c3-botes-mar", "cortes": [ { "escena": "c3-bloques", "palabra": 12 }, { "escena": "c3-elefante", "palabra": 21 } ] },
+    { "id": "f20", "escena": "c3-cuantos-dias", "cortes": [ { "escena": "c3-recorrido", "palabra": "fin" } ] },
+    { "id": "f21", "escena": "c3-497" }
+  ]
+}

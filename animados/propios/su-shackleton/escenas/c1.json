@@ -1,0 +1,25 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-zarpa": { "plantilla": "vehiculo", "datos": { "tipo": "barco", "anio": "1914", "rotulo": "El Endurance zarpa", "detalle": "Sale de Plymouth, Inglaterra", "palabras": { "anio": "Agosto", "entra": "zarpa", "rotulo": "Endurance", "detalle": "zarpa" } } },
+    "c1-plan": { "plantilla": "titular", "datos": { "lineas": ["Cruzar la", "Antártida", "a pie"], "resalta": 2, "insignia": "Un plan enorme", "dibujo": "montana", "palabra_dibujo": "cruzar" } },
+    "c1-costas": { "plantilla": "fichas", "datos": { "titulo": "De un mar a otro", "fichas": [ { "texto": "Mar de Weddell", "dibujo": "barco", "en": 0.1 }, { "texto": "Polo sur", "dibujo": "montana", "palabra": "pasando", "resalta": true }, { "texto": "Mar de Ross", "dibujo": "barco", "palabra": "Ross" } ] } },
+    "c1-dos-grupos": { "plantilla": "cifra", "datos": { "valor": 2, "unidad": "grupos", "rotulo": "uno a cada lado del continente", "dibujo": "bandera", "decimales": 0 } },
+    "c1-depositos": { "plantilla": "fichas", "datos": { "titulo": "El grupo del mar de Ross", "fichas": [ { "texto": "Depósitos de comida", "dibujo": "bandera", "palabra": "depósitos" }, { "texto": "Para el final del camino", "dibujo": "reloj", "palabra": "final", "resalta": true } ] } },
+    "c1-mito": { "plantilla": "titular", "datos": { "lineas": ["¿Mito o", "realidad?"], "resalta": 1, "insignia": "Tú decides", "dibujo": "balanza", "palabra_dibujo": "realidad" } },
+    "c1-anuncio": { "plantilla": "cita", "datos": { "texto": "Se buscan hombres para viaje peligroso, regreso dudoso", "autor": "Atribuido a Shackleton", "fuente": "Mito: nunca se halló", "medallon": false } },
+    "c1-veredicto": { "plantilla": "titular", "datos": { "lineas": ["Veredicto:", "mito"], "resalta": 1, "insignia": "Hasta donde se sabe", "dibujo": "documento", "palabra_dibujo": "anuncio" } },
+    "c1-leyenda": { "plantilla": "fichas", "datos": { "titulo": "Lo que dicen las fuentes", "fichas": [ { "texto": "Nunca se halló impreso", "dibujo": "documento", "en": 0.3 }, { "texto": "Los historiadores: leyenda", "dibujo": "pluma", "palabra": "leyenda", "resalta": true } ] } },
+    "c1-tres-dias": { "plantilla": "titular", "datos": { "lineas": ["Lo curioso", "sí está", "documentado"], "resalta": 2, "insignia": "Buenos Aires, 1914", "calendario": { "arriba": "Día", "numero": "3", "abajo": "de viaje", "lado": "derecha", "palabra": "Tres" } } },
+    "c1-polizon": { "plantilla": "personaje", "datos": { "personaje": "blackborow", "anios": "Polizón", "rol": "Lo rechazaron por ser tan joven", "palabra_anios": "polizón", "palabra_rol": "joven" } },
+    "c1-veintiocho": { "plantilla": "cifra", "datos": { "valor": 28, "unidad": "hombres", "rotulo": "a bordo del Endurance", "dibujo": "barco", "decimales": 0 } },
+    "c1-georgia": { "plantilla": "titular", "datos": { "lineas": ["Última tierra", "en mucho", "tiempo"], "resalta": 0, "insignia": "Isla Georgia del Sur", "calendario": { "arriba": "Dic", "numero": "5", "abajo": "1914", "lado": "derecha", "palabra": "diciembre" } } }
+  },
+  "frases": [
+    { "id": "f4", "escena": "c1-zarpa", "cortes": [ { "escena": "c1-plan", "palabra": 8 }, { "escena": "c1-costas", "palabra": 19 } ] },
+    { "id": "f5", "escena": "c1-dos-grupos", "cortes": [ { "escena": "c1-depositos", "palabra": 13 } ] },
+    { "id": "f6", "escena": "c1-mito", "cortes": [ { "escena": "c1-anuncio", "palabra": 13 }, { "escena": "c1-veredicto", "palabra": 23 }, { "escena": "c1-leyenda", "palabra": 33 } ] },
+    { "id": "f7", "escena": "c1-tres-dias", "cortes": [ { "escena": "c1-polizon", "palabra": 16 } ] },
+    { "id": "f8", "escena": "c1-veintiocho", "cortes": [ { "escena": "c1-georgia", "palabra": 9 } ] }
+  ]
+}

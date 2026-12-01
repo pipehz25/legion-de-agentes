@@ -1,0 +1,50 @@
+{
+  "capitulo": "c6",
+  "escenas": {
+    "c6-perdido": { "plantilla": "recorte", "datos": {
+      "foto": "File:Endurance Final Sinking.jpg",
+      "pie": "El Endurance antes de hundirse", "insignia": "Endurance, 1915",
+      "titulo": "Perdido más de cien años", "texto": "Nadie sabía dónde estaba exactamente",
+      "lado": "derecha", "palabras": { "foto": "Endurance?", "titulo": "cien", "texto": "nadie" } } },
+    "c6-hallazgo": { "plantilla": "titular", "datos": {
+      "lineas": ["Mar de", "Weddell"], "resalta": 1,
+      "calendario": { "arriba": "Marzo", "numero": "5", "abajo": "2022", "lado": "izquierda", "palabra": "5" } } },
+    "c6-seis-km": { "plantilla": "cifra", "datos": {
+      "valor": 6, "unidad": "kilómetros", "antes": "unos", "rotulo": "de donde se calculaba el hundimiento",
+      "palabra": "seis" } },
+    "c6-pregunta": { "plantilla": "titular", "datos": {
+      "lineas": ["¿A qué", "profundidad?"], "resalta": 1, "insignia": "Piénsalo" } },
+    "c6-profundidad": { "plantilla": "cifra", "datos": {
+      "valor": 3008, "unidad": "metros", "rotulo": "de profundidad", "palabra": "tres" } },
+    "c6-nombre": { "plantilla": "titular", "datos": {
+      "lineas": ["Casi entero:", "se lee su nombre"], "resalta": 1, "insignia": "En la popa", "dibujo": "barco",
+      "palabra_dibujo": "Endurance." } },
+    "c6-protegido": { "plantilla": "fichas", "datos": {
+      "titulo": "Un sitio histórico protegido",
+      "fichas": [
+        { "texto": "Sitio histórico", "dibujo": "documento", "palabra": "histórico" },
+        { "texto": "Tratado Antártico", "dibujo": "bandera", "palabra": "Tratado", "resalta": true } ] } },
+    "c6-meta": { "plantilla": "titular", "datos": {
+      "lineas": ["Nunca cruzaron", "la Antártida"], "resalta": 1, "insignia": "La meta que no se cumplió",
+      "dibujo": "montana", "palabra_dibujo": "Antártida." } },
+    "c6-vivos": { "plantilla": "cifra", "datos": {
+      "valor": 28, "unidad": "de 28", "rotulo": "Todos volvieron vivos", "dibujo": "bandera" } },
+    "c6-decision": { "plantilla": "titular", "datos": {
+      "lineas": ["¿Qué decisión", "los salvó?"], "resalta": 1, "insignia": "Ahora te toca a ti", "todo_al_inicio": true } },
+    "c6-opciones": { "plantilla": "fichas", "datos": {
+      "titulo": "Te leo en los comentarios",
+      "fichas": [
+        { "texto": "Salir en el bote", "dibujo": "barco", "palabra": "Salir" },
+        { "texto": "Esperar sobre el hielo", "dibujo": "reloj", "palabra": "esperar" },
+        { "texto": "No rendirse con el rescate", "dibujo": "bandera", "palabra": "rendirse" } ] } }
+  },
+  "frases": [
+    { "id": "f36", "escena": "c6-perdido" },
+    { "id": "f37", "escena": "c6-hallazgo", "cortes": [ { "escena": "c6-seis-km", "palabra": 17 } ] },
+    { "id": "f38", "escena": "c6-pregunta" },
+    { "id": "f39", "escena": "c6-profundidad", "cortes": [ { "escena": "c6-nombre", "palabra": 9 } ] },
+    { "id": "f40", "escena": "c6-protegido" },
+    { "id": "f41", "escena": "c6-meta", "cortes": [ { "escena": "c6-vivos", "palabra": 10 } ] },
+    { "id": "f42", "escena": "c6-decision", "cortes": [ { "escena": "c6-opciones", "palabra": 11 } ] }
+  ]
+}

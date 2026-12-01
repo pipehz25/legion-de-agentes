@@ -1,0 +1,67 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-botes": { "plantilla": "titular", "datos": {
+      "lineas": ["Dos botes", "boca abajo"], "resalta": 1, "insignia": "Su casa en la isla Elefante",
+      "dibujo": "barco", "palabra_dibujo": "botes" } },
+    "c5-intentos": { "plantilla": "personaje", "datos": {
+      "personaje": "shackleton", "anios": "1916", "rol": "Intentó volver por ellos", "palabra_rol": "Shackleton" } },
+    "c5-tres-veces": { "plantilla": "cifra", "datos": {
+      "valor": 3, "unidad": "veces", "rotulo": "lo frenó el hielo, con tres barcos", "dibujo": "barco" } },
+    "c5-quien": { "plantilla": "titular", "datos": {
+      "lineas": ["¿Quién los", "sacó de allí?"], "resalta": 1, "insignia": "No fue un barco británico",
+      "dibujo": "pluma", "palabra_dibujo": "británico" } },
+    "c5-yelcho": { "plantilla": "vehiculo", "datos": {
+      "tipo": "barco", "anio": "1916", "rotulo": "El Yelcho", "detalle": "Remolcador de la Armada de Chile",
+      "foto": "File:Relieving of marooned men by Chilean tug Yelcho, 1916 - photographer Frank Hurley (8725114142).jpg",
+      "foto_pie": "El Yelcho en la isla Elefante (1916)",
+      "palabras": { "anio": "Yelcho", "entra": "Yelcho", "rotulo": "Yelcho", "detalle": "remolcador", "foto": "Armada" } } },
+    "c5-pardo": { "plantilla": "personaje", "datos": {
+      "personaje": "pardo", "anios": "1916", "rol": "Piloto de la Armada de Chile",
+      "palabra_rol": "piloto" } },
+    "c5-vivos": { "plantilla": "titular", "datos": {
+      "lineas": ["Los veintidós,", "vivos"], "resalta": 1,
+      "calendario": { "arriba": "Más de", "numero": "4", "abajo": "meses", "lado": "derecha", "palabra": "cuatro" } } },
+    "c5-veintiocho": { "plantilla": "cifra", "datos": {
+      "titulo": "La respuesta de la primera pregunta",
+      "cifras": [
+        { "valor": 28, "unidad": "hombres", "rotulo": "Salieron en el Endurance", "en": 0.1 },
+        { "valor": 28, "unidad": "hombres", "rotulo": "Volvieron", "palabra": "volvieron", "resalta": true } ] } },
+    "c5-repaso-titulo": { "plantilla": "titular", "datos": {
+      "lineas": ["Repaso", "rápido"], "resalta": 1, "insignia": "Dilo en voz alta",
+      "dibujo": "reloj", "palabra_dibujo": "alta" } },
+    "c5-repaso": { "plantilla": "linea-tiempo", "datos": {
+      "titulo": "De la pérdida al rescate", "actual": 3, "palabra_actual": "30",
+      "hitos": [
+        { "anio": "1915", "texto": "Se hunde el barco" },
+        { "anio": "15 abr", "texto": "Llegan a la isla Elefante", "palabra": "15" },
+        { "anio": "20 may", "texto": "Llegan a Stromness", "palabra": "20" },
+        { "anio": "30 ago", "texto": "El rescate", "palabra": "30" } ] } },
+    "c5-mito": { "plantilla": "fichas", "datos": {
+      "titulo": "En la expedición no murió nadie",
+      "fichas": [
+        { "texto": "Mito", "dibujo": "balanza", "en": 0.1 },
+        { "texto": "Realidad", "dibujo": "documento", "palabra": "realidad" } ] } },
+    "c5-ross": { "plantilla": "titular", "datos": {
+      "lineas": ["Veredicto:", "mito"], "resalta": 1, "insignia": "Mar de Ross, otro lado del continente",
+      "dibujo": "cruz", "palabra_dibujo": "Mito." } },
+    "c5-tres-muertos": { "plantilla": "fichas", "datos": {
+      "titulo": "Murieron tres hombres",
+      "fichas": [
+        { "texto": "Aeneas Mackintosh", "dibujo": "cruz", "palabra": "Aeneas" },
+        { "texto": "Victor Hayward", "dibujo": "cruz", "palabra": "Victor" },
+        { "texto": "Arnold Spencer-Smith", "dibujo": "cruz", "palabra": "Arnold" } ] } },
+    "c5-recordar": { "plantilla": "titular", "datos": {
+      "lineas": ["Merecen ser", "recordados"], "resalta": 1, "todo_al_inicio": true, "dibujo": "documento", "palabra_dibujo": "recordados" } }
+  },
+  "frases": [
+    { "id": "f28", "escena": "c5-botes" },
+    { "id": "f29", "escena": "c5-intentos", "cortes": [ { "escena": "c5-tres-veces", "palabra": 9 } ] },
+    { "id": "f30", "escena": "c5-quien" },
+    { "id": "f31", "escena": "c5-yelcho", "cortes": [ { "escena": "c5-pardo", "palabra": 13 } ] },
+    { "id": "f32", "escena": "c5-vivos", "cortes": [ { "escena": "c5-veintiocho", "palabra": 13 } ] },
+    { "id": "f33", "escena": "c5-repaso-titulo", "cortes": [ { "escena": "c5-repaso", "palabra": 11 } ] },
+    { "id": "f34", "escena": "c5-mito", "cortes": [ { "escena": "c5-ross", "palabra": 11 }, { "escena": "c5-tres-muertos", "palabra": 24 } ] },
+    { "id": "f35", "escena": "c5-recordar" }
+  ]
+}

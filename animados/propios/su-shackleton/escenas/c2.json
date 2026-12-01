@@ -1,0 +1,25 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-atrapado": { "plantilla": "vehiculo", "datos": { "tipo": "barco", "anio": "1915", "rotulo": "El hielo se cierra", "detalle": "Mar de Weddell, enero", "palabras": { "anio": "1915", "entra": "cerró", "rotulo": "hielo", "detalle": "Weddell" } } },
+    "c2-sin-salida": { "plantilla": "titular", "datos": { "lineas": ["Atrapado:", "sin avanzar", "ni volver"], "resalta": 0, "insignia": "Enero de 1915", "dibujo": "barco", "palabra_dibujo": "quedó" } },
+    "c2-invierno": { "plantilla": "recorte", "datos": { "foto": "File:Endurance night 1915 SLNSW.jpg", "pie": "De noche, 1915 (Hurley)", "insignia": "Invierno antártico", "titulo": "El hielo se movía", "texto": "Y se llevaba el barco con él", "lado": "derecha", "palabras": { "foto": "hielo", "titulo": "movía", "texto": "arrastraba" } } },
+    "c2-esperar": { "plantilla": "fichas", "datos": { "titulo": "Seguían a bordo", "fichas": [ { "texto": "Esperar", "dibujo": "reloj", "en": 0.1 }, { "texto": "Que el mar se abriera", "dibujo": "barco", "palabra": "que", "resalta": true } ] } },
+    "c2-adivina": { "plantilla": "titular", "datos": { "lineas": ["¿Cuántos meses", "aguantó", "el barco?"], "resalta": 0, "insignia": "Adivina", "dibujo": "calendario", "palabra_dibujo": "meses" } },
+    "c2-linea": { "plantilla": "linea-tiempo", "datos": { "titulo": "El barco atrapado", "actual": 1,"hitos": [ { "anio": "Ene 1915", "texto": "El hielo atrapa el Endurance" }, { "anio": "Invierno", "texto": "El barco sigue a la deriva" }, { "anio": "¿Cuándo?", "texto": "Tienen que abandonarlo" } ] } },
+    "c2-nueve": { "plantilla": "cifra", "datos": { "valor": 9, "antes": "más de", "unidad": "meses", "rotulo": "atrapado; el 27 de octubre lo dejan", "dibujo": "calendario", "decimales": 0 } },
+    "c2-presion": { "plantilla": "fichas", "datos": { "titulo": "La presión del hielo", "fichas": [ { "texto": "Barco muy dañado", "dibujo": "derrumbe", "en": 0.1 }, { "texto": "A vivir sobre el hielo", "dibujo": "montana", "palabra": "vivir", "resalta": true } ] } },
+    "c2-hundido": { "plantilla": "recorte", "datos": { "foto": "File:Endurance Final Sinking.jpg", "pie": "Antes de hundirse (1915)", "insignia": "21 de noviembre", "titulo": "El Endurance se hunde", "texto": "Foto de Hurley", "lado": "izquierda", "palabras": { "titulo": "Endurance", "texto": "hundió" } } },
+    "c2-hurley": { "plantilla": "personaje", "datos": { "personaje": "hurley", "pose": "pensar", "anios": "Fotógrafo", "rol": "Rescató sus placas de vidrio del barco", "palabra_anios": "fotógrafo", "palabra_rol": "rescatado" } },
+    "c2-placas": { "plantilla": "cifra", "datos": { "valor": 120, "antes": "unas", "unidad": "placas", "rotulo": "escogidas con Shackleton", "dibujo": "documento", "decimales": 0 } },
+    "c2-fotos": { "plantilla": "tablero", "datos": { "personajes": ["hurley"], "papeles": [ { "foto": "File:Endurance night 1915 SLNSW.jpg", "pie": "El Endurance de noche (Hurley, 1915)" }, { "foto": "File:Endurance Final Sinking.jpg", "pie": "Sus restos, poco antes de hundirse (Hurley)" } ], "titulo": "Gracias a esa decisión", "palabras": { "personajes": "Las", "papeles": "demás", "hilos": "fotos", "titulo": "gracias" } } }
+  },
+  "frases": [
+    { "id": "f9", "escena": "c2-atrapado", "cortes": [ { "escena": "c2-sin-salida", "palabra": 15 } ] },
+    { "id": "f10", "escena": "c2-invierno", "cortes": [ { "escena": "c2-esperar", "palabra": 15 } ] },
+    { "id": "f11", "escena": "c2-adivina", "cortes": [ { "escena": "c2-linea", "palabra": 8 } ] },
+    { "id": "f12", "escena": "c2-nueve", "cortes": [ { "escena": "c2-presion", "palabra": 13 } ] },
+    { "id": "f13", "escena": "c2-hundido", "cortes": [ { "escena": "c2-hurley", "palabra": 9 }, { "escena": "c2-placas", "palabra": 24 } ] },
+    { "id": "f14", "escena": "c2-fotos" }
+  ]
+}
