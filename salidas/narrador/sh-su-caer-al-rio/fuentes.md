@@ -1,0 +1,8 @@
+# Fuentes: ¿Qué hacer si caes a un río con corriente?
+
+- **Postura defensiva si se cae en aguas rápidas: de espaldas, pies apuntando río abajo y en la superficie, para poder empujarse contra los obstáculos** — National Park Service (EE. UU.), Yosemite, «Water Safety» (https://www.nps.gov/yose/planyourvisit/watersafety.htm)
+- **«Point your feet downstream so you can push off of obstacles and avoid foot entrapment»; «Float on your back and keep your feet and stomach up»; «Don't panic»** — National Park Service (EE. UU.), Upper Delaware, «River Safety» (https://www.nps.gov/upde/planyourvisit/river-safety.htm)
+- **No ponerse de pie en rápidos («Do not stand in rapids»): el pie puede quedar atrapado entre rocas sumergidas** — National Park Service (EE. UU.), Upper Delaware, «River Safety» (https://www.nps.gov/upde/planyourvisit/river-safety.htm)
+- **No nadar contra la corriente; «Backstroke and let the current take you to shore»** — National Park Service (EE. UU.), Upper Delaware, «River Safety» (https://www.nps.gov/upde/planyourvisit/river-safety.htm)
+- **Probablemente no podrás nadar hacia la orilla o alejarte de un peligro más rápido que la corriente; chaleco salvavidas adecuado a la actividad como mínimo absoluto** — National Park Service (EE. UU.), Yosemite, «Water Safety» (https://www.nps.gov/yose/planyourvisit/watersafety.htm)
+- **123 es la línea de emergencias en Colombia; sirve para reportar situaciones de riesgo o emergencia** — Alcaldía de Bogotá, «Te contamos para qué sirve la Línea de Emergencias 123 y en cuáles casos llamar» (https://bogota.gov.co/mi-ciudad/seguridad/para-que-sirve-la-linea-123-de-emergencias-y-cuando-llamar-en-bogota)
