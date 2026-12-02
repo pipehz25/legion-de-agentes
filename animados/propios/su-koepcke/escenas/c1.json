@@ -1,0 +1,177 @@
+{
+ "capitulo": "c1",
+ "escenas": {
+  "c1-juliane": {
+   "plantilla": "personaje",
+   "datos": {
+    "personaje": "juliane",
+    "anios": "Lima, 1954",
+    "rol": "Hija de dos zoólogos alemanes",
+    "palabra_anios": "Koepcke",
+    "palabra_rol": "Sus"
+   }
+  },
+  "c1-padres": {
+   "plantilla": "dos-personajes",
+   "datos": {
+    "izquierda": {
+     "personaje": "maria",
+     "rol": "Estudiaba las aves de Perú"
+    },
+    "derecha": {
+     "personaje": "hans",
+     "rol": "Zoólogo"
+    }
+   }
+  },
+  "c1-panguana": {
+   "plantilla": "recorte",
+   "datos": {
+    "foto": "File:Panguana-1971.jpg",
+    "pie": "La estación Panguana en 1971",
+    "insignia": "1968",
+    "titulo": "Nace Panguana",
+    "texto": "Una estación de investigación en la selva",
+    "lado": "izquierda",
+    "palabras": {
+     "titulo": "Panguana,",
+     "texto": "estación"
+    }
+   }
+  },
+  "c1-catorce": {
+   "plantilla": "cifra",
+   "datos": {
+    "valor": 14,
+    "unidad": "años",
+    "rotulo": "tenía Juliane al mudarse a la selva",
+    "dibujo": "calendario"
+   }
+  },
+  "c1-selva": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "Panguana, por dentro",
+    "foto": "File:Panguana-Lupuna-2008-2.jpg",
+    "foto_pie": "Una lupuna, árbol de Panguana (2008)",
+    "fichas": [
+     {
+      "texto": "Árboles gigantes",
+      "dibujo": "montana",
+      "palabra": "árboles"
+     },
+     {
+      "texto": "Ríos",
+      "dibujo": "lluvia",
+      "palabra": "ríos"
+     },
+     {
+      "texto": "Animales",
+      "dibujo": "mosquito",
+      "palabra": "animales,",
+      "resalta": true
+     }
+    ]
+   }
+  },
+  "c1-despues": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "Años después,",
+     "le salvaría la vida"
+    ],
+    "resalta": 1
+   }
+  },
+  "c1-colegio": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "Diciembre de 1971",
+     "Termina el colegio"
+    ],
+    "resalta": 1,
+    "dibujo": "documento",
+    "palabra_dibujo": "colegio"
+   }
+  },
+  "c1-rumbo": {
+   "plantilla": "dos-personajes",
+   "datos": {
+    "izquierda": {
+     "personaje": "juliane",
+     "rol": "Terminó el colegio"
+    },
+    "derecha": {
+     "personaje": "maria",
+     "rol": "Su madre"
+    }
+   }
+  },
+  "c1-vuelo24": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "Un vuelo",
+     "para el 24"
+    ],
+    "resalta": 1,
+    "todo_al_inicio": true,
+    "calendario": {
+     "arriba": "Dic",
+     "numero": "24",
+     "abajo": "1971",
+     "lado": "derecha",
+     "palabra": "24"
+    }
+   }
+  }
+ },
+ "frases": [
+  {
+   "id": "f4",
+   "escena": "c1-juliane",
+   "cortes": [
+    {
+     "escena": "c1-padres",
+     "palabra": 12
+    }
+   ]
+  },
+  {
+   "id": "f5",
+   "escena": "c1-panguana",
+   "cortes": [
+    {
+     "escena": "c1-catorce",
+     "palabra": 12
+    }
+   ]
+  },
+  {
+   "id": "f6",
+   "escena": "c1-selva",
+   "cortes": [
+    {
+     "escena": "c1-despues",
+     "palabra": 14
+    }
+   ]
+  },
+  {
+   "id": "f7",
+   "escena": "c1-colegio",
+   "cortes": [
+    {
+     "escena": "c1-rumbo",
+     "palabra": 9
+    },
+    {
+     "escena": "c1-vuelo24",
+     "palabra": 20
+    }
+   ]
+  }
+ ]
+}

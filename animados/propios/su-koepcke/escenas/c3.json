@@ -1,0 +1,148 @@
+{
+ "capitulo": "c3",
+ "escenas": {
+  "c3-navidad": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "Mañana de Navidad,",
+     "sola"
+    ],
+    "resalta": 1,
+    "calendario": {
+     "arriba": "Dic",
+     "numero": "25",
+     "abajo": "1971",
+     "lado": "derecha",
+     "palabra": "Navidad,"
+    }
+   }
+  },
+  "c3-estado": {
+   "plantilla": "personaje",
+   "datos": {
+    "personaje": "juliane",
+    "anios": "17 años",
+    "rol": "Clavícula rota y sin sus gafas",
+    "palabra_anios": "Tenía",
+    "palabra_rol": "clavícula"
+   }
+  },
+  "c3-llamo": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "Llamó a su madre,",
+     "nadie respondió"
+    ],
+    "resalta": 1
+   }
+  },
+  "c3-caramelos": {
+   "plantilla": "cifra",
+   "datos": {
+    "cifra": "1",
+    "unidad": "bolsa",
+    "rotulo": "de caramelos, casi lo único que comió",
+    "contar": false
+   }
+  },
+  "c3-helis": {
+   "plantilla": "recorte",
+   "datos": {
+    "foto": "File:View of Pachitea river.jpg",
+    "pie": "Selva del Pachitea (2014), cuenca de la zona",
+    "insignia": "Selva espesa",
+    "titulo": "Los helicópteros",
+    "texto": "Nadie podía verla desde arriba",
+    "lado": "derecha",
+    "palabras": {
+     "titulo": "helicópteros",
+     "texto": "nadie"
+    }
+   }
+  },
+  "c3-mito": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "¿Mito o realidad? «Su peor enemiga»",
+    "fichas": [
+     {
+      "texto": "Mito",
+      "dibujo": "balanza",
+      "palabra": "Mito"
+     },
+     {
+      "texto": "Realidad",
+      "dibujo": "balanza",
+      "palabra": "realidad?"
+     }
+    ]
+   }
+  },
+  "c3-veredicto": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "MITO",
+     "según ella misma"
+    ],
+    "resalta": 0
+   }
+  },
+  "c3-padres": {
+   "plantilla": "dos-personajes",
+   "datos": {
+    "izquierda": {
+     "personaje": "maria",
+     "rol": "Su madre"
+    },
+    "derecha": {
+     "personaje": "hans",
+     "rol": "Su padre"
+    }
+   }
+  }
+ },
+ "frases": [
+  {
+   "id": "f14",
+   "escena": "c3-navidad",
+   "cortes": [
+    {
+     "escena": "c3-estado",
+     "palabra": 10
+    }
+   ]
+  },
+  {
+   "id": "f15",
+   "escena": "c3-llamo",
+   "cortes": [
+    {
+     "escena": "c3-caramelos",
+     "palabra": 7
+    }
+   ]
+  },
+  {
+   "id": "f16",
+   "escena": "c3-helis"
+  },
+  {
+   "id": "f17",
+   "escena": "c3-mito",
+   "pausa_despues": 3
+  },
+  {
+   "id": "f18",
+   "escena": "c3-veredicto",
+   "cortes": [
+    {
+     "escena": "c3-padres",
+     "palabra": 16
+    }
+   ]
+  }
+ ]
+}

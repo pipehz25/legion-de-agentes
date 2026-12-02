@@ -1,0 +1,236 @@
+{
+ "capitulo": "c2",
+ "escenas": {
+  "c2-vuelo": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "Vuelo 508",
+     "de LANSA"
+    ],
+    "resalta": 1
+   }
+  },
+  "c2-electra": {
+   "plantilla": "recorte",
+   "datos": {
+    "foto": "File:Lockheed L-188 Electra Eastern Air Lines.jpg",
+    "pie": "Otro Electra (Eastern, 1978), no el del vuelo 508",
+    "insignia": "Lima a Pucallpa",
+    "titulo": "Un Lockheed Electra",
+    "texto": "Salió con varias horas de retraso",
+    "lado": "izquierda",
+    "palabras": {
+     "titulo": "Lockheed",
+     "texto": "Ese"
+    }
+   }
+  },
+  "c2-tormenta": {
+   "plantilla": "fichas",
+   "datos": {
+    "fichas": [
+     {
+      "texto": "Faltaba poco",
+      "dibujo": "reloj",
+      "palabra": "Faltaba"
+     },
+     {
+      "texto": "Una tormenta muy fuerte",
+      "dibujo": "lluvia",
+      "palabra": "tormenta",
+      "resalta": true
+     }
+    ]
+   }
+  },
+  "c2-rayo": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "Relámpagos",
+     "y un rayo en un ala"
+    ],
+    "resalta": 1,
+    "dibujo": "lluvia",
+    "palabra_dibujo": "rayo"
+   }
+  },
+  "c2-hacia": {
+   "plantilla": "mapa",
+   "datos": {
+    "vistas": [
+     {
+      "centro": [
+       -75.5,
+       -9
+      ],
+      "ancho": 20
+     }
+    ],
+    "marcas": [
+     {
+      "texto": "Pucallpa",
+      "lugar": [
+       -74.55,
+       -8.38
+      ],
+      "lado": "derecha",
+      "tam": 32,
+      "en": 0.05
+     }
+    ],
+    "rutas": [
+     {
+      "puntos": [
+       [
+        -76.6,
+        -10.6
+       ],
+       [
+        -74.9,
+        -8.9
+       ]
+      ],
+      "estilo": "flecha",
+      "color": "acento",
+      "en": 0.3,
+      "dur": 2.4
+     }
+    ],
+    "rotulos": [
+     {
+      "texto": "Tormenta",
+      "lugar": [
+       -74.2,
+       -9.7
+      ],
+      "estilo": "titulo",
+      "tam": 44,
+      "en": 0.3
+     }
+    ],
+    "cartela": {
+     "titulo": "Investigación peruana",
+     "sub": "Siguieron volando hacia la tormenta",
+     "en": 0.1
+    }
+   }
+  },
+  "c2-partio": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "El avión",
+     "se partió en el aire"
+    ],
+    "resalta": 1,
+    "todo_al_inicio": true
+   }
+  },
+  "c2-cita": {
+   "plantilla": "cita",
+   "datos": {
+    "personaje": "maria",
+    "texto": "Este es el fin, se acabó",
+    "fuente": "Relato de Juliane Koepcke",
+    "rol": "Su madre"
+   }
+  },
+  "c2-pregunta": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "¿Desde qué altura",
+     "cayó Juliane?"
+    ],
+    "resalta": 1
+   }
+  },
+  "c2-cifra": {
+   "plantilla": "cifra",
+   "datos": {
+    "valor": 3000,
+    "antes": "unos",
+    "unidad": "metros",
+    "rotulo": "según la mayoría de los relatos",
+    "contar": true
+   }
+  },
+  "c2-freno": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "Lo que se cree que frenó el golpe",
+    "fichas": [
+     {
+      "texto": "La fila de asientos",
+      "dibujo": "derrumbe",
+      "palabra": "fila"
+     },
+     {
+      "texto": "Las copas de los árboles",
+      "dibujo": "montana",
+      "palabra": "copas"
+     },
+     {
+      "texto": "Nadie sabe cómo sobrevivió",
+      "dibujo": "documento",
+      "palabra": "nadie",
+      "resalta": true
+     }
+    ]
+   }
+  }
+ },
+ "frases": [
+  {
+   "id": "f8",
+   "escena": "c2-vuelo",
+   "cortes": [
+    {
+     "escena": "c2-electra",
+     "palabra": 8
+    }
+   ]
+  },
+  {
+   "id": "f9",
+   "escena": "c2-tormenta",
+   "cortes": [
+    {
+     "escena": "c2-rayo",
+     "palabra": 17
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "escena": "c2-hacia",
+   "cortes": [
+    {
+     "escena": "c2-partio",
+     "palabra": 11
+    }
+   ]
+  },
+  {
+   "id": "f11",
+   "escena": "c2-cita"
+  },
+  {
+   "id": "f12",
+   "escena": "c2-pregunta",
+   "pausa_despues": 3
+  },
+  {
+   "id": "f13",
+   "escena": "c2-cifra",
+   "cortes": [
+    {
+     "escena": "c2-freno",
+     "palabra": 11
+    }
+   ]
+  }
+ ]
+}

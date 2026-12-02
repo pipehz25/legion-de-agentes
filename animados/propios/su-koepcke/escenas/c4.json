@@ -1,0 +1,65 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-padres": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "maria", "rol": "Ornitóloga: su madre", "expresion": "sonrisa" },
+      "derecha": { "personaje": "hans", "rol": "Zoólogo: su padre", "expresion": "pensativo" } } },
+    "c4-recuerdo": { "plantilla": "fichas", "datos": {
+      "titulo": "Lo que recordó de sus padres",
+      "foto": "File:View of Pachitea river.jpg", "foto_pie": "Río Pachitea: la zona, no su ruta",
+      "fichas": [
+        { "texto": "Ríos cada vez mayores", "dibujo": "lluvia", "palabra": "agua" },
+        { "texto": "En la orilla, gente", "dibujo": "barco", "palabra": "orilla", "resalta": true } ] } },
+    "c4-curso": { "plantilla": "titular", "datos": {
+      "insignia": "Siguió el agua",
+      "lineas": ["Arroyo,", "quebrada,", "río"], "resalta": 2,
+      "dibujo": "lluvia", "palabra_dibujo": "arroyo" } },
+    "c4-juliane-agua": { "plantilla": "personaje", "datos": {
+      "personaje": "juliane", "pose": "senalar", "expresion": "serio",
+      "rol": "Caminaba y nadaba", "palabra_rol": "Caminaba",
+      "anios": "Durante días", "palabra_anios": "Durante" } },
+    "c4-pasajeros": { "plantilla": "titular", "datos": {
+      "insignia": "Con respeto",
+      "lineas": ["Otros pasajeros", "no sobrevivieron"], "resalta": 1,
+      "dibujo": "montana", "palabra_dibujo": "sobrevivido." } },
+    "c4-madre": { "plantilla": "personaje", "datos": {
+      "personaje": "maria", "expresion": "serio",
+      "anios": "Su madre", "rol": "No estaba entre ellos", "palabra_rol": "Buscó" } },
+    "c4-cuantos": { "plantilla": "titular", "datos": {
+      "insignia": "Piénsalo",
+      "lineas": ["¿Cuántos días", "sola?"], "resalta": 1,
+      "dibujo": "reloj", "todo_al_inicio": true } },
+    "c4-diez": { "plantilla": "cifra", "datos": {
+      "valor": 10, "antes": "unos", "unidad": "días",
+      "rotulo": "sola, hasta la primera señal", "dibujo": "calendario" } },
+    "c4-barca": { "plantilla": "fichas", "datos": {
+      "titulo": "En la orilla del río",
+      "foto": "File:Panguana-2004-1.JPG", "foto_pie": "Choza en Panguana, 2004 (ilustrativa)",
+      "fichas": [
+        { "texto": "Una barca amarrada", "dibujo": "barco", "palabra": "barca" },
+        { "texto": "Refugio de trabajadores", "dibujo": "montana", "palabra": "refugio", "resalta": true } ] } },
+    "c4-herida": { "plantilla": "titular", "datos": {
+      "insignia": "Sin más detalles",
+      "lineas": ["Una herida", "muy infectada"], "resalta": 1,
+      "dibujo": "lluvia", "todo_al_inicio": true } },
+    "c4-padre": { "plantilla": "personaje", "datos": {
+      "personaje": "hans", "expresion": "pensativo",
+      "anios": "Su padre", "rol": "Zoólogo", "palabra_rol": "Zoólogo" } },
+    "c4-recurso": { "plantilla": "titular", "datos": {
+      "insignia": "No es consejo de salud",
+      "lineas": ["Un recurso", "desesperado,", "no un remedio"], "resalta": 2,
+      "dibujo": "balanza", "todo_al_inicio": true } },
+    "c4-noche": { "plantilla": "titular", "datos": {
+      "lineas": ["Agotada,", "pasó allí", "la noche"], "resalta": 2,
+      "dibujo": "reloj", "palabra_dibujo": "noche." } }
+  },
+  "frases": [
+    { "id": "f19", "escena": "c4-padres", "cortes": [{ "escena": "c4-recuerdo", "palabra": 10 }] },
+    { "id": "f20", "escena": "c4-curso", "cortes": [{ "escena": "c4-juliane-agua", "palabra": 14 }] },
+    { "id": "f21", "escena": "c4-pasajeros", "cortes": [{ "escena": "c4-madre", "palabra": 11 }] },
+    { "id": "f22", "escena": "c4-cuantos" },
+    { "id": "f23", "escena": "c4-diez", "cortes": [{ "escena": "c4-barca", "palabra": 9 }] },
+    { "id": "f24", "escena": "c4-herida", "cortes": [{ "escena": "c4-padre", "palabra": 7 }, { "escena": "c4-recurso", "palabra": 24 }] },
+    { "id": "f25", "escena": "c4-noche" }
+  ]
+}

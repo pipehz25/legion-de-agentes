@@ -1,0 +1,224 @@
+{
+ "capitulo": "c0",
+ "tarjeta": false,
+ "escenas": {
+  "c0-nochebuena": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "Nochebuena",
+     "de 1971"
+    ],
+    "resalta": 1,
+    "todo_al_inicio": true,
+    "calendario": {
+     "arriba": "Dic",
+     "numero": "24",
+     "abajo": "1971",
+     "lado": "derecha",
+     "palabra": "1971."
+    }
+   }
+  },
+  "c0-ruta": {
+   "plantilla": "mapa",
+   "datos": {
+    "vistas": [
+     {
+      "centro": [
+       -76,
+       -9
+      ],
+      "ancho": 26
+     }
+    ],
+    "marcas": [
+     {
+      "texto": "Lima",
+      "lugar": [
+       -77.04,
+       -12.05
+      ],
+      "lado": "derecha",
+      "tam": 34,
+      "en": 0.05
+     },
+     {
+      "texto": "Pucallpa",
+      "lugar": [
+       -74.55,
+       -8.38
+      ],
+      "lado": "derecha",
+      "tam": 34,
+      "palabra": "selva"
+     }
+    ],
+    "rutas": [
+     {
+      "puntos": [
+       [
+        -77.04,
+        -12.05
+       ],
+       [
+        -74.55,
+        -8.38
+       ]
+      ],
+      "estilo": "flecha",
+      "color": "acento",
+      "en": 0.3,
+      "dur": 2.5
+     }
+    ],
+    "rotulos": [
+     {
+      "texto": "Perú",
+      "lugar": [
+       -75.5,
+       -6
+      ],
+      "estilo": "pais",
+      "tam": 56,
+      "en": 0
+     }
+    ],
+    "cartela": {
+     "titulo": "Perú, 1971",
+     "sub": "Un vuelo de Lima a Pucallpa",
+     "en": 0.1
+    }
+   }
+  },
+  "c0-pregunta": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "¿Cuántas personas",
+     "sobrevivieron?"
+    ],
+    "resalta": 1
+   }
+  },
+  "c0-promesa": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "Una historia real",
+     "del vuelo 508"
+    ],
+    "resalta": 1,
+    "todo_al_inicio": true,
+    "dibujo": "documento",
+    "palabra_dibujo": "real"
+   }
+  },
+  "c0-joven": {
+   "plantilla": "personaje",
+   "datos": {
+    "personaje": "juliane",
+    "anios": "17 años",
+    "rol": "Atravesó sola la Amazonía hasta hallar ayuda",
+    "palabra_anios": "diecisiete",
+    "palabra_rol": "atravesó"
+   }
+  },
+  "c0-juego": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "Lo que vas a hacer",
+    "fichas": [
+     {
+      "texto": "Adivinar cifras",
+      "dibujo": "balanza",
+      "palabra": "adivinar"
+     },
+     {
+      "texto": "Mito o realidad",
+      "dibujo": "documento",
+      "palabra": "mito"
+     },
+     {
+      "texto": "Repasar las fechas",
+      "dibujo": "calendario",
+      "palabra": "repasar",
+      "resalta": true
+     }
+    ]
+   }
+  },
+  "c0-fuentes": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "De dónde sale",
+    "fichas": [
+     {
+      "texto": "Registros oficiales",
+      "dibujo": "documento",
+      "palabra": "registros"
+     },
+     {
+      "texto": "Su propio relato",
+      "dibujo": "pluma",
+      "palabra": "ella"
+     }
+    ]
+   }
+  },
+  "c0-real": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "No es una guía",
+     "Es lo que vivió",
+     "una persona real"
+    ],
+    "resalta": 2,
+    "todo_al_inicio": true,
+    "dibujo": "montana"
+   }
+  }
+ },
+ "frases": [
+  {
+   "id": "f1",
+   "escena": "c0-nochebuena",
+   "cortes": [
+    {
+     "escena": "c0-ruta",
+     "palabra": 10
+    },
+    {
+     "escena": "c0-pregunta",
+     "palabra": 25
+    }
+   ],
+   "pausa_despues": 3
+  },
+  {
+   "id": "f2",
+   "escena": "c0-promesa",
+   "cortes": [
+    {
+     "escena": "c0-joven",
+     "palabra": 13
+    },
+    {
+     "escena": "c0-juego",
+     "palabra": 25
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "escena": "c0-fuentes",
+   "cortes": [
+    {
+     "escena": "c0-real",
+     "palabra": 18
+    }
+   ]
+  }
+ ]
+}
