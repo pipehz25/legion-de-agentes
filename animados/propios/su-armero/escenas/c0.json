@@ -1,0 +1,226 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-fecha": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Un volcán de Colombia",
+          "hace erupción"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true,
+        "calendario": {
+          "arriba": "Nov",
+          "numero": "13",
+          "abajo": "1985",
+          "lado": "derecha",
+          "palabra": "Trece"
+        }
+      }
+    },
+    "c0-mapa": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [
+          {
+            "centro": [
+              -80,
+              4.5
+            ],
+            "ancho": 34,
+            "en": 0,
+            "dur": 1.5
+          },
+          {
+            "centro": [
+              -75.1,
+              4.8
+            ],
+            "ancho": 4.2,
+            "en": 0.35
+          }
+        ],
+        "paises": [
+          {
+            "id": "colombia",
+            "color": "acento2",
+            "opacidad": 0.25,
+            "en": 0
+          }
+        ],
+        "marcas": [
+          {
+            "texto": "Nevado del Ruiz",
+            "lugar": [
+              -75.32,
+              4.895
+            ],
+            "lado": "izquierda",
+            "tam": 30,
+            "palabra": "erupción"
+          },
+          {
+            "texto": "Armero",
+            "lugar": [
+              -74.9,
+              4.97
+            ],
+            "lado": "derecha",
+            "palabra": "pueblo"
+          }
+        ],
+        "rutas": [
+          {
+            "puntos": [
+              [
+                -75.32,
+                4.895
+              ],
+              [
+                -74.9,
+                4.97
+              ]
+            ],
+            "estilo": "flecha",
+            "color": "acento",
+            "grosor": 8,
+            "palabra": "lodo",
+            "dur": 1.5
+          }
+        ],
+        "cartela": {
+          "titulo": "13 de noviembre de 1985",
+          "sub": "Del volcán al pueblo, unas dos horas",
+          "palabra": "volcán"
+        }
+      }
+    },
+    "c0-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Se pudo evitar",
+          "esta tragedia?"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true,
+        "dibujo": "balanza",
+        "lado_dibujo": "derecha",
+        "palabra_dibujo": "evitar"
+      }
+    },
+    "c0-respuesta": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Guarda tu respuesta",
+        "fichas": [
+          {
+            "texto": "Sí, se pudo evitar",
+            "dibujo": "balanza",
+            "en": 0.3
+          },
+          {
+            "texto": "No se pudo evitar",
+            "dibujo": "montana",
+            "en": 0.45
+          },
+          {
+            "texto": "Al final la comparamos",
+            "dibujo": "reloj",
+            "palabra": "final",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c0-cifra": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 20000,
+        "antes": "más de",
+        "rotulo": "personas murieron en Armero",
+        "dibujo": "bandera"
+      }
+    },
+    "c0-respeto": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Cómo se cuenta esta historia",
+        "fichas": [
+          {
+            "texto": "Con respeto a las víctimas",
+            "dibujo": "bandera",
+            "palabra": "respeto"
+          },
+          {
+            "texto": "Informes, no rumores",
+            "dibujo": "documento",
+            "palabra": "informes,",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c0-cadena": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Adivinar",
+            "palabra": "adivinar"
+          },
+          {
+            "texto": "Votar",
+            "palabra": "votar"
+          },
+          {
+            "texto": "Repasar",
+            "palabra": "repasar"
+          }
+        ],
+        "anios": [
+          "1985"
+        ],
+        "palabra_atras": "aquella",
+        "rotulo_atras": "La noche del 13"
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f1",
+      "escena": "c0-fecha",
+      "cortes": [
+        {
+          "escena": "c0-mapa",
+          "palabra": 13
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "escena": "c0-pregunta",
+      "cortes": [
+        {
+          "escena": "c0-respuesta",
+          "palabra": 11
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "escena": "c0-cifra",
+      "cortes": [
+        {
+          "escena": "c0-respeto",
+          "palabra": 8
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "escena": "c0-cadena"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-valle": { "plantilla": "recorte", "datos": { "foto": "File:Armero aftermath Marso.jpg", "pie": "El valle del Lagunilla, noviembre de 1985 (USGS)", "insignia": "Armero, 1985", "titulo": "Sepultado en minutos", "texto": "Vista lejana del valle, sin personas", "lado": "izquierda", "palabras": { "titulo": "Armero" } } },
+    "c4-cifras": { "plantilla": "cifra", "datos": { "titulo": "Armero, 1985", "contar": false, "cifras": [
+      { "valor": 20000, "antes": "más de", "contar": false, "rotulo": "Murieron en Armero", "palabra": "veinte" },
+      { "cifra": "3 de 4", "rotulo": "de sus habitantes", "palabra": "tres" },
+      { "valor": 5000, "contar": false, "rotulo": "Personas heridas", "palabra": "cinco" } ], "barras": false } },
+    "c4-caldas": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-75.3, 4.9], "ancho": 6 }],
+      "paises": [{ "id": "colombia", "color": "acento2", "opacidad": 0.2, "en": 0 }],
+      "marcas": [
+        { "texto": "Chinchiná", "lugar": [-75.6, 4.98], "lado": "izquierda", "tam": 30, "palabra": "Chinchiná" },
+        { "texto": "Armero", "lugar": [-74.9, 4.97], "lado": "derecha", "tam": 30, "en": 0.05 } ],
+      "cartela": { "titulo": "Caldas y Tolima, 1985", "sub": "Armero y Chinchiná", "en": 0 },
+      "fichas": [
+        { "titulo": "+1.000", "texto": "en Caldas", "lugar": "abajo-izquierda", "palabra": "mil" },
+        { "titulo": "+23.000", "texto": "en total", "lugar": "abajo-derecha", "palabra": "veintitrés" } ] } },
+    "c4-omayra": { "plantilla": "titular", "datos": { "lineas": ["Omayra Sánchez", "13 años"], "resalta": 0, "insignia": "Armero, 1985" } },
+    "c4-memoria": { "plantilla": "cita", "datos": { "texto": "La recordamos con respeto, sin mostrar su imagen", "autor": "En memoria" } },
+    "c4-ayuda": { "plantilla": "titular", "datos": { "lineas": ["La ayuda tardó", "horas en llegar"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "horas" } },
+    "c4-hoy": { "plantilla": "recorte", "datos": { "foto": "File:Raices en ruinas de Armero.JPG", "pie": "Raíces sobre las ruinas de Armero, 2011", "insignia": "Armero hoy", "titulo": "Ruinas bajo la vegetación", "texto": "Un lugar de memoria", "lado": "derecha", "palabras": { "titulo": "ruinas", "texto": "memoria" } } }
+  },
+  "frases": [
+    { "id": "f25", "escena": "c4-valle", "cortes": [{ "escena": "c4-cifras", "palabra": 9 }] },
+    { "id": "f26", "escena": "c4-caldas" },
+    { "id": "f27", "escena": "c4-omayra", "cortes": [{ "escena": "c4-memoria", "palabra": 16 }] },
+    { "id": "f28", "escena": "c4-ayuda", "cortes": [{ "escena": "c4-hoy", "palabra": 9 }] }
+  ]
+}

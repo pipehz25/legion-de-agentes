@@ -1,0 +1,30 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-ronda": { "plantilla": "titular", "datos": { "lineas": ["Segunda ronda:", "¿Mito o realidad?"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "realidad:" } },
+    "c5-afirma": { "plantilla": "cita", "datos": { "texto": "Los científicos podían saber el día y la hora exactos de la erupción", "autor": "¿Mito o realidad?", "fuente": "Piénsalo antes de la respuesta" } },
+    "c5-mito": { "plantilla": "titular", "datos": { "lineas": ["MITO", "No se predice", "con exactitud"], "resalta": 0, "dibujo": "reloj", "palabra_dibujo": "exactitud," } },
+    "c5-sin-vigilancia": { "plantilla": "recorte", "datos": { "foto": "File:Nevado del Ruiz 1985.jpg", "pie": "El Nevado del Ruiz con su columna de vapor (USGS)", "insignia": "1985", "titulo": "Sin vigilancia en tiempo real", "texto": "El Nevado del Ruiz, probablemente en 1985", "lado": "derecha", "palabras": { "titulo": "vigilaba", "texto": "volcán" } } },
+    "c5-sabia": { "plantilla": "fichas", "datos": { "titulo": "Lo que sí se sabía", "foto": "File:Nevado del Ruiz hazard map, from Wright and Pierson ESP.png", "foto_pie": "Versión USGS de 1992, no el original", "fichas": [
+      { "texto": "Qué podía pasar", "dibujo": "volcan", "palabra": "qué" },
+      { "texto": "Por dónde bajaría el lodo", "dibujo": "derrumbe", "palabra": "dónde" } ] } },
+    "c5-evitar": { "plantilla": "titular", "datos": { "lineas": ["¿Se pudo evitar?", "La erupción, no."], "resalta": 1 } },
+    "c5-sgc": { "plantilla": "cita", "datos": { "texto": "Tragedias como la de Armero sí se pueden evitar", "autor": "Servicio Geológico Colombiano" } },
+    "c5-voight": { "plantilla": "personaje", "datos": { "personaje": "voight", "anios": "1990", "rol": "Estudió la tragedia de Armero", "palabra_anios": "estudio", "palabra_rol": "estudio" } },
+    "c5-no-falto": { "plantilla": "titular", "datos": { "lineas": ["No faltó", "tecnología ni", "fue mala suerte"], "resalta": 2 } },
+    "c5-cadena": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Errores", "palabra": "errores" }, { "texto": "Dudas", "palabra": "dudas" }, { "texto": "Decisiones", "palabra": "decisiones" }] } },
+    "c5-advirtieron": { "plantilla": "personaje", "datos": { "personaje": "geologo", "anios": "1985", "rol": "Advirtió, pero el mensaje llegó confuso", "palabra_anios": "científicos", "palabra_rol": "advirtieron," } },
+    "c5-desinfo": { "plantilla": "titular", "datos": { "lineas": ["La mayoría de", "las muertes:", "desinformación"], "resalta": 2, "insignia": "Servicio Geológico Colombiano" } },
+    "c5-falto": { "plantilla": "fichas", "datos": { "titulo": "Lo que faltó", "fichas": [
+      { "texto": "Advertencia a tiempo", "dibujo": "reloj", "palabra": "advertencia" },
+      { "texto": "Orden clara de salir", "dibujo": "montana", "palabra": "orden", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f29", "escena": "c5-ronda", "cortes": [{ "escena": "c5-afirma", "palabra": 6 }] },
+    { "id": "f30", "escena": "c5-mito", "cortes": [{ "escena": "c5-sin-vigilancia", "palabra": 7 }, { "escena": "c5-sabia", "palabra": 20 }] },
+    { "id": "f31", "escena": "c5-evitar", "cortes": [{ "escena": "c5-sgc", "palabra": 7 }] },
+    { "id": "f32", "escena": "c5-voight", "cortes": [{ "escena": "c5-no-falto", "palabra": 9 }, { "escena": "c5-cadena", "palabra": 17 }] },
+    { "id": "f33", "escena": "c5-advirtieron", "cortes": [{ "escena": "c5-desinfo", "palabra": 8 }] },
+    { "id": "f34", "escena": "c5-falto" }
+  ]
+}
