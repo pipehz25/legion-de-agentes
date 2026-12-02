@@ -1,0 +1,38 @@
+    /* Base comun de las plantillas verticales con camara (titulo-golpe, contador-fecha, linea-tiempo-v,
+       mapa-ruta, personaje-accion): fondo con parallax y escenario que hace zoom lento. */
+    .{{id}}-fondoV {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .{{id}}-fondoV svg {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1080px;
+      height: 1920px;
+      overflow: visible;
+    }
+    .{{id}}-fv-punto {
+      fill: var(--acento);
+      opacity: 0.22;
+    }
+    .{{id}}-fv-punto2 {
+      fill: var(--acento2);
+      opacity: 0.26;
+    }
+    .{{id}}-fv-aro {
+      fill: none;
+      stroke: var(--acento);
+      stroke-width: 7;
+      opacity: 0.13;
+    }
+    .{{id}}-fv-banda {
+      fill: var(--acento2);
+      opacity: 0.07;
+    }
+    #{{id}}-esc {
+      position: absolute;
+      inset: 0;
+    }

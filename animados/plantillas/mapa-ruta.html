@@ -1,0 +1,304 @@
+<!--
+  Mapa ruta (videos propios, Narrador, vertical): un mapa de pantalla completa (Mexico a Tierra del
+  Fuego; la misma geografia de la plantilla "mapa") con una ruta que se dibuja entre 2 y 4 puntos, un
+  marcador con nombre en cada uno y una camara que se acerca despacio hacia el destino. Un pais puede
+  ir resaltado. Una o varias frases del guion; cada punto aparece cuando la voz dice su nombre.
+  Necesita "estilo.tema". Solo vertical (1080x1920). Los nombres van a 70 px; el punto de mira de la
+  camara queda por encima de los subtitulos (el destino se ve hacia los 700 px de altura).
+  Datos: puntos: [ { nombre: "Pore", lugar: "bogota" | [lon, lat], palabra: "Pore" (opcional), lado: "izquierda" | "derecha" (opcional) } ]
+           (2 a 4; nombre de 12 letras o menos; "lugar" es una clave de la geografia de _geo-americas.html,
+            como bogota, cartagena, caracas, quito, panama, colon, managua, o un par [longitud, latitud])
+         pais (opcional): colombia, venezuela, ecuador, panama o nicaragua: se pinta con el color de acento
+         titulo (opcional): pastilla arriba, 22 letras o menos
+         zoom (opcional): cuanto se acerca la camara respecto a la vista inicial (por defecto, hasta que el
+           ultimo tramo de la ruta mida unos 330 px)
+         caja (opcional): [lonOeste, latNorte, lonEste, latSur] de la vista inicial (por defecto, la que
+           encierra los puntos y el pais resaltado, con 6 grados como minimo)
+         giro (opcional, 1): 1 o -1; hacia que lado se curvan los tramos de la ruta
+-->
+<template>
+  <style>
+{{>narrador-css}}
+    #{{id}}-mapa {
+      position: absolute;
+      inset: 0;
+    }
+    .{{id}}-reja {
+      fill: none;
+      stroke: var(--tinta-suave);
+      stroke-width: 1.5;
+      opacity: 0.16;
+      vector-effect: non-scaling-stroke;
+    }
+    .{{id}}-tierra {
+      fill: var(--tarjeta);
+      stroke: var(--tinta-suave);
+      stroke-width: 3;
+      stroke-linejoin: round;
+      vector-effect: non-scaling-stroke;
+    }
+    .{{id}}-pais {
+      fill: color-mix(in srgb, var(--acento2) 20%, var(--tarjeta));
+      stroke: var(--acento);
+      stroke-width: 5;
+      stroke-linejoin: round;
+      vector-effect: non-scaling-stroke;
+    }
+    .{{id}}-ruta {
+      fill: none;
+      stroke: var(--acento);
+      stroke-width: 14;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 2 26;
+      vector-effect: non-scaling-stroke;
+    }
+    .{{id}}-ruta-s {
+      fill: none;
+      stroke: var(--papel);
+      stroke-width: 26;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      opacity: 0.5;
+      vector-effect: non-scaling-stroke;
+    }
+    .{{id}}-pin {
+      position: absolute;
+      width: 0;
+      height: 0;
+    }
+    .{{id}}-pin-in {
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+    .{{id}}-punto {
+      position: absolute;
+      left: -26px;
+      top: -26px;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--acento);
+      border: 9px solid var(--papel);
+      box-shadow: var(--resplandor);
+    }
+    .{{id}}-destino .{{id}}-punto {
+      left: -34px;
+      top: -34px;
+      width: 68px;
+      height: 68px;
+      background: var(--alerta);
+    }
+    .{{id}}-anillo {
+      position: absolute;
+      left: -34px;
+      top: -34px;
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      border: 7px solid var(--alerta);
+      opacity: 0;
+    }
+    .{{id}}-et {
+      position: absolute;
+      top: -52px;
+      height: 104px;
+      line-height: 98px;
+      padding: 0 28px;
+      font-size: 72px;
+      white-space: nowrap;
+      border-radius: 52px;
+      background: var(--tarjeta);
+      border: var(--borde-tarjeta);
+      box-shadow: var(--sombra);
+      color: var(--tinta);
+      font-family: var(--fuente-titulo);
+      font-weight: var(--peso-titulo);
+    }
+    .{{id}}-et-d { left: 48px; }
+    .{{id}}-et-i { right: 48px; }
+    #{{id}}-cabeza {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 0;
+      height: 0;
+    }
+    #{{id}}-cabeza i {
+      position: absolute;
+      left: -20px;
+      top: -20px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--acento);
+      box-shadow: 0 0 0 10px color-mix(in srgb, var(--acento) 30%, transparent), var(--resplandor);
+    }
+    #{{id}}-titulo {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      top: 262px;
+      height: 112px;
+      text-align: center;
+    }
+    #{{id}}-titulo span {
+      display: inline-block;
+      height: 112px;
+      line-height: 104px;
+      padding: 0 40px;
+      font-size: 74px;
+      white-space: nowrap;
+      border-radius: 56px;
+      background: var(--ins-fondo);
+      color: var(--ins-tinta);
+      border: var(--ins-borde);
+      box-shadow: var(--ins-sombra);
+      font-family: var(--fuente-titulo);
+      font-weight: var(--peso-titulo);
+    }
+  </style>
+
+  <div id="root" data-composition-id="{{id}}" data-width="1080" data-height="1920">
+    <div id="{{id}}-mapa"><svg id="{{id}}-svg" class="{{id}}-arte" viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMid slice"><g id="{{id}}-g"></g></svg></div>
+    <div id="{{id}}-pines"></div>
+    <div id="{{id}}-cabeza"><i></i></div>
+    <div id="{{id}}-titulo"><span></span></div>
+  </div>
+
+  <script>
+{{>narrador-js}}
+{{>geo-americas}}
+
+    const P = (l) => merc(typeof l === "string" ? GEO.lugares[l] : l);
+    const pts = D.puntos.slice(0, 4);
+    const N = pts.length;
+    const M = pts.map((p) => P(p.lugar));
+    const ANCLA = [540, 700];
+
+    // ---------- Vistas: la inicial encierra la ruta; la final se acerca al destino ----------
+    const xs = M.map((m) => m[0]), ys = M.map((m) => m[1]);
+    let bx0 = Math.min(...xs), bx1 = Math.max(...xs), by0 = Math.min(...ys), by1 = Math.max(...ys);
+    let k0;
+    let f0;
+    if (D.caja) {
+      const a = merc([D.caja[0], D.caja[1]]), b = merc([D.caja[2], D.caja[3]]);
+      k0 = Math.min(900 / Math.abs(b[0] - a[0]), 1000 / Math.abs(b[1] - a[1]));
+      f0 = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+    } else {
+      // Vista inicial: los puntos y, si hay, el pais resaltado, con al menos 6 grados de contexto.
+      if (D.pais && GEO[D.pais]) GEO[D.pais].map(merc).forEach(([x, y]) => { bx0 = Math.min(bx0, x); bx1 = Math.max(bx1, x); by0 = Math.min(by0, y); by1 = Math.max(by1, y); });
+      const bw = Math.max(6, bx1 - bx0), bh = Math.max(6, by1 - by0);
+      k0 = Math.min(820 / bw, 900 / bh);
+      f0 = [(bx0 + bx1) / 2, (by0 + by1) / 2];
+    }
+    // Vista final: el ultimo tramo ocupa unos 330 px (o k0 * zoom si el guion lo pide).
+    const ult = N > 1 ? Math.hypot(M[N - 1][0] - M[N - 2][0], M[N - 1][1] - M[N - 2][1]) : 1;
+    const k1 = D.zoom ? k0 * D.zoom : Math.min(520, Math.max(k0 * 1.4, 330 / Math.max(ult, 0.5)));
+    const cam = { fx: f0[0], fy: f0[1], k: k0 };
+
+    // ---------- El mapa ----------
+    const contorno = (puntos) => suave(puntos.map(merc), true);
+    const f3 = (n) => n.toFixed(3);
+    let reja = "";
+    for (let lon = -130; lon <= 0; lon += 5) reja += "M" + lon + " " + f3(merc([0, 40])[1]) + " V" + f3(merc([0, -65])[1]) + " ";
+    for (let lat = -65; lat <= 40; lat += 5) reja += "M-130 " + f3(merc([0, lat])[1]) + " H0 ";
+    let capas = '<path class="{{id}}-reja" d="' + reja + '" />';
+    capas += '<path class="{{id}}-tierra" d="' + [GEO.sudamerica, GEO.centroamerica, GEO.panama].map(contorno).join(" ") + " " + (GEO.islas || []).map(contorno).join(" ") + '" />';
+    if (D.pais && GEO[D.pais]) capas += '<path class="{{id}}-pais" d="' + contorno(GEO[D.pais]) + '" />';
+    // Ruta: cada tramo es una curva suave muestreada; el progreso de cada uno recorta su dibujo.
+    const giro = D.giro === -1 ? -1 : 1;
+    const MUESTRAS = 44;
+    const tramos = [];
+    for (let i = 1; i < N; i++) {
+      const a = M[i - 1], b = M[i];
+      const dx = b[0] - a[0], dy = b[1] - a[1];
+      const c = [(a[0] + b[0]) / 2 - dy * 0.2 * giro * (i % 2 ? 1 : -1), (a[1] + b[1]) / 2 + dx * 0.2 * giro * (i % 2 ? 1 : -1)];
+      const s = [];
+      for (let j = 0; j <= MUESTRAS; j++) {
+        const u = j / MUESTRAS, v = 1 - u;
+        s.push([v * v * a[0] + 2 * v * u * c[0] + u * u * b[0], v * v * a[1] + 2 * v * u * c[1] + u * u * b[1]]);
+      }
+      tramos.push({ s, p: 0 });
+    }
+    capas += '<path id="{{id}}-ruta-s" class="{{id}}-ruta-s" d="" /><path id="{{id}}-ruta" class="{{id}}-ruta" d="" />';
+    $("g").innerHTML = capas;
+
+    // ---------- Pines ----------
+    const cx = (bx0 + bx1) / 2;
+    let html = "";
+    pts.forEach((p, i) => {
+      const lado = p.lado || (M[i][0] > cx ? "izquierda" : "derecha");
+      const nombre = p.nombre || String(p.lugar).replace(/_/g, " ");
+      html += '<div id="{{id}}-pin' + i + '" class="{{id}}-pin' + (i === N - 1 ? " {{id}}-destino" : "") + '"><div id="{{id}}-pi' + i + '" class="{{id}}-pin-in"><div id="{{id}}-an' + i + '" class="{{id}}-anillo"></div><div class="{{id}}-punto"></div><div id="{{id}}-et' + i + '" class="{{id}}-et ' + (lado === "izquierda" ? "{{id}}-et-i" : "{{id}}-et-d") + '">' + nombre + "</div></div></div>";
+    });
+    $("pines").innerHTML = html;
+    if (D.titulo) $("titulo").firstChild.textContent = D.titulo; else $("titulo").style.display = "none";
+
+    const aPantalla = (m) => [ANCLA[0] + (m[0] - cam.fx) * cam.k, ANCLA[1] + (m[1] - cam.fy) * cam.k];
+    let cabeza = M[0];
+    const render = () => {
+      $("g").setAttribute("transform", "translate(" + (ANCLA[0] - cam.fx * cam.k).toFixed(2) + " " + (ANCLA[1] - cam.fy * cam.k).toFixed(2) + ") scale(" + cam.k.toFixed(3) + ")");
+      let d = "";
+      tramos.forEach((t, i) => {
+        if (t.p <= 0) return;
+        const n = Math.min(MUESTRAS, Math.floor(t.p * MUESTRAS));
+        const pe = t.s.slice(0, n + 1);
+        if (n < MUESTRAS) {
+          const u = t.p * MUESTRAS - n, a = t.s[n], b = t.s[n + 1];
+          pe.push([a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u]);
+        }
+        d += pe.map((q, j) => (j ? "L" : "M") + q[0].toFixed(4) + " " + q[1].toFixed(4)).join(" ") + " ";
+        cabeza = pe[pe.length - 1];
+      });
+      $("ruta").setAttribute("d", d);
+      $("ruta-s").setAttribute("d", d);
+      M.forEach((m, i) => {
+        const [x, y] = aPantalla(m);
+        $("pin" + i).style.left = x.toFixed(1) + "px";
+        $("pin" + i).style.top = y.toFixed(1) + "px";
+      });
+      const [hx, hy] = aPantalla(cabeza);
+      $("cabeza").style.left = hx.toFixed(1) + "px";
+      $("cabeza").style.top = hy.toFixed(1) + "px";
+    };
+    tl.eventCallback("onUpdate", render);
+    render();
+
+    // ---------- Cuando llega cada punto ----------
+    const tp = [];
+    pts.forEach((p, i) => {
+      let t = i === 0 ? tope(cuando(p.palabra || p.nombre, 0.04), 1.5) : cuando(p.palabra || p.nombre, 0.15 + (0.65 * i) / (N - 1));
+      if (i === 0) t = Math.min(t, 1.2);
+      if (i > 0) t = Math.max(tp[i - 1] + 1.1, t);
+      tp.push(t);
+    });
+    for (let i = N - 1; i >= 0; i--) tp[i] = Math.max(0.2, Math.min(tp[i], r.dur - 0.7 - (N - 1 - i) * 1.1));
+
+    // ---------- Movimiento ----------
+    if (D.titulo) fx.entra(tl, el("titulo"), 0.05, { y: -40, scale: 1 }, 0.4);
+    // Camara: del plano general al destino, sin parar, toda la escena.
+    tl.fromTo(cam, { fx: f0[0], fy: f0[1], k: k0 }, { fx: M[N - 1][0], fy: M[N - 1][1], k: k1, duration: r.dur, ease: "sine.inOut" }, 0);
+    // El mapa respira desde el primer cuadro.
+    tl.fromTo(el("mapa"), { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power1.out" }, 0);
+    pts.forEach((p, i) => {
+      tl.fromTo(el("pi" + i), { opacity: 0, scale: 0.2 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2.6)" }, tp[i]);
+      // Cuando llega el siguiente punto, el rotulo del anterior se retira (la camara se acerca y se encimarian).
+      if (i < N - 1) tl.to(el("et" + i), { opacity: 0, duration: 0.25 }, tp[i + 1] + 0.05);
+      if (i > 0) {
+        const t = tramos[i - 1];
+        const ini = Math.max(0.05, tp[i] - 1.0);
+        tl.to(t, { p: 1, duration: Math.max(0.5, tp[i] - ini - 0.05), ease: "power1.inOut" }, ini);
+      }
+    });
+    tl.fromTo(el("cabeza"), { opacity: 0 }, { opacity: 1, duration: 0.2 }, Math.max(0.05, tp[1] - 1.0));
+    // Ondas en el destino.
+    const tD = tp[N - 1] + 0.3;
+    const ondas = Math.max(1, Math.floor((r.dur - tD) / 0.9));
+    tl.fromTo(el("an" + (N - 1)), { opacity: 0.8, scale: 1 }, { opacity: 0, scale: 2.8, duration: 0.9, ease: "power2.out", repeat: ondas - 1 }, tD);
+    fx.golpe(tl, el("pi" + (N - 1)), tp[N - 1] + 0.5, 1.12);
+
+    window.__timelines["{{id}}"] = tl;
+  </script>
+</template>

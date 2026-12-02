@@ -206,6 +206,8 @@ Todas dicen en su cabecera `Necesita "estilo.tema"`: si el guion no trae tema, `
 
 **Escribir una plantilla del Narrador.** Incluye `{{>narrador-css}}` dentro de su `<style>` y `{{>narrador-js}}` al empezar su `<script>`: traen las clases comunes (`-titulo`, `-cifra`, `-acento`, `-suave`, `-tarjeta`, `-insignia`, `-il`) y las ayudas `cuando(palabra, respaldo)` (cuándo se dice una palabra en cualquier frase de la escena), `parte(x)` (un punto de todo lo hablado en la escena), `tope(t)` (que nada caiga al final), `tamPara(texto, ancho, max, min)` y `dibujo(svg)`. Una ilustración opcional va con `{{{d.ilustracion_svg|}}}` (dato sin escapar con respaldo vacío).
 
+**Shorts con cámara (verticales).** Cinco plantillas más: `titulo-golpe`, `contador-fecha`, `linea-tiempo-v`, `mapa-ruta` y `personaje-accion`, con fondo en parallax y zoom lento. Sus datos y reglas están en [contenido/escenas-verticales.md](contenido/escenas-verticales.md); muestra en `propios/prueba-plantillas-v`.
+
 ### Ilustraciones
 
 [plantillas/ilustraciones.json](plantillas/ilustraciones.json): SVG plano en un lienzo de 400×400 con las reglas de «Dibujo», en sus colores reales; el tema decide cómo se asientan (`--il-filtro`). Se piden por nombre en cualquier dato `ilustracion` o `ilustracion_<algo>` (`montaje.mjs` agrega `ilustracion_svg`).

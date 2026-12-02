@@ -1,0 +1,211 @@
+<!--
+  Contador fecha (videos propios, Narrador, vertical): un ano (o una cifra) que sube rapido de un
+  valor a otro con un pequeno evento debajo, y una barra de linea de tiempo abajo donde un marcador
+  recorre el tramo. Camara con zoom lento y fondo con parallax. Una o dos frases del guion.
+  Necesita "estilo.tema". Solo vertical (1080x1920).
+  Zonas: etiqueta, cifra y evento entre 250 y 1100 px; la barra, debajo de los subtitulos (1330 a 1470 px).
+  Datos: desde: el valor de partida, un numero entero (1810)
+         hasta: el valor final, un numero entero (1819); puede ser menor que desde (cuenta hacia atras)
+         evento: lo que pasa en el valor final (40 letras o menos, hasta dos renglones)
+         etiqueta (opcional): rotulo chico encima de la cifra, 18 letras o menos ("En el ano")
+         sufijo (opcional): texto pegado a la cifra (" a. C.")
+         palabra_hasta (opcional): la palabra dicha que cierra la cuenta (por defecto, la cifra final;
+           si no se dice, hacia el 40 % de la escena). La cuenta termina en esa palabra
+         ilustracion (opcional): nombre en ilustraciones.json; sale junto al evento, a la derecha
+-->
+<template>
+  <style>
+{{>narrador-css}}
+{{>vertical-css}}
+    #{{id}}-etiqueta {
+      position: absolute;
+      left: 90px;
+      width: 900px;
+      top: 340px;
+      text-align: center;
+      font-size: 74px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    #{{id}}-caja {
+      position: absolute;
+      left: 40px;
+      width: 1000px;
+      top: 430px;
+      height: 440px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #{{id}}-aro {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      border-radius: 50%;
+      border: 8px dashed color-mix(in srgb, var(--acento) 40%, transparent);
+      background: color-mix(in srgb, var(--acento) 8%, transparent);
+    }
+    #{{id}}-cifra {
+      position: relative;
+      font-variant-numeric: lining-nums tabular-nums;
+      padding: 0.04em 0.06em 0.08em;
+    }
+    #{{id}}-tarjeta {
+      position: absolute;
+      left: 90px;
+      width: 900px;
+      top: 890px;
+      min-height: 200px;
+      padding: 26px 36px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 30px;
+      text-align: center;
+    }
+    #{{id}}-evento {
+      line-height: 1.12;
+      font-size: 74px;
+    }
+    #{{id}}-il {
+      flex: none;
+      width: 150px;
+      height: 150px;
+    }
+    #{{id}}-il-f { width: 100%; height: 100%; }
+    #{{id}}-barra {
+      position: absolute;
+      left: 0;
+      top: 1370px;
+      width: 1080px;
+      height: 170px;
+    }
+    #{{id}}-base, #{{id}}-luz {
+      position: absolute;
+      left: 100px;
+      top: 40px;
+      height: 14px;
+      border-radius: 7px;
+    }
+    #{{id}}-base { width: 880px; background: var(--riel); }
+    #{{id}}-luz { width: 880px; background: var(--acento); box-shadow: var(--resplandor); transform-origin: 0 50%; }
+    .{{id}}-marca {
+      position: absolute;
+      top: 24px;
+      width: 8px;
+      height: 46px;
+      margin-left: -4px;
+      border-radius: 4px;
+      background: var(--riel);
+    }
+    #{{id}}-punto {
+      position: absolute;
+      top: 47px;
+      width: 62px;
+      height: 62px;
+      margin: -31px 0 0 -31px;
+      border-radius: 50%;
+      background: var(--acento);
+      border: 8px solid var(--papel);
+      box-shadow: var(--resplandor);
+    }
+    .{{id}}-extremo {
+      position: absolute;
+      top: 84px;
+      width: 260px;
+      margin-left: -130px;
+      text-align: center;
+      font-size: 74px;
+      line-height: 1;
+      white-space: nowrap;
+    }
+  </style>
+
+  <div id="root" data-composition-id="{{id}}" data-width="1080" data-height="1920">
+    <div id="{{id}}-esc">
+      <div id="{{id}}-etiqueta" class="{{id}}-suave"></div>
+      <div id="{{id}}-caja"><div id="{{id}}-aro"></div><div id="{{id}}-cifra" class="{{id}}-cifra"></div></div>
+      <div id="{{id}}-tarjeta" class="{{id}}-tarjeta">
+        <div id="{{id}}-il" class="{{id}}-il"><div id="{{id}}-il-f"><svg class="{{id}}-arte" viewBox="0 0 400 400">{{{d.ilustracion_svg|}}}</svg></div></div>
+        <div id="{{id}}-evento" class="{{id}}-titulo"></div>
+      </div>
+      <div id="{{id}}-barra">
+        <div id="{{id}}-base"></div>
+        <div id="{{id}}-luz"></div>
+        <div id="{{id}}-marcas"></div>
+        <div id="{{id}}-ext1" class="{{id}}-extremo {{id}}-suave"></div>
+        <div id="{{id}}-ext2" class="{{id}}-extremo {{id}}-acento"></div>
+        <div id="{{id}}-punto"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+{{>narrador-js}}
+{{>vertical-js}}
+
+    fondoV();
+    zoomLento(1, 1.06, "50% 30%");
+
+    const v0 = Number(D.desde), v1 = Number(D.hasta);
+    const suf = D.sufijo || "";
+    const fmt = (v) => String(Math.round(v)) + suf;
+    const mayor = fmt(v0).length > fmt(v1).length ? fmt(v0) : fmt(v1);
+    if (D.etiqueta) $("etiqueta").textContent = D.etiqueta; else $("etiqueta").style.display = "none";
+    $("evento").textContent = D.evento;
+    $("evento").style.fontSize = Math.max(72, Math.min(88, tamPara(D.evento, 1700, 88, 72, T.anchoTitulo))) + "px";
+    if (!D.ilustracion_svg) $("il").style.display = "none";
+    const tamCifra = tamPara("x".repeat(mayor.length + 1), 960, 400, 140, T.anchoCifra);
+    $("cifra").style.fontSize = tamCifra + "px";
+    $("cifra").textContent = fmt(v0);
+    const anchoAro = Math.min(990, Math.round((mayor.length + 1) * tamCifra * T.anchoCifra * 1.04));
+    const altoAro = Math.round(tamCifra * 1.34);
+    Object.assign($("aro").style, { width: anchoAro + "px", height: altoAro + "px", marginLeft: -anchoAro / 2 + "px", marginTop: -altoAro / 2 + "px" });
+
+    // ---------- Barra de linea de tiempo ----------
+    const span = Math.max(1, Math.abs(v1 - v0));
+    const pad = Math.max(1, span * 0.35);
+    const lo = Math.min(v0, v1) - pad, total = span + 2 * pad;
+    const xDe = (v) => 100 + (880 * (v - lo)) / total;
+    const paso = Math.max(1, Math.ceil(total / 18));
+    let marcas = "";
+    for (let v = Math.ceil(lo / paso) * paso; v <= lo + total; v += paso) marcas += '<div class="{{id}}-marca" style="left:' + xDe(v).toFixed(1) + 'px"></div>';
+    $("marcas").innerHTML = marcas;
+    $("ext1").textContent = fmt(v0);
+    $("ext2").textContent = fmt(v1);
+    $("ext1").style.left = xDe(v0) + "px";
+    $("ext2").style.left = xDe(v1) + "px";
+    const x0 = xDe(v0), x1 = xDe(v1);
+    Object.assign($("luz").style, { left: Math.min(x0, x1) + "px", width: Math.abs(x1 - x0) + "px", transformOrigin: v1 >= v0 ? "0 50%" : "100% 50%" });
+    $("punto").style.left = x0 + "px";
+
+    // ---------- Movimiento ----------
+    fx.entra(tl, el("etiqueta"), 0.05, { y: -30 }, 0.35);
+    fx.entra(tl, el("cifra"), 0.08, { y: 70 }, 0.4);
+    tl.fromTo(el("aro"), { opacity: 0, scaleX: 0.3, scaleY: 0.6 }, { opacity: 1, scaleX: 1, scaleY: 1, duration: 0.5, ease: "back.out(1.6)" }, 0.12);
+    fx.entra(tl, el("barra"), 0.1, { y: 60, scale: 1 }, 0.4);
+    // La cuenta termina cuando la voz dice el valor final.
+    const durCuenta = Math.min(1.5, Math.max(0.8, r.dur * 0.3));
+    const tFin = tope(cuando(D.palabra_hasta || D.hasta, 0.4), 1.4);
+    const tCuenta = Math.max(0.55, tFin - durCuenta);
+    const cuenta = { v: v0 };
+    tl.fromTo(cuenta, { v: v0 }, { v: v1, duration: durCuenta, ease: "power3.inOut", onUpdate: () => {
+      $("cifra").textContent = fmt(cuenta.v);
+      $("punto").style.left = xDe(cuenta.v) + "px";
+    } }, tCuenta);
+    tl.fromTo(el("luz"), { scaleX: 0 }, { scaleX: 1, duration: durCuenta, ease: "power3.inOut" }, tCuenta);
+    // El aro y la cifra laten mientras corre; al llegar, golpe.
+    tl.fromTo(el("aro"), { rotation: -4 }, { rotation: 4, duration: durCuenta, ease: "sine.inOut" }, tCuenta);
+    fx.golpe(tl, el("cifra"), tCuenta + durCuenta, 1.12);
+    const tEv = tope(Math.max(tCuenta + durCuenta * 0.7, 0.9), 1.2);
+    fx.entra(tl, el("tarjeta"), tEv, { y: 60 }, 0.4);
+    fx.entra(tl, el("ext1"), 0.5, { y: 20 }, 0.3);
+    fx.entra(tl, el("ext2"), tEv, { y: 20 }, 0.3);
+    if (D.ilustracion_svg) fx.flota(tl, el("il-f"), tEv + 0.4, r.dur, 8, 1.1);
+    // Pulso del marcador al llegar.
+    tl.fromTo(el("punto"), { scale: 1 }, { scale: 1.35, duration: 0.2, ease: "power2.out", yoyo: true, repeat: 1 }, tCuenta + durCuenta);
+
+    window.__timelines["{{id}}"] = tl;
+  </script>
+</template>

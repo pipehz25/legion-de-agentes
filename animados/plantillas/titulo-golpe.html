@@ -1,0 +1,214 @@
+<!--
+  Titulo golpe (videos propios, Narrador, vertical): un titulo enorme que aparece palabra por
+  palabra con rebote, con una palabra clave en el color de acento y un subrayado que se dibuja.
+  Camara con zoom lento y fondo con parallax: nunca esta quieto. Una o dos frases del guion.
+  Necesita "estilo.tema" (archivo, laboratorio, pizarra...). Solo vertical (1080x1920).
+  Zonas: el titulo va entre 250 y 1100 px; el contador de pasos, debajo de los subtitulos (1330 px).
+  Datos: texto: el titulo, de 2 a 9 palabras y 45 letras o menos ("Boyaca: la batalla que abrio el camino")
+         clave (opcional): la palabra (o lista de palabras) en color de acento y subrayada; o su numero
+           (desde 0). Por defecto, la ultima palabra larga
+         subrayado (opcional, false): sin el subrayado
+         posicion (opcional): "centro" (por defecto) o "arriba" (deja el centro para una ilustracion)
+         ilustracion (opcional): nombre en ilustraciones.json; solo con posicion "arriba"
+         contador (opcional): "1/5": una pastilla grande arriba y una fila de puntos abajo
+         mayusculas (opcional, false): el texto tal como esta escrito, sin pasarlo a mayusculas
+         palabra (opcional): la palabra dicha que dispara la primera palabra del titulo
+         sincro (opcional, true): cada palabra del titulo entra cuando la voz la dice; si no,
+           entran una tras otra cada 0,2 s
+-->
+<template>
+  <style>
+{{>narrador-css}}
+{{>vertical-css}}
+    #{{id}}-cuerpo {
+      position: absolute;
+      left: 60px;
+      width: 960px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    .{{id}}-pal {
+      position: relative;
+      display: inline-block;
+      white-space: nowrap;
+      opacity: 0;
+    }
+    .{{id}}-pal svg {
+      position: absolute;
+      left: -2%;
+      width: 104%;
+      bottom: -0.12em;
+      height: 0.26em;
+      overflow: visible;
+    }
+    .{{id}}-sub {
+      fill: none;
+      stroke: var(--acento2);
+      stroke-width: 15;
+      stroke-linecap: round;
+      vector-effect: non-scaling-stroke;
+    }
+    #{{id}}-chip {
+      position: absolute;
+      top: 262px;
+      left: 50%;
+      margin-left: -130px;
+      width: 260px;
+      height: 112px;
+      line-height: 104px;
+      text-align: center;
+      font-family: var(--fuente-cifra);
+      font-weight: var(--peso-titulo);
+      font-size: 84px;
+      border-radius: 56px;
+      background: var(--ins-fondo);
+      color: var(--ins-tinta);
+      border: var(--ins-borde);
+      box-shadow: var(--ins-sombra);
+    }
+    #{{id}}-puntos {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      top: 1336px;
+      height: 70px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 26px;
+    }
+    .{{id}}-pt {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      border: 8px solid var(--riel);
+      background: transparent;
+    }
+    .{{id}}-pt.{{id}}-on {
+      background: var(--acento);
+      border-color: var(--acento);
+      box-shadow: var(--resplandor);
+    }
+    #{{id}}-il {
+      position: absolute;
+      left: 190px;
+      top: 760px;
+      width: 700px;
+      height: 520px;
+    }
+    #{{id}}-il-f { width: 100%; height: 100%; }
+  </style>
+
+  <div id="root" data-composition-id="{{id}}" data-width="1080" data-height="1920">
+    <div id="{{id}}-esc">
+      <div id="{{id}}-cuerpo"></div>
+      <div id="{{id}}-il" class="{{id}}-il"><div id="{{id}}-il-f"><svg class="{{id}}-arte" viewBox="0 0 400 400">{{{d.ilustracion_svg|}}}</svg></div></div>
+    </div>
+    <div id="{{id}}-chip"></div>
+    <div id="{{id}}-puntos"></div>
+  </div>
+
+  <script>
+{{>narrador-js}}
+{{>vertical-js}}
+
+    fondoV();
+    zoomLento(1, 1.07);
+
+    // ---------- Palabras ----------
+    const mayus = D.mayusculas !== false;
+    const palabras = String(D.texto).trim().split(/\s+/);
+    const norma = (s) => normaTxt(s);
+    // Cuales van en acento.
+    let claves = D.clave === undefined || D.clave === null ? [] : Array.isArray(D.clave) ? D.clave : [D.clave];
+    let idxClave = [];
+    claves.forEach((c) => {
+      if (typeof c === "number") idxClave.push(c);
+      else palabras.forEach((p, i) => norma(p) === norma(c) && idxClave.push(i));
+    });
+    if (!claves.length) {
+      let mejor = palabras.length - 1;
+      for (let i = palabras.length - 1; i >= 0; i--) if (norma(palabras[i]).length >= 5) { mejor = i; break; }
+      idxClave = [mejor];
+    }
+    // Tamano: el mayor que deje todo el titulo en la altura disponible (letra del tema, mayusculas mas anchas).
+    const arriba = D.posicion === "arriba";
+    const altoCaja = arriba ? 520 : 860;
+    const factor = T.anchoTitulo * (mayus ? 1.16 : 1);
+    let tam = 90;
+    for (let s = 200; s >= 90; s -= 4) {
+      const hueco = s * 0.3;
+      let lineas = 1, ancho = 0, cabe = true;
+      palabras.forEach((p) => {
+        const w = p.length * s * factor;
+        if (w > 940) cabe = false;
+        if (ancho && ancho + hueco + w > 940) { lineas++; ancho = w; } else ancho += (ancho ? hueco : 0) + w;
+      });
+      if (cabe && lineas * s * 1.1 <= altoCaja) { tam = s; break; }
+    }
+    const cuerpo = $("cuerpo");
+    cuerpo.style.top = (arriba ? 290 : 420) + "px";
+    cuerpo.style.height = altoCaja + "px";
+    cuerpo.style.fontSize = tam + "px";
+    cuerpo.style.columnGap = tam * 0.3 + "px";
+    cuerpo.style.rowGap = tam * 0.06 + "px";
+    cuerpo.className = "{{id}}-titulo";
+    cuerpo.style.textTransform = mayus ? "uppercase" : "none";
+    cuerpo.style.lineHeight = "1.04";
+    const sub = D.subrayado !== false;
+    palabras.forEach((p, i) => {
+      const s = document.createElement("span");
+      s.id = "{{id}}-p" + i;
+      s.className = "{{id}}-pal" + (idxClave.includes(i) ? " {{id}}-acento" : "");
+      s.textContent = p;
+      if (sub && idxClave.includes(i)) {
+        s.insertAdjacentHTML("beforeend", '<svg viewBox="0 0 200 24" preserveAspectRatio="none"><path id="{{id}}-s' + i + '" class="{{id}}-sub" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" d="M2 14 C34 4 62 22 98 12 C132 3 164 20 198 10" /></svg>');
+      }
+      cuerpo.appendChild(s);
+    });
+
+    // ---------- Contador y adornos ----------
+    if (D.contador) {
+      const m = String(D.contador).match(/(\d+)\s*\/\s*(\d+)/);
+      $("chip").textContent = D.contador;
+      if (m) {
+        const n = Number(m[1]), tot = Math.min(10, Number(m[2]));
+        $("puntos").innerHTML = Array.from({ length: tot }, (_, i) => '<div class="{{id}}-pt' + (i < n ? " {{id}}-on" : "") + '" id="{{id}}-pt' + i + '"></div>').join("");
+        for (let i = 0; i < tot; i++) fx.entra(tl, el("pt" + i), 0.35 + i * 0.07, { y: 30 }, 0.3);
+      }
+      fx.entra(tl, el("chip"), 0.02, { y: -60 }, 0.4);
+    } else {
+      $("chip").style.display = "none";
+      $("puntos").style.display = "none";
+    }
+    if (D.ilustracion_svg && arriba) {
+      fx.entra(tl, el("il"), 0.7, { y: 120 }, 0.5);
+      fx.flota(tl, el("il-f"), 1.2, r.dur, 14, 1.2);
+    } else {
+      $("il").style.display = "none";
+    }
+
+    // ---------- Movimiento: palabra por palabra, con rebote ----------
+    const t0 = tope(D.palabra ? cuando(D.palabra, 0.0) : 0.1, 1.0);
+    const sincro = D.sincro !== false;
+    let tPrev = t0 - 0.2;
+    palabras.forEach((p, i) => {
+      let t = t0 + i * 0.2;
+      if (sincro && i > 0) t = Math.max(tPrev + 0.14, cuando(p, (i / palabras.length) * 0.8));
+      t = tope(t, 0.8);
+      tPrev = t;
+      const giro = i % 2 ? 4 : -4;
+      tl.fromTo(el("p" + i), { opacity: 0, y: 90, scale: 0.4, rotation: giro * 2 }, { opacity: 1, y: 0, scale: 1, rotation: 0, duration: 0.44, ease: "back.out(2.6)" }, t);
+      if (idxClave.includes(i)) {
+        fx.golpe(tl, el("p" + i), t + 0.5, 1.12);
+        if (sub) tl.to(el("s" + i), { strokeDashoffset: 0, duration: 0.5, ease: "power2.out" }, t + 0.35);
+      }
+    });
+
+    window.__timelines["{{id}}"] = tl;
+  </script>
+</template>

@@ -1,0 +1,233 @@
+<!--
+  Personaje accion (videos propios, Narrador, vertical): un personaje de cuerpo entero (el mismo
+  dibujo de "personaje": rasgos, pose y expresion; silueta generica, nunca la cara de nadie) que entra
+  caminando, hace un gesto (salta, se sorprende, asiente, saluda), dice una linea en un bocadillo y,
+  si se pide, trae un objeto de apoyo (una ilustracion). Foco de luz detras, suelo con sombra, fondo
+  con parallax y zoom lento. Una o dos frases del guion.
+  Necesita "estilo.tema". Solo vertical (1080x1920).
+  Zonas: bocadillo entre 270 y 520 px; personaje de 580 a 1430 px; objeto a su lado (800 a 1250 px).
+  Datos: bocadillo (opcional): lo que dice, 30 letras o menos (a 72 px, hasta dos renglones)
+         entrada (opcional): "izquierda" (por defecto), "derecha" o "ninguna" (ya esta en su sitio)
+         gesto (opcional): "salta" (por defecto), "sorpresa", "asiente", "saluda" o "ninguno"
+         lado (opcional): "izquierda" (por defecto) o "derecha": en que lado de la pantalla se queda
+           (el personaje mira hacia el lado contrario al borde; el objeto va en el otro)
+         ilustracion_objeto (opcional): objeto de apoyo, nombre en ilustraciones.json (espada, mapa, libro, billete...)
+         pantalon, zapatos (opcionales): colores de las piernas ("#2b3345")
+         palabra_bocadillo, palabra_gesto, palabra_objeto (opcionales): la palabra dicha que dispara cada cosa
+         ...los rasgos de "Personajes dibujados" (piel, pelo, ropa, detalle, peinado, barba, sombrero,
+           gafas, expresion, pose) o "personaje": "<id>" con su ficha en el guion
+-->
+<template>
+  <style>
+{{>narrador-css}}
+{{>vertical-css}}
+    #{{id}}-foco {
+      position: absolute;
+      left: 40px;
+      top: 700px;
+      width: 700px;
+      height: 700px;
+      border-radius: 50%;
+      background: radial-gradient(circle closest-side, color-mix(in srgb, var(--acento2) 34%, transparent) 0%, color-mix(in srgb, var(--acento2) 0%, transparent) 100%);
+    }
+    #{{id}}-suelo {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+      top: 1428px;
+      height: 14px;
+      border-radius: 7px;
+      background: var(--riel);
+    }
+    #{{id}}-sombra {
+      position: absolute;
+      top: 1414px;
+      width: 330px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(0, 0, 0, 0.22);
+      filter: blur(6px);
+    }
+    #{{id}}-fig {
+      position: absolute;
+      top: 580px;
+      width: 400px;
+      height: 850px;
+    }
+    #{{id}}-voltea {
+      position: absolute;
+      inset: 0;
+    }
+    #{{id}}-torso {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 400px;
+      height: 520px;
+    }
+    #{{id}}-piernas {
+      position: absolute;
+      left: 0;
+      top: 520px;
+      width: 400px;
+      height: 330px;
+      overflow: visible;
+    }
+    #{{id}}-obj {
+      position: absolute;
+      top: 780px;
+      width: 470px;
+      height: 470px;
+    }
+    #{{id}}-obj-f { width: 100%; height: 100%; }
+    #{{id}}-bocadillo {
+      position: absolute;
+      left: 90px;
+      width: 900px;
+      top: 262px;
+      min-height: 220px;
+      padding: 26px 40px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 76px;
+      line-height: 1.1;
+    }
+    #{{id}}-cola {
+      position: absolute;
+      top: 478px;
+      width: 90px;
+      height: 80px;
+    }
+    #{{id}}-grito {
+      position: absolute;
+      top: 520px;
+      font-size: 190px;
+      line-height: 1;
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="{{id}}" data-width="1080" data-height="1920">
+    <div id="{{id}}-esc">
+      <div id="{{id}}-foco"></div>
+      <div id="{{id}}-suelo"></div>
+      <div id="{{id}}-sombra"></div>
+      <div id="{{id}}-fig">
+        <div id="{{id}}-voltea">
+          <div id="{{id}}-cuerpo" style="position:absolute;inset:0">
+            <svg id="{{id}}-piernas" viewBox="0 0 400 330"></svg>
+            <div id="{{id}}-torso"></div>
+          </div>
+        </div>
+      </div>
+      <div id="{{id}}-grito" class="{{id}}-cifra">!</div>
+      <div id="{{id}}-obj"><div id="{{id}}-obj-f"><svg class="{{id}}-arte {{id}}-il" viewBox="0 0 400 400">{{{d.ilustracion_objeto_svg|}}}</svg></div></div>
+      <div id="{{id}}-bocadillo" class="{{id}}-tarjeta {{id}}-titulo"></div>
+      <svg id="{{id}}-cola" viewBox="0 0 90 80"><path d="M6 0 L84 0 L30 74 Z" style="fill: var(--tarjeta)" /></svg>
+    </div>
+  </div>
+
+  <script>
+{{>narrador-js}}
+{{>figura-js}}
+{{>vertical-js}}
+
+    fondoV();
+    zoomLento(1, 1.06, "50% 55%");
+
+    // ---------- Personaje de cuerpo entero: medio cuerpo del dibujo + cinturon, piernas y zapatos ----------
+    const color = (c, resp) => (/^#[0-9a-fA-F]{6}$/.test(c || "") ? c : resp);
+    const pantalon = color(D.pantalon, "#2b3345");
+    const zapatos = color(D.zapatos, "#1b1613");
+    const detalle = color(D.detalle, "#d9a032");
+    $("torso").innerHTML = '<svg class="{{id}}-arte {{id}}-fig" viewBox="0 0 400 520">' + figura({ pose: "neutral", ...D }, "{{id}}", "medio") + "</svg>";
+    const pierna = (id, x0) =>
+      '<g id="{{id}}-' + id + '"><path d="M' + x0 + ' 20 L' + (x0 + 92) + ' 20 L' + (x0 + 84) + ' 270 L' + (x0 + 6) + ' 270 Z" fill="' + pantalon + '" /><path d="M' + (x0 + 92) + ' 20 L' + (x0 + 84) + ' 270 L' + (x0 + 64) + ' 270 L' + (x0 + 70) + ' 20 Z" fill="#000" opacity="0.18" /><path d="M' + (x0 - 6) + ' 270 L' + (x0 + 92) + ' 270 C' + (x0 + 100) + ' 292 ' + (x0 + 112) + ' 312 ' + (x0 + 112) + ' 322 L' + (x0 - 10) + ' 322 C' + (x0 - 10) + ' 300 ' + (x0 - 6) + ' 284 ' + (x0 - 6) + ' 270 Z" fill="' + zapatos + '" /></g>';
+    $("piernas").innerHTML = pierna("pl", 100) + pierna("pr", 208) + '<rect x="70" y="0" width="260" height="30" rx="6" fill="' + pantalon + '" /><rect x="70" y="0" width="260" height="30" rx="6" fill="#000" opacity="0.22" /><rect x="184" y="4" width="32" height="22" rx="4" fill="' + detalle + '" />';
+    const derecha = D.lado === "derecha";
+    const xFig = derecha ? 1080 - 90 - 400 : 90;
+    $("fig").style.left = xFig + "px";
+    $("sombra").style.left = xFig + 35 + "px";
+    $("foco").style.left = (derecha ? 1080 - 40 - 700 : 40) + "px";
+    $("obj").style.left = (derecha ? 70 : 1080 - 70 - 470) + "px";
+    if (derecha) $("voltea").style.transform = "scaleX(-1)";
+    if (!D.ilustracion_objeto_svg) $("obj").style.display = "none";
+    if (D.bocadillo) {
+      $("bocadillo").textContent = D.bocadillo;
+      $("bocadillo").style.fontSize = Math.max(70, Math.min(84, tamPara(D.bocadillo, 1500, 84, 70, T.anchoTitulo))) + "px";
+      $("cola").style.left = xFig + 150 + "px";
+    } else {
+      $("bocadillo").style.display = "none";
+      $("cola").style.display = "none";
+    }
+    $("grito").style.left = (derecha ? xFig - 110 : xFig + 380) + "px";
+
+    // ---------- Cuando ----------
+    const tEntra = 0.15;
+    const entrada = D.entrada || "izquierda";
+    const durEntra = entrada === "ninguna" ? 0 : 1.1;
+    const tGesto = tope(Math.max(tEntra + durEntra + 0.1, D.palabra_gesto ? cuando(D.palabra_gesto, 0.3) : parte(0.3)), 1.2);
+    const tBoc = tope(Math.max(tEntra + (durEntra ? durEntra * 0.6 : 0.1), D.palabra_bocadillo ? cuando(D.palabra_bocadillo, 0.1) : 0.5), 1.2);
+    const tObj = tope(Math.max(tBoc + 0.6, D.palabra_objeto ? cuando(D.palabra_objeto, 0.55) : parte(0.55)), 1.3);
+
+    // ---------- Movimiento ----------
+    tl.fromTo(el("foco"), { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.7, ease: "power2.out" }, 0);
+    tl.fromTo(el("suelo"), { opacity: 0, scaleX: 0.2 }, { opacity: 1, scaleX: 1, duration: 0.5, ease: "power2.out" }, 0);
+    if (entrada === "ninguna") {
+      fx.entra(tl, el("cuerpo"), 0.05, { y: 80 }, 0.45);
+    } else {
+      const desde = (entrada === "derecha" ? 1 : -1) * 800;
+      tl.fromTo(el("cuerpo"), { x: desde }, { x: 0, duration: durEntra, ease: "power2.out" }, tEntra);
+      tl.fromTo(el("sombra"), { x: desde }, { x: 0, duration: durEntra, ease: "power2.out" }, tEntra);
+      // Paso: las piernas se balancean y el cuerpo sube y baja.
+      const pasos = 4;
+      tl.fromTo(el("pl"), { rotation: -20, transformOrigin: "50% 0%" }, { rotation: 20, duration: durEntra / pasos, ease: "sine.inOut", yoyo: true, repeat: pasos - 1 }, tEntra);
+      tl.fromTo(el("pr"), { rotation: 20, transformOrigin: "50% 0%" }, { rotation: -20, duration: durEntra / pasos, ease: "sine.inOut", yoyo: true, repeat: pasos - 1 }, tEntra);
+      tl.fromTo(el("torso"), { y: 0 }, { y: -10, duration: durEntra / (pasos * 2), ease: "sine.inOut", yoyo: true, repeat: pasos * 2 - 1 }, tEntra);
+      tl.to([el("pl"), el("pr")], { rotation: 0, duration: 0.2, ease: "power2.out" }, tEntra + durEntra);
+      // Frena con un pequeno aplastamiento.
+      tl.to(el("fig"), { scaleY: 0.96, transformOrigin: "50% 100%", duration: 0.12, ease: "power2.out" }, tEntra + durEntra - 0.05);
+      tl.to(el("fig"), { scaleY: 1, duration: 0.3, ease: "back.out(3)" }, tEntra + durEntra + 0.07);
+    }
+    // Respira: el torso sube y baja suave, siempre.
+    const tR = tEntra + durEntra + 0.5;
+    if (r.dur - tR > 1) {
+      const idas = 2 * Math.max(1, Math.floor((r.dur - tR) / 2.4));
+      tl.fromTo(el("torso"), { scaleY: 1, transformOrigin: "50% 100%" }, { scaleY: 1.02, duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: idas - 1 }, tR);
+    }
+    // Gesto.
+    const gesto = D.gesto || "salta";
+    if (gesto === "salta") {
+      tl.to(el("fig"), { y: -150, duration: 0.3, ease: "power2.out" }, tGesto);
+      tl.to(el("fig"), { y: 0, duration: 0.3, ease: "power2.in" }, tGesto + 0.3);
+      tl.to(el("fig"), { y: -90, duration: 0.24, ease: "power2.out" }, tGesto + 0.65);
+      tl.to(el("fig"), { y: 0, duration: 0.24, ease: "power2.in" }, tGesto + 0.89);
+      tl.to(el("sombra"), { scaleX: 0.7, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut" }, tGesto);
+    } else if (gesto === "sorpresa") {
+      tl.to(el("fig"), { scale: 1.1, rotation: derecha ? 4 : -4, transformOrigin: "50% 100%", duration: 0.14, ease: "power3.out" }, tGesto);
+      tl.fromTo(el("torso"), { x: 0 }, { x: 9, duration: 0.05, yoyo: true, repeat: 9, ease: "sine.inOut" }, tGesto + 0.14);
+      tl.to(el("fig"), { scale: 1, rotation: 0, duration: 0.4, ease: "back.out(2.5)" }, tGesto + 0.7);
+      tl.fromTo(el("grito"), { opacity: 0, scale: 0.2, y: 40 }, { opacity: 1, scale: 1, y: 0, duration: 0.3, ease: "back.out(3)" }, tGesto + 0.05);
+      tl.to(el("grito"), { opacity: 0, duration: 0.3 }, tGesto + 1.4);
+    } else if (gesto === "asiente" || gesto === "saluda") {
+      const amp = gesto === "asiente" ? 4 : 7;
+      tl.fromTo(el("torso"), { rotation: -amp, transformOrigin: "50% 100%" }, { rotation: amp, duration: 0.28, ease: "sine.inOut", yoyo: true, repeat: 5 }, tGesto);
+      tl.to(el("torso"), { rotation: 0, duration: 0.2 }, tGesto + 1.7);
+    }
+    // Bocadillo.
+    if (D.bocadillo) {
+      fx.entra(tl, el("bocadillo"), tBoc, { y: -50 }, 0.42);
+      fx.entra(tl, el("cola"), tBoc + 0.15, { y: -20 }, 0.3);
+      fx.flota(tl, el("bocadillo"), tBoc + 0.6, r.dur, 6, 1.2);
+    }
+    // Objeto de apoyo.
+    if (D.ilustracion_objeto_svg) {
+      tl.fromTo(el("obj"), { opacity: 0, scale: 0.2, rotation: derecha ? 40 : -40, y: 80 }, { opacity: 1, scale: 1, rotation: 0, y: 0, duration: 0.55, ease: "back.out(2.2)" }, tObj);
+      fx.flota(tl, el("obj-f"), tObj + 0.6, r.dur, 14, 1.1);
+    }
+
+    window.__timelines["{{id}}"] = tl;
+  </script>
+</template>

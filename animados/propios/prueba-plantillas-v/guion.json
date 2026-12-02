@@ -1,0 +1,83 @@
+{
+  "titulo": "PRUEBA de plantillas verticales: Boyacá, 1819",
+  "formato": "short vertical de motion graphics",
+  "nicho": "historia",
+  "nota": "PRUEBA de las 5 plantillas verticales nuevas (titulo-golpe, contador-fecha, linea-tiempo-v, mapa-ruta, personaje-accion). Voz Kokoro local, solo para cronometrar: no se publica.",
+  "motor": "kokoro",
+  "voz": "em_alex",
+  "velocidad": 1.05,
+  "inicio": 0.1,
+  "pausa": 0.15,
+  "cola": 0.8,
+  "estilo": {
+    "tema": "pizarra"
+  },
+  "personajes": {
+    "soldado": {
+      "nombre": "Soldado patriota",
+      "piel": "#d2a07a",
+      "pelo": "#2a1d16",
+      "peinado": "corto",
+      "barba": "bigote",
+      "sombrero": "kepis",
+      "ropa": "#3b5ba5",
+      "detalle": "#e3b341",
+      "cuello": "ninguno",
+      "charreteras": true,
+      "expresion": "sorprendido"
+    }
+  },
+  "publicacion": {
+    "texto": "Prueba interna de plantillas. No se publica.",
+    "hashtags": ["prueba"]
+  },
+  "escenas": {
+    "titulo": {
+      "plantilla": "titulo-golpe",
+      "datos": { "texto": "Boyacá: la batalla que abrió el camino", "clave": "batalla", "contador": "1/5" }
+    },
+    "cuenta": {
+      "plantilla": "contador-fecha",
+      "datos": { "desde": 1810, "hasta": 1819, "etiqueta": "Año", "evento": "Batalla de Boyacá", "ilustracion": "espada", "palabra_hasta": "1819" }
+    },
+    "tiempo": {
+      "plantilla": "linea-tiempo-v",
+      "datos": {
+        "titulo": "Nueve años",
+        "hitos": [
+          { "anio": "1810", "texto": "Grito de independencia" },
+          { "anio": "1816", "texto": "Reconquista española" },
+          { "anio": "1819", "texto": "Batalla de Boyacá" }
+        ]
+      }
+    },
+    "ruta": {
+      "plantilla": "mapa-ruta",
+      "datos": {
+        "titulo": "La marcha de 1819",
+        "pais": "colombia",
+        "puntos": [
+          { "nombre": "Pore", "lugar": [-71.99, 5.73] },
+          { "nombre": "Tunja", "lugar": [-73.37, 5.53] },
+          { "nombre": "Bogotá", "lugar": "bogota" }
+        ]
+      }
+    },
+    "soldado": {
+      "plantilla": "personaje-accion",
+      "datos": { "personaje": "soldado", "pose": "senalar", "bocadillo": "¡Sorpresa total!", "gesto": "sorpresa", "ilustracion_objeto": "espada", "palabra_gesto": "sorprendieron" }
+    },
+    "cierre": {
+      "plantilla": "titulo-golpe",
+      "datos": { "texto": "7 de agosto de 1819", "clave": "1819", "posicion": "arriba", "ilustracion": "pergamino", "contador": "5/5" }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "titulo", "subtitulos": false, "texto": "Boyacá: la batalla que abrió el camino." },
+    { "id": "f2", "escena": "cuenta", "texto": "Todo empezó en 1810 y se definió en 1819." },
+    { "id": "f3", "escena": "tiempo", "texto": "En 1810 llegó el grito, en 1816 la reconquista y en 1819 la victoria." },
+    { "id": "f4", "escena": "ruta", "texto": "El ejército marchó desde Pore hasta Tunja y llegó a Bogotá." },
+    { "id": "f5", "escena": "soldado", "texto": "Cruzaron el páramo y sorprendieron al enemigo." },
+    { "id": "f6", "escena": "cierre", "subtitulos": false, "texto": "El siete de agosto de 1819 cambió la historia." }
+  ]
+}

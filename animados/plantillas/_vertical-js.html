@@ -1,0 +1,32 @@
+    // ---------- Ayudas de las plantillas verticales con camara (van despues de la base del Narrador) ----------
+    // Fondo con parallax: puntos lejanos que suben despacio, aros cercanos que bajan y una banda diagonal.
+    // Todo se mueve de 0 al final de la escena, asi que ninguna escena queda quieta.
+    const fondoV = () => {
+      const raiz = document.getElementById("root");
+      let sem = 0;
+      for (const c of "{{id}}") sem = (sem * 31 + c.charCodeAt(0)) >>> 0;
+      const rnd = () => {
+        sem = (sem * 1664525 + 1013904223) >>> 0;
+        return sem / 4294967296;
+      };
+      let lejos = "";
+      let cerca = "";
+      for (let i = 0; i < 18; i++) lejos += '<circle class="{{id}}-fv-punto' + (i % 3 === 0 ? "2" : "") + '" cx="' + Math.round(rnd() * 1080) + '" cy="' + Math.round(rnd() * 2100 - 90) + '" r="' + Math.round(6 + rnd() * 12) + '" />';
+      for (let i = 0; i < 5; i++) cerca += '<circle class="{{id}}-fv-aro" cx="' + Math.round(rnd() * 1080) + '" cy="' + Math.round(rnd() * 2000 - 40) + '" r="' + Math.round(70 + rnd() * 120) + '" />';
+      const capa = document.createElement("div");
+      capa.className = "{{id}}-fondoV";
+      capa.innerHTML =
+        '<svg viewBox="0 0 1080 1920"><g id="{{id}}-fv-banda"><path class="{{id}}-fv-banda" d="M-200 1500 L1300 700 L1300 980 L-200 1780 Z" /></g><g id="{{id}}-fv-lejos">' +
+        lejos +
+        '</g><g id="{{id}}-fv-cerca">' +
+        cerca +
+        "</g></svg>";
+      raiz.insertBefore(capa, raiz.firstChild);
+      tl.fromTo("#{{id}}-fv-lejos", { y: 0, x: 0 }, { y: -140, x: 24, duration: r.dur, ease: "none" }, 0);
+      tl.fromTo("#{{id}}-fv-cerca", { y: 0, x: 0, scale: 1, transformOrigin: "540px 960px" }, { y: 110, x: -30, scale: 1.12, duration: r.dur, ease: "none" }, 0);
+      tl.fromTo("#{{id}}-fv-banda", { x: 0, y: 0 }, { x: 70, y: -60, duration: r.dur, ease: "none" }, 0);
+    };
+    // Zoom lento de todo el escenario (camara que se acerca o se aleja durante la escena).
+    const zoomLento = (de = 1, a = 1.07, origen = "50% 44%") => tl.fromTo(el("esc"), { scale: de, transformOrigin: origen }, { scale: a, duration: r.dur, ease: "none" }, 0);
+    // Los momentos de un dato: una palabra dicha o un numero de segundos.
+    const momentoV = (v, respaldo) => (typeof v === "number" ? Math.max(0.02, v) : cuando(v, respaldo));

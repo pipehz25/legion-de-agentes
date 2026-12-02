@@ -1,0 +1,202 @@
+<!--
+  Linea de tiempo vertical-pantalla (videos propios, Narrador, vertical): de 3 a 5 hitos en una linea
+  HORIZONTAL que se dibuja de izquierda a derecha; la camara se desplaza al hito activo, su marcador
+  salta, su ano golpea y su texto entra en una tarjeta. Abajo, un minimapa con los hitos. Fondo con
+  parallax y zoom lento. Una o varias frases del guion; cada hito se activa cuando la voz dice su
+  ano (o su palabra). Para la linea vertical clasica usa "linea-tiempo".
+  Necesita "estilo.tema". Solo vertical (1080x1920).
+  Zonas: ano, riel y tarjeta entre 480 y 1130 px; el minimapa, debajo de los subtitulos (1330 a 1480 px).
+  Datos: hitos: [ { anio: "1810", texto: "Grito de independencia", palabra: "1810" (opcional) } ] (3 a 5)
+           anio: 9 caracteres o menos; texto: 36 letras o menos (hasta tres renglones de 70 px)
+         titulo (opcional): arriba, fijo, 24 letras o menos
+-->
+<template>
+  <style>
+{{>narrador-css}}
+{{>vertical-css}}
+    #{{id}}-titulo {
+      position: absolute;
+      left: 60px;
+      width: 960px;
+      top: 270px;
+      text-align: center;
+      font-size: 78px;
+      white-space: nowrap;
+    }
+    #{{id}}-mundo {
+      position: absolute;
+      left: 0;
+      top: 0;
+      height: 1920px;
+    }
+    #{{id}}-riel-base, #{{id}}-riel-luz {
+      position: absolute;
+      top: 760px;
+      height: 16px;
+      border-radius: 8px;
+    }
+    #{{id}}-riel-base { background: var(--riel); }
+    #{{id}}-riel-luz { background: var(--acento); box-shadow: var(--resplandor); transform-origin: 0 50%; }
+    .{{id}}-anio {
+      position: absolute;
+      width: 640px;
+      margin-left: -320px;
+      top: 540px;
+      height: 150px;
+      line-height: 150px;
+      text-align: center;
+      font-size: 128px;
+    }
+    .{{id}}-marcador {
+      position: absolute;
+      top: 768px;
+      width: 76px;
+      height: 76px;
+      margin: -38px 0 0 -38px;
+      border-radius: 50%;
+      background: var(--acento);
+      border: 10px solid var(--papel);
+      box-shadow: var(--resplandor);
+    }
+    .{{id}}-hueco {
+      position: absolute;
+      top: 768px;
+      width: 52px;
+      height: 52px;
+      margin: -26px 0 0 -26px;
+      border-radius: 50%;
+      background: var(--papel);
+      border: 8px solid var(--riel);
+    }
+    .{{id}}-tarjeta-h {
+      position: absolute;
+      top: 850px;
+      width: 600px;
+      margin-left: -300px;
+      min-height: 150px;
+      padding: 22px 28px 26px;
+      text-align: center;
+      font-size: 72px;
+      line-height: 1.12;
+    }
+    #{{id}}-mini {
+      position: absolute;
+      left: 0;
+      top: 1350px;
+      width: 1080px;
+      height: 160px;
+    }
+    #{{id}}-mini-base, #{{id}}-mini-luz {
+      position: absolute;
+      left: 140px;
+      top: 18px;
+      width: 800px;
+      height: 10px;
+      border-radius: 5px;
+    }
+    #{{id}}-mini-base { background: var(--riel); }
+    #{{id}}-mini-luz { background: var(--acento); transform-origin: 0 50%; }
+    .{{id}}-mp {
+      position: absolute;
+      top: 23px;
+      width: 40px;
+      height: 40px;
+      margin: -20px 0 0 -20px;
+      border-radius: 50%;
+      background: var(--papel);
+      border: 7px solid var(--riel);
+    }
+    .{{id}}-ml {
+      position: absolute;
+      top: 52px;
+      width: 200px;
+      margin-left: -100px;
+      text-align: center;
+      font-size: 72px;
+      line-height: 1;
+      white-space: nowrap;
+    }
+  </style>
+
+  <div id="root" data-composition-id="{{id}}" data-width="1080" data-height="1920">
+    <div id="{{id}}-esc">
+      <div id="{{id}}-titulo" class="{{id}}-titulo"></div>
+      <div id="{{id}}-mundo"></div>
+      <div id="{{id}}-mini"><div id="{{id}}-mini-base"></div><div id="{{id}}-mini-luz"></div></div>
+    </div>
+  </div>
+
+  <script>
+{{>narrador-js}}
+{{>vertical-js}}
+
+    fondoV();
+    zoomLento(1, 1.06, "50% 40%");
+
+    const H = D.hitos.slice(0, 5);
+    const N = H.length;
+    const S = 700;                       // separacion de los hitos en el mundo
+    const W = 1080 + (N - 1) * S;
+    const xH = (i) => 540 + i * S;
+    const mundo = $("mundo");
+    mundo.style.width = W + "px";
+    let html = '<div id="{{id}}-riel-base" style="left:0;width:' + W + 'px"></div><div id="{{id}}-riel-luz" style="left:' + xH(0) + "px;width:" + (N - 1) * S + 'px"></div>';
+    H.forEach((h, i) => {
+      html += '<div id="{{id}}-an' + i + '" class="{{id}}-anio {{id}}-cifra" style="left:' + xH(i) + 'px">' + h.anio + "</div>";
+      html += '<div id="{{id}}-hu' + i + '" class="{{id}}-hueco" style="left:' + xH(i) + 'px"></div>';
+      html += '<div id="{{id}}-mk' + i + '" class="{{id}}-marcador" style="left:' + xH(i) + 'px"></div>';
+      html += '<div id="{{id}}-tj' + i + '" class="{{id}}-tarjeta-h {{id}}-tarjeta {{id}}-titulo" style="left:' + xH(i) + 'px">' + h.texto + "</div>";
+    });
+    mundo.innerHTML = html;
+    // Tamano del ano segun su largo.
+    H.forEach((h, i) => ($("an" + i).style.fontSize = tamPara(h.anio, 620, 128, 80, T.anchoCifra) + "px"));
+    if (D.titulo) $("titulo").textContent = D.titulo; else $("titulo").style.display = "none";
+    // Minimapa.
+    const mx = (i) => 140 + (800 * i) / Math.max(1, N - 1);
+    let mini = "";
+    H.forEach((h, i) => {
+      mini += '<div id="{{id}}-mp' + i + '" class="{{id}}-mp" style="left:' + mx(i) + 'px"></div>';
+      if (H.every((q) => String(q.anio).length <= 5)) mini += '<div id="{{id}}-ml' + i + '" class="{{id}}-ml {{id}}-suave" style="left:' + mx(i) + 'px">' + h.anio + "</div>";
+    });
+    $("mini").insertAdjacentHTML("beforeend", mini);
+
+    // ---------- Cuando se activa cada hito ----------
+    const ts = [];
+    H.forEach((h, i) => {
+      let t = i === 0 ? 0.3 : cuando(h.palabra || h.anio, 0.1 + (0.8 * i) / N);
+      if (i > 0) t = Math.max(ts[i - 1] + 1.0, t);
+      ts.push(tope(t, 0.9 + (N - 1 - i) * 0.0));
+    });
+    // Si el ultimo se pasa del final, se reparten hacia atras (que todos quepan).
+    for (let i = N - 2; i >= 0; i--) ts[i] = Math.min(ts[i], ts[i + 1] - 0.9);
+    ts[0] = Math.max(0.15, ts[0]);
+
+    // ---------- Movimiento ----------
+    if (D.titulo) fx.entra(tl, el("titulo"), 0.05, { y: -40 }, 0.35);
+    fx.entra(tl, el("mini"), 0.1, { y: 50, scale: 1 }, 0.4);
+    const pan = 0.8;
+    H.forEach((h, i) => {
+      const t = ts[i];
+      const ini = i === 0 ? 0 : Math.max(0.02, t - 0.45);
+      const lleg = i === 0 ? 0.05 : ini + pan * 0.7;
+      if (i > 0) {
+        tl.fromTo(mundo, { x: -(i - 1) * S }, { x: -i * S, duration: pan, ease: "power3.inOut" }, ini);
+        tl.fromTo(el("riel-luz"), { scaleX: (i - 1) / (N - 1) }, { scaleX: i / (N - 1), duration: pan, ease: "power2.inOut" }, ini);
+        tl.to(el("mini-luz"), { scaleX: i / (N - 1), duration: pan, ease: "power2.inOut" }, ini);
+        // El hito anterior se apaga un poco.
+        tl.to([el("an" + (i - 1)), el("tj" + (i - 1))], { opacity: 0.4, duration: 0.4 }, ini);
+      } else {
+        tl.set(mundo, { x: 0 }, 0);
+        tl.set(el("riel-luz"), { scaleX: 0 }, 0);
+        tl.set(el("mini-luz"), { scaleX: 0 }, 0);
+      }
+      tl.fromTo(el("hu" + i), { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)" }, Math.max(0.02, lleg - 0.5));
+      tl.fromTo(el("mk" + i), { opacity: 0, scale: 0.2, y: -90 }, { opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(2.8)" }, lleg);
+      tl.fromTo(el("an" + i), { opacity: 0, scale: 2.1, y: 30 }, { opacity: 1, scale: 1, y: 0, duration: 0.42, ease: "back.out(1.8)" }, lleg + 0.08);
+      fx.entra(tl, el("tj" + i), lleg + 0.25, { y: 60 }, 0.4);
+      tl.to(el("mp" + i), { background: "var(--acento)", borderColor: "var(--acento)", duration: 0.2 }, lleg);
+      tl.fromTo(el("mp" + i), { scale: 1 }, { scale: 1.5, duration: 0.18, yoyo: true, repeat: 1, ease: "power2.out" }, lleg);
+    });
+    window.__timelines["{{id}}"] = tl;
+  </script>
+</template>
