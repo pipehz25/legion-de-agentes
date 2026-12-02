@@ -1,47 +1,43 @@
 # Pendientes de aprobación: Publicador, espacio gta
 
-Actualizado: 2026-12-01T21:20:00-05:00 (ciclo 12)
+Actualizado: 2026-12-01T22:03:36-05:00 (ciclo 13)
 
 ## Lo que tiene que hacer Santiago
 
-Hoy no se puede subir nada a YouTube. Hay dos bloqueos y una aprobación pendiente:
+La autorización ya está hecha: `estado` (21:59) da `token: valido` en `gta-us` (Getaway Kings) y `gta-chases` (Getaway Kings Chases), sin aviso de permiso y con el `canal_id` de `config.json` igual al del token. `revisar` da los 7 envíos sin errores. Solo falta aprobar:
 
-1. **Volver a autorizar `gta-us` y `gta-chases`.** El permiso de YouTube de las dos cuentas venció el 28-nov (`invalid_grant`: la app de Google sigue en modo de prueba, y en ese modo el permiso caduca a los 7 días). Además, D-22 pide autorizarlas de nuevo con el permiso `auth/youtube` («Administrar tu cuenta de YouTube»): sin él, `completar` no puede publicar ni programar, y el video se queda privado. Los pasos exactos están al final, en «Cómo volver a autorizar».
-2. **Poner el `canal_id` de cada cuenta en `config.json`.** Sin él, `publicar.ps1` no sube nada (manual §13.1). Sale en `publicar.ps1 estado` en cuanto la cuenta esté autorizada. No es una clave: se le puede pasar al orquestador para que lo ponga en `espacios/gta/legion/03-publicador/config.json`.
-3. **Aprobar el paquete completo de los 4 Shorts** (manual §3.3 y §17.2). Al decir «súbelos», Santiago aprueba todo lo que va en cada bloque:
+1. **Aprobar el paquete completo de los 7 Shorts** (manual §3.3 y §17.2). Al decir «súbelos», Santiago aprueba todo lo que va en cada bloque:
    - título, descripción y las 25 etiquetas;
    - **las cuatro decisiones**, que son una propuesta del Publicador;
-   - **la miniatura propuesta**;
+   - **la miniatura propuesta** (la `portada.jpg` de cada clip);
    - la hora.
 
    Si cambia algo, el envío vuelve a quedar pendiente.
-4. **Confirmar la traducción del aviso educativo** que puso el orquestador en `config.json` (`youtube.aviso`). Va igual en las 4 descripciones.
-5. **Escuchar antes de aprobar** dos detalles:
+2. **Aprobar antes de las 08:00 del 2-dic** para que `tent-search-brawl` llegue a su hora (09:00): cada video se sube al menos una hora antes de su hora. Si la aprobación llega más tarde, la hora de los que no lleguen se corre al siguiente hueco libre del mismo canal.
+3. **Confirmar la traducción del aviso educativo** que puso el orquestador en `config.json` (`youtube.aviso`). Va igual en las 7 descripciones.
+4. **Escuchar antes de aprobar** dos detalles que siguen en pie:
    - `tent-search-brawl`: los 3 primeros segundos, por si hay música;
    - `wheelie-intersection`: que la voz diga «light».
 
-**Cambios respecto del ciclo 11, iguales en los 4:**
+**Igual en los 7:** sin `#shorts` en el título ni `#Shorts` en la descripción (manual §11.4: solo si se aprueba como estrategia), con 3 hashtags: `#GTA6` y dos del tema. Son verticales y duran menos de 60 s, así que YouTube los trata como Shorts igual (§23.11). Si Santiago quiere `#shorts` como estrategia, que lo diga: los 7 títulos siguen por debajo de 100 caracteres con él.
 
-- **Sin `#shorts` en el título y sin `#Shorts` en la descripción.** El manual §11.4 dice que solo se use si se aprueba como estrategia, y no hay ninguna decisión que lo apruebe. El §23.11 añade que no fuerza la clasificación: los 4 son verticales y duran menos de 60 s, así que YouTube los trata como Shorts igual.
-- **3 hashtags:** `#GTA6` y dos del tema.
-- **Si Santiago quiere `#shorts` como estrategia**, que lo diga: se vuelve a poner en el título, y los 4 títulos siguen por debajo de 100 caracteres.
-- **Títulos:** solo se quitó `#shorts`; el sentido no cambia.
+**Calendario propuesto: 3 por canal y día.** El video sube siempre privado y `completar` lo programa después, cuando YouTube termina de procesarlo y tiene puesta la miniatura.
 
-**Hora propuesta: 3 por canal y día, desde el 2-dic.** El video sube siempre privado y `completar` lo programa después, cuando YouTube termina de procesarlo y tiene puesta la miniatura. Por eso cada uno tiene que subirse al menos una hora antes de su hora. Si la autorización llega más tarde, **la hora se corre** al siguiente hueco libre del mismo canal (por ejemplo, el 3-dic a la misma hora).
+| Canal | 2-dic | 3-dic |
+|---|---|---|
+| `gta-us` (Getaway Kings), 09:00, 15:00 y 21:00 | 3/3: `tent-search-brawl` (09:00), `wheelie-intersection` (15:00) y `parrot-snitch` (21:00) | 1/3: `jaywalk-tanker` (09:00). Libres: 15:00 y 21:00 |
+| `gta-chases` (Getaway Kings Chases), 10:00, 16:00 y 22:00 | 3/3: `bridge-smash` (10:00), `unfinished-highway-jump` (16:00) y `coquette-pileup` (22:00) | 0/3 |
 
-| Canal | 2-dic |
-|---|---|
-| `gta-us` (Getaway Kings), 09:00, 15:00 y 21:00 | 3/3 propuestos: `tent-search-brawl` (09:00), `wheelie-intersection` (15:00) y `parrot-snitch` (21:00) |
-| `gta-chases` (Getaway Kings Chases), 10:00, 16:00 y 22:00 | 1/3 propuesto: `bridge-smash` (10:00). Libres: 16:00 y 22:00 |
+`coquette-pileup` y `jaywalk-tanker` acaban igual (el protagonista se aleja de un coche en llamas), así que van en días distintos. Los 3 nuevos salen del mismo video de Dope Gameplays.
 
-**Las cuatro decisiones (manual §13.6 a §13.9).** Son propuesta del Publicador, iguales en los 4, revisadas en cada clip con fotogramas del video final:
+**Las cuatro decisiones (manual §13.6 a §13.9).** Son propuesta del Publicador, iguales en los 7, revisadas en cada clip con los fotogramas del video final (`revision.jpg`, `revision-narrado.jpg` y `portada.jpg`):
 
 | Decisión | Valor propuesto | Por qué |
 |---|---|---|
 | `para_ninos` | `false` | Gameplay de GTA VI, un juego para adultos. No está hecho para niños |
-| `ia_realista` | `false` | **Lo que se ve:** gameplay grabado de un videojuego. No está generado con IA, no altera imágenes reales y no muestra personas ni sucesos reales. **Lo que se oye:** tres van en formato texto, sin voz. `wheelie-intersection` lleva una voz sintética genérica que no imita a nadie, y el §13.8 dice que eso, por sí solo, no obliga a declarar. En su descripción se dice igual («AI voice-over») |
-| `promocion_pagada` | `false` | No hay patrocinio, producto pagado ni relación comercial. El crédito al canal libre de uso es una atribución, no un pago |
-| `restriccion_edad` | `false` | **Lo que hay:** choques de coches sin nadie herido a la vista y, en `tent-search-brawl`, una pelea a puñetazos entre adultos. No hay sangre, armas en uso, gore, groserías ni contenido sexual. **Por qué no se restringe:** violencia de videojuego, sin detalle gráfico, que no llega a lo que pide restringir el §13.7. **Si Santiago prefiere `true`:** ese ajuste solo se pone en YouTube Studio, así que el video no se podría subir por la API |
+| `ia_realista` | `false` | **Lo que se ve:** gameplay grabado de un videojuego. No está generado con IA, no altera imágenes reales y no muestra personas ni sucesos reales. **Lo que se oye:** cuatro van en formato texto, sin voz. `wheelie-intersection`, `coquette-pileup` y `jaywalk-tanker` llevan una voz sintética genérica que no imita a nadie, y el §13.8 dice que eso, por sí solo, no obliga a declarar. En sus descripciones se dice igual («AI voice-over») |
+| `promocion_pagada` | `false` | No hay patrocinio, producto pagado ni relación comercial. El crédito al canal fuente es una atribución, no un pago |
+| `restriccion_edad` | `false` | **Lo que hay:** choques de coches; en `tent-search-brawl`, una pelea a puñetazos entre adultos; en `jaywalk-tanker`, el personaje del jugador atropellado dos veces y con llamas en las piernas tras una explosión. No hay sangre, armas en uso, gore, groserías ni contenido sexual. **Por qué no se restringe:** violencia de videojuego, sin detalle gráfico, que no llega a lo que pide restringir el §13.7. **Si Santiago prefiere `true`:** ese ajuste solo se pone en YouTube Studio, así que el video no se podría subir por la API |
 
 ---
 
@@ -50,11 +46,7 @@ Hoy no se puede subir nada a YouTube. Hay dos bloqueos y una aprobación pendien
 - **Gancho:** POV: you searched their tents
 - **Puntaje:** 80 · **Derechos:** autorizado (Fox - No Copyright Gameplay, Creative Commons, comprobado el 2026-11-27) · **Ventana hasta:** 2026-12-04
 - **Video:** [narrado.mp4](../clipero/clips/2026-11-27-gta6-tent-search-brawl/narrado.mp4) (16,4 s, 1440x2560, formato texto, sin voz) · **Ficha:** [ficha.md](../clipero/clips/2026-11-27-gta6-tent-search-brawl/ficha.md)
-- **`revisar` (21:17):**
-  - único error: falta el `canal_id` de `gta-us`;
-  - sin avisos;
-  - 25 etiquetas, 392 caracteres contados como la API;
-  - SHA-256 `71cbcacd8249e43f520a0db4d0f27b9da2a5fbe119280888c3ff25ef720a43c0`.
+- **`revisar` (22:01):** sin errores ni avisos; 25 etiquetas, 392 caracteres contados como la API; SHA-256 `71cbcacd8249e43f520a0db4d0f27b9da2a5fbe119280888c3ff25ef720a43c0`.
 
 > **Revisar antes de aprobar:**
 > - **Escuchar los 3 primeros segundos.** whisper marca música ahí («[MUSIC PLAYING]»).
@@ -94,13 +86,9 @@ Etiquetas (25):
 GTA 6, GTA6, GTA VI, Grand Theft Auto 6, Grand Theft Auto VI, GTA 6 fight, GTA 6 fist fight, GTA 6 brawl, GTA 6 beach fight, GTA 6 beach camp, GTA 6 campers, GTA 6 tents, GTA 6 NPC, GTA 6 NPC reactions, GTA 6 funny, GTA 6 funny moments, GTA 6 two on one, GTA 6 melee combat, GTA 6 Jason, Jason Duval, Leonida, GTA 6 beach, GTA 6 open world, GTA 6 gameplay, Getaway Kings
 ```
 
-- **Decisiones (propuesta del Publicador; las aprueba Santiago al decir «súbelos»):**
-  - `para_ninos`: false;
-  - `ia_realista`: false;
-  - `promocion_pagada`: false;
-  - `restriccion_edad`: false. Es el caso más cercano de los cuatro, por la pelea, pero no hay sangre, armas ni heridas.
+- **Decisiones (propuesta del Publicador; las aprueba Santiago al decir «súbelos»):** `para_ninos` false; `ia_realista` false; `promocion_pagada` false; `restriccion_edad` false (la pelea no tiene sangre, armas ni heridas).
 - **Miniatura propuesta, pendiente de aprobación de Santiago:** [portada.jpg](../clipero/clips/2026-11-27-gta6-tent-search-brawl/portada.jpg), de 1440x2560 (9:16). Muestra el agarrón en la arena con el gancho arriba.
-- **Visibilidad y hora:** sube privado y `completar` lo programa para el **2026-12-02T09:00:00-05:00**, cuando sale público. Para que llegue a esa hora, tiene que subirse antes de las 08:00. Si no, la hora se corre.
+- **Visibilidad y hora:** sube privado y `completar` lo programa para el **2026-12-02T09:00:00-05:00**, cuando sale público. Tiene que subirse antes de las 08:00; si no, la hora se corre.
 
 ---
 
@@ -109,11 +97,7 @@ GTA 6, GTA6, GTA VI, Grand Theft Auto 6, Grand Theft Auto VI, GTA 6 fight, GTA 6
 - **Gancho:** POV: the cops know your car
 - **Puntaje:** 84 · **Derechos:** autorizado (GTA 6 No Copyright Gameplay, CC BY y reglas de uso, comprobado el 2026-11-27) · **Ventana hasta:** 2026-12-04
 - **Video:** [narrado.mp4](../clipero/clips/2026-11-27-gta6-bridge-smash/narrado.mp4) (17,6 s, 1440x2560, formato texto, sin voz) · **Ficha:** [ficha.md](../clipero/clips/2026-11-27-gta6-bridge-smash/ficha.md)
-- **`revisar` (21:17):**
-  - único error: falta el `canal_id` de `gta-chases`;
-  - sin avisos;
-  - 25 etiquetas, 422 caracteres contados como la API;
-  - SHA-256 `49139bc22a1267ccc749b78489457558d3b9205246391eef956b050617b56e0a`.
+- **`revisar` (22:01):** sin errores ni avisos; 25 etiquetas, 422 caracteres contados como la API; SHA-256 `49139bc22a1267ccc749b78489457558d3b9205246391eef956b050617b56e0a`.
 
 > **Para tener en cuenta:**
 > - Según la ficha, no hay música, groserías ni peatones: solo motor, chirridos y golpes contra coches y guardarraíles.
@@ -150,13 +134,9 @@ Etiquetas (25):
 GTA 6, GTA6, GTA VI, Grand Theft Auto 6, Grand Theft Auto VI, GTA 6 police chase, GTA 6 car chase, GTA 6 wanted level, GTA 6 wanted system, GTA 6 cops, GTA 6 crash, GTA 6 car crash, GTA 6 bridge, GTA 6 getaway, how to lose the cops in GTA 6, GTA 6 switch cars, GTA 6 driving, GTA 6 highway, GTA 6 guardrail crash, GTA 6 spin out, police chase, car chase, Leonida, GTA 6 gameplay, Getaway Kings Chases
 ```
 
-- **Decisiones (propuesta del Publicador; las aprueba Santiago al decir «súbelos»):**
-  - `para_ninos`: false;
-  - `ia_realista`: false;
-  - `promocion_pagada`: false;
-  - `restriccion_edad`: false. Son choques de coches sin nadie herido a la vista.
+- **Decisiones (propuesta del Publicador; las aprueba Santiago al decir «súbelos»):** `para_ninos` false; `ia_realista` false; `promocion_pagada` false; `restriccion_edad` false (choques de coches sin nadie herido a la vista).
 - **Miniatura propuesta, pendiente de aprobación de Santiago:** [portada.jpg](../clipero/clips/2026-11-27-gta6-bridge-smash/portada.jpg), de 1440x2560 (9:16). Muestra el Cadillac rojo derrapando junto a la camioneta blanca, con el gancho arriba.
-- **Visibilidad y hora:** sube privado y `completar` lo programa para el **2026-12-02T10:00:00-05:00**, cuando sale público. Para que llegue a esa hora, tiene que subirse antes de las 09:00. Si no, la hora se corre.
+- **Visibilidad y hora:** sube privado y `completar` lo programa para el **2026-12-02T10:00:00-05:00**, cuando sale público. Tiene que subirse antes de las 09:00; si no, la hora se corre.
 
 ---
 
@@ -165,12 +145,8 @@ GTA 6, GTA6, GTA VI, Grand Theft Auto 6, Grand Theft Auto VI, GTA 6 police chase
 - **Gancho:** Leonida Fails #13: one wheelie, one intersection
 - **Puntaje:** 82 · **Derechos:** autorizado (Ftug - No Copyright Gameplay, CC BY, comprobado el 2026-11-27) · **Ventana hasta:** 2026-12-04
 - **Video:** [narrado.mp4](../clipero/clips/2026-11-27-gta6-wheelie-intersection/narrado.mp4) (22 s, 1440x2560, con voz de IA) · **Ficha:** [ficha.md](../clipero/clips/2026-11-27-gta6-wheelie-intersection/ficha.md)
-- **Serie:** sale después de Leonida Fails #12 (`boar-look-back`, 29-nov 21:00), así que va en orden.
-- **`revisar` (21:17):**
-  - único error: falta el `canal_id` de `gta-us`;
-  - sin avisos;
-  - 25 etiquetas, 417 caracteres contados como la API;
-  - SHA-256 `4c52161998bf7c28196a6c052a3b6212c8a89d0c921ec5ae26293e9f4b3f035f`.
+- **Serie:** sale después de Leonida Fails #12 (`boar-look-back`, 29-nov 21:00) y antes del #14 (`jaywalk-tanker`, 3-dic 09:00).
+- **`revisar` (22:01):** sin errores ni avisos; 25 etiquetas, 417 caracteres contados como la API; SHA-256 `4c52161998bf7c28196a6c052a3b6212c8a89d0c921ec5ae26293e9f4b3f035f`.
 
 > **Revisar antes de aprobar:**
 > - **Confirmar que la narración dice «light»** en «takes down the traffic light». Al transcribir el narrado, whisper oyó «traffic line». Los subtítulos salen del guion y ponen LIGHT, pero hay que comprobar de oído que la voz lo pronuncia bien.
@@ -208,35 +184,24 @@ Etiquetas (25):
 GTA 6, GTA6, GTA VI, Grand Theft Auto 6, Grand Theft Auto VI, Leonida Fails, GTA 6 fails, GTA 6 wheelie, GTA 6 motorcycle, GTA 6 bike stunt, GTA 6 crash, GTA 6 traffic light, GTA 6 intersection, GTA 6 traffic, GTA 6 flatbed truck, GTA 6 pileup, GTA 6 funny, GTA 6 physics, Leonida, GTA 6 Florida, Florida motorcycle law, Florida wheelie law, GTA 6 cinematic camera, GTA 6 gameplay, Getaway Kings
 ```
 
-- **Decisiones (propuesta del Publicador; las aprueba Santiago al decir «súbelos»):**
-  - `para_ninos`: false;
-  - `ia_realista`: false. La voz es sintética y genérica y no imita a nadie; la descripción lo dice.
-  - `promocion_pagada`: false;
-  - `restriccion_edad`: false. Es un choque en cadena sin nadie herido a la vista.
+- **Decisiones (propuesta del Publicador; las aprueba Santiago al decir «súbelos»):** `para_ninos` false; `ia_realista` false (la voz es sintética y genérica, no imita a nadie y la descripción lo dice); `promocion_pagada` false; `restriccion_edad` false (choque en cadena sin nadie herido a la vista).
 - **El dato de la ley:** «both wheels stay on the ground at all times» sale de Florida Statutes 2025, § 316.2085(2), según la ficha.
 - **Miniatura propuesta, pendiente de aprobación de Santiago:** [portada.jpg](../clipero/clips/2026-11-27-gta6-wheelie-intersection/portada.jpg), de 1440x2560 (9:16). Muestra la moto entrando al cruce, con el gancho arriba.
-- **Visibilidad y hora:** sube privado y `completar` lo programa para el **2026-12-02T15:00:00-05:00**, cuando sale público. Para que llegue a esa hora, tiene que subirse antes de las 14:00. Si no, la hora se corre.
+- **Visibilidad y hora:** sube privado y `completar` lo programa para el **2026-12-02T15:00:00-05:00**, cuando sale público. Tiene que subirse antes de las 14:00; si no, la hora se corre.
 
 ---
 
-## 2026-11-28-gta6-parrot-snitch · gta-us · 2-dic 21:00 (nuevo)
+## 2026-11-28-gta6-parrot-snitch · gta-us · 2-dic 21:00
 
 - **Gancho:** POV: the parrot knows where the cash is
 - **Puntaje:** 74 · **Derechos:** autorizado (Ftug - No Copyright Gameplay, CC BY, comprobado el 2026-11-28) · **Ventana hasta:** 2026-12-05
 - **Video:** [narrado.mp4](../clipero/clips/2026-11-28-gta6-parrot-snitch/narrado.mp4) (17 s, 1440x2560, formato texto, sin voz) · **Ficha:** [ficha.md](../clipero/clips/2026-11-28-gta6-parrot-snitch/ficha.md)
-- **`revisar` (21:17):**
-  - único error: falta el `canal_id` de `gta-us`;
-  - sin avisos;
-  - 25 etiquetas, 414 caracteres contados como la API;
-  - SHA-256 `54d985f40657ec32ca4d47dae9067e49e033373473dbd85e0db47d2182724d14`.
+- **`revisar` (22:01):** sin errores ni avisos; 25 etiquetas, 414 caracteres contados como la API; SHA-256 `54d985f40657ec32ca4d47dae9067e49e033373473dbd85e0db47d2182724d14`.
 
 > **Para tener en cuenta:**
 > - Sin música, groserías ni violencia en el tramo, según la ficha. La pelea del callejón de la fuente queda fuera.
 > - Los subtítulos del propio juego salen grabados en la imagen.
-> - **La frase «the stash is real: it's in the vent right by the generator».**
->   - En el clip, el loro solo dice «Generator! Generator!».
->   - El hallazgo se ve en la fuente, justo después del corte (4:05-4:13, «Yes! Secret Stash!»), y lo confirma GTA Boom (rejilla junto al generador, detrás de Three Sheets Liquor).
->   - Es lo mismo que dice el texto en pantalla.
+> - **La frase «the stash is real: it's in the vent right by the generator».** En el clip, el loro solo dice «Generator! Generator!». El hallazgo se ve en la fuente, justo después del corte (4:05-4:13, «Yes! Secret Stash!»), y lo confirma GTA Boom (rejilla junto al generador, detrás de Three Sheets Liquor). Es lo mismo que dice el texto en pantalla.
 > - **Las citas de la descripción son literales:** «Cash! I know!» y «Generator! Generator!».
 
 **YouTube, cuenta `gta-us` (Getaway Kings).** Formato: `short`.
@@ -269,74 +234,179 @@ Etiquetas (25):
 GTA 6, GTA6, GTA VI, Grand Theft Auto 6, Grand Theft Auto VI, GTA 6 parrot, GTA 6 talking parrot, GTA 6 secret stash, GTA 6 hidden cash, GTA 6 money, GTA 6 early money, GTA 6 easy money, GTA 6 secrets, GTA 6 hidden details, Three Sheets Liquor, Key Lento, GTA 6 liquor store, GTA 6 generator stash, GTA 6 NPC dialogue, GTA 6 funny, Jason Duval, GTA 6 Jason, Leonida, GTA 6 tips, Getaway Kings
 ```
 
-- **Decisiones (propuesta del Publicador; las aprueba Santiago al decir «súbelos»):**
-  - `para_ninos`: false;
-  - `ia_realista`: false;
-  - `promocion_pagada`: false;
-  - `restriccion_edad`: false. No hay violencia en el tramo.
+- **Decisiones (propuesta del Publicador; las aprueba Santiago al decir «súbelos»):** `para_ninos` false; `ia_realista` false; `promocion_pagada` false; `restriccion_edad` false (no hay violencia en el tramo).
 - **Miniatura propuesta, pendiente de aprobación de Santiago:** [portada.jpg](../clipero/clips/2026-11-28-gta6-parrot-snitch/portada.jpg), de 1440x2560 (9:16). Muestra a Jason frente a la jaula del loro rojo, con el gancho arriba.
-- **Visibilidad y hora:** sube privado y `completar` lo programa para el **2026-12-02T21:00:00-05:00**, cuando sale público. Para que llegue a esa hora, tiene que subirse antes de las 20:00. Si no, la hora se corre.
+- **Visibilidad y hora:** sube privado y `completar` lo programa para el **2026-12-02T21:00:00-05:00**, cuando sale público. Tiene que subirse antes de las 20:00; si no, la hora se corre.
+
+---
+
+## 2026-12-01-gta6-unfinished-highway-jump · gta-chases · 2-dic 16:00 (nuevo)
+
+- **Gancho:** POV: the highway isn't finished yet
+- **Puntaje:** 79 · **Derechos:** autorizado (Dope Gameplays, licencia Creative Commons Attribution, comprobada por el Clipero el 2026-12-01) · **Ventana hasta:** 2026-12-08
+- **Video:** [narrado.mp4](../clipero/clips/2026-12-01-gta6-unfinished-highway-jump/narrado.mp4) (16,5 s, 1440x2560, formato texto, sin voz) · **Ficha:** [ficha.md](../clipero/clips/2026-12-01-gta6-unfinished-highway-jump/ficha.md)
+- **`revisar` (22:01):** sin errores ni avisos; 25 etiquetas, 467 caracteres contados como la API; SHA-256 `d19f79ebffe54518fc0333c436f4eea814179202433a574bccebbb8eb8430e7b`.
+
+> **Para tener en cuenta:**
+> - **Es una acrobacia, no una persecución.** Va a `gta-chases` porque Santiago pidió para Chases persecuciones con caos y acrobacias, y `gta-rides` está apagada.
+> - **Los datos:** «Stunt Jump 7 of 130» sale en el HUD de la fuente (3:26-3:30); el encuadre recorta esa esquina, así que lo cuenta el texto. «GTA 5 had 50» sale de GamesRadar y GTABase, según la ficha.
+> - Sin diálogos, groserías, radio ni música, según la ficha: solo motor, viento y los golpes del aterrizaje.
+> - **Lo que pide el canal fuente:** dar crédito al canal, seguir las políticas de contenido reutilizado de YouTube y no resubir el material tal cual. El aporte propio es el texto en pantalla y la edición.
+
+**YouTube, cuenta `gta-chases` (Getaway Kings Chases).** Formato: `short`.
+
+Título (62 caracteres). Es el de la ficha sin `#shorts`:
+
+```
+POV: the highway isn't finished yet in GTA 6... so he jumps it
+```
+
+Descripción:
+
+```
+The highway in GTA 6 isn't finished yet: the road ends at a dirt ramp, and he takes it at full speed.
+
+He sails past the cranes, still climbing, and the game counts it as Stunt Jump 7 of 130 (GTA 5 had 50). The landing is another story. Worth it? Rate the jump from 1 to 10 in the comments.
+
+Gameplay: Dope Gameplays (CC BY, reuse allowed) - https://www.youtube.com/watch?v=jLgLCn1vcFc&t=192s
+Channel: https://www.youtube.com/channel/UCbVQhpMxL5uSoL3Qh5Mc1_A
+Used under the creator's terms: "If you use any part of this gameplay in your own videos, please: Give proper credit to this channel. Follow YouTube's copyright and reused content policies. Do not re-upload or claim the footage as your own."
+Text and edit: Getaway Kings
+
+This content is solely and exclusively educational and informational. It does not constitute medical, psychological, legal, financial or any other kind of advice, nor does it replace the advice, diagnosis or treatment of a qualified professional.
+
+#GTA6 #GTA6Stunts #GTA6Crash
+```
+
+Etiquetas (25):
+
+```
+GTA 6, GTA6, GTA VI, Grand Theft Auto 6, Grand Theft Auto VI, GTA 6 stunt jump, GTA 6 all stunt jumps, GTA 6 130 stunt jumps, GTA 6 stunt jump locations, GTA 6 unique stunt jumps, GTA 6 car jump, GTA 6 SUV jump, GTA 6 ramp jump, GTA 6 highway jump, GTA 6 unfinished highway, GTA 6 construction site, GTA 6 crane, GTA 6 crash landing, GTA 6 car crash, GTA 6 stunts, GTA 5 stunt jumps, GTA 6 vs GTA 5, Leonida, GTA 6 gameplay, Getaway Kings Chases
+```
+
+- **Decisiones (propuesta del Publicador; las aprueba Santiago al decir «súbelos»):** `para_ninos` false; `ia_realista` false (gameplay de videojuego, sin voz); `promocion_pagada` false; `restriccion_edad` false (un salto y un aterrizaje destrozado, sin nadie herido a la vista).
+- **Miniatura propuesta, pendiente de aprobación de Santiago:** [portada.jpg](../clipero/clips/2026-12-01-gta6-unfinished-highway-jump/portada.jpg), de 1440x2560 (9:16). La rehízo el Clipero con un fotograma de la acción (6,5 s): el SUV en el aire sobre la obra y una grúa, con el gancho arriba.
+- **Visibilidad y hora:** sube privado y `completar` lo programa para el **2026-12-02T16:00:00-05:00**, cuando sale público. Va 6 h después de `bridge-smash` y 6 h antes de `coquette-pileup`, que sale del mismo video. Tiene que subirse antes de las 15:00; si no, la hora se corre.
 - **TikTok, Instagram y Facebook:** sin entrada, porque todas sus cuentas de este espacio están apagadas.
 
 ---
 
-## Vencido hoy (no se sube)
+## 2026-12-01-gta6-coquette-pileup · gta-chases · 2-dic 22:00 (nuevo)
 
-| Clip | Cuenta | Estado anterior | Por qué vence |
-|---|---|---|---|
-| 2026-11-24-gta6-cop-car-highway | gta-chases | pendiente de aprobación (retenido por Santiago) | Su ventana era el 1-dic y nadie lo aprobó. Lo retuvo el insulto con doble sentido sexual |
+- **Gancho:** Getaway Files #18: the Coquette's last stop
+- **Puntaje:** 84 · **Derechos:** autorizado (Dope Gameplays, licencia Creative Commons Attribution, comprobada por el Clipero el 2026-12-01) · **Ventana hasta:** 2026-12-08
+- **Video:** [narrado.mp4](../clipero/clips/2026-12-01-gta6-coquette-pileup/narrado.mp4) (19,3 s, 1440x2560, con voz de IA) · **Ficha:** [ficha.md](../clipero/clips/2026-12-01-gta6-coquette-pileup/ficha.md)
+- **Serie:** Getaway Files #18, después del #17 (`four-star-plane`, 29-nov 16:00).
+- **`revisar` (22:01):** sin errores ni avisos; 25 etiquetas, 425 caracteres contados como la API; SHA-256 `d959063e424bf834bd782f19e8530a56a657e46372331b5278a847dbd7004573`.
+
+> **Para tener en cuenta:**
+> - **«Two stars» y «Engine destroyed» los dice la voz.** Están en el HUD de la fuente (6:00-6:09 y 6:25-6:26), pero el encuadre recorta esa esquina.
+> - **La descripción dice «on top of his Coquette»,** no «on his hood» como la voz: la camioneta cae sobre la tapa trasera del motor (se ve en la portada).
+> - Sin diálogos, groserías ni radio, según la ficha. whisper marca «music» sobre el ruido del motor, pero no hay melodía.
+> - El letrero de un club de striptease y un cartel con una grosería de la fuente quedan fuera del corte y del encuadre, según la ficha.
+
+**YouTube, cuenta `gta-chases` (Getaway Kings Chases).** Formato: `short`.
+
+Título (73 caracteres). Es el de la ficha sin `#shorts` y con «in GTA 6», como los Getaway Files anteriores:
+
+```
+Getaway Files #18: two stars, one intersection, no Coquette left in GTA 6
+```
+
+Descripción:
+
+```
+Two stars in GTA 6, already fading. He was almost out.
+
+Then one intersection: the barrier, a white car, a red pickup landing on top of his Coquette and, with the engine on fire, a pillar. The game says Engine destroyed, and he just walks away. Bad luck or bad driving? Tell us in the comments.
+
+Gameplay: Dope Gameplays (CC BY, reuse allowed) - https://www.youtube.com/watch?v=jLgLCn1vcFc&t=370s
+Channel: https://www.youtube.com/channel/UCbVQhpMxL5uSoL3Qh5Mc1_A
+Used under the creator's terms: "If you use any part of this gameplay in your own videos, please: Give proper credit to this channel. Follow YouTube's copyright and reused content policies. Do not re-upload or claim the footage as your own."
+Script, AI voice-over and edit: Getaway Kings
+
+This content is solely and exclusively educational and informational. It does not constitute medical, psychological, legal, financial or any other kind of advice, nor does it replace the advice, diagnosis or treatment of a qualified professional.
+
+#GTA6 #GTA6Chase #GTA6Crash
+```
+
+Etiquetas (25):
+
+```
+GTA 6, GTA6, GTA VI, Grand Theft Auto 6, Grand Theft Auto VI, Getaway Files, GTA 6 police chase, GTA 6 car chase, GTA 6 wanted level, GTA 6 two stars, GTA 6 cops, GTA 6 getaway, GTA 6 crash, GTA 6 car crash, GTA 6 pileup, GTA 6 Coquette, GTA 6 pickup truck, GTA 6 intersection, GTA 6 engine destroyed, GTA 6 car fire, GTA 6 slow motion crash, GTA 6 physics, Leonida, GTA 6 gameplay, Getaway Kings Chases
+```
+
+- **Decisiones (propuesta del Publicador; las aprueba Santiago al decir «súbelos»):** `para_ninos` false; `ia_realista` false (voz sintética genérica que no imita a nadie; la descripción lo dice); `promocion_pagada` false; `restriccion_edad` false (choques en cadena y fuego en el motor; el conductor sale andando, sin sangre ni heridos a la vista).
+- **Miniatura propuesta, pendiente de aprobación de Santiago:** [portada.jpg](../clipero/clips/2026-12-01-gta6-coquette-pileup/portada.jpg), de 1440x2560 (9:16). La rehízo el Clipero con un fotograma de la acción (8,6 s): la camioneta roja cayendo sobre el Coquette, con el gancho arriba.
+- **Visibilidad y hora:** sube privado y `completar` lo programa para el **2026-12-02T22:00:00-05:00**, cuando sale público. Va en otro día que `jaywalk-tanker` porque los dos acaban igual. Tiene que subirse antes de las 21:00; si no, la hora se corre.
+- **TikTok, Instagram y Facebook:** sin entrada, porque todas sus cuentas de este espacio están apagadas.
 
 ---
 
-## Cómo volver a autorizar (plataformas.md §3 y §10, D-22)
+## 2026-12-01-gta6-jaywalk-tanker · gta-us · 3-dic 09:00 (nuevo)
 
-1. **Antes, una sola vez:** en Google Cloud Console, entrar en el proyecto del Publicador y abrir la pantalla de consentimiento de OAuth (Google Auth Platform → Público). Ahí, pulsar **Publicar app** para pasarla a **En producción**.
-   - Si se queda en modo de prueba, el permiso vuelve a caducar a los 7 días. Es lo que pasó el 28-nov.
-   - Que Google avise de «app no verificada» es normal para uso propio.
-2. **Tener a mano el `client_id` y el `client_secret`** del cliente OAuth de escritorio (Google Cloud → Credenciales). El comando los pide. No se pegan en el chat.
-3. **Abrir una ventana propia de PowerShell** (no desde Claude). Tiene que ser en la copia de GTA, porque el script solo conoce las cuentas del espacio de esa copia:
+- **Gancho:** Leonida Fails #14: just cross the street
+- **Puntaje:** 82 · **Derechos:** autorizado (Dope Gameplays, licencia Creative Commons Attribution, comprobada por el Clipero el 2026-12-01) · **Ventana hasta:** 2026-12-08
+- **Video:** [narrado.mp4](../clipero/clips/2026-12-01-gta6-jaywalk-tanker/narrado.mp4) (25,9 s, 1440x2560, con voz de IA) · **Ficha:** [ficha.md](../clipero/clips/2026-12-01-gta6-jaywalk-tanker/ficha.md)
+- **Serie:** Leonida Fails #14, después del #13 (`wheelie-intersection`, 2-dic 15:00).
+- **`revisar` (22:01):** sin errores ni avisos; 25 etiquetas, 443 caracteres contados como la API; SHA-256 `03d4a7a3e460f39443fd05cce5088ad9c6c69dd0306af46e9542625f6d0beb73`.
 
-   ```
-   cd c:\tmp\legion-gta
-   powershell -NoProfile -ExecutionPolicy Bypass -File legion/03-publicador/publicar.ps1 autorizar -Plataforma youtube -Cuenta gta-us
-   ```
+> **Revisar antes de aprobar:**
+> - **Es el caso más cercano a `restriccion_edad` de los tres nuevos:** al personaje del jugador lo atropellan un todoterreno y una furgoneta, y sale del SUV con llamas en las piernas antes de que explote. No hay sangre ni gore a la vista.
+> - **Los dos tramos** (a pie y en el SUV) son dos planos seguidos de la fuente con el mismo personaje. «So he drives» es un chiste de la voz, no un hecho, y la descripción lo cuenta igual.
+> - **El dato de la ley:** «if you cross outside a crosswalk, you yield to cars» sale de Florida Statutes 316.130(10), según la ficha.
+> - **La descripción dice «at the intersection»,** no «at the first intersection» como la ficha: no consta que fuera el primer cruce.
+> - Solo se oye una frase suelta de un NPC («No, what's that?», según whisper). Sin groserías, radio ni música.
 
-   En el navegador:
-   - Entrar con la cuenta de Google de los canales.
-   - En la lista de canales, elegir **Getaway Kings** (no Getaway Kings Chases).
-   - Si sale «Google no ha verificado esta app», pulsar **Configuración avanzada → Ir a …**.
-   - En la pantalla de permisos, **marcar todas las casillas**. La importante es **«Administrar tu cuenta de YouTube»**, que es el permiso `auth/youtube` que pide D-22: sin ella, el video se queda privado.
-   - Esperar el mensaje de que se guardó.
-4. **Repetir con la otra cuenta**, eligiendo el canal **Getaway Kings Chases**:
+**YouTube, cuenta `gta-us` (Getaway Kings).** Formato: `short`.
 
-   ```
-   powershell -NoProfile -ExecutionPolicy Bypass -File legion/03-publicador/publicar.ps1 autorizar -Plataforma youtube -Cuenta gta-chases
-   ```
+Título (69 caracteres). Es el de la ficha sin `#shorts`:
 
-5. **Comprobar:**
+```
+Leonida Fails #14: he can't cross the street in GTA 6... so he drives
+```
 
-   ```
-   powershell -NoProfile -ExecutionPolicy Bypass -File legion/03-publicador/publicar.ps1 estado
-   ```
+Descripción:
 
-   En las filas de `gta-us` y `gta-chases` tiene que salir:
-   - `"token": "valido"`;
-   - el nombre del canal correcto;
-   - un `canal_id` que empiece por `UC`.
+```
+He tries to cross the street in GTA 6. Round one: an SUV. Round two: a van. Real Florida law says that if you cross outside a crosswalk, you yield to cars.
 
-   En `detalle` no debe decir «falta el permiso de gestionar videos». Sí dirá «falta canal_id en config.json»: ese ID se copia en la cuenta correspondiente de `espacios/gta/legion/03-publicador/config.json`, o se le pasa al orquestador.
+So he drives instead, and a fuel tanker slams his SUV at the intersection. He climbs out slightly on fire, and it explodes behind him as he walks away. Safer on foot? Tell us in the comments.
+
+Gameplay: Dope Gameplays (CC BY, reuse allowed) - https://www.youtube.com/watch?v=jLgLCn1vcFc&t=96s
+Channel: https://www.youtube.com/channel/UCbVQhpMxL5uSoL3Qh5Mc1_A
+Used under the creator's terms: "If you use any part of this gameplay in your own videos, please: Give proper credit to this channel. Follow YouTube's copyright and reused content policies. Do not re-upload or claim the footage as your own."
+Script, AI voice-over and edit: Getaway Kings
+
+This content is solely and exclusively educational and informational. It does not constitute medical, psychological, legal, financial or any other kind of advice, nor does it replace the advice, diagnosis or treatment of a qualified professional.
+
+#GTA6 #GTA6Fails #GTA6Funny
+```
+
+Etiquetas (25):
+
+```
+GTA 6, GTA6, GTA VI, Grand Theft Auto 6, Grand Theft Auto VI, Leonida Fails, GTA 6 fails, GTA 6 funny, GTA 6 funny moments, GTA 6 jaywalking, GTA 6 crossing the street, GTA 6 pedestrian, GTA 6 hit by car, GTA 6 ragdoll, GTA 6 physics, GTA 6 fuel tanker, GTA 6 tanker crash, GTA 6 SUV crash, GTA 6 car crash, GTA 6 explosion, GTA 6 walking away from explosion, GTA 6 Florida, Florida jaywalking law, Leonida, Getaway Kings
+```
+
+- **Decisiones (propuesta del Publicador; las aprueba Santiago al decir «súbelos»):** `para_ninos` false; `ia_realista` false (voz sintética genérica que no imita a nadie; la descripción lo dice); `promocion_pagada` false; `restriccion_edad` false (violencia de videojuego sin detalle gráfico; ver arriba).
+- **Miniatura propuesta, pendiente de aprobación de Santiago:** [portada.jpg](../clipero/clips/2026-12-01-gta6-jaywalk-tanker/portada.jpg), de 1440x2560 (9:16). La rehízo el Clipero con un fotograma de la acción (23,2 s): se aleja andando con el SUV explotando detrás, con el gancho arriba.
+- **Visibilidad y hora:** sube privado y `completar` lo programa para el **2026-12-03T09:00:00-05:00**, cuando sale público. El 2-dic `gta-us` ya tiene 3, y además así no coincide con `coquette-pileup`. Tiene que subirse antes de las 08:00 del 3-dic; si no, la hora se corre.
+- **TikTok, Instagram y Facebook:** sin entrada, porque todas sus cuentas de este espacio están apagadas.
 
 ---
 
 ## Comandos
 
-- Los 4, con todo lo que muestra cada bloque: `/publicador aprobar 2026-11-27-gta6-tent-search-brawl 2026-11-27-gta6-bridge-smash 2026-11-27-gta6-wheelie-intersection 2026-11-28-gta6-parrot-snitch` (o decir «súbelos»).
+- Los 7, con todo lo que muestra cada bloque: `/publicador aprobar todo` (o decir «súbelos»).
 - De uno en uno:
   - `/publicador aprobar 2026-11-27-gta6-tent-search-brawl`
   - `/publicador aprobar 2026-11-27-gta6-bridge-smash`
   - `/publicador aprobar 2026-11-27-gta6-wheelie-intersection`
   - `/publicador aprobar 2026-11-28-gta6-parrot-snitch`
+  - `/publicador aprobar 2026-12-01-gta6-unfinished-highway-jump`
+  - `/publicador aprobar 2026-12-01-gta6-coquette-pileup`
+  - `/publicador aprobar 2026-12-01-gta6-jaywalk-tanker`
 - Solo YouTube: `/publicador aprobar <clip-id>:youtube`
-- `/publicador aprobar todo`: aprueba los 4 de arriba. No queda nada más pendiente.
 - `/publicador rechazar <clip-id> <motivo>`
-- **Si se cambia algo** (una decisión, la miniatura o la hora): decirlo con la aprobación. Por ejemplo: «súbelos, pero `tent-search-brawl` con miniatura automática».
+- **Si se cambia algo** (una decisión, la miniatura o la hora): decirlo con la aprobación. Por ejemplo: «súbelos, pero `jaywalk-tanker` con restricción de edad» (ese no podría subirse por la API) o «súbelos, pero `coquette-pileup` con miniatura automática».
