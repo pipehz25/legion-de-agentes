@@ -1,0 +1,150 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-titulo": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Operación", "Esperanza"],
+        "resalta": 1,
+        "insignia": "Fuerzas Militares de Colombia"
+      }
+    },
+    "c2-comandos": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Comandos especiales",
+        "cifras": [
+          { "valor": 16, "unidad": "comandos", "rotulo": "Los primeros, con cuerdas", "palabra": "primeros" },
+          { "valor": 100, "unidad": "o más", "rotulo": "Con los días, más de cien", "palabra": "días", "resalta": true }
+        ]
+      }
+    },
+    "c2-cuanto": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Cuánto tardaron", "en encontrar", "la avioneta?"],
+        "resalta": 2,
+        "insignia": "Piénsalo",
+        "dibujo": "reloj",
+        "palabra_dibujo": "tardaron"
+      }
+    },
+    "c2-semanas": {
+      "plantilla": "cifra",
+      "datos": { "valor": 2, "antes": "unas", "unidad": "semanas", "rotulo": "en hallar la avioneta", "dibujo": "calendario" }
+    },
+    "c2-no-estaban": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Los cuatro niños", "no estaban allí"],
+        "resalta": 1
+      }
+    },
+    "c2-cambia": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [
+          { "centro": [-73.5, 1.5], "ancho": 10 },
+          { "centro": [-73.7, 0.9], "ancho": 5, "palabra": "cuatro", "dur": 1.6 }
+        ],
+        "paises": [{ "id": "colombia", "color": "acento2", "opacidad": 0.2, "en": 0 }],
+        "rotulos": [{ "texto": "Zona de búsqueda", "lugar": [-74.6, 1.6], "estilo": "titulo", "tam": 32, "palabra": "buscaban" }],
+        "fichas": [
+          { "titulo": "1", "texto": "avioneta", "tachar": true, "lugar": "abajo-izquierda", "palabra": "avioneta" },
+          { "titulo": "4", "texto": "niños", "lugar": "abajo-derecha", "palabra": "niños" }
+        ],
+        "cartela": { "titulo": "La búsqueda cambia", "sub": "De una avioneta a cuatro niños", "palabra": "momento" }
+      }
+    },
+    "c2-pistas": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Un tetero,", "unas tijeras,", "unas moñas"],
+        "resalta": 2,
+        "insignia": "Las primeras pistas"
+      }
+    },
+    "c2-rastros": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [{ "centro": [-73.5, 1.0], "ancho": 6 }],
+        "paises": [{ "id": "colombia", "color": "acento2", "opacidad": 0.15, "en": 0 }],
+        "rutas": [{ "puntos": [[-73.9, 1.4], [-73.6, 1.0], [-73.3, 0.7], [-73.0, 0.5]], "estilo": "discontinua", "color": "acento", "grosor": 7, "palabra": "frutas", "dur": 3.5 }],
+        "marcas": [
+          { "texto": "Frutas mordidas", "lugar": [-73.9, 1.4], "lado": "izquierda", "tam": 30, "palabra": "frutas" },
+          { "texto": "Refugio de ramas", "lugar": [-73.6, 1.0], "lado": "izquierda", "tam": 30, "palabra": "refugio" },
+          { "texto": "Huellas pequeñas", "lugar": [-73.3, 0.7], "lado": "derecha", "tam": 30, "palabra": "huellas" }
+        ],
+        "cartela": { "titulo": "Las pistas", "sub": "Esquema ilustrativo de la búsqueda" }
+      }
+    },
+    "c2-vivos": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "4", "unidad": "niños", "rotulo": "vivos y en movimiento", "contar": false }
+    },
+    "c2-error": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Mediados de mayo:", "un anuncio", "por error"],
+        "resalta": 2,
+        "dibujo": "documento",
+        "palabra_dibujo": "anunció"
+      }
+    },
+    "c2-sigue": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "La búsqueda siguió",
+        "actual": 2,
+        "palabra_actual": "siguió",
+        "hitos": [
+          { "anio": "1 mayo", "texto": "Cae la avioneta" },
+          { "anio": "Mayo", "texto": "Un anuncio por error, borrado" },
+          { "anio": "Sigue", "texto": "La búsqueda continúa" }
+        ]
+      }
+    },
+    "c2-juntos": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "nombre": "Soldado", "rol": "Fuerzas Especiales", "piel": "#c99a72", "pelo": "#2a2420", "peinado": "corto", "barba": "ninguna", "sombrero": "kepis", "ropa": "#4a5a36", "detalle": "#d8c27a", "cuello": "ninguno", "pose": "saludar", "expresion": "serio" },
+        "derecha": { "personaje": "guardia", "rol": "Guardia indígena", "pose": "saludar" }
+      }
+    },
+    "c2-mixtos": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Buscaban juntos,", "en grupos mixtos"],
+        "resalta": 1
+      }
+    },
+    "c2-cinco": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "5:00", "unidad": "a. m.", "rotulo": "empezaban cada día, hasta que oscurecía", "contar": false, "dibujo": "reloj" }
+    },
+    "c2-peligros": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Lo que enfrentaban",
+        "fichas": [
+          { "texto": "Lluvia", "dibujo": "lluvia", "palabra": "lluvia" },
+          { "texto": "Mosquitos y serpientes", "dibujo": "mosquito", "palabra": "mosquitos", "resalta": true }
+        ]
+      }
+    },
+    "c2-km": {
+      "plantilla": "cifra",
+      "datos": { "valor": 1000, "antes": "más de", "unidad": "km", "rotulo": "de selva recorridos entre todos", "dibujo": "montana" }
+    }
+  },
+  "frases": [
+    { "id": "f9", "escena": "c2-titulo", "cortes": [{ "escena": "c2-comandos", "palabra": 8 }] },
+    { "id": "f10", "escena": "c2-cuanto" },
+    { "id": "f11", "escena": "c2-semanas", "cortes": [{ "escena": "c2-no-estaban", "palabra": 12 }] },
+    { "id": "f12", "escena": "c2-cambia" },
+    { "id": "f13", "escena": "c2-pistas", "cortes": [{ "escena": "c2-rastros", "palabra": 12 }, { "escena": "c2-vivos", "palabra": 23 }] },
+    { "id": "f14", "escena": "c2-error", "cortes": [{ "escena": "c2-sigue", "palabra": 14 }] },
+    { "id": "f15", "escena": "c2-juntos", "cortes": [{ "escena": "c2-mixtos", "palabra": 16 }] },
+    { "id": "f16", "escena": "c2-cinco", "cortes": [{ "escena": "c2-peligros", "palabra": 10 }, { "escena": "c2-km", "palabra": 15 }] }
+  ]
+}

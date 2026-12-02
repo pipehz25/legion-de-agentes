@@ -1,0 +1,81 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-mapa": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [
+          { "centro": [-73.3, 1.0], "ancho": 14 }
+        ],
+        "paises": [{ "id": "colombia", "color": "acento2", "opacidad": 0.25, "en": 0 }],
+        "marcas": [
+          { "texto": "Araracuara", "lugar": [-72.4, -0.6], "lado": "derecha", "tam": 30, "palabra": "avioneta" },
+          { "texto": "San José del Guaviare", "lugar": [-72.64, 2.57], "lado": "derecha", "tam": 30, "palabra": "siete" }
+        ],
+        "cartela": { "titulo": "Operación Esperanza", "sub": "Selva amazónica de Colombia, 2023" }
+      }
+    },
+    "c0-cuarenta": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 40,
+        "unidad": "días",
+        "rotulo": "después, cuatro hermanos con vida",
+        "dibujo": "calendario"
+      }
+    },
+    "c0-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Cómo crees", "que lo lograron?"],
+        "resalta": 1,
+        "insignia": "Guarda tu respuesta"
+      }
+    },
+    "c0-juntos": {
+      "plantilla": "tablero",
+      "datos": {
+        "personajes": ["sanchez", "guardia"],
+        "papeles": [{ "foto": "File:Parque Nacional Natural Serranía de Chiribiquete.jpg", "pie": "Serranía de Chiribiquete (ilustrativa)" }],
+        "titulo": "Soldados e indígenas, juntos",
+        "palabras": { "personajes": "Esta", "papeles": "Operación", "hilos": "búsqueda", "titulo": "soldados" }
+      }
+    },
+    "c0-juego": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "En este video",
+        "fichas": [
+          { "texto": "Adivinar distancias", "dibujo": "reloj", "palabra": "adivinar" },
+          { "texto": "Mito o realidad", "dibujo": "balanza", "palabra": "votar" },
+          { "texto": "Repasar las fechas", "dibujo": "calendario", "palabra": "repasar" }
+        ]
+      }
+    },
+    "c0-respeto": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Atardecer del Rio Guaviare.JPG",
+        "pie": "Río Guaviare, en San José del Guaviare (2012)",
+        "insignia": "Menores de edad",
+        "titulo": "Con respeto",
+        "texto": "Solo lo que dieron a conocer sus familias y las autoridades",
+        "lado": "izquierda",
+        "palabras": { "foto": "menores", "titulo": "solo", "texto": "contamos" }
+      }
+    },
+    "c0-guia": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["No es una guía", "para la selva"],
+        "resalta": 1,
+        "insignia": "Es lo que vivieron personas reales"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-mapa", "cortes": [{ "escena": "c0-cuarenta", "palabra": 16 }, { "escena": "c0-pregunta", "palabra": 24 }] },
+    { "id": "f2", "escena": "c0-juntos", "cortes": [{ "escena": "c0-juego", "palabra": 19 }] },
+    { "id": "f3", "escena": "c0-respeto", "cortes": [{ "escena": "c0-guia", "palabra": 18 }] }
+  ]
+}

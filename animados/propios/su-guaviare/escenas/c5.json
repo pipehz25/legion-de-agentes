@@ -1,0 +1,36 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-ronda": { "plantilla": "titular", "datos": { "lineas": ["Otra ronda:", "¿Mito o realidad?"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "realidad" } },
+    "c5-guardia": { "plantilla": "personaje", "datos": { "personaje": "guardia", "anios": "2023", "rol": "Buscador de la Guardia Indígena", "palabra_anios": "buscadores", "palabra_rol": "indígenas" } },
+    "c5-realidad": { "plantilla": "titular", "datos": { "lineas": ["REALIDAD", "según los relatos"], "resalta": 0, "dibujo": "documento", "palabra_dibujo": "relatos" } },
+    "c5-conjunta": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "guardia" }, "derecha": { "personaje": "sanchez" } } },
+    "c5-junio": { "plantilla": "titular", "datos": { "lineas": ["Los hallaron", "los indígenas"], "resalta": 1, "calendario": { "arriba": "Jun", "numero": "9", "abajo": "2023", "lado": "derecha", "palabra": "junio" } } },
+    "c5-claro": { "plantilla": "recorte", "datos": { "foto": "File:Parque Nacional Natural Serranía de Chiribiquete.jpg", "pie": "Selva de la región (ilustrativa)", "insignia": "Un pequeño claro", "titulo": "A unos cinco kilómetros", "texto": "De donde cayó la avioneta", "lado": "derecha", "palabras": { "foto": "pequeño", "titulo": "cinco", "texto": "kilómetros" } } },
+    "c5-cuarenta": { "plantilla": "cifra", "datos": { "valor": 40, "unidad": "días", "rotulo": "en la selva: muy débiles, pero vivos", "dibujo": "reloj" } },
+    "c5-palabra": { "plantilla": "titular", "datos": { "lineas": ["Una sola palabra", "para avisar"], "resalta": 1, "insignia": "Por radio, Fuerzas Militares" } },
+    "c5-milagro": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-74.7, 2.7], "ancho": 12 }],
+      "paises": [{ "id": "colombia", "color": "acento2", "opacidad": 0.22, "en": 0 }],
+      "rotulos": [{ "texto": "Colombia", "lugar": [-72.2, 3.6], "estilo": "pais", "tam": 44, "en": 0 }],
+      "marcas": [
+        { "texto": "Solano, Caquetá", "lugar": [-75.25, 0.7], "lado": "derecha", "tam": 30, "palabra": "noche" },
+        { "texto": "Hospital Militar, Bogotá", "lugar": "bogota", "lado": "derecha", "tam": 30, "palabra": "Hospital" } ],
+      "rutas": [{ "puntos": [[-75.25, 0.7], [-74.07, 4.71]], "estilo": "flecha", "color": "acento", "palabra": "helicóptero", "dur": 1.6 }],
+      "cartela": { "titulo": "«Milagro»", "sub": "La clave acordada por radio", "en": 0 } } },
+    "c5-sanchez": { "plantilla": "personaje", "datos": { "personaje": "sanchez", "anios": "2023", "rol": "General al mando de la Operación Esperanza", "palabra_anios": "general", "palabra_rol": "mando" } },
+    "c5-mirada": { "plantilla": "recorte", "datos": { "foto": "File:Ceiba gigante por el rio Guaviare - panoramio.jpg", "pie": "Ceiba junto al río Guaviare (ilustrativa)", "insignia": "Lo que vio", "titulo": "Levantó la mirada", "texto": "La mayor, con la bebé en brazos", "lado": "derecha", "palabras": { "foto": "uno", "titulo": "levantó", "texto": "mirada" } } },
+    "c5-cita-petro": { "plantilla": "cita", "datos": { "texto": "Estaban solos. Ellos mismos lograron un ejemplo de sobrevivencia total que quedará en la historia", "autor": "Gustavo Petro", "fuente": "Presidente de Colombia, junio de 2023" } },
+    "c5-rufino": { "plantilla": "personaje", "datos": { "personaje": "rufino", "anios": "Ticuna", "rol": "Profesor y fotógrafo indígena", "palabra_anios": "ticuna", "palabra_rol": "Rufino" } },
+    "c5-cita-rufino": { "plantilla": "cita", "datos": { "personaje": "rufino", "texto": "Nosotros no hablamos de milagros, sino de la conexión espiritual con la naturaleza", "autor": "Alex Rufino", "fuente": "BBC Mundo, 10 de junio de 2023" } }
+  },
+  "frases": [
+    { "id": "f28", "escena": "c5-ronda", "cortes": [{ "escena": "c5-guardia", "palabra": 12 }] },
+    { "id": "f29", "escena": "c5-realidad", "cortes": [{ "escena": "c5-conjunta", "palabra": 6 }, { "escena": "c5-junio", "palabra": 15 }] },
+    { "id": "f30", "escena": "c5-claro", "cortes": [{ "escena": "c5-cuarenta", "palabra": 12 }] },
+    { "id": "f31", "escena": "c5-palabra", "cortes": [{ "escena": "c5-milagro", "palabra": 13 }] },
+    { "id": "f32", "escena": "c5-sanchez", "cortes": [{ "escena": "c5-mirada", "palabra": 17 }] },
+    { "id": "f33", "escena": "c5-cita-petro" },
+    { "id": "f34", "escena": "c5-rufino", "cortes": [{ "escena": "c5-cita-rufino", "palabra": 11 }] }
+  ]
+}

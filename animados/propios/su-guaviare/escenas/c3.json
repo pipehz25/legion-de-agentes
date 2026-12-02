@@ -1,0 +1,98 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-voz": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Una voz que", "conocían"],
+        "resalta": 1,
+        "insignia": "Por los altavoces"
+      }
+    },
+    "c3-fatima": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "fatima",
+        "anios": "Su abuela",
+        "rol": "Su voz grabada, en su lengua y en español",
+        "palabra_rol": "grabada"
+      }
+    },
+    "c3-cajas": {
+      "plantilla": "cifra",
+      "datos": { "valor": 100, "unidad": "kits", "rotulo": "de supervivencia lanzados desde el aire" }
+    },
+    "c3-luces": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["De noche,", "luces en el cielo"],
+        "resalta": 1,
+        "insignia": "Para guiar a los equipos"
+      }
+    },
+    "c3-pitos": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Tronco con contrafuertes.jpg",
+        "pie": "Selva amazónica de Colombia (ilustrativa)",
+        "insignia": "Pitos en los árboles",
+        "titulo": "Para hacer ruido",
+        "texto": "Colgados, por si los niños los encontraban",
+        "lado": "izquierda",
+        "palabras": { "foto": "En", "titulo": "pitos", "texto": "colgados" }
+      }
+    },
+    "c3-perros": {
+      "plantilla": "cifra",
+      "datos": { "valor": 3, "unidad": "perros", "rotulo": "entrenados para la búsqueda" }
+    },
+    "c3-wilson": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Wilson,", "un pastor belga"],
+        "resalta": 0,
+        "insignia": "Se separó del grupo y se perdió"
+      }
+    },
+    "c3-huellas": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [{ "centro": [-73.5, 1.0], "ancho": 6 }],
+        "paises": [{ "id": "colombia", "color": "acento2", "opacidad": 0.15, "en": 0.0 }],
+        "rutas": [{ "puntos": [[-73.9, 1.3], [-73.6, 1.0], [-73.3, 0.8]], "estilo": "discontinua", "color": "acento", "grosor": 7, "palabra": "acompañó", "dur": 1.6 }],
+        "rotulos": [{ "texto": "Algunos creen que los acompañó", "lugar": [-73.3, 1.5], "estilo": "titulo", "tam": 42, "palabra": "creen" }],
+        "cartela": { "titulo": "El perro Wilson", "sub": "Esquema ilustrativo" }
+      }
+    },
+    "c3-adivina": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿A qué distancia", "pasaron sin", "verlos?"],
+        "resalta": 2,
+        "insignia": "Adivina antes de que lo diga",
+        "dibujo": "reloj",
+        "palabra_dibujo": "verlos"
+      }
+    },
+    "c3-cincuenta": {
+      "plantilla": "cifra",
+      "datos": { "valor": 50, "antes": "unos", "unidad": "metros", "rotulo": "y más de una vez", "dibujo": "reloj" }
+    },
+    "c3-espesa": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Parque Nacional Natural Serranía de Chiribiquete.jpg",
+        "pie": "Serranía de Chiribiquete, región (ilustrativa)",
+        "lado": "izquierda"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f17", "escena": "c3-voz", "cortes": [{ "escena": "c3-fatima", "palabra": 10 }] },
+    { "id": "f18", "escena": "c3-cajas", "cortes": [{ "escena": "c3-luces", "palabra": 7 }] },
+    { "id": "f19", "escena": "c3-pitos" },
+    { "id": "f20", "escena": "c3-perros", "cortes": [{ "escena": "c3-wilson", "palabra": 8 }, { "escena": "c3-huellas", "palabra": 21 }] },
+    { "id": "f21", "escena": "c3-adivina" },
+    { "id": "f22", "escena": "c3-cincuenta", "cortes": [{ "escena": "c3-espesa", "palabra": 9 }] }
+  ]
+}
