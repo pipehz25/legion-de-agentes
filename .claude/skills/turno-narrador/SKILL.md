@@ -44,6 +44,7 @@ Si pasa del tope, no lo subas más: avísalo en el informe y deja el tema para r
 4. **Paquete de YouTube (obligatorio, D-22):** lanza un Agent `subagent_type: narrador` con `model: "sonnet"` y el prompt `Encargo: youtube <id>. El MP4 está en <ruta>.` Espera a que `publicar.ps1 revisar` quede sin errores (los que no dependen del agente, como un canal sin conectar, van al informe). Sin ese paquete el video no se sube.
 5. Copia `<id>.mp4`, `miniatura.jpg`, `descripcion.txt`, `<id>.srt`, `fuentes.md`, `creditos-imagenes.md`, `youtube.json`, `ficha-maestra.md` y, si existe, `comentario-fuentes.txt` a `%USERPROFILE%\Downloads\Narrador-videos\<id>\`. Marca el tema en `temas.json` como `guion` con una nota de la fecha y la ruta del MP4.
 6. Borra las copias `animados/propios/<id>-tmp-*` y `salidas/narrador/<id>-tmp-*`.
+7. **Shorts (desde el 2026-12-02):** de cada video largo salen 4 o 5 Shorts verticales: `node animados/herramientas/shorts.mjs <id> --dir "%USERPROFILE%DownloadsNarrador-videos<id>" --max 5` (un capítulo = un Short de 58 s como máximo; unos 15 s de render cada uno). Deja `shorts/short-N.mp4` y `shorts/shorts.md` en esa carpeta. Mira un cuadro de uno antes de cerrar el turno. Se suben privados y siguen `manual-youtube.md`; uno por día, no todos a la vez.
 
 ## 6. Subir a GitHub
 - `git add animados/propios/<id> datos/narrador salidas/narrador/<id> salidas/narrador/videos.json`.
