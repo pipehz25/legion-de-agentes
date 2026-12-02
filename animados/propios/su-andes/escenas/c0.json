@@ -1,0 +1,77 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-andes": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [
+          { "centro": [-62, -28], "ancho": 60 },
+          { "centro": [-69.5, -33.5], "ancho": 16, "palabra": "cordillera", "dur": 1.6 }
+        ],
+        "rotulos": [
+          { "texto": "Océano Pacífico", "lugar": [-80, -24], "estilo": "mar", "tam": 34, "en": 0 },
+          { "texto": "Cordillera de los Andes", "lugar": [-70.4, -31.2], "estilo": "titulo", "tam": 34, "palabra": "Andes" }
+        ],
+        "marcas": [
+          { "texto": "Santiago", "lugar": [-70.65, -33.45], "lado": "izquierda", "tam": 34, "palabra": "nieve" },
+          { "texto": "Mendoza", "lugar": [-68.84, -32.89], "lado": "derecha", "tam": 34, "palabra": "nieve" }
+        ],
+        "cartela": { "titulo": "Vuelo 571", "sub": "Cordillera de los Andes, 1972" }
+      }
+    },
+    "c0-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Cuántas", "volvieron", "con vida?"],
+        "resalta": 2,
+        "insignia": "Piénsalo y dilo en voz alta",
+        "dibujo": "montana",
+        "palabra_dibujo": "volvieron"
+      }
+    },
+    "c0-dos": {
+      "plantilla": "tablero",
+      "datos": {
+        "personajes": [{ "personaje": "parrado", "rol": "Sobreviviente" }, { "personaje": "canessa", "rol": "Sobreviviente" }],
+        "papeles": [{ "foto": "File:Panorama montañoso desde los restos.jpg", "pie": "Los Andes desde el lugar de los restos" }],
+        "titulo": "Dos jóvenes, la cordillera",
+        "palabras": { "personajes": "Esta", "papeles": "montañas", "hilos": "pie", "titulo": "historia" }
+      }
+    },
+    "c0-juego": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "En este video",
+        "fichas": [
+          { "texto": "Adivinar cifras", "dibujo": "reloj", "palabra": "adivinar" },
+          { "texto": "Mito o realidad", "dibujo": "balanza", "palabra": "votar" },
+          { "texto": "Repasar las fechas", "dibujo": "calendario", "palabra": "repasar" }
+        ]
+      }
+    },
+    "c0-final": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["La respuesta", "llega al final"],
+        "resalta": 1,
+        "dibujo": "reloj",
+        "palabra_dibujo": "final"
+      }
+    },
+    "c0-registros": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Todo lo que vas a oír",
+        "fichas": [
+          { "texto": "Está en los registros", "dibujo": "documento", "palabra": "registros" },
+          { "texto": "Relato de sobrevivientes", "dibujo": "pluma", "palabra": "contaron" }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-andes", "cortes": [{ "escena": "c0-pregunta", "palabra": 23 }] },
+    { "id": "f2", "escena": "c0-dos", "cortes": [{ "escena": "c0-juego", "palabra": 21 }] },
+    { "id": "f3", "escena": "c0-final", "cortes": [{ "escena": "c0-registros", "palabra": 11 }] }
+  ]
+}

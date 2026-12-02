@@ -1,0 +1,123 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-despegue": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Despegan", "de Mendoza"],
+        "resalta": 1,
+        "calendario": { "arriba": "Octubre", "numero": "13", "abajo": "1972", "lado": "izquierda" }
+      }
+    },
+    "c2-curico": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [{ "centro": [-69.9, -34], "ancho": 7 }],
+        "marcas": [
+          { "texto": "Mendoza", "lugar": [-68.84, -32.89], "lado": "derecha", "tam": 34, "en": 0.02 },
+          { "texto": "Curicó", "lugar": [-71.25, -34.98], "lado": "izquierda", "tam": 34, "palabra": "Curicó" },
+          { "texto": "Seguían sobre los Andes", "lugar": [-70.28, -34.76], "lado": "derecha", "tam": 30, "palabra": "todavía" }
+        ],
+        "rutas": [{ "puntos": [[-68.84, -32.89], [-69.6, -33.9], [-70.28, -34.76]], "estilo": "flecha", "color": "acento", "grosor": 9, "palabra": "descender", "dur": 1.4 }],
+        "cartela": { "titulo": "Creyeron estar en Curicó", "sub": "Pero seguían en medio de los Andes", "palabra": "cree" }
+      }
+    },
+    "c2-choque": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Hacia las", "15:34"],
+        "resalta": 1,
+        "dibujo": "reloj",
+        "palabra_dibujo": "tres"
+      }
+    },
+    "c2-desliza": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 725,
+        "unidad": "metros",
+        "rotulo": "se deslizó el fuselaje por el glaciar",
+        "dibujo": "montana"
+      }
+    },
+    "c2-adivina": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Adivina:", "¿a qué altura", "quedaron?"],
+        "resalta": 2,
+        "insignia": "Piénsalo",
+        "dibujo": "montana",
+        "palabra_dibujo": "altura"
+      }
+    },
+    "c2-altura": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 3500,
+        "antes": "más de",
+        "unidad": "metros",
+        "rotulo": "de altura, lejos de cualquier camino"
+      }
+    },
+    "c2-murieron": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Varias personas", "murieron en el", "choque o después"],
+        "resalta": 0
+      }
+    },
+    "c2-refugio": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Restos del vuelo 571.jpg",
+        "pie": "Restos que se conservan en el lugar (hoy)",
+        "insignia": "El fuselaje",
+        "titulo": "Su refugio",
+        "texto": "Cerraron la parte abierta con maletas y asientos",
+        "lado": "izquierda",
+        "palabras": { "foto": "fuselaje", "titulo": "refugio", "texto": "Cerraron" }
+      }
+    },
+    "c2-fundas": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Las fundas de", "los asientos", "como mantas"],
+        "resalta": 2
+      }
+    },
+    "c2-frio": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "-30",
+        "antes": "hasta",
+        "unidad": "°C",
+        "rotulo": "de noche en la cordillera"
+      }
+    },
+    "c2-nieve": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Panorama montañoso desde los restos.jpg",
+        "pie": "Los Andes desde el lugar de los restos (hoy)",
+        "lado": "izquierda"
+      }
+    },
+    "c2-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Qué sentirías", "esa primera noche?"],
+        "resalta": 1,
+        "insignia": "Sin saber si alguien te busca"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f9", "escena": "c2-despegue", "cortes": [{ "escena": "c2-curico", "palabra": 10 }] },
+    { "id": "f10", "escena": "c2-choque", "cortes": [{ "escena": "c2-desliza", "palabra": 11 }] },
+    { "id": "f11", "escena": "c2-adivina" },
+    { "id": "f12", "escena": "c2-altura", "cortes": [{ "escena": "c2-murieron", "palabra": 11 }] },
+    { "id": "f13", "escena": "c2-refugio", "cortes": [{ "escena": "c2-fundas", "palabra": 16 }] },
+    { "id": "f14", "escena": "c2-frio", "cortes": [{ "escena": "c2-nieve", "palabra": 10 }] },
+    { "id": "f15", "escena": "c2-pregunta" }
+  ]
+}

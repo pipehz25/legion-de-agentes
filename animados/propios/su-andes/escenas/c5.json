@@ -1,0 +1,201 @@
+{
+ "capitulo": "c5",
+ "escenas": {
+  "c5-rio": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "No podían",
+     "cruzar el río"
+    ],
+    "resalta": 1,
+    "dibujo": "montana",
+    "palabra_dibujo": "río"
+   }
+  },
+  "c5-papel": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "De una orilla a la otra",
+    "fichas": [
+     {
+      "texto": "Un papel",
+      "dibujo": "documento",
+      "palabra": "papel"
+     },
+     {
+      "texto": "Atado a una piedra",
+      "dibujo": "derrumbe",
+      "palabra": "piedra",
+      "resalta": true
+     }
+    ]
+   }
+  },
+  "c5-nota": {
+   "plantilla": "cita",
+   "datos": {
+    "personaje": "parrado",
+    "texto": "Vengo de un avión que cayó en las montañas. Soy uruguayo.",
+    "fuente": "Comienzo de la nota de Parrado",
+    "rol": "Sobreviviente"
+   }
+  },
+  "c5-aviso": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "El aviso",
+    "foto": "File:Espacio Cultural El Arriero Don Sergio Catalán.jpg",
+    "foto_pie": "Escultura de Catalán junto a su poncho original",
+    "fichas": [
+     {
+      "texto": "Cabalgó hasta un puesto",
+      "dibujo": "bandera",
+      "palabra": "cabalgó"
+     },
+     {
+      "texto": "De carabineros",
+      "dibujo": "documento",
+      "palabra": "carabineros",
+      "resalta": true
+     }
+    ]
+   }
+  },
+  "c5-meses": {
+   "plantilla": "cifra",
+   "datos": {
+    "valor": 2,
+    "antes": "más de",
+    "unidad": "meses",
+    "rotulo": "sin que nadie de afuera supiera que vivían",
+    "dibujo": "calendario"
+   }
+  },
+  "c5-mito": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "Los encontraron aviones de rescate",
+    "fichas": [
+     {
+      "texto": "Mito",
+      "dibujo": "derrumbe",
+      "palabra": "Mito"
+     },
+     {
+      "texto": "Realidad",
+      "dibujo": "bandera",
+      "palabra": "realidad?"
+     }
+    ]
+   }
+  },
+  "c5-arriero": {
+   "plantilla": "titular",
+   "datos": {
+    "insignia": "Mito",
+    "lineas": [
+     "Los encontró",
+     "un arriero"
+    ],
+    "resalta": 1
+   }
+  },
+  "c5-fechas": {
+   "plantilla": "linea-tiempo",
+   "datos": {
+    "titulo": "Diciembre de 1972",
+    "actual": 1,
+    "palabra_actual": "22",
+    "hitos": [
+     {
+      "anio": "20 dic",
+      "texto": "Parrado y Canessa ven a Catalán",
+      "palabra": "arriero"
+     },
+     {
+      "anio": "22 dic",
+      "texto": "Helicópteros de Chile llegan al avión",
+      "palabra": "22"
+     },
+     {
+      "anio": "23 dic",
+      "texto": "Bajan los últimos",
+      "palabra": "helicópteros"
+     }
+    ]
+   }
+  },
+  "c5-viajes": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "Dos viajes",
+     "de rescate"
+    ],
+    "resalta": 1,
+    "dibujo": "montana",
+    "palabra_dibujo": "viajes"
+   }
+  },
+  "c5-ultimos": {
+   "plantilla": "cifra",
+   "datos": {
+    "cifra": "23 dic",
+    "rotulo": "los últimos bajan de la montaña",
+    "contar": false
+   }
+  }
+ },
+ "frases": [
+  {
+   "id": "f28",
+   "escena": "c5-rio",
+   "cortes": [
+    {
+     "escena": "c5-papel",
+     "palabra": 10
+    },
+    {
+     "escena": "c5-nota",
+     "palabra": 21
+    }
+   ]
+  },
+  {
+   "id": "f29",
+   "escena": "c5-aviso",
+   "cortes": [
+    {
+     "escena": "c5-meses",
+     "palabra": 11
+    }
+   ]
+  },
+  {
+   "id": "f30",
+   "escena": "c5-mito",
+   "pausa_despues": 2.5
+  },
+  {
+   "id": "f31",
+   "escena": "c5-arriero",
+   "cortes": [
+    {
+     "escena": "c5-fechas",
+     "palabra": 13
+    }
+   ]
+  },
+  {
+   "id": "f32",
+   "escena": "c5-viajes",
+   "cortes": [
+    {
+     "escena": "c5-ultimos",
+     "palabra": 12
+    }
+   ]
+  }
+ ]
+}

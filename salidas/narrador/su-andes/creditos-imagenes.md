@@ -1,0 +1,11 @@
+# Créditos de las imágenes: Tragedia de los Andes: ¿cómo sobrevivieron 72 días en la cordillera?
+
+Imágenes de Wikimedia Commons con licencia libre (dominio público, CC0, CC BY o CC BY-SA), comprobada al producir el video. Las CC BY y CC BY-SA exigen citar al autor y la licencia: van en la descripción de YouTube.
+
+| Imagen | Qué muestra | Autor | Licencia | Fuente | Aparece en |
+|---|---|---|---|---|---|
+| panorama_restos | Las montañas vistas hacia el este desde el lugar donde están los restos del avión (foto de Wunabbis, CC BY-SA 4.0); se ve una persona agachada junto a los restos, al parecer un visitante del sitio | Wunabbis | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Panorama montañoso desde los restos.jpg](https://commons.wikimedia.org/wiki/File:Panorama_monta%C3%B1oso_desde_los_restos.jpg) | 00:13, 02:26 |
+| fairchild | Un Fairchild FH-227 de Piedmont Airlines en Washington, 1972: OTRO avión del mismo modelo, no el del vuelo 571 (foto de RuthAS, CC BY 3.0) | RuthAS | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [File:Fairchild FH-227B N709U Piedmont DCA 13.04.72 edited-2.jpg](https://commons.wikimedia.org/wiki/File:Fairchild_FH-227B_N709U_Piedmont_DCA_13.04.72_edited-2.jpg) | 01:05 |
+| restos_avion | Restos del avión que se conservan en el lugar del accidente (foto de Wunabbis, CC BY-SA 4.0); se ve una persona agachada junto a los restos, al parecer un visitante del sitio | Wunabbis | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Restos del vuelo 571.jpg](https://commons.wikimedia.org/wiki/File:Restos_del_vuelo_571.jpg) | 02:12, 03:41 |
+| catalan_museo | Escultura del arriero Sergio Catalán junto a su poncho original en el Espacio Cultural El Arriero (foto de ValeCalero97, CC BY-SA 4.0) | ValeCalero97 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Espacio Cultural El Arriero Don Sergio Catalán.jpg](https://commons.wikimedia.org/wiki/File:Espacio_Cultural_El_Arriero_Don_Sergio_Catal%C3%A1n.jpg) | 04:46, 06:20 |
+| museo_andes | Planta baja del Museo Andes 1972, en Montevideo (foto de Lucía Gordillo, CC0) | Lucía Gordillo | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [File:Museo Andes 1972.jpg](https://commons.wikimedia.org/wiki/File:Museo_Andes_1972.jpg) | 05:48 |
