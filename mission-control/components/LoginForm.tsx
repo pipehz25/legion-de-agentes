@@ -19,7 +19,9 @@ export default function LoginForm() {
         body: JSON.stringify({ user, password }),
       });
       if (r.ok) {
-        window.location.href = "/";
+        // Vuelve a la página que pidió el login (solo rutas propias, p. ej. /n8n)
+        const next = new URLSearchParams(window.location.search).get("next") || "";
+        window.location.href = /^\/[\w-]+$/.test(next) ? next : "/";
         return;
       }
       const j = (await r.json().catch(() => ({}))) as { error?: string };

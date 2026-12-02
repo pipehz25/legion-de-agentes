@@ -246,6 +246,9 @@ function Shell({ me }: { me: Me }) {
                   <p className="text-sm font-semibold">{PEOPLE[me].name}</p>
                   <p className="text-xs text-muted">{PEOPLE[me].role}</p>
                 </div>
+                <a href="/n8n" className="flex w-full items-center gap-2 rounded-xl px-3 py-2 text-left text-sm hover:bg-sunken">
+                  <IconPulse /> Demostración de n8n
+                </a>
                 <button
                   type="button"
                   onClick={() => {

@@ -6,6 +6,7 @@ App de la Legión para Santiago y Felipe: prioridades del día, tareas, cuentas,
 - **Hospedaje:** Vercel, en el equipo «impulxn8n's projects» de Santiago, proyecto `legion-mission-control`. Plan Hobby, gratis.
 - **Datos:** Postgres en Neon (plan gratis `free_v3`), conectado desde Vercel. Tablas `mc_docs` (documentos por colección) y `mc_audit` (quién cambió qué y cuándo).
 - **Código:** Next.js 16 + React 19 + Tailwind 4. La API está en `app/api/`, la interfaz en `components/` y las reglas compartidas en `lib/model.ts`.
+- **Páginas sueltas:** `/n8n` es la demostración de cómo usar n8n en la Legión (menú de arriba a la derecha → Demostración de n8n). Solo abre con sesión iniciada; sin sesión manda al login y vuelve. El HTML está en `lib/paginas/n8n.ts`.
 
 ## Entrar
 
