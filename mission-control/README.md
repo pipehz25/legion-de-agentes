@@ -45,7 +45,7 @@ Para cargar datos exportados: `node scripts/seed.mjs <carpeta> <url>`. Usa `MC_A
 vercel deploy --prod
 ```
 
-Desde esta carpeta, con la sesión de Vercel de Santiago. El proyecto no está conectado a GitHub, porque el repositorio es de Felipe; si Felipe le da acceso a Vercel, se puede conectar para desplegar con cada push.
+Desde esta carpeta, con la sesión de Vercel de la cuenta **impulxn8n** (equipo «impulxn8n's projects», `sm-digitals-finanzas`). La cuenta «Santiago Proyectos» no tiene acceso: si `vercel deploy` dice «Not authorized», revisa con `vercel teams ls` y, si hace falta, `vercel logout` y `vercel login` con la cuenta correcta. El proyecto no está conectado a GitHub, porque el repositorio es de Felipe; si Felipe le da acceso a Vercel, se puede conectar para desplegar con cada push.
 
 ## Variables (en Vercel)
 
