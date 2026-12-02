@@ -51,6 +51,7 @@ Una legión de agentes autónomos, cada uno controlado por un loop. Esta sesión
 | `/loop 6h /turno-lalo` | Santiago (tiene los videos y las credenciales de las cuentas de Lalo) | 02 → 03, solo en el espacio `lalo` |
 | `/loop 24h /turno-narrador` | Santiago, Felipe y Juliana, cada uno en una sesión aparte (luego la Mac M6). Cada PC hace su línea según su `narrador.local.json` (D-17): Santiago historia (tema `archivo`, ElevenLabs); Felipe historia económica: empresas y finanzas (nicho `dinero`, tema `mercado`, voz AI33 «Nico», D-19 a D-21); Juliana supervivencia (tema `expedicion`, D-18) | Videos largos del Narrador para YouTube (cada PC necesita la clave de su voz) |
 
+- **Shorts con voz sintética (D-23):** la PC de Juliana corre además `/loop 2h /turno-shorts`, con Shorts verticales «qué hacer si…» de supervivencia y fuentes oficiales, con la voz de su `narrador.local.json`.
 - **Santiago** no corre `/legion`, `/turno-clips`, `/turno-cazador` ni ningún cazador: dos cazadores a la vez se pisan `datos/cazador-*`. Lo suyo es `/turno-lalo` y desarrollar.
 - **Felipe** no corre `/turno-lalo`.
 - Las skills `/turno-cazador` y `/turno-clips` se conservan por si se vuelve al reparto anterior, pero no se usan.

@@ -56,7 +56,7 @@ La instrucción dice qué hacer. Si viene vacía, haz **«producir»** con los d
 
 - **Verdad ante todo.** Cada dato, en dos fuentes confiables; si hay discusión, la versión segura; los mitos se dicen como mitos. Nada sin `fuentes`.
 - **Salud y dinero** con sus límites (NARRADOR.md §5). Lo de salud no se da por terminado sin revisión de una persona con formación en salud.
-- **Voz.** Los Shorts verticales siguen con voz grabada por una persona (sin grabación, el video espera; la voz local solo sirve para pruebas). Los videos largos usan ElevenLabs (aprobado por Santiago el 2026-11-20), pero la voz la genera el orquestador una sola vez: tú nunca subes `tope_caracteres` ni generas voz de pago.
+- **Voz.** Los Shorts verticales siguen con voz grabada por una persona (sin grabación, el video espera; la voz local solo sirve para pruebas), salvo los de una línea que tenga voz sintética aprobada (supervivencia, D-23: la voz de `narrador.local.json`, con `/turno-shorts`). Los videos largos usan ElevenLabs (aprobado por Santiago el 2026-11-20), pero la voz la genera el orquestador una sola vez: tú nunca subes `tope_caracteres` ni generas voz de pago.
 - **Contenido largo.** Diseño, gráficos y personajes animados con código; las fotos de archivo (Commons, con licencia revisada) solo como elemento dentro del diseño, nunca como base del video.
 - **Contenido 100 % nuestro.** Nada de material de terceros (videos, música, logos). Dibujos con código y textos propios; la única excepción son las imágenes de Commons de dominio público o con licencia libre, con su crédito.
 - **Cada video es distinto.** No repitas formato ni paleta del video anterior de la misma cuenta.
