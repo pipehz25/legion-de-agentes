@@ -1,0 +1,8 @@
+# Fuentes: ¿Qué hacer si una inundación te sorprende en el carro?
+
+- **«No conduzca por caminos inundados ni rodee una barrera»; 6 pulgadas (15 cm) de agua en movimiento pueden derribar a una persona** — Servicio Meteorológico Nacional de EE. UU. (NWS), «During a Flood» (https://www.weather.gov/safety/flood-during)
+- **12 pulgadas (30 cm) de agua pueden hacer flotar un auto o SUV pequeña; 18 pulgadas (46 cm) pueden arrastrar vehículos grandes; un vehículo atrapado en agua rápida puede ser arrastrado en segundos** — NWS, «During a Flood» (https://www.weather.gov/safety/flood-during)
+- **Si el agua en movimiento te atrapa, ir al punto más alto posible; evacuar de inmediato cuando el agua empiece a subir** — NWS, «During a Flood» (https://www.weather.gov/safety/flood-during)
+- **Al conducir bajo lluvia, mantener luces encendidas y no cruzar arroyos, para no arriesgar la vida** — Cruz Roja Colombiana, Seccional Atlántico, vía El Heraldo (2024) (https://www.elheraldo.co/atlantico/cruz-roja-seccional-atlantico-hace-recomendaciones-por-fuertes-lluvias-en-el-atlantico)
+- **«Evite circular por zonas inundadas, podría causarle graves daños al motor»** — Policía Nacional de Colombia, «Que un chubasco no lo sorprenda» (2017) (https://www.policia.gov.co/index.php/noticia/que-un-chubasco-no-lo-sorprenda)
+- **123 es la línea de emergencias en Colombia; «Si evidencias alguna emergencia comunícate a la Línea 123»** — IDIGER vía Alcaldía de Bogotá, «Tips para evitar contratiempos por la temporada de lluvias en Bogotá» (2021) (https://bogota.gov.co/mi-ciudad/ambiente/tips-para-evitar-contratiempos-por-las-temporada-de-lluvias-en-bogota)

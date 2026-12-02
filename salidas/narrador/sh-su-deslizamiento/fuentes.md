@@ -1,0 +1,9 @@
+# Fuentes: ¿Qué hacer si hay un deslizamiento de tierra?
+
+- **Señales de alerta: grietas en rocas, suelos y viviendas; postes, árboles, cercas o muros desplazados; avisar a las autoridades** — UNGRD, recomendaciones recogidas por RTVC Noticias, «Aumento de lluvias incrementa alarmas de deslizamiento: medidas de prevención» (https://www.rtvcnoticias.com/deslizamiento-de-tierra-medidas-de-prevencion)
+- **Con caída de material, ruidos fuertes o movimiento de tierra, evacuar de forma preventiva** — UNGRD vía RTVC Noticias (misma nota) (https://www.rtvcnoticias.com/deslizamiento-de-tierra-medidas-de-prevencion)
+- **Afuera: alejarse de la trayectoria y dirigirse al lugar alto más cercano; si escapar no es posible, agacharse y proteger la cabeza** — UNGRD vía RTVC Noticias (misma nota) (https://www.rtvcnoticias.com/deslizamiento-de-tierra-medidas-de-prevencion)
+- **Salir de la trayectoria hacia el terreno elevado más cercano, lejos del paso del alud; estar atento a estruendos** — CDC (EE. UU.), «Deslizamientos de tierra y aludes de barro» (https://www.cdc.gov/es/disasters/landslides.html)
+- **En un carro: si se atasca, abandonarlo y subir a un lugar alto; no intentar cruzar el área afectada** — UNGRD vía RTVC Noticias (misma nota) (https://www.rtvcnoticias.com/deslizamiento-de-tierra-medidas-de-prevencion)
+- **Después: mantenerse alejado del área, pueden venir más deslizamientos** — UNGRD vía RTVC Noticias; CDC (mantenerse alejado: pueden producirse más deslizamientos) (https://www.cdc.gov/es/disasters/landslides.html)
+- **123 es la línea de emergencias en Colombia; «Si evidencias alguna emergencia comunícate a la Línea 123»** — IDIGER vía Alcaldía de Bogotá, «Tips para evitar contratiempos por la temporada de lluvias en Bogotá» (2021) (https://bogota.gov.co/mi-ciudad/ambiente/tips-para-evitar-contratiempos-por-las-temporada-de-lluvias-en-bogota)
