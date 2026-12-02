@@ -27,6 +27,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { aplicaCortes, fotosDe } from "./escenas.mjs";
+import { cuesDe, mezclaSonido, musicaPara, sonidoActivo } from "./sonido.mjs";
 import {
   aplanarLargo,
   capitulosYoutube,
@@ -128,6 +129,58 @@ function planCapitulos(plano, tv, guion) {
     }
   });
   return caps;
+}
+
+// ---------- Sonido (sonido.mjs) ----------
+// Momentos automaticos de un largo, en el tiempo de la narracion completa: el golpe de cada tarjeta de
+// capitulo y un barrido suave en cada cambio de escena (no en los cortes dentro de una escena; el golpe
+// del cuadro 0 lo pone sonido.mjs).
+function momentosLargo(caps) {
+  const lista = [];
+  caps.forEach((c, k) => {
+    c.tiempos.escenas.forEach((v, i) => {
+      if (k === 0 && i === 0) return;
+      if (i === 0 && c.tarjeta) lista.push({ t: c.B + v.inicio, efecto: "capitulo" });
+      else lista.push({ t: c.B + v.inicio - 0.08, efecto: "transicion-suave" });
+    });
+  });
+  return lista;
+}
+
+// Mezcla musica y efectos en el MP4 de un largo. `elegidos` son los capitulos que tiene ese MP4, en
+// orden, con su largo real (c.real); los tiempos de la narracion se pasan a los del MP4 capitulo por
+// capitulo (en un video completo son casi los mismos).
+function mezclaLargo({ guion, tv, caps, elegidos, mp4, voz, nombre, trabajo, avisos }) {
+  const s = guion.sonido && typeof guion.sonido === "object" ? guion.sonido : {};
+  let desde = 0;
+  const tramos = elegidos.map((c) => {
+    const t = { B: c.B, D: c.real ?? c.D, desde };
+    desde += t.D;
+    return t;
+  });
+  const aMp4 = (t) => {
+    const tr = tramos.find((x) => t >= x.B - 0.1 && t < x.B + x.D);
+    return tr ? tr.desde + Math.max(0, t - tr.B) : null;
+  };
+  const cues = cuesDe({ guion, tv, momentos: momentosLargo(caps), avisos })
+    .map((c) => ({ ...c, t: aMp4(c.t) }))
+    .filter((c) => c.t !== null);
+  const nivel = Number.isFinite(Number(s.musica_db)) && s.musica_db !== null ? Number(s.musica_db) : -16;
+  return mezclaSonido({ mp4, voz, cues, musica: musicaPara(guion), nivelMusica: nivel, semilla: nombre, trabajo, avisos });
+}
+
+// Para sonido.mjs <carpeta>: vuelve a mezclar un largo completo ya producido, desde su voz unida.
+export function sonidoDeLargo({ carpeta, guion, mp4, avisos = [] }) {
+  const tv = JSON.parse(fs.readFileSync(path.join(carpeta, "tiempos.json"), "utf8"));
+  const plano = planEscenas(guion);
+  if (plano.errores.length) throw new Error("El guion largo tiene problemas:\n  - " + plano.errores.join("\n  - "));
+  const caps = planCapitulos(plano, tv, guion);
+  const trabajo = path.join(carpeta, "largo");
+  const unida = path.join(trabajo, "voz-union.wav");
+  // Sin la voz unida (otra PC), la narracion completa sirve igual: los capitulos son seguidos.
+  const voz = fs.existsSync(unida) ? unida : path.join(carpeta, "assets", "narracion.wav");
+  fs.mkdirSync(trabajo, { recursive: true });
+  return mezclaLargo({ guion, tv, caps, elegidos: caps, mp4, voz, nombre: path.basename(carpeta), trabajo, avisos });
 }
 
 // ---------- Proyecto de HyperFrames de un capitulo ----------
@@ -401,6 +454,19 @@ export async function produceLargoEscenas(carpeta, opciones = {}) {
     ff(["-f", "concat", "-safe", "0", "-i", "lista-capitulos.txt", "-i", vozUnion, "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-af", af, "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart", mp4 + ".tmp.mp4"], { cwd: trabajo });
     fs.renameSync(mp4 + ".tmp.mp4", mp4);
   });
+
+  // Musica y efectos (sonido.mjs), sobre la voz unida.
+  if (sonidoActivo(guion, entrega)) {
+    await mide("sonido", () => {
+      try {
+        const r = mezclaLargo({ guion, tv, caps, elegidos, mp4, voz: path.join(trabajo, "voz-union.wav"), nombre, trabajo, avisos });
+        console.log(`   sonido: musica ${r.musica || "ninguna"}, ${r.efectos} efecto(s)`);
+      } catch (e) {
+        // Si la mezcla falla, el video queda con su voz sola (ya nivelada): se entrega y se avisa.
+        avisos.push(`sonido: no se pudo mezclar (${String(e.message || e).split("\n")[0]}); el video va solo con voz`);
+      }
+    });
+  }
 
   // Entrega: duracion y volumen medidos en el MP4.
   const duracion = cuadrosDe(mp4) / FPS;

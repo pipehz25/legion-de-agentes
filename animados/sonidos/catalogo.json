@@ -1,0 +1,44 @@
+{
+  "_info": "Biblioteca de sonido del Narrador (sonido.mjs). Cada pieza se genera una sola vez con ElevenLabs (efectos: modelo de efectos de sonido; musica: Eleven Music, instrumental) y queda en efectos/<id>.mp3 o musica/<id>.mp3, versionada, para que todas las PCs la usen sin gastar. Para agregar una: se suma aqui y se corre `node animados/herramientas/sonido.mjs --biblioteca <id>`. `db` es el nivel del efecto en la mezcla (los archivos quedan normalizados a -1 dB de pico). Todo es generado por nosotros con un plan de pago: no pide atribucion.",
+  "efectos": [
+    { "id": "transicion", "uso": "cambio de escena en un Short", "segundos": 0.7, "db": -12, "prompt": "Fast airy whoosh swipe transition, short and clean, no reverb tail" },
+    { "id": "transicion-suave", "uso": "cambio de escena en un video largo", "segundos": 0.8, "db": -17, "prompt": "Soft gentle air whoosh, subtle smooth transition, quiet" },
+    { "id": "golpe", "uso": "arranque del video, gran revelacion", "segundos": 1.5, "db": -13, "prompt": "Deep cinematic impact boom hit with a short low rumble" },
+    { "id": "capitulo", "uso": "tarjeta de capitulo de un video largo", "segundos": 2.5, "db": -15, "prompt": "Cinematic braam hit, deep brass and low drum, documentary chapter opener" },
+    { "id": "pop", "uso": "algo aparece en pantalla", "segundos": 0.5, "db": -13, "prompt": "Cartoon bubble pop, bright and very short" },
+    { "id": "tic", "uso": "cada paso de una lista", "segundos": 0.5, "db": -14, "prompt": "Single soft wooden click tick, clean user interface sound" },
+    { "id": "cifra", "uso": "una cifra que cuenta o sube", "segundos": 1.2, "db": -17, "prompt": "Fast mechanical counter ticking, numbers rolling up quickly" },
+    { "id": "ding", "uso": "la idea, la respuesta, el momento clave", "segundos": 1.0, "db": -14, "prompt": "Bright bell ding, single clean chime, idea moment" },
+    { "id": "error", "uso": "un fracaso, un error, algo que sale mal", "segundos": 0.8, "db": -15, "prompt": "Short low negative buzzer, game show wrong answer" },
+    { "id": "revelacion", "uso": "se descubre el secreto o el mecanismo", "segundos": 1.2, "db": -15, "prompt": "Magical reveal shimmer with a soft swoosh" },
+    { "id": "tension", "uso": "antes de la pregunta o la revelacion", "segundos": 2.0, "db": -17, "prompt": "Rising suspense riser, orchestral strings swell that ends abruptly" },
+    { "id": "risas", "uso": "la burla: alguien se rie del protagonista", "segundos": 2.0, "db": -17, "prompt": "Small group of people laughing mockingly, short" },
+    { "id": "multitud", "uso": "una multitud reacciona sorprendida", "segundos": 2.0, "db": -17, "prompt": "Crowd murmuring and gasping in surprise" },
+    { "id": "dinero", "uso": "una venta, una ganancia, plata", "segundos": 1.2, "db": -13, "prompt": "Old mechanical cash register cha-ching" },
+    { "id": "monedas", "uso": "monedas, un pago, una apuesta", "segundos": 1.2, "db": -15, "prompt": "Handful of coins dropping on a wooden table" },
+    { "id": "papel", "uso": "un documento, una carta, un mapa", "segundos": 0.8, "db": -13, "prompt": "Old paper page turn rustle" },
+    { "id": "pluma", "uso": "alguien firma o escribe", "segundos": 1.5, "db": -13, "prompt": "Quill pen scratching on parchment, signing a document" },
+    { "id": "sello", "uso": "un decreto, una ley, un sello oficial", "segundos": 0.5, "db": -11, "prompt": "Rubber stamp thump on paper on a wooden desk" },
+    { "id": "explosion", "uso": "cañonazo, explosion, batalla", "segundos": 2.0, "db": -15, "prompt": "Distant cannon shot explosion with a rolling rumble" },
+    { "id": "espadas", "uso": "combate, duelo", "segundos": 1.0, "db": -15, "prompt": "Two metal swords clashing" },
+    { "id": "pasos", "uso": "un personaje camina o llega", "segundos": 1.5, "db": -15, "prompt": "Footsteps walking on a wooden floor" },
+    { "id": "trueno", "uso": "tormenta, mal presagio", "segundos": 2.5, "db": -15, "prompt": "Thunder crack rolling in the distance" },
+    { "id": "viento", "uso": "frio, paramo, tormenta, desierto", "segundos": 2.0, "db": -17, "prompt": "Strong wind gust howling" },
+    { "id": "agua", "uso": "algo cae al agua, rio, mar", "segundos": 1.0, "db": -15, "prompt": "Water splash, object falling into water" },
+    { "id": "latido", "uso": "peligro, miedo, cuenta regresiva", "segundos": 1.5, "db": -13, "prompt": "Slow heavy heartbeat, two deep beats" }
+  ],
+  "musica": [
+    { "id": "curiosidad-ligera", "uso": "Shorts de historia con mecanismo: fondo ligero y jugueton", "segundos": 90, "prompt": "Light playful instrumental background for a fast animated explainer: pizzicato strings, marimba and soft claps, curious and mischievous mood, steady medium tempo, no big drops, no vocals, loops well" },
+    { "id": "historia-intriga", "uso": "historia (tema archivo)", "segundos": 90, "prompt": "Documentary history background music: low strings, soft piano and light timpani, curious and mysterious mood, steady and understated so a narrator can be heard on top, no vocals, loops well" },
+    { "id": "historia-epica", "uso": "batallas, conquistas, independencia", "segundos": 90, "prompt": "Restrained epic orchestral background for a history documentary: low strings ostinato, distant war drums and horns, tension building slowly, never too loud, no vocals, loops well" },
+    { "id": "mercado-pulso", "uso": "dinero e historia economica (tema mercado)", "segundos": 90, "prompt": "Minimal modern background for a business history documentary: pulsing synth bass, soft electric piano and light percussion, focused and slightly tense mood, steady tempo, no vocals, loops well" },
+    { "id": "expedicion-tension", "uso": "supervivencia (tema expedicion)", "segundos": 90, "prompt": "Survival documentary background: low drones, deep taiko drums and distant wind textures, tense but controlled, steady, no vocals, loops well" },
+    { "id": "misterio", "uso": "ciencia y misterios (temas cosmos, laboratorio, pizarra)", "segundos": 90, "prompt": "Ambient mysterious background for a science documentary: warm synth pads, soft arpeggios and subtle pulses, curious and spacious mood, no vocals, loops well" }
+  ],
+  "musica_por_defecto": {
+    "_info": "Que musica toma un video sin \"sonido.musica\": primero por su formato y despues por su tema visual.",
+    "formato": { "historia con mecanismo": "curiosidad-ligera", "qué hacer si…": "expedicion-tension" },
+    "tema": { "archivo": "historia-intriga", "mercado": "mercado-pulso", "expedicion": "expedicion-tension", "cosmos": "misterio", "laboratorio": "misterio", "pizarra": "misterio" },
+    "otro": "curiosidad-ligera"
+  }
+}

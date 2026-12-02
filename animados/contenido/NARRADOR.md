@@ -54,7 +54,8 @@ Una vez grabado, **el texto dicho no se cambia**. Si algo no cabe, se cambia el 
 - **Tono:** de tú, frases cortas, español neutro con sabor latino. Sin «hola», sin presentarse y sin pedir en la voz que sigan la cuenta (eso va en el texto de la publicación).
 - **Retención:** algo nuevo en pantalla cada 2 a 4 segundos (`animados/GUIA.md`, «Movimiento»).
 - **`clave`:** una o dos palabras por frase, que salen en el color de acento.
-- **Formatos:** misterio histórico, descubrimiento médico, mito o realidad, dato que no sabías y la historia en 3 pasos. El orden de escenas de cada uno está en `animados/GUIA.md`.
+- **Formatos:** misterio histórico, descubrimiento médico, mito o realidad, dato que no sabías y la historia en 3 pasos. El orden de escenas de cada uno está en `animados/GUIA.md`. Los Shorts de historia con voz sintética usan «historia con mecanismo» (D-25), con su propio método en `short-historia.md`.
+- **Sonido (D-24):** música y efectos salen solos de la biblioteca `animados/sonidos/`; el guion marca en `sonido.efectos` la palabra de cada cosa que pasa (GUIA, «Sonido»).
 - **Cada video es distinto.** No repitas el formato ni la paleta del video anterior de la misma cuenta. Dentro del tema del nicho, varía `fondo` y `brillo`.
 
 ## 4. Verdad y fuentes

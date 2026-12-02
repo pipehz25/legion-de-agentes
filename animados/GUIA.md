@@ -227,6 +227,7 @@ Si un tema necesita otra, dibújala y agrégala ahí con las mismas reglas; que 
 | `mito o realidad` | `titulo-pregunta`, `personaje` o `dato-grande` (el mito), `lupa` (el detalle), `comparacion` (mito/realidad), `lista-pasos` (de dónde salió), `cierre-respuesta` | [prueba-archivo](propios/prueba-archivo/guion.json) |
 | `dato que no sabías` | `titulo-pregunta`, `lupa`, `linea-tiempo` o `comparacion`, `lista-pasos`, `dato-grande` (el giro), `cierre-respuesta` | [prueba-pizarra](propios/prueba-pizarra/guion.json) |
 | `la historia en 3 pasos` | `titulo-pregunta`, `dato-grande` (el punto de partida), `lista-pasos` (los 3 pasos), `cita` o `personaje`, `cierre-respuesta` | — |
+| `historia con mecanismo` (Short de 55 a 59 s, D-25) | Gancho, situación, burla, escalada, pregunta, mecanismo y remate, con sus escenas y efectos en [contenido/short-historia.md](contenido/short-historia.md) | — |
 
 Igual que en la serie de venta, dos videos seguidos de la misma cuenta no repiten formato ni paleta. Los tres videos de [propios/](propios/) que empiezan por `prueba-` sirven de muestra de cada tema; su voz es Kokoro (solo para cronometrar) y no se publican.
 
@@ -604,8 +605,15 @@ Los genera `subtitulos.mjs` (lo llama `montaje.mjs`): grupos de hasta 3 palabras
 - **Comprobación de la voz de Higgsfield.** `voz.mjs` transcribe cada frase con whisper y la vuelve a generar hasta tres veces si no coincide con el guion; lo que no logre arreglar lo lista al final como «Para revisar de oído». Eso confirma que se entiende lo que dice el guion, no que el acento guste: alguien tiene que oír el video antes de publicarlo.
 - **Voz local:** Kokoro (`ef_dora` de mujer, `em_alex` y `em_santa` de hombre), con `"motor": "kokoro"`. Es gratis y suena sintética; sirve para armar y cronometrar el video, no para publicarlo.
 - **Voz de otro servicio:** genera o graba una frase por archivo, con el `id` de la frase como nombre (`f1.wav`, `f2.mp3`…), y déjalas en `assets/voz-externa/`. Pon `"motor": "externo"` en el guion y corre `voz.mjs` y `montaje.mjs`: el video se vuelve a sincronizar solo.
-- **Volumen:** el video final queda cerca de −16 LUFS. Se comprueba con `ffmpeg -i <mp4> -af ebur128 -f null -`.
-- **Música y efectos:** se agregan en CapCut, después del render (el MP4 ya sale con voz y subtítulos). La música va baja, para que la voz se entienda, y en una cuenta de empresa solo con licencia comercial: si no, la plataforma puede silenciar el video o frenar el anuncio.
+- **Volumen:** los videos del Narrador quedan en −14 LUFS (lo que usa YouTube) después de la mezcla de sonido; los del Animador, cerca de −16. Se comprueba con `ffmpeg -i <mp4> -af ebur128 -f null -`.
+- **Música y efectos (videos del Narrador, D-24):** salen solos. Después del render, `producir.mjs` (Shorts y verticales) y `largo-escenas.mjs` (largos) llaman a [herramientas/sonido.mjs](herramientas/sonido.mjs), que reemplaza el audio del MP4 por voz + música + efectos, sin recodificar el video:
+  - **Biblioteca propia** en [sonidos/](sonidos/): `catalogo.json` (qué hay y para qué), `efectos/*.mp3`, `musica/*.mp3` y `medidas.json` (generado). Cada pieza se genera **una sola vez** con ElevenLabs (efectos: 40 créditos por segundo; música instrumental: unos 350 por 76 s) y se versiona, así que todas las PCs la usan sin gastar. Generada con plan de pago: no pide atribución. Se genera o completa con `node animados/herramientas/sonido.mjs --biblioteca [ids] [--tope 4000]` (dice el costo y el saldo antes; lo corre una persona, nunca un loop). `--catalogo` lista los ids y `--saldo` muestra el mes, sin gastar.
+  - **Música:** una sola pieza, por debajo de la voz (−12 dB en Shorts, −16 dB en largos), con fundido al entrar y al salir. Sin `sonido.musica`, la elige por formato y tema visual (`musica_por_defecto` del catálogo: `archivo` → `historia-intriga`, `mercado` → `mercado-pulso`, `expedicion` → `expedicion-tension`, «historia con mecanismo» → `curiosidad-ligera`). En un Short arranca en un punto distinto según el video; en un largo se encadena consigo misma con fundidos de 3 s.
+  - **Efectos automáticos:** un golpe en el cuadro 0, un barrido en cada cambio de escena (no en los cortes) y, en los largos, un golpe en cada tarjeta de capítulo. Ceden ante los del guion y no se amontonan.
+  - **Efectos del guion:** `"sonido": { "efectos": [{ "palabra": "cañonazo", "efecto": "explosion" }] }` pone el efecto en esa palabra de la narración (con `"frase"` o `"vez"` si se repite, o `"en": <segundo>`). Los que no se encuentran se avisan y se omiten. Opciones: `musica` (id o `false`), `musica_db`, `transiciones`, `golpe_inicial`, `efectos_db` (cabecera de `sonido.mjs`). `"sonido": false` deja el video solo con voz.
+  - La mezcla parte siempre de la voz limpia (`assets/narracion.wav` o `largo/voz-union.wav`): volver a correrla da lo mismo. Para remezclar un video ya hecho: `node animados/herramientas/sonido.mjs animados/propios/<id>` (o `--mp4 <ruta>` para otra copia). Tarda segundos (unos 30 s un largo de 8 min).
+  - Sin biblioteca en la PC (falta `git pull`), el video sale solo con voz y lo avisa; si la mezcla falla, también. Alguien oye el MP4 una vez antes de publicar.
+  - Los videos del Animador (venta) siguen sin música, salvo que su guion traiga `"sonido"`: la música y los retoques se ponen en CapCut, siempre con licencia comercial.
 
 ## Piezas de la marca
 
@@ -651,6 +659,8 @@ animados/
   herramientas/largo-escenas.mjs  videos largos de YouTube por escenas (capítulos, render por capítulo, unión)
   herramientas/escenas.mjs   cortes dentro de una frase y ficha de personajes (los usan montaje y largo-escenas)
   herramientas/une-escenas.mjs  une al guion las escenas de un capítulo escritas aparte
+  herramientas/sonido.mjs    música y efectos automáticos (y la biblioteca de sonidos/)
+  sonidos/                   biblioteca de sonido: catalogo.json, efectos/, musica/ (sí va a GitHub)
   herramientas/capturas.mjs  hojas de capturas para revisar
   herramientas/subtitulos.mjs
   .imagenes-cache/           imágenes de Wikimedia Commons de los videos largos (no va a GitHub)

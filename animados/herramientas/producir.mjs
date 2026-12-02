@@ -35,6 +35,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { aplanarLargo, esLargo, esLargoEscenas, produceLargo } from "./largo.mjs";
 import { produceLargoEscenas } from "./largo-escenas.mjs";
+import { sonidoActivo, sonidoDeShort } from "./sonido.mjs";
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const ANIMADOS = path.resolve(AQUI, "..");
@@ -224,6 +225,23 @@ function produce(carpeta) {
   // Entrega.
   fs.mkdirSync(dir, { recursive: true });
   fs.copyFileSync(salidaLocal, mp4);
+  // Musica y efectos (sonido.mjs) en los videos del Narrador, salvo "sonido": false. Si falla, el
+  // video se entrega con su voz sola y se avisa.
+  let sonido = null;
+  if (sonidoActivo(guion, entregaNombre(carpeta, guion))) {
+    console.log("   sonido");
+    const avisosSonido = [];
+    try {
+      const r = sonidoDeShort({ carpeta, guion, mp4, avisos: avisosSonido });
+      sonido = { musica: r.musica, efectos: r.efectos };
+      console.log(`   musica ${r.musica || "ninguna"}, ${r.efectos} efecto(s)`);
+    } catch (e) {
+      fs.copyFileSync(salidaLocal, mp4);
+      avisosSonido.push(`no se pudo mezclar (${String(e.message || e).split("\n")[0]}); el video va solo con voz`);
+    }
+    avisosSonido.forEach((a) => console.log(`   [aviso] ${a}`));
+    mide("sonido");
+  }
   // Portada: el cuadro 0, o el segundo que diga el guion ("portada_en": 1.5).
   const portadaEn = Number(guion.portada_en) > 0 ? `-ss ${Number(guion.portada_en)} ` : "";
   corre("portada", `ffmpeg -v error -y ${portadaEn}-i "${mp4}" -frames:v 1 -q:v 3 -update 1 "${path.join(dir, "portada.jpg")}"`, RAIZ, { callado: true, tolera: true });
@@ -242,6 +260,7 @@ function produce(carpeta) {
     volumen: lufs.replace(/\s+/g, " ").trim(),
     voz: `${guion.motor || "kokoro"}${guion.voz ? " / " + guion.voz : ""}`,
     avisos_revision: hallazgos.length,
+    ...(sonido ? { sonido } : {}),
     ...(guion.orientacion === "horizontal" ? { formato: "1920x1080" } : {}),
     tiempo_produccion_s: Math.round((Date.now() - t0) / 1000),
     tiempos_s: tiempos,
