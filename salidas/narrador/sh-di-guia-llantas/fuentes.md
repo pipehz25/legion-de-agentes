@@ -1,0 +1,5 @@
+# Fuentes: ¿Por qué una fábrica de llantas regaló una guía de restaurantes?
+
+- **Primera edición en 1900, 35.000 ejemplares regalados a los automovilistas, para animar a viajar y vender más llantas; en 1920 empezó a cobrarse a 7 francos («el hombre solo respeta de verdad lo que paga»)** — Guía Michelin, «The history of the MICHELIN Guide» (https://guide.michelin.com/kr/en/article/features/history-michelin-guide)
+- **Primera guía azul en agosto de 1900 con 35.000 ejemplares gratis; contenido (gasolineras, talleres, comida y alojamiento); en 1920 pasó a costar 7 francos** — Beyond.fr, «Michelin Guide history» (https://www.beyond.fr/food/michelin-guide-history.html)
+- **La guía se creó para animar a la gente a viajar y subir las ventas de carros y llantas; incluía mapas, consejos para cambiar llantas, gasolineras y sitios para comer y dormir; la información fue gratis unos veinte años y en 1920 se relanzó a 7 francos** — Guía Michelin, «A grand vision» (https://guide.michelin.com/vn/en/article/features/about-michelin-guide)
