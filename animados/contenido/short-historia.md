@@ -1,6 +1,6 @@
 # Short «historia con mecanismo» (D-25)
 
-Formato de Short vertical para historia (y, si Felipe lo aprueba, dinero): **una historia corta con un mecanismo real escondido**. Alguien hace algo que parece absurdo, los demás se burlan, la cosa escala y al final se descubre que sabía algo que los otros no: una ley de la física, un truco de ingeniería, una trampa de incentivos, una regla del juego. La idea viene del análisis del formato de la «Fábrica de YouTube» de Skilio (revisada el 2026-12-02); las reglas están reescritas para nuestro motor y nuestras líneas, y no se copia nada de ningún canal.
+Formato de Short vertical para historia (D-25) y para historia económica (dinero, D-26; lo propio de esa línea está en §7): **una historia corta con un mecanismo real escondido**. Alguien hace algo que parece absurdo, los demás se burlan, la cosa escala y al final se descubre que sabía algo que los otros no: una ley de la física, un truco de ingeniería, una trampa de incentivos, una regla del juego. La idea viene del análisis del formato de la «Fábrica de YouTube» de Skilio (revisada el 2026-12-02); las reglas están reescritas para nuestro motor y nuestras líneas, y no se copia nada de ningún canal.
 
 En el guion: `"formato": "historia con mecanismo"`. Con eso, `sonido.mjs` le pone la música `curiosidad-ligera` (salvo que el guion pida otra).
 
@@ -53,7 +53,7 @@ Dos modos: **historia** (tercera persona, presente; el gancho en pasado) e **ima
 
 ## 5. Medidas
 
-- **Voz rápida y sin huecos**, como pide el formato: en el guion, `"ajustes_voz": { "speed": 1.1 }` (ElevenLabs; acepta de 0,7 a 1,2) y `"pausa": 0.12` (segundos entre frases; por defecto 0,22). Nuestra voz a velocidad normal va a unas 2,6 palabras por segundo (medido en hi-policarpa-s1 y hi-boyaca); así sube a unas 2,9.
+- **Voz rápida y sin huecos**, como pide el formato: en el guion, `"ajustes_voz": { "speed": 1.1 }` con ElevenLabs (acepta de 0,7 a 1,2) o `"velocidad": 1.1` con AI33 (`ajustes_voz` no le llega), y `"pausa": 0.12` (segundos entre frases; por defecto 0,22). Nuestra voz a velocidad normal va a unas 2,6 palabras por segundo (medido en hi-policarpa-s1 y hi-boyaca); así sube a unas 2,9.
 - **De 155 a 170 palabras** (como máximo 1.000 caracteres de `texto`), contadas con un comando. Eso da de 54 a 59 s.
 - **Tope de 59,5 s** (Shorts de 60 s como máximo, D-22). Después de generar la voz se mira `duracion` en `tiempos.json`: si pasa de 59,5 s, se quitan palabras y se vuelve a generar solo lo que cambió (`voz.mjs` cobra solo las frases nuevas).
 - **De 10 a 14 escenas**, de 3 a 6 s cada una, y `cortes` dentro de las frases largas: una imagen nueva cada 2 a 4 s. Nada quieto más de 3 s.
@@ -68,3 +68,13 @@ Dos modos: **historia** (tercera persona, presente; el gancho en pasado) e **ima
 - [ ] De 155 a 170 palabras, con la voz a 1,1 y pausas de 0,12 s, y como máximo 59,5 s.
 - [ ] De 10 a 14 escenas, sin nada quieto más de 3 s; `sonido.efectos` con 6 a 12 efectos en su palabra.
 - [ ] Capturas revisadas y, al final, el MP4 escuchado una vez por una persona antes de publicar.
+
+## 7. Historia económica (dinero, D-26)
+
+El mismo formato, con lo propio de la línea de Felipe:
+
+- **El mecanismo es económico:** un incentivo, un precio, el crédito, la escasez, un monopolio, el efecto red o un modelo de negocio (regalar una cosa para vender otra). La comparación de la casa sale de la plata de todos los días: la tienda que fía, la rifa del barrio, el que revende boletas, la vaca y la leche.
+- **Personajes:** «el dueño», «el banquero», «los accionistas», «la competencia». Se puede nombrar la empresa cuando el video es de ella, pero no se dibujan logos ni marcas (D-19): un frasco, una llanta o un billete genéricos.
+- **Límites del nicho** (`nichos.json`): nunca consejos de inversión, promesas de rentabilidad ni criptomonedas para ganar, y los textos llevan «Contenido educativo, no es asesoría financiera.».
+- **Producción:** tema visual `mercado` con paleta propia por Short, voz AI33 «Nico» (D-21) con `"velocidad": 1.1` y la música del formato (`curiosidad-ligera`).
+- **Historias para empezar** (son pistas, no hechos: cada una se verifica con dos fuentes y se descarta si no tiene las cuatro cosas de §1): una fábrica de llantas que publica una guía de restaurantes; un fabricante de carros que dobla el sueldo de sus obreros; los derechos para embotellar una gaseosa vendidos por un dólar; un videoclub que se ríe de la oferta de una empresa que alquilaba por correo; la máquina de afeitar casi regalada para vender las cuchillas.
