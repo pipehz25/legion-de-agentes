@@ -68,7 +68,8 @@ $trabajo = Join-Path $dir 'trabajo-narrado'
 New-Item -ItemType Directory -Force $trabajo | Out-Null
 Push-Location $trabajo
 try {
-    function TiempoAss($s) { $t = [TimeSpan]::FromSeconds([math]::Max(0, $s)); '{0}:{1:D2}:{2:D2}.{3:D2}' -f $t.Hours, $t.Minutes, $t.Seconds, [int][math]::Floor($t.Milliseconds / 10) }
+    # 0.0 y [double]: con Max(0, $s) PowerShell 5.1 elige la version entera y redondea a segundos (se perdian bloques de subtitulos)
+    function TiempoAss($s) { $t = [TimeSpan]::FromSeconds([math]::Max(0.0, [double]$s)); '{0}:{1:D2}:{2:D2}.{3:D2}' -f $t.Hours, $t.Minutes, $t.Seconds, [int][math]::Floor($t.Milliseconds / 10) }
     $dc = [double]::Parse((& $ffprobe -v error -show_entries format=duration -of csv=p=0 $clip), $cultura)
     # Ancho del clip: 1080 o 1440 (clipero.ps1 -Resolucion 1440). El .ass se escala solo; el logo se escala con $escala.
     # (No llamarla $k: el bloque de subtitulos de la voz usa $k como indice y la machacaba; el logo salia fuera del cuadro.)
