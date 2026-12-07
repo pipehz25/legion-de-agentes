@@ -47,6 +47,11 @@ credenciales*.json
 salidas/animador/**/*.mp4
 salidas/animador/**/*.jpg
 
+# Referencias de los encargos (/encargo): transcripcion, cuadros, miniatura y copia del video son de terceros.
+# Solo se versiona referencia.json (los numeros del video y del canal).
+datos/narrador/referencias/*/*
+!datos/narrador/referencias/*/referencia.json
+
 # Videos, portadas, carruseles y grabaciones del Narrador (se versionan guion, textos, fuentes y meta)
 salidas/narrador/**/*.mp4
 salidas/narrador/**/*.jpg

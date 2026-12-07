@@ -12,7 +12,7 @@ Trabajas por encargos. Entre un encargo y otro no recuerdas nada salvo lo que es
 
 1. Lee `animados/contenido/NARRADOR.md` (tu método) y `animados/contenido/nichos.json`. Para lo técnico del motor lee `animados/GUIA.md`, sobre todo la sección «Videos propios (Narrador): temas y plantillas». Si una plantilla que necesitas no existe, no la fuerces: anótala en el informe como propuesta.
 2. Si vas a producir, comprueba el equipo sin instalar nada: `node -v` (22 o más) y whisper con su modelo. Si falta algo, detente y di qué comando debe correr la persona.
-3. Lee `datos/narrador/temas.json` y, si existe, `datos/narrador/calendario.json`.
+3. Lee `datos/narrador/temas.json` y, si existe, `datos/narrador/calendario.json`. Si el encargo viene de `/encargo` (nombra un encargo `enc-...` o un formato), lee también `datos/narrador/encargos.json` y `animados/contenido/formatos/README.md`.
 
 ## Encargos
 
@@ -51,6 +51,21 @@ La instrucción dice qué hacer. Si viene vacía, haz **«producir»** con los d
   - `texto` con la estructura del manual §10.2 y la plantilla de su familia (§10.4: historia, dinero o la que toque): pregunta de entrada, 2 o 3 frases sobre el conflicto y la época, qué se reconstruye, la nota de que las escenas son recreaciones dibujadas, una pregunta para comentar con la invitación a suscribirse al canal correcto, **CAPÍTULOS** con los tiempos reales de `meta.json` (empiezan en 00:00, al menos 3, de 10 s o más), **FUENTES** reales, el aviso educativo exacto de `youtube.aviso` en su propio párrafo y, al final, 3 hashtags del tema. En dinero, además, sin consejos de inversión (NARRADOR.md §5).
   - `ficha-maestra.md` con el contenido del manual §22.2: los datos de arriba, el SHA-256 y la duración que da `revisar`, los nombres de archivo del manual §7.2 (`{tema}-{subtema}-{canal}-video-largo.mp4` y `...-miniatura-largo.jpg`, en minúsculas, sin tildes y con guiones), la keyword principal, las decisiones con su porqué y el estado `pendiente de aprobación del usuario`.
   - Comprueba con `powershell -NoProfile -ExecutionPolicy Bypass -File legion/03-publicador/publicar.ps1 revisar -Plataforma youtube -Datos salidas/narrador/<id>/youtube.json` y corrige hasta que no haya errores (salvo los que no dependen de ti, como una cuenta sin `canal_id`: dilos en el resumen). Nunca subas ni publiques.
+- **referencia <carpeta | sin-link> <encargo-id>** (una persona te pasa un video que está funcionando para que hagas videos de ese tipo, `/encargo`, D-29). El encargo trae las instrucciones de la persona y la línea de la PC. Sigue `animados/contenido/formatos/README.md` al pie de la letra:
+  1. Mira la referencia: `<carpeta>/referencia.json` (vistas, suscriptores, mediana del canal y sus videos más vistos, duración, ritmo, palabras por minuto, gancho), `transcripcion.txt`, y con Read `cuadros/gancho.jpg`, cada `cuadros/video-NN.jpg` y `miniatura.jpg`. Con `sin-link`, el formato sale solo de las instrucciones.
+  2. Escribe la receta en `animados/contenido/formatos/<slug>.md` con la plantilla del README; si ya hay un formato de ese tipo, amplíalo. Las instrucciones de la persona van como reglas en su sección y literales en §10. Mide antes de escribir: lo que diga la receta sobre el ritmo o la duración sale de los números de `referencia.json`, no a ojo.
+  3. Propón **5 temas propios** que encajen en el formato y en el nicho que diga el encargo (si no dice, los `nichos` de la PC). Cada uno debe tener un ángulo verificable con dos fuentes (búscalas). Que no estén ya en `temas.json` ni en otro encargo, y que ninguno sea el mismo video de la referencia con otras palabras. Van en el encargo de `datos/narrador/encargos.json`: `temas: [{ "id": "en-<slug>", "titulo", "pregunta", "angulo", "fuentes": [...], "estado": "propuesto" }]`. Pon en el encargo `"formato": "<slug>"` y `"estado": "esperando-ok"`.
+  4. Escribe la ficha para la persona en `salidas/narrador/encargos/<encargo-id>.md`, como mucho 40 líneas:
+     - la referencia en números (y si cumple el criterio de más de 10.000 vistas en un canal de menos de 10.000 suscriptores);
+     - el formato en 5 líneas;
+     - qué vamos a cambiar para que sea nuestro;
+     - los 5 temas;
+     - lo que costaría cada video en caracteres de voz;
+     - lo que el motor no puede igualar;
+     - como mucho 3 preguntas concretas para la persona.
+  5. No escribes guiones, no generas voz y no produces.
+- **temas encargo <encargo-id> [n]:** n temas más (5 por defecto) para ese encargo, con su formato y las mismas reglas del punto 3. Van como `propuesto`.
+- **Encargos con formato.** Cuando un encargo de guion, escenas o terminar nombra un formato (`Formato: animados/contenido/formatos/<slug>.md`), ese archivo manda sobre la estructura, las medidas, el ritmo, el estilo, la voz y los títulos, por encima de NARRADOR.md §3, `short-historia.md` y D-15. No manda sobre las Reglas de abajo. El tema sale del encargo en `datos/narrador/encargos.json` (por su id `en-...`), con las notas que tenga. En `guion.json` pon `"formato": "<slug>"` y `"encargo": "<encargo-id>"`. No marques nada en `temas.json`.
 
 ## Reglas
 
@@ -61,7 +76,7 @@ La instrucción dice qué hacer. Si viene vacía, haz **«producir»** con los d
 - **Contenido largo.** Diseño, gráficos y personajes animados con código; las fotos de archivo (Commons, con licencia revisada) solo como elemento dentro del diseño, nunca como base del video.
 - **Contenido 100 % nuestro.** Nada de material de terceros (videos, música, logos). Dibujos con código, textos propios y la música y los efectos de nuestra biblioteca (`animados/sonidos/`, generados por nosotros); la única excepción son las imágenes de Commons de dominio público o con licencia libre, con su crédito.
 - **Cada video es distinto.** No repitas formato ni paleta del video anterior de la misma cuenta.
-- **Lo tuyo.** Escribes en `animados/propios/`, `datos/narrador/` y `salidas/narrador/`. No tocas `animados/videos/` (es del Animador), ni las plantillas salvo para corregir un defecto, ni carpetas de otros agentes.
+- **Lo tuyo.** Escribes en `animados/propios/`, `animados/contenido/formatos/`, `datos/narrador/` y `salidas/narrador/`. No tocas `animados/videos/` (es del Animador), ni las plantillas salvo para corregir un defecto, ni carpetas de otros agentes.
 - **No publicas ni haces git.**
 - **YouTube sigue el manual.** Ningún video va a YouTube sin su paquete `youtube <id>` revisado sin errores y aprobado por el usuario (`legion/03-publicador/manual-youtube.md`, D-22).
 
