@@ -1,0 +1,37 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-jiaozi": { "plantilla": "recorte", "datos": { "foto": "File:Jiao zi.jpg", "pie": "Jiaozi, dinero de la dinastía Song del Norte", "insignia": "Dinastía Song", "titulo": "Los jiaozi", "texto": "Emitidos por comerciantes, sin valores fijos", "marca": { "x": 0.5, "y": 0.5, "r": 0.25, "palabra": "fijos" }, "palabras": { "titulo": "Al", "texto": "privados" } } },
+    "c2-casas": { "plantilla": "tablero", "datos": {
+      "personajes": ["comerciante", { "personaje": "comerciante", "ropa": "#6a4a3a", "peinado": "calvo", "barba": "ninguna" }, { "personaje": "comerciante", "ropa": "#3a4a5a", "barba": "patillas" }],
+      "titulo": "Casas comerciales de Chengdu",
+      "palabras": { "personajes": "Con", "titulo": "casas" } } },
+    "c2-cuantas": { "plantilla": "titular", "datos": { "lineas": ["¿Cuántas casas", "crees que eran?"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "eran" } },
+    "c2-dieciseis": { "plantilla": "cifra", "datos": { "valor": 16, "unidad": "casas", "rotulo": "casas comerciales seguían emitiendo" } },
+    "c2-quebraron": { "plantilla": "fichas", "datos": { "titulo": "Lo que salió mal", "fichas": [
+      { "texto": "Casas quebradas", "dibujo": "derrumbe", "palabra": "quienes", "resalta": true },
+      { "texto": "Papeles sin cobrar", "dibujo": "documento", "palabra": "problemas" } ] } },
+    "c2-toma": { "plantilla": "titular", "datos": { "lineas": ["El gobierno", "toma el control"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "control" } },
+    "c2-oficina": { "plantilla": "linea-tiempo", "datos": { "titulo": "De privado a oficial", "actual": 2, "palabra_actual": "veinticuatro", "hitos": [
+      { "anio": "Antes", "texto": "Emiten comerciantes privados" },
+      { "anio": "1023", "texto": "El gobierno crea una oficina de jiaozi" },
+      { "anio": "1024", "texto": "Primeros billetes oficiales" } ] } },
+    "c2-fijos": { "plantilla": "fichas", "datos": { "titulo": "El cambio", "fichas": [
+      { "texto": "Billetes oficiales", "dibujo": "documento", "palabra": "oficiales" },
+      { "texto": "Valores fijos", "dibujo": "balanza", "palabra": "fijos", "resalta": true } ] } },
+    "c2-estado": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "comerciante", "pose": "neutral", "expresion": "serio" },
+      "derecha": { "nombre": "El Estado", "rol": "Emite los billetes", "piel": "#d6b08a", "pelo": "#2a2420", "peinado": "corto", "barba": "bigote", "ropa": "#6e2a22", "detalle": "#c9a85a", "corbata": "#e8e4d8", "cuello": "lazo", "sombrero": "kepis", "expresion": "serio", "pose": "firmar" },
+      "firma": "derecha", "palabra_firma": "Estado" } },
+    "c2-limite": { "plantilla": "titular", "datos": { "lineas": ["Cada serie", "tenía un límite"], "resalta": 1, "dibujo": "calendario", "palabra_dibujo": "límite" } },
+    "c2-dos-anios": { "plantilla": "cifra", "datos": { "valor": 2, "unidad": "años", "rotulo": "duraba cada serie de billetes", "palabra": "dos" } }
+  },
+  "frases": [
+    { "id": "f9", "escena": "c2-jiaozi" },
+    { "id": "f10", "escena": "c2-casas", "cortes": [{ "escena": "c2-cuantas", "palabra": 13 }] },
+    { "id": "f11", "escena": "c2-dieciseis", "cortes": [{ "escena": "c2-quebraron", "palabra": 7 }] },
+    { "id": "f12", "escena": "c2-toma", "cortes": [{ "escena": "c2-oficina", "palabra": 9 }, { "escena": "c2-fijos", "palabra": 21 }] },
+    { "id": "f13", "escena": "c2-estado" },
+    { "id": "f14", "escena": "c2-limite", "cortes": [{ "escena": "c2-dos-anios", "palabra": 7 }] }
+  ]
+}

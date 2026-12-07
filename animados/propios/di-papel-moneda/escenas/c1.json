@@ -1,0 +1,30 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-chengdu": { "plantilla": "titular", "datos": { "lineas": ["Chengdu, Sichuan", "hace unos mil años"], "resalta": 1, "dibujo": "montana", "palabra_dibujo": "Sichuan" } },
+    "c1-hierro": { "plantilla": "fichas", "datos": { "titulo": "Dinero en Sichuan", "fichas": [
+      { "texto": "Monedas de hierro", "dibujo": "moneda", "palabra": "hierro" },
+      { "texto": "El cobre escaseaba", "dibujo": "draga", "palabra": "cobre", "resalta": true } ] } },
+    "c1-pesadas": { "plantilla": "personaje", "datos": { "personaje": "comerciante", "anios": "Sichuan", "rol": "Pagar con hierro pesaba muchísimo", "pose": "senalar", "palabra_rol": "pesadas" } },
+    "c1-carga": { "plantilla": "fichas", "datos": { "titulo": "El problema", "fichas": [
+      { "texto": "Mucho metal que cargar", "dibujo": "balanza", "palabra": "muchísimo" },
+      { "texto": "Viajar: un problema", "dibujo": "tren", "palabra": "viajar", "resalta": true } ] } },
+    "c1-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Cómo pagarías", "sin tanto peso?"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "peso" } },
+    "c1-recibo": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "comerciante", "pose": "neutral", "expresion": "sonrisa" },
+      "derecha": { "nombre": "Quien guarda", "rol": "Recibe las monedas", "piel": "#c9a07a", "pelo": "#2a2420", "peinado": "calvo", "barba": "ninguna", "ropa": "#7a5a3a", "detalle": "#b8955a", "corbata": "#d9d2c0", "cuello": "corbata", "expresion": "serio", "pose": "firmar" },
+      "firma": "derecha", "palabra_firma": "papel" } },
+    "c1-papel-metal": { "plantilla": "titular", "datos": { "lineas": ["Papel en la mano,", "metal guardado"], "resalta": 1, "dibujo": "documento", "palabra_dibujo": "papel", "todo_al_inicio": true } },
+    "c1-solo-recibo": { "plantilla": "fichas", "datos": { "titulo": "Un simple papel", "fichas": [
+      { "texto": "Solo un recibo", "dibujo": "documento", "palabra": "recibo" },
+      { "texto": "Servía como dinero", "dibujo": "balanza", "palabra": "servir", "resalta": true } ] } },
+    "c1-semilla": { "plantilla": "titular", "datos": { "lineas": ["La semilla de", "todo lo que viene"], "resalta": 1, "dibujo": "pluma", "palabra_dibujo": "semilla", "todo_al_inicio": true } }
+  },
+  "frases": [
+    { "id": "f4", "escena": "c1-chengdu", "cortes": [{ "escena": "c1-hierro", "palabra": 13 }] },
+    { "id": "f5", "escena": "c1-pesadas", "cortes": [{ "escena": "c1-carga", "palabra": 9 }] },
+    { "id": "f6", "escena": "c1-pregunta" },
+    { "id": "f7", "escena": "c1-recibo", "cortes": [{ "escena": "c1-papel-metal", "palabra": 14 }] },
+    { "id": "f8", "escena": "c1-solo-recibo", "cortes": [{ "escena": "c1-semilla", "palabra": 13 }] }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-bolsa": { "plantilla": "fichas", "datos": { "titulo": "Lo que te ofrecen", "fichas": [
+      { "texto": "Una bolsa de monedas", "dibujo": "moneda", "palabra": "bolsa" },
+      { "texto": "Un papel que vale igual", "dibujo": "documento", "palabra": "papel", "resalta": true } ] } },
+    "c0-acepta": { "plantilla": "titular", "datos": { "lineas": ["¿Lo", "aceptarías?"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "aceptarías" } },
+    "c0-metal-papel": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Metal", "palabra": "metal" },
+      { "texto": "Papel", "palabra": "papel" },
+      { "texto": "Valor", "palabra": "valer" } ] } },
+    "c0-china": { "plantilla": "titular", "datos": { "lineas": ["Hace unos mil", "años, en China"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "mil", "todo_al_inicio": true } },
+    "c0-palmstruch": { "plantilla": "personaje", "datos": { "personaje": "palmstruch", "anios": "1611-1671", "rol": "Banquero sueco que casi lo paga con la vida", "pose": "neutral", "palabra_rol": "terminamos" } },
+    "c0-promesas": { "plantilla": "fichas", "datos": { "titulo": "En este video", "fichas": [
+      { "texto": "Una adivinanza", "dibujo": "pluma", "palabra": "adivinanza" },
+      { "texto": "¿Mito o realidad?", "dibujo": "balanza", "palabra": "mito" },
+      { "texto": "Una cifra tras una pausa", "dibujo": "reloj", "palabra": "cifra" },
+      { "texto": "Repaso de fechas", "dibujo": "calendario", "palabra": "repaso" } ] } },
+    "c0-fechas": { "plantilla": "linea-tiempo", "datos": { "titulo": "Guarda tres fechas", "hitos": [
+      { "anio": "1024", "texto": "Primeros billetes oficiales de China", "palabra": "veinticuatro" },
+      { "anio": "1661", "texto": "Primeros billetes de Europa", "palabra": "uno" },
+      { "anio": "1664", "texto": "El banco sueco deja de funcionar", "palabra": "cuatro" } ] } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-bolsa", "cortes": [{ "escena": "c0-acepta", "palabra": 18 }] },
+    { "id": "f2", "escena": "c0-metal-papel", "cortes": [{ "escena": "c0-china", "palabra": 19 }, { "escena": "c0-palmstruch", "palabra": 26 }] },
+    { "id": "f3", "escena": "c0-promesas", "cortes": [{ "escena": "c0-fechas", "palabra": 22 }] }
+  ]
+}

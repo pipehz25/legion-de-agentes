@@ -1,0 +1,222 @@
+{
+ "capitulo": "c5",
+ "escenas": {
+  "c5-comun": {
+   "plantilla": "dos-personajes",
+   "datos": {
+    "izquierda": {
+     "personaje": "comerciante",
+     "palabra_bandera": "Chengdu"
+    },
+    "derecha": {
+     "personaje": "palmstruch"
+    },
+    "firma": "derecha",
+    "palabra_firma": "promesa"
+   }
+  },
+  "c5-confianza": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "Mientras había confianza",
+    "fichas": [
+     {
+      "texto": "El papel servía",
+      "dibujo": "documento",
+      "palabra": "servía"
+     },
+     {
+      "texto": "Más y más jiaozi",
+      "dibujo": "pluma",
+      "palabra": "emitieron",
+      "resalta": true
+     }
+    ]
+   }
+  },
+  "c5-cayo": {
+   "plantilla": "recorte",
+   "datos": {
+    "foto": "File:Jiao zi.jpg",
+    "pie": "Jiaozi, dinastía Song",
+    "insignia": "China",
+    "titulo": "Su valor cayó",
+    "texto": "En Suecia pasó algo parecido",
+    "lado": "derecha",
+    "palabras": {
+     "foto": "jiaozi",
+     "titulo": "valor",
+     "texto": "Suecia"
+    }
+   }
+  },
+  "c5-repaso": {
+   "plantilla": "titular",
+   "datos": {
+    "insignia": "Repaso rápido",
+    "lineas": [
+     "¿En qué año",
+     "emitió China sus",
+     "primeros billetes?"
+    ],
+    "resalta": 2,
+    "dibujo": "reloj",
+    "palabra_dibujo": "año"
+   }
+  },
+  "c5-cadena": {
+   "plantilla": "cadena",
+   "datos": {
+    "eslabones": [
+     {
+      "texto": "1024",
+      "palabra": "veinticuatro."
+     },
+     {
+      "texto": "1661",
+      "palabra": "uno."
+     }
+    ],
+    "palabra_atras": "Y",
+    "rotulo_atras": "Dos fechas, dos continentes"
+   }
+  },
+  "c5-tiempo": {
+   "plantilla": "linea-tiempo",
+   "datos": {
+    "titulo": "Tres fechas del papel moneda",
+    "actual": 2,
+    "palabra_actual": "cuatro",
+    "hitos": [
+     {
+      "anio": "1024",
+      "texto": "Primeros billetes oficiales de China"
+     },
+     {
+      "anio": "1661",
+      "texto": "Primeros billetes de Europa"
+     },
+     {
+      "anio": "1664",
+      "texto": "El banco sueco deja de funcionar"
+     }
+    ]
+   }
+  },
+  "c5-promesa": {
+   "plantilla": "titular",
+   "datos": {
+    "insignia": "Hoy",
+    "lineas": [
+     "Una promesa",
+     "compartida"
+    ],
+    "resalta": 1,
+    "dibujo": "balanza",
+    "palabra_dibujo": "promesa"
+   }
+  },
+  "c5-por-eso": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "Por qué vale un papel",
+    "fichas": [
+     {
+      "texto": "Todos aceptan que vale",
+      "dibujo": "documento",
+      "palabra": "aceptan"
+     },
+     {
+      "texto": "Por eso vale",
+      "dibujo": "balanza",
+      "palabra": "eso",
+      "resalta": true
+     },
+     {
+      "texto": "Sin recetas ni consejos",
+      "dibujo": "pluma",
+      "palabra": "recetas"
+     }
+    ]
+   }
+  },
+  "c5-sorpresa": {
+   "plantilla": "tablero",
+   "datos": {
+    "personajes": [
+     "comerciante",
+     "polo",
+     "palmstruch"
+    ],
+    "titulo": "¿Cuál te sorprendió más?",
+    "palabras": {
+     "personajes": "recibo",
+     "titulo": "sorprendió"
+    }
+   }
+  },
+  "c5-comentarios": {
+   "plantilla": "titular",
+   "datos": {
+    "insignia": "Tu turno",
+    "lineas": [
+     "Cuéntanoslo",
+     "en los comentarios"
+    ],
+    "resalta": 1,
+    "dibujo": "pluma",
+    "palabra_dibujo": "Cuéntanoslo"
+   }
+  }
+ },
+ "frases": [
+  {
+   "id": "f30",
+   "escena": "c5-comun"
+  },
+  {
+   "id": "f31",
+   "escena": "c5-confianza",
+   "cortes": [
+    {
+     "escena": "c5-cayo",
+     "palabra": 17
+    }
+   ]
+  },
+  {
+   "id": "f32",
+   "escena": "c5-repaso"
+  },
+  {
+   "id": "f33",
+   "escena": "c5-cadena",
+   "cortes": [
+    {
+     "escena": "c5-tiempo",
+     "palabra": 14
+    }
+   ]
+  },
+  {
+   "id": "f34",
+   "escena": "c5-promesa",
+   "cortes": [
+    {
+     "escena": "c5-por-eso",
+     "palabra": 14
+    }
+   ]
+  },
+  {
+   "id": "f35",
+   "escena": "c5-sorpresa",
+   "cortes": [
+    {
+     "escena": "c5-comentarios",
+     "palabra": 20
+    }
+   ]
+  }
+ ]
+}
