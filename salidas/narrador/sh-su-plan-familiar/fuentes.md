@@ -1,0 +1,5 @@
+# Fuentes: ¿Tu familia tiene un plan de emergencia?
+
+- **Reunir a la familia y definir roles claros; punto de encuentro externo a más de 100 metros de la casa y zona segura interna; no usar el ascensor al desalojar; simulacros familiares; en una emergencia real, Línea 123** — IDIGER vía Alcaldía de Bogotá, «Aprende a diseñar un plan de gestión de riesgos familiar en 4 pasos» (2026-05-09) (https://bogota.gov.co/mi-ciudad/ambiente/aprende-disenar-un-plan-de-gestion-de-riesgos-familiar-4-pasos)
+- **Formato de plan familiar: punto de encuentro principal y alterno, ruta de evacuación desde los alrededores de la casa, directorio de familiares y números de emergencia (123)** — UNGRD, «Plan Familiar de Emergencias» (formato; leído por resumen del buscador, el PDF no se pudo extraer como texto) (https://portal.gestiondelriesgo.gov.co/magma/Documents/FORMATO-PLAN-FAMILIAR.pdf)
+- **Identificar rutas de evacuación y puntos de encuentro y participar en simulacros** — Servicio Geológico Colombiano, «Estados de alerta de volcanes» (recomendaciones generales) (https://www2.sgc.gov.co/Paginas/estados-de-alerta-volcanes.aspx)
