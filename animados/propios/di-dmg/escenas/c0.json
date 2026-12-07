@@ -1,0 +1,77 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-promete": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "fundador", "nombre": "Quien promete", "rol": "Ganancias muy altas", "expresion": "sonrisa", "pose": "discurso" },
+        "derecha": { "personaje": "ahorrador", "nombre": "Quien escucha", "rol": "Una persona cualquiera", "expresion": "pensativo", "pose": "neutral" }
+      }
+    },
+    "c0-poco-tiempo": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["Mucho más,", "en poco tiempo"], "resalta": 1, "dibujo": "reloj", "lado_dibujo": "derecha", "palabra_dibujo": "poco" }
+    },
+    "c0-pregunta": {
+      "plantilla": "cita",
+      "datos": { "texto": "¿De dónde saldría ese dinero?", "autor": "Pregunta para ti", "fuente": "Respóndela en voz alta", "medallon": false }
+    },
+    "c0-dmg": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["La historia", "de DMG"], "resalta": 1, "dibujo": "documento", "lado_dibujo": "derecha", "palabra_dibujo": "DMG," }
+    },
+    "c0-sur": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [{ "centro": [-73.5, 4], "ancho": 28 }],
+        "paises": [{ "id": "colombia", "color": "acento", "opacidad": 0.45, "en": 0 }],
+        "marcas": [{ "texto": "Putumayo", "lugar": [-76.4, 0.9], "lado": "derecha", "tam": 38, "en": 0.12 }],
+        "rotulos": [{ "texto": "Colombia", "lugar": [-72.2, 6.8], "estilo": "pais", "tam": 56, "en": 0 }],
+        "cartela": { "titulo": "DMG", "sub": "Nació en el sur de Colombia", "en": 0 },
+        "fichas": [{ "titulo": "2008", "texto": "Intervenida", "dibujo": "calendario", "lugar": "abajo-derecha", "palabra": "noviembre" }]
+      }
+    },
+    "c0-veremos": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Lo que veremos",
+        "fichas": [
+          { "texto": "Cómo funcionaba", "dibujo": "moneda", "palabra": "cómo" },
+          { "texto": "Qué dijo la justicia", "dibujo": "balanza", "palabra": "justicia" },
+          { "texto": "Por qué se caen", "dibujo": "derrumbe", "palabra": "esquemas", "resalta": true }
+        ]
+      }
+    },
+    "c0-juego": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Adivinanza", "palabra": "adivinanza," },
+          { "texto": "Mito o real", "palabra": "mito" },
+          { "texto": "Repaso", "palabra": "repaso" }
+        ]
+      }
+    },
+    "c0-fuentes": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Solo hechos de:",
+        "fichas": [
+          { "texto": "Fuentes judiciales", "dibujo": "balanza", "palabra": "judiciales," },
+          { "texto": "Fuentes oficiales", "dibujo": "documento", "palabra": "oficiales" },
+          { "texto": "Prensa seria", "dibujo": "pluma", "palabra": "prensa" }
+        ]
+      }
+    },
+    "c0-sin-consejos": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["Sin consejos", "de inversión"], "resalta": 1, "dibujo": "balanza", "lado_dibujo": "derecha", "palabra_dibujo": "inversión" }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-promete", "cortes": [{ "escena": "c0-poco-tiempo", "palabra": 13 }, { "escena": "c0-pregunta", "palabra": 23 }] },
+    { "id": "f2", "escena": "c0-dmg", "cortes": [{ "escena": "c0-sur", "palabra": 14 }] },
+    { "id": "f3", "escena": "c0-veremos", "cortes": [{ "escena": "c0-juego", "palabra": 17 }] },
+    { "id": "f4", "escena": "c0-fuentes", "cortes": [{ "escena": "c0-sin-consejos", "palabra": 11 }] }
+  ]
+}

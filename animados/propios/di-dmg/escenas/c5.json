@@ -1,0 +1,119 @@
+{
+ "capitulo": "c5",
+ "escenas": {
+  "c5-quienes": {
+   "plantilla": "titular",
+   "datos": {
+    "insignia": "Las personas afectadas",
+    "lineas": ["¿Y quiénes", "entregaron", "su dinero?"],
+    "resalta": 2,
+    "todo_al_inicio": true,
+    "dibujo": "documento",
+    "palabra_dibujo": "dinero"
+   }
+  },
+  "c5-liquidadora": {
+   "plantilla": "personaje",
+   "datos": {
+    "nombre": "Liquidadora",
+    "rol": "Actúa por la Superintendencia de Sociedades",
+    "peinado": "recogido",
+    "piel": "#d3a07a",
+    "pelo": "#3a2a22",
+    "ropa": "#3b4f63",
+    "detalle": "#d08a2e",
+    "expresion": "serio",
+    "anios": "Liquidación",
+    "palabra_rol": "actúa"
+   }
+  },
+  "c5-devuelto": {
+   "plantilla": "cifra",
+   "datos": {
+    "titulo": "Según la liquidadora",
+    "cifras": [
+     { "valor": 94000, "unidad": "millones", "rotulo": "de pesos devueltos (unos)", "en": 0.02 },
+     { "valor": 8, "unidad": "%", "rotulo": "de víctimas reparadas (poco más)", "palabra": "ocho", "resalta": true }
+    ]
+   }
+  },
+  "c5-liquidacion": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "Quién liquida DMG",
+    "fichas": [
+     { "texto": "Superintendencia", "dibujo": "documento", "palabra": "liquidación" },
+     { "texto": "Una liquidadora", "dibujo": "pluma", "palabra": "liquidadora" }
+    ]
+   }
+  },
+  "c5-bienes": {
+   "plantilla": "titular",
+   "datos": {
+    "insignia": "A cargo de la liquidadora",
+    "lineas": ["Los bienes", "y los reclamos"],
+    "resalta": 1,
+    "todo_al_inicio": true,
+    "dibujo": "balanza",
+    "palabra_dibujo": "reclamos"
+   }
+  },
+  "c5-leccion": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "La lección del mecanismo",
+    "fichas": [
+     { "texto": "Promesa de ganancias altas", "dibujo": "balanza", "palabra": "lección" },
+     { "texto": "Superior a lo normal", "dibujo": "montana", "palabra": "ganancias", "resalta": true }
+    ]
+   }
+  },
+  "c5-cae": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": ["Se sostiene", "mientras entra", "dinero nuevo"],
+    "resalta": 2,
+    "todo_al_inicio": true,
+    "dibujo": "derrumbe",
+    "palabra_dibujo": "cae"
+   }
+  },
+  "c5-sin-consejos": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "Aquí no hay",
+    "fichas": [
+     { "texto": "Sin recetas", "dibujo": "documento", "palabra": "recetas" },
+     { "texto": "Sin consejos", "dibujo": "cruz", "palabra": "consejos" },
+     { "texto": "Solo historia", "dibujo": "reloj", "palabra": "historia", "resalta": true }
+    ]
+   }
+  },
+  "c5-comentar": {
+   "plantilla": "titular",
+   "datos": {
+    "insignia": "Cuéntanoslo en los comentarios",
+    "lineas": ["¿Qué te llamó más?", "Mecanismo, fechas", "o cifras"],
+    "resalta": 0,
+    "todo_al_inicio": true,
+    "dibujo": "pluma",
+    "palabra_dibujo": "Cuéntanoslo"
+   }
+  },
+  "c5-aviso": {
+   "plantilla": "cita",
+   "datos": {
+    "texto": "Contenido educativo, no es asesoría financiera",
+    "autor": "Aviso",
+    "fuente": "Historia económica"
+   }
+  }
+ },
+ "frases": [
+  { "id": "f30", "escena": "c5-quienes", "cortes": [{ "escena": "c5-liquidadora", "palabra": 8 }, { "escena": "c5-devuelto", "palabra": 18 }] },
+  { "id": "f31", "escena": "c5-liquidacion", "cortes": [{ "escena": "c5-bienes", "palabra": 15 }] },
+  { "id": "f32", "escena": "c5-leccion", "cortes": [{ "escena": "c5-cae", "palabra": 15 }] },
+  { "id": "f33", "escena": "c5-sin-consejos", "cortes": [{ "escena": "c5-comentar", "palabra": 14 }] },
+  { "id": "f34", "escena": "c5-aviso" }
+ ]
+}

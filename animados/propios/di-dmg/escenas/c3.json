@@ -1,0 +1,89 @@
+{
+ "capitulo": "c3",
+ "escenas": {
+  "c3-emergencia": {
+   "plantilla": "titular",
+   "datos": {
+    "insignia": "Noviembre de 2008",
+    "lineas": ["Emergencia", "social"],
+    "resalta": 1,
+    "todo_al_inicio": true,
+    "dibujo": "calendario",
+    "palabra_dibujo": "emergencia"
+   }
+  },
+  "c3-decretos": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "Decretos de emergencia",
+    "fichas": [
+     { "texto": "Decretos 4333 y 4334", "dibujo": "documento", "palabra": "decretos" },
+     { "texto": "Intervenir captadoras", "dibujo": "balanza", "palabra": "intervenir", "resalta": true }
+    ]
+   }
+  },
+  "c3-superintendencia": {
+   "plantilla": "mapa",
+   "datos": {
+    "vistas": [{ "centro": [-74.5, 5], "ancho": 16 }],
+    "paises": [{ "id": "colombia", "color": "acento2", "opacidad": 0.3, "en": 0 }],
+    "marcas": [{ "texto": "Bogotá", "lugar": "bogota", "lado": "derecha", "en": 0.05 }],
+    "cartela": { "titulo": "Intervención del Estado", "sub": "Superintendencia de Sociedades", "en": 0.02 }
+   }
+  },
+  "c3-diecisiete": {
+   "plantilla": "titular",
+   "datos": {
+    "insignia": "Noviembre de 2008",
+    "lineas": ["Intervención", "a DMG"],
+    "resalta": 1,
+    "calendario": {
+     "arriba": "Nov",
+     "numero": "17",
+     "abajo": "2008",
+     "lado": "derecha",
+     "palabra": "diecisiete",
+     "sello": "Suspendida",
+     "palabra_sello": "suspendió"
+    }
+   }
+  },
+  "c3-otras": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "En esos meses cayeron más",
+    "fichas": [
+     { "texto": "DMG intervenida", "dibujo": "documento", "palabra": "fue" },
+     { "texto": "Otras captadoras", "dibujo": "derrumbe", "palabra": "otras", "resalta": true }
+    ]
+   }
+  },
+  "c3-detenido": {
+   "plantilla": "personaje",
+   "datos": {
+    "personaje": "fundador",
+    "expresion": "serio",
+    "anios": "Nov. 2008",
+    "rol": "Detenido ese mismo mes",
+    "palabra_anios": "quedó",
+    "palabra_rol": "detenido"
+   }
+  },
+  "c3-camino": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": ["Ahí empezó el", "camino judicial"],
+    "resalta": 1,
+    "dibujo": "balanza",
+    "palabra_dibujo": "judicial"
+   }
+  }
+ },
+ "frases": [
+  { "id": "f18", "escena": "c3-emergencia", "cortes": [{ "escena": "c3-decretos", "palabra": 14 }] },
+  { "id": "f19", "escena": "c3-superintendencia" },
+  { "id": "f20", "escena": "c3-diecisiete" },
+  { "id": "f21", "escena": "c3-otras" },
+  { "id": "f22", "escena": "c3-detenido", "cortes": [{ "escena": "c3-camino", "palabra": 10 }] }
+ ]
+}

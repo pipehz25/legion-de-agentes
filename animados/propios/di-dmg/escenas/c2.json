@@ -1,0 +1,128 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-mecanismo": {
+      "plantilla": "cita",
+      "datos": { "texto": "Entendamos el mecanismo", "autor": "Antes de seguir", "fuente": "", "medallon": false }
+    },
+    "c2-piramide": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Una pirámide",
+        "fichas": [
+          { "texto": "Pocos arriba", "dibujo": "montana", "palabra": "pirámide," },
+          { "texto": "Entran los de después", "dibujo": "moneda", "palabra": "entran" },
+          { "texto": "Pagan a los de antes", "dibujo": "balanza", "palabra": "pagar", "resalta": true }
+        ]
+      }
+    },
+    "c2-sin-negocio": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["No hay un", "negocio real"], "resalta": 1, "todo_al_inicio": true, "dibujo": "documento", "lado_dibujo": "derecha" }
+    },
+    "c2-gente-nueva": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Funciona mientras llega gente nueva",
+        "fichas": [
+          { "texto": "Llega gente nueva", "dibujo": "moneda", "en": 0.05 },
+          { "texto": "Las cuentas no cierran", "dibujo": "balanza", "palabra": "cuentas", "resalta": true }
+        ]
+      }
+    },
+    "c2-rondas": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Cada una trae a otras seis",
+        "cifras": [
+          { "valor": 6, "unidad": "personas", "rotulo": "Ronda 1", "en": 0.05 },
+          { "valor": 36, "unidad": "personas", "rotulo": "Ronda 2", "palabra": "más" },
+          { "valor": 216, "unidad": "personas", "rotulo": "Ronda 3", "palabra": "anterior.", "resalta": true }
+        ]
+      }
+    },
+    "c2-sesenta": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["En diez rondas,", "más de 60 millones"], "resalta": 1, "dibujo": "moneda", "lado_dibujo": "derecha", "palabra_dibujo": "sesenta" }
+    },
+    "c2-ponzi": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "Ponzi", "antes": "El nombre más conocido", "rotulo": "de este mecanismo", "contar": false, "dibujo": "documento" }
+    },
+    "c2-boston": {
+      "plantilla": "titular",
+      "datos": { "todo_al_inicio": true, "lineas": ["Boston,", "1920"], "resalta": 1, "dibujo": "calendario", "lado_dibujo": "derecha", "palabra_dibujo": "novecientos" }
+    },
+    "c2-promesa-ponzi": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Lo que prometía",
+        "cifras": [
+          { "cifra": "50 %", "rotulo": "de ganancia", "en": 0.05 },
+          { "valor": 45, "unidad": "días", "rotulo": "para lograrla", "palabra": "cuarenta", "resalta": true }
+        ]
+      }
+    },
+    "c2-colapso": {
+      "plantilla": "fichas",
+      "datos": {
+        "fichas": [
+          { "texto": "Se vino abajo", "dibujo": "derrumbe", "palabra": "abajo" },
+          { "texto": "Un periódico lo mostró", "dibujo": "documento", "palabra": "periódico" },
+          { "texto": "No había cómo pagar", "dibujo": "moneda", "palabra": "pagar", "resalta": true }
+        ],
+        "titulo": "El mismo año, 1920"
+      }
+    },
+    "c2-menos-gente": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["Entra menos gente:", "no alcanza"], "resalta": 1, "dibujo": "balanza", "lado_dibujo": "derecha", "palabra_dibujo": "alcanza" }
+    },
+    "c2-abajo": {
+      "plantilla": "fichas",
+      "datos": {
+        "fichas": [
+          { "texto": "El esquema se frena", "dibujo": "reloj", "palabra": "frena," },
+          { "texto": "Pierden los de abajo", "dibujo": "derrumbe", "palabra": "pierden", "resalta": true }
+        ],
+        "titulo": "Cuando se frena"
+      }
+    },
+    "c2-claim": {
+      "plantilla": "cita",
+      "datos": { "texto": "Si a los primeros les pagan lo prometido, es que hay un negocio sólido detrás", "autor": "¿Mito o realidad?", "fuente": "Piénsalo", "medallon": false }
+    },
+    "c2-opciones": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "¿Mito o realidad?",
+        "fichas": [
+          { "texto": "Mito", "dibujo": "derrumbe", "en": 0.1 },
+          { "texto": "Realidad", "dibujo": "balanza", "en": 0.5 }
+        ]
+      }
+    },
+    "c2-mito": {
+      "plantilla": "titular",
+      "datos": { "todo_al_inicio": true, "lineas": ["Veredicto:", "mito"], "resalta": 1, "dibujo": "derrumbe", "lado_dibujo": "derecha", "palabra_dibujo": "Mito." }
+    },
+    "c2-pagos-salen": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "De dónde salen los pagos",
+        "fichas": [
+          { "texto": "Dinero de los nuevos", "dibujo": "moneda", "en": 0.05 },
+          { "texto": "Paga a los primeros", "dibujo": "documento", "palabra": "salen", "resalta": true }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f12", "escena": "c2-mecanismo", "cortes": [{ "escena": "c2-piramide", "palabra": 9 }, { "escena": "c2-sin-negocio", "palabra": 27 }] },
+    { "id": "f13", "escena": "c2-gente-nueva", "cortes": [{ "escena": "c2-rondas", "palabra": 10 }, { "escena": "c2-sesenta", "palabra": 27 }] },
+    { "id": "f14", "escena": "c2-ponzi", "cortes": [{ "escena": "c2-boston", "palabra": 11 }, { "escena": "c2-promesa-ponzi", "palabra": 20 }, { "escena": "c2-colapso", "palabra": 29 }] },
+    { "id": "f15", "escena": "c2-menos-gente", "cortes": [{ "escena": "c2-abajo", "palabra": 10 }] },
+    { "id": "f16", "escena": "c2-claim", "cortes": [{ "escena": "c2-opciones", "palabra": 18 }] },
+    { "id": "f17", "escena": "c2-mito", "cortes": [{ "escena": "c2-pagos-salen", "palabra": 14 }] }
+  ]
+}
