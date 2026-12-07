@@ -1,0 +1,147 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-congreso": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Año 1922",
+        "lineas": ["El Congreso", "autoriza una", "misión de expertos"],
+        "resalta": 2,
+        "dibujo": "documento",
+        "lado_dibujo": "derecha",
+        "palabra_dibujo": "autorizó"
+      }
+    },
+    "c2-kemmerer": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "kemmerer",
+        "pose": "discurso",
+        "expresion": "serio",
+        "anios": "1875-1945",
+        "rol": "Profesor de Princeton: «médico de la moneda»",
+        "palabra_anios": "Kemmerer",
+        "palabra_rol": "profesor"
+      }
+    },
+    "c2-receta": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "La receta de Kemmerer",
+        "foto": "File:Edwin Walter Kemmerer.jpg",
+        "foto_pie": "Edwin Kemmerer (foto de archivo)",
+        "fichas": [
+          { "texto": "Moneda respaldada en oro", "dibujo": "moneda", "palabra": "moneda" },
+          { "texto": "Banco independiente", "dibujo": "balanza", "palabra": "banco", "resalta": true }
+        ]
+      }
+    },
+    "c2-camino": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "El camino a 1923",
+        "actual": 1,
+        "palabra_actual": "marzo",
+        "hitos": [
+          { "anio": "1922", "texto": "El Congreso autoriza la misión" },
+          { "anio": "Mar. 1923", "texto": "Llega a Bogotá, en el gobierno de Pedro Nel Ospina" },
+          { "anio": "Jul. 1923", "texto": "Abre el Banco de la República" }
+        ]
+      }
+    },
+    "c2-america": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [{ "centro": [-80, -12], "ancho": 125 }],
+        "paises": [{ "id": "colombia", "color": "acento", "opacidad": 0.45, "en": 0 }],
+        "marcas": [
+          { "texto": "Guatemala", "lugar": [-90.5, 15], "lado": "derecha", "palabra": "Guatemala" },
+          { "texto": "Chile", "lugar": [-71, -33], "lado": "arriba", "palabra": "Chile" }
+        ],
+        "cartela": { "titulo": "Otros países, antes", "sub": "Kemmerer ya había asesorado a otros", "en": 0.02 }
+      }
+    },
+    "c2-proyectos": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Otra pregunta",
+        "todo_al_inicio": true,
+        "lineas": ["¿Cuántos proyectos", "de ley, en solo", "dos meses?"],
+        "resalta": 2
+      }
+    },
+    "c2-incognita": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "?",
+        "unidad": "proyectos",
+        "rotulo": "de ley en solo dos meses",
+        "dibujo": "reloj"
+      }
+    },
+    "c2-diez": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Diez proyectos:", "ocho leyes"],
+        "resalta": 1,
+        "calendario": { "arriba": "Proyectos", "numero": "10", "abajo": "de ley", "lado": "izquierda", "palabra": "Diez" }
+      }
+    },
+    "c2-tres": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Entre esas leyes",
+        "fichas": [
+          { "texto": "Banco de la República", "dibujo": "moneda", "palabra": "República" },
+          { "texto": "Superintendencia Bancaria", "dibujo": "documento", "palabra": "Superintendencia" },
+          { "texto": "Contraloría General", "dibujo": "balanza", "palabra": "Contraloría" }
+        ]
+      }
+    },
+    "c2-mito": {
+      "plantilla": "cita",
+      "datos": {
+        "texto": "El Banco de la República fue idea solo de los extranjeros",
+        "autor": "La afirmación por revisar",
+        "fuente": "¿Mito o realidad?",
+        "medallon": false
+      }
+    },
+    "c2-veredicto": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Veredicto: mito",
+        "lineas": ["Ya existían las", "leyes 30 y 117", "de 1922"],
+        "resalta": 1,
+        "dibujo": "cruz",
+        "lado_dibujo": "derecha",
+        "palabra_dibujo": "Mito"
+      }
+    },
+    "c2-intentos": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Dos intentos anteriores",
+        "fichas": [
+          { "texto": "Banco Nacional", "dibujo": "documento", "palabra": "intentos" },
+          { "texto": "Banco Central", "dibujo": "balanza", "palabra": "banco" }
+        ]
+      }
+    },
+    "c2-ley25": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "Ley 25",
+        "rotulo": "de 1923: la misión la redactó sobre ese camino",
+        "dibujo": "pluma"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f10", "escena": "c2-congreso", "cortes": [{ "escena": "c2-kemmerer", "palabra": 10 }, { "escena": "c2-receta", "palabra": 26 }] },
+    { "id": "f11", "escena": "c2-camino", "cortes": [{ "escena": "c2-america", "palabra": 16 }] },
+    { "id": "f12", "escena": "c2-proyectos", "cortes": [{ "escena": "c2-incognita", "palabra": 15 }] },
+    { "id": "f13", "escena": "c2-diez", "cortes": [{ "escena": "c2-tres", "palabra": 12 }] },
+    { "id": "f14", "escena": "c2-mito", "cortes": [{ "escena": "c2-veredicto", "palabra": 14 }, { "escena": "c2-intentos", "palabra": 25 }, { "escena": "c2-ley25", "palabra": 31 }] }
+  ]
+}

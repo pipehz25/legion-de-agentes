@@ -1,0 +1,42 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-solo": { "plantilla": "titular", "datos": { "insignia": "Desde ese día", "lineas": ["Solo el banco", "emite billetes"], "resalta": 1, "dibujo": "documento", "palabra_dibujo": "billetes", "todo_al_inicio": true } },
+    "c4-cambio-oro": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Billete", "palabra": "billetes" }, { "texto": "Cambio", "palabra": "cambiarse" }, { "texto": "Oro", "palabra": "oro" }] } },
+    "c4-ultima": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "ciudadano", "nombre": "Un banco", "rol": "Se quedó sin efectivo", "expresion": "sorprendido", "pose": "senalar" },
+      "derecha": { "personaje": "banquero", "nombre": "Banco de la República", "rol": "Prestamista de última instancia", "expresion": "serio", "pose": "firmar" },
+      "firma": "derecha", "palabra_firma": "prestamista" } },
+    "c4-doble-papel": { "plantilla": "fichas", "datos": { "titulo": "Su doble papel", "fichas": [
+      { "texto": "Presta a los bancos", "dibujo": "balanza", "palabra": "efectivo" },
+      { "texto": "Banquero del Gobierno", "dibujo": "documento", "palabra": "banquero", "resalta": true } ] } },
+    "c4-limite": { "plantilla": "titular", "datos": { "insignia": "Para que fuera creíble", "lineas": ["Un límite", "al préstamo", "al Gobierno"], "resalta": 2, "dibujo": "documento", "palabra_dibujo": "límite", "todo_al_inicio": true } },
+    "c4-treinta": { "plantilla": "cifra", "datos": { "valor": 30, "antes": "hasta", "unidad": "%", "rotulo": "de su capital, el tope al Gobierno", "dibujo": "balanza" } },
+    "c4-separar": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Dinero", "palabra": "dinero" }, { "texto": "Estado", "palabra": "cuentas" }] } },
+    "c4-intentos": { "plantilla": "titular", "datos": { "insignia": "Lo que no se había logrado", "lineas": ["Algo que los", "intentos previos", "no lograron"], "resalta": 2, "dibujo": "derrumbe", "palabra_dibujo": "no", "todo_al_inicio": true } },
+    "c4-junta": { "plantilla": "cifra", "datos": { "titulo": "La junta directiva", "cifras": [
+      { "valor": 10, "unidad": "puestos", "rotulo": "Junta directiva", "en": 0.02 },
+      { "valor": 3, "unidad": "puestos", "rotulo": "Del Gobierno", "palabra": "tres", "resalta": true } ] } },
+    "c4-presion": { "plantilla": "fichas", "datos": { "titulo": "La idea", "fichas": [
+      { "texto": "Un banco independiente", "dibujo": "balanza", "palabra": "alejar" },
+      { "texto": "Sin presión política", "dibujo": "canon", "palabra": "presión", "resalta": true } ] } },
+    "c4-mito": { "plantilla": "fichas", "datos": { "titulo": "Con el banco se acabaron las crisis", "fichas": [
+      { "texto": "Mito", "dibujo": "derrumbe", "palabra": "Mito" },
+      { "texto": "Realidad", "dibujo": "balanza", "palabra": "realidad" } ] } },
+    "c4-veredicto": { "plantilla": "cifra", "datos": { "cifra": "MITO", "rotulo": "Con el banco no se acabaron las crisis", "dibujo": "derrumbe" } },
+    "c4-crisis-1929": { "plantilla": "linea-tiempo", "datos": { "titulo": "Años veinte y crisis de 1929", "actual": 2, "palabra_actual": "1929", "hitos": [
+      { "anio": "1923", "texto": "Abre el Banco de la República" },
+      { "anio": "Años 20", "texto": "La economía crece" },
+      { "anio": "1929", "texto": "La crisis también golpea a Colombia" } ] } },
+    "c4-repaso": { "plantilla": "titular", "datos": { "insignia": "Repaso", "lineas": ["¿Cuándo empezó", "los Mil Días", "y abrió el banco?"], "resalta": 2, "dibujo": "reloj", "palabra_dibujo": "Mil", "todo_al_inicio": true } },
+    "c4-fechas": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Guerra 1899", "palabra": "mil" }, { "texto": "Banco 1923", "palabra": "novecientos" }], "anios": ["1899", "1923"], "palabra_atras": "vas", "rotulo_atras": "Vas muy bien" } }
+  },
+  "frases": [
+    { "id": "f20", "escena": "c4-solo", "cortes": [{ "escena": "c4-cambio-oro", "palabra": 12 }] },
+    { "id": "f21", "escena": "c4-ultima", "cortes": [{ "escena": "c4-doble-papel", "palabra": 14 }] },
+    { "id": "f22", "escena": "c4-limite", "cortes": [{ "escena": "c4-treinta", "palabra": 15 }, { "escena": "c4-separar", "palabra": 24 }, { "escena": "c4-intentos", "palabra": 36 }] },
+    { "id": "f23", "escena": "c4-junta", "cortes": [{ "escena": "c4-presion", "palabra": 19 }] },
+    { "id": "f24", "escena": "c4-mito", "pausa_despues": 3, "cortes": [{ "escena": "c4-veredicto", "palabra": 10 }, { "escena": "c4-crisis-1929", "palabra": 18 }] },
+    { "id": "f25", "escena": "c4-repaso", "cortes": [{ "escena": "c4-fechas", "palabra": 17 }] }
+  ]
+}

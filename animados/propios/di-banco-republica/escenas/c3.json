@@ -1,0 +1,30 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-abriria": { "plantilla": "titular", "datos": { "insignia": "El plan original", "lineas": ["El banco abriría", "meses después"], "resalta": 1, "dibujo": "calendario", "palabra_dibujo": "meses", "todo_al_inicio": true } },
+    "c3-quiebra": { "plantilla": "cifra", "datos": { "cifra": "1923", "rotulo": "Quiebra el Banco López, el mayor privado", "dibujo": "derrumbe" } },
+    "c3-corrida": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "ciudadano", "nombre": "Los clientes", "rol": "Corren a sacar su plata", "expresion": "sorprendido", "pose": "senalar" },
+      "derecha": { "personaje": "banquero", "nombre": "Un banquero", "rol": "El pánico se contagia", "expresion": "serio", "pose": "brazos-cruzados" } } },
+    "c3-estatutos": { "plantilla": "fichas", "datos": { "titulo": "El gobierno aceleró todo", "fichas": [
+      { "texto": "Todo se acelera", "dibujo": "reloj", "palabra": "aceleró" },
+      { "texto": "Estatutos en pocos días", "dibujo": "documento", "palabra": "redactaron", "resalta": true } ] } },
+    "c3-apertura": { "plantilla": "titular", "datos": { "lineas": ["Abre el Banco", "de la República"], "resalta": 1, "calendario": { "arriba": "Julio", "numero": "23", "abajo": "1923", "lado": "derecha", "palabra": "23" } } },
+    "c3-capital": { "plantilla": "cifra", "datos": { "valor": 10, "moneda": "$", "unidad": "millones", "rotulo": "de pesos oro de capital", "dibujo": "documento" } },
+    "c3-mitad": { "plantilla": "fichas", "datos": { "titulo": "Mitad y mitad", "fichas": [
+      { "texto": "El Gobierno", "dibujo": "bandera", "palabra": "Gobierno" },
+      { "texto": "Bancos y particulares", "dibujo": "balanza", "palabra": "bancos" } ] } },
+    "c3-pregunta": { "plantilla": "titular", "datos": { "insignia": "Piénsalo", "lineas": ["¿Qué pasó cuando", "abrió, en medio", "del pánico?"], "resalta": 2, "dibujo": "reloj", "palabra_dibujo": "pánico", "todo_al_inicio": true } },
+    "c3-calma": { "plantilla": "fichas", "datos": { "titulo": "Según las fuentes", "fichas": [
+      { "texto": "El pánico se calmó", "dibujo": "documento", "palabra": "pánico" },
+      { "texto": "El cambio se estabilizó", "dibujo": "balanza", "palabra": "cambio" },
+      { "texto": "Crisis mayor evitada", "dibujo": "bandera", "palabra": "evitó", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f15", "escena": "c3-abriria", "cortes": [{ "escena": "c3-quiebra", "palabra": 11 }, { "escena": "c3-corrida", "palabra": 22 }] },
+    { "id": "f16", "escena": "c3-estatutos", "cortes": [{ "escena": "c3-apertura", "palabra": 11 }] },
+    { "id": "f17", "escena": "c3-capital", "cortes": [{ "escena": "c3-mitad", "palabra": 12 }] },
+    { "id": "f18", "escena": "c3-pregunta" },
+    { "id": "f19", "escena": "c3-calma" }
+  ]
+}

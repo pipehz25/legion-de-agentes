@@ -1,0 +1,171 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-guerra": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "1899-1902",
+        "rotulo": "La Guerra de los Mil Días",
+        "dibujo": "canon"
+      }
+    },
+    "c1-imprimir": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Se pagó con papel moneda",
+        "fichas": [
+          { "texto": "Imprimir billetes", "dibujo": "documento", "palabra": "imprimiendo" },
+          { "texto": "Valían cada vez menos", "dibujo": "balanza", "palabra": "valían", "resalta": true }
+        ]
+      }
+    },
+    "c1-adivina": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Adivina antes de que lo diga",
+        "todo_al_inicio": true,
+        "lineas": ["¿Cuánto subieron", "los precios en", "un solo año?"],
+        "resalta": 2
+      }
+    },
+    "c1-piensa": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "?",
+        "unidad": "%",
+        "rotulo": "de aumento de precios en un año",
+        "dibujo": "reloj"
+      }
+    },
+    "c1-meisel": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Según el historiador, en 1902",
+        "todo_al_inicio": true,
+        "lineas": ["Adolfo Meisel", "y la inflación"],
+        "resalta": 1
+      }
+    },
+    "c1-trescientos": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 300,
+        "antes": "más de",
+        "unidad": "%",
+        "rotulo": "de inflación en 1902, según Meisel",
+        "dibujo": "derrumbe",
+        "palabra": "trescientos",
+        "palabra_rotulo": "ciento"
+      }
+    },
+    "c1-ley": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Para frenarlo,", "la Ley 33", "de 1903"],
+        "resalta": 1,
+        "dibujo": "documento",
+        "lado_dibujo": "derecha",
+        "palabra_dibujo": "Ley"
+      }
+    },
+    "c1-cero": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 0,
+        "contar": false,
+        "unidad": "emisiones",
+        "rotulo": "nuevas de papel moneda, desde 1903",
+        "dibujo": "pluma"
+      }
+    },
+    "c1-estable": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Una economía más estable",
+        "actual": 1,
+        "palabra_actual": "estabilizó",
+        "hitos": [
+          { "anio": "1903", "texto": "Ley 33: se prohíben nuevas emisiones" },
+          { "anio": "1904", "texto": "Empieza la estabilidad, impulsada por el café", "palabra": "1904" },
+          { "anio": "1922", "texto": "Así llega hasta este año", "palabra": "1922" }
+        ]
+      }
+    },
+    "c1-flojo": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Antes de 1923",
+        "lineas": ["El sistema", "seguía flojo"],
+        "resalta": 1,
+        "dibujo": "derrumbe",
+        "lado_dibujo": "derecha",
+        "palabra_dibujo": "flojo"
+      }
+    },
+    "c1-nacional": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Dos intentos que no funcionaron",
+        "actual": 1,
+        "palabra_actual": "liquidado",
+        "hitos": [
+          { "anio": "1880", "texto": "Se crea el Banco Nacional" },
+          { "anio": "Después", "texto": "Liquidado por emitir de más", "palabra": "liquidado" },
+          { "anio": "1905", "texto": "Funciona el Banco Central", "palabra": "1905" },
+          { "anio": "1909", "texto": "Termina igual que el primero", "palabra": "1909" }
+        ]
+      }
+    },
+    "c1-circulaba": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Circulaba de todo",
+        "fichas": [
+          { "texto": "Plata, níquel y oro", "dibujo": "moneda", "palabra": "circulaba" },
+          { "texto": "Billetes y cédulas", "dibujo": "documento", "palabra": "billetes" },
+          { "texto": "Bonos públicos y privados", "dibujo": "balanza", "palabra": "bonos", "resalta": true }
+        ]
+      }
+    },
+    "c1-lio": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "ciudadano",
+        "pose": "pensar",
+        "expresion": "pensativo",
+        "anios": "Antes de 1923",
+        "rol": "Pagar un contrato: un lío",
+        "palabra_anios": "privados",
+        "palabra_rol": "contrato"
+      }
+    },
+    "c1-reformas": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Reformas para", "atraer préstamos", "del exterior"],
+        "resalta": 2,
+        "todo_al_inicio": true,
+        "calendario": { "arriba": "Años", "numero": "20", "abajo": "veinte", "lado": "derecha", "en": 0.1 }
+      }
+    },
+    "c1-transporte": {
+      "plantilla": "vehiculo",
+      "datos": {
+        "tipo": "tren",
+        "anio": "Años 20",
+        "rotulo": "Reformas y transporte",
+        "detalle": "Y pedía un banco central sólido",
+        "palabras": { "rotulo": "transporte", "detalle": "necesitaba" }
+      }
+    }
+  },
+  "frases": [
+    { "id": "f4", "escena": "c1-guerra", "cortes": [{ "escena": "c1-imprimir", "palabra": 13 }] },
+    { "id": "f5", "escena": "c1-adivina", "cortes": [{ "escena": "c1-piensa", "palabra": 17 }] },
+    { "id": "f6", "escena": "c1-meisel", "cortes": [{ "escena": "c1-trescientos", "palabra": 8 }] },
+    { "id": "f7", "escena": "c1-ley", "cortes": [{ "escena": "c1-cero", "palabra": 7 }, { "escena": "c1-estable", "palabra": 13 }] },
+    { "id": "f8", "escena": "c1-flojo", "cortes": [{ "escena": "c1-nacional", "palabra": 9 }] },
+    { "id": "f9", "escena": "c1-circulaba", "cortes": [{ "escena": "c1-lio", "palabra": 16 }] },
+    { "id": "f9b", "escena": "c1-reformas", "cortes": [{ "escena": "c1-transporte", "palabra": 16 }] }
+  ]
+}
