@@ -1,0 +1,43 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-lluvia": { "plantilla": "titular", "datos": { "lineas": ["Sobre Pompeya", "llueve", "piedra pómez"], "resalta": 2, "dibujo": "volcan", "todo_al_inicio": true } },
+    "c3-pomez": { "plantilla": "fichas", "datos": { "titulo": "Qué es la piedra pómez", "fichas": [
+      { "texto": "Roca volcánica", "dibujo": "volcan", "en": 0 },
+      { "texto": "Ligera", "dibujo": "balanza", "palabra": "ligera" },
+      { "texto": "Llena de huecos", "dibujo": "montana", "palabra": "llena", "resalta": true } ] } },
+    "c3-horas": { "plantilla": "titular", "datos": { "lineas": ["No paró:", "cayó", "durante horas"], "resalta": 2, "dibujo": "reloj", "todo_al_inicio": true } },
+    "c3-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Qué altura", "alcanzó", "la capa?"], "resalta": 2, "insignia": "Calcula antes de que lo diga", "dibujo": "montana", "todo_al_inicio": true } },
+    "c3-opciones": { "plantilla": "fichas", "datos": { "titulo": "¿Hasta dónde llegó la capa?", "fichas": [
+      { "texto": "Hasta el tobillo", "dibujo": "montana", "en": 0 },
+      { "texto": "Hasta la cintura", "dibujo": "montana", "palabra": "cintura" },
+      { "texto": "Más que una persona", "dibujo": "montana", "palabra": "persona" } ] } },
+    "c3-tres": { "plantilla": "cifra", "datos": { "valor": 3, "antes": "casi", "unidad": "metros", "rotulo": "de piedra en algunos puntos", "contar": false } },
+    "c3-techos": { "plantilla": "fichas", "datos": { "titulo": "Bajo ese peso", "fichas": [
+      { "texto": "Demasiado peso", "dibujo": "balanza", "en": 0 },
+      { "texto": "Techos que ceden", "dibujo": "derrumbe", "palabra": "techos", "resalta": true },
+      { "texto": "Gente refugiada dentro", "dibujo": "documento", "palabra": "quienes" } ] } },
+    "c3-decision": { "plantilla": "titular", "datos": { "lineas": ["Muchos", "se fueron;", "otros no"], "resalta": 2, "dibujo": "reloj", "todo_al_inicio": true } },
+    "c3-calma": { "plantilla": "personaje", "datos": { "personaje": "plinio_viejo", "pose": "jarras", "expresion": "neutral", "anios": "año 79", "rol": "En Estabia, aparentó calma", "palabra_rol": 0.3 } },
+    "c3-rutina": { "plantilla": "linea-tiempo", "datos": { "titulo": "Para aparentar calma", "actual": 2, "palabra_actual": 1, "hitos": [
+      { "anio": "Primero", "texto": "Se bañó" },
+      { "anio": "Luego", "texto": "Cenó" },
+      { "anio": "Después", "texto": "Se echó a dormir" } ] } },
+    "c3-puerta": { "plantilla": "titular", "datos": { "lineas": ["La ceniza sube", "y las casas", "tiemblan"], "resalta": 2, "dibujo": "derrumbe", "todo_al_inicio": true } },
+    "c3-elegir": { "plantilla": "fichas", "datos": { "titulo": "Había que elegir", "fichas": [
+      { "texto": "Un techo que podía caer", "dibujo": "derrumbe", "en": 0 },
+      { "texto": "La intemperie", "dibujo": "lluvia", "palabra": "intemperie", "resalta": true } ] } },
+    "c3-almohadas": { "plantilla": "titular", "datos": { "lineas": ["Salieron con", "almohadas", "en la cabeza"], "resalta": 1, "insignia": "Según las cartas de su sobrino", "dibujo": "lluvia", "todo_al_inicio": true } },
+    "c3-repaso": { "plantilla": "fichas", "datos": { "titulo": "Primer repaso", "fichas": [
+      { "texto": "¿Quién escribió?", "dibujo": "pluma", "en": 0 },
+      { "texto": "¿Quién zarpó?", "dibujo": "barco", "palabra": "salió" } ] } }
+  },
+  "frases": [
+    { "id": "f15", "escena": "c3-lluvia", "cortes": [{ "escena": "c3-pomez", "palabra": 7 }, { "escena": "c3-horas", "palabra": 15 }] },
+    { "id": "f16", "escena": "c3-pregunta", "cortes": [{ "escena": "c3-opciones", "palabra": 17 }], "pausa_despues": 3 },
+    { "id": "f17", "escena": "c3-tres", "cortes": [{ "escena": "c3-techos", "palabra": 10 }] },
+    { "id": "f18", "escena": "c3-decision", "cortes": [{ "escena": "c3-calma", "palabra": 12 }, { "escena": "c3-rutina", "palabra": 21 }] },
+    { "id": "f18b", "escena": "c3-puerta", "cortes": [{ "escena": "c3-elegir", "palabra": 15 }, { "escena": "c3-almohadas", "palabra": 27 }] },
+    { "id": "f19", "escena": "c3-repaso","pausa_despues": 3 }
+  ]
+}

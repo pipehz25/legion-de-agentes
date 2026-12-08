@@ -224,117 +224,1068 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-nube": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una nube",
+              "gigantesca"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 1,
+            "insignia": "Imagina que sale de la montaña",
+            "dibujo": "volcan",
+            "palabra_dibujo": 0
+          }
+        },
+        "c0-decide": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Huyes o esperas? Decide",
+            "fichas": [
+              {
+                "texto": "Huir de inmediato",
+                "dibujo": "derrumbe",
+                "en": 0
+              },
+              {
+                "texto": "Esperar a ver qué pasa",
+                "dibujo": "reloj",
+                "palabra": "esperas"
+              }
+            ]
+          }
+        },
+        "c0-anio": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "79",
+            "antes": "en el año",
+            "rotulo": "Miles ante esa misma decisión",
+            "dibujo": "calendario"
+          }
+        },
+        "c0-vesubio": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:LeChevalierVolaire-MontVesuve.jpg",
+            "pie": "Volaire, siglo XVIII: otra erupción",
+            "insignia": "Bahía de Nápoles",
+            "titulo": "Despierta el Vesubio",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0.1
+            }
+          }
+        },
+        "c0-sepultada": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Pompeya,",
+              "sepultada"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 1,
+            "insignia": "Una ciudad romana",
+            "dibujo": "derrumbe",
+            "palabra_dibujo": 0
+          }
+        },
+        "c0-diecisiete": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "17",
+            "unidad": "años",
+            "antes": "un muchacho de",
+            "rotulo": "lo vio desde el otro lado de la bahía"
+          }
+        },
+        "c0-escrito": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Años después,",
+              "lo escribió"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 1,
+            "insignia": "Un testigo",
+            "dibujo": "pluma",
+            "palabra_dibujo": 0
+          }
+        },
+        "c0-plinio": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "plinio_joven",
+            "anios": "17 años",
+            "pose": "pensar",
+            "rol": "El testigo",
+            "palabra_rol": 0
+          }
+        },
+        "c0-pruebas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Reconstruir ese último día",
+            "fichas": [
+              {
+                "texto": "Sus cartas",
+                "dibujo": "documento",
+                "en": 0
+              },
+              {
+                "texto": "Hallazgos arqueológicos",
+                "dibujo": "derrumbe",
+                "palabra": "hallado"
+              }
+            ]
+          }
+        },
+        "c0-juego": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Adivina,",
+              "vota",
+              "y decide"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 2,
+            "insignia": "Tu parte en esta historia",
+            "dibujo": "balanza",
+            "palabra_dibujo": 0
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
+          "escena": "c0-nube",
           "texto": "Imagina que de la montaña frente a tu casa sale una nube gigantesca. ¿Huyes de inmediato o esperas a ver qué pasa? Decide ahora.",
+          "cortes": [
+            {
+              "escena": "c0-decide",
+              "palabra": 13
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f2",
-          "texto": "En el año 79, miles de personas enfrentaron esa decisión cuando despertó el Vesubio, junto a la bahía de Nápoles. La ciudad romana de Pompeya quedó sepultada."
+          "escena": "c0-anio",
+          "texto": "En el año 79, miles de personas enfrentaron esa decisión cuando despertó el Vesubio, junto a la bahía de Nápoles. La ciudad romana de Pompeya quedó sepultada.",
+          "cortes": [
+            {
+              "escena": "c0-vesubio",
+              "palabra": 10
+            },
+            {
+              "escena": "c0-sepultada",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "Un muchacho de 17 años lo vio desde el otro lado de la bahía, y años después lo contó por escrito. Se llamaba Plinio el Joven."
+          "escena": "c0-diecisiete",
+          "texto": "Un muchacho de 17 años lo vio desde el otro lado de la bahía, y años después lo contó por escrito. Se llamaba Plinio el Joven.",
+          "cortes": [
+            {
+              "escena": "c0-escrito",
+              "palabra": 14
+            },
+            {
+              "escena": "c0-plinio",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "Con sus cartas y con lo que han hallado los arqueólogos, vamos a reconstruir ese último día en orden. Tú vas a adivinar, a votar y a decidir qué habrías hecho."
+          "escena": "c0-pruebas",
+          "texto": "Con sus cartas y con lo que han hallado los arqueólogos, vamos a reconstruir ese último día en orden. Tú vas a adivinar, a votar y a decidir qué habrías hecho.",
+          "cortes": [
+            {
+              "escena": "c0-juego",
+              "palabra": 19
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "Antes del desastre",
-      "escenas": {},
+      "escenas": {
+        "c1-calle": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Via dell'Abbondanza. Pompeii 02.jpg",
+            "pie": "Via dell'Abbondanza hoy (A. Harangozó)",
+            "insignia": "Pompeya",
+            "titulo": "Una ciudad romana animada",
+            "texto": "Con calles empedradas",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0,
+              "texto": "calles"
+            }
+          }
+        },
+        "c1-vida": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Tiendas, baños,",
+              "teatros",
+              "y pinturas"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 2,
+            "insignia": "La vida de todos los días",
+            "dibujo": "balanza",
+            "palabra_dibujo": 0
+          }
+        },
+        "c1-montana": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Vesuvius seen from the forum of Pompeii (unknown date) - Guillaume Bodinier.jpg",
+            "lado": "derecha",
+            "pie": "El Vesubio desde el foro (Bodinier)",
+            "titulo": "Y siempre, la montaña",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0
+            }
+          }
+        },
+        "c1-sismo": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "62",
+            "antes": "en el año",
+            "rotulo": "Un fuerte terremoto sacude la zona",
+            "dibujo": "derrumbe"
+          }
+        },
+        "c1-diecisiete": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Diecisiete años después",
+            "actual": 2,
+            "palabra_actual": "daños",
+            "hitos": [
+              {
+                "anio": "62",
+                "texto": "Fuerte terremoto"
+              },
+              {
+                "anio": "62-79",
+                "texto": "Reparaciones a medias"
+              },
+              {
+                "anio": "79",
+                "texto": "Daños aún sin reparar del todo"
+              }
+            ]
+          }
+        },
+        "c1-familia": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "plinio_joven",
+              "rol": "Vive en Miseno con su madre",
+              "expresion": "sonrisa"
+            },
+            "derecha": {
+              "personaje": "plinio_viejo",
+              "rol": "Su tío",
+              "pose": "saludar"
+            }
+          }
+        },
+        "c1-tio": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "plinio_viejo",
+            "anios": "En Miseno",
+            "pose": "jarras",
+            "rol": "Mandaba la flota romana",
+            "palabra_rol": "mandaba"
+          }
+        },
+        "c1-obra": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Historia",
+              "natural"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 1,
+            "insignia": "Su enorme enciclopedia",
+            "dibujo": "documento",
+            "palabra_dibujo": 0
+          }
+        },
+        "c1-mito": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Mito o",
+              "realidad?"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 1,
+            "insignia": "«Con certeza fue el 24 de agosto»",
+            "calendario": {
+              "arriba": "Año 79",
+              "numero": "24",
+              "abajo": "agosto",
+              "lado": "derecha",
+              "en": 0
+            }
+          }
+        },
+        "c1-voto": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿24 de agosto, con certeza? Vota",
+            "fichas": [
+              {
+                "texto": "Mito",
+                "dibujo": "balanza",
+                "en": 0
+              },
+              {
+                "texto": "Realidad",
+                "dibujo": "calendario",
+                "en": 0
+              }
+            ]
+          }
+        },
+        "c1-nocerteza": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No hay",
+              "certeza"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 1,
+            "insignia": "24 de agosto: la fecha tradicional",
+            "calendario": {
+              "arriba": "Año 79",
+              "numero": "24",
+              "abajo": "agosto",
+              "lado": "izquierda",
+              "en": 0,
+              "tachar": "tradicional"
+            }
+          }
+        },
+        "c1-indicios": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Por qué se duda?",
+            "fichas": [
+              {
+                "texto": "Copias antiguas inseguras",
+                "dibujo": "documento",
+                "en": 0
+              },
+              {
+                "texto": "Indicios de otoño",
+                "dibujo": "lluvia",
+                "palabra": "indicios"
+              }
+            ]
+          }
+        },
+        "c1-carbon": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "2018",
+            "antes": "en",
+            "rotulo": "Inscripción a carbón: apunta a octubre",
+            "dibujo": "pluma"
+          }
+        },
+        "c1-debate": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El debate sigue abierto",
+            "fichas": [
+              {
+                "texto": "¿Agosto?",
+                "dibujo": "calendario",
+                "en": 0
+              },
+              {
+                "texto": "¿Otoño?",
+                "dibujo": "lluvia",
+                "palabra": "debate"
+              }
+            ]
+          }
+        },
+        "c1-sinjurar": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Año 79,",
+              "sin jurar",
+              "el día"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 0,
+            "dibujo": "calendario",
+            "palabra_dibujo": 0
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
-          "texto": "Pompeya era una ciudad romana animada, con calles empedradas, tiendas, baños públicos, teatros y casas decoradas con pinturas. Y sobre el paisaje, siempre, la montaña."
+          "escena": "c1-calle",
+          "texto": "Pompeya era una ciudad romana animada, con calles empedradas, tiendas, baños públicos, teatros y casas decoradas con pinturas. Y sobre el paisaje, siempre, la montaña.",
+          "cortes": [
+            {
+              "escena": "c1-vida",
+              "palabra": 9
+            },
+            {
+              "escena": "c1-montana",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f6",
-          "texto": "Ya había recibido un golpe: en el año 62, un fuerte terremoto sacudió la zona. Diecisiete años después, algunos daños todavía no se habían reparado del todo."
+          "escena": "c1-sismo",
+          "texto": "Ya había recibido un golpe: en el año 62, un fuerte terremoto sacudió la zona. Diecisiete años después, algunos daños todavía no se habían reparado del todo.",
+          "cortes": [
+            {
+              "escena": "c1-diecisiete",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f7",
-          "texto": "En Miseno, al otro lado de la bahía, vivía el joven Plinio con su madre y su tío. El tío, Plinio el Viejo, mandaba la flota romana y había escrito una enorme enciclopedia llamada Historia natural."
+          "escena": "c1-familia",
+          "texto": "En Miseno, al otro lado de la bahía, vivía el joven Plinio con su madre y su tío. El tío, Plinio el Viejo, mandaba la flota romana y había escrito una enorme enciclopedia llamada Historia natural.",
+          "cortes": [
+            {
+              "escena": "c1-tio",
+              "palabra": 18
+            },
+            {
+              "escena": "c1-obra",
+              "palabra": 27
+            }
+          ]
         },
         {
           "id": "f8",
+          "escena": "c1-mito",
           "texto": "¿Mito o realidad? «Sabemos con total certeza que la erupción fue el 24 de agosto.» Vota.",
+          "cortes": [
+            {
+              "escena": "c1-voto",
+              "palabra": 15
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f9",
-          "texto": "No hay certeza. El 24 de agosto es la fecha tradicional, tomada de las cartas, pero las copias antiguas no son del todo seguras y hay indicios de otoño. En 2018 apareció una inscripción a carbón que apuntaba a octubre."
+          "escena": "c1-nocerteza",
+          "texto": "No hay certeza. El 24 de agosto es la fecha tradicional, tomada de las cartas, pero las copias antiguas no son del todo seguras y hay indicios de otoño. En 2018 apareció una inscripción a carbón que apuntaba a octubre.",
+          "cortes": [
+            {
+              "escena": "c1-indicios",
+              "palabra": 15
+            },
+            {
+              "escena": "c1-carbon",
+              "palabra": 29
+            }
+          ]
         },
         {
           "id": "f10",
-          "texto": "Otros investigadores defienden agosto, y el debate sigue abierto. Por eso aquí hablamos del año 79 sin jurar el día."
+          "escena": "c1-debate",
+          "texto": "Otros investigadores defienden agosto, y el debate sigue abierto. Por eso aquí hablamos del año 79 sin jurar el día.",
+          "cortes": [
+            {
+              "escena": "c1-sinjurar",
+              "palabra": 9
+            }
+          ]
         }
       ]
     },
     {
       "id": "c2",
       "titulo": "La nube como un pino",
-      "escenas": {},
+      "escenas": {
+        "c2-tarde": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Primera hora",
+              "de la tarde"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 1,
+            "insignia": "La madre de Plinio da el aviso",
+            "dibujo": "reloj",
+            "palabra_dibujo": 0
+          }
+        },
+        "c2-nube": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:LeChevalierVolaire-MontVesuve.jpg",
+            "pie": "Volaire, siglo XVIII: otra erupción",
+            "insignia": "Vista desde Miseno",
+            "titulo": "Una nube extraña",
+            "texto": "¿De qué montaña salía?",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0,
+              "texto": "Desde"
+            }
+          }
+        },
+        "c2-pino": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "plinio_joven",
+            "expresion": "sorprendido",
+            "texto": "Como un pino: un tronco altísimo que arriba se abría en ramas",
+            "fuente": "Carta 6.16 a Tácito (resumida)"
+          }
+        },
+        "c2-altura": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 30,
+            "antes": "más de",
+            "unidad": "kilómetros",
+            "rotulo": "de altura, calculan los científicos",
+            "dibujo": "volcan"
+          }
+        },
+        "c2-observar": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Quiere verla",
+              "de cerca"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 1,
+            "insignia": "Su tío pide un barco; llega una nota",
+            "dibujo": "volcan",
+            "palabra_dibujo": 0
+          }
+        },
+        "c2-rectina": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "rectina",
+            "anios": "Año 79",
+            "pose": "saludar",
+            "rol": "Envía una nota pidiendo auxilio",
+            "palabra_rol": 0
+          }
+        },
+        "c2-pide": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que decía la nota",
+            "fichas": [
+              {
+                "texto": "Al pie de la montaña",
+                "dibujo": "montana",
+                "en": 0
+              },
+              {
+                "texto": "Solo se escapa por mar",
+                "dibujo": "ancla",
+                "palabra": "solo"
+              },
+              {
+                "texto": "Pide ayuda",
+                "dibujo": "documento",
+                "palabra": "pedía",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-rescate": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "curiosidad",
+                "palabra": "curiosidad"
+              },
+              {
+                "texto": "rescate",
+                "palabra": "rescate"
+              },
+              {
+                "texto": "peligro",
+                "palabra": "peligro"
+              }
+            ]
+          }
+        },
+        "c2-fortuna": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "plinio_viejo",
+            "expresion": "serio",
+            "texto": "La fortuna ayuda a los valientes",
+            "fuente": "Según su sobrino, carta 6.16"
+          }
+        },
+        "c2-ceniza": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Ceniza cada",
+              "vez más densa"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 1,
+            "insignia": "Cae sobre los barcos",
+            "dibujo": "lluvia",
+            "palabra_dibujo": 0
+          }
+        },
+        "c2-piloto": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "nombre": "El piloto",
+              "rol": "Sugiere regresar",
+              "piel": "#c98f66",
+              "pelo": "#2a1d16",
+              "ropa": "#4f6272",
+              "cuello": "ninguno",
+              "pose": "senalar",
+              "expresion": "sorprendido"
+            },
+            "derecha": {
+              "personaje": "plinio_viejo",
+              "rol": "Decide seguir",
+              "pose": "brazos-cruzados"
+            }
+          }
+        },
+        "c2-estabia": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Desembarca",
+              "en Estabia"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 1,
+            "insignia": "Allí estaba su amigo Pomponiano",
+            "dibujo": "montana",
+            "palabra_dibujo": 0
+          }
+        }
+      },
       "frases": [
         {
           "id": "f11",
-          "texto": "A primera hora de la tarde, la madre de Plinio avisó que había aparecido una nube de tamaño y forma extraños. Desde Miseno no se sabía de qué montaña salía."
+          "escena": "c2-tarde",
+          "texto": "A primera hora de la tarde, la madre de Plinio avisó que había aparecido una nube de tamaño y forma extraños. Desde Miseno no se sabía de qué montaña salía.",
+          "cortes": [
+            {
+              "escena": "c2-nube",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f12",
-          "texto": "Plinio la comparó con un pino: un tronco altísimo que arriba se abría en ramas. Los científicos calculan que la columna superó los 30 kilómetros de altura."
+          "escena": "c2-pino",
+          "texto": "Plinio la comparó con un pino: un tronco altísimo que arriba se abría en ramas. Los científicos calculan que la columna superó los 30 kilómetros de altura.",
+          "cortes": [
+            {
+              "escena": "c2-altura",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f13",
-          "texto": "Su tío quiso observarla de cerca y pidió una embarcación. Entonces llegó una nota de una mujer llamada Rectina: vivía al pie de la montaña, solo podía escapar por mar y le pedía ayuda."
+          "escena": "c2-observar",
+          "texto": "Su tío quiso observarla de cerca y pidió una embarcación. Entonces llegó una nota de una mujer llamada Rectina: vivía al pie de la montaña, solo podía escapar por mar y le pedía ayuda.",
+          "cortes": [
+            {
+              "escena": "c2-rectina",
+              "palabra": 16
+            },
+            {
+              "escena": "c2-pide",
+              "palabra": 25
+            }
+          ]
         },
         {
           "id": "f14",
-          "texto": "Lo que iba a ser curiosidad se volvió rescate. Mandó salir las naves y puso rumbo hacia el peligro. Según su sobrino, dijo que la fortuna ayuda a los valientes."
+          "escena": "c2-rescate",
+          "texto": "Lo que iba a ser curiosidad se volvió rescate. Mandó salir las naves y puso rumbo hacia el peligro. Según su sobrino, dijo que la fortuna ayuda a los valientes.",
+          "cortes": [
+            {
+              "escena": "c2-fortuna",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f14b",
-          "texto": "Cuanto más se acercaban, la ceniza caía más densa y oscura sobre los barcos. El piloto sugirió regresar, pero él decidió seguir y desembarcó en Estabia, donde estaba su amigo Pomponiano."
+          "escena": "c2-ceniza",
+          "texto": "Cuanto más se acercaban, la ceniza caía más densa y oscura sobre los barcos. El piloto sugirió regresar, pero él decidió seguir y desembarcó en Estabia, donde estaba su amigo Pomponiano.",
+          "cortes": [
+            {
+              "escena": "c2-piloto",
+              "palabra": 14
+            },
+            {
+              "escena": "c2-estabia",
+              "palabra": 23
+            }
+          ]
         }
       ]
     },
     {
       "id": "c3",
       "titulo": "Llueven piedras",
-      "escenas": {},
+      "escenas": {
+        "c3-lluvia": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Sobre Pompeya",
+              "llueve",
+              "piedra pómez"
+            ],
+            "resalta": 2,
+            "dibujo": "volcan",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-pomez": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Qué es la piedra pómez",
+            "fichas": [
+              {
+                "texto": "Roca volcánica",
+                "dibujo": "volcan",
+                "en": 0
+              },
+              {
+                "texto": "Ligera",
+                "dibujo": "balanza",
+                "palabra": "ligera"
+              },
+              {
+                "texto": "Llena de huecos",
+                "dibujo": "montana",
+                "palabra": "llena",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-horas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No paró:",
+              "cayó",
+              "durante horas"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Qué altura",
+              "alcanzó",
+              "la capa?"
+            ],
+            "resalta": 2,
+            "insignia": "Calcula antes de que lo diga",
+            "dibujo": "montana",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Hasta dónde llegó la capa?",
+            "fichas": [
+              {
+                "texto": "Hasta el tobillo",
+                "dibujo": "montana",
+                "en": 0
+              },
+              {
+                "texto": "Hasta la cintura",
+                "dibujo": "montana",
+                "palabra": "cintura"
+              },
+              {
+                "texto": "Más que una persona",
+                "dibujo": "montana",
+                "palabra": "persona"
+              }
+            ]
+          }
+        },
+        "c3-tres": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 3,
+            "antes": "casi",
+            "unidad": "metros",
+            "rotulo": "de piedra en algunos puntos",
+            "contar": false
+          }
+        },
+        "c3-techos": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Bajo ese peso",
+            "fichas": [
+              {
+                "texto": "Demasiado peso",
+                "dibujo": "balanza",
+                "en": 0
+              },
+              {
+                "texto": "Techos que ceden",
+                "dibujo": "derrumbe",
+                "palabra": "techos",
+                "resalta": true
+              },
+              {
+                "texto": "Gente refugiada dentro",
+                "dibujo": "documento",
+                "palabra": "quienes"
+              }
+            ]
+          }
+        },
+        "c3-decision": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Muchos",
+              "se fueron;",
+              "otros no"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-calma": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "plinio_viejo",
+            "pose": "jarras",
+            "expresion": "neutral",
+            "anios": "año 79",
+            "rol": "En Estabia, aparentó calma",
+            "palabra_rol": 0.3
+          }
+        },
+        "c3-rutina": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Para aparentar calma",
+            "actual": 2,
+            "palabra_actual": 1,
+            "hitos": [
+              {
+                "anio": "Primero",
+                "texto": "Se bañó"
+              },
+              {
+                "anio": "Luego",
+                "texto": "Cenó"
+              },
+              {
+                "anio": "Después",
+                "texto": "Se echó a dormir"
+              }
+            ]
+          }
+        },
+        "c3-puerta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La ceniza sube",
+              "y las casas",
+              "tiemblan"
+            ],
+            "resalta": 2,
+            "dibujo": "derrumbe",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-elegir": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Había que elegir",
+            "fichas": [
+              {
+                "texto": "Un techo que podía caer",
+                "dibujo": "derrumbe",
+                "en": 0
+              },
+              {
+                "texto": "La intemperie",
+                "dibujo": "lluvia",
+                "palabra": "intemperie",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-almohadas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Salieron con",
+              "almohadas",
+              "en la cabeza"
+            ],
+            "resalta": 1,
+            "insignia": "Según las cartas de su sobrino",
+            "dibujo": "lluvia",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-repaso": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Primer repaso",
+            "fichas": [
+              {
+                "texto": "¿Quién escribió?",
+                "dibujo": "pluma",
+                "en": 0
+              },
+              {
+                "texto": "¿Quién zarpó?",
+                "dibujo": "barco",
+                "palabra": "salió"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f15",
-          "texto": "Mientras tanto, sobre Pompeya caía piedra pómez: una roca volcánica ligera y llena de huecos. No era un momento: siguió cayendo durante horas."
+          "escena": "c3-lluvia",
+          "texto": "Mientras tanto, sobre Pompeya caía piedra pómez: una roca volcánica ligera y llena de huecos. No era un momento: siguió cayendo durante horas.",
+          "cortes": [
+            {
+              "escena": "c3-pomez",
+              "palabra": 7
+            },
+            {
+              "escena": "c3-horas",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f16",
+          "escena": "c3-pregunta",
           "texto": "Ahora una cifra: ¿qué altura llegó a tener esa capa de piedra sobre el suelo de Pompeya? ¿Hasta el tobillo, hasta la cintura o más que una persona? Calcula.",
+          "cortes": [
+            {
+              "escena": "c3-opciones",
+              "palabra": 17
+            }
+          ],
           "interaccion": "revela-cifra",
           "pausa_despues": 3
         },
         {
           "id": "f17",
-          "texto": "Más que una persona: casi tres metros en algunos puntos. Bajo ese peso, muchos techos se desplomaron sobre quienes buscaron refugio dentro."
+          "escena": "c3-tres",
+          "texto": "Más que una persona: casi tres metros en algunos puntos. Bajo ese peso, muchos techos se desplomaron sobre quienes buscaron refugio dentro.",
+          "cortes": [
+            {
+              "escena": "c3-techos",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f18",
-          "texto": "Mucha gente alcanzó a irse. Otros se quedaron, quizá esperando que pasara. Al otro lado, en Estabia, Plinio el Viejo aparentó calma: se bañó, cenó y hasta se echó a dormir."
+          "escena": "c3-decision",
+          "texto": "Mucha gente alcanzó a irse. Otros se quedaron, quizá esperando que pasara. Al otro lado, en Estabia, Plinio el Viejo aparentó calma: se bañó, cenó y hasta se echó a dormir.",
+          "cortes": [
+            {
+              "escena": "c3-calma",
+              "palabra": 12
+            },
+            {
+              "escena": "c3-rutina",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f18b",
-          "texto": "Pero la ceniza y las piedras subían junto a la puerta y las casas temblaban. Había que elegir entre un techo que podía caer o la intemperie. Salieron, con almohadas atadas sobre la cabeza."
+          "escena": "c3-puerta",
+          "texto": "Pero la ceniza y las piedras subían junto a la puerta y las casas temblaban. Había que elegir entre un techo que podía caer o la intemperie. Salieron, con almohadas atadas sobre la cabeza.",
+          "cortes": [
+            {
+              "escena": "c3-elegir",
+              "palabra": 15
+            },
+            {
+              "escena": "c3-almohadas",
+              "palabra": 27
+            }
+          ]
         },
         {
           "id": "f19",
+          "escena": "c3-repaso",
           "texto": "Primer repaso: ¿quién escribió las cartas y quién salió en barco a rescatar gente? Responde en voz alta.",
           "interaccion": "repaso",
           "pausa_despues": 3
@@ -344,74 +1295,690 @@
     {
       "id": "c4",
       "titulo": "El amanecer más oscuro",
-      "escenas": {},
+      "escenas": {
+        "c4-quien": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "plinio_joven",
+              "rol": "Escribió las cartas",
+              "pose": "firmar",
+              "expresion": "pensativo"
+            },
+            "derecha": {
+              "personaje": "plinio_viejo",
+              "rol": "Salió con las naves",
+              "pose": "senalar"
+            },
+            "firma": "izquierda",
+            "palabra_firma": "escribió"
+          }
+        },
+        "c4-amanecer": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Lo peor:",
+              "al amanecer"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Día",
+              "numero": "2",
+              "abajo": "amanecer",
+              "lado": "derecha",
+              "en": 0
+            }
+          }
+        },
+        "c4-columna": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:LeChevalierVolaire-MontVesuve.jpg",
+            "pie": "El Vesubio, por Volaire (siglo XVIII)",
+            "insignia": "Otra erupción",
+            "titulo": "La columna se derrumba",
+            "texto": "Bajan gas y ceniza muy calientes, a gran velocidad",
+            "palabras": {
+              "texto": "bajaron"
+            }
+          }
+        },
+        "c4-flujos": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Flujos",
+              "piroclásticos"
+            ],
+            "resalta": 1,
+            "insignia": "Así los llaman los científicos",
+            "dibujo": "volcan",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-orden": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Así llegó el peor momento",
+            "actual": 2,
+            "palabra_actual": "quienes",
+            "hitos": [
+              {
+                "anio": "Día 1",
+                "texto": "La nube sobre la montaña"
+              },
+              {
+                "anio": "Horas",
+                "texto": "Lluvia de piedra pómez"
+              },
+              {
+                "anio": "Día 2",
+                "texto": "Corrientes de gas y ceniza"
+              }
+            ]
+          }
+        },
+        "c4-mito": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "«Pompeya desapareció bajo ríos de lava»",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "balanza",
+                "en": 0
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "volcan",
+                "palabra": "realidad"
+              }
+            ]
+          }
+        },
+        "c4-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Mito:",
+              "allí no llegó",
+              "la lava"
+            ],
+            "resalta": 0,
+            "insignia": "La respuesta",
+            "dibujo": "volcan",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-capas": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Via dell'Abbondanza. Pompeii 02.jpg",
+            "pie": "Via dell'Abbondanza hoy, ya excavada",
+            "insignia": "Pompeya",
+            "titulo": "Bajo pómez y ceniza",
+            "texto": "Así quedó enterrada la ciudad",
+            "palabras": {
+              "texto": "enterrada"
+            }
+          }
+        },
+        "c4-victimas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "De qué murió la mayoría",
+            "fichas": [
+              {
+                "texto": "La ceniza",
+                "dibujo": "lluvia",
+                "en": 0
+              },
+              {
+                "texto": "Los gases",
+                "dibujo": "volcan",
+                "palabra": "gases",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-herculano": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Excavations Herculaneum.jpg",
+            "pie": "Excavaciones de Herculano hoy",
+            "insignia": "Herculano",
+            "titulo": "La ciudad vecina",
+            "texto": "Muchos buscaron refugio",
+            "lado": "derecha",
+            "palabras": {
+              "texto": "muchas"
+            }
+          }
+        },
+        "c4-bovedas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Bóvedas",
+              "para botes,",
+              "en la orilla"
+            ],
+            "resalta": 0,
+            "insignia": "El refugio",
+            "dibujo": "barco",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-esqueletos": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 300,
+            "antes": "unos",
+            "unidad": "esqueletos",
+            "rotulo": "hallados en las bóvedas y la playa"
+          }
+        },
+        "c4-tio": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "plinio_viejo",
+            "expresion": "pensativo",
+            "anios": "año 79",
+            "rol": "Murió en la playa de Estabia",
+            "palabra_rol": "playa"
+          }
+        },
+        "c4-causa": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Qué lo mató?",
+            "fichas": [
+              {
+                "texto": "Su sobrino: los gases",
+                "dibujo": "pluma",
+                "en": 0
+              },
+              {
+                "texto": "Hoy: causa en discusión",
+                "dibujo": "balanza",
+                "palabra": "hoy",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-miseno": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "En Miseno,",
+              "huyen entre",
+              "temblores"
+            ],
+            "resalta": 2,
+            "dibujo": "derrumbe",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-oscuridad": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "plinio_joven",
+            "texto": "Una oscuridad como la de un cuarto cerrado y sin luz",
+            "fuente": "Carta 6.20 a Tácito (traducción libre)"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f20",
-          "texto": "Las escribió Plinio el Joven, y quien salió fue su tío. Pero lo peor llegó al amanecer del segundo día."
+          "escena": "c4-quien",
+          "texto": "Las escribió Plinio el Joven, y quien salió fue su tío. Pero lo peor llegó al amanecer del segundo día.",
+          "cortes": [
+            {
+              "escena": "c4-amanecer",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f21",
-          "texto": "La columna empezó a derrumbarse y bajaron corrientes de gas y ceniza muy calientes, a gran velocidad. Los científicos las llaman flujos piroclásticos. Para quienes seguían en Pompeya, casi no había escapatoria."
+          "escena": "c4-columna",
+          "texto": "La columna empezó a derrumbarse y bajaron corrientes de gas y ceniza muy calientes, a gran velocidad. Los científicos las llaman flujos piroclásticos. Para quienes seguían en Pompeya, casi no había escapatoria.",
+          "cortes": [
+            {
+              "escena": "c4-flujos",
+              "palabra": 17
+            },
+            {
+              "escena": "c4-orden",
+              "palabra": 23
+            }
+          ]
         },
         {
           "id": "f22",
+          "escena": "c4-mito",
           "texto": "¿Mito o realidad? «Pompeya desapareció bajo ríos de lava.» Vota.",
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f22b",
-          "texto": "Mito: allí no llegó la lava. La ciudad quedó enterrada bajo capas de piedra pómez y ceniza, y la mayoría de las víctimas murió por la ceniza y los gases de aquellas corrientes."
+          "escena": "c4-veredicto",
+          "texto": "Mito: allí no llegó la lava. La ciudad quedó enterrada bajo capas de piedra pómez y ceniza, y la mayoría de las víctimas murió por la ceniza y los gases de aquellas corrientes.",
+          "cortes": [
+            {
+              "escena": "c4-capas",
+              "palabra": 6
+            },
+            {
+              "escena": "c4-victimas",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f23",
-          "texto": "En la vecina Herculano, muchas personas se refugiaron junto a la orilla, en unas bóvedas para botes. Siglos después, allí y en la playa se encontraron unos 300 esqueletos."
+          "escena": "c4-herculano",
+          "texto": "En la vecina Herculano, muchas personas se refugiaron junto a la orilla, en unas bóvedas para botes. Siglos después, allí y en la playa se encontraron unos 300 esqueletos.",
+          "cortes": [
+            {
+              "escena": "c4-bovedas",
+              "palabra": 8
+            },
+            {
+              "escena": "c4-esqueletos",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f24",
-          "texto": "Plinio el Viejo tampoco volvió. Murió en la playa de Estabia, sin poder embarcar. Su sobrino creyó que lo ahogaron los gases; hoy la causa exacta se discute."
+          "escena": "c4-tio",
+          "texto": "Plinio el Viejo tampoco volvió. Murió en la playa de Estabia, sin poder embarcar. Su sobrino creyó que lo ahogaron los gases; hoy la causa exacta se discute.",
+          "cortes": [
+            {
+              "escena": "c4-causa",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f25",
-          "texto": "En Miseno, el joven y su madre huyeron entre temblores. Él recordó una oscuridad como la de un cuarto cerrado y sin luz, y gritos de mujeres, niños y hombres buscándose."
+          "escena": "c4-miseno",
+          "texto": "En Miseno, el joven y su madre huyeron entre temblores. Él recordó una oscuridad como la de un cuarto cerrado y sin luz, y gritos de mujeres, niños y hombres buscándose.",
+          "cortes": [
+            {
+              "escena": "c4-oscuridad",
+              "palabra": 10
+            }
+          ]
         }
       ]
     },
     {
       "id": "c5",
       "titulo": "La ciudad dormida",
-      "escenas": {},
+      "escenas": {
+        "c5-oculta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Pompeya",
+              "ya no estaba",
+              "a la vista"
+            ],
+            "resalta": 0,
+            "dibujo": "montana",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-duracion": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 1,
+            "antes": "más de",
+            "unidad": "día",
+            "rotulo": "duró la erupción",
+            "dibujo": "reloj",
+            "contar": false
+          }
+        },
+        "c5-gris": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El antes y el después",
+            "fichas": [
+              {
+                "texto": "Antes: ciudad con ruido",
+                "dibujo": "bandera",
+                "en": 0
+              },
+              {
+                "texto": "Después: paisaje gris",
+                "dibujo": "montana",
+                "palabra": "quedaba",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-tacito": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "nombre": "Tácito",
+              "rol": "Historiador: pide detalles",
+              "peinado": "corto",
+              "pelo": "#6b5a48",
+              "piel": "#d2a07a",
+              "ropa": "#4f5d6b",
+              "cuello": "ninguno",
+              "pose": "pensar",
+              "expresion": "pensativo"
+            },
+            "derecha": {
+              "personaje": "plinio_joven",
+              "rol": "Responde unos 25 años después",
+              "pose": "firmar",
+              "expresion": "serio"
+            },
+            "firma": "derecha",
+            "palabra_firma": "pidió"
+          }
+        },
+        "c5-cartas": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 2,
+            "unidad": "cartas",
+            "rotulo": "único relato de un testigo que queda",
+            "dibujo": "pluma",
+            "contar": false
+          }
+        },
+        "c5-fecha": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "La ciudad enterrada",
+            "actual": 1,
+            "palabra_actual": "comenzaron",
+            "hitos": [
+              {
+                "anio": "79",
+                "texto": "El Vesubio sepulta Pompeya"
+              },
+              {
+                "anio": "1748",
+                "texto": "Empiezan las excavaciones"
+              },
+              {
+                "anio": "1863",
+                "texto": "Moldes de yeso"
+              }
+            ]
+          }
+        },
+        "c5-carlos": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Charles III of Spain high resolution.jpg",
+            "pie": "Carlos III, retrato de época",
+            "insignia": "El impulsor",
+            "titulo": "Carlos de Borbón",
+            "texto": "Rey de Nápoles y luego Carlos III de España",
+            "palabras": {
+              "texto": "rey"
+            }
+          }
+        },
+        "c5-luz": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La ciudad",
+              "enterrada",
+              "vuelve a la luz"
+            ],
+            "resalta": 2,
+            "dibujo": "montana",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-fiorelli": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "fiorelli",
+            "anios": "1863",
+            "rol": "Arqueólogo: probó con yeso",
+            "palabra_anios": "1863",
+            "palabra_rol": 0.2
+          }
+        },
+        "c5-yeso": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La idea de Fiorelli",
+            "fichas": [
+              {
+                "texto": "Verter yeso",
+                "dibujo": "lluvia",
+                "en": 0
+              },
+              {
+                "texto": "En huecos de la ceniza",
+                "dibujo": "montana",
+                "palabra": "huecos"
+              },
+              {
+                "texto": "Aparecen las siluetas",
+                "dibujo": "documento",
+                "palabra": "siluetas",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-cifras": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Lo que se ha encontrado en Pompeya",
+            "barras": false,
+            "cifras": [
+              {
+                "valor": 100,
+                "unidad": "moldes",
+                "rotulo": "algo más de cien",
+                "en": 0
+              },
+              {
+                "valor": 1000,
+                "unidad": "personas",
+                "rotulo": "restos de más de mil",
+                "palabra": "restos",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿El Vesubio",
+              "está",
+              "apagado?"
+            ],
+            "resalta": 2,
+            "insignia": "Adivina antes de que lo diga",
+            "dibujo": "volcan",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-1944": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Vesuvius eruption 1944.jpg",
+            "pie": "El Vesubio en erupción, 1944",
+            "insignia": "1944",
+            "titulo": "No está apagado",
+            "texto": "Su última erupción fue en 1944",
+            "palabras": {
+              "texto": "última"
+            }
+          }
+        },
+        "c5-vigilado": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El Vesubio hoy",
+            "fichas": [
+              {
+                "texto": "En calma",
+                "dibujo": "reloj",
+                "en": 0
+              },
+              {
+                "texto": "Activo",
+                "dibujo": "volcan",
+                "palabra": "activo",
+                "resalta": true
+              },
+              {
+                "texto": "Vigilado",
+                "dibujo": "documento",
+                "palabra": "vigilado"
+              }
+            ]
+          }
+        },
+        "c5-comenta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Te habrías",
+              "ido o habrías",
+              "esperado?"
+            ],
+            "resalta": 2,
+            "insignia": "Cuéntalo en los comentarios",
+            "dibujo": "volcan",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-cierre": {
+          "plantilla": "tablero",
+          "datos": {
+            "personajes": [
+              "plinio_joven",
+              "plinio_viejo",
+              "rectina"
+            ],
+            "papeles": [
+              {
+                "foto": "File:Vesuvius seen from the forum of Pompeii (unknown date) - Guillaume Bodinier.jpg",
+                "pie": "El Vesubio desde el foro (Bodinier)"
+              }
+            ],
+            "titulo": "Suscríbete: hay más historias",
+            "palabras": {
+              "personajes": 0,
+              "papeles": 0.2,
+              "hilos": 0.5,
+              "titulo": 0.3
+            }
+          }
+        }
+      },
       "frases": [
         {
           "id": "f26",
-          "texto": "Cuando volvió la luz, Pompeya ya no estaba a la vista. La erupción había durado más de un día. Donde había una ciudad llena de ruido, quedaba un paisaje gris de ceniza."
+          "escena": "c5-oculta",
+          "texto": "Cuando volvió la luz, Pompeya ya no estaba a la vista. La erupción había durado más de un día. Donde había una ciudad llena de ruido, quedaba un paisaje gris de ceniza.",
+          "cortes": [
+            {
+              "escena": "c5-duracion",
+              "palabra": 11
+            },
+            {
+              "escena": "c5-gris",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f27",
-          "texto": "Unos 25 años después, el historiador Tácito le pidió a Plinio detalles sobre la muerte de su tío. Sus dos cartas de respuesta son el único relato de un testigo que se conserva."
+          "escena": "c5-tacito",
+          "texto": "Unos 25 años después, el historiador Tácito le pidió a Plinio detalles sobre la muerte de su tío. Sus dos cartas de respuesta son el único relato de un testigo que se conserva.",
+          "cortes": [
+            {
+              "escena": "c5-cartas",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f28",
-          "texto": "Las excavaciones comenzaron en 1748, impulsadas por Carlos de Borbón, rey de Nápoles y luego Carlos III de España. La ciudad enterrada empezó a salir a la luz."
+          "escena": "c5-fecha",
+          "texto": "Las excavaciones comenzaron en 1748, impulsadas por Carlos de Borbón, rey de Nápoles y luego Carlos III de España. La ciudad enterrada empezó a salir a la luz.",
+          "cortes": [
+            {
+              "escena": "c5-carlos",
+              "palabra": 6
+            },
+            {
+              "escena": "c5-luz",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f29",
-          "texto": "En 1863, el arqueólogo Giuseppe Fiorelli vertió yeso en los huecos que los cuerpos dejaron en la ceniza. Así aparecieron las siluetas de las víctimas, y desde entonces se han hecho algo más de cien moldes. En Pompeya se han hallado restos de más de mil personas."
+          "escena": "c5-fiorelli",
+          "texto": "En 1863, el arqueólogo Giuseppe Fiorelli vertió yeso en los huecos que los cuerpos dejaron en la ceniza. Así aparecieron las siluetas de las víctimas, y desde entonces se han hecho algo más de cien moldes. En Pompeya se han hallado restos de más de mil personas.",
+          "cortes": [
+            {
+              "escena": "c5-yeso",
+              "palabra": 10
+            },
+            {
+              "escena": "c5-cifras",
+              "palabra": 25
+            }
+          ]
         },
         {
           "id": "f30",
+          "escena": "c5-adivina",
           "texto": "Adivina: ¿el Vesubio está apagado? Piénsalo.",
           "interaccion": "adivina",
           "pausa_despues": 2.5
         },
         {
           "id": "f31",
-          "texto": "No. Su última erupción fue en 1944. Hoy está en calma, pero sigue siendo un volcán activo y vigilado."
+          "escena": "c5-1944",
+          "texto": "No. Su última erupción fue en 1944. Hoy está en calma, pero sigue siendo un volcán activo y vigilado.",
+          "cortes": [
+            {
+              "escena": "c5-vigilado",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f32",
+          "escena": "c5-comenta",
           "texto": "Ahora vuelve al principio: al ver la nube, ¿te habrías ido o habrías esperado? Cuéntalo en los comentarios, con tu razón. Y suscríbete para más historias contadas con fuentes.",
+          "cortes": [
+            {
+              "escena": "c5-cierre",
+              "palabra": 21
+            }
+          ],
           "interaccion": "comentar"
         }
       ]

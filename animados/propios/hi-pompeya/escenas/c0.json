@@ -1,0 +1,189 @@
+{
+ "capitulo": "c0",
+ "escenas": {
+  "c0-nube": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "Una nube",
+     "gigantesca"
+    ],
+    "todo_al_inicio": true,
+    "resalta": 1,
+    "insignia": "Imagina que sale de la montaña",
+    "dibujo": "volcan",
+    "palabra_dibujo": 0
+   }
+  },
+  "c0-decide": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "¿Huyes o esperas? Decide",
+    "fichas": [
+     {
+      "texto": "Huir de inmediato",
+      "dibujo": "derrumbe",
+      "en": 0
+     },
+     {
+      "texto": "Esperar a ver qué pasa",
+      "dibujo": "reloj",
+      "palabra": "esperas"
+     }
+    ]
+   }
+  },
+  "c0-anio": {
+   "plantilla": "cifra",
+   "datos": {
+    "cifra": "79",
+    "antes": "en el año",
+    "rotulo": "Miles ante esa misma decisión",
+    "dibujo": "calendario"
+   }
+  },
+  "c0-vesubio": {
+   "plantilla": "recorte",
+   "datos": {
+    "foto": "File:LeChevalierVolaire-MontVesuve.jpg",
+    "pie": "Volaire, siglo XVIII: otra erupción",
+    "insignia": "Bahía de Nápoles",
+    "titulo": "Despierta el Vesubio",
+    "palabras": {
+     "foto": 0,
+     "titulo": 0.1
+    }
+   }
+  },
+  "c0-sepultada": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "Pompeya,",
+     "sepultada"
+    ],
+    "todo_al_inicio": true,
+    "resalta": 1,
+    "insignia": "Una ciudad romana",
+    "dibujo": "derrumbe",
+    "palabra_dibujo": 0
+   }
+  },
+  "c0-diecisiete": {
+   "plantilla": "cifra",
+   "datos": {
+    "cifra": "17",
+    "unidad": "años",
+    "antes": "un muchacho de",
+    "rotulo": "lo vio desde el otro lado de la bahía"
+   }
+  },
+  "c0-escrito": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "Años después,",
+     "lo escribió"
+    ],
+    "todo_al_inicio": true,
+    "resalta": 1,
+    "insignia": "Un testigo",
+    "dibujo": "pluma",
+    "palabra_dibujo": 0
+   }
+  },
+  "c0-plinio": {
+   "plantilla": "personaje",
+   "datos": {
+    "personaje": "plinio_joven",
+    "anios": "17 años",
+    "pose": "pensar",
+    "rol": "El testigo",
+    "palabra_rol": 0
+   }
+  },
+  "c0-pruebas": {
+   "plantilla": "fichas",
+   "datos": {
+    "titulo": "Reconstruir ese último día",
+    "fichas": [
+     {
+      "texto": "Sus cartas",
+      "dibujo": "documento",
+      "en": 0
+     },
+     {
+      "texto": "Hallazgos arqueológicos",
+      "dibujo": "derrumbe",
+      "palabra": "hallado"
+     }
+    ]
+   }
+  },
+  "c0-juego": {
+   "plantilla": "titular",
+   "datos": {
+    "lineas": [
+     "Adivina,",
+     "vota",
+     "y decide"
+    ],
+    "todo_al_inicio": true,
+    "resalta": 2,
+    "insignia": "Tu parte en esta historia",
+    "dibujo": "balanza",
+    "palabra_dibujo": 0
+   }
+  }
+ },
+ "frases": [
+  {
+   "id": "f1",
+   "escena": "c0-nube",
+   "cortes": [
+    {
+     "escena": "c0-decide",
+     "palabra": 13
+    }
+   ]
+  },
+  {
+   "id": "f2",
+   "escena": "c0-anio",
+   "cortes": [
+    {
+     "escena": "c0-vesubio",
+     "palabra": 10
+    },
+    {
+     "escena": "c0-sepultada",
+     "palabra": 20
+    }
+   ]
+  },
+  {
+   "id": "f3",
+   "escena": "c0-diecisiete",
+   "cortes": [
+    {
+     "escena": "c0-escrito",
+     "palabra": 14
+    },
+    {
+     "escena": "c0-plinio",
+     "palabra": 21
+    }
+   ]
+  },
+  {
+   "id": "f4",
+   "escena": "c0-pruebas",
+   "cortes": [
+    {
+     "escena": "c0-juego",
+     "palabra": 19
+    }
+   ]
+  }
+ ]
+}

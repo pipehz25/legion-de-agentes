@@ -1,0 +1,42 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-quien": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "plinio_joven", "rol": "Escribió las cartas", "pose": "firmar", "expresion": "pensativo" },
+      "derecha": { "personaje": "plinio_viejo", "rol": "Salió con las naves", "pose": "senalar" },
+      "firma": "izquierda", "palabra_firma": "escribió" } },
+    "c4-amanecer": { "plantilla": "titular", "datos": { "lineas": ["Lo peor:", "al amanecer"], "resalta": 1, "todo_al_inicio": true, "calendario": { "arriba": "Día", "numero": "2", "abajo": "amanecer", "lado": "derecha", "en": 0 } } },
+    "c4-columna": { "plantilla": "recorte", "datos": { "foto": "File:LeChevalierVolaire-MontVesuve.jpg", "pie": "El Vesubio, por Volaire (siglo XVIII)", "insignia": "Otra erupción", "titulo": "La columna se derrumba", "texto": "Bajan gas y ceniza muy calientes, a gran velocidad", "palabras": { "texto": "bajaron" } } },
+    "c4-flujos": { "plantilla": "titular", "datos": { "lineas": ["Flujos", "piroclásticos"], "resalta": 1, "insignia": "Así los llaman los científicos", "dibujo": "volcan", "todo_al_inicio": true } },
+    "c4-orden": { "plantilla": "linea-tiempo", "datos": { "titulo": "Así llegó el peor momento", "actual": 2, "palabra_actual": "quienes", "hitos": [
+      { "anio": "Día 1", "texto": "La nube sobre la montaña" },
+      { "anio": "Horas", "texto": "Lluvia de piedra pómez" },
+      { "anio": "Día 2", "texto": "Corrientes de gas y ceniza" } ] } },
+    "c4-mito": { "plantilla": "fichas", "datos": { "titulo": "«Pompeya desapareció bajo ríos de lava»", "fichas": [
+      { "texto": "¿Mito?", "dibujo": "balanza", "en": 0 },
+      { "texto": "¿Realidad?", "dibujo": "volcan", "palabra": "realidad" } ] } },
+    "c4-veredicto": { "plantilla": "titular", "datos": { "lineas": ["Mito:", "allí no llegó", "la lava"], "resalta": 0, "insignia": "La respuesta", "dibujo": "volcan", "todo_al_inicio": true } },
+    "c4-capas": { "plantilla": "recorte", "datos": { "foto": "File:Via dell'Abbondanza. Pompeii 02.jpg", "pie": "Via dell'Abbondanza hoy, ya excavada", "insignia": "Pompeya", "titulo": "Bajo pómez y ceniza", "texto": "Así quedó enterrada la ciudad", "palabras": { "texto": "enterrada" } } },
+    "c4-victimas": { "plantilla": "fichas", "datos": { "titulo": "De qué murió la mayoría", "fichas": [
+      { "texto": "La ceniza", "dibujo": "lluvia", "en": 0 },
+      { "texto": "Los gases", "dibujo": "volcan", "palabra": "gases", "resalta": true } ] } },
+    "c4-herculano": { "plantilla": "recorte", "datos": { "foto": "File:Excavations Herculaneum.jpg", "pie": "Excavaciones de Herculano hoy", "insignia": "Herculano", "titulo": "La ciudad vecina", "texto": "Muchos buscaron refugio", "lado": "derecha", "palabras": { "texto": "muchas" } } },
+    "c4-bovedas": { "plantilla": "titular", "datos": { "lineas": ["Bóvedas", "para botes,", "en la orilla"], "resalta": 0, "insignia": "El refugio", "dibujo": "barco", "todo_al_inicio": true } },
+    "c4-esqueletos": { "plantilla": "cifra", "datos": { "valor": 300, "antes": "unos", "unidad": "esqueletos", "rotulo": "hallados en las bóvedas y la playa" } },
+    "c4-tio": { "plantilla": "personaje", "datos": { "personaje": "plinio_viejo", "expresion": "pensativo", "anios": "año 79", "rol": "Murió en la playa de Estabia", "palabra_rol": "playa" } },
+    "c4-causa": { "plantilla": "fichas", "datos": { "titulo": "¿Qué lo mató?", "fichas": [
+      { "texto": "Su sobrino: los gases", "dibujo": "pluma", "en": 0 },
+      { "texto": "Hoy: causa en discusión", "dibujo": "balanza", "palabra": "hoy", "resalta": true } ] } },
+    "c4-miseno": { "plantilla": "titular", "datos": { "lineas": ["En Miseno,", "huyen entre", "temblores"], "resalta": 2, "dibujo": "derrumbe", "todo_al_inicio": true } },
+    "c4-oscuridad": { "plantilla": "cita", "datos": { "personaje": "plinio_joven", "texto": "Una oscuridad como la de un cuarto cerrado y sin luz", "fuente": "Carta 6.20 a Tácito (traducción libre)" } }
+  },
+  "frases": [
+    { "id": "f20", "escena": "c4-quien", "cortes": [{ "escena": "c4-amanecer", "palabra": 11 }] },
+    { "id": "f21", "escena": "c4-columna", "cortes": [{ "escena": "c4-flujos", "palabra": 17 }, { "escena": "c4-orden", "palabra": 23 }] },
+    { "id": "f22", "escena": "c4-mito", "pausa_despues": 3 },
+    { "id": "f22b", "escena": "c4-veredicto", "cortes": [{ "escena": "c4-capas", "palabra": 6 }, { "escena": "c4-victimas", "palabra": 17 }] },
+    { "id": "f23", "escena": "c4-herculano", "cortes": [{ "escena": "c4-bovedas", "palabra": 8 }, { "escena": "c4-esqueletos", "palabra": 17 }] },
+    { "id": "f24", "escena": "c4-tio", "cortes": [{ "escena": "c4-causa", "palabra": 14 }] },
+    { "id": "f25", "escena": "c4-miseno", "cortes": [{ "escena": "c4-oscuridad", "palabra": 10 }] }
+  ]
+}

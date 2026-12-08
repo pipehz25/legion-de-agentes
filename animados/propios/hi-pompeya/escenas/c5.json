@@ -1,0 +1,46 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-oculta": { "plantilla": "titular", "datos": { "lineas": ["Pompeya", "ya no estaba", "a la vista"], "resalta": 0, "dibujo": "montana", "todo_al_inicio": true } },
+    "c5-duracion": { "plantilla": "cifra", "datos": { "valor": 1, "antes": "más de", "unidad": "día", "rotulo": "duró la erupción", "dibujo": "reloj", "contar": false } },
+    "c5-gris": { "plantilla": "fichas", "datos": { "titulo": "El antes y el después", "fichas": [
+      { "texto": "Antes: ciudad con ruido", "dibujo": "bandera", "en": 0 },
+      { "texto": "Después: paisaje gris", "dibujo": "montana", "palabra": "quedaba", "resalta": true } ] } },
+    "c5-tacito": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "nombre": "Tácito", "rol": "Historiador: pide detalles", "peinado": "corto", "pelo": "#6b5a48", "piel": "#d2a07a", "ropa": "#4f5d6b", "cuello": "ninguno", "pose": "pensar", "expresion": "pensativo" },
+      "derecha": { "personaje": "plinio_joven", "rol": "Responde unos 25 años después", "pose": "firmar", "expresion": "serio" },
+      "firma": "derecha", "palabra_firma": "pidió" } },
+    "c5-cartas": { "plantilla": "cifra", "datos": { "valor": 2, "unidad": "cartas", "rotulo": "único relato de un testigo que queda", "dibujo": "pluma", "contar": false } },
+    "c5-fecha": { "plantilla": "linea-tiempo", "datos": { "titulo": "La ciudad enterrada", "actual": 1, "palabra_actual": "comenzaron", "hitos": [
+      { "anio": "79", "texto": "El Vesubio sepulta Pompeya" },
+      { "anio": "1748", "texto": "Empiezan las excavaciones" },
+      { "anio": "1863", "texto": "Moldes de yeso" } ] } },
+    "c5-carlos": { "plantilla": "recorte", "datos": { "foto": "File:Charles III of Spain high resolution.jpg", "pie": "Carlos III, retrato de época", "insignia": "El impulsor", "titulo": "Carlos de Borbón", "texto": "Rey de Nápoles y luego Carlos III de España", "palabras": { "texto": "rey" } } },
+    "c5-luz": { "plantilla": "titular", "datos": { "lineas": ["La ciudad", "enterrada", "vuelve a la luz"], "resalta": 2, "dibujo": "montana", "todo_al_inicio": true } },
+    "c5-fiorelli": { "plantilla": "personaje", "datos": { "personaje": "fiorelli", "anios": "1863", "rol": "Arqueólogo: probó con yeso", "palabra_anios": "1863", "palabra_rol": 0.2 } },
+    "c5-yeso": { "plantilla": "fichas", "datos": { "titulo": "La idea de Fiorelli", "fichas": [
+      { "texto": "Verter yeso", "dibujo": "lluvia", "en": 0 },
+      { "texto": "En huecos de la ceniza", "dibujo": "montana", "palabra": "huecos" },
+      { "texto": "Aparecen las siluetas", "dibujo": "documento", "palabra": "siluetas", "resalta": true } ] } },
+    "c5-cifras": { "plantilla": "cifra", "datos": { "titulo": "Lo que se ha encontrado en Pompeya", "barras": false, "cifras": [
+      { "valor": 100, "unidad": "moldes", "rotulo": "algo más de cien", "en": 0 },
+      { "valor": 1000, "unidad": "personas", "rotulo": "restos de más de mil", "palabra": "restos", "resalta": true } ] } },
+    "c5-adivina": { "plantilla": "titular", "datos": { "lineas": ["¿El Vesubio", "está", "apagado?"], "resalta": 2, "insignia": "Adivina antes de que lo diga", "dibujo": "volcan", "todo_al_inicio": true } },
+    "c5-1944": { "plantilla": "recorte", "datos": { "foto": "File:Vesuvius eruption 1944.jpg", "pie": "El Vesubio en erupción, 1944", "insignia": "1944", "titulo": "No está apagado", "texto": "Su última erupción fue en 1944", "palabras": { "texto": "última" } } },
+    "c5-vigilado": { "plantilla": "fichas", "datos": { "titulo": "El Vesubio hoy", "fichas": [
+      { "texto": "En calma", "dibujo": "reloj", "en": 0 },
+      { "texto": "Activo", "dibujo": "volcan", "palabra": "activo", "resalta": true },
+      { "texto": "Vigilado", "dibujo": "documento", "palabra": "vigilado" } ] } },
+    "c5-comenta": { "plantilla": "titular", "datos": { "lineas": ["¿Te habrías", "ido o habrías", "esperado?"], "resalta": 2, "insignia": "Cuéntalo en los comentarios", "dibujo": "volcan", "todo_al_inicio": true } },
+    "c5-cierre": { "plantilla": "tablero", "datos": { "personajes": ["plinio_joven", "plinio_viejo", "rectina"], "papeles": [{ "foto": "File:Vesuvius seen from the forum of Pompeii (unknown date) - Guillaume Bodinier.jpg", "pie": "El Vesubio desde el foro (Bodinier)" }], "titulo": "Suscríbete: hay más historias", "palabras": { "personajes": 0, "papeles": 0.2, "hilos": 0.5, "titulo": 0.3 } } }
+  },
+  "frases": [
+    { "id": "f26", "escena": "c5-oculta", "cortes": [{ "escena": "c5-duracion", "palabra": 11 }, { "escena": "c5-gris", "palabra": 19 }] },
+    { "id": "f27", "escena": "c5-tacito", "cortes": [{ "escena": "c5-cartas", "palabra": 18 }] },
+    { "id": "f28", "escena": "c5-fecha", "cortes": [{ "escena": "c5-carlos", "palabra": 6 }, { "escena": "c5-luz", "palabra": 19 }] },
+    { "id": "f29", "escena": "c5-fiorelli", "cortes": [{ "escena": "c5-yeso", "palabra": 10 }, { "escena": "c5-cifras", "palabra": 25 }] },
+    { "id": "f30", "escena": "c5-adivina", "pausa_despues": 2.5 },
+    { "id": "f31", "escena": "c5-1944", "cortes": [{ "escena": "c5-vigilado", "palabra": 7 }] },
+    { "id": "f32", "escena": "c5-comenta", "cortes": [{ "escena": "c5-cierre", "palabra": 21 }] }
+  ]
+}
