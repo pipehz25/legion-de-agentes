@@ -45,21 +45,25 @@ No se gasta voz ni se produce en A: se espera el visto bueno.
 
 ## B. Producir
 1. Lee el encargo y su formato. Si el encargo está `analizando`, dilo y para. Si está `esperando-ok`, pasa a `produciendo` (producir es el visto bueno). Lee la cabecera del formato: `tipo`, `orientacion`, `caracteres_max`, `voz_velocidad`, `pausa`, `musica` y `tema_visual`.
-2. **Cuántos:** el número de `$ARGUMENTS` (por defecto 1; como máximo 5 si es `short` y 2 si es `largo`). **Cuáles:** los ids que traiga o los siguientes `propuesto`. Si no quedan, lanza Agent `subagent_type: narrador`, `model: "sonnet"` con `Encargo: temas encargo <id> 5.` y sigue con los nuevos.
+2. **Cuántos:** el número de `$ARGUMENTS` (por defecto 1; como máximo 5 si es `short`, 2 si es `largo` y 1 si el largo pasa de 10 min). **Cuáles:** los ids que traiga o los siguientes `propuesto`. Si no quedan, lanza Agent `subagent_type: narrador`, `model: "sonnet"` con `Encargo: temas encargo <id> 5.` y sigue con los nuevos.
 3. **Retomar:** primero los temas del encargo `en-produccion` con el `pc` de esta PC; continúa cada uno desde el paso que le falte. Cuentan dentro del número.
 4. **Apartar:** pon los temas en `en-produccion` con `"pc"`, haz commit y push de `encargos.json` y solo entonces sigue. Si el push choca: pull, vuelve a mirar y toma otros.
 5. **Guiones:** un Agent `subagent_type: narrador`, `model: "sonnet"`. Prompt:
    - **short:** `Encargo: guiones short <ids> del encargo <id>. Formato: animados/contenido/formatos/<slug>.md, al pie de la letra (manda sobre short-historia.md y NARRADOR.md §3 en estructura, medidas y estilo; no sobre tus reglas). "motor": "<motor>", "voz": "<voz>", "modelo_voz": "<modelo_voz>" (si la PC lo trae), velocidad y pausa del formato, "tope_caracteres": 50, estilo.tema <tema_visual del formato o el de la PC> con paleta propia, publicacion.redes completo y "sonido": { "efectos": [...] } del catálogo en sus palabras. Corre producir.mjs --sin-render para validar sin generar voz (si se detiene por el tope, es lo esperado). No generes voz ni subas el tope. No edites encargos.json ni temas.json: di en el resumen el estado de cada uno.`
-   - **largo:** un Agent por tema, en el mismo mensaje: `Encargo: largo <tema-id> del encargo <id>. Formato: animados/contenido/formatos/<slug>.md (manda sobre D-15 en duración, estructura y estilo). Tema visual: <tema>. Voz: motor <motor>, voz <voz>, modelo_voz <modelo_voz>. Otro agente trabaja en paralelo: no edites temas.json ni encargos.json.`
+   - **largo:** un Agent por tema, en el mismo mensaje: `Encargo: largo <tema-id> del encargo <id>. Formato: animados/contenido/formatos/<slug>.md (manda sobre D-15 en duración, estructura y estilo: las palabras, caracteres_max y el número de capítulos salen de su cabecera, con capítulos de 1,5 a 2,5 min y c0 como gancho; cuenta palabras y caracteres con un comando). Tema visual: <tema>. Voz: motor <motor>, voz <voz>, modelo_voz <modelo_voz>. Otro agente trabaja en paralelo: no edites temas.json ni encargos.json.`
 6. **Voz** (una sola vez por video). Sigue el paso 3 de `.claude/skills/turno-shorts/SKILL.md` (short) o de `.claude/skills/turno-narrador/SKILL.md` (largo):
    - revisa que no haya BOM ni acentos rotos;
    - mira el saldo con el tope en 50; si no alcanza, el tema queda `en-produccion` y lo dices;
    - sube el tope con **sed**, genera y vuelve a dejarlo en 50.
 
-   El tope es `caracteres_max` del formato más un 10 %. Si un short pasa de 59,5 s, recorta como dice turno-shorts.
+   El tope es `caracteres_max` del formato más un 10 %. Si un short pasa de 59,5 s, recorta como dice turno-shorts. Un largo de 15 min son unos 13.000 caracteres, y con AI33 unos 14.500 créditos: mira que el saldo alcance para el video entero antes de empezar.
 7. **Escenas, render y paquete de YouTube:**
    - **short:** el paso 4 de turno-shorts (`Encargo: terminar shorts <ids>...`), con `Formato: animados/contenido/formatos/<slug>.md.` al final del prompt.
-   - **largo:** los pasos 4 y 5.1 a 5.4 de turno-narrador (escenas en dos mitades, unir, `producir.mjs`, 6 cuadros revisados y `youtube <id>`), con `Formato: ...` en cada prompt de escenas.
+   - **largo:** los pasos 4 y 5.1 a 5.4 de turno-narrador (escenas, unir, `producir.mjs`, cuadros revisados y `youtube <id>`), con `Formato: ...` en cada prompt de escenas. Cambia el reparto de escenas según la duración que diga `tiempos.json`:
+     - hasta 8 min: dos mitades, como en turno-narrador;
+     - de 8 a 20 min: grupos de capítulos de unos 3,5 min cada uno (15 min son 4 grupos), con copias `-tmp-a`, `-tmp-b`, `-tmp-c`... Lánzalos de 2 en 2, porque la PC tiene poca RAM y cada uno renderiza pruebas.
+
+     El render final tarda unos 2 min por cada minuto de video (15 min de video son unos 30 de render). Revisa 6 cuadros en un largo normal y 10 en uno de más de 10 min.
 
    El paquete de YouTube es obligatorio (D-22). Sale privado.
 8. **Entregar:**
