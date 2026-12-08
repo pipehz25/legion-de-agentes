@@ -20,17 +20,61 @@
   "sonido": {
     "musica": "historia-intriga",
     "efectos": [
-      { "frase": "f2", "palabra": "guárdala", "efecto": "tension" },
-      { "frase": "f8", "palabra": "vales", "efecto": "papel" },
-      { "frase": "f9", "palabra": "pliego", "efecto": "pluma" },
-      { "frase": "f14", "palabra": "dieciséis", "efecto": "cifra" },
-      { "frase": "f15b", "palabra": "Heroica", "efecto": "sello" },
-      { "frase": "f19", "palabra": "sitio", "efecto": "sello" },
-      { "frase": "f20", "palabra": "soldados", "efecto": "pasos" },
-      { "frase": "f22", "palabra": "plazo", "efecto": "latido" },
-      { "frase": "f27", "palabra": "mil", "efecto": "revelacion" },
-      { "frase": "f33", "palabra": "Gaitán", "efecto": "ding" },
-      { "frase": "f35", "palabra": "Cien", "efecto": "papel" }
+      {
+        "frase": "f2",
+        "palabra": "guárdala",
+        "efecto": "tension"
+      },
+      {
+        "frase": "f8",
+        "palabra": "vales",
+        "efecto": "papel"
+      },
+      {
+        "frase": "f9",
+        "palabra": "pliego",
+        "efecto": "pluma"
+      },
+      {
+        "frase": "f14",
+        "palabra": "dieciséis",
+        "efecto": "cifra"
+      },
+      {
+        "frase": "f15b",
+        "palabra": "Heroica",
+        "efecto": "sello"
+      },
+      {
+        "frase": "f19",
+        "palabra": "sitio",
+        "efecto": "sello"
+      },
+      {
+        "frase": "f20",
+        "palabra": "soldados",
+        "efecto": "pasos"
+      },
+      {
+        "frase": "f22",
+        "palabra": "plazo",
+        "efecto": "latido"
+      },
+      {
+        "frase": "f27",
+        "palabra": "mil",
+        "efecto": "revelacion"
+      },
+      {
+        "frase": "f33",
+        "palabra": "Gaitán",
+        "efecto": "ding"
+      },
+      {
+        "frase": "f35",
+        "palabra": "Cien",
+        "efecto": "papel"
+      }
     ]
   },
   "miniatura": {
@@ -194,24 +238,208 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-mapa": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -75.5,
+                  8.5
+                ],
+                "ancho": 22
+              },
+              {
+                "centro": [
+                  -74.4,
+                  10.6
+                ],
+                "ancho": 8,
+                "en": 0.35,
+                "dur": 1.6
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.3,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Ciénaga",
+                "lugar": [
+                  -74.25,
+                  11.01
+                ],
+                "lado": "derecha",
+                "tam": 46,
+                "palabra": "pueblo"
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Mar Caribe",
+                "lugar": [
+                  -75.4,
+                  11.35
+                ],
+                "estilo": "mar",
+                "en": 0
+              }
+            ],
+            "cartela": {
+              "titulo": "Diciembre de 1928",
+              "sub": "Caribe colombiano",
+              "en": 0
+            }
+          }
+        },
+        "c0-fecha": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El ejército",
+              "contra los",
+              "huelguistas"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true,
+            "insignia": "Ciénaga, Magdalena",
+            "calendario": {
+              "arriba": "Diciembre",
+              "numero": "6",
+              "abajo": "1928",
+              "lado": "izquierda",
+              "en": 0
+            }
+          }
+        },
+        "c0-cuantas": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "¿?",
+            "antes": "casi un siglo después",
+            "rotulo": "No se sabe cuántas personas murieron",
+            "dibujo": "balanza"
+          }
+        },
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Por qué es",
+              "tan difícil",
+              "saberlo?"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true,
+            "insignia": "Piensa tu respuesta y guárdala",
+            "dibujo": "reloj",
+            "palabra_dibujo": 0
+          }
+        },
+        "c0-veras": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que vas a ver",
+            "fichas": [
+              {
+                "texto": "Qué pedían",
+                "dibujo": "documento",
+                "en": 0
+              },
+              {
+                "texto": "Qué pasó esa noche",
+                "dibujo": "reloj",
+                "palabra": "pasó"
+              },
+              {
+                "texto": "Cifras que no coinciden",
+                "dibujo": "balanza",
+                "palabra": "cifras",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-familias": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Detrás de cada",
+              "número hay",
+              "familias"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true,
+            "insignia": "Con respeto por las víctimas"
+          }
+        },
+        "c0-participa": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Tú también participas",
+            "fichas": [
+              {
+                "texto": "Adivinar",
+                "dibujo": "reloj",
+                "en": 0
+              },
+              {
+                "texto": "¿Mito o realidad?",
+                "dibujo": "balanza",
+                "palabra": "votar"
+              },
+              {
+                "texto": "Responder antes que yo",
+                "dibujo": "pluma",
+                "palabra": "responder"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "En diciembre de 1928, en un pueblo del Caribe colombiano, el ejército disparó contra una multitud de trabajadores en huelga. Casi un siglo después, nadie sabe con certeza cuántas personas murieron."
+          "escena": "c0-mapa",
+          "texto": "En diciembre de 1928, en un pueblo del Caribe colombiano, el ejército disparó contra una multitud de trabajadores en huelga. Casi un siglo después, nadie sabe con certeza cuántas personas murieron.",
+          "cortes": [
+            {
+              "escena": "c0-fecha",
+              "palabra": 10
+            },
+            {
+              "escena": "c0-cuantas",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f2",
+          "escena": "c0-pregunta",
           "texto": "¿Por qué crees que es tan difícil saberlo? Piensa una respuesta y guárdala.",
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f3",
-          "texto": "Hoy vas a ver qué pedían, qué pasó esa noche y por qué las cifras no coinciden. Lo contamos con cuidado, porque detrás de cada número hay familias."
+          "escena": "c0-veras",
+          "texto": "Hoy vas a ver qué pedían, qué pasó esa noche y por qué las cifras no coinciden. Lo contamos con cuidado, porque detrás de cada número hay familias.",
+          "cortes": [
+            {
+              "escena": "c0-familias",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f4",
+          "escena": "c0-participa",
           "texto": "Y vas a participar: adivinar, votar entre mito y realidad, y responder antes que yo."
         }
       ]
@@ -219,38 +447,327 @@
     {
       "id": "c1",
       "titulo": "La tierra del banano",
-      "escenas": {},
+      "escenas": {
+        "c1-zona": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74.5,
+                  10.5
+                ],
+                "ancho": 9
+              },
+              {
+                "centro": [
+                  -74.25,
+                  10.85
+                ],
+                "ancho": 4.6,
+                "en": 0.15,
+                "dur": 2
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.28,
+                "en": 0
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -74.19,
+                    10.52
+                  ],
+                  [
+                    -74.19,
+                    10.59
+                  ],
+                  [
+                    -74.16,
+                    10.76
+                  ],
+                  [
+                    -74.25,
+                    11.01
+                  ],
+                  [
+                    -74.2,
+                    11.23
+                  ]
+                ],
+                "estilo": "tren",
+                "en": 0.25,
+                "dur": 2
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Santa Marta",
+                "lugar": [
+                  -74.2,
+                  11.23
+                ],
+                "lado": "derecha",
+                "tam": 40,
+                "palabra": "Santa"
+              },
+              {
+                "texto": "Ciénaga",
+                "lugar": [
+                  -74.25,
+                  11.01
+                ],
+                "lado": "izquierda",
+                "tam": 40,
+                "en": 0.1
+              }
+            ],
+            "cartela": {
+              "titulo": "La zona bananera",
+              "sub": "Magdalena, Colombia",
+              "en": 0
+            }
+          }
+        },
+        "c1-tren": {
+          "plantilla": "vehiculo",
+          "datos": {
+            "tipo": "tren",
+            "anio": "1928",
+            "rotulo": "United Fruit Company",
+            "detalle": "Empresa de Estados Unidos",
+            "palabras": {
+              "anio": 0,
+              "entra": 0,
+              "rotulo": "United",
+              "detalle": "Company"
+            }
+          }
+        },
+        "c1-miles": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "obrero",
+            "nombre": "Miles de manos",
+            "pose": "jarras",
+            "cuello": "ninguno",
+            "anios": "1928",
+            "rol": "Trabajaban en las plantaciones",
+            "palabra_rol": "trabajaban"
+          }
+        },
+        "c1-contratistas": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "compañía",
+                "palabra": "Muchas"
+              },
+              {
+                "texto": "contratista",
+                "palabra": "contrato"
+              },
+              {
+                "texto": "trabajador",
+                "palabra": "llegaban"
+              }
+            ]
+          }
+        },
+        "c1-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Además de",
+              "dinero, ¿con",
+              "qué pagaban?"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true,
+            "insignia": "Adivina antes de que lo diga",
+            "dibujo": "reloj",
+            "palabra_dibujo": 0
+          }
+        },
+        "c1-incognita": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "¿?",
+            "antes": "algo que se cambiaba",
+            "rotulo": "en las tiendas ligadas a la empresa"
+          }
+        },
+        "c1-vales": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Comisariato cienaga.jpg",
+            "pie": "Comisariato de la United Fruit, 1928",
+            "insignia": "Ciénaga, 1928",
+            "titulo": "Se pagaba con vales",
+            "texto": "Papeles para comprar en los comisariatos",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0.05,
+              "texto": "papeles"
+            }
+          }
+        },
+        "c1-pliego": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Un pliego",
+              "de nueve",
+              "peticiones"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "insignia": "Lo aprobó el sindicato en Ciénaga",
+            "calendario": {
+              "arriba": "Octubre",
+              "numero": "6",
+              "abajo": "1928",
+              "lado": "derecha",
+              "en": 0
+            }
+          }
+        },
+        "c1-peticiones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Entre las nueve peticiones",
+            "fichas": [
+              {
+                "texto": "Contratos directos",
+                "dibujo": "pluma",
+                "en": 0
+              },
+              {
+                "texto": "Seguro colectivo",
+                "dibujo": "documento",
+                "palabra": "seguro"
+              },
+              {
+                "texto": "Fin de los vales",
+                "dibujo": "moneda",
+                "palabra": "fin"
+              },
+              {
+                "texto": "Mejor vivienda y salud",
+                "dibujo": "balanza",
+                "palabra": "mejores"
+              }
+            ]
+          }
+        },
+        "c1-exageradas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Te parecen",
+              "exageradas?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "insignia": "Respóndelo en voz alta",
+            "dibujo": "balanza",
+            "palabra_dibujo": 0
+          }
+        },
+        "c1-respuesta": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "También pedían",
+            "fichas": [
+              {
+                "texto": "Pago semanal",
+                "dibujo": "calendario",
+                "en": 0
+              },
+              {
+                "texto": "Mejor hospital",
+                "dibujo": "balanza",
+                "palabra": "mejor"
+              },
+              {
+                "texto": "La empresa no negoció",
+                "dibujo": "documento",
+                "palabra": "compañía",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
-          "texto": "Todo ocurre en la zona bananera del Magdalena, cerca de Santa Marta. Allí mandaba en el negocio una compañía de Estados Unidos: la United Fruit Company, que sacaba la fruta en tren hacia el mar."
+          "escena": "c1-zona",
+          "texto": "Todo ocurre en la zona bananera del Magdalena, cerca de Santa Marta. Allí mandaba en el negocio una compañía de Estados Unidos: la United Fruit Company, que sacaba la fruta en tren hacia el mar.",
+          "cortes": [
+            {
+              "escena": "c1-tren",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f6",
-          "texto": "Miles de personas trabajaban en las plantaciones. Muchas no tenían un contrato directo con la compañía, sino que llegaban a través de contratistas."
+          "escena": "c1-miles",
+          "texto": "Miles de personas trabajaban en las plantaciones. Muchas no tenían un contrato directo con la compañía, sino que llegaban a través de contratistas.",
+          "cortes": [
+            {
+              "escena": "c1-contratistas",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f7",
+          "escena": "c1-adivina",
           "texto": "Adivina antes de que lo diga: además de dinero, ¿con qué podían pagarles, algo que se cambiaba en las tiendas ligadas a la empresa?",
+          "cortes": [
+            {
+              "escena": "c1-incognita",
+              "palabra": 13
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f8",
+          "escena": "c1-vales",
           "texto": "Con vales. Eran papeles para comprar en los comisariatos, y los trabajadores querían acabar con ellos."
         },
         {
           "id": "f9",
-          "texto": "El seis de octubre de 1928, el sindicato aprobó en Ciénaga un pliego de nueve peticiones. Entre ellas: contratos directos, seguro colectivo, fin de los vales y mejores condiciones de vivienda y salud."
+          "escena": "c1-pliego",
+          "texto": "El seis de octubre de 1928, el sindicato aprobó en Ciénaga un pliego de nueve peticiones. Entre ellas: contratos directos, seguro colectivo, fin de los vales y mejores condiciones de vivienda y salud.",
+          "cortes": [
+            {
+              "escena": "c1-peticiones",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f10",
+          "escena": "c1-exageradas",
           "texto": "¿Te parecen peticiones exageradas? Respóndelo en voz alta.",
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f11",
+          "escena": "c1-respuesta",
           "texto": "También pedían el pago semanal y un mejor servicio de hospital. La compañía no aceptó negociar."
         }
       ]
@@ -258,38 +775,356 @@
     {
       "id": "c2",
       "titulo": "La huelga",
-      "escenas": {},
+      "escenas": {
+        "c2-inicio": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Comienza",
+              "la huelga"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "insignia": "El corte de banano se detuvo",
+            "calendario": {
+              "arriba": "Noviembre",
+              "numero": "12",
+              "abajo": "1928",
+              "lado": "izquierda",
+              "en": 0
+            }
+          }
+        },
+        "c2-cuantos": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "¿?",
+            "antes": "adivina",
+            "rotulo": "trabajadores pararon"
+          }
+        },
+        "c2-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Cuántos pararon?",
+            "fichas": [
+              {
+                "texto": "Cerca de 500",
+                "dibujo": "reloj",
+                "en": 0
+              },
+              {
+                "texto": "Cerca de 5.000",
+                "dibujo": "balanza",
+                "palabra": "cinco"
+              },
+              {
+                "texto": "Muchos más",
+                "dibujo": "documento",
+                "palabra": "muchos"
+              }
+            ]
+          }
+        },
+        "c2-calculos": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Muchos más: los cálculos no coinciden",
+            "barras": true,
+            "cifras": [
+              {
+                "valor": 16000,
+                "unidad": "huelguistas",
+                "rotulo": "El cálculo bajo: unos 16.000",
+                "en": 0.02
+              },
+              {
+                "valor": 30000,
+                "moneda": "+",
+                "contar": false,
+                "unidad": "huelguistas",
+                "rotulo": "El alto: más de 30.000",
+                "palabra": "treinta",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-abadia": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "abadia",
+            "anios": "1928",
+            "rol": "Lo trató como asunto de orden público",
+            "palabra_rol": "trató"
+          }
+        },
+        "c2-cortes": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Carlos Cortés Vargas.png",
+            "pie": "Cortés Vargas, diciembre de 1928",
+            "insignia": "Envió tropas",
+            "titulo": "General Cortés Vargas",
+            "texto": "Al mando de las tropas",
+            "lado": "derecha",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0,
+              "texto": "general"
+            }
+          }
+        },
+        "c2-heroica": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La llamada",
+              "Ley Heroica"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "insignia": "Aprobada por el Congreso en 1928",
+            "dibujo": "documento",
+            "palabra_dibujo": 0
+          }
+        },
+        "c2-agitacion": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "ley",
+                "palabra": "pensada"
+              },
+              {
+                "texto": "frenar",
+                "palabra": "frenar"
+              },
+              {
+                "texto": "agitación",
+                "palabra": "agitación"
+              }
+            ]
+          }
+        },
+        "c2-semanas": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74.25,
+                  10.85
+                ],
+                "ancho": 4.6
+              },
+              {
+                "centro": [
+                  -74.22,
+                  10.95
+                ],
+                "ancho": 3.6,
+                "en": 0.3,
+                "dur": 3
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.28,
+                "en": 0
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -74.19,
+                    10.52
+                  ],
+                  [
+                    -74.19,
+                    10.59
+                  ],
+                  [
+                    -74.16,
+                    10.76
+                  ],
+                  [
+                    -74.25,
+                    11.01
+                  ],
+                  [
+                    -74.2,
+                    11.23
+                  ]
+                ],
+                "estilo": "discontinua",
+                "color": "alerta",
+                "en": 0.05,
+                "dur": 1.5
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Santa Marta",
+                "lugar": [
+                  -74.2,
+                  11.23
+                ],
+                "lado": "derecha",
+                "en": 0
+              },
+              {
+                "texto": "Ciénaga",
+                "lugar": [
+                  -74.25,
+                  11.01
+                ],
+                "lado": "izquierda",
+                "en": 0
+              }
+            ],
+            "cartela": {
+              "titulo": "Pasan las semanas",
+              "sub": "El ambiente se pone tenso",
+              "en": 0
+            },
+            "fichas": [
+              {
+                "titulo": "Fruta",
+                "texto": "no salía",
+                "lugar": "abajo-izquierda",
+                "palabra": "fruta"
+              },
+              {
+                "titulo": "Pérdidas",
+                "texto": "para la empresa",
+                "lugar": "abajo-derecha",
+                "palabra": "perdía"
+              }
+            ]
+          }
+        },
+        "c2-voto": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "«Fueron unos pocos agitadores»",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "balanza",
+                "en": 0
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "documento",
+                "palabra": "realidad"
+              }
+            ]
+          }
+        },
+        "c2-mito": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Veredicto:",
+              "es un mito"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "insignia": "Pararon miles de personas",
+            "dibujo": "balanza",
+            "palabra_dibujo": 0
+          }
+        },
+        "c2-apoyo": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Y la zona apoyó la huelga",
+            "fichas": [
+              {
+                "texto": "Comerciantes",
+                "dibujo": "balanza",
+                "en": 0
+              },
+              {
+                "texto": "Pequeños productores",
+                "dibujo": "documento",
+                "palabra": "pequeños"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f12",
+          "escena": "c2-inicio",
           "texto": "El doce de noviembre comenzó la huelga, y el corte de banano se detuvo."
         },
         {
           "id": "f13",
+          "escena": "c2-cuantos",
           "texto": "Adivina cuántos trabajadores pararon: ¿cerca de quinientos, cerca de cinco mil, o muchos más?",
+          "cortes": [
+            {
+              "escena": "c2-opciones",
+              "palabra": 4
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f14",
+          "escena": "c2-calculos",
           "texto": "Muchos más. Los cálculos van desde unos dieciséis mil hasta más de treinta mil. Fue una movilización enorme para la Colombia de la época.",
           "interaccion": "revela-cifra"
         },
         {
           "id": "f15",
-          "texto": "El gobierno de Miguel Abadía Méndez la trató como un problema de orden público, y envió tropas al mando del general Carlos Cortés Vargas."
+          "escena": "c2-abadia",
+          "texto": "El gobierno de Miguel Abadía Méndez la trató como un problema de orden público, y envió tropas al mando del general Carlos Cortés Vargas.",
+          "cortes": [
+            {
+              "escena": "c2-cortes",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f15b",
-          "texto": "Ese mismo año, el Congreso había aprobado la llamada Ley Heroica, pensada para frenar lo que el gobierno veía como agitación revolucionaria."
+          "escena": "c2-heroica",
+          "texto": "Ese mismo año, el Congreso había aprobado la llamada Ley Heroica, pensada para frenar lo que el gobierno veía como agitación revolucionaria.",
+          "cortes": [
+            {
+              "escena": "c2-agitacion",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f16",
+          "escena": "c2-semanas",
           "texto": "Pasaban las semanas, la fruta no salía y la compañía perdía dinero. El ambiente se volvía cada vez más tenso."
         },
         {
           "id": "f17",
+          "escena": "c2-voto",
           "texto": "Hora de votar. ¿Mito o realidad? «La huelga la hicieron unos pocos agitadores aislados.» Mito: pararon miles de personas, y comerciantes y pequeños productores de la zona la apoyaron.",
+          "cortes": [
+            {
+              "escena": "c2-mito",
+              "palabra": 14
+            },
+            {
+              "escena": "c2-apoyo",
+              "palabra": 19
+            }
+          ],
           "interaccion": "mito-realidad"
         }
       ]
@@ -297,128 +1132,1520 @@
     {
       "id": "c3",
       "titulo": "La noche en Ciénaga",
-      "escenas": {},
+      "escenas": {
+        "c3-mapa": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74.4,
+                  9.9
+                ],
+                "ancho": 11
+              },
+              {
+                "centro": [
+                  -74.15,
+                  10.9
+                ],
+                "ancho": 3.6,
+                "palabra": "reunió",
+                "dur": 1.4
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.35,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Ciénaga",
+                "lugar": [
+                  -74.25,
+                  11
+                ],
+                "lado": "izquierda",
+                "tam": 54,
+                "palabra": "Ciénaga"
+              }
+            ],
+            "cartela": {
+              "titulo": "5 de diciembre de 1928",
+              "sub": "Una multitud junto a la estación"
+            },
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -74.22,
+                    11.14
+                  ],
+                  [
+                    -74.25,
+                    11
+                  ],
+                  [
+                    -74.15,
+                    10.78
+                  ],
+                  [
+                    -74.18,
+                    10.58
+                  ],
+                  [
+                    -74.19,
+                    10.45
+                  ]
+                ],
+                "estilo": "tren",
+                "grosor": 9,
+                "dur": 1.6,
+                "movil": "tren",
+                "palabra": "estación"
+              }
+            ],
+            "montes": {
+              "puntos": [
+                [
+                  -73.75,
+                  10.92
+                ],
+                [
+                  -73.6,
+                  10.78
+                ],
+                [
+                  -73.45,
+                  10.94
+                ]
+              ],
+              "tam": 44,
+              "en": 0.05
+            },
+            "rotulos": [
+              {
+                "texto": "Mar Caribe",
+                "lugar": [
+                  -74.75,
+                  11.3
+                ],
+                "estilo": "mar",
+                "tam": 44,
+                "en": 0
+              }
+            ]
+          }
+        },
+        "c3-espera": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "obrero",
+            "nombre": "En la estación",
+            "rol": "Esperan noticias de un posible acuerdo",
+            "anios": "Ciénaga",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "palabra_anios": "Esperaban",
+            "palabra_rol": "noticias",
+            "cuello": "ninguno"
+          }
+        },
+        "c3-sitio": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Estado de",
+              "sitio"
+            ],
+            "resalta": 1,
+            "insignia": "Provincia de Santa Marta",
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Dic",
+              "numero": "5",
+              "abajo": "1928",
+              "lado": "derecha",
+              "en": 0
+            }
+          }
+        },
+        "c3-mando": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Carlos Cortés Vargas.png",
+            "pie": "Cortés Vargas, diciembre de 1928",
+            "insignia": "5 de diciembre",
+            "titulo": "El mando, al general",
+            "texto": "Cortés Vargas, a cargo",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0.1,
+              "texto": 0.3
+            }
+          }
+        },
+        "c3-madrugada": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Madrugada",
+              "del 6"
+            ],
+            "resalta": 1,
+            "insignia": "Los soldados llegan a la plaza",
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Dic",
+              "numero": "6",
+              "abajo": "1928",
+              "lado": "izquierda",
+              "en": 0
+            }
+          }
+        },
+        "c3-decreto": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que se leyó en la plaza",
+            "fichas": [
+              {
+                "texto": "Un decreto",
+                "dibujo": "documento",
+                "en": 0
+              },
+              {
+                "texto": "No más de tres juntos",
+                "dibujo": "balanza",
+                "palabra": "reuniones"
+              },
+              {
+                "texto": "Orden de irse",
+                "dibujo": "reloj",
+                "palabra": "ordenó",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-tropa": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 300,
+            "antes": "unos",
+            "unidad": "soldados",
+            "rotulo": "con ametralladoras, en la plaza",
+            "palabra_rotulo": 0.4
+          }
+        },
+        "c3-gente": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "obrero",
+              "nombre": "Trabajadores",
+              "rol": "En la plaza",
+              "cuello": "ninguno"
+            },
+            "derecha": {
+              "nombre": "Mujeres y niños",
+              "rol": "También estaban allí",
+              "piel": "#b9825c",
+              "pelo": "#17110d",
+              "peinado": "largo",
+              "ropa": "#8a4b3a",
+              "cuello": "ninguno",
+              "expresion": "serio"
+            }
+          }
+        },
+        "c3-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Qué pensó",
+              "esa gente?"
+            ],
+            "resalta": 1,
+            "insignia": "Al escuchar la orden",
+            "todo_al_inicio": true,
+            "dibujo": "reloj",
+            "palabra_dibujo": "crees"
+          }
+        },
+        "c3-piensa": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "obrero",
+            "nombre": "Piénsalo",
+            "rol": "Esperaba una solución y recibió una orden",
+            "anios": "Un momento",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "palabra_anios": 0,
+            "palabra_rol": 0.1,
+            "cuello": "ninguno"
+          }
+        },
+        "c3-plazo": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Antes de los disparos",
+            "hitos": [
+              {
+                "anio": "Corneta",
+                "texto": "Suenan los toques"
+              },
+              {
+                "anio": "Plazo",
+                "texto": "Se da un plazo muy corto",
+                "palabra": "plazo"
+              },
+              {
+                "anio": "Quietud",
+                "texto": "La mayoría no se movió",
+                "palabra": "mayoría"
+              }
+            ]
+          }
+        },
+        "c3-orden": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La orden de",
+              "disparar"
+            ],
+            "resalta": 1,
+            "insignia": "Ciénaga, 6 de diciembre de 1928"
+          }
+        },
+        "c3-general": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "cortes",
+            "rol": "Su explicación, tiempo después",
+            "anios": "General",
+            "palabra_anios": 0,
+            "palabra_rol": "después"
+          }
+        },
+        "c3-desembarco": {
+          "plantilla": "vehiculo",
+          "datos": {
+            "tipo": "barco",
+            "guerra": true,
+            "bandera": "eeuu",
+            "anio": "1928",
+            "rotulo": "Un temor, según él",
+            "detalle": "Un desembarco de EE. UU.",
+            "palabras": {
+              "anio": 0,
+              "entra": 0,
+              "rotulo": "temía",
+              "detalle": "desembarcara"
+            }
+          }
+        },
+        "c3-rechazo": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "gaitan",
+              "rol": "Rechazaría esa justificación",
+              "pose": "senalar",
+              "expresion": "serio"
+            },
+            "derecha": {
+              "personaje": "cortes",
+              "rol": "Alegó temor a un desembarco",
+              "pose": "brazos-cruzados"
+            }
+          }
+        }
+      },
       "frases": [
         {
           "id": "f18",
-          "texto": "El cinco de diciembre, una multitud se reunió en Ciénaga, junto a la estación del tren. Esperaban noticias de un posible acuerdo."
+          "escena": "c3-mapa",
+          "texto": "El cinco de diciembre, una multitud se reunió en Ciénaga, junto a la estación del tren. Esperaban noticias de un posible acuerdo.",
+          "cortes": [
+            {
+              "escena": "c3-espera",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f19",
-          "texto": "Esa misma noche, el gobierno declaró el estado de sitio en la provincia de Santa Marta y puso el mando en manos de Cortés Vargas."
+          "escena": "c3-sitio",
+          "texto": "Esa misma noche, el gobierno declaró el estado de sitio en la provincia de Santa Marta y puso el mando en manos de Cortés Vargas.",
+          "cortes": [
+            {
+              "escena": "c3-mando",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f20",
-          "texto": "En la madrugada del seis, los soldados llegaron a la plaza. Se leyó un decreto que prohibía las reuniones de más de tres personas y se ordenó a la gente que se fuera."
+          "escena": "c3-madrugada",
+          "texto": "En la madrugada del seis, los soldados llegaron a la plaza. Se leyó un decreto que prohibía las reuniones de más de tres personas y se ordenó a la gente que se fuera.",
+          "cortes": [
+            {
+              "escena": "c3-decreto",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f20b",
-          "texto": "Eran unos trescientos soldados, con ametralladoras. En la plaza había trabajadores, y también mujeres y niños."
+          "escena": "c3-tropa",
+          "texto": "Eran unos trescientos soldados, con ametralladoras. En la plaza había trabajadores, y también mujeres y niños.",
+          "cortes": [
+            {
+              "escena": "c3-gente",
+              "palabra": 6
+            }
+          ]
         },
         {
           "id": "f21",
+          "escena": "c3-pregunta",
           "texto": "¿Qué crees que pensó esa gente, que esperaba una solución, al escuchar la orden? Piénsalo un momento.",
+          "cortes": [
+            {
+              "escena": "c3-piensa",
+              "palabra": 14
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f22",
-          "texto": "Sonaron los toques de corneta y se dio un plazo muy corto. La mayoría no se movió. Entonces se dio la orden de disparar."
+          "escena": "c3-plazo",
+          "texto": "Sonaron los toques de corneta y se dio un plazo muy corto. La mayoría no se movió. Entonces se dio la orden de disparar.",
+          "cortes": [
+            {
+              "escena": "c3-orden",
+              "palabra": 17
+            }
+          ],
+          "pausa_despues": 1.2
         },
         {
           "id": "f23",
-          "texto": "El general diría después que actuó, entre otras razones, porque temía que Estados Unidos desembarcara tropas. Gaitán rechazaría esa justificación."
+          "escena": "c3-general",
+          "texto": "El general diría después que actuó, entre otras razones, porque temía que Estados Unidos desembarcara tropas. Gaitán rechazaría esa justificación.",
+          "cortes": [
+            {
+              "escena": "c3-desembarco",
+              "palabra": 9
+            },
+            {
+              "escena": "c3-rechazo",
+              "palabra": 16
+            }
+          ]
         }
       ]
     },
     {
       "id": "c4",
       "titulo": "¿Cuántos murieron?",
-      "escenas": {},
+      "escenas": {
+        "c4-disputa": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Aquí empieza",
+              "la disputa"
+            ],
+            "resalta": 1,
+            "insignia": "¿Cuántos murieron?",
+            "todo_al_inicio": true,
+            "dibujo": "balanza",
+            "palabra_dibujo": 0
+          }
+        },
+        "c4-primero": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Primer registro de esa mañana",
+            "barras": false,
+            "cifras": [
+              {
+                "valor": 13,
+                "unidad": "muertos",
+                "rotulo": "Según el acta",
+                "en": 0
+              },
+              {
+                "valor": 19,
+                "unidad": "heridos",
+                "rotulo": "En el mismo registro",
+                "palabra": "diecinueve"
+              }
+            ]
+          }
+        },
+        "c4-general": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Carlos Cortés Vargas.png",
+            "pie": "Cortés Vargas, diciembre de 1928",
+            "insignia": "Más tarde",
+            "titulo": "47 muertos",
+            "texto": "La cifra que reconoció el propio general",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0.2,
+              "texto": 0.3
+            }
+          }
+        },
+        "c4-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Ahora,",
+              "adivina"
+            ],
+            "resalta": 1,
+            "insignia": "Informe diplomático de EE. UU.",
+            "todo_al_inicio": true,
+            "dibujo": "documento",
+            "palabra_dibujo": 0
+          }
+        },
+        "c4-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Qué cifra mencionó la compañía?",
+            "fichas": [
+              {
+                "texto": "A. Unas 50",
+                "dibujo": "documento",
+                "en": 0
+              },
+              {
+                "texto": "B. Unas 500",
+                "dibujo": "documento",
+                "en": 0.08
+              },
+              {
+                "texto": "C. Más de 1.000",
+                "dibujo": "documento",
+                "en": 0.16
+              }
+            ]
+          }
+        },
+        "c4-mil": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 1000,
+            "antes": "más de",
+            "unidad": "muertos",
+            "rotulo": "según un representante de la compañía",
+            "contar": false
+          }
+        },
+        "c4-despacho": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Quedó en un",
+              "despacho"
+            ],
+            "resalta": 1,
+            "insignia": "Enviado a Estados Unidos",
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Ene",
+              "numero": "16",
+              "abajo": "1929",
+              "lado": "derecha",
+              "en": 0
+            }
+          }
+        },
+        "c4-testimonios": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74.45,
+                  10.9
+                ],
+                "ancho": 4
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.35,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Ciénaga",
+                "lugar": [
+                  -74.25,
+                  11
+                ],
+                "lado": "derecha",
+                "tam": 52,
+                "en": 0
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Mar Caribe",
+                "lugar": [
+                  -74.85,
+                  11.38
+                ],
+                "estilo": "mar",
+                "tam": 44,
+                "palabra": "mar"
+              }
+            ],
+            "cartela": {
+              "titulo": "Hubo testimonios",
+              "sub": "Hablan del mar y de fosas comunes"
+            },
+            "montes": {
+              "puntos": [
+                [
+                  -73.75,
+                  10.92
+                ],
+                [
+                  -73.6,
+                  10.78
+                ],
+                [
+                  -73.45,
+                  10.94
+                ]
+              ],
+              "tam": 44,
+              "en": 0
+            }
+          }
+        },
+        "c4-sin-cuenta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuántos?",
+              "No se sabe"
+            ],
+            "resalta": 1,
+            "insignia": "Sin establecer",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-mito": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Está comprobado que murieron 3.000?",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "balanza",
+                "en": 0
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "documento",
+                "en": 0.08
+              }
+            ]
+          }
+        },
+        "c4-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Es un",
+              "mito"
+            ],
+            "resalta": 1,
+            "insignia": "3.000: la cifra de la novela",
+            "todo_al_inicio": true,
+            "dibujo": "pluma",
+            "palabra_dibujo": "novela"
+          }
+        },
+        "c4-tres": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "¿En cuál confiarías más?",
+            "barras": false,
+            "cifras": [
+              {
+                "valor": 13,
+                "unidad": "muertos",
+                "rotulo": "Primer registro",
+                "en": 0,
+                "contar": false
+              },
+              {
+                "valor": 47,
+                "unidad": "muertos",
+                "rotulo": "Cortés Vargas",
+                "palabra": "cuarenta",
+                "contar": false
+              },
+              {
+                "valor": 1000,
+                "unidad": "o más",
+                "rotulo": "Alguien de la compañía",
+                "palabra": "mil",
+                "contar": false
+              }
+            ]
+          }
+        },
+        "c4-quien": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Quién dio cada cifra?",
+            "fichas": [
+              {
+                "texto": "13: el primer registro",
+                "dibujo": "documento",
+                "en": 0
+              },
+              {
+                "texto": "47: el general",
+                "dibujo": "pluma",
+                "palabra": "cada"
+              },
+              {
+                "texto": "1.000: la compañía",
+                "dibujo": "balanza",
+                "palabra": "interés"
+              }
+            ]
+          }
+        },
+        "c4-rango": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Las estimaciones no coinciden",
+            "cifras": [
+              {
+                "valor": 47,
+                "unidad": "muertos",
+                "rotulo": "La más baja",
+                "en": 0,
+                "contar": false
+              },
+              {
+                "valor": 2000,
+                "unidad": "muertos",
+                "rotulo": "Cerca de",
+                "palabra": "hasta",
+                "contar": false
+              }
+            ]
+          }
+        },
+        "c4-honesto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La cifra exacta",
+              "no se conoce"
+            ],
+            "resalta": 1,
+            "insignia": "Lo honesto",
+            "todo_al_inicio": true,
+            "dibujo": "balanza",
+            "palabra_dibujo": 0
+          }
+        },
+        "c4-tragedia": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Incluso la cifra más baja es una tragedia",
+            "medallon": false
+          }
+        }
+      },
       "frases": [
         {
           "id": "f24",
-          "texto": "Aquí empieza la disputa. El primer registro de esa mañana habla de trece muertos y diecinueve heridos."
+          "escena": "c4-disputa",
+          "texto": "Aquí empieza la disputa. El primer registro de esa mañana habla de trece muertos y diecinueve heridos.",
+          "cortes": [
+            {
+              "escena": "c4-primero",
+              "palabra": 4
+            }
+          ]
         },
         {
           "id": "f25",
+          "escena": "c4-general",
           "texto": "Más tarde, el propio Cortés Vargas reconoció cuarenta y siete muertos."
         },
         {
           "id": "f26",
+          "escena": "c4-adivina",
           "texto": "Ahora adivina. Según un informe de la diplomacia de Estados Unidos, ¿qué cifra llegó a mencionar un representante de la propia compañía?",
+          "cortes": [
+            {
+              "escena": "c4-opciones",
+              "palabra": 11
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f27",
+          "escena": "c4-mil",
           "texto": "Más de mil. Así quedó escrito en un despacho enviado a su país en enero de 1929.",
+          "cortes": [
+            {
+              "escena": "c4-despacho",
+              "palabra": 6
+            }
+          ],
           "interaccion": "revela-cifra"
         },
         {
           "id": "f28",
-          "texto": "Además, hubo testimonios de cuerpos arrojados al mar o enterrados en fosas comunes. No se ha podido establecer cuántos."
+          "escena": "c4-testimonios",
+          "texto": "Además, hubo testimonios de cuerpos arrojados al mar o enterrados en fosas comunes. No se ha podido establecer cuántos.",
+          "cortes": [
+            {
+              "escena": "c4-sin-cuenta",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f29",
+          "escena": "c4-mito",
           "texto": "¿Mito o realidad? «Está comprobado que murieron tres mil personas.» Mito: es la cifra que hizo famosa la novela Cien años de soledad. Es literatura, no un conteo.",
+          "cortes": [
+            {
+              "escena": "c4-veredicto",
+              "palabra": 10
+            }
+          ],
           "interaccion": "mito-realidad"
         },
         {
           "id": "f29b",
+          "escena": "c4-tres",
           "texto": "Trece, cuarenta y siete, más de mil. ¿En cuál confiarías más? Antes de elegir, piensa quién dio cada cifra y qué interés podía tener.",
+          "cortes": [
+            {
+              "escena": "c4-quien",
+              "palabra": 14
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f30",
-          "texto": "Hay estimaciones que van desde cuarenta y siete hasta cerca de dos mil. Lo honesto es decir que la cifra exacta no se conoce. Y que incluso la más baja es una tragedia."
+          "escena": "c4-rango",
+          "texto": "Hay estimaciones que van desde cuarenta y siete hasta cerca de dos mil. Lo honesto es decir que la cifra exacta no se conoce. Y que incluso la más baja es una tragedia.",
+          "cortes": [
+            {
+              "escena": "c4-honesto",
+              "palabra": 13
+            },
+            {
+              "escena": "c4-tragedia",
+              "palabra": 24
+            }
+          ]
         }
       ]
     },
     {
       "id": "c5",
       "titulo": "El silencio que se rompió",
-      "escenas": {},
+      "escenas": {
+        "c5-persecucion": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Después, la",
+              "persecución"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c5-consejos": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Juicios en manos de militares",
+            "fichas": [
+              {
+                "texto": "Muchos detenidos",
+                "dibujo": "documento",
+                "en": 0
+              },
+              {
+                "texto": "Consejos de guerra",
+                "dibujo": "balanza",
+                "palabra": "consejos",
+                "resalta": true
+              },
+              {
+                "texto": "Tribunales militares",
+                "dibujo": "pluma",
+                "palabra": "tribunales"
+              }
+            ]
+          }
+        },
+        "c5-prensa": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La prensa",
+              "empieza a dudar"
+            ],
+            "resalta": 1,
+            "insignia": "Sobre la versión oficial",
+            "todo_al_inicio": true,
+            "dibujo": "documento",
+            "palabra_dibujo": 0
+          }
+        },
+        "c5-viaje": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74.3,
+                  8.2
+                ],
+                "ancho": 17
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.35,
+                "en": 0
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -74.07,
+                    4.65
+                  ],
+                  [
+                    -74.9,
+                    7.8
+                  ],
+                  [
+                    -74.25,
+                    10.95
+                  ]
+                ],
+                "estilo": "flecha",
+                "color": "acento",
+                "grosor": 8,
+                "palabra": "viajó",
+                "dur": 1.6
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Bogotá",
+                "lugar": "bogota",
+                "lado": "derecha",
+                "tam": 40,
+                "en": 0
+              },
+              {
+                "texto": "Zona bananera",
+                "lugar": [
+                  -74.2,
+                  10.8
+                ],
+                "lado": "derecha",
+                "tam": 40,
+                "palabra": "zona"
+              }
+            ],
+            "cartela": {
+              "titulo": "1929",
+              "sub": "Un congresista recoge testimonios"
+            }
+          }
+        },
+        "c5-quien": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Sabes quién",
+              "era?"
+            ],
+            "resalta": 1,
+            "insignia": "Di su nombre",
+            "todo_al_inicio": true,
+            "dibujo": "pluma",
+            "palabra_dibujo": 0
+          }
+        },
+        "c5-gaitan": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Jorge Eliécer Gaitán (1936).jpg",
+            "pie": "Gaitán, fotografía de 1936",
+            "insignia": "Septiembre de 1929",
+            "titulo": "Jorge Eliécer Gaitán",
+            "texto": "Lleva el caso a la Cámara de Representantes",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0,
+              "texto": 0.6
+            }
+          }
+        },
+        "c5-acusa": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "gaitan",
+            "anios": "1929",
+            "rol": "Acusó a los militares",
+            "pose": "discurso",
+            "palabra_anios": 0,
+            "palabra_rol": 0.2
+          }
+        },
+        "c5-debate": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El debate duró varios días",
+            "fichas": [
+              {
+                "texto": "Testimonios",
+                "dibujo": "documento",
+                "en": 0
+              },
+              {
+                "texto": "Documentos",
+                "dibujo": "pluma",
+                "palabra": "documentos"
+              }
+            ]
+          }
+        },
+        "c5-ley": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una ley para",
+              "revisar condenas"
+            ],
+            "resalta": 1,
+            "insignia": "Lo que impulsó su debate",
+            "todo_al_inicio": true,
+            "dibujo": "balanza",
+            "palabra_dibujo": "ley"
+          }
+        },
+        "c5-1930": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "El fin de décadas en el poder",
+            "actual": 2,
+            "palabra_actual": "perdieron",
+            "hitos": [
+              {
+                "anio": "1928",
+                "texto": "La masacre de las bananeras"
+              },
+              {
+                "anio": "1929",
+                "texto": "El debate de Gaitán"
+              },
+              {
+                "anio": "1930",
+                "texto": "Gana el liberal Olaya Herrera"
+              }
+            ]
+          }
+        },
+        "c5-causas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Hubo varias causas",
+            "fichas": [
+              {
+                "texto": "Conservadores divididos",
+                "dibujo": "balanza",
+                "en": 0
+              },
+              {
+                "texto": "El peso de la masacre",
+                "dibujo": "documento",
+                "palabra": "masacre",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-aracataca": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74.2,
+                  10.8
+                ],
+                "ancho": 3.2
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.35,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Ciénaga",
+                "lugar": [
+                  -74.25,
+                  11
+                ],
+                "lado": "izquierda",
+                "tam": 42,
+                "en": 0
+              },
+              {
+                "texto": "Aracataca",
+                "lugar": [
+                  -74.19,
+                  10.59
+                ],
+                "lado": "derecha",
+                "tam": 50,
+                "palabra": "Aracataca"
+              }
+            ],
+            "cartela": {
+              "titulo": "Gabriel García Márquez",
+              "sub": "Nació en Aracataca, en 1927"
+            },
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -74.22,
+                    11.14
+                  ],
+                  [
+                    -74.25,
+                    11
+                  ],
+                  [
+                    -74.15,
+                    10.78
+                  ],
+                  [
+                    -74.18,
+                    10.58
+                  ],
+                  [
+                    -74.19,
+                    10.45
+                  ]
+                ],
+                "estilo": "tren",
+                "grosor": 9,
+                "dur": 1.6,
+                "movil": "tren",
+                "en": 0.1
+              }
+            ],
+            "montes": {
+              "puntos": [
+                [
+                  -73.75,
+                  10.92
+                ],
+                [
+                  -73.6,
+                  10.78
+                ],
+                [
+                  -73.45,
+                  10.94
+                ]
+              ],
+              "tam": 44,
+              "en": 0
+            },
+            "rotulos": [
+              {
+                "texto": "Mar Caribe",
+                "lugar": [
+                  -74.75,
+                  11.18
+                ],
+                "estilo": "mar",
+                "tam": 44,
+                "en": 0
+              }
+            ]
+          }
+        },
+        "c5-libros": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La literatura la contó",
+            "fichas": [
+              {
+                "texto": "Cien años de soledad",
+                "dibujo": "pluma",
+                "en": 0
+              },
+              {
+                "texto": "La casa grande",
+                "dibujo": "documento",
+                "palabra": "Álvaro"
+              }
+            ]
+          }
+        },
+        "c5-fecha": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La fecha se",
+              "conmemora"
+            ],
+            "resalta": 1,
+            "insignia": "Sindicatos y movimientos políticos",
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Dic",
+              "numero": "6",
+              "abajo": "memoria",
+              "lado": "izquierda",
+              "en": 0
+            }
+          }
+        },
+        "c5-monumento": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74.2,
+                  10.95
+                ],
+                "ancho": 3.6
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.35,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Ciénaga",
+                "lugar": [
+                  -74.25,
+                  11
+                ],
+                "lado": "izquierda",
+                "tam": 54,
+                "en": 0
+              }
+            ],
+            "cartela": {
+              "titulo": "Prometeo de la Libertad",
+              "sub": "Un monumento a las víctimas"
+            },
+            "montes": {
+              "puntos": [
+                [
+                  -73.75,
+                  10.92
+                ],
+                [
+                  -73.6,
+                  10.78
+                ],
+                [
+                  -73.45,
+                  10.94
+                ]
+              ],
+              "tam": 44,
+              "en": 0
+            },
+            "rotulos": [
+              {
+                "texto": "Mar Caribe",
+                "lugar": [
+                  -74.65,
+                  11.36
+                ],
+                "estilo": "mar",
+                "tam": 44,
+                "en": 0
+              }
+            ],
+            "fichas": [
+              {
+                "titulo": "6 dic",
+                "texto": "en su memoria",
+                "lugar": "abajo-izquierda",
+                "palabra": "monumento"
+              }
+            ]
+          }
+        },
+        "c5-repaso": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Repaso: 1928 y 1929",
+            "hitos": [
+              {
+                "anio": "6 oct",
+                "texto": "Se aprueba el pliego",
+                "palabra": "octubre"
+              },
+              {
+                "anio": "12 nov",
+                "texto": "Empieza la huelga",
+                "palabra": "noviembre"
+              },
+              {
+                "anio": "6 dic",
+                "texto": "Disparos en Ciénaga",
+                "palabra": "diciembre"
+              },
+              {
+                "anio": "Sep 1929",
+                "texto": "Debate de Gaitán"
+              }
+            ]
+          }
+        },
+        "c5-tablero": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Huelguistas de las Bananeras.jpg",
+            "pie": "Líderes de la huelga de 1928",
+            "lado": "derecha",
+            "insignia": "Septiembre de 1929",
+            "titulo": "El debate de Gaitán",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0.2
+            }
+          }
+        },
+        "c5-respuesta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Y tu",
+              "respuesta?"
+            ],
+            "resalta": 1,
+            "insignia": "La cifra sigue en el aire",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-porque": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Por qué no se sabe?",
+            "fichas": [
+              {
+                "texto": "Registros que no coinciden",
+                "dibujo": "documento",
+                "en": 0
+              },
+              {
+                "texto": "Testigos perseguidos",
+                "dibujo": "reloj",
+                "palabra": "testigos"
+              },
+              {
+                "texto": "Versiones enfrentadas",
+                "dibujo": "balanza",
+                "palabra": "versiones"
+              }
+            ]
+          }
+        },
+        "c5-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cómo recordar",
+              "sin todas",
+              "las cifras?"
+            ],
+            "resalta": 2,
+            "insignia": "Ahora te leo",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-comenta": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Escríbelo en los comentarios, con respeto",
+            "medallon": false
+          }
+        }
+      },
       "frases": [
         {
           "id": "f31",
-          "texto": "Después vino la persecución. Muchos detenidos fueron juzgados en consejos de guerra, es decir, por tribunales militares. Y en la prensa empezaron las dudas sobre la versión oficial."
+          "escena": "c5-persecucion",
+          "texto": "Después vino la persecución. Muchos detenidos fueron juzgados en consejos de guerra, es decir, por tribunales militares. Y en la prensa empezaron las dudas sobre la versión oficial.",
+          "cortes": [
+            {
+              "escena": "c5-consejos",
+              "palabra": 4
+            },
+            {
+              "escena": "c5-prensa",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f32",
+          "escena": "c5-viaje",
           "texto": "En 1929, un joven congresista liberal viajó a la zona a recoger testimonios. ¿Sabes quién era? Di su nombre.",
+          "cortes": [
+            {
+              "escena": "c5-quien",
+              "palabra": 13
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 3
         },
         {
           "id": "f33",
-          "texto": "Jorge Eliécer Gaitán. En septiembre llevó el caso a la Cámara de Representantes y acusó a los militares de ponerse al servicio de la compañía. Durante varios días presentó testimonios y documentos, y su debate impulsó una ley para revisar las condenas."
+          "escena": "c5-gaitan",
+          "texto": "Jorge Eliécer Gaitán. En septiembre llevó el caso a la Cámara de Representantes y acusó a los militares de ponerse al servicio de la compañía. Durante varios días presentó testimonios y documentos, y su debate impulsó una ley para revisar las condenas.",
+          "cortes": [
+            {
+              "escena": "c5-acusa",
+              "palabra": 13
+            },
+            {
+              "escena": "c5-debate",
+              "palabra": 25
+            },
+            {
+              "escena": "c5-ley",
+              "palabra": 32
+            }
+          ]
         },
         {
           "id": "f34",
-          "texto": "En 1930, los conservadores, divididos, perdieron la presidencia tras décadas en el poder. Hubo varias causas, y la masacre pesaba sobre su gobierno."
+          "escena": "c5-1930",
+          "texto": "En 1930, los conservadores, divididos, perdieron la presidencia tras décadas en el poder. Hubo varias causas, y la masacre pesaba sobre su gobierno.",
+          "cortes": [
+            {
+              "escena": "c5-causas",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f35",
-          "texto": "Décadas después, Gabriel García Márquez, nacido en Aracataca, en esa misma región, la llevó a Cien años de soledad. Álvaro Cepeda Samudio también la narró en La casa grande."
+          "escena": "c5-aracataca",
+          "texto": "Décadas después, Gabriel García Márquez, nacido en Aracataca, en esa misma región, la llevó a Cien años de soledad. Álvaro Cepeda Samudio también la narró en La casa grande.",
+          "cortes": [
+            {
+              "escena": "c5-libros",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f35b",
-          "texto": "Con los años, sindicatos y movimientos políticos conmemoraron la fecha, y en Ciénaga se levantó un monumento en memoria de las víctimas."
+          "escena": "c5-fecha",
+          "texto": "Con los años, sindicatos y movimientos políticos conmemoraron la fecha, y en Ciénaga se levantó un monumento en memoria de las víctimas.",
+          "cortes": [
+            {
+              "escena": "c5-monumento",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f36",
+          "escena": "c5-repaso",
           "texto": "Repaso: seis de octubre de 1928, el pliego. Doce de noviembre, la huelga. Seis de diciembre, los disparos en Ciénaga. Septiembre de 1929, el debate de Gaitán.",
+          "cortes": [
+            {
+              "escena": "c5-tablero",
+              "palabra": 20
+            }
+          ],
           "interaccion": "repaso"
         },
         {
           "id": "f37",
-          "texto": "¿Y tu respuesta del principio? La cifra sigue en el aire porque los registros no coinciden, hubo testigos perseguidos y las versiones chocaron desde el comienzo."
+          "escena": "c5-respuesta",
+          "texto": "¿Y tu respuesta del principio? La cifra sigue en el aire porque los registros no coinciden, hubo testigos perseguidos y las versiones chocaron desde el comienzo.",
+          "cortes": [
+            {
+              "escena": "c5-porque",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f38",
+          "escena": "c5-pregunta",
           "texto": "Ahora te leo: ¿cómo debe un país recordar una tragedia cuando no conoce todas sus cifras? Escríbelo en los comentarios, con respeto.",
+          "cortes": [
+            {
+              "escena": "c5-comenta",
+              "palabra": 16
+            }
+          ],
           "interaccion": "comentar"
         }
       ]

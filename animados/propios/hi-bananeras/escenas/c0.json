@@ -1,0 +1,64 @@
+{
+ "capitulo": "c0",
+ "escenas": {
+  "c0-mapa": { "plantilla": "mapa", "datos": {
+    "vistas": [
+      { "centro": [-75.5, 8.5], "ancho": 22 },
+      { "centro": [-74.4, 10.6], "ancho": 8, "en": 0.35, "dur": 1.6 }
+    ],
+    "paises": [{ "id": "colombia", "color": "acento2", "opacidad": 0.3, "en": 0 }],
+    "marcas": [{ "texto": "Ciénaga", "lugar": [-74.25, 11.01], "lado": "derecha", "tam": 46, "palabra": "pueblo" }],
+    "rotulos": [{ "texto": "Mar Caribe", "lugar": [-75.4, 11.35], "estilo": "mar", "en": 0 }],
+    "cartela": { "titulo": "Diciembre de 1928", "sub": "Caribe colombiano", "en": 0 }
+  } },
+  "c0-fecha": { "plantilla": "titular", "datos": {
+    "lineas": ["El ejército", "contra los", "huelguistas"],
+    "resalta": 2,
+    "todo_al_inicio": true,
+    "insignia": "Ciénaga, Magdalena",
+    "calendario": { "arriba": "Diciembre", "numero": "6", "abajo": "1928", "lado": "izquierda", "en": 0 }
+  } },
+  "c0-cuantas": { "plantilla": "cifra", "datos": {
+    "cifra": "¿?",
+    "antes": "casi un siglo después",
+    "rotulo": "No se sabe cuántas personas murieron",
+    "dibujo": "balanza"
+  } },
+  "c0-pregunta": { "plantilla": "titular", "datos": {
+    "lineas": ["¿Por qué es", "tan difícil", "saberlo?"],
+    "resalta": 2,
+    "todo_al_inicio": true,
+    "insignia": "Piensa tu respuesta y guárdala",
+    "dibujo": "reloj",
+    "palabra_dibujo": 0
+  } },
+  "c0-veras": { "plantilla": "fichas", "datos": {
+    "titulo": "Lo que vas a ver",
+    "fichas": [
+      { "texto": "Qué pedían", "dibujo": "documento", "en": 0 },
+      { "texto": "Qué pasó esa noche", "dibujo": "reloj", "palabra": "pasó" },
+      { "texto": "Cifras que no coinciden", "dibujo": "balanza", "palabra": "cifras", "resalta": true }
+    ]
+  } },
+  "c0-familias": { "plantilla": "titular", "datos": {
+    "lineas": ["Detrás de cada", "número hay", "familias"],
+    "resalta": 2,
+    "todo_al_inicio": true,
+    "insignia": "Con respeto por las víctimas"
+  } },
+  "c0-participa": { "plantilla": "fichas", "datos": {
+    "titulo": "Tú también participas",
+    "fichas": [
+      { "texto": "Adivinar", "dibujo": "reloj", "en": 0 },
+      { "texto": "¿Mito o realidad?", "dibujo": "balanza", "palabra": "votar" },
+      { "texto": "Responder antes que yo", "dibujo": "pluma", "palabra": "responder" }
+    ]
+  } }
+ },
+ "frases": [
+  { "id": "f1", "escena": "c0-mapa", "cortes": [ { "escena": "c0-fecha", "palabra": 10 }, { "escena": "c0-cuantas", "palabra": 20 } ] },
+  { "id": "f2", "escena": "c0-pregunta" },
+  { "id": "f3", "escena": "c0-veras", "cortes": [ { "escena": "c0-familias", "palabra": 17 } ] },
+  { "id": "f4", "escena": "c0-participa" }
+ ]
+}
