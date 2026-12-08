@@ -1,0 +1,223 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-regreso": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "De vuelta a casa",
+        "actual": 2,
+        "palabra_actual": "9",
+        "hitos": [
+          {
+            "anio": "6 ago",
+            "texto": "Hiroshima"
+          },
+          {
+            "anio": "Regreso",
+            "texto": "A Nagasaki, su ciudad"
+          },
+          {
+            "anio": "9 ago",
+            "texto": "En la oficina, pese a sus heridas"
+          }
+        ]
+      }
+    },
+    "c3-tres": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 3,
+        "contar": false,
+        "antes": "apenas",
+        "unidad": "días",
+        "rotulo": "y ya volvía a su rutina",
+        "palabra_rotulo": "rutina"
+      }
+    },
+    "c3-repetirse": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Todavía no lo sabía",
+        "lineas": [
+          "Aquello podía",
+          "repetirse"
+        ],
+        "resalta": 1
+      }
+    },
+    "c3-jefe": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": {
+          "personaje": "yamaguchi",
+          "pose": "discurso"
+        },
+        "derecha": {
+          "personaje": "jefe",
+          "pose": "pensar",
+          "expresion": "pensativo"
+        }
+      }
+    },
+    "c3-luz": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Por la ventana",
+        "lineas": [
+          "Un resplandor",
+          "blanco"
+        ],
+        "resalta": 1
+      }
+    },
+    "c3-nagasaki": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "11:02",
+        "antes": "9 de agosto de 1945",
+        "rotulo": "La segunda bomba, sobre Nagasaki",
+        "palabra_rotulo": "segunda"
+      }
+    },
+    "c3-sintomas": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Esta vez",
+        "hitos": [
+          {
+            "anio": "9 ago",
+            "texto": "Sin heridas graves",
+            "palabra": "Esta"
+          },
+          {
+            "anio": "Enseguida",
+            "texto": "Fiebre y vómitos",
+            "palabra": "fiebre"
+          },
+          {
+            "anio": "1 semana",
+            "texto": "Duraron más de una semana",
+            "palabra": "durante"
+          }
+        ]
+      }
+    },
+    "c3-familia": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Su esposa y su hijo pequeño",
+        "lineas": [
+          "Los dos",
+          "sobrevivieron"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c3-mito": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "¿Nagasaki era el objetivo principal?",
+        "fichas": [
+          {
+            "texto": "¿Mito?",
+            "dibujo": "pluma",
+            "en": 0.02
+          },
+          {
+            "texto": "¿Realidad?",
+            "dibujo": "documento",
+            "palabra": "realidad"
+          }
+        ]
+      }
+    },
+    "c3-veredicto": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "El objetivo principal era Kokura",
+        "lineas": [
+          "Mito:",
+          "era Kokura"
+        ],
+        "resalta": 0
+      }
+    },
+    "c3-desvio": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Cómo cambió el destino",
+        "actual": 2,
+        "palabra_actual": "dirigió",
+        "hitos": [
+          {
+            "anio": "Plan",
+            "texto": "Kokura, el objetivo principal"
+          },
+          {
+            "anio": "Nubes",
+            "texto": "Nubes y bruma la ocultaban"
+          },
+          {
+            "anio": "Desvío",
+            "texto": "El avión se dirigió a Nagasaki"
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f14",
+      "escena": "c3-regreso"
+    },
+    {
+      "id": "f15",
+      "escena": "c3-tres",
+      "cortes": [
+        {
+          "escena": "c3-repetirse",
+          "palabra": 16
+        }
+      ]
+    },
+    {
+      "id": "f16",
+      "escena": "c3-jefe"
+    },
+    {
+      "id": "f17",
+      "escena": "c3-luz",
+      "cortes": [
+        {
+          "escena": "c3-nagasaki",
+          "palabra": 9
+        }
+      ]
+    },
+    {
+      "id": "f18",
+      "escena": "c3-sintomas",
+      "cortes": [
+        {
+          "escena": "c3-familia",
+          "palabra": 19
+        }
+      ]
+    },
+    {
+      "id": "f19",
+      "escena": "c3-mito"
+    },
+    {
+      "id": "f20",
+      "escena": "c3-veredicto",
+      "cortes": [
+        {
+          "escena": "c3-desvio",
+          "palabra": 9
+        }
+      ]
+    }
+  ]
+}

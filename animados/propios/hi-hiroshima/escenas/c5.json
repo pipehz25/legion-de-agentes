@@ -1,0 +1,246 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-trabajo": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Después de la guerra",
+        "fichas": [
+          {
+            "texto": "Traductor en la ocupación",
+            "dibujo": "pluma",
+            "palabra": "traductor"
+          },
+          {
+            "texto": "Ingeniero en Mitsubishi",
+            "dibujo": "barco",
+            "palabra": "volvió"
+          }
+        ]
+      }
+    },
+    "c5-silencio": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "yamaguchi",
+        "anios": "Décadas",
+        "rol": "Habló poco en público de lo que vivió",
+        "expresion": "pensativo",
+        "palabra_anios": "décadas",
+        "palabra_rol": "poco"
+      }
+    },
+    "c5-recuerdo": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "recuerdo",
+            "palabra": "recuerdo"
+          },
+          {
+            "texto": "salud",
+            "palabra": "salud"
+          }
+        ]
+      }
+    },
+    "c5-mito": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "¿Fue el único que vivió las dos?",
+        "fichas": [
+          {
+            "texto": "¿Mito?",
+            "dibujo": "balanza",
+            "en": 0
+          },
+          {
+            "texto": "¿Realidad?",
+            "dibujo": "balanza",
+            "en": 0.1
+          }
+        ]
+      }
+    },
+    "c5-decide": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Vota antes de seguir",
+        "lineas": [
+          "¿Mito o",
+          "realidad?"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true,
+        "dibujo": "reloj"
+      }
+    },
+    "c5-veredicto": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "El único en vivir las dos",
+        "lineas": [
+          "Es un",
+          "mito"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c5-165": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 165,
+        "antes": "alrededor de",
+        "rotulo": "personas vivieron las dos (cálculo)",
+        "palabra": "ciento"
+      }
+    },
+    "c5-unico": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Lo único",
+          "es otra cosa"
+        ],
+        "resalta": 1,
+        "dibujo": "documento"
+      }
+    },
+    "c5-2009": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "2009",
+        "contar": false,
+        "rotulo": "El gobierno de Japón lo reconoce"
+      }
+    },
+    "c5-dos-ciudades": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Sobreviviente reconocido de",
+        "foto": "File:Genbaku Dome04-r.JPG",
+        "foto_pie": "Cúpula de la Bomba Atómica, Hiroshima",
+        "fichas": [
+          {
+            "texto": "Hiroshima",
+            "dibujo": "documento",
+            "palabra": "Hiroshima",
+            "resalta": true
+          },
+          {
+            "texto": "Y además, Nagasaki",
+            "dibujo": "documento",
+            "palabra": "además"
+          }
+        ]
+      }
+    },
+    "c5-oficial": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "yamaguchi",
+        "anios": "Oficial",
+        "rol": "El único reconocido por las dos",
+        "palabra_anios": "oficialmente",
+        "palabra_rol": "única"
+      }
+    },
+    "c5-noventa": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 90,
+        "antes": "más de",
+        "unidad": "años",
+        "rotulo": "tenía al llegar el reconocimiento"
+      }
+    },
+    "c5-decadas": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Más de seis décadas",
+        "hitos": [
+          {
+            "anio": "1916",
+            "texto": "Nace en Nagasaki"
+          },
+          {
+            "anio": "1945",
+            "texto": "Aquel agosto"
+          },
+          {
+            "anio": "2009",
+            "texto": "Llega el reconocimiento oficial"
+          }
+        ],
+        "actual": 2,
+        "palabra_actual": "décadas"
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f27",
+      "escena": "c5-trabajo"
+    },
+    {
+      "id": "f28",
+      "escena": "c5-silencio",
+      "cortes": [
+        {
+          "escena": "c5-recuerdo",
+          "palabra": 15
+        }
+      ]
+    },
+    {
+      "id": "f29",
+      "escena": "c5-mito",
+      "cortes": [
+        {
+          "escena": "c5-decide",
+          "palabra": 16
+        }
+      ]
+    },
+    {
+      "id": "f30",
+      "escena": "c5-veredicto",
+      "cortes": [
+        {
+          "escena": "c5-165",
+          "palabra": 7
+        },
+        {
+          "escena": "c5-unico",
+          "palabra": 15
+        }
+      ]
+    },
+    {
+      "id": "f31",
+      "escena": "c5-2009",
+      "cortes": [
+        {
+          "escena": "c5-dos-ciudades",
+          "palabra": 9
+        },
+        {
+          "escena": "c5-oficial",
+          "palabra": 16
+        }
+      ]
+    },
+    {
+      "id": "f32",
+      "escena": "c5-noventa",
+      "cortes": [
+        {
+          "escena": "c5-decadas",
+          "palabra": 9
+        }
+      ]
+    }
+  ]
+}

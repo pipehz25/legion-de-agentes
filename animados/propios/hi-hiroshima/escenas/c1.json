@@ -1,0 +1,212 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-nace": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "yamaguchi",
+        "pose": "neutral",
+        "anios": "n. 1916",
+        "rol": "Nació en Nagasaki (recreación dibujada)",
+        "palabra_anios": "1916",
+        "palabra_rol": "Nagasaki"
+      }
+    },
+    "c1-petrolero": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "En la empresa Mitsubishi",
+        "fichas": [
+          {
+            "texto": "Dibujante técnico",
+            "dibujo": "pluma",
+            "palabra": "dibujante"
+          },
+          {
+            "texto": "Barcos petroleros",
+            "dibujo": "barco",
+            "palabra": "barcos",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c1-guerra": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Verano de 1945",
+        "lineas": [
+          "La guerra",
+          "seguía abierta",
+          "en Asia"
+        ],
+        "resalta": 2
+      }
+    },
+    "c1-viaje": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Un viaje de trabajo",
+        "actual": 1,
+        "palabra_actual": "Hiroshima",
+        "hitos": [
+          {
+            "anio": "Nagasaki",
+            "texto": "Su ciudad, donde está su casa"
+          },
+          {
+            "anio": "Hiroshima",
+            "texto": "Está aquí por trabajo"
+          },
+          {
+            "anio": "Regreso",
+            "texto": "Ya casi era hora de volver"
+          }
+        ]
+      }
+    },
+    "c1-familia": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "En casa lo esperaban",
+        "lineas": [
+          "Su esposa",
+          "y su hijo",
+          "pequeño"
+        ],
+        "resalta": 2,
+        "calendario": {
+          "arriba": "Tenía",
+          "numero": "29",
+          "abajo": "años",
+          "lado": "izquierda"
+        }
+      }
+    },
+    "c1-comun": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Un hombre común",
+        "fichas": [
+          {
+            "texto": "Un empleo",
+            "dibujo": "documento",
+            "palabra": "empleo"
+          },
+          {
+            "texto": "Planes por delante",
+            "dibujo": "calendario",
+            "palabra": "planes"
+          }
+        ]
+      }
+    },
+    "c1-cercano": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Por eso importa",
+        "lineas": [
+          "Su historia",
+          "nos acerca",
+          "a muchos otros"
+        ],
+        "resalta": 2
+      }
+    },
+    "c1-nadie": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "1945",
+        "antes": "Hiroshima, agosto de",
+        "rotulo": "Nadie podía imaginar lo que venía",
+        "palabra_rotulo": "imaginar"
+      }
+    },
+    "c1-adivina": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Adivina antes de que lo diga",
+        "lineas": [
+          "¿A qué hora",
+          "cayó la bomba?"
+        ],
+        "resalta": 0,
+        "dibujo": "reloj",
+        "palabra_dibujo": "hora"
+      }
+    },
+    "c1-opciones": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Elige una respuesta",
+        "hitos": [
+          {
+            "anio": "A",
+            "texto": "8:15 de la mañana",
+            "palabra": "ocho"
+          },
+          {
+            "anio": "B",
+            "texto": "Al mediodía",
+            "palabra": "mediodía"
+          },
+          {
+            "anio": "C",
+            "texto": "De noche",
+            "palabra": "noche"
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f4",
+      "escena": "c1-nace",
+      "cortes": [
+        {
+          "escena": "c1-petrolero",
+          "palabra": 11
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "escena": "c1-guerra",
+      "cortes": [
+        {
+          "escena": "c1-viaje",
+          "palabra": 14
+        }
+      ]
+    },
+    {
+      "id": "f6",
+      "escena": "c1-familia"
+    },
+    {
+      "id": "f7",
+      "escena": "c1-comun",
+      "cortes": [
+        {
+          "escena": "c1-cercano",
+          "palabra": 11
+        },
+        {
+          "escena": "c1-nadie",
+          "palabra": 24
+        }
+      ]
+    },
+    {
+      "id": "f8",
+      "escena": "c1-adivina",
+      "cortes": [
+        {
+          "escena": "c1-opciones",
+          "palabra": 14
+        }
+      ]
+    }
+  ]
+}

@@ -22,14 +22,46 @@
     "musica_db": -19,
     "golpe_inicial": false,
     "efectos": [
-      { "frase": "f5", "palabra": "regresar", "efecto": "papel" },
-      { "frase": "f8", "palabra": "ocho", "efecto": "tension" },
-      { "frase": "f12", "palabra": "refugio", "efecto": "pasos" },
-      { "frase": "f16", "palabra": "jefe", "efecto": "pasos" },
-      { "frase": "f20", "palabra": "Kokura.", "efecto": "revelacion" },
-      { "frase": "f31", "palabra": "reconoció", "efecto": "sello" },
-      { "frase": "f35", "palabra": "documental", "efecto": "papel" },
-      { "frase": "f38", "palabra": "Nobel", "efecto": "ding" }
+      {
+        "frase": "f5",
+        "palabra": "regresar",
+        "efecto": "papel"
+      },
+      {
+        "frase": "f8",
+        "palabra": "ocho",
+        "efecto": "tension"
+      },
+      {
+        "frase": "f12",
+        "palabra": "refugio",
+        "efecto": "pasos"
+      },
+      {
+        "frase": "f16",
+        "palabra": "jefe",
+        "efecto": "pasos"
+      },
+      {
+        "frase": "f20",
+        "palabra": "Kokura.",
+        "efecto": "revelacion"
+      },
+      {
+        "frase": "f31",
+        "palabra": "reconoció",
+        "efecto": "sello"
+      },
+      {
+        "frase": "f35",
+        "palabra": "documental",
+        "efecto": "papel"
+      },
+      {
+        "frase": "f38",
+        "palabra": "Nobel",
+        "efecto": "ding"
+      }
     ]
   },
   "miniatura": {
@@ -39,7 +71,12 @@
   "publicacion": {
     "titulo_youtube": "¿Quién sobrevivió a dos bombas atómicas? La historia de Tsutomu Yamaguchi",
     "descripcion": "En agosto de 1945, un ingeniero japonés viajó a Hiroshima por trabajo. Sobrevivió, volvió a su casa en Nagasaki y tres días después vivió la segunda bomba. Esta es la historia de Tsutomu Yamaguchi, contada con respeto por quienes murieron.\n\nRecorremos su viaje, la mañana del 6 de agosto, el regreso, el 9 de agosto en Nagasaki, las consecuencias, sus años de silencio y su decisión de hablar contra las armas nucleares. Con preguntas y un «¿mito o realidad?» para pensar.\n\nLas escenas son recreaciones dibujadas. Las cifras de víctimas son estimaciones y varían según el estudio.\n\n¿Qué te deja esta historia? Cuéntalo en los comentarios, con respeto.",
-    "hashtags": ["historia", "hiroshima", "nagasaki", "paz"]
+    "hashtags": [
+      "historia",
+      "hiroshima",
+      "nagasaki",
+      "paz"
+    ]
   },
   "fuentes": [
     {
@@ -151,90 +188,1622 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-imagina": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Imagina",
+            "lineas": [
+              "Sobrevivir a",
+              "una bomba",
+              "atómica"
+            ],
+            "resalta": 2
+          }
+        },
+        "c0-tres": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 3,
+            "contar": false,
+            "unidad": "días",
+            "antes": "y solo",
+            "rotulo": "después, vivir otra",
+            "palabra_rotulo": "despu"
+          }
+        },
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Responde antes de seguir",
+            "lineas": [
+              "¿Le pasó",
+              "a alguien?"
+            ],
+            "resalta": 1
+          }
+        },
+        "c0-nombre": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "yamaguchi",
+            "anios": "1916-2010",
+            "rol": "Dibujo de recreación, no es su retrato",
+            "palabra_anios": "llamaba",
+            "palabra_rol": "llamaba"
+          }
+        },
+        "c0-respeto": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Miles",
+            "antes": "Con respeto: decenas de",
+            "rotulo": "de personas no tuvieron su suerte",
+            "palabra_rotulo": "personas"
+          }
+        },
+        "c0-decision": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Al final del video",
+            "lineas": [
+              "¿Qué decidió",
+              "hacer?"
+            ],
+            "resalta": 1,
+            "dibujo": "pluma",
+            "palabra_dibujo": "decidió"
+          }
+        },
+        "c0-dos": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "2 ciudades",
+                "palabra": "dos"
+              },
+              {
+                "texto": "3 días",
+                "palabra": "tres"
+              },
+              {
+                "texto": "1 vida",
+                "palabra": "vida"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
-        { "id": "f1", "texto": "Imagina sobrevivir a una bomba atómica, volver a tu casa y, tres días después, vivir otra. ¿Crees que eso le pasó a alguien? Responde antes de seguir.", "interaccion": "pregunta", "pausa_despues": 2.5 },
-        { "id": "f2", "texto": "Sí le pasó. Se llamaba Tsutomu Yamaguchi. Contamos su historia con respeto por las decenas de miles de personas que no tuvieron su suerte." },
-        { "id": "f3", "texto": "Y al final vas a descubrir qué decidió hacer con lo que había vivido. Es la historia de dos ciudades, tres días y una vida que tuvo que seguir adelante." }
+        {
+          "id": "f1",
+          "escena": "c0-imagina",
+          "texto": "Imagina sobrevivir a una bomba atómica, volver a tu casa y, tres días después, vivir otra. ¿Crees que eso le pasó a alguien? Responde antes de seguir.",
+          "cortes": [
+            {
+              "escena": "c0-tres",
+              "palabra": 11
+            },
+            {
+              "escena": "c0-pregunta",
+              "palabra": 16
+            }
+          ],
+          "interaccion": "pregunta",
+          "pausa_despues": 2.5
+        },
+        {
+          "id": "f2",
+          "escena": "c0-nombre",
+          "texto": "Sí le pasó. Se llamaba Tsutomu Yamaguchi. Contamos su historia con respeto por las decenas de miles de personas que no tuvieron su suerte.",
+          "cortes": [
+            {
+              "escena": "c0-respeto",
+              "palabra": 11
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "escena": "c0-decision",
+          "texto": "Y al final vas a descubrir qué decidió hacer con lo que había vivido. Es la historia de dos ciudades, tres días y una vida que tuvo que seguir adelante.",
+          "cortes": [
+            {
+              "escena": "c0-dos",
+              "palabra": 14
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c1",
       "titulo": "Un viaje de trabajo",
-      "escenas": {},
+      "escenas": {
+        "c1-nace": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "yamaguchi",
+            "pose": "neutral",
+            "anios": "n. 1916",
+            "rol": "Nació en Nagasaki (recreación dibujada)",
+            "palabra_anios": "1916",
+            "palabra_rol": "Nagasaki"
+          }
+        },
+        "c1-petrolero": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "En la empresa Mitsubishi",
+            "fichas": [
+              {
+                "texto": "Dibujante técnico",
+                "dibujo": "pluma",
+                "palabra": "dibujante"
+              },
+              {
+                "texto": "Barcos petroleros",
+                "dibujo": "barco",
+                "palabra": "barcos",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-guerra": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Verano de 1945",
+            "lineas": [
+              "La guerra",
+              "seguía abierta",
+              "en Asia"
+            ],
+            "resalta": 2
+          }
+        },
+        "c1-viaje": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Un viaje de trabajo",
+            "actual": 1,
+            "palabra_actual": "Hiroshima",
+            "hitos": [
+              {
+                "anio": "Nagasaki",
+                "texto": "Su ciudad, donde está su casa"
+              },
+              {
+                "anio": "Hiroshima",
+                "texto": "Está aquí por trabajo"
+              },
+              {
+                "anio": "Regreso",
+                "texto": "Ya casi era hora de volver"
+              }
+            ]
+          }
+        },
+        "c1-familia": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "En casa lo esperaban",
+            "lineas": [
+              "Su esposa",
+              "y su hijo",
+              "pequeño"
+            ],
+            "resalta": 2,
+            "calendario": {
+              "arriba": "Tenía",
+              "numero": "29",
+              "abajo": "años",
+              "lado": "izquierda"
+            }
+          }
+        },
+        "c1-comun": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Un hombre común",
+            "fichas": [
+              {
+                "texto": "Un empleo",
+                "dibujo": "documento",
+                "palabra": "empleo"
+              },
+              {
+                "texto": "Planes por delante",
+                "dibujo": "calendario",
+                "palabra": "planes"
+              }
+            ]
+          }
+        },
+        "c1-cercano": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Por eso importa",
+            "lineas": [
+              "Su historia",
+              "nos acerca",
+              "a muchos otros"
+            ],
+            "resalta": 2
+          }
+        },
+        "c1-nadie": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1945",
+            "antes": "Hiroshima, agosto de",
+            "rotulo": "Nadie podía imaginar lo que venía",
+            "palabra_rotulo": "imaginar"
+          }
+        },
+        "c1-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Adivina antes de que lo diga",
+            "lineas": [
+              "¿A qué hora",
+              "cayó la bomba?"
+            ],
+            "resalta": 0,
+            "dibujo": "reloj",
+            "palabra_dibujo": "hora"
+          }
+        },
+        "c1-opciones": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Elige una respuesta",
+            "hitos": [
+              {
+                "anio": "A",
+                "texto": "8:15 de la mañana",
+                "palabra": "ocho"
+              },
+              {
+                "anio": "B",
+                "texto": "Al mediodía",
+                "palabra": "mediodía"
+              },
+              {
+                "anio": "C",
+                "texto": "De noche",
+                "palabra": "noche"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
-        { "id": "f4", "texto": "Yamaguchi nació en Nagasaki en 1916. De joven entró a trabajar en la empresa Mitsubishi como dibujante técnico, diseñando barcos petroleros." },
-        { "id": "f5", "texto": "En el verano de 1945, con la Segunda Guerra Mundial todavía abierta en Asia, estaba en Hiroshima en un viaje de trabajo. Ya casi era hora de regresar." },
-        { "id": "f6", "texto": "Tenía 29 años, una esposa y un hijo pequeño esperándolo en su ciudad. Lo que quería era volver a casa." },
-        { "id": "f7", "texto": "Era un hombre común, con un empleo y planes como cualquiera. Y justamente por eso su historia nos acerca a la de muchos otros. Nadie en aquella ciudad podía imaginar lo que estaba por ocurrir." },
-        { "id": "f8", "texto": "Adivina antes de que lo diga: ¿a qué hora cayó la bomba sobre Hiroshima? ¿A las ocho y cuarto de la mañana, al mediodía o de noche?", "interaccion": "adivina", "pausa_despues": 3 }
+        {
+          "id": "f4",
+          "escena": "c1-nace",
+          "texto": "Yamaguchi nació en Nagasaki en 1916. De joven entró a trabajar en la empresa Mitsubishi como dibujante técnico, diseñando barcos petroleros.",
+          "cortes": [
+            {
+              "escena": "c1-petrolero",
+              "palabra": 11
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "escena": "c1-guerra",
+          "texto": "En el verano de 1945, con la Segunda Guerra Mundial todavía abierta en Asia, estaba en Hiroshima en un viaje de trabajo. Ya casi era hora de regresar.",
+          "cortes": [
+            {
+              "escena": "c1-viaje",
+              "palabra": 14
+            }
+          ]
+        },
+        {
+          "id": "f6",
+          "escena": "c1-familia",
+          "texto": "Tenía 29 años, una esposa y un hijo pequeño esperándolo en su ciudad. Lo que quería era volver a casa."
+        },
+        {
+          "id": "f7",
+          "escena": "c1-comun",
+          "texto": "Era un hombre común, con un empleo y planes como cualquiera. Y justamente por eso su historia nos acerca a la de muchos otros. Nadie en aquella ciudad podía imaginar lo que estaba por ocurrir.",
+          "cortes": [
+            {
+              "escena": "c1-cercano",
+              "palabra": 11
+            },
+            {
+              "escena": "c1-nadie",
+              "palabra": 24
+            }
+          ]
+        },
+        {
+          "id": "f8",
+          "escena": "c1-adivina",
+          "texto": "Adivina antes de que lo diga: ¿a qué hora cayó la bomba sobre Hiroshima? ¿A las ocho y cuarto de la mañana, al mediodía o de noche?",
+          "cortes": [
+            {
+              "escena": "c1-opciones",
+              "palabra": 14
+            }
+          ],
+          "interaccion": "adivina",
+          "pausa_despues": 3
+        }
       ]
     },
     {
       "id": "c2",
       "titulo": "Seis de agosto",
-      "escenas": {},
+      "escenas": {
+        "c2-hora": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "8:15",
+            "antes": "6 de agosto de 1945",
+            "rotulo": "de la mañana, en Hiroshima",
+            "palabra_rotulo": "mañana"
+          }
+        },
+        "c2-avion": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Primera bomba atómica en una guerra",
+            "lineas": [
+              "El avión",
+              "Enola Gay"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Agosto",
+              "numero": "6",
+              "abajo": "1945",
+              "lado": "derecha"
+            }
+          }
+        },
+        "c2-ciudad": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Genbaku Dome04-r.JPG",
+            "pie": "La Cúpula de la Bomba Atómica, hoy",
+            "insignia": "Memorial de la Paz",
+            "titulo": "Una sola bomba",
+            "texto": "Devastó gran parte de la ciudad en segundos",
+            "palabras": {
+              "titulo": "sola",
+              "texto": "devastar"
+            }
+          }
+        },
+        "c2-lejos": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 3,
+            "contar": false,
+            "antes": "a unos",
+            "unidad": "kilómetros",
+            "rotulo": "del centro estaba Yamaguchi"
+          }
+        },
+        "c2-destello": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Un destello",
+            "lineas": [
+              "La ciudad",
+              "cambió para",
+              "siempre"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true
+          }
+        },
+        "c2-heridas": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "yamaguchi",
+            "anios": "Ago 1945",
+            "rol": "Cegado un tiempo, oídos dañados, quemaduras",
+            "palabra_anios": "cegado",
+            "palabra_rol": "cegado"
+          }
+        },
+        "c2-refugio": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Junto a otros heridos",
+            "lineas": [
+              "Una noche",
+              "en un refugio"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Agosto",
+              "numero": "6",
+              "abajo": "1945",
+              "lado": "izquierda"
+            }
+          }
+        },
+        "c2-arma": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "?",
+            "antes": "Casi nadie sabía todavía",
+            "rotulo": "qué clase de arma era aquella",
+            "palabra_rotulo": "clase"
+          }
+        },
+        "c2-manana": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Piénsalo",
+            "lineas": [
+              "Si fueras él,",
+              "¿qué harías",
+              "al otro día?"
+            ],
+            "resalta": 2
+          }
+        }
+      },
       "frases": [
-        { "id": "f9", "texto": "A las ocho y cuarto de la mañana del 6 de agosto, un avión estadounidense, el Enola Gay, lanzó la primera bomba atómica usada en una guerra. Una sola bomba bastó para devastar gran parte de la ciudad en cuestión de segundos." },
-        { "id": "f10", "texto": "Yamaguchi estaba a unos tres kilómetros del centro. Un destello, una onda enorme y, de pronto, la ciudad que conocía había cambiado para siempre." },
-        { "id": "f11", "texto": "Quedó cegado por un tiempo, con los oídos dañados y quemaduras. Aun así, logró ponerse en pie." },
-        { "id": "f12", "texto": "Esa noche la pasó en un refugio, junto a otros heridos. Muchas personas a su alrededor estaban mucho peor. Casi nadie sabía todavía qué clase de arma era aquella." },
-        { "id": "f13", "texto": "Si fueras él, herido y lejos de casa, ¿qué harías al día siguiente? Piénsalo.", "interaccion": "pregunta", "pausa_despues": 3 }
+        {
+          "id": "f9",
+          "escena": "c2-hora",
+          "texto": "A las ocho y cuarto de la mañana del 6 de agosto, un avión estadounidense, el Enola Gay, lanzó la primera bomba atómica usada en una guerra. Una sola bomba bastó para devastar gran parte de la ciudad en cuestión de segundos.",
+          "cortes": [
+            {
+              "escena": "c2-avion",
+              "palabra": 15
+            },
+            {
+              "escena": "c2-ciudad",
+              "palabra": 27
+            }
+          ]
+        },
+        {
+          "id": "f10",
+          "escena": "c2-lejos",
+          "texto": "Yamaguchi estaba a unos tres kilómetros del centro. Un destello, una onda enorme y, de pronto, la ciudad que conocía había cambiado para siempre.",
+          "cortes": [
+            {
+              "escena": "c2-destello",
+              "palabra": 8
+            }
+          ]
+        },
+        {
+          "id": "f11",
+          "escena": "c2-heridas",
+          "texto": "Quedó cegado por un tiempo, con los oídos dañados y quemaduras. Aun así, logró ponerse en pie."
+        },
+        {
+          "id": "f12",
+          "escena": "c2-refugio",
+          "texto": "Esa noche la pasó en un refugio, junto a otros heridos. Muchas personas a su alrededor estaban mucho peor. Casi nadie sabía todavía qué clase de arma era aquella.",
+          "cortes": [
+            {
+              "escena": "c2-arma",
+              "palabra": 19
+            }
+          ]
+        },
+        {
+          "id": "f13",
+          "escena": "c2-manana",
+          "texto": "Si fueras él, herido y lejos de casa, ¿qué harías al día siguiente? Piénsalo.",
+          "interaccion": "pregunta",
+          "pausa_despues": 3
+        }
       ]
     },
     {
       "id": "c3",
       "titulo": "Nueve de agosto",
-      "escenas": {},
+      "escenas": {
+        "c3-regreso": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "De vuelta a casa",
+            "actual": 2,
+            "palabra_actual": "9",
+            "hitos": [
+              {
+                "anio": "6 ago",
+                "texto": "Hiroshima"
+              },
+              {
+                "anio": "Regreso",
+                "texto": "A Nagasaki, su ciudad"
+              },
+              {
+                "anio": "9 ago",
+                "texto": "En la oficina, pese a sus heridas"
+              }
+            ]
+          }
+        },
+        "c3-tres": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 3,
+            "contar": false,
+            "antes": "apenas",
+            "unidad": "días",
+            "rotulo": "y ya volvía a su rutina",
+            "palabra_rotulo": "rutina"
+          }
+        },
+        "c3-repetirse": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Todavía no lo sabía",
+            "lineas": [
+              "Aquello podía",
+              "repetirse"
+            ],
+            "resalta": 1
+          }
+        },
+        "c3-jefe": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "yamaguchi",
+              "pose": "discurso"
+            },
+            "derecha": {
+              "personaje": "jefe",
+              "pose": "pensar",
+              "expresion": "pensativo"
+            }
+          }
+        },
+        "c3-luz": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Por la ventana",
+            "lineas": [
+              "Un resplandor",
+              "blanco"
+            ],
+            "resalta": 1
+          }
+        },
+        "c3-nagasaki": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "11:02",
+            "antes": "9 de agosto de 1945",
+            "rotulo": "La segunda bomba, sobre Nagasaki",
+            "palabra_rotulo": "segunda"
+          }
+        },
+        "c3-sintomas": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Esta vez",
+            "hitos": [
+              {
+                "anio": "9 ago",
+                "texto": "Sin heridas graves",
+                "palabra": "Esta"
+              },
+              {
+                "anio": "Enseguida",
+                "texto": "Fiebre y vómitos",
+                "palabra": "fiebre"
+              },
+              {
+                "anio": "1 semana",
+                "texto": "Duraron más de una semana",
+                "palabra": "durante"
+              }
+            ]
+          }
+        },
+        "c3-familia": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Su esposa y su hijo pequeño",
+            "lineas": [
+              "Los dos",
+              "sobrevivieron"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c3-mito": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Nagasaki era el objetivo principal?",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "pluma",
+                "en": 0.02
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "documento",
+                "palabra": "realidad"
+              }
+            ]
+          }
+        },
+        "c3-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "El objetivo principal era Kokura",
+            "lineas": [
+              "Mito:",
+              "era Kokura"
+            ],
+            "resalta": 0
+          }
+        },
+        "c3-desvio": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Cómo cambió el destino",
+            "actual": 2,
+            "palabra_actual": "dirigió",
+            "hitos": [
+              {
+                "anio": "Plan",
+                "texto": "Kokura, el objetivo principal"
+              },
+              {
+                "anio": "Nubes",
+                "texto": "Nubes y bruma la ocultaban"
+              },
+              {
+                "anio": "Desvío",
+                "texto": "El avión se dirigió a Nagasaki"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
-        { "id": "f14", "texto": "Él emprendió el regreso a Nagasaki, su ciudad. Y el 9 de agosto, a pesar de sus heridas, se presentó en la oficina." },
-        { "id": "f15", "texto": "Pensemos en lo que eso significaba: volver a su rutina cuando apenas habían pasado tres días. Y él todavía no sabía que aquello podía repetirse." },
-        { "id": "f16", "texto": "Allí le contó a su jefe lo que había visto. El jefe dudó: ¿cómo iba a destruir una sola bomba una ciudad entera?" },
-        { "id": "f17", "texto": "Mientras hablaban, un resplandor blanco entró por la ventana. Eran las once y dos minutos, y la segunda bomba atómica estaba cayendo sobre Nagasaki." },
-        { "id": "f18", "texto": "Esta vez no resultó herido de forma grave, pero enseguida tuvo fiebre y vómitos durante más de una semana. Su esposa y su hijo pequeño sobrevivieron." },
-        { "id": "f19", "texto": "¿Mito o realidad? Nagasaki era el objetivo principal de aquel vuelo. Vota ahora.", "interaccion": "mito-realidad", "pausa_despues": 3 },
-        { "id": "f20", "texto": "Mito. El objetivo principal era la ciudad de Kokura. Las nubes y la bruma la ocultaban, y el avión se dirigió a Nagasaki." }
+        {
+          "id": "f14",
+          "escena": "c3-regreso",
+          "texto": "Él emprendió el regreso a Nagasaki, su ciudad. Y el 9 de agosto, a pesar de sus heridas, se presentó en la oficina."
+        },
+        {
+          "id": "f15",
+          "escena": "c3-tres",
+          "texto": "Pensemos en lo que eso significaba: volver a su rutina cuando apenas habían pasado tres días. Y él todavía no sabía que aquello podía repetirse.",
+          "cortes": [
+            {
+              "escena": "c3-repetirse",
+              "palabra": 16
+            }
+          ]
+        },
+        {
+          "id": "f16",
+          "escena": "c3-jefe",
+          "texto": "Allí le contó a su jefe lo que había visto. El jefe dudó: ¿cómo iba a destruir una sola bomba una ciudad entera?"
+        },
+        {
+          "id": "f17",
+          "escena": "c3-luz",
+          "texto": "Mientras hablaban, un resplandor blanco entró por la ventana. Eran las once y dos minutos, y la segunda bomba atómica estaba cayendo sobre Nagasaki.",
+          "cortes": [
+            {
+              "escena": "c3-nagasaki",
+              "palabra": 9
+            }
+          ]
+        },
+        {
+          "id": "f18",
+          "escena": "c3-sintomas",
+          "texto": "Esta vez no resultó herido de forma grave, pero enseguida tuvo fiebre y vómitos durante más de una semana. Su esposa y su hijo pequeño sobrevivieron.",
+          "cortes": [
+            {
+              "escena": "c3-familia",
+              "palabra": 19
+            }
+          ]
+        },
+        {
+          "id": "f19",
+          "escena": "c3-mito",
+          "texto": "¿Mito o realidad? Nagasaki era el objetivo principal de aquel vuelo. Vota ahora.",
+          "interaccion": "mito-realidad",
+          "pausa_despues": 3
+        },
+        {
+          "id": "f20",
+          "escena": "c3-veredicto",
+          "texto": "Mito. El objetivo principal era la ciudad de Kokura. Las nubes y la bruma la ocultaban, y el avión se dirigió a Nagasaki.",
+          "cortes": [
+            {
+              "escena": "c3-desvio",
+              "palabra": 9
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c4",
       "titulo": "El precio humano",
-      "escenas": {},
+      "escenas": {
+        "c4-rendicion": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Agosto de 1945",
+            "lineas": [
+              "Japón acepta",
+              "rendirse"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "aceptó"
+          }
+        },
+        "c4-sobrevivientes": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "yamaguchi",
+            "anios": "1945",
+            "rol": "Para él empezaba otra etapa (recreación)",
+            "pose": "neutral",
+            "expresion": "pensativo",
+            "palabra_anios": "sobrevivientes",
+            "palabra_rol": "algo"
+          }
+        },
+        "c4-cupula": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Genbaku Dome04-r.JPG",
+            "pie": "Cúpula de la Bomba Atómica, Hiroshima",
+            "insignia": "Memorial de la Paz",
+            "titulo": "El tamaño de la pérdida",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "mirar"
+            }
+          }
+        },
+        "c4-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Pregunta difícil",
+            "lineas": [
+              "¿Cuántas",
+              "personas",
+              "murieron?"
+            ],
+            "resalta": 2
+          }
+        },
+        "c4-silencio": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "¿?",
+            "rotulo": "Piensa un número, en silencio",
+            "contar": false
+          }
+        },
+        "c4-rango": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Muertes en las dos ciudades (estimaciones)",
+            "barras": true,
+            "cifras": [
+              {
+                "valor": 110000,
+                "rotulo": "Desde unas",
+                "en": 0.08
+              },
+              {
+                "valor": 210000,
+                "rotulo": "Hasta más de",
+                "palabra": "doscientas",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-incierta": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Nadie sabe la cifra exacta",
+            "fichas": [
+              {
+                "texto": "Registros perdidos",
+                "dibujo": "documento",
+                "palabra": "registros"
+              },
+              {
+                "texto": "Familias enteras",
+                "dibujo": "cruz",
+                "palabra": "familias"
+              }
+            ]
+          }
+        },
+        "c4-vida": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1",
+            "unidad": "vida",
+            "contar": false,
+            "antes": "detrás de cada número",
+            "rotulo": "no solo una cifra"
+          }
+        },
+        "c4-quienes": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Niños, ancianos,",
+              "trabajadores,",
+              "estudiantes"
+            ],
+            "resalta": 2
+          }
+        },
+        "c4-despues": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "La pérdida no terminó ese agosto",
+            "hitos": [
+              {
+                "anio": "1945",
+                "texto": "Las dos bombas"
+              },
+              {
+                "anio": "Semanas",
+                "texto": "Muchos siguieron muriendo"
+              },
+              {
+                "anio": "Años",
+                "texto": "Y también mucho después"
+              }
+            ],
+            "actual": 2,
+            "palabra_actual": "años"
+          }
+        },
+        "c4-sadako": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Una niña de Hiroshima",
+            "lineas": [
+              "Sadako",
+              "Sasaki"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": false
+          }
+        },
+        "c4-doce": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 12,
+            "contar": false,
+            "unidad": "años",
+            "rotulo": "Murió de leucemia en 1955"
+          }
+        },
+        "c4-grullas": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:White paper cranes at the Children's Peace Monument - Hiroshima, Japan - Stierch.jpg",
+            "pie": "Grullas de papel en Hiroshima",
+            "insignia": "Desde 1958",
+            "titulo": "Monumento de los Niños",
+            "texto": "Le llegan grullas de papel de todo el mundo",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "monumento",
+              "texto": "grullas"
+            }
+          }
+        },
+        "c4-yamaguchi": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "yamaguchi",
+            "anios": "Secuelas",
+            "rol": "Él también cargó consecuencias",
+            "palabra_anios": "Yamaguchi",
+            "palabra_rol": "Yamaguchi"
+          }
+        },
+        "c4-secuelas": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Lo que cargó Yamaguchi",
+            "hitos": [
+              {
+                "anio": "1945",
+                "texto": "Pierde la audición de un oído",
+                "palabra": "perdió"
+              },
+              {
+                "anio": "Años",
+                "texto": "Sufre cataratas",
+                "palabra": "cataratas"
+              },
+              {
+                "anio": "Después",
+                "texto": "Y leucemia",
+                "palabra": "leucemia"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
-        { "id": "f21", "texto": "Pocos días después, Japón aceptó rendirse, y la guerra terminó. Pero para los sobrevivientes algo más estaba empezando. Para entender su historia, primero hay que mirar el tamaño de esa pérdida." },
-        { "id": "f22", "texto": "Pregunta difícil: ¿cuántas personas crees que murieron a causa de las dos bombas? Piensa en un número, en silencio.", "interaccion": "pregunta", "pausa_despues": 3 },
-        { "id": "f23", "texto": "Las estimaciones más aceptadas van desde unas ciento diez mil hasta más de doscientas diez mil. Nadie sabe la cifra exacta, porque se perdieron registros y familias enteras.", "interaccion": "revela-cifra" },
-        { "id": "f24", "texto": "Detrás de cada número había una vida: niños, ancianos, trabajadores, estudiantes. Muchos siguieron muriendo semanas y años después." },
-        { "id": "f25", "texto": "Entre ellos estuvo Sadako Sasaki, una niña de Hiroshima que murió de leucemia en 1955, a los doce años. Hoy un monumento recuerda a los niños víctimas, y le llegan grullas de papel de todo el mundo." },
-        { "id": "f26", "texto": "Yamaguchi también cargó consecuencias: perdió la audición de un oído y, con los años, sufrió cataratas y leucemia." }
+        {
+          "id": "f21",
+          "escena": "c4-rendicion",
+          "texto": "Pocos días después, Japón aceptó rendirse, y la guerra terminó. Pero para los sobrevivientes algo más estaba empezando. Para entender su historia, primero hay que mirar el tamaño de esa pérdida.",
+          "cortes": [
+            {
+              "escena": "c4-sobrevivientes",
+              "palabra": 10
+            },
+            {
+              "escena": "c4-cupula",
+              "palabra": 18
+            }
+          ]
+        },
+        {
+          "id": "f22",
+          "escena": "c4-pregunta",
+          "texto": "Pregunta difícil: ¿cuántas personas crees que murieron a causa de las dos bombas? Piensa en un número, en silencio.",
+          "cortes": [
+            {
+              "escena": "c4-silencio",
+              "palabra": 13
+            }
+          ],
+          "interaccion": "pregunta",
+          "pausa_despues": 3
+        },
+        {
+          "id": "f23",
+          "escena": "c4-rango",
+          "texto": "Las estimaciones más aceptadas van desde unas ciento diez mil hasta más de doscientas diez mil. Nadie sabe la cifra exacta, porque se perdieron registros y familias enteras.",
+          "cortes": [
+            {
+              "escena": "c4-incierta",
+              "palabra": 16
+            }
+          ],
+          "interaccion": "revela-cifra"
+        },
+        {
+          "id": "f24",
+          "escena": "c4-vida",
+          "texto": "Detrás de cada número había una vida: niños, ancianos, trabajadores, estudiantes. Muchos siguieron muriendo semanas y años después.",
+          "cortes": [
+            {
+              "escena": "c4-quienes",
+              "palabra": 7
+            },
+            {
+              "escena": "c4-despues",
+              "palabra": 11
+            }
+          ]
+        },
+        {
+          "id": "f25",
+          "escena": "c4-sadako",
+          "texto": "Entre ellos estuvo Sadako Sasaki, una niña de Hiroshima que murió de leucemia en 1955, a los doce años. Hoy un monumento recuerda a los niños víctimas, y le llegan grullas de papel de todo el mundo.",
+          "cortes": [
+            {
+              "escena": "c4-doce",
+              "palabra": 9
+            },
+            {
+              "escena": "c4-grullas",
+              "palabra": 19
+            }
+          ]
+        },
+        {
+          "id": "f26",
+          "escena": "c4-yamaguchi",
+          "texto": "Yamaguchi también cargó consecuencias: perdió la audición de un oído y, con los años, sufrió cataratas y leucemia.",
+          "cortes": [
+            {
+              "escena": "c4-secuelas",
+              "palabra": 4
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c5",
       "titulo": "El silencio y la voz",
-      "escenas": {},
+      "escenas": {
+        "c5-trabajo": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Después de la guerra",
+            "fichas": [
+              {
+                "texto": "Traductor en la ocupación",
+                "dibujo": "pluma",
+                "palabra": "traductor"
+              },
+              {
+                "texto": "Ingeniero en Mitsubishi",
+                "dibujo": "barco",
+                "palabra": "volvió"
+              }
+            ]
+          }
+        },
+        "c5-silencio": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "yamaguchi",
+            "anios": "Décadas",
+            "rol": "Habló poco en público de lo que vivió",
+            "expresion": "pensativo",
+            "palabra_anios": "décadas",
+            "palabra_rol": "poco"
+          }
+        },
+        "c5-recuerdo": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "recuerdo",
+                "palabra": "recuerdo"
+              },
+              {
+                "texto": "salud",
+                "palabra": "salud"
+              }
+            ]
+          }
+        },
+        "c5-mito": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Fue el único que vivió las dos?",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "balanza",
+                "en": 0
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "balanza",
+                "en": 0.1
+              }
+            ]
+          }
+        },
+        "c5-decide": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Vota antes de seguir",
+            "lineas": [
+              "¿Mito o",
+              "realidad?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "reloj"
+          }
+        },
+        "c5-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "El único en vivir las dos",
+            "lineas": [
+              "Es un",
+              "mito"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c5-165": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 165,
+            "antes": "alrededor de",
+            "rotulo": "personas vivieron las dos (cálculo)",
+            "palabra": "ciento"
+          }
+        },
+        "c5-unico": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Lo único",
+              "es otra cosa"
+            ],
+            "resalta": 1,
+            "dibujo": "documento"
+          }
+        },
+        "c5-2009": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "2009",
+            "contar": false,
+            "rotulo": "El gobierno de Japón lo reconoce"
+          }
+        },
+        "c5-dos-ciudades": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Sobreviviente reconocido de",
+            "foto": "File:Genbaku Dome04-r.JPG",
+            "foto_pie": "Cúpula de la Bomba Atómica, Hiroshima",
+            "fichas": [
+              {
+                "texto": "Hiroshima",
+                "dibujo": "documento",
+                "palabra": "Hiroshima",
+                "resalta": true
+              },
+              {
+                "texto": "Y además, Nagasaki",
+                "dibujo": "documento",
+                "palabra": "además"
+              }
+            ]
+          }
+        },
+        "c5-oficial": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "yamaguchi",
+            "anios": "Oficial",
+            "rol": "El único reconocido por las dos",
+            "palabra_anios": "oficialmente",
+            "palabra_rol": "única"
+          }
+        },
+        "c5-noventa": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 90,
+            "antes": "más de",
+            "unidad": "años",
+            "rotulo": "tenía al llegar el reconocimiento"
+          }
+        },
+        "c5-decadas": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Más de seis décadas",
+            "hitos": [
+              {
+                "anio": "1916",
+                "texto": "Nace en Nagasaki"
+              },
+              {
+                "anio": "1945",
+                "texto": "Aquel agosto"
+              },
+              {
+                "anio": "2009",
+                "texto": "Llega el reconocimiento oficial"
+              }
+            ],
+            "actual": 2,
+            "palabra_actual": "décadas"
+          }
+        }
+      },
       "frases": [
-        { "id": "f27", "texto": "Después de la guerra trabajó como traductor para las fuerzas de ocupación, y más tarde volvió a la ingeniería en Mitsubishi." },
-        { "id": "f28", "texto": "Durante décadas habló poco en público de lo que vivió. Seguir adelante ya era bastante. Pero el recuerdo y los problemas de salud lo acompañaron." },
-        { "id": "f29", "texto": "¿Mito o realidad? Él fue la única persona en el mundo que vivió las dos bombas. Decide.", "interaccion": "mito-realidad", "pausa_despues": 3 },
-        { "id": "f30", "texto": "Mito. Se calcula que hubo alrededor de ciento sesenta y cinco personas en esa situación. Lo que lo hace único es otra cosa." },
-        { "id": "f31", "texto": "En 2009, el gobierno de Japón lo reconoció oficialmente como sobreviviente de Hiroshima, además de Nagasaki. Fue la única persona reconocida oficialmente por las dos." },
-        { "id": "f32", "texto": "Tenía más de noventa años cuando llegó ese reconocimiento. Habían pasado más de seis décadas desde aquel agosto." }
+        {
+          "id": "f27",
+          "escena": "c5-trabajo",
+          "texto": "Después de la guerra trabajó como traductor para las fuerzas de ocupación, y más tarde volvió a la ingeniería en Mitsubishi."
+        },
+        {
+          "id": "f28",
+          "escena": "c5-silencio",
+          "texto": "Durante décadas habló poco en público de lo que vivió. Seguir adelante ya era bastante. Pero el recuerdo y los problemas de salud lo acompañaron.",
+          "cortes": [
+            {
+              "escena": "c5-recuerdo",
+              "palabra": 15
+            }
+          ]
+        },
+        {
+          "id": "f29",
+          "escena": "c5-mito",
+          "texto": "¿Mito o realidad? Él fue la única persona en el mundo que vivió las dos bombas. Decide.",
+          "cortes": [
+            {
+              "escena": "c5-decide",
+              "palabra": 16
+            }
+          ],
+          "interaccion": "mito-realidad",
+          "pausa_despues": 3
+        },
+        {
+          "id": "f30",
+          "escena": "c5-veredicto",
+          "texto": "Mito. Se calcula que hubo alrededor de ciento sesenta y cinco personas en esa situación. Lo que lo hace único es otra cosa.",
+          "cortes": [
+            {
+              "escena": "c5-165",
+              "palabra": 7
+            },
+            {
+              "escena": "c5-unico",
+              "palabra": 15
+            }
+          ]
+        },
+        {
+          "id": "f31",
+          "escena": "c5-2009",
+          "texto": "En 2009, el gobierno de Japón lo reconoció oficialmente como sobreviviente de Hiroshima, además de Nagasaki. Fue la única persona reconocida oficialmente por las dos.",
+          "cortes": [
+            {
+              "escena": "c5-dos-ciudades",
+              "palabra": 9
+            },
+            {
+              "escena": "c5-oficial",
+              "palabra": 16
+            }
+          ]
+        },
+        {
+          "id": "f32",
+          "escena": "c5-noventa",
+          "texto": "Tenía más de noventa años cuando llegó ese reconocimiento. Habían pasado más de seis décadas desde aquel agosto.",
+          "cortes": [
+            {
+              "escena": "c5-decadas",
+              "palabra": 9
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c6",
       "titulo": "Lo que dejó",
-      "escenas": {},
+      "escenas": {
+        "c6-hablar": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "yamaguchi",
+            "anios": "Hablar",
+            "rol": "Decidió contarlo",
+            "pose": "discurso",
+            "palabra_anios": "sus",
+            "palabra_rol": "sus"
+          }
+        },
+        "c6-escritos": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que hizo",
+            "fichas": [
+              {
+                "texto": "Memorias",
+                "dibujo": "documento",
+                "palabra": "memorias"
+              },
+              {
+                "texto": "Poemas",
+                "dibujo": "pluma",
+                "palabra": "poemas"
+              },
+              {
+                "texto": "Sin armas nucleares",
+                "dibujo": "balanza",
+                "palabra": "pidió",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-lastima": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No buscaba",
+              "lástima"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-entender": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "yamaguchi",
+              "pose": "discurso",
+              "rol": "Testigo (recreación)"
+            },
+            "derecha": {
+              "nombre": "Quien no lo vivió",
+              "rol": "Escucha su relato",
+              "piel": "#d6a883",
+              "pelo": "#2b2522",
+              "peinado": "largo",
+              "ropa": "#7a5c48",
+              "cuello": "ninguno",
+              "expresion": "pensativo",
+              "pose": "pensar"
+            }
+          }
+        },
+        "c6-testigo": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Contaba lo que le pasó a él",
+            "lineas": [
+              "Hablaba",
+              "como testigo"
+            ],
+            "resalta": 1,
+            "dibujo": "pluma"
+          }
+        },
+        "c6-2006": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "2006",
+            "contar": false,
+            "rotulo": "Documental sobre quienes vivieron las dos"
+          }
+        },
+        "c6-onu": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "El documental",
+            "lineas": [
+              "Se proyectó",
+              "en la ONU"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c6-frase": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "yamaguchi",
+            "expresion": "serio",
+            "texto": "Odio la bomba atómica por lo que le hace a la dignidad de los seres humanos",
+            "autor": "Frase que se le atribuye",
+            "fuente": "Traducción al español"
+          }
+        },
+        "c6-muerte": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "93 años · cáncer de estómago",
+            "lineas": [
+              "Tsutomu",
+              "Yamaguchi"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Enero",
+              "numero": "4",
+              "abajo": "2010",
+              "lado": "derecha",
+              "en": 0
+            }
+          }
+        },
+        "c6-otros": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "otras voces",
+                "palabra": "Otros"
+              },
+              {
+                "texto": "la tarea",
+                "palabra": "siguieron"
+              }
+            ]
+          }
+        },
+        "c6-nobel": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "2024",
+            "contar": false,
+            "antes": "Nihon Hidankyo",
+            "rotulo": "Premio Nobel de la Paz"
+          }
+        },
+        "c6-usarse": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Lo que mostraron sus testimonios",
+            "lineas": [
+              "No deben",
+              "volver a",
+              "usarse"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true
+          }
+        },
+        "c6-repaso": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Repaso en tres fechas",
+            "hitos": [
+              {
+                "anio": "6 agosto",
+                "texto": "Hiroshima",
+                "palabra": "6"
+              },
+              {
+                "anio": "9 agosto",
+                "texto": "Nagasaki",
+                "palabra": "9"
+              },
+              {
+                "anio": "¿Año?",
+                "texto": "Dilo tú",
+                "palabra": "¿Y"
+              }
+            ]
+          }
+        },
+        "c6-1945": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1945",
+            "contar": false,
+            "rotulo": "El año"
+          }
+        },
+        "c6-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Para cerrar",
+            "lineas": [
+              "¿Por qué",
+              "importa",
+              "escucharlos?"
+            ],
+            "resalta": 2
+          }
+        },
+        "c6-comenta": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:White paper cranes at the Children's Peace Monument - Hiroshima, Japan - Stierch.jpg",
+            "pie": "Grullas de papel en Hiroshima",
+            "insignia": "Tu turno",
+            "titulo": "Escríbelo abajo",
+            "texto": "En los comentarios, con respeto",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "Escríbelo",
+              "texto": "comentarios"
+            }
+          }
+        }
+      },
       "frases": [
-        { "id": "f33", "texto": "En sus últimos años, decidió hablar. Escribió sus memorias y poemas, y pidió que las armas nucleares desaparecieran." },
-        { "id": "f34", "texto": "No buscaba que sintieran lástima por él. Quería que quienes no lo vivieron entendieran lo que está en juego. Hablaba como testigo: contaba lo que le había pasado a él." },
-        { "id": "f35", "texto": "Participó en un documental de 2006 sobre quienes sobrevivieron a las dos bombas, y esa película se proyectó en las Naciones Unidas." },
-        { "id": "f36", "texto": "Se le atribuye una frase que resume su postura: odiaba la bomba atómica por lo que le hace a la dignidad de los seres humanos." },
-        { "id": "f37", "texto": "Murió el 4 de enero de 2010, a los 93 años, de cáncer de estómago." },
-        { "id": "f38", "texto": "Otros sobrevivientes siguieron la tarea. En 2024, la organización japonesa Nihon Hidankyo, que los reúne, recibió el Premio Nobel de la Paz por mostrar, con sus testimonios, que las armas nucleares no deben volver a usarse." },
-        { "id": "f39", "texto": "Repaso en tres fechas: 6 de agosto, Hiroshima; 9 de agosto, Nagasaki. ¿Y el año? Si dijiste 1945, lo recuerdas.", "interaccion": "repaso" },
-        { "id": "f40", "texto": "Para cerrar: ¿por qué crees que es importante escuchar a quienes sobrevivieron? Escríbelo en los comentarios, con respeto.", "interaccion": "comentar" }
+        {
+          "id": "f33",
+          "escena": "c6-hablar",
+          "texto": "En sus últimos años, decidió hablar. Escribió sus memorias y poemas, y pidió que las armas nucleares desaparecieran.",
+          "cortes": [
+            {
+              "escena": "c6-escritos",
+              "palabra": 6
+            }
+          ]
+        },
+        {
+          "id": "f34",
+          "escena": "c6-lastima",
+          "texto": "No buscaba que sintieran lástima por él. Quería que quienes no lo vivieron entendieran lo que está en juego. Hablaba como testigo: contaba lo que le había pasado a él.",
+          "cortes": [
+            {
+              "escena": "c6-entender",
+              "palabra": 7
+            },
+            {
+              "escena": "c6-testigo",
+              "palabra": 19
+            }
+          ]
+        },
+        {
+          "id": "f35",
+          "escena": "c6-2006",
+          "texto": "Participó en un documental de 2006 sobre quienes sobrevivieron a las dos bombas, y esa película se proyectó en las Naciones Unidas.",
+          "cortes": [
+            {
+              "escena": "c6-onu",
+              "palabra": 13
+            }
+          ]
+        },
+        {
+          "id": "f36",
+          "escena": "c6-frase",
+          "texto": "Se le atribuye una frase que resume su postura: odiaba la bomba atómica por lo que le hace a la dignidad de los seres humanos."
+        },
+        {
+          "id": "f37",
+          "escena": "c6-muerte",
+          "texto": "Murió el 4 de enero de 2010, a los 93 años, de cáncer de estómago."
+        },
+        {
+          "id": "f38",
+          "escena": "c6-otros",
+          "texto": "Otros sobrevivientes siguieron la tarea. En 2024, la organización japonesa Nihon Hidankyo, que los reúne, recibió el Premio Nobel de la Paz por mostrar, con sus testimonios, que las armas nucleares no deben volver a usarse.",
+          "cortes": [
+            {
+              "escena": "c6-nobel",
+              "palabra": 5
+            },
+            {
+              "escena": "c6-usarse",
+              "palabra": 22
+            }
+          ]
+        },
+        {
+          "id": "f39",
+          "escena": "c6-repaso",
+          "texto": "Repaso en tres fechas: 6 de agosto, Hiroshima; 9 de agosto, Nagasaki. ¿Y el año? Si dijiste 1945, lo recuerdas.",
+          "cortes": [
+            {
+              "escena": "c6-1945",
+              "palabra": 17
+            }
+          ],
+          "interaccion": "repaso"
+        },
+        {
+          "id": "f40",
+          "escena": "c6-pregunta",
+          "texto": "Para cerrar: ¿por qué crees que es importante escuchar a quienes sobrevivieron? Escríbelo en los comentarios, con respeto.",
+          "cortes": [
+            {
+              "escena": "c6-comenta",
+              "palabra": 12
+            }
+          ],
+          "interaccion": "comentar"
+        }
       ]
     }
   ]
