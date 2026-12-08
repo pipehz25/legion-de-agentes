@@ -1,0 +1,25 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-pregunta": { "plantilla": "titular", "datos": { "insignia": "Pregunta para ti", "lineas": ["¿Existió una", "ciudad de oro?"], "resalta": 1, "todo_al_inicio": true } },
+    "c0-responde": { "plantilla": "titular", "datos": { "insignia": "Piénsalo", "lineas": ["Responde", "en voz alta"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "respóndelo" } },
+    "c0-europeos": { "plantilla": "vehiculo", "datos": { "tipo": "barco", "anio": "+1 siglo", "rotulo": "Muchos europeos", "detalle": "creyeron que sí existía", "palabras": { "anio": "siglo", "entra": "Durante", "rotulo": "europeos", "detalle": "creyeron" } } },
+    "c0-buscaron": { "plantilla": "fichas", "datos": { "titulo": "La buscaron por todas partes", "fichas": [ { "texto": "Selvas y montañas", "dibujo": "montana", "palabra": "selvas" }, { "texto": "Ríos", "dibujo": "barco", "palabra": "ríos" }, { "texto": "Vaciar una laguna", "dibujo": "draga", "palabra": "vaciar", "resalta": true } ] } },
+    "c0-no-ciudad": { "plantilla": "titular", "datos": { "insignia": "Pero ojo", "lineas": ["No empieza", "con una ciudad"], "resalta": 1, "todo_al_inicio": true } },
+    "c0-mapa": { "plantilla": "mapa", "datos": {
+      "vistas": [ { "centro": [-76, 5.5], "ancho": 40 }, { "centro": [-74.5, 4.6], "ancho": 22, "palabra": "muiscas", "dur": 1.6 } ],
+      "paises": [ { "id": "colombia", "color": "acento", "opacidad": 0.3, "en": 0 } ],
+      "montes": { "puntos": [[-77.3, 1.5], [-76, 3.5], [-75.5, 5.8], [-73.5, 6], [-72.8, 7.4]], "tam": 46, "en": 0 },
+      "rotulos": [ { "texto": "Andes", "lugar": [-76.8, 6.6], "estilo": "titulo", "tam": 40, "palabra": "Andes" } ],
+      "marcas": [ { "texto": "Laguna sagrada", "lugar": [-73.775, 4.978], "lado": "derecha", "tam": 44, "palabra": "laguna" } ],
+      "cartela": { "titulo": "Los muiscas", "sub": "En los Andes de Colombia", "palabra": "muiscas" } } },
+    "c0-juego": { "plantilla": "fichas", "datos": { "titulo": "En este video vas a", "fichas": [ { "texto": "Adivinar", "dibujo": "reloj", "palabra": "adivinar" }, { "texto": "Votar: ¿mito o realidad?", "dibujo": "balanza", "palabra": "votar" }, { "texto": "Separar dato de invento", "dibujo": "documento", "palabra": "separar" } ] } },
+    "c0-laguna": { "plantilla": "recorte", "datos": { "foto": "File:Laguna de Guatavita centro de la leyenda del Dorado.jpg", "pie": "Laguna de Guatavita", "titulo": "Primero, la laguna" } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-pregunta", "cortes": [ { "escena": "c0-responde", "palabra": 13 } ] },
+    { "id": "f2", "escena": "c0-europeos", "cortes": [ { "escena": "c0-buscaron", "palabra": 10 } ] },
+    { "id": "f3", "escena": "c0-no-ciudad", "cortes": [ { "escena": "c0-mapa", "palabra": 8 } ] },
+    { "id": "f4", "escena": "c0-juego", "cortes": [ { "escena": "c0-laguna", "palabra": 23 } ] }
+  ]
+}

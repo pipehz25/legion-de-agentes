@@ -1,0 +1,33 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-adivina": {"plantilla":"titular","datos":{"insignia":"Adivina","lineas":["¿Dónde se halló","la balsa de oro?"],"resalta":1,"todo_al_inicio":true}},
+    "c2-opciones": {"plantilla":"fichas","datos":{"titulo":"Elige antes de saberlo","fichas":[{"texto":"En una laguna","dibujo":"lluvia","en":0},{"texto":"En una cueva","dibujo":"montana","en":0.2},{"texto":"En una tumba","dibujo":"cruz","en":0.4}]}},
+    "c2-no-fue": {"plantilla":"titular","datos":{"insignia":"Respuesta","lineas":["No fue en","Guatavita"],"resalta":1,"todo_al_inicio":true}},
+    "c2-1969": {"plantilla":"cifra","datos":{"cifra":"1969","antes":"En","rotulo":"Cruz María Dimaté y su hijo","palabra_rotulo":"Cruz"}},
+    "c2-pasca": {"plantilla":"mapa","datos":{"vistas":[{"centro":[-74.05,4.65],"ancho":4},{"centro":[-74.05,4.62],"ancho":2.8,"palabra":"Pasca","dur":1.6}],"paises":[{"id":"colombia","color":"acento2","opacidad":0.25,"en":0}],"montes":{"puntos":[[-74.8,4.2],[-74.65,4.9],[-73.9,4.2],[-73.45,4.55]],"tam":110,"en":0},"marcas":[{"texto":"Bogotá","lugar":"bogota","lado":"izquierda","tam":58,"en":0.01},{"texto":"Guatavita","lugar":[-73.775,4.978],"lado":"derecha","tam":58,"en":0.02},{"texto":"Pasca","lugar":[-74.302,4.308],"lado":"derecha","tam":66,"palabra":"Pasca"}],"cartela":{"titulo":"Una cueva de Pasca","sub":"Al sur del territorio muisca","palabra":"cueva"},"fichas":[{"titulo":"Junto a","texto":"una vasija","lugar":"abajo-derecha","palabra":"junto"}]}},
+    "c2-cura": {"plantilla":"personaje","datos":{"nombre":"Jaime Hincapié","anios":"Pasca","rol":"El cura que ayudó a reconocerla","piel":"#e2b48c","pelo":"#3a2a1e","peinado":"corto","barba":"ninguna","ropa":"#222020","detalle":"#efe8d6","cuello":"ninguno","expresion":"sonrisa","pose":"pensar","palabra_rol":"El"}},
+    "c2-museo": {"plantilla":"recorte","datos":{"foto":"File:Balsa Muisca BOG 03 2018 8506.jpg","pie":"La balsa muisca, Museo del Oro","insignia":"1969","titulo":"Hoy, en Bogotá","texto":"Banco de la República","palabras":{"titulo":"Hoy","texto":"ese"}}},
+    "c2-cuanto": {"plantilla":"titular","datos":{"insignia":"Piénsalo","lineas":["¿Cuánto mide","de largo?"],"resalta":1,"dibujo":"reloj","palabra_dibujo":"Piénsalo","todo_al_inicio":true}},
+    "c2-medida": {"plantilla":"cifra","datos":{"valor":19.5,"decimales":1,"contar":false,"unidad":"cm","antes":"unos","rotulo":"de largo: cabe en tus dos manos","palabra_rotulo":"medio"}},
+    "c2-tecnica": {"plantilla":"fichas","datos":{"titulo":"Cómo está hecha","fichas":[{"texto":"Oro con otros metales","dibujo":"balanza","palabra":"oro"},{"texto":"Técnica de cera perdida","dibujo":"pluma","palabra":"hecha","resalta":true}]}},
+    "c2-figuras": {"plantilla":"recorte","datos":{"foto":"File:Balsa Muisca BOG 03 2018 8506.jpg","pie":"La balsa muisca, Museo del Oro","titulo":"Un personaje grande","texto":"Y a su alrededor, acompañantes","lado":"derecha","palabras":{"titulo":"muestra","texto":"rodeado"}}},
+    "c2-tradicion": {"plantilla":"titular","datos":{"insignia":"La lectura tradicional","lineas":["¿La ceremonia","de El Dorado?"],"resalta":1,"dibujo":"documento","palabra_dibujo":"ceremonia","todo_al_inicio":true}},
+    "c2-matiz": {"plantilla":"mapa","datos":{"vistas":[{"centro":[-74.05,4.65],"ancho":2.8}],"paises":[{"id":"colombia","color":"acento2","opacidad":0.25,"en":0}],"montes":{"puntos":[[-74.8,4.2],[-74.65,4.9],[-73.9,4.2],[-73.45,4.55]],"tam":110,"en":0},"marcas":[{"texto":"Pasca: el hallazgo","lugar":[-74.302,4.308],"lado":"izquierda","tam":58,"en":0.01},{"texto":"Guatavita","lugar":[-73.775,4.978],"lado":"derecha","tam":58,"palabra":"Guatavita"},{"texto":"Siecha","lugar":[-73.85,4.77],"lado":"derecha","tam":58,"palabra":"otras"}],"cartela":{"titulo":"Se discute","sub":"Hubo rituales en otras lagunas","palabra":"rituales"}}},
+    "c2-mito": {"plantilla":"titular","datos":{"insignia":"¿Mito o realidad?","lineas":["¿La de Pasca","es la única?"],"resalta":1,"todo_al_inicio":true}},
+    "c2-voto": {"plantilla":"fichas","datos":{"titulo":"«Es la única balsa hallada»","fichas":[{"texto":"¿Mito?","dibujo":"balanza","en":0},{"texto":"¿Realidad?","dibujo":"documento","en":0.15}]}},
+    "c2-siecha": {"plantilla":"recorte","datos":{"foto":"File:Laguna de Siecha 1855 (1600x1064px-cropped).jpg","pie":"Laguna de Siecha, acuarela de 1855","insignia":"Veredicto: mito","titulo":"Hubo otra balsa","texto":"Apareció en Siecha en 1856","palabras":{"titulo":"En","texto":"1856"}}},
+    "c2-barco": {"plantilla":"vehiculo","datos":{"tipo":"barco","anio":"Berlín","rotulo":"Rumbo a un museo","detalle":"Pero el viaje terminó mal","palabras":{"entra":"vendieron","rotulo":"vendieron","detalle":"pero","anio":"museo"}}},
+    "c2-perdida": {"plantilla":"titular","datos":{"insignia":"Incendio al llegar a Bremen","lineas":["La balsa","se perdió"],"resalta":1,"todo_al_inicio":true}}
+  },
+  "frases": [
+    {"id":"f12","escena":"c2-adivina","cortes":[{"escena":"c2-opciones","palabra":13}]},
+    {"id":"f13","escena":"c2-no-fue","cortes":[{"escena":"c2-1969","palabra":4},{"escena":"c2-pasca","palabra":16}]},
+    {"id":"f14","escena":"c2-cura","cortes":[{"escena":"c2-museo","palabra":9}]},
+    {"id":"f15","escena":"c2-cuanto"},
+    {"id":"f16","escena":"c2-medida","cortes":[{"escena":"c2-tecnica","palabra":10},{"escena":"c2-figuras","palabra":26}]},
+    {"id":"f17","escena":"c2-tradicion","cortes":[{"escena":"c2-matiz","palabra":11}]},
+    {"id":"f18","escena":"c2-mito","cortes":[{"escena":"c2-voto","palabra":14}]},
+    {"id":"f19","escena":"c2-siecha","cortes":[{"escena":"c2-barco","palabra":10},{"escena":"c2-perdida","palabra":23}]}
+  ]
+}

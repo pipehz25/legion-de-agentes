@@ -1,0 +1,12 @@
+# Créditos de las imágenes: ¿Existió El Dorado? Del ritual muisca de Guatavita a la ciudad de oro
+
+Imágenes de Wikimedia Commons con licencia libre (dominio público, CC0, CC BY o CC BY-SA), comprobada al producir el video. Las CC BY y CC BY-SA exigen citar al autor y la licencia: van en la descripción de YouTube.
+
+| Imagen | Qué muestra | Autor | Licencia | Fuente | Aparece en |
+|---|---|---|---|---|---|
+| laguna_guatavita | Laguna de Guatavita vista desde el borde (foto, CC BY-SA 4.0, Camilo.Errante) | Camilo.Errante | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Laguna de Guatavita centro de la leyenda del Dorado.jpg](https://commons.wikimedia.org/wiki/File:Laguna_de_Guatavita_centro_de_la_leyenda_del_Dorado.jpg) | 00:38, 01:39, 04:53, 05:44 |
+| laguna_guatavita_2 | Laguna de Guatavita (foto, CC BY-SA 4.0, Burkhard Mücke) | Burkhard Mücke | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Laguna Guatavita 06.jpg](https://commons.wikimedia.org/wiki/File:Laguna_Guatavita_06.jpg) | 00:49, 05:23, 06:26 |
+| balsa_muisca | La balsa muisca en el Museo del Oro de Bogotá (foto, CC BY-SA 4.0, Mario Roberto Durán Ortiz) | Mariordo (Mario Roberto Durán Ortiz) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Balsa Muisca BOG 03 2018 8506.jpg](https://commons.wikimedia.org/wiki/File:Balsa_Muisca_BOG_03_2018_8506.jpg) | 02:35, 02:56, 04:09, 06:45 |
+| siecha_1855 | Laguna de Siecha en 1855, acuarela de Manuel María Paz para la Comisión Corográfica (archivo CC BY-SA 3.0) | Paz, Manuel María, 1820-1902, Nueva Granada. Comisión Corográfica. Documento inscrito como Registro Regional de la Memoria del Mundo de la Unesco; como parte de | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [File:Laguna de Siecha 1855 (1600x1064px-cropped).jpg](https://commons.wikimedia.org/wiki/File:Laguna_de_Siecha_1855_(1600x1064px-cropped).jpg) | 03:19 |
+| quesada_retrato | Retrato de Gonzalo Jiménez de Quesada (dominio público) | Uncredited | Dominio público | [File:Gonzalo Jiménez de Quesada.png](https://commons.wikimedia.org/wiki/File:Gonzalo_Jim%C3%A9nez_de_Quesada.png) | 03:57 |
+| raleigh_grabado | Walter Raleigh, grabado de Simon van de Passe, 1617 (dominio público) | Simon van de Passe | Dominio público | [File:Sir Walter Raleigh by Simon van de Passe (1617).jpg](https://commons.wikimedia.org/wiki/File:Sir_Walter_Raleigh_by_Simon_van_de_Passe_(1617).jpg) | 04:35 |

@@ -275,7 +275,7 @@
     "dimate": {
       "nombre": "Cruz María Dimaté",
       "corto": "Cruz María",
-      "rol": "Campesina de Pasca",
+      "rol": "Campesino de Pasca",
       "piel": "#c9946a",
       "pelo": "#2a1d16",
       "peinado": "recogido",
@@ -305,215 +305,2538 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Pregunta para ti",
+            "lineas": [
+              "¿Existió una",
+              "ciudad de oro?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c0-responde": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Piénsalo",
+            "lineas": [
+              "Responde",
+              "en voz alta"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "respóndelo"
+          }
+        },
+        "c0-europeos": {
+          "plantilla": "vehiculo",
+          "datos": {
+            "tipo": "barco",
+            "anio": "+1 siglo",
+            "rotulo": "Muchos europeos",
+            "detalle": "creyeron que sí existía",
+            "palabras": {
+              "anio": "siglo",
+              "entra": "Durante",
+              "rotulo": "europeos",
+              "detalle": "creyeron"
+            }
+          }
+        },
+        "c0-buscaron": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La buscaron por todas partes",
+            "fichas": [
+              {
+                "texto": "Selvas y montañas",
+                "dibujo": "montana",
+                "palabra": "selvas"
+              },
+              {
+                "texto": "Ríos",
+                "dibujo": "barco",
+                "palabra": "ríos"
+              },
+              {
+                "texto": "Vaciar una laguna",
+                "dibujo": "draga",
+                "palabra": "vaciar",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-no-ciudad": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Pero ojo",
+            "lineas": [
+              "No empieza",
+              "con una ciudad"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c0-mapa": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -76,
+                  5.5
+                ],
+                "ancho": 40
+              },
+              {
+                "centro": [
+                  -74.5,
+                  4.6
+                ],
+                "ancho": 22,
+                "palabra": "muiscas",
+                "dur": 1.6
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento",
+                "opacidad": 0.3,
+                "en": 0
+              }
+            ],
+            "montes": {
+              "puntos": [
+                [
+                  -77.3,
+                  1.5
+                ],
+                [
+                  -76,
+                  3.5
+                ],
+                [
+                  -75.5,
+                  5.8
+                ],
+                [
+                  -73.5,
+                  6
+                ],
+                [
+                  -72.8,
+                  7.4
+                ]
+              ],
+              "tam": 46,
+              "en": 0
+            },
+            "rotulos": [
+              {
+                "texto": "Andes",
+                "lugar": [
+                  -76.8,
+                  6.6
+                ],
+                "estilo": "titulo",
+                "tam": 40,
+                "palabra": "Andes"
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Laguna sagrada",
+                "lugar": [
+                  -73.775,
+                  4.978
+                ],
+                "lado": "derecha",
+                "tam": 44,
+                "palabra": "laguna"
+              }
+            ],
+            "cartela": {
+              "titulo": "Los muiscas",
+              "sub": "En los Andes de Colombia",
+              "palabra": "muiscas"
+            }
+          }
+        },
+        "c0-juego": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "En este video vas a",
+            "fichas": [
+              {
+                "texto": "Adivinar",
+                "dibujo": "reloj",
+                "palabra": "adivinar"
+              },
+              {
+                "texto": "Votar: ¿mito o realidad?",
+                "dibujo": "balanza",
+                "palabra": "votar"
+              },
+              {
+                "texto": "Separar dato de invento",
+                "dibujo": "documento",
+                "palabra": "separar"
+              }
+            ]
+          }
+        },
+        "c0-laguna": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Laguna de Guatavita centro de la leyenda del Dorado.jpg",
+            "pie": "Laguna de Guatavita",
+            "titulo": "Primero, la laguna"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
+          "escena": "c0-pregunta",
           "texto": "¿Crees que en algún lugar de América existió una ciudad hecha de oro? Piénsalo y respóndelo en voz alta.",
+          "cortes": [
+            {
+              "escena": "c0-responde",
+              "palabra": 13
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f2",
-          "texto": "Durante más de un siglo, muchos europeos creyeron que sí. La buscaron en selvas, ríos y montañas, y algunos intentaron vaciar una laguna entera para encontrarla."
+          "escena": "c0-europeos",
+          "texto": "Durante más de un siglo, muchos europeos creyeron que sí. La buscaron en selvas, ríos y montañas, y algunos intentaron vaciar una laguna entera para encontrarla.",
+          "cortes": [
+            {
+              "escena": "c0-buscaron",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "Pero esta historia no empieza con una ciudad. Empieza con un pueblo, los muiscas, y con una laguna sagrada en los Andes de Colombia."
+          "escena": "c0-no-ciudad",
+          "texto": "Pero esta historia no empieza con una ciudad. Empieza con un pueblo, los muiscas, y con una laguna sagrada en los Andes de Colombia.",
+          "cortes": [
+            {
+              "escena": "c0-mapa",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "En este video vas a adivinar, a votar entre mito y realidad y a separar lo que sabemos de lo que se inventó. Empecemos por la laguna."
+          "escena": "c0-juego",
+          "texto": "En este video vas a adivinar, a votar entre mito y realidad y a separar lo que sabemos de lo que se inventó. Empecemos por la laguna.",
+          "cortes": [
+            {
+              "escena": "c0-laguna",
+              "palabra": 23
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "La laguna sagrada",
-      "escenas": {},
+      "escenas": {
+        "c1-altiplano": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74,
+                  5
+                ],
+                "ancho": 30
+              },
+              {
+                "centro": [
+                  -74,
+                  5
+                ],
+                "ancho": 16,
+                "palabra": "muiscas",
+                "dur": 1.6
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento",
+                "opacidad": 0.22,
+                "en": 0
+              }
+            ],
+            "montes": {
+              "puntos": [
+                [
+                  -75.9,
+                  3.2
+                ],
+                [
+                  -75.2,
+                  4.2
+                ],
+                [
+                  -73.2,
+                  5.9
+                ],
+                [
+                  -72.6,
+                  6.9
+                ]
+              ],
+              "tam": 70,
+              "palabra": "altiplano"
+            },
+            "marcas": [
+              {
+                "texto": "Bogotá",
+                "lugar": "bogota",
+                "lado": "derecha",
+                "tam": 60,
+                "palabra": "Bogotá"
+              }
+            ],
+            "cartela": {
+              "titulo": "Antes de los españoles",
+              "sub": "Los muiscas, en el altiplano",
+              "palabra": "muiscas"
+            },
+            "rotulos": [
+              {
+                "texto": "Altiplano",
+                "lugar": [
+                  -73.2,
+                  5
+                ],
+                "estilo": "titulo",
+                "tam": 52,
+                "palabra": "altiplano"
+              }
+            ]
+          }
+        },
+        "c1-cacicazgo": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Laguna Guatavita 06.jpg",
+            "pie": "Laguna de Guatavita",
+            "insignia": "Guatavita",
+            "titulo": "Un gran cacicazgo",
+            "texto": "Su prestigio venía en parte de sus lagunas",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "cacicazgos",
+              "texto": "prestigio"
+            }
+          }
+        },
+        "c1-sagrados": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lugares sagrados",
+            "fichas": [
+              {
+                "texto": "Las lagunas",
+                "dibujo": "lluvia",
+                "palabra": "lagunas"
+              },
+              {
+                "texto": "Las cuevas",
+                "dibujo": "montana",
+                "palabra": "cuevas"
+              }
+            ]
+          }
+        },
+        "c1-cuidar": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Para los muiscas",
+            "lineas": [
+              "Ofrendas para",
+              "cuidar el mundo"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c1-guatavita": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -73.95,
+                  4.9
+                ],
+                "ancho": 7
+              },
+              {
+                "centro": [
+                  -73.9,
+                  4.88
+                ],
+                "ancho": 2.6,
+                "palabra": "Guatavita",
+                "dur": 1.8
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.25,
+                "en": 0
+              }
+            ],
+            "montes": {
+              "puntos": [
+                [
+                  -74.7,
+                  5.2
+                ],
+                [
+                  -74.1,
+                  5.4
+                ],
+                [
+                  -73.4,
+                  5.25
+                ],
+                [
+                  -73.2,
+                  4.75
+                ],
+                [
+                  -73.7,
+                  4.45
+                ],
+                [
+                  -74.5,
+                  4.5
+                ]
+              ],
+              "tam": 80,
+              "en": 0
+            },
+            "marcas": [
+              {
+                "texto": "Laguna de Guatavita",
+                "lugar": [
+                  -73.775,
+                  4.978
+                ],
+                "lado": "derecha",
+                "tam": 62,
+                "palabra": "Guatavita"
+              },
+              {
+                "texto": "Bogotá",
+                "lugar": "bogota",
+                "lado": "izquierda",
+                "tam": 62,
+                "palabra": "noreste"
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -74.05,
+                    4.73
+                  ],
+                  [
+                    -73.8,
+                    4.955
+                  ]
+                ],
+                "estilo": "flecha",
+                "palabra": "noreste",
+                "dur": 0.8
+              }
+            ],
+            "cartela": {
+              "titulo": "La más famosa",
+              "sub": "Municipio de Sesquilé",
+              "palabra": "Sesquilé"
+            }
+          }
+        },
+        "c1-que-pasaba": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Piénsalo",
+            "lineas": [
+              "¿Qué pasaba",
+              "allí?"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "Piénsalo",
+            "todo_al_inicio": true
+          }
+        },
+        "c1-freyle": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "freyle",
+            "anios": "1636",
+            "rol": "El cronista que contó la ceremonia",
+            "palabra_anios": "cronista",
+            "palabra_rol": "cronista"
+          }
+        },
+        "c1-poder": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Según Freyle",
+            "lineas": [
+              "Un nuevo",
+              "gobernante"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "poder",
+            "todo_al_inicio": true
+          }
+        },
+        "c1-dorado": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "gobernante",
+            "nombre": "El heredero",
+            "anios": "Guatavita",
+            "rol": "Cubierto de polvo de oro, según Freyle",
+            "pose": "neutral",
+            "palabra_rol": "cubrían"
+          }
+        },
+        "c1-balsa": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La ceremonia, según Freyle",
+            "fichas": [
+              {
+                "texto": "Una balsa",
+                "dibujo": "barco",
+                "palabra": "balsa"
+              },
+              {
+                "texto": "Cuatro caciques",
+                "dibujo": "bandera",
+                "palabra": "cuatro"
+              },
+              {
+                "texto": "Oro y esmeraldas",
+                "dibujo": "montana",
+                "palabra": "esmeraldas",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-agua": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Laguna de Guatavita centro de la leyenda del Dorado.jpg",
+            "pie": "Laguna de Guatavita",
+            "titulo": "Al agua",
+            "texto": "Las ofrendas, en el centro de la laguna",
+            "marca": {
+              "x": 0.5,
+              "y": 0.6,
+              "r": 0.16,
+              "palabra": "centro"
+            },
+            "palabras": {
+              "titulo": "Y",
+              "texto": "Y"
+            }
+          }
+        },
+        "c1-ojo": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Ojo con las fechas",
+            "actual": 2,
+            "palabra_actual": "escribió",
+            "hitos": [
+              {
+                "anio": "1537",
+                "texto": "Quesada entra al territorio muisca"
+              },
+              {
+                "anio": "1539",
+                "texto": "Tres expediciones en la sabana"
+              },
+              {
+                "anio": "1636",
+                "texto": "Freyle cuenta la ceremonia"
+              }
+            ]
+          }
+        },
+        "c1-sobrino": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "nombre": "Sobrino del cacique",
+              "rol": "Del último cacique de Guatavita",
+              "piel": "#b9825a",
+              "pelo": "#1d1512",
+              "peinado": "largo",
+              "barba": "ninguna",
+              "ropa": "#6b4f2a",
+              "detalle": "#2f6f62",
+              "cuello": "ninguno",
+              "pose": "discurso",
+              "expresion": "serio"
+            },
+            "derecha": {
+              "personaje": "freyle",
+              "rol": "Cronista",
+              "pose": "pensar"
+            }
+          }
+        },
+        "c1-matiz": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Estudio del Museo del Oro",
+            "lineas": [
+              "La arqueología",
+              "matiza el relato"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "matiza",
+            "todo_al_inicio": true
+          }
+        },
+        "c1-santuario": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que concluye el estudio",
+            "fichas": [
+              {
+                "texto": "Un santuario",
+                "dibujo": "montana",
+                "palabra": "santuario"
+              },
+              {
+                "texto": "Ofrendas pequeñas",
+                "dibujo": "balanza",
+                "palabra": "pequeñas",
+                "resalta": true
+              },
+              {
+                "texto": "No tanto grandes shows",
+                "dibujo": "documento",
+                "palabra": "grandes"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
-          "texto": "Antes de que llegaran los españoles, los muiscas vivían en el altiplano donde hoy está Bogotá. Guatavita era uno de sus cacicazgos más importantes, y su prestigio venía en parte de las lagunas de sus montañas."
+          "escena": "c1-altiplano",
+          "texto": "Antes de que llegaran los españoles, los muiscas vivían en el altiplano donde hoy está Bogotá. Guatavita era uno de sus cacicazgos más importantes, y su prestigio venía en parte de las lagunas de sus montañas.",
+          "cortes": [
+            {
+              "escena": "c1-cacicazgo",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f6",
-          "texto": "Para los muiscas, las lagunas y las cuevas eran lugares sagrados. Allí dejaban ofrendas, y esas ofrendas eran una forma de cuidar el mundo."
+          "escena": "c1-sagrados",
+          "texto": "Para los muiscas, las lagunas y las cuevas eran lugares sagrados. Allí dejaban ofrendas, y esas ofrendas eran una forma de cuidar el mundo.",
+          "cortes": [
+            {
+              "escena": "c1-cuidar",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f7",
+          "escena": "c1-guatavita",
           "texto": "La más famosa es la laguna de Guatavita, que hoy queda en el municipio de Sesquilé, al noreste de Bogotá. ¿Qué crees que pasaba allí? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c1-que-pasaba",
+              "palabra": 20
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f8",
-          "texto": "El cronista Juan Rodríguez Freyle lo contó en 1636. Cuando un nuevo gobernante asumía el poder, lo untaban con una sustancia pegajosa y lo cubrían de polvo de oro."
+          "escena": "c1-freyle",
+          "texto": "El cronista Juan Rodríguez Freyle lo contó en 1636. Cuando un nuevo gobernante asumía el poder, lo untaban con una sustancia pegajosa y lo cubrían de polvo de oro.",
+          "cortes": [
+            {
+              "escena": "c1-poder",
+              "palabra": 11
+            },
+            {
+              "escena": "c1-dorado",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f9",
-          "texto": "Subía a una balsa con cuatro caciques, con oro y esmeraldas a sus pies. Y en el centro de la laguna, las ofrendas iban al agua."
+          "escena": "c1-balsa",
+          "texto": "Subía a una balsa con cuatro caciques, con oro y esmeraldas a sus pies. Y en el centro de la laguna, las ofrendas iban al agua.",
+          "cortes": [
+            {
+              "escena": "c1-agua",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f10",
-          "texto": "Ojo con algo: Freyle escribió casi cien años después de la conquista, y dijo que se lo contó un sobrino del último cacique de Guatavita."
+          "escena": "c1-ojo",
+          "texto": "Ojo con algo: Freyle escribió casi cien años después de la conquista, y dijo que se lo contó un sobrino del último cacique de Guatavita.",
+          "cortes": [
+            {
+              "escena": "c1-sobrino",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f11",
-          "texto": "Y la arqueología matiza el relato. Un estudio del Museo del Oro concluye que en Guatavita había un santuario de ofrendas pequeñas, más que grandes espectáculos públicos."
+          "escena": "c1-matiz",
+          "texto": "Y la arqueología matiza el relato. Un estudio del Museo del Oro concluye que en Guatavita había un santuario de ofrendas pequeñas, más que grandes espectáculos públicos.",
+          "cortes": [
+            {
+              "escena": "c1-santuario",
+              "palabra": 12
+            }
+          ]
         }
       ]
     },
     {
       "id": "c2",
       "titulo": "La balsa muisca",
-      "escenas": {},
+      "escenas": {
+        "c2-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Adivina",
+            "lineas": [
+              "¿Dónde se halló",
+              "la balsa de oro?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c2-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Elige antes de saberlo",
+            "fichas": [
+              {
+                "texto": "En una laguna",
+                "dibujo": "lluvia",
+                "en": 0
+              },
+              {
+                "texto": "En una cueva",
+                "dibujo": "montana",
+                "en": 0.2
+              },
+              {
+                "texto": "En una tumba",
+                "dibujo": "cruz",
+                "en": 0.4
+              }
+            ]
+          }
+        },
+        "c2-no-fue": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Respuesta",
+            "lineas": [
+              "No fue en",
+              "Guatavita"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c2-1969": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1969",
+            "antes": "En",
+            "rotulo": "Cruz María Dimaté y su hijo",
+            "palabra_rotulo": "Cruz"
+          }
+        },
+        "c2-pasca": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74.05,
+                  4.65
+                ],
+                "ancho": 4
+              },
+              {
+                "centro": [
+                  -74.05,
+                  4.62
+                ],
+                "ancho": 2.8,
+                "palabra": "Pasca",
+                "dur": 1.6
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.25,
+                "en": 0
+              }
+            ],
+            "montes": {
+              "puntos": [
+                [
+                  -74.8,
+                  4.2
+                ],
+                [
+                  -74.65,
+                  4.9
+                ],
+                [
+                  -73.9,
+                  4.2
+                ],
+                [
+                  -73.45,
+                  4.55
+                ]
+              ],
+              "tam": 110,
+              "en": 0
+            },
+            "marcas": [
+              {
+                "texto": "Bogotá",
+                "lugar": "bogota",
+                "lado": "izquierda",
+                "tam": 58,
+                "en": 0.01
+              },
+              {
+                "texto": "Guatavita",
+                "lugar": [
+                  -73.775,
+                  4.978
+                ],
+                "lado": "derecha",
+                "tam": 58,
+                "en": 0.02
+              },
+              {
+                "texto": "Pasca",
+                "lugar": [
+                  -74.302,
+                  4.308
+                ],
+                "lado": "derecha",
+                "tam": 66,
+                "palabra": "Pasca"
+              }
+            ],
+            "cartela": {
+              "titulo": "Una cueva de Pasca",
+              "sub": "Al sur del territorio muisca",
+              "palabra": "cueva"
+            },
+            "fichas": [
+              {
+                "titulo": "Junto a",
+                "texto": "una vasija",
+                "lugar": "abajo-derecha",
+                "palabra": "junto"
+              }
+            ]
+          }
+        },
+        "c2-cura": {
+          "plantilla": "personaje",
+          "datos": {
+            "nombre": "Jaime Hincapié",
+            "anios": "Pasca",
+            "rol": "El cura que ayudó a reconocerla",
+            "piel": "#e2b48c",
+            "pelo": "#3a2a1e",
+            "peinado": "corto",
+            "barba": "ninguna",
+            "ropa": "#222020",
+            "detalle": "#efe8d6",
+            "cuello": "ninguno",
+            "expresion": "sonrisa",
+            "pose": "pensar",
+            "palabra_rol": "El"
+          }
+        },
+        "c2-museo": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Balsa Muisca BOG 03 2018 8506.jpg",
+            "pie": "La balsa muisca, Museo del Oro",
+            "insignia": "1969",
+            "titulo": "Hoy, en Bogotá",
+            "texto": "Banco de la República",
+            "palabras": {
+              "titulo": "Hoy",
+              "texto": "ese"
+            }
+          }
+        },
+        "c2-cuanto": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Piénsalo",
+            "lineas": [
+              "¿Cuánto mide",
+              "de largo?"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "Piénsalo",
+            "todo_al_inicio": true
+          }
+        },
+        "c2-medida": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 19.5,
+            "decimales": 1,
+            "contar": false,
+            "unidad": "cm",
+            "antes": "unos",
+            "rotulo": "de largo: cabe en tus dos manos",
+            "palabra_rotulo": "medio"
+          }
+        },
+        "c2-tecnica": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Cómo está hecha",
+            "fichas": [
+              {
+                "texto": "Oro con otros metales",
+                "dibujo": "balanza",
+                "palabra": "oro"
+              },
+              {
+                "texto": "Técnica de cera perdida",
+                "dibujo": "pluma",
+                "palabra": "hecha",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-figuras": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Balsa Muisca BOG 03 2018 8506.jpg",
+            "pie": "La balsa muisca, Museo del Oro",
+            "titulo": "Un personaje grande",
+            "texto": "Y a su alrededor, acompañantes",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "muestra",
+              "texto": "rodeado"
+            }
+          }
+        },
+        "c2-tradicion": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "La lectura tradicional",
+            "lineas": [
+              "¿La ceremonia",
+              "de El Dorado?"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "ceremonia",
+            "todo_al_inicio": true
+          }
+        },
+        "c2-matiz": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74.05,
+                  4.65
+                ],
+                "ancho": 2.8
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.25,
+                "en": 0
+              }
+            ],
+            "montes": {
+              "puntos": [
+                [
+                  -74.8,
+                  4.2
+                ],
+                [
+                  -74.65,
+                  4.9
+                ],
+                [
+                  -73.9,
+                  4.2
+                ],
+                [
+                  -73.45,
+                  4.55
+                ]
+              ],
+              "tam": 110,
+              "en": 0
+            },
+            "marcas": [
+              {
+                "texto": "Pasca: el hallazgo",
+                "lugar": [
+                  -74.302,
+                  4.308
+                ],
+                "lado": "izquierda",
+                "tam": 58,
+                "en": 0.01
+              },
+              {
+                "texto": "Guatavita",
+                "lugar": [
+                  -73.775,
+                  4.978
+                ],
+                "lado": "derecha",
+                "tam": 58,
+                "palabra": "Guatavita"
+              },
+              {
+                "texto": "Siecha",
+                "lugar": [
+                  -73.85,
+                  4.77
+                ],
+                "lado": "derecha",
+                "tam": 58,
+                "palabra": "otras"
+              }
+            ],
+            "cartela": {
+              "titulo": "Se discute",
+              "sub": "Hubo rituales en otras lagunas",
+              "palabra": "rituales"
+            }
+          }
+        },
+        "c2-mito": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "¿Mito o realidad?",
+            "lineas": [
+              "¿La de Pasca",
+              "es la única?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c2-voto": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "«Es la única balsa hallada»",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "balanza",
+                "en": 0
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "documento",
+                "en": 0.15
+              }
+            ]
+          }
+        },
+        "c2-siecha": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Laguna de Siecha 1855 (1600x1064px-cropped).jpg",
+            "pie": "Laguna de Siecha, acuarela de 1855",
+            "insignia": "Veredicto: mito",
+            "titulo": "Hubo otra balsa",
+            "texto": "Apareció en Siecha en 1856",
+            "palabras": {
+              "titulo": "En",
+              "texto": "1856"
+            }
+          }
+        },
+        "c2-barco": {
+          "plantilla": "vehiculo",
+          "datos": {
+            "tipo": "barco",
+            "anio": "Berlín",
+            "rotulo": "Rumbo a un museo",
+            "detalle": "Pero el viaje terminó mal",
+            "palabras": {
+              "entra": "vendieron",
+              "rotulo": "vendieron",
+              "detalle": "pero",
+              "anio": "museo"
+            }
+          }
+        },
+        "c2-perdida": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Incendio al llegar a Bremen",
+            "lineas": [
+              "La balsa",
+              "se perdió"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f12",
+          "escena": "c2-adivina",
           "texto": "Ahora adivina: ¿dónde crees que se encontró la famosa balsa muisca de oro? Piénsalo antes de que lo diga.",
+          "cortes": [
+            {
+              "escena": "c2-opciones",
+              "palabra": 13
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f13",
-          "texto": "No fue en Guatavita. En 1969, una campesina, Cruz María Dimaté, y su hijo la encontraron en una cueva de Pasca, al sur del territorio muisca, junto a una vasija de cerámica."
+          "escena": "c2-no-fue",
+          "texto": "No fue en Guatavita. En 1969, un campesino, Cruz María Dimaté, y su hijo la encontraron en una cueva de Pasca, al sur del territorio muisca, junto a una vasija de cerámica.",
+          "cortes": [
+            {
+              "escena": "c2-1969",
+              "palabra": 4
+            },
+            {
+              "escena": "c2-pasca",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f14",
-          "texto": "El cura del pueblo, Jaime Hincapié, ayudó a reconocerla, y ese mismo año la adquirió el Banco de la República. Hoy está en el Museo del Oro de Bogotá."
+          "escena": "c2-cura",
+          "texto": "El cura del pueblo, Jaime Hincapié, ayudó a reconocerla, y ese mismo año la adquirió el Banco de la República. Hoy está en el Museo del Oro de Bogotá.",
+          "cortes": [
+            {
+              "escena": "c2-museo",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f15",
+          "escena": "c2-cuanto",
           "texto": "¿Cuánto crees que mide de largo? Piénsalo.",
           "interaccion": "revela-cifra",
           "pausa_despues": 2.5
         },
         {
           "id": "f16",
-          "texto": "Unos diecinueve centímetros y medio. Cabe en tus dos manos. Es de oro mezclado con otros metales, hecha con la técnica de la cera perdida, y muestra a un personaje grande rodeado de acompañantes."
+          "escena": "c2-medida",
+          "texto": "Unos diecinueve centímetros y medio. Cabe en tus dos manos. Es de oro mezclado con otros metales, hecha con la técnica de la cera perdida, y muestra a un personaje grande rodeado de acompañantes.",
+          "cortes": [
+            {
+              "escena": "c2-tecnica",
+              "palabra": 10
+            },
+            {
+              "escena": "c2-figuras",
+              "palabra": 26
+            }
+          ]
         },
         {
           "id": "f17",
-          "texto": "El museo la asocia tradicionalmente con la ceremonia de El Dorado. Pero algunos investigadores recuerdan que no se halló en Guatavita, y que hubo rituales en otras lagunas."
+          "escena": "c2-tradicion",
+          "texto": "El museo la asocia tradicionalmente con la ceremonia de El Dorado. Pero algunos investigadores recuerdan que no se halló en Guatavita, y que hubo rituales en otras lagunas.",
+          "cortes": [
+            {
+              "escena": "c2-matiz",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f18",
+          "escena": "c2-mito",
           "texto": "¿Mito o realidad? «La balsa de Pasca es la única que se ha encontrado.» Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c2-voto",
+              "palabra": 14
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f19",
-          "texto": "Mito. En 1856 apareció otra en las lagunas de Siecha. La vendieron a un museo de Berlín, pero el barco que la llevaba se incendió al llegar a Bremen, y la balsa se perdió."
+          "escena": "c2-siecha",
+          "texto": "Mito. En 1856 apareció otra en las lagunas de Siecha. La vendieron a un museo de Berlín, pero el barco que la llevaba se incendió al llegar a Bremen, y la balsa se perdió.",
+          "cortes": [
+            {
+              "escena": "c2-barco",
+              "palabra": 10
+            },
+            {
+              "escena": "c2-perdida",
+              "palabra": 23
+            }
+          ]
         }
       ]
     },
     {
       "id": "c3",
       "titulo": "Del hombre dorado a la ciudad de oro",
-      "escenas": {},
+      "escenas": {
+        "c3-como": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "A punta de rumores",
+            "lineas": [
+              "¿De un ritual",
+              "a una ciudad",
+              "de oro?"
+            ],
+            "resalta": 2
+          }
+        },
+        "c3-ecuador": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -76.5,
+                  0.5
+                ],
+                "ancho": 22
+              },
+              {
+                "centro": [
+                  -78,
+                  -0.8
+                ],
+                "ancho": 11,
+                "en": 0.1,
+                "dur": 2.2
+              }
+            ],
+            "paises": [
+              {
+                "id": "ecuador",
+                "color": "acento2",
+                "opacidad": 0.55,
+                "palabra": "Ecuador"
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "ECUADOR",
+                "lugar": [
+                  -77.4,
+                  -1.9
+                ],
+                "estilo": "pais",
+                "tam": 50,
+                "palabra": "Ecuador"
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Latacunga",
+                "lugar": [
+                  -78.62,
+                  -0.93
+                ],
+                "lado": "izquierda",
+                "tam": 44,
+                "en": 0.35
+              }
+            ],
+            "cartela": {
+              "titulo": "Hacia 1534",
+              "sub": "Lo que contó un indígena de Latacunga"
+            }
+          }
+        },
+        "c3-rey": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Lo que oyó Belalcázar",
+            "lineas": [
+              "Un rey",
+              "que se cubría",
+              "de oro"
+            ],
+            "resalta": 2
+          }
+        },
+        "c3-testigo": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "En demanda de una tierra que se dice El Dorado",
+            "autor": "Testigo de la expedición de Belalcázar",
+            "fuente": "Testimonio de julio de 1539"
+          }
+        },
+        "c3-quesada": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Gonzalo Jiménez de Quesada.png",
+            "pie": "Retrato de Gonzalo Jiménez de Quesada",
+            "insignia": "1537",
+            "titulo": "Quesada ya estaba",
+            "texto": "Había entrado al territorio muisca",
+            "palabras": {
+              "titulo": "Quesada",
+              "texto": "entrado"
+            }
+          }
+        },
+        "c3-sabana": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74.2,
+                  5
+                ],
+                "ancho": 17
+              },
+              {
+                "centro": [
+                  -74.2,
+                  4.9
+                ],
+                "ancho": 10,
+                "en": 0.2,
+                "dur": 2.4
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.2,
+                "en": 0
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -74.2,
+                    8.1
+                  ],
+                  [
+                    -73.9,
+                    6.5
+                  ],
+                  [
+                    -74.05,
+                    4.95
+                  ]
+                ],
+                "estilo": "flecha",
+                "color": "acento",
+                "en": 0.1,
+                "dur": 1.2
+              },
+              {
+                "puntos": [
+                  [
+                    -76.9,
+                    2.4
+                  ],
+                  [
+                    -75.5,
+                    3.3
+                  ],
+                  [
+                    -74.3,
+                    4.45
+                  ]
+                ],
+                "estilo": "flecha",
+                "color": "tinta",
+                "en": 0.3,
+                "dur": 1.2
+              },
+              {
+                "puntos": [
+                  [
+                    -71.4,
+                    3.4
+                  ],
+                  [
+                    -73.2,
+                    3.8
+                  ],
+                  [
+                    -74,
+                    4.4
+                  ]
+                ],
+                "estilo": "flecha",
+                "color": "alerta",
+                "en": 0.5,
+                "dur": 1.2
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Bogotá",
+                "lugar": "bogota",
+                "lado": "derecha",
+                "tam": 48,
+                "en": 0
+              }
+            ],
+            "cartela": {
+              "titulo": "1539, en la sabana",
+              "sub": "Tres ejércitos rivales coinciden"
+            }
+          }
+        },
+        "c3-ejercitos": {
+          "plantilla": "tablero",
+          "datos": {
+            "personajes": [
+              "quesada",
+              "belalcazar",
+              "federmann"
+            ],
+            "papeles": [
+              {
+                "foto": "File:Balsa Muisca BOG 03 2018 8506.jpg",
+                "pie": "Oro muisca (Museo del Oro)"
+              }
+            ],
+            "titulo": "Tres ejércitos, 1539",
+            "palabras": {
+              "personajes": 0,
+              "papeles": 0.15,
+              "hilos": "Federmann",
+              "titulo": 0.1
+            }
+          }
+        },
+        "c3-sin-ciudad": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Se llevaron oro de los muiscas",
+            "lineas": [
+              "Pero la ciudad",
+              "no apareció"
+            ],
+            "resalta": 1
+          }
+        },
+        "c3-reino": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "un hombre",
+                "palabra": "Dorado"
+              },
+              {
+                "texto": "un reino",
+                "palabra": "reino"
+              },
+              {
+                "texto": "más lejos",
+                "palabra": "vez"
+              }
+            ]
+          }
+        },
+        "c3-selva": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -72,
+                  -2
+                ],
+                "ancho": 20
+              },
+              {
+                "centro": [
+                  -63,
+                  -3
+                ],
+                "ancho": 36,
+                "palabra": "salió",
+                "dur": 2.6
+              }
+            ],
+            "paises": [
+              {
+                "id": "ecuador",
+                "color": "acento2",
+                "opacidad": 0.35,
+                "en": 0
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -78.5,
+                    -0.25
+                  ],
+                  [
+                    -77,
+                    -0.9
+                  ],
+                  [
+                    -75,
+                    -0.9
+                  ],
+                  [
+                    -72.8,
+                    -3.3
+                  ],
+                  [
+                    -70,
+                    -3.8
+                  ],
+                  [
+                    -67.5,
+                    -2.7
+                  ],
+                  [
+                    -65,
+                    -3.3
+                  ],
+                  [
+                    -60,
+                    -3.15
+                  ],
+                  [
+                    -55.5,
+                    -2.2
+                  ],
+                  [
+                    -52,
+                    -1.5
+                  ],
+                  [
+                    -50,
+                    -0.4
+                  ]
+                ],
+                "estilo": "discontinua",
+                "color": "acento",
+                "palabra": "salió",
+                "dur": 3.4,
+                "movil": "barco"
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Quito",
+                "lugar": "quito",
+                "lado": "izquierda",
+                "tam": 40,
+                "en": 0
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Río Amazonas",
+                "lugar": [
+                  -62,
+                  -1
+                ],
+                "estilo": "titulo",
+                "tam": 40,
+                "palabra": "Amazonas"
+              }
+            ],
+            "cartela": {
+              "titulo": "Francisco de Orellana",
+              "sub": "De la expedición de Pizarro, 1541",
+              "palabra": "Francisco"
+            }
+          }
+        },
+        "c3-raleigh": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Sir Walter Raleigh by Simon van de Passe (1617).jpg",
+            "pie": "Grabado de Simon van de Passe (1617)",
+            "insignia": "El inglés",
+            "titulo": "Walter Raleigh",
+            "texto": "Otro buscador de El Dorado",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "Walter",
+              "texto": "buscó"
+            }
+          }
+        },
+        "c3-guayana": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -62,
+                  7
+                ],
+                "ancho": 30
+              },
+              {
+                "centro": [
+                  -60,
+                  6.5
+                ],
+                "ancho": 18,
+                "en": 0.05,
+                "dur": 2
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "GUAYANA",
+                "lugar": [
+                  -59.6,
+                  5.2
+                ],
+                "estilo": "pais",
+                "tam": 56,
+                "palabra": "Guayana"
+              },
+              {
+                "texto": "Orinoco",
+                "lugar": [
+                  -63.6,
+                  7.3
+                ],
+                "estilo": "titulo",
+                "tam": 38,
+                "en": 0.2
+              },
+              {
+                "texto": "Océano Atlántico",
+                "lugar": [
+                  -54,
+                  9
+                ],
+                "estilo": "mar",
+                "tam": 36,
+                "en": 0
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -55.5,
+                    11.5
+                  ],
+                  [
+                    -58.5,
+                    10
+                  ],
+                  [
+                    -60.6,
+                    8.7
+                  ],
+                  [
+                    -62.4,
+                    8.2
+                  ]
+                ],
+                "estilo": "discontinua",
+                "color": "acento",
+                "en": 0.05,
+                "dur": 1.8,
+                "movil": "barco"
+              }
+            ],
+            "cartela": {
+              "titulo": "1595 y 1617",
+              "sub": "Dos viajes en busca del oro",
+              "palabra": "1595"
+            }
+          }
+        },
+        "c3-fracaso": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "El final de Raleigh",
+            "actual": 2,
+            "palabra_actual": "ejecutado",
+            "hitos": [
+              {
+                "anio": "1595",
+                "texto": "Primer viaje: fracaso"
+              },
+              {
+                "anio": "1617",
+                "texto": "Segundo viaje: fracaso"
+              },
+              {
+                "anio": "1618",
+                "texto": "Ejecutado en Londres"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f20",
+          "escena": "c3-como",
           "texto": "¿Y cómo un ritual se convirtió en una ciudad de oro? A punta de rumores."
         },
         {
           "id": "f21",
-          "texto": "Hacia 1534, en lo que hoy es Ecuador, Sebastián de Belalcázar oyó hablar de un rey que se cubría de oro. Y en 1539 un testigo de su expedición dijo que buscaban una tierra que se dice El Dorado."
+          "escena": "c3-ecuador",
+          "texto": "Hacia 1534, en lo que hoy es Ecuador, Sebastián de Belalcázar oyó hablar de un rey que se cubría de oro. Y en 1539 un testigo de su expedición dijo que buscaban una tierra que se dice El Dorado.",
+          "cortes": [
+            {
+              "escena": "c3-rey",
+              "palabra": 11
+            },
+            {
+              "escena": "c3-testigo",
+              "palabra": 21
+            }
+          ],
+          "pausa_despues": 0.8
         },
         {
           "id": "f22",
-          "texto": "Para entonces, Gonzalo Jiménez de Quesada ya había entrado al territorio muisca, en 1537. Y en 1539 tres ejércitos rivales coincidieron en la sabana: el de Quesada, el de Belalcázar y el del alemán Nicolás de Federmann."
+          "escena": "c3-quesada",
+          "texto": "Para entonces, Gonzalo Jiménez de Quesada ya había entrado al territorio muisca, en 1537. Y en 1539 tres ejércitos rivales coincidieron en la sabana: el de Quesada, el de Belalcázar y el del alemán Nicolás de Federmann.",
+          "cortes": [
+            {
+              "escena": "c3-sabana",
+              "palabra": 14
+            },
+            {
+              "escena": "c3-ejercitos",
+              "palabra": 24
+            }
+          ]
         },
         {
           "id": "f23",
-          "texto": "Se llevaron oro de los muiscas, sí. Pero la ciudad no apareció. Y con cada rumor, El Dorado dejó de ser un hombre y se volvió un reino entero, cada vez más lejos."
+          "escena": "c3-sin-ciudad",
+          "texto": "Se llevaron oro de los muiscas, sí. Pero la ciudad no apareció. Y con cada rumor, El Dorado dejó de ser un hombre y se volvió un reino entero, cada vez más lejos.",
+          "cortes": [
+            {
+              "escena": "c3-reino",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f24",
+          "escena": "c3-selva",
           "texto": "Lo buscaron en la selva. De la expedición de Gonzalo Pizarro salió Francisco de Orellana, que terminó recorriendo el río Amazonas."
         },
         {
           "id": "f25",
-          "texto": "Y el inglés Walter Raleigh lo buscó en Guayana en 1595, y otra vez en 1617. Fracasó las dos veces, y en 1618 fue ejecutado en Londres."
+          "escena": "c3-raleigh",
+          "texto": "Y el inglés Walter Raleigh lo buscó en Guayana en 1595, y otra vez en 1617. Fracasó las dos veces, y en 1618 fue ejecutado en Londres.",
+          "cortes": [
+            {
+              "escena": "c3-guayana",
+              "palabra": 9
+            },
+            {
+              "escena": "c3-fracaso",
+              "palabra": 16
+            }
+          ]
         }
       ]
     },
     {
       "id": "c4",
       "titulo": "Vaciar la laguna",
-      "escenas": {},
+      "escenas": {
+        "c4-idea": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Laguna de Guatavita centro de la leyenda del Dorado.jpg",
+            "pie": "La laguna de Guatavita hoy",
+            "insignia": "Una idea directa",
+            "titulo": "¿Oro en el fondo?",
+            "texto": "Algunos quisieron ir a buscarlo",
+            "palabras": {
+              "titulo": "oro",
+              "texto": "fondo"
+            }
+          }
+        },
+        "c4-sacar": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "¿Tú lo habrías intentado?",
+            "lineas": [
+              "¿Por qué no",
+              "sacar el agua?"
+            ],
+            "resalta": 1
+          }
+        },
+        "c4-hernan": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "hernan",
+            "anios": "Siglo XVI",
+            "pose": "senalar",
+            "rol": "Hermano de Gonzalo. Quiso vaciar la laguna",
+            "palabra_rol": "hermano"
+          }
+        },
+        "c4-tres": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 3,
+            "antes": "apenas unos",
+            "unidad": "metros",
+            "rotulo": "bajó el agua. Sacó algo de oro",
+            "contar": false,
+            "palabra_rotulo": "sacó"
+          }
+        },
+        "c4-sepulveda": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "sepulveda",
+            "anios": "Santa Fe",
+            "pose": "firmar",
+            "rol": "Comerciante, con permiso del rey",
+            "palabra_rol": "comerciante"
+          }
+        },
+        "c4-corte": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Laguna Guatavita 06.jpg",
+            "pie": "Laguna de Guatavita",
+            "insignia": "La obra",
+            "titulo": "Un enorme corte",
+            "texto": "Con el trabajo de muchos indígenas",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": 0,
+              "texto": "trabajo"
+            }
+          }
+        },
+        "c4-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Adivina",
+            "lineas": [
+              "¿Cuántos",
+              "metros bajó",
+              "el agua?"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "Piénsalo",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-veinte": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 20,
+            "antes": "unos",
+            "unidad": "metros",
+            "rotulo": "hasta que el corte se derrumbó",
+            "palabra": "veinte",
+            "palabra_rotulo": "derrumbó"
+          }
+        },
+        "c4-poco": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Unas pocas piezas y alguna esmeralda",
+            "lineas": [
+              "Sacó",
+              "muy poco"
+            ],
+            "resalta": 1
+          }
+        },
+        "c4-cicatriz": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Laguna de Guatavita centro de la leyenda del Dorado.jpg",
+            "pie": "Laguna de Guatavita",
+            "insignia": "Hoy",
+            "titulo": "La cicatriz",
+            "texto": "Ese corte todavía se ve",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "cicatriz",
+              "texto": "corte"
+            }
+          }
+        },
+        "c4-ingleses": {
+          "plantilla": "vehiculo",
+          "datos": {
+            "tipo": "draga",
+            "anio": "s. XX",
+            "rotulo": "Compañía inglesa",
+            "detalle": "Un túnel para sacar el agua",
+            "palabras": {
+              "anio": "siglo",
+              "entra": 0,
+              "rotulo": "compañía",
+              "detalle": "túnel"
+            }
+          }
+        },
+        "c4-lodo": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "El lodo del fondo",
+            "lineas": [
+              "Se secó",
+              "al sol, como",
+              "cemento"
+            ],
+            "resalta": 2
+          }
+        },
+        "c4-londres": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Londres",
+            "antes": "unas pocas piezas, a",
+            "rotulo": "para exhibirlas y subastarlas",
+            "dibujo": "documento",
+            "palabra_rotulo": "expuestas"
+          }
+        },
+        "c4-mito": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Queda un tesoro enorme en el fondo?",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "balanza",
+                "palabra": "Mito"
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "montana",
+                "palabra": "realidad"
+              }
+            ]
+          }
+        },
+        "c4-voto": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Piénsalo",
+            "lineas": [
+              "¿Cuál es",
+              "tu voto?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c4-intentos": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Siglos de intentos, poco botín",
+            "actual": 2,
+            "palabra_actual": "dieron",
+            "hitos": [
+              {
+                "anio": "s. XVI",
+                "texto": "Hernán Pérez: algo de oro"
+              },
+              {
+                "anio": "Después",
+                "texto": "Sepúlveda: unas pocas piezas"
+              },
+              {
+                "anio": "s. XX",
+                "texto": "Compañía inglesa: unas pocas piezas"
+              }
+            ]
+          }
+        },
+        "c4-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Veredicto: sin pruebas",
+            "lineas": [
+              "Por ahora,",
+              "es un mito"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "mito"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f26",
+          "escena": "c4-idea",
           "texto": "Mientras tanto, otros tenían una idea más directa: si el oro estaba en el fondo de Guatavita, ¿por qué no sacar el agua? ¿Tú lo habrías intentado?",
+          "cortes": [
+            {
+              "escena": "c4-sacar",
+              "palabra": 17
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2
         },
         {
           "id": "f27",
-          "texto": "Pocos años después de la conquista, Hernán Pérez de Quesada, hermano de Gonzalo, lo intentó. Bajó el agua apenas unos tres metros y sacó algo de oro de las orillas."
+          "escena": "c4-hernan",
+          "texto": "Pocos años después de la conquista, Hernán Pérez de Quesada, hermano de Gonzalo, lo intentó. Bajó el agua apenas unos tres metros y sacó algo de oro de las orillas.",
+          "cortes": [
+            {
+              "escena": "c4-tres",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f28",
-          "texto": "Después, un comerciante de Santa Fe, Antonio de Sepúlveda, consiguió permiso del rey. Con el trabajo de muchos indígenas, abrió un enorme corte en el borde de la laguna."
+          "escena": "c4-sepulveda",
+          "texto": "Después, un comerciante de Santa Fe, Antonio de Sepúlveda, consiguió permiso del rey. Con el trabajo de muchos indígenas, abrió un enorme corte en el borde de la laguna.",
+          "cortes": [
+            {
+              "escena": "c4-corte",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f29",
+          "escena": "c4-adivina",
           "texto": "Adivina cuántos metros logró bajar el agua. Piénsalo.",
           "interaccion": "revela-cifra",
           "pausa_despues": 2.5
         },
         {
           "id": "f30",
-          "texto": "Unos veinte metros. Pero el corte se derrumbó y la obra se detuvo. Sacó muy poco: unas pocas piezas y alguna esmeralda. La cicatriz de ese corte todavía se ve."
+          "escena": "c4-veinte",
+          "texto": "Unos veinte metros. Pero el corte se derrumbó y la obra se detuvo. Sacó muy poco: unas pocas piezas y alguna esmeralda. La cicatriz de ese corte todavía se ve.",
+          "cortes": [
+            {
+              "escena": "c4-poco",
+              "palabra": 13
+            },
+            {
+              "escena": "c4-cicatriz",
+              "palabra": 22
+            }
+          ],
+          "pausa_despues": 1.2
         },
         {
           "id": "f31",
-          "texto": "A comienzos del siglo veinte, una compañía inglesa abrió un túnel y sacó el agua. Pero el lodo del fondo se secó al sol y se endureció como cemento."
+          "escena": "c4-ingleses",
+          "texto": "A comienzos del siglo veinte, una compañía inglesa abrió un túnel y sacó el agua. Pero el lodo del fondo se secó al sol y se endureció como cemento.",
+          "cortes": [
+            {
+              "escena": "c4-lodo",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f32",
+          "escena": "c4-londres",
           "texto": "Sacaron unas pocas piezas, que terminaron expuestas y subastadas en Londres."
         },
         {
           "id": "f33",
+          "escena": "c4-mito",
           "texto": "¿Mito o realidad? «En el fondo de Guatavita todavía hay un tesoro enorme.» Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c4-voto",
+              "palabra": 13
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f34",
-          "texto": "Nadie lo ha demostrado. Siglos de intentos dieron poco, y la arqueología habla de ofrendas pequeñas. Así que, mientras no haya pruebas, es un mito."
+          "escena": "c4-intentos",
+          "texto": "Nadie lo ha demostrado. Siglos de intentos dieron poco, y la arqueología habla de ofrendas pequeñas. Así que, mientras no haya pruebas, es un mito.",
+          "cortes": [
+            {
+              "escena": "c4-veredicto",
+              "palabra": 16
+            }
+          ]
         }
       ]
     },
     {
       "id": "c5",
       "titulo": "Los muiscas hoy",
-      "escenas": {},
+      "escenas": {
+        "c5-reserva": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Laguna Guatavita 06.jpg",
+            "pie": "Laguna de Guatavita",
+            "insignia": "Hoy",
+            "titulo": "Reserva protegida",
+            "texto": "A cargo de la CAR de Cundinamarca",
+            "palabras": {
+              "titulo": "reserva",
+              "texto": "CAR"
+            }
+          }
+        },
+        "c5-vivos": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "muisca_hoy",
+            "anios": "Hoy",
+            "pose": "saludar",
+            "rol": "Los muiscas no desaparecieron",
+            "palabra_rol": "desaparecieron"
+          }
+        },
+        "c5-cabildos": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -73.98,
+                  4.82
+                ],
+                "ancho": 1.5
+              },
+              {
+                "centro": [
+                  -73.98,
+                  4.82
+                ],
+                "ancho": 1.15,
+                "en": 0.05,
+                "dur": 3
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.18,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Suba",
+                "lugar": [
+                  -74.084,
+                  4.741
+                ],
+                "lado": "derecha",
+                "tam": 54,
+                "palabra": "Suba"
+              },
+              {
+                "texto": "Bosa",
+                "lugar": [
+                  -74.19,
+                  4.62
+                ],
+                "lado": "izquierda",
+                "tam": 54,
+                "palabra": "Bosa"
+              },
+              {
+                "texto": "Cota",
+                "lugar": [
+                  -74.101,
+                  4.81
+                ],
+                "lado": "izquierda",
+                "tam": 54,
+                "palabra": "Cota"
+              },
+              {
+                "texto": "Chía",
+                "lugar": [
+                  -74.058,
+                  4.862
+                ],
+                "lado": "derecha",
+                "tam": 54,
+                "palabra": "Chía"
+              },
+              {
+                "texto": "Sesquilé",
+                "lugar": [
+                  -73.797,
+                  5.045
+                ],
+                "lado": "derecha",
+                "tam": 58,
+                "palabra": "Sesquilé"
+              }
+            ],
+            "montes": {
+              "puntos": [
+                [
+                  -73.98,
+                  4.56
+                ],
+                [
+                  -73.94,
+                  4.68
+                ],
+                [
+                  -73.9,
+                  4.8
+                ],
+                [
+                  -73.9,
+                  4.92
+                ],
+                [
+                  -74.3,
+                  4.92
+                ],
+                [
+                  -74.28,
+                  5.03
+                ]
+              ],
+              "tam": 40,
+              "en": 0
+            },
+            "rotulos": [
+              {
+                "texto": "CUNDINAMARCA",
+                "lugar": [
+                  -73.72,
+                  4.7
+                ],
+                "estilo": "pais",
+                "tam": 52,
+                "en": 0
+              }
+            ],
+            "cartela": {
+              "titulo": "Cabildos muiscas hoy",
+              "sub": "Cinco comunidades"
+            }
+          }
+        },
+        "c5-ofrenda": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Balsa Muisca BOG 03 2018 8506.jpg",
+            "pie": "Balsa muisca, Museo del Oro",
+            "insignia": "Para los muiscas",
+            "titulo": "Una ofrenda",
+            "texto": "El oro al agua cuidaba el mundo",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "oro",
+              "texto": "ofrenda"
+            }
+          }
+        },
+        "c5-imaginada": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Quienes llegaron buscando riquezas",
+            "lineas": [
+              "Imaginaron",
+              "la ciudad",
+              "de oro"
+            ],
+            "resalta": 2
+          }
+        },
+        "c5-repaso-1537": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74.2,
+                  7.6
+                ],
+                "ancho": 20
+              },
+              {
+                "centro": [
+                  -74.2,
+                  5.8
+                ],
+                "ancho": 12,
+                "palabra": "entra",
+                "dur": 2.4
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.2,
+                "en": 0
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -74.2,
+                    11.24
+                  ],
+                  [
+                    -73.8,
+                    9.2
+                  ],
+                  [
+                    -73.9,
+                    7
+                  ],
+                  [
+                    -73.6,
+                    6
+                  ],
+                  [
+                    -74.05,
+                    4.75
+                  ]
+                ],
+                "estilo": "flecha",
+                "color": "acento",
+                "palabra": "Quesada",
+                "dur": 2.8
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Bogotá",
+                "lugar": "bogota",
+                "lado": "derecha",
+                "tam": 48,
+                "palabra": "muisca"
+              }
+            ],
+            "cartela": {
+              "titulo": "Repaso: 1537",
+              "sub": "Quesada entra al territorio muisca"
+            }
+          }
+        },
+        "c5-repaso-1539": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "1539",
+            "lineas": [
+              "Aparece",
+              "el nombre",
+              "El Dorado"
+            ],
+            "resalta": 2
+          }
+        },
+        "c5-repaso-linea": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Repaso: ¿cuántas acertaste?",
+            "actual": 3,
+            "palabra_actual": "1969",
+            "hitos": [
+              {
+                "anio": "1537",
+                "texto": "Quesada en tierra muisca"
+              },
+              {
+                "anio": "1539",
+                "texto": "El nombre El Dorado"
+              },
+              {
+                "anio": "1856",
+                "texto": "La balsa de Siecha"
+              },
+              {
+                "anio": "1969",
+                "texto": "La balsa de Pasca"
+              }
+            ]
+          }
+        },
+        "c5-pregunta": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "muisca_hoy",
+            "anios": "Hoy",
+            "pose": "neutral",
+            "rol": "¿Qué le preguntarías sobre Guatavita?",
+            "palabra_rol": "preguntarle"
+          }
+        },
+        "c5-comenta": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "¿Qué le preguntarías sobre Guatavita?",
+            "lineas": [
+              "Déjalo en",
+              "los comentarios"
+            ],
+            "resalta": 1,
+            "dibujo": "pluma",
+            "palabra_dibujo": "comentarios"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f35",
+          "escena": "c5-reserva",
           "texto": "Hoy la laguna de Guatavita es una reserva forestal protegida por la CAR, la autoridad ambiental de Cundinamarca."
         },
         {
           "id": "f36",
-          "texto": "Y algo que muchos olvidan: los muiscas no desaparecieron. Hoy hay comunidades muiscas con cabildo en Suba, Bosa, Cota, Chía y Sesquilé, el mismo municipio de la laguna."
+          "escena": "c5-vivos",
+          "texto": "Y algo que muchos olvidan: los muiscas no desaparecieron. Hoy hay comunidades muiscas con cabildo en Suba, Bosa, Cota, Chía y Sesquilé, el mismo municipio de la laguna.",
+          "cortes": [
+            {
+              "escena": "c5-cabildos",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f37",
-          "texto": "Para los muiscas, el oro que iba al agua era una ofrenda para cuidar el mundo. La ciudad de oro la imaginaron los que llegaron buscando riquezas."
+          "escena": "c5-ofrenda",
+          "texto": "Para los muiscas, el oro que iba al agua era una ofrenda para cuidar el mundo. La ciudad de oro la imaginaron los que llegaron buscando riquezas.",
+          "cortes": [
+            {
+              "escena": "c5-imaginada",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f38",
+          "escena": "c5-repaso-1537",
           "texto": "Repaso rápido: 1537, Quesada entra al territorio muisca. 1539, aparece el nombre El Dorado. 1856, la balsa de Siecha. 1969, la balsa de Pasca. ¿Cuántas acertaste?",
+          "cortes": [
+            {
+              "escena": "c5-repaso-1539",
+              "palabra": 8
+            },
+            {
+              "escena": "c5-repaso-linea",
+              "palabra": 14
+            }
+          ],
           "interaccion": "repaso"
         },
         {
           "id": "f39",
+          "escena": "c5-pregunta",
           "texto": "Y ahora te toca a ti: si pudieras preguntarle algo a un muisca de hoy sobre Guatavita, ¿qué le preguntarías? Déjalo en los comentarios.",
+          "cortes": [
+            {
+              "escena": "c5-comenta",
+              "palabra": 17
+            }
+          ],
           "interaccion": "comentar"
         }
       ]

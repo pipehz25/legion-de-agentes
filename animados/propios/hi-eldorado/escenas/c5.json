@@ -1,0 +1,90 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-reserva": { "plantilla": "recorte", "datos": {
+      "foto": "File:Laguna Guatavita 06.jpg",
+      "pie": "Laguna de Guatavita",
+      "insignia": "Hoy",
+      "titulo": "Reserva protegida",
+      "texto": "A cargo de la CAR de Cundinamarca",
+      "palabras": { "titulo": "reserva", "texto": "CAR" }
+    } },
+    "c5-vivos": { "plantilla": "personaje", "datos": {
+      "personaje": "muisca_hoy", "anios": "Hoy",
+      "pose": "saludar",
+      "rol": "Los muiscas no desaparecieron",
+      "palabra_rol": "desaparecieron"
+    } },
+    "c5-cabildos": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-73.98, 4.82], "ancho": 1.5 }, { "centro": [-73.98, 4.82], "ancho": 1.15, "en": 0.05, "dur": 3 }],
+      "paises": [{ "id": "colombia", "color": "acento2", "opacidad": 0.18, "en": 0 }],
+      "marcas": [
+        { "texto": "Suba", "lugar": [-74.084, 4.741], "lado": "derecha", "tam": 54, "palabra": "Suba" },
+        { "texto": "Bosa", "lugar": [-74.19, 4.62], "lado": "izquierda", "tam": 54, "palabra": "Bosa" },
+        { "texto": "Cota", "lugar": [-74.101, 4.81], "lado": "izquierda", "tam": 54, "palabra": "Cota" },
+        { "texto": "Chía", "lugar": [-74.058, 4.862], "lado": "derecha", "tam": 54, "palabra": "Chía" },
+        { "texto": "Sesquilé", "lugar": [-73.797, 5.045], "lado": "derecha", "tam": 58, "palabra": "Sesquilé" }
+      ],
+      "montes": { "puntos": [[-73.98, 4.56], [-73.94, 4.68], [-73.9, 4.8], [-73.9, 4.92], [-74.3, 4.92], [-74.28, 5.03]], "tam": 40, "en": 0 },
+      "rotulos": [{ "texto": "CUNDINAMARCA", "lugar": [-73.72, 4.7], "estilo": "pais", "tam": 52, "en": 0 }],
+      "cartela": { "titulo": "Cabildos muiscas hoy", "sub": "Cinco comunidades" }
+    } },
+    "c5-ofrenda": { "plantilla": "recorte", "datos": {
+      "foto": "File:Balsa Muisca BOG 03 2018 8506.jpg",
+      "pie": "Balsa muisca, Museo del Oro",
+      "insignia": "Para los muiscas",
+      "titulo": "Una ofrenda",
+      "texto": "El oro al agua cuidaba el mundo",
+      "lado": "derecha",
+      "palabras": { "titulo": "oro", "texto": "ofrenda" }
+    } },
+    "c5-imaginada": { "plantilla": "titular", "datos": {
+      "insignia": "Quienes llegaron buscando riquezas",
+      "lineas": ["Imaginaron", "la ciudad", "de oro"],
+      "resalta": 2
+    } },
+    "c5-repaso-1537": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-74.2, 7.6], "ancho": 20 }, { "centro": [-74.2, 5.8], "ancho": 12, "palabra": "entra", "dur": 2.4 }],
+      "paises": [{ "id": "colombia", "color": "acento2", "opacidad": 0.2, "en": 0 }],
+      "rutas": [{ "puntos": [[-74.2, 11.24], [-73.8, 9.2], [-73.9, 7], [-73.6, 6], [-74.05, 4.75]], "estilo": "flecha", "color": "acento", "palabra": "Quesada", "dur": 2.8 }],
+      "marcas": [{ "texto": "Bogotá", "lugar": "bogota", "lado": "derecha", "tam": 48, "palabra": "muisca" }],
+      "cartela": { "titulo": "Repaso: 1537", "sub": "Quesada entra al territorio muisca" }
+    } },
+    "c5-repaso-1539": { "plantilla": "titular", "datos": {
+      "insignia": "1539",
+      "lineas": ["Aparece", "el nombre", "El Dorado"],
+      "resalta": 2
+    } },
+    "c5-repaso-linea": { "plantilla": "linea-tiempo", "datos": {
+      "titulo": "Repaso: ¿cuántas acertaste?",
+      "actual": 3,
+      "palabra_actual": "1969",
+      "hitos": [
+        { "anio": "1537", "texto": "Quesada en tierra muisca" },
+        { "anio": "1539", "texto": "El nombre El Dorado" },
+        { "anio": "1856", "texto": "La balsa de Siecha" },
+        { "anio": "1969", "texto": "La balsa de Pasca" }
+      ]
+    } },
+    "c5-pregunta": { "plantilla": "personaje", "datos": {
+      "personaje": "muisca_hoy", "anios": "Hoy",
+      "pose": "neutral",
+      "rol": "¿Qué le preguntarías sobre Guatavita?",
+      "palabra_rol": "preguntarle"
+    } },
+    "c5-comenta": { "plantilla": "titular", "datos": {
+      "insignia": "¿Qué le preguntarías sobre Guatavita?",
+      "lineas": ["Déjalo en", "los comentarios"],
+      "resalta": 1,
+      "dibujo": "pluma",
+      "palabra_dibujo": "comentarios"
+    } }
+  },
+  "frases": [
+    { "id": "f35", "escena": "c5-reserva" },
+    { "id": "f36", "escena": "c5-vivos", "cortes": [{ "escena": "c5-cabildos", "palabra": 9 }] },
+    { "id": "f37", "escena": "c5-ofrenda", "cortes": [{ "escena": "c5-imaginada", "palabra": 16 }] },
+    { "id": "f38", "escena": "c5-repaso-1537", "cortes": [{ "escena": "c5-repaso-1539", "palabra": 8 }, { "escena": "c5-repaso-linea", "palabra": 14 }] },
+    { "id": "f39", "escena": "c5-pregunta", "cortes": [{ "escena": "c5-comenta", "palabra": 17 }] }
+  ]
+}
