@@ -1,0 +1,33 @@
+{
+  "capitulo": "c6",
+  "escenas": {
+    "c6-repaso-inicio": { "plantilla": "titular", "datos": { "lineas": ["Repasemos", "la historia"], "resalta": 1, "calendario": { "arriba": "Dic", "numero": "28", "abajo": "1963", "lado": "derecha", "palabra": "diciembre" } } },
+    "c6-cadena": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Cuarto día", "palabra": "cuarto" },
+      { "texto": "Alucinaciones", "palabra": "alucinaciones;" },
+      { "texto": "Día once", "palabra": "once," } ] } },
+    "c6-repaso-fin": { "plantilla": "linea-tiempo", "datos": { "titulo": "Y después", "actual": 2, "palabra_actual": "noventa,", "hitos": [
+      { "anio": "Dic 1963", "texto": "Empieza el experimento" },
+      { "anio": "Ene 1964", "texto": "Unas catorce horas de sueño", "palabra": "enero" },
+      { "anio": "Años 90", "texto": "Guinness deja de registrarlo", "palabra": "noventa," } ] } },
+    "c6-cerebro": { "plantilla": "personaje", "datos": { "personaje": "gardner", "pose": "pensar", "expresion": "pensativo", "anios": "1963-1964", "rol": "Su cerebro empezó a pagar el precio", "palabra_anios": "Randy", "palabra_rol": "cerebro" } },
+    "c6-diecisiete": { "plantilla": "cifra", "datos": { "valor": 17, "antes": "unas", "unidad": "horas", "rotulo": "despierto: el rendimiento ya cae", "dibujo": "reloj", "palabra": "diecisiete", "palabra_rotulo": "despierto," } },
+    "c6-numero": { "plantilla": "titular", "datos": { "lineas": ["¿El número que", "pensaste?"], "resalta": 1, "insignia": "No es el récord: es el sueño", "dibujo": "reloj", "palabra_dibujo": "número" } },
+    "c6-sueno": { "plantilla": "fichas", "datos": { "titulo": "Lo que el sueño hace cada noche", "fichas": [
+      { "texto": "Guarda recuerdos", "dibujo": "documento", "palabra": "sueño" },
+      { "texto": "Limpia desechos", "dibujo": "lluvia", "palabra": "nosotros", "resalta": true } ] } },
+    "c6-aviso": { "plantilla": "cita", "datos": { "texto": "Si te cuesta dormir de forma seguida, habla con un profesional de la salud", "autor": "Aviso importante" } },
+    "c6-emergencia": { "plantilla": "cifra", "datos": { "cifra": "Emergencia", "rotulo": "Llama a los servicios de emergencia", "contar": false } },
+    "c6-toca": { "plantilla": "titular", "datos": { "lineas": ["Ahora te", "toca a ti"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "noche" } },
+    "c6-comentar": { "plantilla": "fichas", "datos": { "titulo": "¿Cuántas horas duermes?", "fichas": [
+      { "texto": "¿Qué dato te hizo pensar?", "dibujo": "documento", "palabra": "dato" },
+      { "texto": "Cuéntanos en los comentarios", "dibujo": "pluma", "palabra": "Cuéntanos", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f35", "escena": "c6-repaso-inicio", "cortes": [{ "escena": "c6-cadena", "palabra": 7 }, { "escena": "c6-repaso-fin", "palabra": 19 }] },
+    { "id": "f36", "escena": "c6-cerebro", "cortes": [{ "escena": "c6-diecisiete", "palabra": 19 }] },
+    { "id": "f37", "escena": "c6-numero", "cortes": [{ "escena": "c6-sueno", "palabra": 17 }] },
+    { "id": "f38", "escena": "c6-aviso", "cortes": [{ "escena": "c6-emergencia", "palabra": 14 }] },
+    { "id": "f39", "escena": "c6-toca", "cortes": [{ "escena": "c6-comentar", "palabra": 12 }] }
+  ]
+}

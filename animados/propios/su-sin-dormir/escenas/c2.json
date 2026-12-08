@@ -1,0 +1,108 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-dia10": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Un dato", "curioso"],
+        "resalta": 1,
+        "calendario": { "arriba": "Día", "numero": "10", "abajo": "sin dormir", "lado": "derecha", "palabra": "diez," }
+      }
+    },
+    "c2-pinball": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "gardner", "expresion": "sonrisa", "pose": "brazos-cruzados" },
+        "derecha": { "personaje": "dement", "expresion": "sorprendido", "pose": "jarras" }
+      }
+    },
+    "c2-juego": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Si aún ganaba,", "¿su cerebro", "estaba bien?"],
+        "resalta": 2
+      }
+    },
+    "c2-mito": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "¿Mito o realidad?",
+        "fichas": [
+          { "texto": "Mito", "dibujo": "documento", "en": 0 },
+          { "texto": "Realidad", "dibujo": "balanza", "palabra": "realidad" }
+        ]
+      }
+    },
+    "c2-veredicto": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Mito.", "Ganar una partida", "no lo borra"],
+        "resalta": 0
+      }
+    },
+    "c2-fallando": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Ya estaban fallando",
+        "fichas": [
+          { "texto": "Memoria", "dibujo": "documento", "palabra": "memoria," },
+          { "texto": "Atención", "dibujo": "reloj", "palabra": "atención" },
+          { "texto": "Ánimo", "dibujo": "lluvia", "palabra": "ánimo", "resalta": true }
+        ]
+      }
+    },
+    "c2-tripp": {
+      "plantilla": "personaje",
+      "datos": {
+        "nombre": "Peter Tripp",
+        "rol": "Locutor de radio, Nueva York",
+        "piel": "#ecd0b0",
+        "pelo": "#3a2c22",
+        "peinado": "raya",
+        "barba": "ninguna",
+        "sombrero": "ninguno",
+        "ropa": "#2c3550",
+        "detalle": "#c9b6f2",
+        "corbata": "#c9b6f2",
+        "cuello": "corbata",
+        "expresion": "neutral",
+        "anios": "1959",
+        "palabra_rol": "locutor"
+      }
+    },
+    "c2-cabina": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Una cabina", "de radio:", "alucinaciones"],
+        "resalta": 2
+      }
+    },
+    "c2-micro": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Un peligro traicionero",
+        "fichas": [
+          { "texto": "Microsueños", "dibujo": "reloj", "palabra": "microsueños," },
+          { "texto": "El cerebro se duerme", "dibujo": "derrumbe", "palabra": "cerebro", "resalta": true }
+        ]
+      }
+    },
+    "c2-nota": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "gardner",
+        "expresion": "serio",
+        "anios": "Sin darse cuenta",
+        "rol": "Muchas veces, ni lo nota",
+        "palabra_rol": "Muchas"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f11", "escena": "c2-dia10", "cortes": [{ "escena": "c2-pinball", "palabra": 8 }] },
+    { "id": "f12", "escena": "c2-juego", "cortes": [{ "escena": "c2-mito", "palabra": 10 }] },
+    { "id": "f13", "escena": "c2-veredicto", "cortes": [{ "escena": "c2-fallando", "palabra": 10 }] },
+    { "id": "f14", "escena": "c2-tripp", "cortes": [{ "escena": "c2-cabina", "palabra": 16 }] },
+    { "id": "f15", "escena": "c2-micro", "cortes": [{ "escena": "c2-nota", "palabra": 17 }] }
+  ]
+}

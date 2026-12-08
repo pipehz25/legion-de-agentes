@@ -1,0 +1,126 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-vacaciones": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Vacaciones", "de fin de año"],
+        "resalta": 1,
+        "dibujo": "calendario",
+        "palabra_dibujo": "vacaciones"
+      }
+    },
+    "c1-companeros": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "amigo", "expresion": "sonrisa" },
+        "derecha": {
+          "nombre": "Joe Marciano",
+          "rol": "Compañero de colegio",
+          "piel": "#e8c6a4",
+          "pelo": "#2a221c",
+          "peinado": "corto",
+          "barba": "ninguna",
+          "sombrero": "ninguno",
+          "ropa": "#4a5a6e",
+          "detalle": "#c9b6f2",
+          "cuello": "ninguno",
+          "expresion": "neutral"
+        }
+      }
+    },
+    "c1-cuaderno": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Classmate tests reaction to tuning fork on Randy Garner.jpg",
+        "pie": "Bruce McAllister le prueba los reflejos (1964)",
+        "insignia": "Enero de 1964",
+        "titulo": "Anotaban sus reflejos",
+        "texto": "En un cuaderno",
+        "lado": "izquierda",
+        "palabras": { "titulo": "anotaban", "texto": "reflejos" }
+      }
+    },
+    "c1-dement": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "dement",
+        "anios": "Investigador",
+        "rol": "Del sueño, Universidad de Stanford",
+        "palabra_anios": "investigador",
+        "palabra_rol": "sueño"
+      }
+    },
+    "c1-observadores": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "dement", "expresion": "pensativo" },
+        "derecha": { "personaje": "ross", "bandera": "eeuu", "palabra_bandera": "Marina" }
+      }
+    },
+    "c1-ross": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "ross",
+        "pose": "firmar",
+        "anios": "Día a día",
+        "rol": "Anotaba cada cambio de Randy",
+        "palabra_rol": "anotando"
+      }
+    },
+    "c1-primeros": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "En los primeros días",
+        "fichas": [
+          { "texto": "Le costaba recordar", "dibujo": "documento", "palabra": "recordar" },
+          { "texto": "Mal humor", "dibujo": "lluvia", "palabra": "mal", "resalta": true }
+        ]
+      }
+    },
+    "c1-cuarto": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Empieza a ver", "cosas que", "no están ahí"],
+        "resalta": 2,
+        "insignia": "Alucinaciones",
+        "calendario": { "arriba": "Día", "numero": "4", "abajo": "sin dormir", "lado": "derecha", "palabra": "cuarto" }
+      }
+    },
+    "c1-sintomas": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "irritación", "palabra": "irritación" },
+          { "texto": "concentrarse", "palabra": "concentrarse" },
+          { "texto": "desconfianza", "palabra": "desconfianza" }
+        ]
+      }
+    },
+    "c1-resta": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "100 - 7 - 7 ...",
+        "rotulo": "Día 11: restar siete, una y otra vez",
+        "dibujo": "calendario"
+      }
+    },
+    "c1-detuvo": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "gardner",
+        "expresion": "pensativo",
+        "anios": "Día 11",
+        "rol": "Se detuvo en 65 y olvidó qué hacía",
+        "palabra_rol": "detuvo"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f6", "escena": "c1-vacaciones", "cortes": [{ "escena": "c1-companeros", "palabra": 11 }, { "escena": "c1-cuaderno", "palabra": 20 }] },
+    { "id": "f7", "escena": "c1-dement", "cortes": [{ "escena": "c1-observadores", "palabra": 14 }] },
+    { "id": "f8", "escena": "c1-ross", "cortes": [{ "escena": "c1-primeros", "palabra": 12 }] },
+    { "id": "f9", "escena": "c1-cuarto", "cortes": [{ "escena": "c1-sintomas", "palabra": 13 }] },
+    { "id": "f10", "escena": "c1-resta", "cortes": [{ "escena": "c1-detuvo", "palabra": 15 }] }
+  ]
+}

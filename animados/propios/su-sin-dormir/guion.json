@@ -289,115 +289,889 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-fecha": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "San Diego,",
+              "California"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Dic",
+              "numero": "28",
+              "abajo": "1963",
+              "lado": "derecha",
+              "palabra": "Veintiocho"
+            },
+            "todo_al_inicio": true
+          }
+        },
+        "c0-randy": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "gardner",
+            "anios": "17 años",
+            "rol": "Estudiante de San Diego",
+            "palabra_anios": "Gardner,",
+            "palabra_rol": "un"
+          }
+        },
+        "c0-feria": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Su proyecto",
+            "fichas": [
+              {
+                "texto": "No dormir",
+                "dibujo": "reloj",
+                "palabra": "dormir"
+              },
+              {
+                "texto": "Feria de ciencias",
+                "dibujo": "documento",
+                "palabra": "feria"
+              }
+            ]
+          }
+        },
+        "c0-marca": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Quería superar",
+              "la marca de otro"
+            ],
+            "resalta": 1,
+            "insignia": "Un locutor de Honolulu"
+          }
+        },
+        "c0-horas": {
+          "plantilla": "personaje",
+          "datos": {
+            "nombre": "Locutor de Honolulu",
+            "rol": "Había aguantado 260 horas despierto",
+            "piel": "#e2bf9a",
+            "pelo": "#2a221c",
+            "peinado": "raya",
+            "barba": "ninguna",
+            "sombrero": "ninguno",
+            "ropa": "#3a6a6a",
+            "detalle": "#c9b6f2",
+            "cuello": "ninguno",
+            "expresion": "neutral",
+            "anios": "Honolulu",
+            "palabra_rol": "había"
+          }
+        },
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuántos días",
+              "aguantó Randy",
+              "sin dormir?"
+            ],
+            "resalta": 2,
+            "insignia": "Una pregunta para ti"
+          }
+        },
+        "c0-piensa": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "?",
+            "unidad": "días",
+            "rotulo": "Piensa un número y guárdalo",
+            "dibujo": "calendario"
+          }
+        },
+        "c0-aviso": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Solo información:",
+              "no es una guía",
+              "ni un reto"
+            ],
+            "resalta": 2,
+            "insignia": "No reemplaza la consulta médica",
+            "dibujo": "documento"
+          }
+        },
+        "c0-guinness": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Por el peligro que tiene",
+            "fichas": [
+              {
+                "texto": "Guinness ya no lo registra",
+                "dibujo": "documento",
+                "palabra": "Guinness"
+              },
+              {
+                "texto": "Es peligroso",
+                "dibujo": "derrumbe",
+                "palabra": "peligro",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-emergencia": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "En una emergencia,",
+              "llama a los",
+              "servicios"
+            ],
+            "resalta": 2,
+            "insignia": "Servicios de emergencia"
+          }
+        },
+        "c0-tablero": {
+          "plantilla": "tablero",
+          "datos": {
+            "personajes": [
+              {
+                "personaje": "gardner",
+                "rol": "Estudiante, 17 años"
+              },
+              {
+                "personaje": "dement",
+                "rol": "Investigador, Stanford"
+              },
+              {
+                "personaje": "ross",
+                "rol": "Médico de la Marina"
+              }
+            ],
+            "titulo": "Qué le pasó a Randy",
+            "palabras": {
+              "personajes": "ver",
+              "titulo": "pasó"
+            }
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "Veintiocho de diciembre de 1963, San Diego, California. Randy Gardner, un estudiante de diecisiete años, decide no dormir para un proyecto de feria de ciencias."
+          "escena": "c0-fecha",
+          "texto": "Veintiocho de diciembre de 1963, San Diego, California. Randy Gardner, un estudiante de diecisiete años, decide no dormir para un proyecto de feria de ciencias.",
+          "cortes": [
+            {
+              "escena": "c0-randy",
+              "palabra": 8
+            },
+            {
+              "escena": "c0-feria",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f2",
-          "texto": "Quería superar la marca de un locutor de radio de Honolulu, que había aguantado doscientas sesenta horas despierto."
+          "escena": "c0-marca",
+          "texto": "Quería superar la marca de un locutor de radio de Honolulu, que había aguantado doscientas sesenta horas despierto.",
+          "cortes": [
+            {
+              "escena": "c0-horas",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f3",
+          "escena": "c0-pregunta",
           "texto": "Antes de seguir, una pregunta para ti: ¿cuántos días crees que aguantó Randy sin dormir? Piensa un número y guárdalo, que al final lo retomamos.",
+          "cortes": [
+            {
+              "escena": "c0-piensa",
+              "palabra": 15
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 3
         },
         {
           "id": "f4",
-          "texto": "Esto es información general, no una guía ni un reto, y no reemplaza la consulta médica. El propio Libro Guinness dejó de registrar este récord por el peligro que tiene."
+          "escena": "c0-aviso",
+          "texto": "Esto es información general, no una guía ni un reto, y no reemplaza la consulta médica. El propio Libro Guinness dejó de registrar este récord por el peligro que tiene.",
+          "cortes": [
+            {
+              "escena": "c0-guinness",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f5",
-          "texto": "Y en una emergencia, llama a los servicios de emergencia. Vamos a ver qué le pasó a Randy y qué dice hoy la ciencia del sueño."
+          "escena": "c0-emergencia",
+          "texto": "Y en una emergencia, llama a los servicios de emergencia. Vamos a ver qué le pasó a Randy y qué dice hoy la ciencia del sueño.",
+          "cortes": [
+            {
+              "escena": "c0-tablero",
+              "palabra": 10
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "Once días despierto",
-      "escenas": {},
+      "escenas": {
+        "c1-vacaciones": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Vacaciones",
+              "de fin de año"
+            ],
+            "resalta": 1,
+            "dibujo": "calendario",
+            "palabra_dibujo": "vacaciones"
+          }
+        },
+        "c1-companeros": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "amigo",
+              "expresion": "sonrisa"
+            },
+            "derecha": {
+              "nombre": "Joe Marciano",
+              "rol": "Compañero de colegio",
+              "piel": "#e8c6a4",
+              "pelo": "#2a221c",
+              "peinado": "corto",
+              "barba": "ninguna",
+              "sombrero": "ninguno",
+              "ropa": "#4a5a6e",
+              "detalle": "#c9b6f2",
+              "cuello": "ninguno",
+              "expresion": "neutral"
+            }
+          }
+        },
+        "c1-cuaderno": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Classmate tests reaction to tuning fork on Randy Garner.jpg",
+            "pie": "Bruce McAllister le prueba los reflejos (1964)",
+            "insignia": "Enero de 1964",
+            "titulo": "Anotaban sus reflejos",
+            "texto": "En un cuaderno",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "anotaban",
+              "texto": "reflejos"
+            }
+          }
+        },
+        "c1-dement": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "dement",
+            "anios": "Investigador",
+            "rol": "Del sueño, Universidad de Stanford",
+            "palabra_anios": "investigador",
+            "palabra_rol": "sueño"
+          }
+        },
+        "c1-observadores": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "dement",
+              "expresion": "pensativo"
+            },
+            "derecha": {
+              "personaje": "ross",
+              "bandera": "eeuu",
+              "palabra_bandera": "Marina"
+            }
+          }
+        },
+        "c1-ross": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "ross",
+            "pose": "firmar",
+            "anios": "Día a día",
+            "rol": "Anotaba cada cambio de Randy",
+            "palabra_rol": "anotando"
+          }
+        },
+        "c1-primeros": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "En los primeros días",
+            "fichas": [
+              {
+                "texto": "Le costaba recordar",
+                "dibujo": "documento",
+                "palabra": "recordar"
+              },
+              {
+                "texto": "Mal humor",
+                "dibujo": "lluvia",
+                "palabra": "mal",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-cuarto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Empieza a ver",
+              "cosas que",
+              "no están ahí"
+            ],
+            "resalta": 2,
+            "insignia": "Alucinaciones",
+            "calendario": {
+              "arriba": "Día",
+              "numero": "4",
+              "abajo": "sin dormir",
+              "lado": "derecha",
+              "palabra": "cuarto"
+            }
+          }
+        },
+        "c1-sintomas": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "irritación",
+                "palabra": "irritación"
+              },
+              {
+                "texto": "concentrarse",
+                "palabra": "concentrarse"
+              },
+              {
+                "texto": "desconfianza",
+                "palabra": "desconfianza"
+              }
+            ]
+          }
+        },
+        "c1-resta": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "100 - 7 - 7 ...",
+            "rotulo": "Día 11: restar siete, una y otra vez",
+            "dibujo": "calendario"
+          }
+        },
+        "c1-detuvo": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "gardner",
+            "expresion": "pensativo",
+            "anios": "Día 11",
+            "rol": "Se detuvo en 65 y olvidó qué hacía",
+            "palabra_rol": "detuvo"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f6",
-          "texto": "Eran las vacaciones de fin de año. Dos compañeros de colegio, Bruce McAllister y Joe Marciano, se turnaban para que Randy no se durmiera y anotaban sus reflejos en un cuaderno."
+          "escena": "c1-vacaciones",
+          "texto": "Eran las vacaciones de fin de año. Dos compañeros de colegio, Bruce McAllister y Joe Marciano, se turnaban para que Randy no se durmiera y anotaban sus reflejos en un cuaderno.",
+          "cortes": [
+            {
+              "escena": "c1-companeros",
+              "palabra": 11
+            },
+            {
+              "escena": "c1-cuaderno",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f7",
-          "texto": "Pronto llegaron dos observadores: William Dement, investigador del sueño de la Universidad de Stanford, y John Ross, médico de la Marina de los Estados Unidos."
+          "escena": "c1-dement",
+          "texto": "Pronto llegaron dos observadores: William Dement, investigador del sueño de la Universidad de Stanford, y John Ross, médico de la Marina de los Estados Unidos.",
+          "cortes": [
+            {
+              "escena": "c1-observadores",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f8",
-          "texto": "Ross fue anotando los cambios, día a día. En los primeros días, a Randy ya le costaba recordar cosas y andaba de mal humor."
+          "escena": "c1-ross",
+          "texto": "Ross fue anotando los cambios, día a día. En los primeros días, a Randy ya le costaba recordar cosas y andaba de mal humor.",
+          "cortes": [
+            {
+              "escena": "c1-primeros",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f9",
-          "texto": "Hacia el cuarto día empezó a ver cosas que no estaban ahí: alucinaciones. Después vinieron la irritación, la dificultad para concentrarse y la desconfianza hacia los demás."
+          "escena": "c1-cuarto",
+          "texto": "Hacia el cuarto día empezó a ver cosas que no estaban ahí: alucinaciones. Después vinieron la irritación, la dificultad para concentrarse y la desconfianza hacia los demás.",
+          "cortes": [
+            {
+              "escena": "c1-sintomas",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f10",
-          "texto": "El día once le pidieron que restara siete, una y otra vez, empezando en cien. Llegó a sesenta y cinco, se detuvo y dijo que había olvidado qué estaba haciendo."
+          "escena": "c1-resta",
+          "texto": "El día once le pidieron que restara siete, una y otra vez, empezando en cien. Llegó a sesenta y cinco, se detuvo y dijo que había olvidado qué estaba haciendo.",
+          "cortes": [
+            {
+              "escena": "c1-detuvo",
+              "palabra": 15
+            }
+          ]
         }
       ]
     },
     {
       "id": "c2",
       "titulo": "La trampa del pinball",
-      "escenas": {},
+      "escenas": {
+        "c2-dia10": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Un dato",
+              "curioso"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Día",
+              "numero": "10",
+              "abajo": "sin dormir",
+              "lado": "derecha",
+              "palabra": "diez,"
+            }
+          }
+        },
+        "c2-pinball": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "gardner",
+              "expresion": "sonrisa",
+              "pose": "brazos-cruzados"
+            },
+            "derecha": {
+              "personaje": "dement",
+              "expresion": "sorprendido",
+              "pose": "jarras"
+            }
+          }
+        },
+        "c2-juego": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Si aún ganaba,",
+              "¿su cerebro",
+              "estaba bien?"
+            ],
+            "resalta": 2
+          }
+        },
+        "c2-mito": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Mito o realidad?",
+            "fichas": [
+              {
+                "texto": "Mito",
+                "dibujo": "documento",
+                "en": 0
+              },
+              {
+                "texto": "Realidad",
+                "dibujo": "balanza",
+                "palabra": "realidad"
+              }
+            ]
+          }
+        },
+        "c2-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Mito.",
+              "Ganar una partida",
+              "no lo borra"
+            ],
+            "resalta": 0
+          }
+        },
+        "c2-fallando": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Ya estaban fallando",
+            "fichas": [
+              {
+                "texto": "Memoria",
+                "dibujo": "documento",
+                "palabra": "memoria,"
+              },
+              {
+                "texto": "Atención",
+                "dibujo": "reloj",
+                "palabra": "atención"
+              },
+              {
+                "texto": "Ánimo",
+                "dibujo": "lluvia",
+                "palabra": "ánimo",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-tripp": {
+          "plantilla": "personaje",
+          "datos": {
+            "nombre": "Peter Tripp",
+            "rol": "Locutor de radio, Nueva York",
+            "piel": "#ecd0b0",
+            "pelo": "#3a2c22",
+            "peinado": "raya",
+            "barba": "ninguna",
+            "sombrero": "ninguno",
+            "ropa": "#2c3550",
+            "detalle": "#c9b6f2",
+            "corbata": "#c9b6f2",
+            "cuello": "corbata",
+            "expresion": "neutral",
+            "anios": "1959",
+            "palabra_rol": "locutor"
+          }
+        },
+        "c2-cabina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una cabina",
+              "de radio:",
+              "alucinaciones"
+            ],
+            "resalta": 2
+          }
+        },
+        "c2-micro": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Un peligro traicionero",
+            "fichas": [
+              {
+                "texto": "Microsueños",
+                "dibujo": "reloj",
+                "palabra": "microsueños,"
+              },
+              {
+                "texto": "El cerebro se duerme",
+                "dibujo": "derrumbe",
+                "palabra": "cerebro",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-nota": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "gardner",
+            "expresion": "serio",
+            "anios": "Sin darse cuenta",
+            "rol": "Muchas veces, ni lo nota",
+            "palabra_rol": "Muchas"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f11",
-          "texto": "Pero hay un dato curioso. El día diez, Randy le ganó a Dement varias partidas de pinball, una máquina de bolas y luces."
+          "escena": "c2-dia10",
+          "texto": "Pero hay un dato curioso. El día diez, Randy le ganó a Dement varias partidas de pinball, una máquina de bolas y luces.",
+          "cortes": [
+            {
+              "escena": "c2-pinball",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f12",
+          "escena": "c2-juego",
           "texto": "Entonces, si todavía ganaba un juego, ¿su cerebro estaba bien? ¿Mito o realidad? Piénsalo un momento.",
+          "cortes": [
+            {
+              "escena": "c2-mito",
+              "palabra": 10
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f13",
-          "texto": "Mito. Ganar una partida no borraba lo que anotó Ross: la memoria, la atención y el ánimo ya estaban fallando."
+          "escena": "c2-veredicto",
+          "texto": "Mito. Ganar una partida no borraba lo que anotó Ross: la memoria, la atención y el ánimo ya estaban fallando.",
+          "cortes": [
+            {
+              "escena": "c2-fallando",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f14",
-          "texto": "Pocos años antes, en Nueva York, el locutor Peter Tripp había pasado unas doscientas horas despierto en una cabina de radio, y también vio cosas que no estaban."
+          "escena": "c2-tripp",
+          "texto": "Pocos años antes, en Nueva York, el locutor Peter Tripp había pasado unas doscientas horas despierto en una cabina de radio, y también vio cosas que no estaban.",
+          "cortes": [
+            {
+              "escena": "c2-cabina",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f15",
-          "texto": "Y hay algo más traicionero: los microsueños, momentos breves en que el cerebro se duerme aunque la persona crea estar despierta. Muchas veces, ni lo nota."
+          "escena": "c2-micro",
+          "texto": "Y hay algo más traicionero: los microsueños, momentos breves en que el cerebro se duerme aunque la persona crea estar despierta. Muchas veces, ni lo nota.",
+          "cortes": [
+            {
+              "escena": "c2-nota",
+              "palabra": 17
+            }
+          ]
         }
       ]
     },
     {
       "id": "c3",
       "titulo": "Para qué dormimos",
-      "escenas": {},
+      "escenas": {
+        "c3-para-que": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Para qué",
+              "dormimos?"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj"
+          }
+        },
+        "c3-ordena": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "ordenar",
+                "palabra": "ordena"
+              },
+              {
+                "texto": "aprendizaje",
+                "palabra": "aprendió"
+              },
+              {
+                "texto": "recuerdos",
+                "palabra": "recuerdos"
+              }
+            ]
+          }
+        },
+        "c3-profundo": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Dónde se guardan los recuerdos",
+            "fichas": [
+              {
+                "texto": "Sueño profundo",
+                "dibujo": "reloj",
+                "palabra": "sueño"
+              },
+              {
+                "texto": "Puede no quedarse",
+                "dibujo": "derrumbe",
+                "palabra": "recuerdo",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-2013": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "En 2013,",
+              "un estudio",
+              "con ratones"
+            ],
+            "resalta": 2,
+            "insignia": "Estudio en ratones"
+          }
+        },
+        "c3-espacio": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "+ espacio",
+            "rotulo": "entre las células del cerebro (en ratones)",
+            "dibujo": "documento"
+          }
+        },
+        "c3-ojo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Ojo: eso se vio",
+              "en ratones"
+            ],
+            "resalta": 1,
+            "insignia": "Aún se estudia en personas"
+          }
+        },
+        "c3-pista": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "De los ratones a nosotros",
+            "actual": 2,
+            "palabra_actual": "pista",
+            "hitos": [
+              {
+                "anio": "2013",
+                "texto": "Estudio en ratones"
+              },
+              {
+                "anio": "Hoy",
+                "texto": "Se estudia cuánto aplica a las personas",
+                "palabra": "aplica"
+              },
+              {
+                "anio": "Pista",
+                "texto": "Dormir no es tiempo perdido",
+                "palabra": "pista"
+              }
+            ]
+          }
+        },
+        "c3-guias": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Un adulto:",
+              "siete horas",
+              "o más"
+            ],
+            "resalta": 1,
+            "insignia": "Según las guías de salud"
+          }
+        },
+        "c3-teen": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "gardner",
+            "expresion": "sonrisa",
+            "anios": "17 años",
+            "rol": "Adolescente: de 8 a 10 horas",
+            "palabra_rol": "adolescente"
+          }
+        },
+        "c3-cronicas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Noche tras noche",
+            "fichas": [
+              {
+                "texto": "Dormir poco",
+                "dibujo": "reloj",
+                "palabra": "poco"
+              },
+              {
+                "texto": "Enfermedades crónicas",
+                "dibujo": "documento",
+                "palabra": "enfermedades"
+              },
+              {
+                "texto": "Diabetes tipo 2",
+                "dibujo": "balanza",
+                "palabra": "diabetes",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f16",
-          "texto": "¿Para qué dormimos, entonces? Mientras dormimos, el cerebro ordena lo que aprendió durante el día y ayuda a que los recuerdos se guarden a largo plazo."
+          "escena": "c3-para-que",
+          "texto": "¿Para qué dormimos, entonces? Mientras dormimos, el cerebro ordena lo que aprendió durante el día y ayuda a que los recuerdos se guarden a largo plazo.",
+          "cortes": [
+            {
+              "escena": "c3-ordena",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f17",
+          "escena": "c3-profundo",
           "texto": "Buena parte de ese trabajo parece ocurrir durante el sueño profundo. Sin él, un recuerdo nuevo puede no quedarse."
         },
         {
           "id": "f18",
-          "texto": "En 2013, un estudio con ratones encontró algo más: al dormir se abre espacio entre las células del cerebro, y ciertos desechos se limpian más rápido."
+          "escena": "c3-2013",
+          "texto": "En 2013, un estudio con ratones encontró algo más: al dormir se abre espacio entre las células del cerebro, y ciertos desechos se limpian más rápido.",
+          "cortes": [
+            {
+              "escena": "c3-espacio",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f19",
-          "texto": "Ojo: eso se vio en ratones, y la ciencia todavía estudia cuánto se aplica a las personas. Pero da una pista de por qué dormir no es tiempo perdido."
+          "escena": "c3-ojo",
+          "texto": "Ojo: eso se vio en ratones, y la ciencia todavía estudia cuánto se aplica a las personas. Pero da una pista de por qué dormir no es tiempo perdido.",
+          "cortes": [
+            {
+              "escena": "c3-pista",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f20",
-          "texto": "Por eso las guías de salud recomiendan que un adulto duerma siete horas o más cada noche, y que un adolescente, como Randy entonces, duerma de ocho a diez."
+          "escena": "c3-guias",
+          "texto": "Por eso las guías de salud recomiendan que un adulto duerma siete horas o más cada noche, y que un adolescente, como Randy entonces, duerma de ocho a diez.",
+          "cortes": [
+            {
+              "escena": "c3-teen",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f21",
+          "escena": "c3-cronicas",
           "texto": "Y dormir poco, noche tras noche, se relaciona con más riesgo de enfermedades crónicas, como la diabetes tipo dos."
         }
       ]
@@ -405,38 +1179,242 @@
     {
       "id": "c4",
       "titulo": "El cerebro con sueño",
-      "escenas": {},
+      "escenas": {
+        "c4-cifra-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una cifra:",
+              "¿cuántas horas",
+              "despierto?"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "cifra"
+          }
+        },
+        "c4-rendir": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Cuántas horas despierto?",
+            "fichas": [
+              {
+                "texto": "Reacción y precisión",
+                "dibujo": "reloj",
+                "palabra": "rindas"
+              },
+              {
+                "texto": "Como con alcohol",
+                "dibujo": "balanza",
+                "palabra": "alcohol",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-diecisiete": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 17,
+            "antes": "unas",
+            "unidad": "horas",
+            "rotulo": "despierto: como con alcohol",
+            "dibujo": "reloj",
+            "palabra": "Diecisiete.",
+            "palabra_rotulo": "Con"
+          }
+        },
+        "c4-escala": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Horas despierto y rendimiento",
+            "actual": 1,
+            "palabra_actual": "alcohol",
+            "hitos": [
+              {
+                "anio": "0 h",
+                "texto": "Punto de partida"
+              },
+              {
+                "anio": "17 h",
+                "texto": "Como con un nivel bajo de alcohol, en algunas pruebas",
+                "palabra": "reacción"
+              },
+              {
+                "anio": "24 h",
+                "texto": "Como con el doble",
+                "palabra": "veinticuatro,"
+              }
+            ]
+          }
+        },
+        "c4-volante": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Sueño al volante:",
+              "igual de",
+              "peligroso"
+            ],
+            "resalta": 2,
+            "insignia": "Como manejar borracho, o más",
+            "dibujo": "balanza",
+            "palabra_dibujo": "tanto"
+          }
+        },
+        "c4-microsuenos": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Microsueños",
+            "fichas": [
+              {
+                "texto": "Unos segundos dormido",
+                "dibujo": "reloj",
+                "palabra": "segundos"
+              },
+              {
+                "texto": "Sin darse cuenta",
+                "dibujo": "calendario",
+                "palabra": "darse"
+              },
+              {
+                "texto": "Y el carro sigue andando",
+                "dibujo": "documento",
+                "palabra": "mientras",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-mito-cuerpo": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "El cuerpo se acostumbra a dormir poco",
+            "autor": "Dicho común"
+          }
+        },
+        "c4-mito-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Mito o",
+              "realidad?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "realidad"
+          }
+        },
+        "c4-mito-veredicto": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "MITO",
+            "rotulo": "No te acostumbras a dormir poco",
+            "contar": false,
+            "palabra": "Mito."
+          }
+        },
+        "c4-estudio": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Estudio de 2003",
+            "fichas": [
+              {
+                "texto": "6 horas por noche",
+                "dibujo": "reloj",
+                "palabra": "seis"
+              },
+              {
+                "texto": "Durante 2 semanas",
+                "dibujo": "calendario",
+                "palabra": "dos"
+              },
+              {
+                "texto": "Como noches sin dormir",
+                "dibujo": "balanza",
+                "palabra": "como",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-no-notaban": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Se sentían",
+              "apenas un poco",
+              "somnolientos"
+            ],
+            "resalta": 2,
+            "insignia": "Y rendían cada vez peor",
+            "dibujo": "documento",
+            "palabra_dibujo": "apenas"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f22",
+          "escena": "c4-cifra-pregunta",
           "texto": "Ahora, una cifra. ¿Cuántas horas despierto bastan para que, en algunas pruebas, rindas como alguien que ha tomado alcohol? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c4-rendir",
+              "palabra": 9
+            }
+          ],
           "interaccion": "revela-cifra",
           "pausa_despues": 3
         },
         {
           "id": "f23",
-          "texto": "Diecisiete. Con unas diecisiete horas sin dormir, la reacción y la precisión caen como con un nivel bajo de alcohol en la sangre. Con veinticuatro, como con el doble."
+          "escena": "c4-diecisiete",
+          "texto": "Diecisiete. Con unas diecisiete horas sin dormir, la reacción y la precisión caen como con un nivel bajo de alcohol en la sangre. Con veinticuatro, como con el doble.",
+          "cortes": [
+            {
+              "escena": "c4-escala",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f24",
+          "escena": "c4-volante",
           "texto": "Por eso manejar con sueño es tan peligroso: los estudios dicen que afecta tanto como manejar borracho, o incluso más."
         },
         {
           "id": "f25",
+          "escena": "c4-microsuenos",
           "texto": "Ahí está el peligro de los microsueños: unos segundos dormido, sin darse cuenta, mientras el carro sigue andando."
         },
         {
           "id": "f26",
+          "escena": "c4-mito-cuerpo",
           "texto": "Segunda ronda. Hay quien dice que el cuerpo se acostumbra a dormir poco. ¿Mito o realidad?",
+          "cortes": [
+            {
+              "escena": "c4-mito-pregunta",
+              "palabra": 13
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f27",
-          "texto": "Mito. En un estudio de 2003, voluntarios que durmieron seis horas por noche durante dos semanas rindieron cada vez peor, como si llevaran noches enteras sin dormir."
+          "escena": "c4-mito-veredicto",
+          "texto": "Mito. En un estudio de 2003, voluntarios que durmieron seis horas por noche durante dos semanas rindieron cada vez peor, como si llevaran noches enteras sin dormir.",
+          "cortes": [
+            {
+              "escena": "c4-estudio",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f28",
+          "escena": "c4-no-notaban",
           "texto": "Y lo más inquietante: ellos decían sentirse apenas un poco somnolientos. Casi no notaban lo mal que estaban rindiendo."
         }
       ]
@@ -444,32 +1422,226 @@
     {
       "id": "c5",
       "titulo": "Después del récord",
-      "escenas": {},
+      "escenas": {
+        "c5-fin": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "gardner",
+            "pose": "neutral",
+            "expresion": "serio",
+            "anios": "8 ene 1964",
+            "rol": "Aquí termina el experimento",
+            "palabra_anios": "Ocho",
+            "palabra_rol": "completa"
+          }
+        },
+        "c5-cuanto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuánto durmió",
+              "después?"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "durmió"
+          }
+        },
+        "c5-catorce": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 14,
+            "antes": "unas",
+            "unidad": "horas",
+            "rotulo": "de sueño después del experimento",
+            "dibujo": "reloj",
+            "palabra": "catorce",
+            "palabra_rotulo": "horas."
+          }
+        },
+        "c5-hospital": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Technologist prepares Randy Gardner for final examination.jpg",
+            "pie": "Preparando el examen final, 8 de enero de 1964",
+            "insignia": "Hospital naval",
+            "titulo": "Ondas del cerebro",
+            "texto": "Los médicos lo encontraron sano",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "ondas",
+              "texto": "médicos"
+            }
+          }
+        },
+        "c5-dement": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "dement",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "anios": "Stanford",
+            "rol": "Publicó el caso con sus colegas",
+            "palabra_anios": "Dement",
+            "palabra_rol": "publicaron"
+          }
+        },
+        "c5-revista": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Revista médica de psiquiatría",
+            "fichas": [
+              {
+                "texto": "Lo visto en su cerebro",
+                "dibujo": "documento",
+                "palabra": "cerebro"
+              },
+              {
+                "texto": "Y en su conducta",
+                "dibujo": "pluma",
+                "palabra": "conducta."
+              }
+            ]
+          }
+        },
+        "c5-insomnio": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Lo que contó Randy",
+            "actual": 1,
+            "palabra_actual": "décadas",
+            "hitos": [
+              {
+                "anio": "1963",
+                "texto": "El experimento"
+              },
+              {
+                "anio": "Décadas",
+                "texto": "Randy cuenta que sufre de insomnio",
+                "palabra": "insomnio"
+              }
+            ]
+          }
+        },
+        "c5-no-clara": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La causa",
+              "no está clara"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "clara,"
+          }
+        },
+        "c5-1989": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Experimentos de laboratorio",
+            "fichas": [
+              {
+                "texto": "Publicados en 1989",
+                "dibujo": "calendario",
+                "palabra": "publicados"
+              },
+              {
+                "texto": "En ratas de laboratorio",
+                "dibujo": "documento",
+                "palabra": "ratas"
+              }
+            ]
+          }
+        },
+        "c5-semanas": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Pocas semanas",
+            "rotulo": "el límite de aquellos experimentos",
+            "contar": false
+          }
+        },
+        "c5-guinness": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Guinness ya no",
+              "lo registra:",
+              "es peligroso"
+            ],
+            "resalta": 2,
+            "insignia": "Nadie debería intentarlo",
+            "calendario": {
+              "arriba": "Años",
+              "numero": "90",
+              "abajo": "finales",
+              "lado": "derecha",
+              "palabra": "noventa,"
+            }
+          }
+        }
+      },
       "frases": [
         {
           "id": "f29",
+          "escena": "c5-fin",
           "texto": "Ocho de enero de 1964. Randy completa doscientas sesenta y cuatro horas, once días sin dormir. Adivina antes de que lo diga: ¿cuánto durmió después?",
+          "cortes": [
+            {
+              "escena": "c5-cuanto",
+              "palabra": 12
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f30",
-          "texto": "Unas catorce horas. En un hospital naval le registraron las ondas del cerebro mientras dormía, y los médicos lo encontraron sano."
+          "escena": "c5-catorce",
+          "texto": "Unas catorce horas. En un hospital naval le registraron las ondas del cerebro mientras dormía, y los médicos lo encontraron sano.",
+          "cortes": [
+            {
+              "escena": "c5-hospital",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f31",
-          "texto": "Poco después, Dement y sus colegas publicaron el caso en una revista médica de psiquiatría, con lo que vieron en su cerebro y en su conducta."
+          "escena": "c5-dement",
+          "texto": "Poco después, Dement y sus colegas publicaron el caso en una revista médica de psiquiatría, con lo que vieron en su cerebro y en su conducta.",
+          "cortes": [
+            {
+              "escena": "c5-revista",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f32",
-          "texto": "Pero décadas después, Randy contó que sufría de insomnio y lo atribuía a aquel experimento. La causa no está clara, y así lo decimos."
+          "escena": "c5-insomnio",
+          "texto": "Pero décadas después, Randy contó que sufría de insomnio y lo atribuía a aquel experimento. La causa no está clara, y así lo decimos.",
+          "cortes": [
+            {
+              "escena": "c5-no-clara",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f33",
-          "texto": "En experimentos publicados en 1989, ninguna de las ratas de laboratorio a las que no se dejaba dormir sobrevivió más de unas pocas semanas."
+          "escena": "c5-1989",
+          "texto": "En experimentos publicados en 1989, ninguna de las ratas de laboratorio a las que no se dejaba dormir sobrevivió más de unas pocas semanas.",
+          "cortes": [
+            {
+              "escena": "c5-semanas",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f34",
+          "escena": "c5-guinness",
           "texto": "A finales de los años noventa, el Libro Guinness dejó de registrar este récord por los peligros de no dormir. Nadie debería intentarlo."
         }
       ]
@@ -477,28 +1649,230 @@
     {
       "id": "c6",
       "titulo": "Lo que nos enseña",
-      "escenas": {},
+      "escenas": {
+        "c6-repaso-inicio": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Repasemos",
+              "la historia"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Dic",
+              "numero": "28",
+              "abajo": "1963",
+              "lado": "derecha",
+              "palabra": "diciembre"
+            }
+          }
+        },
+        "c6-cadena": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Cuarto día",
+                "palabra": "cuarto"
+              },
+              {
+                "texto": "Alucinaciones",
+                "palabra": "alucinaciones;"
+              },
+              {
+                "texto": "Día once",
+                "palabra": "once,"
+              }
+            ]
+          }
+        },
+        "c6-repaso-fin": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Y después",
+            "actual": 2,
+            "palabra_actual": "noventa,",
+            "hitos": [
+              {
+                "anio": "Dic 1963",
+                "texto": "Empieza el experimento"
+              },
+              {
+                "anio": "Ene 1964",
+                "texto": "Unas catorce horas de sueño",
+                "palabra": "enero"
+              },
+              {
+                "anio": "Años 90",
+                "texto": "Guinness deja de registrarlo",
+                "palabra": "noventa,"
+              }
+            ]
+          }
+        },
+        "c6-cerebro": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "gardner",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "anios": "1963-1964",
+            "rol": "Su cerebro empezó a pagar el precio",
+            "palabra_anios": "Randy",
+            "palabra_rol": "cerebro"
+          }
+        },
+        "c6-diecisiete": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 17,
+            "antes": "unas",
+            "unidad": "horas",
+            "rotulo": "despierto: el rendimiento ya cae",
+            "dibujo": "reloj",
+            "palabra": "diecisiete",
+            "palabra_rotulo": "despierto,"
+          }
+        },
+        "c6-numero": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿El número que",
+              "pensaste?"
+            ],
+            "resalta": 1,
+            "insignia": "No es el récord: es el sueño",
+            "dibujo": "reloj",
+            "palabra_dibujo": "número"
+          }
+        },
+        "c6-sueno": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que el sueño hace cada noche",
+            "fichas": [
+              {
+                "texto": "Guarda recuerdos",
+                "dibujo": "documento",
+                "palabra": "sueño"
+              },
+              {
+                "texto": "Limpia desechos",
+                "dibujo": "lluvia",
+                "palabra": "nosotros",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-aviso": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Si te cuesta dormir de forma seguida, habla con un profesional de la salud",
+            "autor": "Aviso importante"
+          }
+        },
+        "c6-emergencia": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Emergencia",
+            "rotulo": "Llama a los servicios de emergencia",
+            "contar": false
+          }
+        },
+        "c6-toca": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Ahora te",
+              "toca a ti"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "noche"
+          }
+        },
+        "c6-comentar": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Cuántas horas duermes?",
+            "fichas": [
+              {
+                "texto": "¿Qué dato te hizo pensar?",
+                "dibujo": "documento",
+                "palabra": "dato"
+              },
+              {
+                "texto": "Cuéntanos en los comentarios",
+                "dibujo": "pluma",
+                "palabra": "Cuéntanos",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f35",
+          "escena": "c6-repaso-inicio",
           "texto": "Repasemos: diciembre de 1963, empieza el experimento; cuarto día, las alucinaciones; día once, la resta que no pudo terminar; enero de 1964, catorce horas de sueño; y en los noventa, el fin del récord.",
+          "cortes": [
+            {
+              "escena": "c6-cadena",
+              "palabra": 7
+            },
+            {
+              "escena": "c6-repaso-fin",
+              "palabra": 19
+            }
+          ],
           "interaccion": "repaso"
         },
         {
           "id": "f36",
-          "texto": "El cuerpo de Randy aguantó once días, pero su cerebro empezó a pagar el precio casi desde el principio. Y con unas diecisiete horas despierto, el rendimiento ya empieza a caer."
+          "escena": "c6-cerebro",
+          "texto": "El cuerpo de Randy aguantó once días, pero su cerebro empezó a pagar el precio casi desde el principio. Y con unas diecisiete horas despierto, el rendimiento ya empieza a caer.",
+          "cortes": [
+            {
+              "escena": "c6-diecisiete",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f37",
-          "texto": "¿Y el número que pensaste al principio? Fueron once días, pero lo que más enseña esta historia no es el récord, sino lo que el sueño hace por nosotros cada noche."
+          "escena": "c6-numero",
+          "texto": "¿Y el número que pensaste al principio? Fueron once días, pero lo que más enseña esta historia no es el récord, sino lo que el sueño hace por nosotros cada noche.",
+          "cortes": [
+            {
+              "escena": "c6-sueno",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f38",
-          "texto": "Si te cuesta dormir de forma seguida, habla con un profesional de la salud. Y en una emergencia, llama a los servicios de emergencia."
+          "escena": "c6-aviso",
+          "texto": "Si te cuesta dormir de forma seguida, habla con un profesional de la salud. Y en una emergencia, llama a los servicios de emergencia.",
+          "cortes": [
+            {
+              "escena": "c6-emergencia",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f39",
+          "escena": "c6-toca",
           "texto": "Ahora te toca a ti: ¿cuántas horas duermes en una noche normal, y qué dato de este video te hizo pensar en tu propio sueño? Cuéntanos en los comentarios.",
+          "cortes": [
+            {
+              "escena": "c6-comentar",
+              "palabra": 12
+            }
+          ],
           "interaccion": "comentar"
         }
       ]

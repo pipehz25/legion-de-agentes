@@ -1,0 +1,30 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-fin": { "plantilla": "personaje", "datos": { "personaje": "gardner", "pose": "neutral", "expresion": "serio", "anios": "8 ene 1964", "rol": "Aquí termina el experimento", "palabra_anios": "Ocho", "palabra_rol": "completa" } },
+    "c5-cuanto": { "plantilla": "titular", "datos": { "lineas": ["¿Cuánto durmió", "después?"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "durmió" } },
+    "c5-catorce": { "plantilla": "cifra", "datos": { "valor": 14, "antes": "unas", "unidad": "horas", "rotulo": "de sueño después del experimento", "dibujo": "reloj", "palabra": "catorce", "palabra_rotulo": "horas." } },
+    "c5-hospital": { "plantilla": "recorte", "datos": { "foto": "File:Technologist prepares Randy Gardner for final examination.jpg", "pie": "Preparando el examen final, 8 de enero de 1964", "insignia": "Hospital naval", "titulo": "Ondas del cerebro", "texto": "Los médicos lo encontraron sano", "lado": "derecha", "palabras": { "titulo": "ondas", "texto": "médicos" } } },
+    "c5-dement": { "plantilla": "personaje", "datos": { "personaje": "dement", "pose": "pensar", "expresion": "pensativo", "anios": "Stanford", "rol": "Publicó el caso con sus colegas", "palabra_anios": "Dement", "palabra_rol": "publicaron" } },
+    "c5-revista": { "plantilla": "fichas", "datos": { "titulo": "Revista médica de psiquiatría", "fichas": [
+      { "texto": "Lo visto en su cerebro", "dibujo": "documento", "palabra": "cerebro" },
+      { "texto": "Y en su conducta", "dibujo": "pluma", "palabra": "conducta." } ] } },
+    "c5-insomnio": { "plantilla": "linea-tiempo", "datos": { "titulo": "Lo que contó Randy", "actual": 1, "palabra_actual": "décadas", "hitos": [
+      { "anio": "1963", "texto": "El experimento" },
+      { "anio": "Décadas", "texto": "Randy cuenta que sufre de insomnio", "palabra": "insomnio" } ] } },
+    "c5-no-clara": { "plantilla": "titular", "datos": { "lineas": ["La causa", "no está clara"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "clara," } },
+    "c5-1989": { "plantilla": "fichas", "datos": { "titulo": "Experimentos de laboratorio", "fichas": [
+      { "texto": "Publicados en 1989", "dibujo": "calendario", "palabra": "publicados" },
+      { "texto": "En ratas de laboratorio", "dibujo": "documento", "palabra": "ratas" } ] } },
+    "c5-semanas": { "plantilla": "cifra", "datos": { "cifra": "Pocas semanas", "rotulo": "el límite de aquellos experimentos", "contar": false } },
+    "c5-guinness": { "plantilla": "titular", "datos": { "lineas": ["Guinness ya no", "lo registra:", "es peligroso"], "resalta": 2, "insignia": "Nadie debería intentarlo", "calendario": { "arriba": "Años", "numero": "90", "abajo": "finales", "lado": "derecha", "palabra": "noventa," } } }
+  },
+  "frases": [
+    { "id": "f29", "escena": "c5-fin", "pausa_despues": 3, "cortes": [{ "escena": "c5-cuanto", "palabra": 12 }] },
+    { "id": "f30", "escena": "c5-catorce", "cortes": [{ "escena": "c5-hospital", "palabra": 13 }] },
+    { "id": "f31", "escena": "c5-dement", "cortes": [{ "escena": "c5-revista", "palabra": 13 }] },
+    { "id": "f32", "escena": "c5-insomnio", "cortes": [{ "escena": "c5-no-clara", "palabra": 15 }] },
+    { "id": "f33", "escena": "c5-1989", "cortes": [{ "escena": "c5-semanas", "palabra": 11 }] },
+    { "id": "f34", "escena": "c5-guinness" }
+  ]
+}

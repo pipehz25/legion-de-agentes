@@ -1,0 +1,36 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-cifra-pregunta": { "plantilla": "titular", "datos": { "lineas": ["Una cifra:", "¿cuántas horas", "despierto?"], "resalta": 2, "dibujo": "reloj", "palabra_dibujo": "cifra" } },
+    "c4-rendir": { "plantilla": "fichas", "datos": { "titulo": "¿Cuántas horas despierto?", "fichas": [
+      { "texto": "Reacción y precisión", "dibujo": "reloj", "palabra": "rindas" },
+      { "texto": "Como con alcohol", "dibujo": "balanza", "palabra": "alcohol", "resalta": true } ] } },
+    "c4-diecisiete": { "plantilla": "cifra", "datos": { "valor": 17, "antes": "unas", "unidad": "horas", "rotulo": "despierto: como con alcohol", "dibujo": "reloj", "palabra": "Diecisiete.", "palabra_rotulo": "Con" } },
+    "c4-escala": { "plantilla": "linea-tiempo", "datos": { "titulo": "Horas despierto y rendimiento", "actual": 1, "palabra_actual": "alcohol", "hitos": [
+      { "anio": "0 h", "texto": "Punto de partida" },
+      { "anio": "17 h", "texto": "Como con un nivel bajo de alcohol, en algunas pruebas", "palabra": "reacción" },
+      { "anio": "24 h", "texto": "Como con el doble", "palabra": "veinticuatro," } ] } },
+    "c4-volante": { "plantilla": "titular", "datos": { "lineas": ["Sueño al volante:", "igual de", "peligroso"], "resalta": 2, "insignia": "Como manejar borracho, o más", "dibujo": "balanza", "palabra_dibujo": "tanto" } },
+    "c4-microsuenos": { "plantilla": "fichas", "datos": { "titulo": "Microsueños", "fichas": [
+      { "texto": "Unos segundos dormido", "dibujo": "reloj", "palabra": "segundos" },
+      { "texto": "Sin darse cuenta", "dibujo": "calendario", "palabra": "darse" },
+      { "texto": "Y el carro sigue andando", "dibujo": "documento", "palabra": "mientras", "resalta": true } ] } },
+    "c4-mito-cuerpo": { "plantilla": "cita", "datos": { "texto": "El cuerpo se acostumbra a dormir poco", "autor": "Dicho común" } },
+    "c4-mito-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Mito o", "realidad?"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "realidad" } },
+    "c4-mito-veredicto": { "plantilla": "cifra", "datos": { "cifra": "MITO", "rotulo": "No te acostumbras a dormir poco", "contar": false, "palabra": "Mito." } },
+    "c4-estudio": { "plantilla": "fichas", "datos": { "titulo": "Estudio de 2003", "fichas": [
+      { "texto": "6 horas por noche", "dibujo": "reloj", "palabra": "seis" },
+      { "texto": "Durante 2 semanas", "dibujo": "calendario", "palabra": "dos" },
+      { "texto": "Como noches sin dormir", "dibujo": "balanza", "palabra": "como", "resalta": true } ] } },
+    "c4-no-notaban": { "plantilla": "titular", "datos": { "lineas": ["Se sentían", "apenas un poco", "somnolientos"], "resalta": 2, "insignia": "Y rendían cada vez peor", "dibujo": "documento", "palabra_dibujo": "apenas" } }
+  },
+  "frases": [
+    { "id": "f22", "escena": "c4-cifra-pregunta", "pausa_despues": 3, "cortes": [{ "escena": "c4-rendir", "palabra": 9 }] },
+    { "id": "f23", "escena": "c4-diecisiete", "cortes": [{ "escena": "c4-escala", "palabra": 7 }] },
+    { "id": "f24", "escena": "c4-volante" },
+    { "id": "f25", "escena": "c4-microsuenos" },
+    { "id": "f26", "escena": "c4-mito-cuerpo", "pausa_despues": 3, "cortes": [{ "escena": "c4-mito-pregunta", "palabra": 13 }] },
+    { "id": "f27", "escena": "c4-mito-veredicto", "cortes": [{ "escena": "c4-estudio", "palabra": 9 }] },
+    { "id": "f28", "escena": "c4-no-notaban" }
+  ]
+}

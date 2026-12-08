@@ -1,0 +1,107 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-para-que": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Para qué", "dormimos?"],
+        "resalta": 1,
+        "dibujo": "reloj"
+      }
+    },
+    "c3-ordena": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "ordenar", "palabra": "ordena" },
+          { "texto": "aprendizaje", "palabra": "aprendió" },
+          { "texto": "recuerdos", "palabra": "recuerdos" }
+        ]
+      }
+    },
+    "c3-profundo": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Dónde se guardan los recuerdos",
+        "fichas": [
+          { "texto": "Sueño profundo", "dibujo": "reloj", "palabra": "sueño" },
+          { "texto": "Puede no quedarse", "dibujo": "derrumbe", "palabra": "recuerdo", "resalta": true }
+        ]
+      }
+    },
+    "c3-2013": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["En 2013,", "un estudio", "con ratones"],
+        "resalta": 2,
+        "insignia": "Estudio en ratones"
+      }
+    },
+    "c3-espacio": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "+ espacio",
+        "rotulo": "entre las células del cerebro (en ratones)",
+        "dibujo": "documento"
+      }
+    },
+    "c3-ojo": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Ojo: eso se vio", "en ratones"],
+        "resalta": 1,
+        "insignia": "Aún se estudia en personas"
+      }
+    },
+    "c3-pista": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "De los ratones a nosotros",
+        "actual": 2,
+        "palabra_actual": "pista",
+        "hitos": [
+          { "anio": "2013", "texto": "Estudio en ratones" },
+          { "anio": "Hoy", "texto": "Se estudia cuánto aplica a las personas", "palabra": "aplica" },
+          { "anio": "Pista", "texto": "Dormir no es tiempo perdido", "palabra": "pista" }
+        ]
+      }
+    },
+    "c3-guias": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Un adulto:", "siete horas", "o más"],
+        "resalta": 1,
+        "insignia": "Según las guías de salud"
+      }
+    },
+    "c3-teen": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "gardner",
+        "expresion": "sonrisa",
+        "anios": "17 años",
+        "rol": "Adolescente: de 8 a 10 horas",
+        "palabra_rol": "adolescente"
+      }
+    },
+    "c3-cronicas": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Noche tras noche",
+        "fichas": [
+          { "texto": "Dormir poco", "dibujo": "reloj", "palabra": "poco" },
+          { "texto": "Enfermedades crónicas", "dibujo": "documento", "palabra": "enfermedades" },
+          { "texto": "Diabetes tipo 2", "dibujo": "balanza", "palabra": "diabetes", "resalta": true }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f16", "escena": "c3-para-que", "cortes": [{ "escena": "c3-ordena", "palabra": 8 }] },
+    { "id": "f17", "escena": "c3-profundo" },
+    { "id": "f18", "escena": "c3-2013", "cortes": [{ "escena": "c3-espacio", "palabra": 9 }] },
+    { "id": "f19", "escena": "c3-ojo", "cortes": [{ "escena": "c3-pista", "palabra": 11 }] },
+    { "id": "f20", "escena": "c3-guias", "cortes": [{ "escena": "c3-teen", "palabra": 17 }] },
+    { "id": "f21", "escena": "c3-cronicas" }
+  ]
+}

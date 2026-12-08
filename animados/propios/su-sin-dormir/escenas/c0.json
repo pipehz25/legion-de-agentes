@@ -1,0 +1,119 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-fecha": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["San Diego,", "California"],
+        "resalta": 1,
+        "calendario": { "arriba": "Dic", "numero": "28", "abajo": "1963", "lado": "derecha", "palabra": "Veintiocho" },
+        "todo_al_inicio": true
+      }
+    },
+    "c0-randy": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "gardner",
+        "anios": "17 años",
+        "rol": "Estudiante de San Diego",
+        "palabra_anios": "Gardner,",
+        "palabra_rol": "un"
+      }
+    },
+    "c0-feria": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Su proyecto",
+        "fichas": [
+          { "texto": "No dormir", "dibujo": "reloj", "palabra": "dormir" },
+          { "texto": "Feria de ciencias", "dibujo": "documento", "palabra": "feria" }
+        ]
+      }
+    },
+    "c0-marca": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Quería superar", "la marca de otro"],
+        "resalta": 1,
+        "insignia": "Un locutor de Honolulu"
+      }
+    },
+    "c0-horas": {
+      "plantilla": "personaje",
+      "datos": {
+        "nombre": "Locutor de Honolulu",
+        "rol": "Había aguantado 260 horas despierto",
+        "piel": "#e2bf9a",
+        "pelo": "#2a221c",
+        "peinado": "raya",
+        "barba": "ninguna",
+        "sombrero": "ninguno",
+        "ropa": "#3a6a6a",
+        "detalle": "#c9b6f2",
+        "cuello": "ninguno",
+        "expresion": "neutral",
+        "anios": "Honolulu",
+        "palabra_rol": "había"
+      }
+    },
+    "c0-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Cuántos días", "aguantó Randy", "sin dormir?"],
+        "resalta": 2,
+        "insignia": "Una pregunta para ti"
+      }
+    },
+    "c0-piensa": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "?",
+        "unidad": "días",
+        "rotulo": "Piensa un número y guárdalo",
+        "dibujo": "calendario"
+      }
+    },
+    "c0-aviso": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Solo información:", "no es una guía", "ni un reto"],
+        "resalta": 2,
+        "insignia": "No reemplaza la consulta médica",
+        "dibujo": "documento"
+      }
+    },
+    "c0-guinness": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Por el peligro que tiene",
+        "fichas": [
+          { "texto": "Guinness ya no lo registra", "dibujo": "documento", "palabra": "Guinness" },
+          { "texto": "Es peligroso", "dibujo": "derrumbe", "palabra": "peligro", "resalta": true }
+        ]
+      }
+    },
+    "c0-emergencia": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["En una emergencia,", "llama a los", "servicios"],
+        "resalta": 2,
+        "insignia": "Servicios de emergencia"
+      }
+    },
+    "c0-tablero": {
+      "plantilla": "tablero",
+      "datos": {
+        "personajes": [{ "personaje": "gardner", "rol": "Estudiante, 17 años" }, { "personaje": "dement", "rol": "Investigador, Stanford" }, { "personaje": "ross", "rol": "Médico de la Marina" }],
+        "titulo": "Qué le pasó a Randy",
+        "palabras": { "personajes": "ver", "titulo": "pasó" }
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-fecha", "cortes": [{ "escena": "c0-randy", "palabra": 8 }, { "escena": "c0-feria", "palabra": 15 }] },
+    { "id": "f2", "escena": "c0-marca", "cortes": [{ "escena": "c0-horas", "palabra": 11 }] },
+    { "id": "f3", "escena": "c0-pregunta", "cortes": [{ "escena": "c0-piensa", "palabra": 15 }] },
+    { "id": "f4", "escena": "c0-aviso", "cortes": [{ "escena": "c0-guinness", "palabra": 16 }] },
+    { "id": "f5", "escena": "c0-emergencia", "cortes": [{ "escena": "c0-tablero", "palabra": 10 }] }
+  ]
+}
