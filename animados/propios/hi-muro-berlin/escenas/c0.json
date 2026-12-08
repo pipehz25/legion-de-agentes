@@ -1,0 +1,180 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-muro": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Un muro",
+          "una ciudad",
+          "en dos"
+        ],
+        "todo_al_inicio": true,
+        "insignia": "Berlín, 1961-1989",
+        "calendario": {
+          "arriba": "Durante",
+          "numero": "28",
+          "abajo": "años",
+          "lado": "izquierda",
+          "en": 0
+        }
+      }
+    },
+    "c0-noche": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:BerlinWall-BrandenburgGate.jpg",
+        "pie": "Sobre el Muro, 9 de noviembre de 1989",
+        "insignia": "Berlín, 1989",
+        "titulo": "La noche en que se abrió",
+        "lado": "izquierda",
+        "palabras": {
+          "foto": 0,
+          "titulo": 0.4
+        }
+      }
+    },
+    "c0-leyendo": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Qué estaba",
+          "leyendo?"
+        ],
+        "insignia": "La respuesta de un hombre",
+        "dibujo": "documento",
+        "palabra_dibujo": 0.3,
+        "todo_al_inicio": true
+      }
+    },
+    "c0-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Puede una frase",
+          "derribar un muro?"
+        ],
+        "insignia": "Tu turno",
+        "todo_al_inicio": true,
+        "dibujo": "balanza",
+        "palabra_dibujo": 0.2
+      }
+    },
+    "c0-opciones": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Piensa tu respuesta y guárdala",
+        "fichas": [
+          {
+            "texto": "Sí, basta una frase",
+            "dibujo": "pluma",
+            "en": 0
+          },
+          {
+            "texto": "No, hace falta más",
+            "dibujo": "balanza",
+            "en": 0.5
+          }
+        ]
+      }
+    },
+    "c0-hoy": {
+      "plantilla": "tablero",
+      "datos": {
+        "personajes": [
+          "ulbricht",
+          "schabowski",
+          "jaeger"
+        ],
+        "papeles": [
+          {
+            "foto": "File:Bundesarchiv Bild 183-1989-1109-030, Berlin, Schabowski auf Pressekonferenz.jpg",
+            "pie": "Rueda de prensa, 9 de noviembre de 1989"
+          }
+        ],
+        "titulo": "Lo que vas a ver",
+        "palabras": {
+          "personajes": 0,
+          "papeles": "1989",
+          "hilos": "dijo",
+          "titulo": 0.3
+        }
+      }
+    },
+    "c0-habra": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Adivinanzas,",
+          "mitos y",
+          "una cifra"
+        ],
+        "todo_al_inicio": true,
+        "dibujo": "reloj",
+        "palabra_dibujo": 0.2
+      }
+    },
+    "c0-antes": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Empecemos mucho antes",
+        "actual": 0,
+        "palabra_actual": "antes",
+        "hitos": [
+          {
+            "anio": "1949",
+            "texto": "Nace Alemania Oriental"
+          },
+          {
+            "anio": "1961",
+            "texto": "Se levanta el Muro"
+          },
+          {
+            "anio": "1989",
+            "texto": "Se abre la frontera"
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f1",
+      "escena": "c0-muro",
+      "cortes": [
+        {
+          "escena": "c0-noche",
+          "palabra": 10
+        },
+        {
+          "escena": "c0-leyendo",
+          "palabra": 20
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "escena": "c0-pregunta",
+      "cortes": [
+        {
+          "escena": "c0-opciones",
+          "palabra": 9
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "escena": "c0-hoy",
+      "cortes": [
+        {
+          "escena": "c0-habra",
+          "palabra": 22
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "escena": "c0-antes"
+    }
+  ]
+}

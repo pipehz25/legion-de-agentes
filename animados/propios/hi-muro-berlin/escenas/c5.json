@@ -1,0 +1,27 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-corren": { "plantilla": "titular", "datos": { "lineas": ["Las noticias", "corren"], "resalta": 1, "todo_al_inicio": true, "insignia": "La misma noche", "dibujo": "reloj", "palabra_dibujo": "horas" } },
+    "c5-noticiero": { "plantilla": "cifra", "datos": { "cifra": "20:00", "contar": false, "antes": "a las", "rotulo": "El noticiero del Oeste abre con el tema", "palabra_rotulo": "noticiero" } },
+    "c5-miles": { "plantilla": "fichas", "datos": { "titulo": "Miles salen a comprobarlo", "fichas": [{ "texto": "Salen de sus casas", "dibujo": "reloj", "en": 0 }, { "texto": "Van a los pasos", "dibujo": "bandera", "palabra": "pasos" }, { "texto": "Quieren verlo ellos", "dibujo": "documento", "palabra": "comprobarlo", "resalta": true }] } },
+    "c5-imagina": { "plantilla": "dos-personajes", "datos": { "izquierda": { "nombre": "Tú, de guardia", "rol": "En un paso fronterizo", "piel": "#dcab87", "pelo": "#2b1f18", "ropa": "#55604a", "sombrero": "kepis", "pose": "pensar", "expresion": "sorprendido" }, "derecha": { "personaje": "vecina", "nombre": "La multitud", "rol": "Miles llegan al paso", "pose": "senalar" } } },
+    "c5-harias": { "plantilla": "titular", "datos": { "lineas": ["Sin órdenes,", "¿qué harías?"], "resalta": 1, "todo_al_inicio": true, "insignia": "Piensa tu respuesta", "dibujo": "balanza", "palabra_dibujo": "harías" } },
+    "c5-bornholmer": { "plantilla": "recorte", "datos": { "foto": "File:Bundesarchiv Bild 183-1989-1118-028, Berlin, Grenzübergang Bornholmer Straße.jpg", "pie": "Bornholmer Straße, 10 de noviembre de 1989", "insignia": "El paso", "titulo": "Bornholmer Straße", "texto": "La noche del 9, la multitud pedía que abrieran", "palabras": { "foto": 0, "titulo": 0.1, "texto": "multitud" } } },
+    "c5-guardias": { "plantilla": "fichas", "datos": { "titulo": "Los guardias, en aprietos", "fichas": [{ "texto": "Sin órdenes claras", "dibujo": "documento", "en": 0 }, { "texto": "Piden que esperen", "dibujo": "reloj", "palabra": "intentaron", "resalta": true }] } },
+    "c5-jaeger": { "plantilla": "personaje", "datos": { "personaje": "jaeger", "anios": "En 1989", "rol": "Oficial en el paso de Bornholmer Straße", "pose": "pensar", "palabra_rol": "oficial" } },
+    "c5-temio": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "jaeger", "pose": "pensar", "expresion": "pensativo" }, "derecha": { "personaje": "vecina", "nombre": "La multitud", "rol": "La presión crece", "expresion": "enojado", "pose": "discurso" } } },
+    "c5-barreras": { "plantilla": "titular", "datos": { "lineas": ["Se levantan", "las barreras"], "resalta": 1, "insignia": "Antes de la medianoche", "calendario": { "arriba": "Noviembre", "numero": "9", "abajo": "1989", "lado": "derecha", "en": 0, "sello": "Abierto", "palabra_sello": "barreras" } } },
+    "c5-sobre-muro": { "plantilla": "recorte", "datos": { "foto": "File:BerlinWall-BrandenburgGate.jpg", "pie": "Sobre el Muro, noviembre de 1989", "insignia": "Esa noche", "titulo": "Arriba del Muro", "texto": "Algunos empezaron a romperlo a martillazos", "lado": "derecha", "palabras": { "foto": 0, "titulo": "subieron", "texto": "romperlo" } } },
+    "c5-mito": { "plantilla": "fichas", "datos": { "titulo": "«El Muro cayó solo por un error»", "fichas": [{ "texto": "¿Mito?", "dibujo": "balanza", "en": 0 }, { "texto": "¿Realidad?", "dibujo": "documento", "palabra": "Muro" }] } },
+    "c5-chispa": { "plantilla": "titular", "datos": { "lineas": ["Mito:", "fue la chispa"], "resalta": 0, "todo_al_inicio": true, "insignia": "El error no actuó solo" } },
+    "c5-detras": { "plantilla": "recorte", "datos": { "foto": "File:Bundesarchiv Bild 183-1989-1023-022, Leipzig, Montagsdemonstration.jpg", "pie": "Leipzig, 23 de octubre de 1989", "insignia": "Detrás había", "titulo": "Meses de presión", "texto": "Huidas, marchas y un gobierno debilitado", "palabras": { "foto": 0, "titulo": "meses", "texto": "huidas" } } }
+  },
+  "frases": [
+    { "id": "f29", "escena": "c5-corren", "cortes": [{ "escena": "c5-noticiero", "palabra": 6 }, { "escena": "c5-miles", "palabra": 28 }] },
+    { "id": "f30", "escena": "c5-imagina", "cortes": [{ "escena": "c5-harias", "palabra": 18 }] },
+    { "id": "f31", "escena": "c5-bornholmer", "cortes": [{ "escena": "c5-guardias", "palabra": 13 }, { "escena": "c5-jaeger", "palabra": 23 }] },
+    { "id": "f32", "escena": "c5-temio" },
+    { "id": "f33", "escena": "c5-barreras", "cortes": [{ "escena": "c5-sobre-muro", "palabra": 10 }] },
+    { "id": "f34", "escena": "c5-mito", "cortes": [{ "escena": "c5-chispa", "palabra": 10 }, { "escena": "c5-detras", "palabra": 16 }] }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "capitulo": "c6",
+  "escenas": {
+    "c6-puerta": { "plantilla": "titular", "datos": { "lineas": ["Una frase puede", "abrir una puerta"], "resalta": 1, "todo_al_inicio": true, "insignia": "Volvamos a tu respuesta", "dibujo": "documento", "palabra_dibujo": "frase" } },
+    "c6-empujando": { "plantilla": "tablero", "datos": { "personajes": ["vecina", "jaeger", "schabowski"], "papeles": [{ "foto": "File:Bundesarchiv Bild 183-1989-1023-022, Leipzig, Montagsdemonstration.jpg", "pie": "Leipzig, 23 de octubre de 1989" }, { "foto": "File:Bundesarchiv Bild 183-1989-1118-028, Berlin, Grenz\u00fcbergang Bornholmer Stra\u00dfe.jpg", "pie": "Bornholmer, 10 de noviembre" }], "titulo": "Miles ya empujaban", "palabras": { "personajes": 0, "papeles": "miles", "hilos": "empujando", "titulo": "miles" } } },
+    "c6-brandeburgo": { "plantilla": "titular", "datos": { "lineas": ["Se reabre la", "Puerta de", "Brandeburgo"], "resalta": 2, "insignia": "Símbolo de la ciudad dividida", "calendario": { "arriba": "Diciembre", "numero": "22", "abajo": "1989", "lado": "derecha", "en": 0, "sello": "Abierto", "palabra_sello": "símbolo" } } },
+    "c6-reunifica": { "plantilla": "cifra", "datos": { "cifra": "1990", "contar": false, "antes": "3 de octubre de", "rotulo": "Alemania vuelve a ser un solo país", "palabra_rotulo": "Alemania" } },
+    "c6-eterno": { "plantilla": "titular", "datos": { "lineas": ["Parecía eterno", "y cambió"], "resalta": 1, "todo_al_inicio": true, "insignia": "En cuestión de meses", "dibujo": "reloj", "palabra_dibujo": "cambió" } },
+    "c6-repaso-a": { "plantilla": "fichas", "datos": { "titulo": "Repaso en fechas", "fichas": [{ "texto": "1961: se levanta el Muro", "dibujo": "calendario", "en": 0 }, { "texto": "Sep. 1989: Hungría abre", "dibujo": "bandera", "palabra": "Septiembre" }] } },
+    "c6-repaso-b": { "plantilla": "titular", "datos": { "lineas": ["9 de octubre:", "Leipzig"], "resalta": 1, "todo_al_inicio": true, "insignia": "La gente marcha", "calendario": { "arriba": "Octubre", "numero": "9", "abajo": "1989", "lado": "derecha", "en": 0 } } },
+    "c6-repaso-c": { "plantilla": "linea-tiempo", "datos": { "titulo": "Del Muro a la reunificación", "actual": 4, "palabra_actual": "1990", "hitos": [{ "anio": "1961", "texto": "Se levanta el Muro" }, { "anio": "Sep 1989", "texto": "Hungría abre el paso" }, { "anio": "9 oct", "texto": "Marcha en Leipzig" }, { "anio": "9 nov", "texto": "La frase en vivo" }, { "anio": "1990", "texto": "Reunificación" }] } },
+    "c6-opciones": { "plantilla": "fichas", "datos": { "titulo": "Esa noche en Berlín, tú…", "fichas": [{ "texto": "¿Vas a la frontera?", "dibujo": "bandera", "en": 0 }, { "texto": "¿Esperas en casa?", "dibujo": "reloj", "palabra": "frontera" }] } },
+    "c6-comenta": { "plantilla": "titular", "datos": { "lineas": ["Escríbelo en", "los comentarios"], "resalta": 1, "todo_al_inicio": true, "insignia": "¿Frontera o casa?", "dibujo": "pluma", "palabra_dibujo": "comentarios" } }
+  },
+  "frases": [
+    { "id": "f35", "escena": "c6-puerta", "cortes": [{ "escena": "c6-empujando", "palabra": 13 }] },
+    { "id": "f36", "escena": "c6-brandeburgo" },
+    { "id": "f37", "escena": "c6-reunifica", "cortes": [{ "escena": "c6-eterno", "palabra": 18 }] },
+    { "id": "f38", "escena": "c6-repaso-a", "cortes": [{ "escena": "c6-repaso-b", "palabra": 13 }, { "escena": "c6-repaso-c", "palabra": 17 }] },
+    { "id": "f39", "escena": "c6-opciones", "cortes": [{ "escena": "c6-comenta", "palabra": 20 }] }
+  ]
+}
