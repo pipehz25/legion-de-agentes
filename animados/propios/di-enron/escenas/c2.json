@@ -1,0 +1,24 @@
+{
+ "capitulo": "c2",
+ "escenas": {
+  "c2-pregunta": {"plantilla":"titular","datos":{"lineas":["Una pregunta","incómoda"],"resalta":1,"insignia":"Revista Fortune","calendario":{"arriba":"Marzo","numero":"5","abajo":"2001","lado":"derecha","palabra":"periodista"}}},
+  "c2-cita": {"plantilla":"cita","datos":{"texto":"¿Cómo gana exactamente Enron su dinero?","autor":"Revista Fortune","fuente":"Fortune, 2001 (traducción)"}},
+  "c2-valor": {"plantilla":"titular","datos":{"lineas":["Contabilidad","a valor","de mercado"],"resalta":2,"insignia":"Un método permitido","dibujo":"documento","palabra_dibujo":"contable"}},
+  "c2-contrato": {"plantilla":"linea-tiempo","datos":{"titulo":"Ejemplo: un contrato de diez años","actual":0,"palabra_actual":"Imagina","hitos":[{"anio":"Hoy","texto":"Firmas un contrato de energía","palabra":"firmas"},{"anio":"Año 5","texto":"El dinero llega poco a poco"},{"anio":"Año 10","texto":"El contrato termina"}]}},
+  "c2-anotar": {"plantilla":"fichas","datos":{"titulo":"Valor de mercado: ganancia anotada desde ya","fichas":[{"texto":"Ganancia anotada hoy","dibujo":"documento","palabra":"ganancia"},{"texto":"Dinero aún sin llegar","dibujo":"reloj","palabra":"dinero","resalta":true}]}},
+  "c2-sociedades": {"plantilla":"titular","datos":{"lineas":["Algo más:","sociedades","aparte"],"resalta":2,"insignia":"Deudas fuera de las cuentas","dibujo":"documento","palabra_dibujo":"sociedades"}},
+  "c2-fastow": {"plantilla":"personaje","datos":{"personaje":"fastow","pose":"neutral","anios":"CFO","rol":"Director financiero de Enron","palabra_anios":"director","palabra_rol":"financiero,"}},
+  "c2-corregido": {"plantilla":"cifra","datos":{"titulo":"Lo que Enron corrigió sobre el año 2000","cifras":[{"valor":628,"moneda":"US$","unidad":"millones","rotulo":"más de deuda que la informada","palabra":"deudas","resalta":true},{"valor":132,"moneda":"US$","unidad":"millones","rotulo":"menos de ganancia neta","palabra":"ganancias"}]}},
+  "c2-mito": {"plantilla":"fichas","datos":{"titulo":"¿Una empresa de papel?","fichas":[{"texto":"Mito","dibujo":"documento","palabra":"¿Mito"},{"texto":"Realidad","dibujo":"balanza","palabra":"realidad?"}]}},
+  "c2-veredicto": {"plantilla":"titular","datos":{"lineas":["Mito: sí tenía","negocio real"],"resalta":0,"insignia":"Tuberías, plantas y comercio"}},
+  "c2-no-cuadraba": {"plantilla":"cadena","datos":{"eslabones":[{"texto":"ganancias","palabra":"ganancias"},{"texto":"deudas","palabra":"deudas"}]}}
+ },
+ "frases": [
+  {"id":"f10","escena":"c2-pregunta","cortes":[{"escena":"c2-cita","palabra":16}]},
+  {"id":"f11","escena":"c2-valor"},
+  {"id":"f12","escena":"c2-contrato","cortes":[{"escena":"c2-anotar","palabra":11}]},
+  {"id":"f13","escena":"c2-sociedades","cortes":[{"escena":"c2-fastow","palabra":13},{"escena":"c2-corregido","palabra":26}]},
+  {"id":"f14","escena":"c2-mito"},
+  {"id":"f15","escena":"c2-veredicto","cortes":[{"escena":"c2-no-cuadraba","palabra":12}]}
+ ]
+}

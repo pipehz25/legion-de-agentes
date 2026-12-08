@@ -1,0 +1,29 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-renuncia": { "plantilla": "personaje", "datos": { "personaje": "skilling", "expresion": "serio", "anios": "Agosto 2001", "rol": "Renunció de repente", "palabra_rol": "renunció" } },
+    "c3-carta": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "watkins", "expresion": "pensativo" }, "derecha": { "personaje": "lay", "expresion": "serio" }, "firma": "izquierda", "palabra_firma": "carta" } },
+    "c3-ola": { "plantilla": "titular", "datos": { "lineas": ["Una ola de", "escándalos contables"], "resalta": 1, "dibujo": "derrumbe", "palabra_dibujo": "ola" } },
+    "c3-perdidas": { "plantilla": "cifra", "datos": { "valor": 618, "moneda": "US$", "unidad": "millones", "rotulo": "pérdidas en el trimestre (16 de oct.)", "dibujo": "derrumbe" } },
+    "c3-sec": { "plantilla": "fichas", "datos": { "titulo": "Dos semanas después", "fichas": [{ "texto": "SEC: regulador de la bolsa", "dibujo": "balanza", "palabra": "SEC" }, { "texto": "Investigación formal", "dibujo": "documento", "palabra": "investigación", "resalta": true }] } },
+    "c3-admite": { "plantilla": "titular", "datos": { "insignia": "Noviembre de 2001", "lineas": ["En noviembre,", "admite el inflado"], "resalta": 1, "dibujo": "calendario", "palabra_dibujo": "noviembre" } },
+    "c3-inflado": { "plantilla": "cifra", "datos": { "valor": 600, "antes": "casi", "moneda": "US$", "unidad": "millones", "rotulo": "ganancias infladas desde 1997", "dibujo": "documento" } },
+    "c3-rival": { "plantilla": "fichas", "datos": { "titulo": "Dos golpes más", "fichas": [{ "texto": "La rival se retira", "dibujo": "documento", "palabra": "rival" }, { "texto": "Deuda en bono basura", "dibujo": "derrumbe", "palabra": "calificadoras", "resalta": true }] } },
+    "c3-noventa": { "plantilla": "cifra", "datos": { "valor": 90, "antes": "unos", "moneda": "US$", "rotulo": "una acción, en agosto de 2001", "dibujo": "reloj" } },
+    "c3-cuanto": { "plantilla": "titular", "datos": { "lineas": ["¿Cuánto valía", "el 30 de noviembre?"], "resalta": 1, "todo_al_inicio": true, "calendario": { "arriba": "Nov", "numero": "30", "abajo": "2001", "lado": "derecha", "palabra": "treinta" } } },
+    "c3-centavos": { "plantilla": "cifra", "datos": { "titulo": "El precio de una acción de Enron", "cifras": [{ "valor": 90, "moneda": "US$", "rotulo": "Agosto de 2001", "en": 0.02 }, { "cifra": "0,26", "moneda": "US$", "rotulo": "30 de noviembre de 2001", "palabra": "Veintiséis", "resalta": true }] } },
+    "c3-quiebra": { "plantilla": "titular", "datos": { "insignia": "Estados Unidos, 2001", "lineas": ["Mayor quiebra", "hasta entonces"], "resalta": 0, "calendario": { "arriba": "Dic", "numero": "2", "abajo": "2001", "lado": "derecha", "palabra": "quiebra", "sello": "En quiebra", "palabra_sello": "quiebra" } } },
+    "c3-empleos": { "plantilla": "cifra", "datos": { "valor": 5000, "antes": "más de", "rotulo": "personas perdieron su empleo", "dibujo": "lluvia" } },
+    "c3-ahorros": { "plantilla": "personaje", "datos": { "personaje": "empleada", "anios": "Retiro", "rol": "Sus ahorros, en acciones de Enron", "palabra_rol": "ahorros" } },
+    "c3-pensiones": { "plantilla": "cifra", "datos": { "valor": 2000, "antes": "más de", "moneda": "US$", "unidad": "millones", "rotulo": "perdieron los planes de pensiones", "dibujo": "derrumbe" } }
+  },
+  "frases": [
+    { "id": "f16", "escena": "c3-renuncia", "cortes": [{ "escena": "c3-carta", "palabra": 10 }, { "escena": "c3-ola", "palabra": 23 }] },
+    { "id": "f17", "escena": "c3-perdidas", "cortes": [{ "escena": "c3-sec", "palabra": 16 }] },
+    { "id": "f18", "escena": "c3-admite", "cortes": [{ "escena": "c3-inflado", "palabra": 10 }] },
+    { "id": "f19", "escena": "c3-rival" },
+    { "id": "f20", "escena": "c3-noventa", "cortes": [{ "escena": "c3-cuanto", "palabra": 18 }] },
+    { "id": "f21", "escena": "c3-centavos", "cortes": [{ "escena": "c3-quiebra", "palabra": 9 }] },
+    { "id": "f22", "escena": "c3-empleos", "cortes": [{ "escena": "c3-ahorros", "palabra": 10 }, { "escena": "c3-pensiones", "palabra": 21 }] }
+  ]
+}
