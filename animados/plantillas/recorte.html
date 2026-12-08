@@ -27,7 +27,8 @@
     #{{id}}-marco {
       position: absolute;
       inset: 0;
-      background: var(--hoja);
+      /* Con --carpeta (tema expediente), marco de carpeta crema; sin ella, como siempre. */
+      background: var(--carpeta, var(--hoja));
       box-shadow: 0 26px 50px rgba(var(--sombra-rgb), 0.3), 0 0 0 2px rgba(var(--borde-rgb), 0.2);
     }
     #{{id}}-ventana {
@@ -62,6 +63,7 @@
       font-style: italic;
       white-space: nowrap;
       overflow: hidden;
+      color: var(--carpeta-suave, var(--tinta-suave));
     }
     .{{id}}-cinta {
       position: absolute;

@@ -61,7 +61,7 @@ voz_velocidad: 1.1     # ajustes_voz.speed (ElevenLabs) o velocidad (AI33)
 pausa: 0.12            # segundos entre frases
 musica: <id del catálogo de sonido.mjs o «la del nicho»>
 nicho: <nicho de nichos.json o «varios»>
-tema_visual: <archivo | mercado | expedicion | cosmos | ...>
+tema_visual: <archivo | mercado | expedicion | cosmos | expediente | ...>
 referencias:
   - <url> · <vistas> vistas · <suscriptores> suscriptores · <fecha de publicación>
 creado: <AAAA-MM-DD> por <pc>

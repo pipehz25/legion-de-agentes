@@ -159,7 +159,8 @@
     #{{id}}-hoja-f {
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, var(--hoja-alta) 0%, var(--hoja-baja) 100%);
+      /* Con --carpeta (tema expediente), hoja de carpeta crema con su sello; sin ella, como siempre. */
+      background: var(--carpeta-sello, none) right 34px top 24px / 230px auto no-repeat, linear-gradient(180deg, var(--carpeta, var(--hoja-alta)) 0%, var(--carpeta-fin, var(--hoja-baja)) 100%);
       border-radius: 6px;
       box-shadow: 0 30px 60px rgba(var(--sombra-rgb), 0.26), inset 0 0 0 2px rgba(var(--borde-rgb), 0.16), inset 0 0 60px rgba(var(--mancha-rgb), 0.16);
     }
@@ -179,6 +180,7 @@
       right: 70px;
       top: 170px;
       line-height: 1.16;
+      color: var(--carpeta-tinta, var(--tinta));
     }
     .{{id}}-pal {
       opacity: 0.18;
@@ -200,12 +202,16 @@
     #{{id}}-autor {
       font-size: 52px;
       white-space: nowrap;
+      /* En la hoja de carpeta (expediente), rojo oscuro y sin resplandor; si no, igual que .acento. */
+      color: var(--carpeta-acento, var(--acento));
+      text-shadow: var(--carpeta-resplandor, var(--resplandor));
     }
     #{{id}}-fuente {
       margin-top: 4px;
       font-size: 36px;
       font-style: italic;
       white-space: nowrap;
+      color: var(--carpeta-suave, var(--tinta-suave));
     }
   </style>
 

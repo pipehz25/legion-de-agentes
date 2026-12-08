@@ -1,4 +1,4 @@
-// temas.mjs - Temas visuales de los videos propios (Narrador): archivo, laboratorio, pizarra, cosmos, expedicion y mercado.
+// temas.mjs - Temas visuales de los videos propios (Narrador): archivo, laboratorio, pizarra, cosmos, expedicion, mercado y expediente.
 //
 // Los usan montaje.mjs (Shorts verticales) y largo.mjs (videos largos de YouTube: tarjetas de
 // titulo y de capitulo y miniatura). Cada tema define variables CSS que usan las plantillas del
@@ -128,6 +128,56 @@ export function texturaMercado() {
     partes.push(`<path d='${d}' fill='none' stroke='${sr.color}' stroke-opacity='${sr.op}' stroke-width='2.2' stroke-linejoin='round'/>`);
   }
   return `url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='${W}' height='${H}'>${partes.join("")}</svg>") center / cover no-repeat`;
+}
+
+// Papel de plano para el tema expediente: cuadricula tecnica fina (una linea cada 24 px y una mas
+// marcada cada 120), cotas de adorno sin numeros, marcas de registro, una rosa de orientacion y el
+// cajetin de un plano. Siempre lo mismo (sin azar). Lienzo de 1920x1080 sin repetir; nada de
+// estrellas: el fondo lo cambian "fondo" y "brillo".
+export function texturaPlano() {
+  const W = 1920;
+  const H = 1080;
+  const c = "%23b9d4f0";
+  let menor = "";
+  let mayor = "";
+  for (let x = 24; x < W; x += 24) (x % 120 === 0 ? (mayor += `M${x} 0V${H}`) : (menor += `M${x} 0V${H}`));
+  for (let y = 24; y < H; y += 24) (y % 120 === 0 ? (mayor += `M0 ${y}H${W}`) : (menor += `M0 ${y}H${W}`));
+  const partes = [
+    `<path d='${menor}' stroke='${c}' stroke-opacity='0.04' stroke-width='1'/>`,
+    `<path d='${mayor}' stroke='${c}' stroke-opacity='0.085' stroke-width='1.2'/>`,
+  ];
+  // Cota: linea de medida con flechas, lineas de referencia en los extremos y un hueco en el centro.
+  const cota = (x1, y1, x2, y2) => {
+    const hz = y1 === y2;
+    const a = 9;
+    const fl = (x, y, dx, dy) => `M${x} ${y}L${x + dx * a - dy * a * 0.45} ${y + dy * a - dx * a * 0.45}L${x + dx * a + dy * a * 0.45} ${y + dy * a + dx * a * 0.45}Z`;
+    const mx = (x1 + x2) / 2;
+    const my = (y1 + y2) / 2;
+    const linea = hz ? `M${x1} ${y1}H${mx - 34}M${mx + 34} ${y1}H${x2}` : `M${x1} ${y1}V${my - 34}M${x1} ${my + 34}V${y2}`;
+    const refs = hz ? `M${x1} ${y1 - 16}V${y1 + 16}M${x2} ${y2 - 16}V${y2 + 16}M${mx - 20} ${y1 - 7}H${mx + 20}` : `M${x1 - 16} ${y1}H${x1 + 16}M${x2 - 16} ${y2}H${x2 + 16}M${x1 - 7} ${my - 20}V${my + 20}`;
+    const flechas = hz ? fl(x1, y1, 1, 0) + fl(x2, y2, -1, 0) : fl(x1, y1, 0, 1) + fl(x2, y2, 0, -1);
+    return `<path d='${linea}${refs}' stroke='${c}' stroke-opacity='0.2' stroke-width='1.6' fill='none'/><path d='${flechas}' fill='${c}' fill-opacity='0.22'/>`;
+  };
+  partes.push(cota(150, 40, 780, 40), cota(1880, 150, 1880, 640), cota(40, 380, 40, 880), cota(1140, 1060, 1780, 1060));
+  // Marcas de registro (circulo con cruz) en dos esquinas.
+  for (const [x, y] of [[66, 66], [1854, 1014]]) partes.push(`<circle cx='${x}' cy='${y}' r='15' stroke='${c}' stroke-opacity='0.2' stroke-width='1.6' fill='none'/><path d='M${x - 26} ${y}H${x + 26}M${x} ${y - 26}V${y + 26}' stroke='${c}' stroke-opacity='0.2' stroke-width='1.6'/>`);
+  // Rosa de orientacion (sin letras) arriba a la derecha.
+  partes.push(`<circle cx='1790' cy='190' r='46' stroke='${c}' stroke-opacity='0.16' stroke-width='1.6' fill='none'/><circle cx='1790' cy='190' r='34' stroke='${c}' stroke-opacity='0.1' stroke-width='1' fill='none' stroke-dasharray='3 5'/><path d='M1790 132L1800 190L1790 248L1780 190Z' fill='${c}' fill-opacity='0.14'/><path d='M1790 132L1800 190H1780Z' fill='${c}' fill-opacity='0.24'/>`);
+  // Cajetin del plano, abajo a la izquierda (debajo queda la franja de subtitulos, que va centrada).
+  partes.push(`<path d='M70 966H520V1050H70ZM70 994H520M300 966V1050M410 994V1050' stroke='${c}' stroke-opacity='0.13' stroke-width='1.6' fill='none'/>`);
+  return `url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='${W}' height='${H}'>${partes.join("")}</svg>") center / cover no-repeat`;
+}
+
+// Sello de goma (rojo, torcido) de las hojas de carpeta del tema expediente. Va como imagen de fondo
+// en la esquina de la hoja (variable --carpeta-sello); sus letras son las del sistema (Arial).
+export function selloExpediente() {
+  const r = "%23c62f26";
+  const s =
+    `<svg xmlns='http://www.w3.org/2000/svg' width='260' height='120' viewBox='0 0 260 120'><g transform='rotate(-8 130 60)'>` +
+    `<rect x='14' y='24' width='232' height='72' rx='6' fill='none' stroke='${r}' stroke-opacity='0.55' stroke-width='5'/>` +
+    `<rect x='23' y='33' width='214' height='54' rx='3' fill='none' stroke='${r}' stroke-opacity='0.5' stroke-width='2'/>` +
+    `<text x='130' y='71' text-anchor='middle' font-family='Arial Black, Arial, sans-serif' font-weight='900' font-size='27' textLength='186' lengthAdjust='spacingAndGlyphs' fill='${r}' fill-opacity='0.55'>EXPEDIENTE</text></g></svg>`;
+  return `url("data:image/svg+xml;utf8,${s}")`;
 }
 
 // Variables de las plantillas horizontales (videos largos): hojas, cintas, mapa, cadena, mesa...
@@ -701,6 +751,132 @@ export const TEMAS = {
           radial-gradient(ellipse 125% 95% at 50% 45%, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, 0.5) 100%),
           ${texturaMercado()},
           radial-gradient(ellipse 50% 40% at 85% 15%, rgba(227, 179, 65, 0.06) 0%, rgba(227, 179, 65, 0) 100%),
+          radial-gradient(ellipse 72% 50% at 50% 40%, ${p.brillo} 0%, ${p.brilloFin} 100%),
+          ${p.fondo}`,
+  },
+  // Robos reales (canal «El Plano del Golpe»): plano tecnico y carpeta de expediente. Azul de plano con
+  // cuadricula fina, cotas de adorno y cajetin fijos (sin estrellas), paneles de plano con borde fino,
+  // tinta blanca, rojo de alarma, amarillo de cinta policial, verde para lo recuperado y cian suave para
+  // las rutas (--ruta, la usa la plantilla plano). En recorte, tablero y cita las hojas son de carpeta:
+  // crema, con tinta oscura y un sello (--carpeta*). Titulos en Bebas Neue (condensada, siempre en
+  // mayusculas), texto en Archivo y cifras en Share Tech Mono (monoespaciada, de camara de seguridad).
+  expediente: {
+    fondo: "#0d2238",
+    brillo: "#16314f",
+    google: "https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Archivo:wght@500;600;700;800&family=Share+Tech+Mono&display=swap",
+    anchos: { anchoTitulo: 0.44, anchoTexto: 0.55, anchoCifra: 0.56 },
+    vars: {
+      "--tinta": "#f2f6fb",
+      "--tinta-suave": "#a9bed6",
+      "--acento": "#ff3b30",
+      "--acento2": "#ffc400",
+      "--alerta": "#ff3b30",
+      "--bien": "#3ddc84",
+      "--sobre-acento": "#0a1626",
+      "--tarjeta": "rgba(17, 41, 68, 0.94)",
+      "--borde-tarjeta": "2px solid rgba(185, 212, 240, 0.42)",
+      "--sombra": "0 14px 30px rgba(0, 0, 0, 0.45)",
+      "--radio": "3px",
+      "--linea": "#ff3b30",
+      "--riel": "rgba(185, 212, 240, 0.22)",
+      "--resplandor": "0 0 16px rgba(255, 59, 48, 0.35)",
+      "--resplandor-tinta": "none",
+      "--il-filtro": "drop-shadow(0 10px 14px rgba(0, 0, 0, 0.45))",
+      "--marco": "#ffc400",
+      "--marco-sombra": "0 0 0 6px #0f2740, 0 0 0 9px rgba(255, 196, 0, 0.55), 0 16px 32px rgba(0, 0, 0, 0.5)",
+      "--ins-fondo": "#ffc400",
+      "--ins-tinta": "#0d0d0d",
+      "--ins-borde": "3px solid #0d0d0d",
+      "--ins-sombra": "3px 3px 0 rgba(0, 0, 0, 0.45)",
+      "--lupa-aro": "#ffc400",
+      "--lupa-mango": "#a9bed6",
+      "--fuente-titulo": '"Bebas Neue", "Oswald", sans-serif',
+      "--peso-titulo": "400",
+      "--espaciado-titulo": "0.025em",
+      "--fuente-texto": '"Archivo", sans-serif',
+      "--peso-texto": "600",
+      "--fuente-cifra": '"Share Tech Mono", "IBM Plex Mono", monospace',
+      "--fuente-sub": '"Archivo", sans-serif',
+      "--peso-sub": "800",
+      "--sub-tinta": "#ffffff",
+      "--sub-clave": "#ffc400",
+      "--sub-fondo": "rgba(6, 16, 30, 0.88)",
+      "--sub-borde": "2px solid rgba(255, 196, 0, 0.55)",
+      "--sub-caja": "0 8px 20px rgba(0, 0, 0, 0.4)",
+      "--sub-sombra": "none",
+      ...HORIZONTAL_PAPEL,
+      // Plantillas horizontales: paneles de plano (azul con borde claro), cinta amarilla, mapa de plano.
+      "--hoja": "#15365a",
+      "--hoja-fin": "#0f2945",
+      "--hoja-alta": "#183b61",
+      "--hoja-baja": "#11304f",
+      "--hoja-baja2": "#11304f",
+      "--hoja-media": "#102a47",
+      "--hoja-tablero": "#15365a",
+      "--hoja-foto": "#0b1d31",
+      "--hoja-tinta": "#ffffff",
+      "--cinta": "rgba(255, 196, 0, 0.86)",
+      "--sombra-rgb": "0, 0, 0",
+      "--sombra2-rgb": "0, 0, 0",
+      "--borde-rgb": "185, 212, 240",
+      "--mancha-rgb": "0, 0, 0",
+      "--hoja-rgb": "15, 41, 69",
+      "--halo": "#0f2945",
+      "--halo-rgb": "15, 41, 69",
+      "--icono-papel": "#15365a",
+      "--trazo": "#f2f6fb",
+      "--trazo-suave": "#a9bed6",
+      "--varilla": "#3a5678",
+      "--varilla-luz": "#a9bed6",
+      "--perilla": "#ffc400",
+      "--roseta": "#5fd4ff",
+      "--mar": "#0a1b2e",
+      "--mar-fin": "#07141f",
+      "--mar-raya-rgb": "120, 180, 230",
+      "--tierra": "#163a5e",
+      "--mar-chico": "#0a1b2e",
+      "--costa": "#cfe3f5",
+      "--mar-halo": "rgba(120, 190, 255, 0.12)",
+      "--txt-mar": "#8fb4d6",
+      "--txt-mar2": "#8fb4d6",
+      "--txt-rio": "#a9d4f5",
+      "--lago": "#0c2238",
+      "--canal-agua": "#3f86c4",
+      "--rio": "#5fb0ea",
+      "--luz-ventana": "#ffc400",
+      "--cabina": "#1d4069",
+      "--acero-1": "#dbe6f2",
+      "--acero-2": "#7f97b3",
+      "--acero-3": "#2b4460",
+      "--acero-brillo": "#f5f9fd",
+      "--hilo": "#ff3b30",
+      "--pin": "#ff3b30",
+      "--pin-luz": "#ffb3ad",
+      "--mesa": "#1d3d60",
+      "--mesa-luz": "#2f5a86",
+      "--mesa-frente": "#122b47",
+      "--mesa-oscura": "#0c2036",
+      "--firma": "#ffc400",
+      "--pais-k": "0.55",
+      "--mapa-textura": "linear-gradient(rgba(185, 212, 240, 0.07) 1px, rgba(185, 212, 240, 0) 1px) 0 0 / 40px 40px, linear-gradient(90deg, rgba(185, 212, 240, 0.07) 1px, rgba(185, 212, 240, 0) 1px) 0 0 / 40px 40px",
+      "--figura-filtro": "drop-shadow(0 0 1.5px rgba(242, 246, 251, 0.65)) drop-shadow(0 8px 10px rgba(0, 0, 0, 0.4))",
+      "--paisaje-filtro": "hue-rotate(185deg) saturate(0.5) brightness(0.5)",
+      "--vehiculo-filtro": "drop-shadow(0 0 1.5px rgba(242, 246, 251, 0.6)) drop-shadow(0 10px 12px rgba(0, 0, 0, 0.45))",
+      // Solo de este tema (las plantillas las usan con respaldo, asi los demas temas no cambian):
+      // rutas de la plantilla plano y hojas de carpeta de recorte, tablero y cita.
+      "--ruta": "#5fd4ff",
+      "--carpeta": "#efe6cf",
+      "--carpeta-fin": "#e2d4b0",
+      "--carpeta-tinta": "#18222e",
+      "--carpeta-suave": "#4c5765",
+      "--carpeta-acento": "#b3261e",
+      "--carpeta-resplandor": "none",
+      "--carpeta-sello": selloExpediente(),
+    },
+    fondoCss: (p) => `
+          radial-gradient(ellipse 125% 95% at 50% 45%, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, 0.5) 100%),
+          ${texturaPlano()},
+          radial-gradient(ellipse 45% 35% at 88% 12%, rgba(95, 212, 255, 0.06) 0%, rgba(95, 212, 255, 0) 100%),
           radial-gradient(ellipse 72% 50% at 50% 40%, ${p.brillo} 0%, ${p.brilloFin} 100%),
           ${p.fondo}`,
   },

@@ -11,7 +11,7 @@ pausa: 0.35              # y pausa_capitulo: 3
 voz: ai33 · alternan bruno (elevenlabs_nJix9y1re0Qh2RbMD5Lf) y angel (elevenlabs_qMcg3QC5gVYdQWvgdscG), un video cada una, empezando por bruno; cada tema anota la suya en encargos.json (§6)
 musica: misterio         # provisional; propuesta robo-suspenso en §6
 nicho: robos
-tema_visual: cosmos      # provisional: es el único tema horizontal que no usa hoy ningún canal; propuesta de tema propio «expediente» en §5
+tema_visual: expediente  # propio del canal El Plano del Golpe (D-30), desde el 2026-12-08; con la plantilla plano (§5)
 referencias:
   - https://www.youtube.com/watch?v=sDrq7jyjrNw · 516.975 vistas · 1.020 suscriptores · 2026-10-27
 creado: 2026-12-08 por santiago
@@ -70,7 +70,7 @@ Para 14 min. Con 12 o 16 min, todo se escala un 15 %. Los títulos de capítulo 
 | c0 Gancho | 0-75 | Tres cifras, el descubrimiento, lo imposible, el ángulo y el bucle abierto | `titular` (cuadro 0), `cifra`, `mapa` con marca, `fichas` | `golpe` automático, `tension`, `revelacion` |
 | c1 El lugar más seguro | 75-195 | Qué era, qué guardaba y por qué nadie creía posible entrar; el país y la época, y la conexión latinoamericana si la hay. **Pregunta** al espectador | `mapa` (del país a la ciudad), `fichas` (capas de seguridad), `cifra`, `recorte` (foto del edificio de Commons) | `papel`, `pop`, `cifra` |
 | c2 La fachada | 195-330 | Quiénes, la tapadera, los meses de preparación y lo que nadie sospechó (la «burla» del formato corto: lo que todos daban por seguro) | `personaje` o `dos-personajes` (por rol), `titular` con calendario, `linea-tiempo` | `pasos`, `papel` |
-| c3 El mecanismo | 330-495 | Cómo vencieron la barrera, como concepto (qué hicieron, no cómo repetirlo). **Adivina** y **revela-cifra** (metros, horas, toneladas) | `mapa` con ruta (o `plano` si existe, §5), `cifra` comparada, `fichas`, `cadena` | `tension`, `cifra`, `revelacion` |
+| c3 El mecanismo | 330-495 | Cómo vencieron la barrera, como concepto (qué hicieron, no cómo repetirlo). **Adivina** y **revela-cifra** (metros, horas, toneladas) | `plano` en `vista` (la ruta) y en `corte` (la profundidad), `mapa` con ruta, `cifra` comparada, `fichas`, `cadena` | `tension`, `cifra`, `revelacion` |
 | c4 El golpe | 495-615 | El fin de semana o las horas del golpe, hora a hora; cuánto pesaba o cuánto ocupaba el botín. **Mito o realidad** («¿golpe perfecto?», «¿sin armas?») | `linea-tiempo`, `cifra`, `comparacion` o `fichas` con `resalta` | `latido`, `dinero` |
 | c5 El detalle que los delató | 615-765 | Nuestro ángulo: el error, la pista y la investigación. Las condenas, según las sentencias; lo no probado, como acusación. Lo robado frente a lo recuperado | `tablero`, `recorte`, `fichas`, `cifra` (dos cifras) | `error`, `revelacion`, `sello` |
 | c6 Lo que cambió | 765-840 | Qué cambió en la seguridad o en la ley, el eco en Colombia y Latinoamérica, un **repaso** en cadena y la **pregunta para comentar** | `cadena` o `linea-tiempo`, `mapa`, `titular` (pregunta final) | `ding` |
@@ -102,7 +102,7 @@ Para 14 min. Con 12 o 16 min, todo se escala un 15 %. Los títulos de capítulo 
 
 **Nosotros:**
 - **Escenas:** una nueva cada 4 a 6 s (5 s de media como mucho), es decir, de 150 a 200 escenas en 14 min. Dentro de cada escena, algo entra o se mueve cada 2 a 3 s. En el gancho, una escena cada 2 a 4 s. Nunca dos escenas seguidas con la misma plantilla.
-- **Voz:** velocidad 1,0, `pausa` 0,35 y `pausa_capitulo` 3. Así nuestra voz da de 125 a 136 palabras por minuto (medido en 31 largos terminados), lo mismo que la referencia: no se acelera.
+- **Voz:** velocidad 1,0, `pausa` 0,35 y `pausa_capitulo` 3. Con Jose, nuestra voz da de 125 a 136 palabras por minuto (medido en 31 largos terminados), lo mismo que la referencia: no se acelera. **Bruno es más rápido:** 1.704 palabras le dieron 10:52, unas 157 por minuto (medido en `en-tunel-fortaleza`, 2026-12-08). Para pasar de 12 min con Bruno, el guion lleva de 1.900 a 2.000 palabras. Ángel está por medir.
 - **Largo:** de 1.650 a 2.000 palabras (de 12:40 a 15:20 min) y como mucho 11.600 caracteres de `texto` (5,8 caracteres por palabra, medido en esos largos). Se cuentan con un comando.
 - **Frases:** de 1 a 3 oraciones (de 7 a 11 s), unas 70 a 95 en total. El `c0` dura de 60 a 90 s y le siguen 6 capítulos de 1:45 a 2:45.
 - **Cifras:** de 8 a 14 en todo el video, cada una con dos fuentes. Si una cifra se discute, se da el rango o se dice «unos».
@@ -133,37 +133,24 @@ Para 14 min. Con 12 o 16 min, todo se escala un 15 %. Los títulos de capítulo 
 | Una persona con nombre | `personaje`, `dos-personajes` | Rasgos genéricos, nunca su cara real |
 | El edificio o la ciudad | `recorte` | Foto de Commons con licencia libre, como elemento (Agência Brasil publica con CC BY 3.0 BR: buscar ahí antes que en otro lado) |
 
-**Tema `cosmos`, provisional.** Es el único tema horizontal que no usa ningún canal activo (D-19 lo dejó guardado), y su azul noche con trazos de luz cian ya parece de vigilancia y de plano. Paleta oscura propia en cada video, por ejemplo `fondo` `#05070b` y `brillo` `#151b26`, y cambiándola de un video al otro. Los colores:
-- `acento` (cian): rutas y mecanismo;
-- `alerta` (magenta): lo robado y la alarma;
-- `acento2` (ámbar): las cifras de dinero;
-- `bien`: lo recuperado y la captura.
+**Ya existen (2026-12-08, D-30):**
+- **Tema `expediente`:** azul de plano con cuadrícula técnica y cotas, sin estrellas. Las hojas de carpeta crema con sello son para `recorte`, `tablero` y `cita`. Usa tinta blanca, rojo de alarma, amarillo de cinta policial, verde para lo recuperado y el color `ruta` para las rutas. Los títulos van en Bebas Neue, el texto en Archivo y las cifras en Share Tech Mono. Cada video lleva una paleta propia (`fondo` y `brillo` en tonos de azul de plano), distinta de la del anterior.
+- **Plantilla `plano`** (campos en `escenas-horizontales.md` §2), siempre esquemática y con la nota «Esquema, no a escala»:
+  - **`vista`:** desde arriba, de 2 a 4 lugares con su dibujo y una ruta (`subterranea`, `solida` o `discontinua`) que se dibuja mientras cuenta la cifra, con marcas de alarma o X;
+  - **`corte`:** la calle con carros y personas, el subsuelo y el túnel o el tubo que avanza hasta la bóveda, con la profundidad y la cifra.
 
-Pega: el cielo de estrellas del fondo no se quita con `fondo` y `brillo`, y si CurioSismo vuelve a los largos, los dos canales se verían iguales.
+  Es el diferenciador: el mecanismo de cada caso pasa por al menos un `plano` en c3.
 
 **Propuestas.** No existen: no se fuerzan. Van en orden de prioridad.
-1. **Plantilla `plano`, la que más falta: es el diferenciador.**
-   - Vista desde arriba de unas manzanas esquemáticas con dos edificios (el de partida y el objetivo), una ruta que se dibuja y los metros que cuentan.
-   - Modo `corte`: la sección del suelo, con la calle, el subsuelo, el túnel, la bóveda y la cifra de profundidad.
-   - Siempre esquemática, sin medidas de obra.
-
-   Sin ella, el mecanismo se cuenta con `mapa` a escala de país, `cifra` y `fichas`: funciona, pero queda a medias.
-2. **Tema `expediente`, en lugar de `cosmos`.**
-   - Azul de plano (`#0d2238` / `#16314f`) con cuadrícula técnica y cotas fijas, sin estrellas.
-   - Hojas de carpeta de expediente (crema, con sello) para `recorte`, `tablero` y `cita`.
-   - Tinta blanca, rojo de alarma (`#ff3b30`), amarillo de cinta policial (`#ffc400`) y verde para lo recuperado.
-   - Títulos condensados en mayúsculas (Bebas Neue o Anton), texto en Archivo y cifras monoespaciadas de cámara de seguridad (Share Tech Mono).
-
-   Solo toca `temas.mjs`, no las plantillas.
-3. **Mapa de Europa y del mundo** (`mapa-mundo`) para Amberes, Carbanak y todo caso fuera de las Américas: países que se encienden y puntos que se prenden por decenas («100 bancos en 30 países»).
-4. **Plantilla `boveda`:** una pared de cajas de seguridad o de contenedores que se abren con contador («123 cajas», «145 cajas»).
-5. **Plantilla `pantalla`:** un monitor con un correo que llega, una cámara de seguridad con REC y hora, o un cajero que entrega billetes a una hora fija (para los robos informáticos y los momentos de cámara).
-6. **Ampliaciones:**
+1. **Mapa de Europa y del mundo** (`mapa-mundo`) para Amberes, Carbanak y todo caso fuera de las Américas: países que se encienden y puntos que se prenden por decenas («100 bancos en 30 países»).
+2. **Plantilla `boveda`:** una pared de cajas de seguridad o de contenedores que se abren con contador («123 cajas», «145 cajas»).
+3. **Plantilla `pantalla`:** un monitor con un correo que llega, una cámara de seguridad con REC y hora, o un cajero que entrega billetes a una hora fija (para los robos informáticos y los momentos de cámara).
+4. **Ampliaciones:**
    - **`vehiculo`:** tipos `camion` (también `cegonha`, la que lleva carros), `camioneta` y `gomon`.
    - **`mapa`:** `movil: camion`, y los países `brasil`, `argentina` y `uruguay`.
    - **Banderas:** `brasil`, `argentina`, `uruguay`, `belgica` e `italia`.
    - **Dibujos:** `diamante`, `fajo`, `candado`, `llave`, `camara`, `celular`, `huella`, `correo`, `cajero` y `pala`.
-7. **`shorts.mjs --capitulos c0,c3,c5`:** que se puedan escoger los capítulos. Hoy toma los cinco primeros, y el del error (c5), que suele ser el mejor Short, se queda fuera.
+5. **`shorts.mjs --capitulos c0,c3,c5`:** que se puedan escoger los capítulos. Hoy toma los cinco primeros, y el del error (c5), que suele ser el mejor Short, se queda fuera.
 
 ## 6. Voz, música y sonido
 

@@ -1,6 +1,6 @@
 # Escenas horizontales: catálogo para escribir un video largo
 
-Referencia para diseñar las escenas de un video largo de YouTube (1920×1080, tema `archivo`, `cosmos`, `expedicion` o `mercado`; ver «Temas») sin leer el código. El estilo es el de la muestra aprobada (`animados/propios/hi-panama-muestra`) y de los capítulos c0 y c1 de `animados/propios/hi-panama/guion.json`: míralos como ejemplo completo.
+Referencia para diseñar las escenas de un video largo de YouTube (1920×1080, tema `archivo`, `cosmos`, `expedicion`, `mercado` o `expediente`; ver «Temas») sin leer el código. El estilo es el de la muestra aprobada (`animados/propios/hi-panama-muestra`) y de los capítulos c0 y c1 de `animados/propios/hi-panama/guion.json`: míralos como ejemplo completo.
 
 ## 1. Cómo va en el guion
 
@@ -52,11 +52,11 @@ Un dato `foto` (o `foto_<algo>`) con el nombre exacto del archivo de Commons: `"
 
 ### Colores, banderas y dibujos
 
-- **Colores** por nombre: `acento` (rojo lacre; cian en `cosmos`), `acento2` (oro viejo; ámbar en `cosmos`), `tinta`, `alerta`, `bien`, o un `#rrggbb`.
+- **Colores** por nombre: `acento` (rojo lacre; cian en `cosmos`; rojo alarma en `expediente`), `acento2` (oro viejo; ámbar en `cosmos`; amarillo de cinta policial en `expediente`), `tinta`, `alerta`, `bien`, o un `#rrggbb`. En `plano`, además, `ruta` (el color de las rutas del tema: cian en `expediente`; en los otros temas, `acento`).
 - **Banderas:** `colombia`, `panama`, `eeuu`, `francia`, `espana`.
 - **Dibujos** (`dibujo` en `mapa` > `fichas`, `fichas`, `cifra` y `titular`): `calendario`, `canon`, `pluma`, `sello`, `ancla`, `tren`, `mosquito`, `lluvia`, `derrumbe`, `cruz`, `moneda`, `esclusa`, `barco`, `volcan`, `documento`, `draga`, `montana`, `bandera`, `balanza`, `reloj`.
 
-### Temas: `archivo`, `cosmos`, `expedicion` y `mercado`
+### Temas: `archivo`, `cosmos`, `expedicion`, `mercado` y `expediente`
 
 Las plantillas horizontales toman todos sus colores y letras del tema (`estilo.tema` del guion; `herramientas/temas.mjs`):
 
@@ -64,6 +64,7 @@ Las plantillas horizontales toman todos sus colores y letras del tema (`estilo.t
 - **`cosmos`** (ciencia y misterios, canal CurioSismo): azul noche casi negro con estrellas y nebulosas fijas (siempre las mismas), hojas de vidrio oscuro con borde de luz, tinta clara, `acento` cian, `acento2` ámbar y `alerta` magenta, con resplandor; títulos y cifras en Exo 2, texto en Inter. El mapa sale como un mapa nocturno (tierra azul oscuro, costas cian) y los personajes llevan un contorno de luz. Pide `"estilo": { "tema": "cosmos" }`; si cambias `fondo`/`brillo`, que sean tonos oscuros. Resalta países con `acento` (cian): con `acento2` quedan grises.
 - **`expedicion`** (supervivencia, canal de Juliana): cuaderno de campo sobre un mapa topográfico. Verde oliva oscuro con curvas de nivel y retícula fijas, tarjetas de lona con borde claro y cinta amarilla, tinta clara, `acento` naranja de rescate (`#ff6a1a`), `acento2` amarillo de señal (`#ffd23f`), `alerta` rojo y `bien` verde musgo; sombras duras en vez de resplandor. Títulos en Oswald, texto en Barlow y cifras de estarcido (Big Shoulders Stencil Display), que en `cifra`, `fichas` y el calendario del `titular` dan el tono urgente. El mapa sale topográfico (tierra oliva con curvas de nivel, agua verde petróleo, costa clara). Pide `"estilo": { "tema": "expedicion" }`.
 - **`mercado`** (dinero, canal de Felipe: historia económica, empresas, finanzas y crisis): terminal financiera e informe económico. Azul petróleo casi negro con cuadrícula de gráfico y tres líneas de cotización tenues fijas (una dorada con su área, una verde y una roja), paneles de terminal con borde fino, tinta clara, `acento` dorado (`#e3b341`), `acento2` y `bien` verde alza (`#22c55e`), `alerta` rojo baja (`#ef4444`). Títulos en Fraunces, texto en IBM Plex Sans y **cifras en IBM Plex Mono** (tabulares, como precios: `cifra`, años de `linea-tiempo`, calendario del `titular`). La roseta de `cifra` sale verde, como un billete; el mapa, como un gráfico (tierra petróleo, costa dorada, cuadrícula). Para una caída usa `alerta` en los colores de las escenas (rojo) y para una subida `bien` (verde). Pide `"estilo": { "tema": "mercado" }`.
+- **`expediente`** (robos famosos, canal El Plano del Golpe): plano técnico y expediente policial. Azul de plano (`#0d2238`/`#16314f`) con retícula fina, cotas de adorno sin números, marcas de registro y una rosa de orientación fijas (sin estrellas), paneles azules de borde claro, tinta blanca, `acento` y `alerta` rojo alarma (`#ff3b30`), `acento2` amarillo de cinta policial (`#ffc400`), `bien` verde (lo recuperado) y rutas cian suave (`#5fd4ff`, solo en `plano`). Títulos en mayúscula condensada (Bebas Neue), texto en Archivo y **cifras en Share Tech Mono** (números de cámara de seguridad: `cifra`, contadores de `plano`, calendario del `titular`). Las hojas de `recorte`, `tablero` y `cita` salen en papel crema de carpeta con tinta oscura (y la de `cita`, con sello rojo de «Expediente»). Es el tema de la plantilla `plano`. Pide `"estilo": { "tema": "expediente" }`; si cambias `fondo`/`brillo`, que sean azules oscuros.
 
 Los colores por nombre (`acento`, `acento2`, `alerta`, `bien`, `tinta`) cambian solos con el tema: escribe nombres y no `#rrggbb`, o el color quedará fijo en los dos. Las banderas, las fotos y el paisaje de `vehiculo` conservan sus colores reales en cualquier tema (el paisaje de `vehiculo` se pasa por un filtro del tema: noche azul en `cosmos`, campo oliva en `expedicion`; la máquina lleva un contorno para despegarse).
 
@@ -198,6 +199,34 @@ Una cadena de hierro con 2 o 3 placas que cuelgan al decirse sus palabras; al fi
 Datos: `eslabones`: [{ `texto` (12 letras), `palabra` }], `anios` (hasta 4), `palabra_atras`, `rotulo_atras` (24).
 ```json
 { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "errores" }, { "texto": "cálculos" }, { "texto": "intereses" }], "anios": ["1821", "1855", "1880"], "palabra_atras": "que", "rotulo_atras": "Viene de muy atrás" } }
+```
+
+### `plano` — 4 a 8 s
+El mecanismo de un golpe dibujado como un esquema (pensada para el tema `expediente`; con los otros temas también funciona). Dos modos:
+- **`vista`** (desde arriba): manzanas esquemáticas con una avenida ancha en medio, de 2 a 4 lugares con su rótulo, una ruta que se dibuja (subterránea, sólida o discontinua) mientras un contador sube, y marcas que se encienden. Para «desde la casa alquilada hasta el banco», una huida por un desagüe, un recorrido por la ciudad o el camino hasta la bóveda dentro de un edificio.
+- **`corte`** (sección del suelo): la calle arriba con carros y personas que pasan, las capas del subsuelo, el túnel (o un tubo, para una huida por un desagüe) que avanza de un lado al otro, la bóveda en el destino, la cota de profundidad y la cifra de longitud que cuenta mientras avanza.
+
+**Línea roja** (`formatos/robo-con-mecanismo.md` §3): solo la idea, de dónde a dónde, cuántos metros y a qué profundidad aproximada. Nunca medidas de obra, herramientas, apuntalamiento, ventilación ni pasos para repetirlo, y nunca el plano real de un edificio: las manzanas y las fachadas son siempre las mismas figuras genéricas, y arriba a la derecha sale «Esquema, no a escala».
+
+Datos comunes (todos opcionales): `modo` (`vista`, por defecto, o `corte`), `titulo` (30 letras) y `sub` (44) de la cartela, `cifra` { `valor`, `unidad` ("m"), `antes` ("unos", 14), `rotulo` (24), `decimales` } (cuenta de 0 al valor mientras se dibuja la ruta o avanza el túnel), `nota` (por defecto «Esquema, no a escala»; `false` la quita).
+
+Datos de `vista`:
+- `lugares`: [{ `texto` (22 letras), `dibujo`: `casa`|`banco`|`edificio`|`boveda`|`alcantarilla`|`carro`|`punto`, `x`, `y` (de 0 a 1; la avenida cruza en `y` 0,5), `tam`, `color`, `lado` (del rótulo), `exacto` (sin él, casa, banco y edificio se acomodan en la manzana más cercana), `palabra`|`en` }] (de 2 a 4; el primero es el origen y el último el destino).
+- `ruta`: { `de`, `a` (número del lugar), `por` ([[x, y], …] puntos de paso), `forma`: `recta`|`calles`|`curva`, `estilo`: `subterranea`|`solida`|`discontinua`, `color`, `palabra`|`en` (empieza), `hasta` (termina; sin `hasta`, si el destino entra después con su palabra, la ruta llega justo cuando se nombra) }.
+- `marcas` (hasta 4): [{ `x`, `y` o `lugar` (número), `tipo`: `punto`|`alarma`|`x`|`rotulo`, `texto` (24), `color`, `giro` (en `rotulo`), `palabra`|`en` }]. Sobre un lugar, la equis lo tacha por el centro; el punto y la alarma van en su esquina.
+
+Datos de `corte`:
+- `origen` (izquierda) y `destino` (derecha): { `texto` (22), `dibujo`: `casa`|`banco`|`edificio`|`alcantarilla`|`ninguno`, `boveda`: `true` o su rótulo (18), `color`, `palabra`|`en` }. Por defecto, una casa sin bóveda y un banco con bóveda (en el destino, si no lo dices, solo un banco lleva bóveda); sin bóveda, un pozo une la calle con el túnel.
+- `tunel`: { `estilo`: `tunel`|`tubo`|`discontinua`, `nivel` (de 0, justo bajo la calle, a 1, lo más hondo; 0,25), `color`, `texto` (22), `palabra`|`en` (empieza), `hasta` (termina; sin `hasta`, si el destino entra después con su palabra, el túnel llega justo entonces) }.
+- `profundidad`: { `valor`, `unidad` ("m"), `antes` ("unos"), `palabra`|`en` }: cota junto al pozo del origen.
+- `calle`: { `texto` (22), `carros` (0 a 2; 1), `personas` (0 a 3; 2) }: pasan por detrás de las fachadas durante toda la escena.
+- `capas`: hasta 3 rótulos de 14 letras (["Relleno", "Tierra", "Arcilla"]). El asfalto ya está dibujado: no lo nombres como capa.
+
+Algo entra o se mueve cada 2 o 3 s (los lugares con su palabra, la ruta o el túnel, el contador, las marcas, los carros), así que no pide más relleno. Pon la `palabra` de la ruta o del túnel donde la voz empieza a contar el recorrido y la del destino donde lo nombra.
+```json
+{ "plantilla": "plano", "datos": { "modo": "vista", "titulo": "Desde la casa alquilada", "sub": "Un túnel por debajo de la avenida", "lugares": [{ "texto": "La casa alquilada", "dibujo": "casa", "x": 0.25, "y": 0.72, "palabra": "casa" }, { "texto": "El banco", "dibujo": "banco", "x": 0.62, "y": 0.3, "palabra": "banco" }], "ruta": { "estilo": "subterranea", "palabra": "túnel" }, "cifra": { "valor": 80, "unidad": "m", "antes": "unos", "rotulo": "de túnel" }, "marcas": [{ "tipo": "rotulo", "texto": "Avenida", "x": 0.3, "y": 0.5, "palabra": "avenida" }, { "tipo": "alarma", "lugar": 1, "texto": "La bóveda" }] } }
+{ "plantilla": "plano", "datos": { "modo": "corte", "titulo": "Cuatro metros bajo la calle", "origen": { "texto": "La casa", "dibujo": "casa", "palabra": "calle" }, "destino": { "texto": "El banco", "dibujo": "banco", "boveda": "La bóveda", "palabra": "bóveda" }, "tunel": { "estilo": "tunel", "texto": "El túnel", "palabra": "túnel" }, "profundidad": { "valor": 4, "unidad": "m", "antes": "unos", "palabra": "cuatro" }, "calle": { "texto": "La avenida", "carros": 2, "personas": 2 }, "capas": ["Relleno", "Tierra", "Arcilla"], "cifra": { "valor": 78, "unidad": "m", "rotulo": "en línea recta" } } }
+{ "plantilla": "plano", "datos": { "modo": "corte", "titulo": "La huida por el desagüe", "origen": { "texto": "El banco", "dibujo": "banco", "boveda": true }, "destino": { "texto": "La salida", "dibujo": "alcantarilla" }, "tunel": { "estilo": "tubo", "nivel": 0.5, "palabra": "desagüe" }, "calle": { "carros": 1, "personas": 0 } } }
 ```
 
 ### `capitulo` — la pausa antes del capítulo

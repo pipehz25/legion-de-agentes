@@ -17,7 +17,8 @@
       width: 330px;
       height: 372px;
       padding: 16px 16px 12px;
-      background: var(--hoja);
+      /* Con --carpeta (tema expediente), ficha de carpeta crema; sin ella, como siempre. */
+      background: var(--carpeta, var(--hoja));
       box-shadow: 0 18px 36px rgba(var(--sombra-rgb), 0.26), 0 0 0 2px rgba(var(--borde-rgb), 0.2);
       opacity: 0;
     }
@@ -29,6 +30,7 @@
       background: radial-gradient(circle at 50% 40%, color-mix(in srgb, var(--acento2) 30%, var(--hoja-media)) 0%, var(--hoja-fin) 75%);
     }
     .{{id}}-retrato-n {
+      color: var(--carpeta-tinta, var(--tinta));
       margin-top: 10px;
       text-align: center;
       font-size: 32px;
@@ -36,6 +38,7 @@
       white-space: nowrap;
     }
     .{{id}}-retrato-r {
+      color: var(--carpeta-suave, var(--tinta-suave));
       text-align: center;
       font-size: 28px;
       white-space: nowrap;
@@ -43,7 +46,7 @@
     .{{id}}-recorte {
       position: absolute;
       padding: 14px 14px 10px;
-      background: var(--hoja-tablero);
+      background: var(--carpeta, var(--hoja-tablero));
       box-shadow: 0 22px 44px rgba(var(--sombra-rgb), 0.3), 0 0 0 2px rgba(var(--borde-rgb), 0.18);
       opacity: 0;
     }
@@ -53,6 +56,7 @@
       filter: sepia(0.3) contrast(1.04);
     }
     .{{id}}-recorte-pie {
+      color: var(--carpeta-suave, var(--tinta-suave));
       margin-top: 8px;
       font-size: 28px;
       line-height: 1.15;

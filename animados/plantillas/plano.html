@@ -1,0 +1,894 @@
+<!--
+  Plano (videos propios, Narrador): el mecanismo de un golpe dibujado como un esquema, nunca como un
+  plano de obra. Dos modos:
+    vista  desde arriba: manzanas esquematicas, de 2 a 4 lugares con rotulo, una ruta que se dibuja
+           (subterranea, solida o discontinua) con un contador que sube mientras se dibuja, y marcas
+           (un punto que se enciende, una alarma, una equis, un rotulo).
+    corte  la seccion del suelo: la calle arriba (con carros y personas), las capas del subsuelo, el
+           tunel (o el tubo) que avanza de un lado al otro, la boveda o la salida en el destino, la
+           cifra de longitud (cuenta mientras avanza) y la de profundidad.
+  Linea roja: solo la idea (de donde a donde, cuantos metros, a que profundidad aproximada). Nada de
+  medidas de obra, herramientas, apuntalamiento, ventilacion ni el plano real de un edificio: las
+  manzanas y las fachadas son siempre las mismas figuras genericas.
+  Solo horizontal. Necesita "estilo.tema". Los colores salen del tema; las rutas usan --ruta si el tema
+  la trae (expediente: cian) y si no, --acento.
+  Datos comunes (todos opcionales):
+    modo: "vista" (por defecto) o "corte"
+    titulo (30 letras) y sub (44): cartela (arriba a la izquierda en vista; arriba al centro en corte)
+    cifra: { valor (numero), unidad ("m"), antes ("unos", 14 letras), rotulo (24 letras), decimales }
+      cuenta de 0 al valor mientras se dibuja la ruta o avanza el tunel
+    nota: rotulo chico arriba a la derecha (por defecto "Esquema, no a escala"; false lo quita)
+  Datos de vista:
+    lugares: [{ texto (22 letras), dibujo: casa|banco|edificio|boveda|alcantarilla|carro|punto,
+                x, y (de 0 a 1: x de izquierda a derecha, y de arriba abajo; la avenida ancha cruza en
+                y = 0,5), tam (1), color, lado (del rotulo: arriba|abajo|izquierda|derecha),
+                exacto: true (casa, banco y edificio se acomodan solos en la manzana mas cercana; con
+                exacto, no), palabra|en }]  (de 2 a 4; el primero y el ultimo son el origen y el destino)
+    ruta: { de, a (numero del lugar; por defecto el primero y el ultimo), por ([[x, y], ...] puntos de
+            paso), forma: recta|calles|curva, estilo: subterranea|solida|discontinua, color,
+            palabra|en (empieza), hasta (palabra o segundos: termina; sin hasta, si el destino entra con
+            su palabra despues, la ruta llega justo entonces) }
+    marcas: [{ x, y o lugar (numero), tipo: punto|alarma|x|rotulo, texto (24 letras), color, giro
+               (grados, en rotulo), palabra|en }]  (hasta 4; sobre un lugar, la equis lo tacha por el centro
+               y el punto o la alarma van en su esquina)
+  Datos de corte:
+    origen (izquierda) y destino (derecha): { texto (22 letras), dibujo: casa|banco|edificio|alcantarilla|ninguno,
+      boveda: true o su rotulo ("La boveda", 18 letras), color, palabra|en }
+      (por defecto una casa sin boveda y un banco con boveda; en el destino, sin decirlo, solo un banco
+      lleva boveda; sin boveda, un pozo une la calle con el tunel)
+    tunel: { estilo: tunel|tubo|discontinua, nivel (0 a 1: de justo bajo la calle a lo mas hondo; 0,25),
+             color, texto (rotulo del tunel, 22 letras), palabra|en (empieza), hasta (termina; sin hasta,
+             si el destino entra con su palabra despues, el tunel llega justo entonces) }
+    profundidad: { valor, unidad ("m"), antes ("unos"), palabra|en }  cota junto al pozo del origen
+    calle: { texto (rotulo de la calle, 22 letras), carros (0 a 2; 1), personas (0 a 3; 2) }  pasan por
+      detras de las fachadas; el segundo carro va por el carril de atras
+    capas: ["Relleno", "Tierra", "Arcilla"] (rotulos de las capas del subsuelo, 3 como mucho, 14 letras)
+-->
+<template>
+  <style>
+{{>narrador-css}}
+    #{{id}}-cam {
+      position: absolute;
+      inset: 0;
+    }
+    #{{id}}-svg {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1920px;
+      height: 1080px;
+      overflow: visible;
+    }
+    .{{id}}-manzana {
+      fill: color-mix(in srgb, var(--tinta) 5%, transparent);
+      stroke: color-mix(in srgb, var(--tinta) 30%, transparent);
+      stroke-width: 2;
+    }
+    .{{id}}-lote {
+      fill: none;
+      stroke: color-mix(in srgb, var(--tinta) 14%, transparent);
+      stroke-width: 1.5;
+    }
+    .{{id}}-plaza {
+      fill: color-mix(in srgb, var(--bien) 7%, transparent);
+      stroke: color-mix(in srgb, var(--tinta) 24%, transparent);
+      stroke-width: 2;
+      stroke-dasharray: 8 8;
+    }
+    .{{id}}-arbol {
+      fill: color-mix(in srgb, var(--bien) 20%, transparent);
+      stroke: color-mix(in srgb, var(--bien) 45%, transparent);
+      stroke-width: 2;
+    }
+    .{{id}}-eje {
+      fill: none;
+      stroke: color-mix(in srgb, var(--tinta) 12%, transparent);
+      stroke-width: 2;
+      stroke-dasharray: 14 14;
+    }
+    .{{id}}-guia {
+      fill: none;
+      stroke: color-mix(in srgb, var(--tinta) 50%, transparent);
+      stroke-width: 3;
+    }
+    .{{id}}-et {
+      position: absolute;
+      padding: 6px 22px 8px;
+      white-space: nowrap;
+      line-height: 1.12;
+      background: var(--tarjeta);
+      border: var(--borde-tarjeta);
+      border-radius: var(--radio);
+      box-shadow: var(--sombra);
+      opacity: 0;
+    }
+    .{{id}}-rot {
+      position: absolute;
+      white-space: nowrap;
+      line-height: 1.1;
+      font-family: var(--fuente-texto);
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--tinta-suave);
+      opacity: 0;
+    }
+    #{{id}}-cartela {
+      position: absolute;
+      left: 74px;
+      top: 60px;
+      padding: 16px 32px 20px;
+      opacity: 0;
+    }
+    #{{id}}-cartela-t {
+      white-space: nowrap;
+    }
+    #{{id}}-cartela-s {
+      margin-top: 6px;
+      white-space: nowrap;
+    }
+    #{{id}}-cartela-raya {
+      width: 140px;
+      height: 6px;
+      margin-top: 12px;
+      border-radius: 3px;
+      background: var(--acento);
+    }
+    #{{id}}-cont {
+      position: absolute;
+      padding: 14px 34px 20px;
+      opacity: 0;
+    }
+    #{{id}}-cont-antes {
+      font-size: 32px;
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+    #{{id}}-cont-linea {
+      display: flex;
+      align-items: baseline;
+      gap: 0.18em;
+      white-space: nowrap;
+    }
+    #{{id}}-cont-num {
+      display: inline-block;
+      text-align: right;
+      font-variant-numeric: tabular-nums lining-nums;
+    }
+    #{{id}}-cont-uni {
+      font-size: 0.5em;
+      color: var(--tinta);
+    }
+    #{{id}}-cont-riel {
+      position: relative;
+      height: 10px;
+      margin-top: 10px;
+      border-radius: 5px;
+      background: var(--riel);
+      overflow: hidden;
+    }
+    #{{id}}-cont-barra {
+      position: absolute;
+      inset: 0;
+      border-radius: 5px;
+      background: var(--pl-ruta);
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+    }
+    #{{id}}-cont-rot {
+      margin-top: 10px;
+      white-space: nowrap;
+    }
+    #{{id}}-nota {
+      position: absolute;
+      right: 72px;
+      top: 52px;
+      font-size: 28px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="{{id}}" data-width="{{ancho}}" data-height="{{alto}}">
+    <div id="{{id}}-cam">
+      <svg id="{{id}}-svg" class="{{id}}-arte" viewBox="0 0 1920 1080"></svg>
+      <div id="{{id}}-ets"></div>
+      <div id="{{id}}-cartela" class="{{id}}-tarjeta">
+        <div id="{{id}}-cartela-t" class="{{id}}-titulo"></div>
+        <div id="{{id}}-cartela-s" class="{{id}}-suave"></div>
+        <div id="{{id}}-cartela-raya"></div>
+      </div>
+      <div id="{{id}}-cont" class="{{id}}-tarjeta">
+        <div id="{{id}}-cont-antes" class="{{id}}-suave"></div>
+        <div id="{{id}}-cont-linea"><span id="{{id}}-cont-num" class="{{id}}-cifra"></span><span id="{{id}}-cont-uni" class="{{id}}-titulo"></span></div>
+        <div id="{{id}}-cont-riel"><div id="{{id}}-cont-barra"></div></div>
+        <div id="{{id}}-cont-rot" class="{{id}}-titulo"></div>
+      </div>
+      <div id="{{id}}-nota" class="{{id}}-suave"></div>
+    </div>
+  </div>
+
+  <script>
+{{>narrador-js}}
+{{>escena-h-js}}
+
+    const CORTE = D.modo === "corte";
+    const RUTA = "var(--ruta, var(--acento))";
+    // Color por nombre ("acento", "alerta", "ruta"...) o #rrggbb; sin dato, el respaldo (un valor de CSS).
+    const colorDe = (c, respaldo) => (c === "ruta" ? RUTA : tono(c, respaldo));
+    // Momento de un objeto con palabra|en; null si no trae ninguno.
+    const cuandoDe = (o, respaldo) => (o && (o.palabra !== undefined || o.en !== undefined) ? momento(o.palabra ?? o.en, respaldo) : null);
+    const n1 = (n) => Number(n).toFixed(1);
+    const h = (i) => {
+      const x = Math.sin(i * 12.9898 + 78.233) * 43758.5453;
+      return x - Math.floor(x);
+    };
+    const svg = $("svg");
+    const ets = $("ets");
+    let defs = "";
+    let capas = "";
+    // Cajas ocupadas [x0, y0, x1, y1]: los rotulos y los paneles se acomodan donde no pisan nada.
+    const ocupadas = [];
+    const choca = (b, m = 18) => ocupadas.some((c) => b[0] < c[2] + m && b[2] > c[0] - m && b[1] < c[3] + m && b[3] > c[1] - m);
+    const ocupa = (b) => (ocupadas.push(b), b);
+    const SEGURA = [70, 50, 1850, 920];
+    const encaja = (x, y, w, hh) => [Math.max(SEGURA[0], Math.min(SEGURA[2] - w, x)), Math.max(SEGURA[1], Math.min(SEGURA[3] - hh, y))];
+    // Rotulo con fondo de tarjeta junto a una caja `ancla`: prueba los lados en orden y se queda con el
+    // primero que no pisa nada (si ninguno, el preferido).
+    const ETQ = [];
+    const rotulo = (texto, ancla, pref, tam, opciones = {}) => {
+      const t = String(texto);
+      const w = Math.ceil(t.length * tam * T.anchoTitulo * 1.08 + 50);
+      const hh = Math.ceil(tam * 1.12 + 18);
+      const [x0, y0, x1, y1] = ancla;
+      const cx = (x0 + x1) / 2;
+      const cy = (y0 + y1) / 2;
+      const sep = opciones.sep ?? 20;
+      const pos = { arriba: [cx - w / 2, y0 - sep - hh], abajo: [cx - w / 2, y1 + sep], izquierda: [x0 - sep - w, cy - hh / 2], derecha: [x1 + sep, cy - hh / 2] };
+      const orden = [pref, ...["arriba", "abajo", "derecha", "izquierda"].filter((o) => o !== pref)].filter((o) => pos[o]);
+      let elegida = null;
+      for (const o of orden) {
+        const corridos = o === "arriba" || o === "abajo" ? [0, 0.3, -0.3] : [0];
+        for (const dx of corridos) {
+          const [x, y] = encaja(pos[o][0] + dx * w, pos[o][1], w, hh);
+          const b = [x, y, x + w, y + hh];
+          if (!choca(b)) {
+            elegida = { b, lado: o };
+            break;
+          }
+        }
+        if (elegida) break;
+      }
+      if (!elegida) {
+        const [x, y] = encaja(pos[orden[0]][0], pos[orden[0]][1], w, hh);
+        elegida = { b: [x, y, x + w, y + hh], lado: orden[0] };
+      }
+      ocupa(elegida.b);
+      const k = ETQ.length;
+      const div = document.createElement("div");
+      div.id = "{{id}}-et" + k;
+      div.className = "{{id}}-et {{id}}-titulo";
+      div.textContent = t;
+      Object.assign(div.style, { left: n1(elegida.b[0]) + "px", top: n1(elegida.b[1]) + "px", fontSize: tam + "px" });
+      if (opciones.color) div.style.borderColor = opciones.color;
+      ets.appendChild(div);
+      ETQ.push({ sel: el("et" + k), ...elegida });
+      return { sel: el("et" + k), ...elegida };
+    };
+    // Rotulo sin fondo (calles, capas): texto en mayusculas espaciadas.
+    const ROT = [];
+    const rotuloSuelto = (texto, x, y, tam, alinea = "centro", giro = 0, color = "") => {
+      const t = String(texto);
+      const w = Math.ceil(t.length * tam * (T.anchoTexto + 0.2) + 10);
+      const hh = Math.ceil(tam * 1.2);
+      const x0 = alinea === "centro" ? x - w / 2 : alinea === "derecha" ? x - w : x;
+      const b = [x0, y - hh / 2, x0 + w, y + hh / 2];
+      ocupa(b);
+      const k = ROT.length;
+      const div = document.createElement("div");
+      div.id = "{{id}}-rot" + k;
+      div.className = "{{id}}-rot";
+      div.textContent = t;
+      Object.assign(div.style, { left: n1(b[0]) + "px", top: n1(b[1]) + "px", width: w + "px", fontSize: tam + "px", textAlign: alinea === "derecha" ? "right" : alinea === "izquierda" ? "left" : "center" });
+      if (giro) div.style.transform = `rotate(${giro}deg)`;
+      if (color) div.style.color = color;
+      ets.appendChild(div);
+      ROT.push(el("rot" + k));
+      return el("rot" + k);
+    };
+    // Pictogramas (lienzo 100x100) en la tinta del tema con un relleno del color del lugar.
+    const picto = (n, c) => {
+      const t = `style="fill: none; stroke: var(--tinta)" stroke-linejoin="round" stroke-linecap="round"`;
+      const f = (a) => `style="fill: color-mix(in srgb, ${c} ${a}%, transparent); stroke: var(--tinta)" stroke-linejoin="round"`;
+      const P = {
+        casa: `<path d="M22 46 V88 H78 V46" stroke-width="7" ${f(35)} /><path d="M10 50 L50 14 L90 50" stroke-width="8" ${t} /><rect x="42" y="62" width="16" height="26" stroke-width="5" ${f(90)} />`,
+        banco: `<path d="M8 34 L50 10 L92 34 Z" stroke-width="6" ${f(45)} /><path d="M14 41 H86 M12 80 H88 M8 89 H92" stroke-width="6" ${t} /><path d="M24 46 V75 M41 46 V75 M59 46 V75 M76 46 V75" stroke-width="8" ${t} />`,
+        edificio: `<rect x="24" y="8" width="52" height="84" rx="3" stroke-width="6" ${f(35)} />` + [20, 38, 56].map((y) => `<path d="M36 ${y} H44 M56 ${y} H64" stroke-width="6" ${t} />`).join("") + `<rect x="44" y="72" width="12" height="20" stroke-width="4" ${f(90)} />`,
+        boveda: `<rect x="10" y="12" width="80" height="76" rx="8" stroke-width="7" ${f(35)} /><circle cx="48" cy="50" r="19" stroke-width="6" ${t} /><path d="M48 31 V38 M48 62 V69 M29 50 H36 M60 50 H67" stroke-width="5" ${t} /><path d="M80 38 V62" stroke-width="7" ${t} />`,
+        alcantarilla: `<circle cx="50" cy="50" r="38" stroke-width="7" ${f(30)} /><path d="M28 34 H72 M18 50 H82 M28 66 H72" stroke-width="6" ${t} />`,
+        carro: `<path d="M8 66 L14 50 Q18 44 28 44 L40 44 L52 30 Q56 26 64 26 L80 26 Q86 26 90 32 L96 44 Q98 50 98 56 L98 66 Z" stroke-width="5" ${f(40)} /><circle cx="28" cy="68" r="10" stroke-width="5" ${f(90)} /><circle cx="78" cy="68" r="10" stroke-width="5" ${f(90)} />`,
+        punto: `<circle cx="50" cy="50" r="26" style="fill: ${c}; stroke: var(--tinta)" stroke-width="6" />`,
+      };
+      return P[n] || P.punto;
+    };
+
+    // ---------- Cartela y nota ----------
+    if (D.titulo) {
+      const tamT = tamPara(D.titulo, CORTE ? 640 : 820, 56, 38, T.anchoTitulo);
+      const tamS = D.sub ? tamPara(D.sub, CORTE ? 640 : 820, 32, 24) : 0;
+      $("cartela-t").textContent = D.titulo;
+      $("cartela-t").style.fontSize = tamT + "px";
+      if (D.sub) {
+        $("cartela-s").textContent = D.sub;
+        $("cartela-s").style.fontSize = tamS + "px";
+      } else $("cartela-s").style.display = "none";
+      const w = Math.ceil(Math.max(String(D.titulo).length * tamT * T.anchoTitulo * 1.08, String(D.sub || "").length * tamS * T.anchoTexto * 1.04, 140) + 68);
+      const hh = Math.ceil(16 + tamT * 1.06 + (D.sub ? 6 + tamS * 1.25 : 0) + 18 + 20);
+      const x = CORTE ? Math.round(960 - w / 2) : 74;
+      if (CORTE) Object.assign($("cartela").style, { left: "0px", right: "0px", marginLeft: "auto", marginRight: "auto", width: "fit-content", top: "60px" });
+      else Object.assign($("cartela").style, { left: x + "px", top: "60px" });
+      ocupa([x, 60, x + w, 60 + hh]);
+    } else $("cartela").style.display = "none";
+    const nota = D.nota === false ? "" : String(D.nota || "Esquema, no a escala");
+    if (nota) {
+      $("nota").textContent = nota;
+      ocupa([1848 - nota.length * 28 * 0.8, 50, 1848, 90]);
+    } else $("nota").style.display = "none";
+
+    // ---------- Contador (cifra que cuenta) ----------
+    const C = D.cifra && D.cifra.valor !== undefined ? D.cifra : null;
+    const decC = C ? Number(C.decimales) || 0 : 0;
+    let caja = null;
+    const tamNum = CORTE ? 92 : 112;
+    if (C) {
+      const final = numeroEs(Number(C.valor), decC);
+      $("cont-linea").style.fontSize = tamNum + "px";
+      $("cont-num").style.minWidth = (final.length * 0.62).toFixed(2) + "em";
+      $("cont-num").textContent = numeroEs(0, decC);
+      $("cont-uni").textContent = C.unidad || "";
+      if (C.antes) $("cont-antes").textContent = C.antes;
+      else $("cont-antes").style.display = "none";
+      if (C.rotulo) {
+        $("cont-rot").textContent = C.rotulo;
+        $("cont-rot").style.fontSize = tamPara(C.rotulo, 470, 44, 30, T.anchoTitulo) + "px";
+      } else $("cont-rot").style.display = "none";
+      const anchoNum = final.length * tamNum * Math.max(T.anchoCifra, 0.6) + String(C.unidad || "").length * tamNum * 0.5 * T.anchoTitulo * 1.1 + 0.18 * tamNum;
+      const anchoRot = C.rotulo ? String(C.rotulo).length * 44 * T.anchoTitulo * 1.08 : 0;
+      const w = Math.ceil(Math.min(560, Math.max(330, anchoNum, anchoRot)) + 72);
+      const hh = Math.ceil(14 + (C.antes ? 36 : 0) + tamNum * 1.02 + 20 + (C.rotulo ? 10 + 50 : 0) + 22);
+      caja = { w, hh };
+    } else $("cont").style.display = "none";
+    const ponContador = (candidatos) => {
+      if (!caja) return;
+      let b = null;
+      for (const [x, y] of candidatos) {
+        const [cx, cy] = encaja(x, y, caja.w, caja.hh);
+        const p = [cx, cy, cx + caja.w, cy + caja.hh];
+        if (!choca(p)) {
+          b = p;
+          break;
+        }
+      }
+      if (!b) {
+        const [cx, cy] = encaja(candidatos[0][0], candidatos[0][1], caja.w, caja.hh);
+        b = [cx, cy, cx + caja.w, cy + caja.hh];
+      }
+      ocupa(b);
+      Object.assign($("cont").style, { left: n1(b[0]) + "px", top: n1(b[1]) + "px", width: caja.w + "px" });
+    };
+    const pintaContador = (p) => {
+      if (!C) return;
+      $("cont-num").textContent = numeroEs(Number(C.valor) * p, decC);
+      $("cont-barra").style.transform = `scaleX(${Math.max(0, Math.min(1, p)).toFixed(4)})`;
+    };
+
+    // Recorrido de una polilinea: el trozo hasta la fraccion p (de 0 a 1) y su punta.
+    const recorrido = (pts) => {
+      const largos = [0];
+      for (let k = 1; k < pts.length; k++) largos.push(largos[k - 1] + Math.hypot(pts[k][0] - pts[k - 1][0], pts[k][1] - pts[k - 1][1]));
+      const total = largos[largos.length - 1] || 1;
+      const hasta = (p) => {
+        const L = Math.max(0, Math.min(1, p)) * total;
+        const out = [pts[0]];
+        for (let k = 1; k < pts.length; k++) {
+          if (largos[k] <= L) out.push(pts[k]);
+          else {
+            const u = (L - largos[k - 1]) / (largos[k] - largos[k - 1] || 1);
+            out.push([pts[k - 1][0] + (pts[k][0] - pts[k - 1][0]) * u, pts[k - 1][1] + (pts[k][1] - pts[k - 1][1]) * u]);
+            break;
+          }
+        }
+        return out;
+      };
+      return { largos, total, hasta };
+    };
+    const dDe = (q) => (q.length > 1 ? q.map((p, k) => (k ? "L" : "M") + n1(p[0]) + " " + n1(p[1])).join(" ") : "");
+
+    // Movimiento comun: la camara se acerca despacio toda la escena (nada se queda quieto).
+    const camara = (cx, cy, k) => tl.fromTo(el("cam"), { scale: 1, transformOrigin: `${n1(cx)}px ${n1(cy)}px` }, { scale: k, duration: r.dur, ease: "sine.inOut" }, 0);
+    const entraCartela = () => {
+      if (D.titulo) {
+        fx.entra(tl, el("cartela"), 0.05, { x: CORTE ? 0 : -60, y: CORTE ? -30 : 0 }, 0.4);
+        tl.fromTo(el("cartela-raya"), { scaleX: 0, transformOrigin: "0 50%" }, { scaleX: 1, duration: 0.5, ease: "power2.out" }, 0.3);
+      }
+      if (nota) tl.fromTo(el("nota"), { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.35);
+    };
+
+    if (!CORTE) {
+      // ======================= VISTA (desde arriba) =======================
+      const X0 = 120, X1 = 1800, Y0 = 170, Y1 = 880;
+      const enPantalla = (x, y) => [X0 + Number(x) * (X1 - X0), Y0 + Number(y) * (Y1 - Y0)];
+      // Manzanas de 214x150 con calles de 56 y 50; la avenida ancha (96) cruza en y = 525 (0,5).
+      const BW = 214, BH = 150;
+      const colsX = [];
+      for (let x = 960 - BW / 2 - 4 * 270; x < 2100; x += 270) colsX.push(x);
+      const filasY = [-73, 127, 327, 573, 773, 973];
+      const ejesX = colsX.map((x) => x + BW + 28);
+      const ejesY = [102, 302, 525, 748, 948];
+      const manzanas = [];
+      filasY.forEach((y, j) => colsX.forEach((x, i) => manzanas.push({ x, y, i, j, cx: x + BW / 2, cy: y + BH / 2 })));
+      const TAM = { casa: [140, 110], banco: [190, 132], edificio: [150, 136], boveda: [120, 96], alcantarilla: [78, 78], carro: [120, 70], punto: [46, 46] };
+      const EDIF = new Set(["casa", "banco", "edificio"]);
+      const tomadas = new Set();
+      const lista = (D.lugares || []).slice(0, 4);
+      const lugares = lista.map((L, i) => {
+        const dib = TAM[L.dibujo] ? L.dibujo : "punto";
+        const k = Math.max(0.5, Math.min(2.5, Number(L.tam) || 1));
+        const [w, hh] = TAM[dib].map((n) => n * k);
+        let [cx, cy] = enPantalla(L.x ?? (lista.length > 1 ? 0.18 + (0.64 * i) / (lista.length - 1) : 0.5), L.y ?? 0.5);
+        // Casa, banco y edificio van en la manzana mas cercana que este libre.
+        if (EDIF.has(dib) && L.exacto !== true) {
+          const m = manzanas.filter((q) => !tomadas.has(q) && q.cx > 130 && q.cx < 1790 && q.cy > 150 && q.cy < 900).sort((a, b) => Math.hypot(a.cx - cx, a.cy - cy) - Math.hypot(b.cx - cx, b.cy - cy))[0];
+          if (m) {
+            tomadas.add(m);
+            cx = m.cx;
+            cy = m.cy;
+          }
+        }
+        const ultimo = i === lista.length - 1 && lista.length > 1;
+        const color = colorDe(L.color, ultimo ? "var(--alerta)" : i === 0 ? "var(--acento2)" : "var(--tinta-suave)");
+        return { ...L, i, dib, w, hh, cx, cy, caja: [cx - w / 2, cy - hh / 2, cx + w / 2, cy + hh / 2], color };
+      });
+
+      // Manzanas, lotes, una plaza o dos y los ejes de las calles.
+      let mz = "";
+      for (const q of manzanas) {
+        const s = h(q.i * 37 + q.j * 101 + 5);
+        const conLugar = lugares.some((L) => EDIF.has(L.dib) && L.cx > q.x && L.cx < q.x + BW && L.cy > q.y && L.cy < q.y + BH);
+        if (s < 0.07 && !conLugar) {
+          mz += `<rect x="${q.x}" y="${q.y}" width="${BW}" height="${BH}" rx="8" class="{{id}}-plaza" />`;
+          for (let k = 0; k < 6; k++) mz += `<circle cx="${n1(q.x + 30 + h(q.i * 7 + q.j * 13 + k) * (BW - 60))}" cy="${n1(q.y + 28 + h(q.i * 11 + q.j * 5 + k + 40) * (BH - 56))}" r="${n1(10 + h(k + q.i + q.j * 3) * 8)}" class="{{id}}-arbol" />`;
+          continue;
+        }
+        mz += `<rect x="${q.x}" y="${q.y}" width="${BW}" height="${BH}" rx="6" class="{{id}}-manzana" />`;
+        if (conLugar) continue;
+        if (s < 0.62) mz += `<path d="M${n1(q.x + BW * (0.32 + h(q.i * 3 + q.j * 7 + 1) * 0.36))} ${q.y} V${q.y + BH}" class="{{id}}-lote" />`;
+        if (s > 0.3 && s < 0.88) mz += `<path d="M${q.x} ${n1(q.y + BH * (0.38 + h(q.i * 5 + q.j * 3 + 2) * 0.24))} H${q.x + BW}" class="{{id}}-lote" />`;
+      }
+      let ejes = ejesX.map((x) => `M${x} -100 V1180`).join(" ") + " " + ejesY.map((y) => `M-100 ${y} H2020`).join(" ");
+      capas += `<g id="{{id}}-mapa"><path d="${ejes}" class="{{id}}-eje" />${mz}</g>`;
+
+      // Ruta.
+      const R = D.ruta || {};
+      const iDe = Number.isInteger(R.de) && lugares[R.de] ? R.de : 0;
+      const iA = Number.isInteger(R.a) && lugares[R.a] ? R.a : lugares.length - 1;
+      const A = lugares[iDe];
+      const B = lugares[iA];
+      let pts = [];
+      if (A && B && iDe !== iA) {
+        const por = (R.por || []).filter((p) => Array.isArray(p) && p.length === 2).map((p) => enPantalla(p[0], p[1]));
+        if (por.length) pts = [[A.cx, A.cy], ...por, [B.cx, B.cy]];
+        else if (R.forma === "calles") {
+          // Por las calles: hasta la calle de A (hacia B), por ella hasta la calle vertical junto a B y por esa hasta B.
+          const haciaY = B.cy >= A.cy ? 1 : -1;
+          const yS = ejesY.filter((y) => (haciaY > 0 ? y >= A.cy : y <= A.cy)).sort((a, b) => Math.abs(a - A.cy) - Math.abs(b - A.cy))[0] ?? A.cy;
+          const xS = ejesX.slice().sort((a, b) => Math.abs(a - B.cx) - Math.abs(b - B.cx))[0] ?? B.cx;
+          pts = [[A.cx, A.cy], [A.cx, yS], [xS, yS], [xS, B.cy], [B.cx, B.cy]];
+        } else if (R.forma === "curva") {
+          const dx = B.cx - A.cx, dy = B.cy - A.cy;
+          const c = [(A.cx + B.cx) / 2 - dy * 0.22, (A.cy + B.cy) / 2 + dx * 0.22];
+          for (let j = 0; j <= 40; j++) {
+            const u = j / 40, v = 1 - u;
+            pts.push([v * v * A.cx + 2 * v * u * c[0] + u * u * B.cx, v * v * A.cy + 2 * v * u * c[1] + u * u * B.cy]);
+          }
+        } else pts = [[A.cx, A.cy], [B.cx, B.cy]];
+      }
+      const estilo = ["subterranea", "solida", "discontinua"].includes(R.estilo) ? R.estilo : "subterranea";
+      const colRuta = colorDe(R.color, RUTA);
+      $("cont").style.setProperty("--pl-ruta", colRuta);
+      const rec = pts.length > 1 ? recorrido(pts) : null;
+      if (rec) {
+        const banda = estilo === "subterranea" ? `<path id="{{id}}-ruta-b" d="" style="fill: none; stroke: ${colRuta}" stroke-width="44" stroke-linecap="round" stroke-linejoin="round" opacity="0.2" />` : estilo === "solida" ? `<path id="{{id}}-ruta-b" d="" style="fill: none; stroke: ${colRuta}" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" opacity="0.22" />` : "";
+        const raya = estilo === "subterranea" ? `stroke-width="9" stroke-dasharray="26 16"` : estilo === "solida" ? `stroke-width="10" stroke-linecap="round"` : `stroke-width="9" stroke-dasharray="2 20" stroke-linecap="round"`;
+        capas += `<g id="{{id}}-ruta">${banda}<path id="{{id}}-ruta-l" d="" style="fill: none; stroke: ${colRuta}" stroke-linejoin="round" ${raya} /></g>`;
+        // Las cosas que la ruta cruza no llevan rotulos encima.
+        for (let k = 0; k <= 30; k++) {
+          const q = rec.hasta(k / 30);
+          const [x, y] = q[q.length - 1];
+          ocupa([x - 24, y - 24, x + 24, y + 24]);
+        }
+      }
+
+      // Lugares (encima de la ruta: la ruta subterranea se ve a traves de ellos) y sus anillos.
+      let lg = "";
+      lugares.forEach((L) => {
+        const [x0, y0] = L.caja;
+        const redondo = L.dib === "punto" || L.dib === "alcantarilla";
+        lg += `<g id="{{id}}-l${L.i}" style="opacity: 0">`;
+        if (redondo) lg += `<circle cx="${n1(L.cx)}" cy="${n1(L.cy)}" r="${n1(L.w / 2)}" style="fill: color-mix(in srgb, ${L.color} 25%, transparent); stroke: ${L.color}" stroke-width="5" />`;
+        else lg += `<rect x="${n1(x0)}" y="${n1(y0)}" width="${n1(L.w)}" height="${n1(L.hh)}" rx="5" style="fill: color-mix(in srgb, ${L.color} 16%, transparent); stroke: ${L.color}" stroke-width="5" /><rect x="${n1(x0)}" y="${n1(y0)}" width="${n1(L.w)}" height="${n1(L.hh)}" rx="5" fill="url(#{{id}}-rayas)" />`;
+        const s = Math.min(L.w, L.hh) * (redondo ? 0.72 : 0.7);
+        lg += `<svg x="${n1(L.cx - s / 2)}" y="${n1(L.cy - s / 2)}" width="${n1(s)}" height="${n1(s)}" viewBox="0 0 100 100" overflow="visible">${picto(L.dib, L.color)}</svg></g>`;
+        lg += `<g id="{{id}}-anw${L.i}" style="opacity: 0"><circle id="{{id}}-an${L.i}" cx="${n1(L.cx)}" cy="${n1(L.cy)}" r="${n1(Math.max(L.w, L.hh) * 0.62)}" style="fill: none; stroke: ${L.color}" stroke-width="6" /></g>`;
+        ocupa(L.caja);
+      });
+      defs += `<pattern id="{{id}}-rayas" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0 V14" style="stroke: var(--tinta)" stroke-width="2" opacity="0.16" /></pattern>`;
+      capas += lg;
+      capas += `<g id="{{id}}-cabeza" style="opacity: 0"><circle r="24" style="fill: ${colRuta}" opacity="0.25" /><circle r="12" style="fill: ${colRuta}; stroke: var(--tinta)" stroke-width="4" /></g>`;
+
+      // Marcas: un punto que se enciende, una alarma, una equis o un rotulo.
+      const marcas = (D.marcas || []).slice(0, 4).map((M, k) => {
+        const tipo = ["punto", "alarma", "x", "rotulo"].includes(M.tipo) ? M.tipo : "punto";
+        const Lm = Number.isInteger(M.lugar) ? lugares[M.lugar] : null;
+        // Sobre un lugar, la equis lo tacha por el centro; el punto y la alarma van en su esquina.
+        const base = Lm ? (tipo === "x" || tipo === "rotulo" ? [Lm.cx, Lm.cy] : [Lm.caja[2] - 2, Lm.caja[1] + 2]) : enPantalla(M.x ?? 0.5, M.y ?? 0.5);
+        const color = colorDe(M.color, tipo === "punto" ? "var(--acento2)" : "var(--alerta)");
+        return { ...M, k, base, tipo, color };
+      });
+      let mk = "";
+      marcas.forEach((M) => {
+        const [x, y] = M.base;
+        if (M.tipo === "rotulo") return;
+        mk += `<g id="{{id}}-m${M.k}" style="opacity: 0">`;
+        if (M.tipo === "x") mk += `<path d="M${n1(x - 26)} ${n1(y - 26)} L${n1(x + 26)} ${n1(y + 26)} M${n1(x + 26)} ${n1(y - 26)} L${n1(x - 26)} ${n1(y + 26)}" style="stroke: ${M.color}" stroke-width="11" stroke-linecap="round" />`;
+        else mk += `<circle cx="${n1(x)}" cy="${n1(y)}" r="${M.tipo === "alarma" ? 20 : 16}" style="fill: ${M.color}; stroke: var(--tinta)" stroke-width="4" />`;
+        mk += `</g>`;
+        if (M.tipo !== "x") mk += `<g id="{{id}}-mow${M.k}" style="opacity: 0"><circle id="{{id}}-mo${M.k}" cx="${n1(x)}" cy="${n1(y)}" r="22" style="fill: none; stroke: ${M.color}" stroke-width="6" /></g>`;
+        ocupa([x - 30, y - 30, x + 30, y + 30]);
+      });
+      capas += mk;
+      svg.innerHTML = `<defs>${defs}</defs>${capas}`;
+
+      // Rotulos de los lugares (primero el origen y el destino) y de las marcas; despues el contador.
+      const orden = lugares.slice().sort((a, b) => (a.i === iDe || a.i === iA ? 0 : 1) - (b.i === iDe || b.i === iA ? 0 : 1));
+      const etL = {};
+      orden.forEach((L) => {
+        if (!L.texto) return;
+        const pref = L.lado || (L.cy > 525 ? "abajo" : "arriba");
+        etL[L.i] = rotulo(L.texto, L.caja, pref, tamPara(L.texto, 520, 46, 34, T.anchoTitulo), { color: L.color });
+      });
+      const etM = {};
+      marcas.forEach((M) => {
+        if (!M.texto) return;
+        const [x, y] = M.base;
+        if (M.tipo === "rotulo") etM[M.k] = { sel: rotuloSuelto(M.texto, x, y, 34, "centro", Number(M.giro) || 0), suelto: true };
+        else etM[M.k] = rotulo(M.texto, [x - 30, y - 30, x + 30, y + 30], "derecha", 38, { color: M.color });
+      });
+      ponContador([[1848 - (caja ? caja.w : 0), 100], [1848, 920], [70, 920], [70, 60], [960 - (caja ? caja.w / 2 : 0), 60]]);
+
+      // ---------- Movimiento ----------
+      const cx0 = rec ? (A.cx + B.cx) / 2 : 960;
+      const cy0 = rec ? (A.cy + B.cy) / 2 : 525;
+      camara(cx0, cy0, 1.035);
+      tl.fromTo(el("mapa"), { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power1.out" }, 0);
+      entraCartela();
+      const tL = lugares.map((L, i) => tope(cuandoDe(L, 0.1 + 0.12 * i) ?? 0.15 + 0.4 * i, 2.2));
+      lugares.forEach((L, i) => {
+        tl.fromTo(el("l" + L.i), { opacity: 0, scale: 0.55, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.42, ease: "back.out(2.2)" }, tL[i]);
+        if (etL[L.i]) fx.entra(tl, etL[L.i].sel, tL[i] + 0.18, { y: etL[L.i].lado === "abajo" ? -18 : 18 }, 0.32);
+      });
+      const R0 = Math.max(0.3, Math.min(cuandoDe(R, 0.3) ?? Math.max(0, ...tL) + 0.55, r.dur - 2.4));
+      let R1 = R.hasta !== undefined ? momento(R.hasta, 0.8) : R0 + Math.min(3.2, Math.max(1.8, r.dur * 0.45));
+      // Sin "hasta", si el destino entra despues (con su palabra), la ruta llega justo cuando se nombra.
+      if (R.hasta === undefined && rec && tL[iA] > R0 + 1.2) R1 = tL[iA] + 0.1;
+      R1 = Math.max(R0 + 1.2, Math.min(R1, r.dur - 0.9));
+      const prog = { p: 0 };
+      const pinta = () => {
+        if (rec) {
+          const q = rec.hasta(prog.p);
+          const d = prog.p > 0.0005 ? dDe(q) : "";
+          $("ruta-l").setAttribute("d", d);
+          if ($("ruta-b")) $("ruta-b").setAttribute("d", d);
+          const [hx, hy] = q[q.length - 1];
+          $("cabeza").setAttribute("transform", `translate(${n1(hx)} ${n1(hy)})`);
+        }
+        pintaContador(prog.p);
+      };
+      tl.eventCallback("onUpdate", pinta);
+      pinta();
+      if (rec || C) tl.to(prog, { p: 1, duration: R1 - R0, ease: rec ? "power1.inOut" : "power2.out" }, R0);
+      if (rec) {
+        tl.fromTo(el("cabeza"), { opacity: 0 }, { opacity: 1, duration: 0.2 }, R0);
+        tl.to(el("cabeza"), { opacity: 0, duration: 0.3 }, R1 + 0.1);
+        // Llega: el destino late hasta el final.
+        const ondas = Math.max(1, Math.floor((r.dur - R1 - 0.1) / 0.9));
+        // El anillo va en un envoltorio apagado hasta la llegada: un fromTo pinta sus valores de
+        // partida desde el cuadro 0 y se veria antes de tiempo.
+        tl.fromTo(el("anw" + B.i), { opacity: 0 }, { opacity: 1, duration: 0.05 }, R1 + 0.05);
+        tl.fromTo(el("an" + B.i), { opacity: 0.85, scale: 0.85, transformOrigin: "50% 50%" }, { opacity: 0, scale: 1.7, duration: 0.9, ease: "power2.out", repeat: ondas - 1 }, R1 + 0.05);
+        fx.golpe(tl, el("l" + B.i), Math.max(R1 + 0.05, tL[iA] + 0.45), 1.08);
+      }
+      if (C) {
+        fx.entra(tl, el("cont"), Math.max(0.1, R0 - 0.2), { y: 30 }, 0.36);
+        fx.golpe(tl, el("cont-num"), tope(R1 + 0.02, 0.4), 1.1);
+      }
+      marcas.forEach((M, k) => {
+        const t = tope(cuandoDe(M, 0.7) ?? R1 + 0.25 + 0.45 * k, 0.6);
+        if (M.tipo !== "rotulo") {
+          tl.fromTo(el("m" + M.k), { opacity: 0, scale: 0.2, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.6)" }, t);
+          if (M.tipo !== "x") {
+            const veces = M.tipo === "alarma" ? Math.max(1, Math.floor((r.dur - t - 0.2) / 0.7)) : 2;
+            tl.fromTo(el("mow" + M.k), { opacity: 0 }, { opacity: 1, duration: 0.05 }, t + 0.1);
+            tl.fromTo(el("mo" + M.k), { opacity: 0.9, scale: 1, transformOrigin: "50% 50%" }, { opacity: 0, scale: M.tipo === "alarma" ? 3.2 : 2.4, duration: 0.7, ease: "power2.out", repeat: veces - 1 }, t + 0.1);
+          }
+        }
+        if (etM[M.k]) {
+          if (etM[M.k].suelto) tl.fromTo(etM[M.k].sel, { opacity: 0 }, { opacity: 1, duration: 0.45 }, t);
+          else fx.entra(tl, etM[M.k].sel, t + 0.15, { x: -20 }, 0.3);
+        }
+      });
+    } else {
+      // ======================= CORTE (seccion del suelo) =======================
+      const SUELO = 450, FONDO = 930, AT = 60;
+      const Tn = D.tunel || {};
+      const nivel = Math.max(0, Math.min(1, Number(Tn.nivel ?? 0.25)));
+      const yT = Math.round(SUELO + 92 + nivel * (FONDO - 70 - SUELO - 92));
+      const OX = 440, DX = 1480;
+      const lado = (o, porDefecto) => ({ ...porDefecto, ...(o || {}) });
+      const O = lado(D.origen, { dibujo: "casa", boveda: false });
+      const De = lado(D.destino, { dibujo: "banco" });
+      // Sin decirlo, solo un banco lleva boveda (una alcantarilla o un edificio son la salida).
+      if (De.boveda === undefined) De.boveda = De.dibujo === "banco";
+      O.color = colorDe(O.color, "var(--acento2)");
+      De.color = colorDe(De.color, "var(--alerta)");
+      const estilo = ["tunel", "tubo", "discontinua"].includes(Tn.estilo) ? Tn.estilo : "tunel";
+      const colRuta = colorDe(Tn.color, RUTA);
+      $("cont").style.setProperty("--pl-ruta", colRuta);
+      const t = (o) => `style="fill: none; stroke: var(--tinta)" stroke-linejoin="round" stroke-linecap="round"`;
+      const f = (c, a) => `style="fill: color-mix(in srgb, ${c} ${a}%, transparent); stroke: var(--tinta)" stroke-linejoin="round"`;
+      // Cuerpo opaco de las fachadas: los carros y las personas pasan por detras.
+      const fo = (c, a) => `style="fill: color-mix(in srgb, ${c} ${a}%, var(--fondo)); stroke: var(--tinta)" stroke-linejoin="round"`;
+      const capaSuelo = (a) => `style="fill: rgba(var(--sombra-rgb), ${a})"`;
+
+      // Subsuelo: tres capas con bordes ondulados y tramas, de mas clara a mas oscura.
+      const cortes = [SUELO + 16, SUELO + 16 + (FONDO + 150 - SUELO) * 0.3, SUELO + 16 + (FONDO + 150 - SUELO) * 0.62, 1180];
+      const onda = (y, k) => {
+        let d = "";
+        for (let x = -40; x <= 1960; x += 40) d += (x === -40 ? "M" : "L") + x + " " + n1(y + Math.sin(x / 170 + k * 1.7) * 7 + Math.sin(x / 61 + k) * 3);
+        return d;
+      };
+      const inversa = (y, k) => {
+        let d = "";
+        for (let x = 1960; x >= -40; x -= 40) d += "L" + x + " " + n1(y + Math.sin(x / 170 + k * 1.7) * 7 + Math.sin(x / 61 + k) * 3);
+        return d;
+      };
+      defs +=
+        `<pattern id="{{id}}-t0" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="6" cy="7" r="2" style="fill: var(--tinta)" opacity="0.16" /><circle cx="19" cy="18" r="1.6" style="fill: var(--tinta)" opacity="0.13" /></pattern>` +
+        `<pattern id="{{id}}-t1" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0 V18" style="stroke: var(--tinta)" stroke-width="1.6" opacity="0.12" /></pattern>` +
+        `<pattern id="{{id}}-t2" width="44" height="34" patternUnits="userSpaceOnUse"><ellipse cx="11" cy="10" rx="7" ry="5" style="fill: none; stroke: var(--tinta)" stroke-width="1.6" opacity="0.16" /><ellipse cx="32" cy="25" rx="5" ry="4" style="fill: none; stroke: var(--tinta)" stroke-width="1.6" opacity="0.14" /></pattern>`;
+      let suelo = "";
+      for (let k = 0; k < 3; k++) {
+        const forma = onda(cortes[k], k) + inversa(cortes[k + 1], k + 1) + "Z";
+        suelo += `<path d="${forma}" ${capaSuelo(0.12 + 0.09 * k)} /><path d="${forma}" fill="url(#{{id}}-t${k})" />`;
+        if (k > 0) suelo += `<path d="${onda(cortes[k], k)}" style="fill: none; stroke: var(--tinta)" stroke-width="2" opacity="0.2" />`;
+      }
+      // La calle: asfalto y su borde.
+      suelo += `<rect x="-40" y="${SUELO - 4}" width="2000" height="22" ${capaSuelo(0.4)} /><path d="M-40 ${SUELO - 4} H1960" style="stroke: var(--tinta)" stroke-width="4" opacity="0.6" />`;
+      suelo += `<path d="M-40 ${SUELO + 7} H1960" style="stroke: var(--tinta)" stroke-width="3" stroke-dasharray="30 26" opacity="0.28" />`;
+      capas += `<g id="{{id}}-suelo">${suelo}</g>`;
+      ocupa([-40, SUELO - 4, 1960, SUELO + 18]);
+
+      // Fachadas sobre la calle (figuras genericas, nunca el edificio real) y la boveda o el pozo debajo.
+      const fachada = (o, cx, idg) => {
+        const d = o.dibujo;
+        let s = "";
+        let caja = null;
+        if (d === "casa") {
+          const w = 270, x0 = cx - w / 2;
+          s += `<path d="M${x0 + 22} ${SUELO - 4} V${SUELO - 112} H${x0 + w - 22} V${SUELO - 4} Z" stroke-width="5" ${fo(o.color, 16)} />`;
+          s += `<path d="M${x0} ${SUELO - 104} L${cx} ${SUELO - 178} L${x0 + w} ${SUELO - 104}" stroke-width="6" ${t()} />`;
+          s += `<rect x="${cx - 24}" y="${SUELO - 70}" width="48" height="66" stroke-width="4" ${f(o.color, 55)} />`;
+          s += `<rect x="${x0 + 46}" y="${SUELO - 90}" width="52" height="40" stroke-width="4" ${f("var(--tinta)", 8)} /><rect x="${x0 + w - 98}" y="${SUELO - 90}" width="52" height="40" stroke-width="4" ${f("var(--tinta)", 8)} />`;
+          caja = [x0, SUELO - 180, x0 + w, SUELO];
+        } else if (d === "banco") {
+          const w = 340, x0 = cx - w / 2;
+          s += `<path d="M${x0 + 10} ${SUELO - 4} V${SUELO - 26} H${x0 + w - 10} V${SUELO - 4} Z" stroke-width="4" ${fo(o.color, 22)} />`;
+          s += `<path d="M${x0 + 24} ${SUELO - 26} V${SUELO - 168} H${x0 + w - 24} V${SUELO - 26} Z" stroke-width="5" ${fo(o.color, 12)} />`;
+          for (let k = 0; k < 5; k++) s += `<rect x="${x0 + 46 + k * 58}" y="${SUELO - 158}" width="20" height="126" stroke-width="4" ${f("var(--tinta)", 14)} />`;
+          s += `<path d="M${x0 + 8} ${SUELO - 168} H${x0 + w - 8} V${SUELO - 186} H${x0 + 8} Z" stroke-width="5" ${f(o.color, 30)} />`;
+          s += `<path d="M${x0 + 2} ${SUELO - 186} L${cx} ${SUELO - 240} L${x0 + w - 2} ${SUELO - 186} Z" stroke-width="5" ${f(o.color, 20)} />`;
+          caja = [x0, SUELO - 242, x0 + w, SUELO];
+        } else if (d === "edificio") {
+          const w = 230, x0 = cx - w / 2, alto = 290;
+          s += `<rect x="${x0}" y="${SUELO - alto}" width="${w}" height="${alto - 4}" stroke-width="5" ${fo(o.color, 14)} />`;
+          for (let fi = 0; fi < 5; fi++) for (let co = 0; co < 4; co++) s += `<rect x="${x0 + 22 + co * 52}" y="${SUELO - alto + 22 + fi * 46}" width="32" height="26" stroke-width="3" ${f("var(--tinta)", 10)} />`;
+          s += `<rect x="${cx - 26}" y="${SUELO - 52}" width="52" height="48" stroke-width="4" ${f(o.color, 50)} />`;
+          caja = [x0, SUELO - alto - 2, x0 + w, SUELO];
+        } else if (d === "alcantarilla") {
+          s += `<rect x="${cx - 56}" y="${SUELO - 9}" width="112" height="12" rx="4" stroke-width="4" ${f(o.color, 60)} />`;
+          caja = [cx - 60, SUELO - 14, cx + 60, SUELO];
+        }
+        return { svg: `<g id="{{id}}-${idg}" style="opacity: 0">${s}</g>`, caja };
+      };
+      const faO = fachada(O, OX, "fo");
+      const faD = fachada(De, DX, "fd");
+      // Boveda: caja reforzada al nivel del tunel, debajo de su edificio (con un sotano punteado).
+      const VW = 240, VA = 150;
+      const boveda = (o, cx, idg) => {
+        const x0 = cx - VW / 2, y0 = yT - VA / 2 - 6;
+        let s = `<path d="M${x0 + 20} ${SUELO + 18} V${y0} M${x0 + VW - 20} ${SUELO + 18} V${y0}" style="stroke: var(--tinta)" stroke-width="3" stroke-dasharray="10 8" opacity="0.45" />`;
+        s += `<rect id="{{id}}-${idg}-c" x="${x0}" y="${y0}" width="${VW}" height="${VA}" rx="6" style="fill: color-mix(in srgb, ${o.color} 14%, rgba(var(--sombra-rgb), 0.55)); stroke: var(--acento2)" stroke-width="7" />`;
+        s += `<rect x="${x0 + 12}" y="${y0 + 12}" width="${VW - 24}" height="${VA - 24}" rx="3" style="fill: none; stroke: var(--acento2)" stroke-width="2.5" opacity="0.7" />`;
+        s += `<svg x="${cx - 46}" y="${y0 + VA / 2 - 46}" width="92" height="92" viewBox="0 0 100 100">${picto("boveda", o.color)}</svg>`;
+        s += `<g id="{{id}}-${idg}-luzw" style="opacity: 0"><rect id="{{id}}-${idg}-luz" x="${x0 - 10}" y="${y0 - 10}" width="${VW + 20}" height="${VA + 20}" rx="12" style="fill: none; stroke: ${o.color}" stroke-width="8" /></g>`;
+        return { svg: `<g id="{{id}}-${idg}" style="opacity: 0">${s}</g>`, caja: [x0, y0, x0 + VW, y0 + VA] };
+      };
+      const bvO = O.boveda ? boveda(O, OX, "bo") : null;
+      const bvD = De.boveda ? boveda(De, DX, "bd") : null;
+      capas += (bvO ? bvO.svg : "") + (bvD ? bvD.svg : "");
+
+      // El tunel: pozo del origen (si no hay boveda), tramo horizontal y pozo de salida (si no hay boveda).
+      const xI = bvO ? OX + VW / 2 : OX;
+      const xF = bvD ? DX - VW / 2 : DX;
+      const pts = [];
+      if (!bvO) pts.push([OX, SUELO + AT / 2 + 2]);
+      pts.push([xI, yT], [xF, yT]);
+      if (!bvD) pts.push([DX, SUELO + AT / 2 + 2]);
+      const rec = recorrido(pts);
+      const iH = bvO ? 0 : 1;
+      const LH0 = rec.largos[iH];
+      const LH1 = rec.largos[iH + 1];
+      const pozoFin = bvO ? 0 : LH0 / rec.total;
+      let tun = "";
+      if (estilo === "tunel") {
+        tun += `<path id="{{id}}-tu-a" d="" style="fill: none; stroke: ${colRuta}" stroke-width="${AT + 10}" stroke-linejoin="round" stroke-linecap="round" />`;
+        tun += `<path id="{{id}}-tu-b" d="" style="fill: none; stroke: rgba(var(--sombra-rgb), 0.82)" stroke-width="${AT - 6}" stroke-linejoin="round" stroke-linecap="round" />`;
+        tun += `<path id="{{id}}-tu-c" d="" style="fill: none; stroke: ${colRuta}" stroke-width="4" stroke-dasharray="18 14" opacity="0.8" />`;
+      } else if (estilo === "tubo") {
+        tun += `<path id="{{id}}-tu-a" d="" style="fill: none; stroke: ${colRuta}" stroke-width="${AT - 6}" stroke-linejoin="round" stroke-linecap="round" />`;
+        tun += `<path id="{{id}}-tu-b" d="" style="fill: none; stroke: rgba(var(--sombra-rgb), 0.78)" stroke-width="${AT - 18}" stroke-linejoin="round" stroke-linecap="round" />`;
+        tun += `<path id="{{id}}-tu-c" d="" style="fill: none; stroke: var(--rio)" stroke-width="8" stroke-dasharray="26 18" stroke-linecap="round" opacity="0.85" />`;
+      } else {
+        tun += `<path id="{{id}}-tu-c" d="" style="fill: none; stroke: ${colRuta}" stroke-width="10" stroke-dasharray="22 16" stroke-linecap="round" />`;
+      }
+      capas += `<g id="{{id}}-tunel">${tun}</g>`;
+      capas += `<g id="{{id}}-frente" style="opacity: 0"><circle r="${AT / 2 + 8}" style="fill: ${colRuta}" opacity="0.22" /><circle r="${estilo === "tunel" ? AT / 2 - 6 : 12}" style="fill: none; stroke: ${colRuta}" stroke-width="6" /></g>`;
+      // Ocupado: fachadas, bovedas, pozos y tunel.
+      [faO.caja, faD.caja, bvO && bvO.caja, bvD && bvD.caja].forEach((b) => b && ocupa(b));
+      ocupa([Math.min(xI, xF) - AT / 2 - 6, yT - AT / 2 - 8, Math.max(xI, xF) + AT / 2 + 6, yT + AT / 2 + 8]);
+      if (!bvO) ocupa([OX - AT / 2 - 6, SUELO, OX + AT / 2 + 6, yT]);
+      if (!bvD) ocupa([DX - AT / 2 - 6, SUELO, DX + AT / 2 + 6, yT]);
+
+      // Cota de profundidad: junto al pozo (o a la boveda) del origen.
+      const P = D.profundidad && D.profundidad.valor !== undefined ? D.profundidad : null;
+      let etP = null;
+      if (P) {
+        const xc = bvO ? OX - VW / 2 - 44 : OX - AT / 2 - 50;
+        const fl = (x, y, s) => `M${x} ${y} L${x - 11} ${y + 18 * s} L${x + 11} ${y + 18 * s} Z`;
+        capas += `<g id="{{id}}-cota" style="opacity: 0"><path d="M${xc} ${SUELO + 20} V${yT - 2}" style="stroke: var(--tinta)" stroke-width="4" /><path d="${fl(xc, SUELO + 18, 1)} ${fl(xc, yT, -1)}" style="fill: var(--tinta)" />` +
+          `<path d="M${xc - 16} ${yT} H${xI - (bvO ? VW : AT / 2)}" style="stroke: var(--tinta)" stroke-width="2.5" stroke-dasharray="8 7" opacity="0.7" /></g>`;
+        const txt = `${P.antes ? P.antes + " " : ""}${numeroEs(Number(P.valor), Number(P.decimales) || 0)}${P.unidad === "" ? "" : " " + (P.unidad || "m")}`;
+        const disponible = xc - 16 - SEGURA[0];
+        const tam = Math.max(26, Math.min(44, Math.floor((disponible - 50) / (txt.length * T.anchoTitulo * 1.08))));
+        const ancla = [xc - 2, (SUELO + yT) / 2 - 2, xc + 2, (SUELO + yT) / 2 + 2];
+        ocupa([xc - 8, SUELO + 18, xc + 8, yT]);
+        etP = rotulo(txt, ancla, "izquierda", tam, { sep: 16 });
+      }
+
+      // Calle: carros y personas esquematicos (figuras genericas) que pasan durante toda la escena.
+      const CL = D.calle || {};
+      const nCarros = Math.max(0, Math.min(2, Number(CL.carros ?? 1)));
+      const nPers = Math.max(0, Math.min(3, Number(CL.personas ?? 2)));
+      let calle = "";
+      const carro = (k) =>
+        `<g id="{{id}}-car${k}"><g transform="${k === 1 ? `translate(0 ${SUELO - 64}) scale(-0.88 0.88) translate(-160 0)" style="opacity: 0.6` : `translate(0 ${SUELO - 68})`}">` +
+        `<path d="M8 46 L14 28 Q18 22 30 22 L48 22 L66 6 Q70 2 80 2 L112 2 Q120 2 126 8 L140 22 L148 24 Q158 26 158 36 L158 48 Z" stroke-width="4" ${f("var(--tinta)", 12)} />` +
+        `<path d="M72 10 L58 22 H96 V10 Z M104 10 V22 H132 L122 12 Q120 10 116 10 Z" stroke-width="3" ${f("var(--tinta)", 22)} />` +
+        [38, 126].map((x, rr) => `<g id="{{id}}-car${k}-r${rr}"><circle cx="${x}" cy="50" r="13" stroke-width="5" ${f("var(--tinta)", 30)} /><path d="M${x - 8} 50 H${x + 8} M${x} 42 V58" stroke-width="3" ${t()} /></g>`).join("") + `</g></g>`;
+      const persona = (k) => {
+        const zancada = k % 2 ? 12 : -10;
+        return `<g id="{{id}}-per${k}"><g transform="translate(0 ${SUELO - 6})"><circle cx="0" cy="-88" r="11" stroke-width="5" ${f("var(--tinta)", 30)} />` +
+          `<path d="M0 -76 V-40 M0 -66 L${-14} -46 M0 -66 L14 -48 M0 -40 L${zancada} 0 M0 -40 L${-zancada} 0" stroke-width="7" ${t()} /></g></g>`;
+      };
+      // El segundo carro va por el carril de atras: mas chico, mas tenue y detras del primero.
+      for (let k = nCarros - 1; k >= 0; k--) calle += carro(k);
+      for (let k = 0; k < nPers; k++) calle += persona(k);
+      // La calle va detras de las fachadas.
+      capas += `<g id="{{id}}-calle">${calle}</g>` + faO.svg + faD.svg;
+      svg.innerHTML = `<defs>${defs}</defs>${capas}`;
+
+      // Rotulos: origen y destino encima de su fachada; la boveda, debajo de la suya; las capas a la derecha.
+      const etO = O.texto ? rotulo(O.texto, faO.caja || [OX - 40, SUELO - 40, OX + 40, SUELO], "arriba", tamPara(O.texto, 420, 46, 32, T.anchoTitulo), { color: O.color }) : null;
+      const etD = De.texto ? rotulo(De.texto, faD.caja || [DX - 40, SUELO - 40, DX + 40, SUELO], "arriba", tamPara(De.texto, 420, 46, 32, T.anchoTitulo), { color: De.color }) : null;
+      const etBO = bvO && typeof O.boveda === "string" ? rotulo(O.boveda, bvO.caja, "abajo", 36, { sep: 14 }) : null;
+      const etBD = bvD && typeof De.boveda === "string" ? rotulo(De.boveda, bvD.caja, "abajo", 36, { sep: 14 }) : null;
+      const etCapas = (Array.isArray(D.capas) ? D.capas : []).slice(0, 3).map((c, k) => (c ? rotuloSuelto(c, 1846, (Math.min(cortes[k + 1], FONDO) + cortes[k]) / 2 + (k === 0 ? 6 : 0), 28, "derecha", 0, "var(--tinta)") : null));
+      // La calle se rotula en el aire, encima de los carros y las personas, donde no pise otro rotulo.
+      let etCalle = null;
+      if (CL.texto) {
+        const wC = String(CL.texto).length * 30 * (T.anchoTexto + 0.2) + 10;
+        const sitios = [[960, SUELO - 150], [960, SUELO - 215], [760, SUELO - 150], [1160, SUELO - 150], [960, SUELO - 280]];
+        const [xC, yC] = sitios.find(([x, y]) => !choca([x - wC / 2, y - 20, x + wC / 2, y + 20], 10)) || sitios[0];
+        etCalle = rotuloSuelto(CL.texto, xC, yC, 30, "centro");
+      }
+      // El tunel se rotula encima (entre la calle y el tunel) si cabe; si no, debajo.
+      const etT = Tn.texto ? rotulo(Tn.texto, [(xI + xF) / 2 - 60, yT - AT / 2, (xI + xF) / 2 + 60, yT + AT / 2], yT - AT / 2 - SUELO - 18 >= 84 ? "arriba" : "abajo", 38, { sep: 14 }) : null;
+      const cw = caja ? caja.w : 0;
+      const ch = caja ? caja.hh : 0;
+      ponContador([[(xI + xF) / 2 - cw / 2, yT + AT / 2 + 24], [70, 920 - ch], [(xI + xF) / 2 - cw / 2, yT - AT / 2 - 24 - ch], [960 - cw / 2, SUELO - 40 - ch], [70, 60]]);
+
+      // ---------- Movimiento ----------
+      camara(960, 560, 1.02);
+      tl.fromTo(el("suelo"), { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.out" }, 0);
+      entraCartela();
+      const tO = tope(cuandoDe(O, 0.1) ?? 0.12, 2.4);
+      const tD = tope(cuandoDe(De, 0.3) ?? 0.45, 2.2);
+      const sube = (sel, tt) => tl.fromTo(sel, { opacity: 0, scaleY: 0.2, transformOrigin: "50% 100%" }, { opacity: 1, scaleY: 1, duration: 0.45, ease: "back.out(1.6)" }, tt);
+      sube(el("fo"), tO);
+      sube(el("fd"), tD);
+      if (bvO) tl.fromTo(el("bo"), { opacity: 0 }, { opacity: 1, duration: 0.4 }, tO + 0.1);
+      if (bvD) tl.fromTo(el("bd"), { opacity: 0 }, { opacity: 1, duration: 0.4 }, tD + 0.1);
+      if (etO) fx.entra(tl, etO.sel, tO + 0.25, { y: 18 }, 0.32);
+      if (etD) fx.entra(tl, etD.sel, tD + 0.25, { y: 18 }, 0.32);
+      if (etBO) fx.entra(tl, etBO.sel, tO + 0.35, { y: -14 }, 0.3);
+      if (etBD) fx.entra(tl, etBD.sel, tD + 0.35, { y: -14 }, 0.3);
+      etCapas.forEach((s, k) => s && tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.3 + 0.15 * k));
+      if (etCalle) tl.fromTo(etCalle, { opacity: 0 }, { opacity: 1, duration: 0.4 }, 0.25);
+      // Carros: cruzan la calle de punta a punta, uno hacia cada lado; personas: caminan despacio.
+      for (let k = 0; k < nCarros; k++) {
+        const ida = k === 0;
+        tl.fromTo(el("car" + k), { x: ida ? -260 : 2040 }, { x: ida ? 2040 : -260, duration: Math.max(4, r.dur * (ida ? 0.95 : 1.15)), ease: "none" }, ida ? 0 : 0.6);
+        for (const rr of [0, 1]) tl.fromTo(el(`car${k}-r${rr}`), { rotation: 0, transformOrigin: "50% 50%" }, { rotation: 1440, duration: r.dur, ease: "none" }, 0);
+      }
+      const posPer = [700, 1150, 860];
+      for (let k = 0; k < nPers; k++) {
+        const sentido = k % 2 ? -1 : 1;
+        tl.fromTo(el("per" + k), { x: posPer[k] }, { x: posPer[k] + sentido * 70 * r.dur, duration: r.dur, ease: "none" }, 0);
+        tl.fromTo(el("per" + k), { y: 0 }, { y: -5, duration: 0.32, ease: "sine.inOut", repeat: Math.max(1, Math.floor(r.dur / 0.32)) - 1, yoyo: true }, 0);
+      }
+      // Tunel: avanza de un lado al otro; el contador cuenta el tramo horizontal.
+      const T0 = Math.max(0.4, Math.min(cuandoDe(Tn, 0.3) ?? Math.max(tO, tD) + 0.6, r.dur - 2.4));
+      let T1 = Tn.hasta !== undefined ? momento(Tn.hasta, 0.85) : T0 + Math.min(3.6, Math.max(1.8, r.dur * 0.5));
+      // Sin "hasta", si el destino entra despues (con su palabra), el tunel llega justo cuando se nombra.
+      if (Tn.hasta === undefined && tD > T0 + 1.2) T1 = tD + 0.1;
+      T1 = Math.max(T0 + 1.2, Math.min(T1, r.dur - 0.9));
+      const prog = { p: 0 };
+      const pinta = () => {
+        const q = rec.hasta(prog.p);
+        const d = prog.p > 0.0005 ? dDe(q) : "";
+        for (const k of ["a", "b", "c"]) if ($("tu-" + k)) $("tu-" + k).setAttribute("d", d);
+        const [hx, hy] = q[q.length - 1];
+        $("frente").setAttribute("transform", `translate(${n1(hx)} ${n1(hy)})`);
+        const L = prog.p * rec.total;
+        pintaContador((L - LH0) / (LH1 - LH0 || 1));
+      };
+      tl.eventCallback("onUpdate", pinta);
+      pinta();
+      tl.to(prog, { p: 1, duration: T1 - T0, ease: "none" }, T0);
+      tl.fromTo(el("frente"), { opacity: 0 }, { opacity: 1, duration: 0.2 }, T0);
+      tl.to(el("frente"), { opacity: 0, duration: 0.3 }, T1 + 0.05);
+      if (estilo === "tubo") tl.fromTo(el("tu-c"), { attr: { "stroke-dashoffset": 0 } }, { attr: { "stroke-dashoffset": -44 * r.dur * 1.5 }, duration: r.dur, ease: "none" }, 0);
+      if (C) {
+        fx.entra(tl, el("cont"), Math.max(0.15, T0 - 0.15), { y: 30 }, 0.36);
+        fx.golpe(tl, el("cont-num"), tope(T1 + 0.02, 0.4), 1.1);
+      }
+      if (P) {
+        const tP = tope(cuandoDe(P, 0.5) ?? T0 + (T1 - T0) * pozoFin + 0.05, 0.8);
+        tl.fromTo(el("cota"), { opacity: 0 }, { opacity: 1, duration: 0.3 }, tP);
+        if (etP) fx.entra(tl, etP.sel, tP + 0.1, { x: 20 }, 0.3);
+      }
+      // Llega: la boveda (o la salida) se enciende y late hasta el final.
+      const ondas = Math.max(1, Math.floor((r.dur - T1 - 0.1) / 0.8));
+      if (bvD) {
+        tl.fromTo(el("bd-luzw"), { opacity: 0 }, { opacity: 1, duration: 0.05 }, T1);
+        tl.fromTo(el("bd-luz"), { opacity: 0.9, scale: 1, transformOrigin: "50% 50%" }, { opacity: 0, scale: 1.25, duration: 0.8, ease: "power2.out", repeat: ondas - 1 }, T1);
+        tl.to(el("bd-c"), { attr: { "stroke-width": 11 }, duration: 0.15, yoyo: true, repeat: 1 }, T1);
+      } else fx.golpe(tl, el("fd"), Math.max(T1, tD + 0.5), 1.06);
+      if (etT) fx.entra(tl, etT.sel, tope(T1 + 0.15, 0.5), { y: etT.lado === "arriba" ? 16 : -16 }, 0.3);
+    }
+
+    window.__timelines["{{id}}"] = tl;
+  </script>
+</template>
