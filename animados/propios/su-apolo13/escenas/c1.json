@@ -1,0 +1,24 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-despegue": { "plantilla": "recorte", "datos": { "foto": "File:Apollo 13 launch.jpg", "pie": "Despegue del Apolo 13, 11 de abril de 1970 (NASA)", "insignia": "Florida, 1970", "titulo": "11 de abril de 1970", "texto": "Despega el Apolo 13 rumbo a la Luna", "lado": "derecha", "palabras": { "titulo": "El", "texto": "despegó" } } },
+    "c1-tercera": { "plantilla": "cifra", "datos": { "cifra": "3.ª", "antes": "La", "rotulo": "misión en llevar personas a la Luna", "contar": false } },
+    "c1-lovell": { "plantilla": "personaje", "datos": { "personaje": "lovell", "pose": "senalar", "anios": "Apolo 13", "rol": "Comandante de la misión" } },
+    "c1-tripulacion": { "plantilla": "recorte", "datos": { "foto": "File:The Actual Apollo 13 Prime Crew - GPN-2000-001167.jpg", "pie": "Lovell, Swigert y Haise (NASA)", "insignia": "Apolo 13", "titulo": "Haise y Swigert", "texto": "Pilotos del módulo lunar y del módulo de mando", "lado": "izquierda", "palabras": { "titulo": "piloto", "texto": "lunar," } } },
+    "c1-relevo": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "swigert", "expresion": "sonrisa" }, "derecha": { "personaje": "mattingly" } } },
+    "c1-rubeola": { "plantilla": "fichas", "datos": { "titulo": "Por qué Mattingly se quedó", "fichas": [
+      { "texto": "Expuesto a la rubéola", "dibujo": "documento", "palabra": "rubéola" },
+      { "texto": "Sin defensas contra ella", "dibujo": "derrumbe", "palabra": "defensas", "resalta": true } ] } },
+    "c1-odyssey": { "plantilla": "titular", "datos": { "insignia": "Donde viajaban los tres", "lineas": ["Odyssey,", "módulo de mando"], "resalta": 0, "dibujo": "bandera", "palabra_dibujo": "Odyssey" } },
+    "c1-servicio": { "plantilla": "recorte", "datos": { "foto": "File:View of damaged Apollo 13 Service Module from the Lunar-Command Modules (as13-59-8500).jpg", "pie": "Módulo de servicio, tras soltarlo (NASA)", "insignia": "Módulo de servicio", "titulo": "Oxígeno y energía", "texto": "Iba detrás de Odyssey", "lado": "izquierda", "palabras": { "titulo": "oxígeno", "texto": "detrás" } } },
+    "c1-aquarius": { "plantilla": "recorte", "datos": { "foto": "File:Apollo 13 Lunar Module after separation from CSM (AS13-59-8562).jpg", "pie": "Aquarius, el módulo lunar (NASA)", "insignia": "Aquarius", "titulo": "El módulo lunar", "texto": "Debía bajar a la Luna", "lado": "derecha", "palabras": { "titulo": "Aquarius", "texto": "debía" } } },
+    "c1-dias": { "plantilla": "cifra", "datos": { "valor": 2, "antes": "más de", "unidad": "días", "rotulo": "de viaje tranquilo" } }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-despegue", "cortes": [{ "escena": "c1-tercera", "palabra": 12 }] },
+    { "id": "f6", "escena": "c1-lovell", "cortes": [{ "escena": "c1-tripulacion", "palabra": 10 }] },
+    { "id": "f7", "escena": "c1-relevo", "cortes": [{ "escena": "c1-rubeola", "palabra": 10 }] },
+    { "id": "f8", "escena": "c1-odyssey", "cortes": [{ "escena": "c1-servicio", "palabra": 12 }, { "escena": "c1-aquarius", "palabra": 24 }] },
+    { "id": "f9", "escena": "c1-dias" }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-volver": { "plantilla": "titular", "datos": { "lineas": ["Ya no era", "llegar a la Luna,", "sino volver vivos"], "resalta": 2, "dibujo": "bandera", "palabra_dibujo": "Luna" } },
+    "c3-energia": { "plantilla": "fichas", "datos": { "titulo": "Para entrar a la atmósfera", "fichas": [
+      { "texto": "Odyssey sin energía", "dibujo": "reloj", "palabra": "energía", "resalta": true },
+      { "texto": "Guardarla para el regreso", "dibujo": "calendario", "palabra": "necesitar" } ] } },
+    "c3-bote": { "plantilla": "tablero", "datos": { "personajes": ["lovell", "swigert", "haise"], "papeles": [{ "foto": "File:Apollo 13 Lunar Module after separation from CSM (AS13-59-8562).jpg", "pie": "Aquarius, el módulo lunar (NASA)" }], "titulo": "Los tres, en Aquarius", "palabras": { "personajes": "tres", "papeles": "Aquarius", "hilos": "bote", "titulo": "Aquarius" } } },
+    "c3-adivina": { "plantilla": "cifra", "datos": { "titulo": "Adivina antes de que lo diga", "cifras": [
+      { "valor": 2, "unidad": "personas", "rotulo": "Para quiénes estaba hecho", "palabra": "Aquarius" },
+      { "valor": 2, "unidad": "días", "rotulo": "Durante cuánto tiempo", "palabra": "durante" } ] } },
+    "c3-pregunta": { "plantilla": "titular", "datos": { "insignia": "Piénsalo", "lineas": ["¿Cuántos días", "con tres?"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "días" } },
+    "c3-cuatro": { "plantilla": "cifra", "datos": { "titulo": "Aquarius: lo previsto y lo real", "cifras": [
+      { "valor": 2, "unidad": "días", "rotulo": "Lo previsto, para dos personas", "en": 0.02 },
+      { "valor": 4, "unidad": "días", "rotulo": "Lo real, con tres a bordo", "en": 0.4, "resalta": true } ] } },
+    "c3-apagado": { "plantilla": "titular", "datos": { "insignia": "Para ahorrar energía", "lineas": ["Apagaron", "casi todo"], "resalta": 1, "dibujo": "montana", "palabra_dibujo": "apagaron" } },
+    "c3-frio-agua": { "plantilla": "cifra", "datos": { "cifras": [
+      { "valor": 3, "unidad": "°C", "rotulo": "Frío en el módulo de mando", "en": 0.05 },
+      { "cifra": "1/5", "rotulo": "Del agua normal, para cada uno", "palabra": "quinta" } ] } }
+  },
+  "frases": [
+    { "id": "f16", "escena": "c3-volver" },
+    { "id": "f17", "escena": "c3-energia", "cortes": [{ "escena": "c3-bote", "palabra": 17 }] },
+    { "id": "f18", "escena": "c3-adivina", "cortes": [{ "escena": "c3-pregunta", "palabra": 15 }] },
+    { "id": "f19", "escena": "c3-cuatro" },
+    { "id": "f20", "escena": "c3-apagado", "cortes": [{ "escena": "c3-frio-agua", "palabra": 6 }] }
+  ]
+}

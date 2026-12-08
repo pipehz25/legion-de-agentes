@@ -1,0 +1,30 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-houston": { "plantilla": "recorte", "datos": { "foto": "File:Mission Operations Control Room during Apollo 13.jpg", "pie": "Sala de control de la misión, Houston (NASA)", "insignia": "Houston", "titulo": "La noche del 13 de abril", "texto": "Desde la sala de control piden una tarea de rutina", "lado": "izquierda", "palabras": { "titulo": "noche", "texto": "desde" } } },
+    "c2-tanques": { "plantilla": "cifra", "datos": { "valor": 2, "unidad": "tanques", "rotulo": "de oxígeno: encender sus ventiladores" } },
+    "c2-golpe": { "plantilla": "titular", "datos": { "lineas": ["Un golpe", "sacude", "la nave"], "resalta": 0, "dibujo": "derrumbe", "palabra_dibujo": "golpe" } },
+    "c2-mito-opciones": { "plantilla": "fichas", "datos": { "titulo": "¿Mito o realidad?", "fichas": [ { "texto": "Mito", "dibujo": "pluma", "palabra": "Mito" }, { "texto": "Realidad", "dibujo": "documento", "palabra": "realidad" } ] } },
+    "c2-mito-radio": { "plantilla": "cita", "datos": { "texto": "Houston, tenemos un problema", "autor": "Primeras palabras por radio", "fuente": "¿Mito o realidad?", "medallon": false } },
+    "c2-mito": { "plantilla": "titular", "datos": { "lineas": ["Veredicto:", "¡Mito!"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "Mito" } },
+    "c2-swigert": { "plantilla": "cita", "datos": { "personaje": "swigert", "texto": "Okay, Houston, we've had a problem here (hemos tenido un problema aquí)", "autor": "Jack Swigert", "fuente": "NASA, 055:55:20", "rol": "Piloto del módulo de mando" } },
+    "c2-lovell-repite": { "plantilla": "cita", "datos": { "personaje": "lovell", "texto": "Ah, Houston, we've had a problem", "autor": "Jim Lovell", "fuente": "NASA, 055:55:35", "rol": "Comandante del Apolo 13" } },
+    "c2-pelicula": { "plantilla": "cifra", "datos": { "cifra": "1995", "antes": "La película de", "rotulo": "hizo famoso «tenemos un problema»", "contar": false } },
+    "c2-estalla": { "plantilla": "fichas", "datos": { "titulo": "Los dos tanques de oxígeno", "fichas": [
+      { "texto": "Uno estalló", "dibujo": "volcan", "palabra": "estallado", "resalta": true },
+      { "texto": "El otro se vacía", "dibujo": "lluvia", "palabra": "otro" } ] } },
+    "c2-lovell-ventana": { "plantilla": "cita", "datos": { "personaje": "lovell", "texto": "Estamos soltando algo hacia el espacio", "autor": "Jim Lovell", "fuente": "NASA SP-350 y transcripción (traducción)", "rol": "Comandante del Apolo 13" } },
+    "c2-cadena": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Oxígeno", "palabra": "oxígeno" },
+      { "texto": "Electricidad", "palabra": "electricidad" },
+      { "texto": "Agua", "palabra": "agua" } ] } }
+  },
+  "frases": [
+    { "id": "f10", "escena": "c2-houston", "cortes": [{ "escena": "c2-tanques", "palabra": 14 }, { "escena": "c2-golpe", "palabra": 23 }] },
+    { "id": "f11", "escena": "c2-mito-opciones", "cortes": [{ "escena": "c2-mito-radio", "palabra": 10 }] },
+    { "id": "f12", "escena": "c2-mito", "cortes": [{ "escena": "c2-swigert", "palabra": 7 }, { "escena": "c2-lovell-repite", "palabra": 23 }] },
+    { "id": "f13", "escena": "c2-pelicula" },
+    { "id": "f14", "escena": "c2-estalla" },
+    { "id": "f15", "escena": "c2-lovell-ventana", "cortes": [{ "escena": "c2-cadena", "palabra": 13 }] }
+  ]
+}

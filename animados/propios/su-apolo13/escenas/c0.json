@@ -1,0 +1,25 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-fecha": { "plantilla": "titular", "datos": { "insignia": "Apolo 13", "lineas": ["Rumbo a", "la Luna"], "resalta": 1, "calendario": { "arriba": "Abril", "numero": "13", "abajo": "1970", "lado": "derecha", "palabra": "Trece" } } },
+    "c0-golpe": { "plantilla": "fichas", "datos": { "titulo": "Un golpe en pleno viaje", "foto": "File:View of damaged Apollo 13 Service Module from the Lunar-Command Modules (as13-59-8500).jpg", "foto_pie": "Módulo de servicio, 17 abr 1970 (NASA)", "fichas": [
+      { "texto": "Un golpe seco", "dibujo": "derrumbe", "palabra": "golpe" },
+      { "texto": "La nave se sacude", "dibujo": "volcan", "palabra": "sacude" },
+      { "texto": "Alarmas", "dibujo": "reloj", "palabra": "alarmas", "resalta": true } ] } },
+    "c0-distancia": { "plantilla": "cifra", "datos": { "valor": 300000, "antes": "más de", "unidad": "km", "rotulo": "de casa, rumbo a la Luna" } },
+    "c0-perdidas": { "plantilla": "titular", "datos": { "lineas": ["Sin oxígeno,", "sin electricidad,", "sin plan"], "resalta": 2, "dibujo": "derrumbe", "palabra_dibujo": "oxígeno" } },
+    "c0-en-su-lugar": { "plantilla": "personaje", "datos": { "personaje": "lovell", "pose": "pensar", "expresion": "pensativo", "anios": "En 1970", "rol": "Imagina que estás en su lugar", "palabra_rol": "estuvieras" } },
+    "c0-pregunta": { "plantilla": "titular", "datos": { "insignia": "¿Qué cuidarías primero?", "lineas": ["¿Aire, agua", "o electricidad?"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "agua" } },
+    "c0-historia": { "plantilla": "recorte", "datos": { "foto": "File:AS13-61-8783 - Apollo 13 - NARA - 16695929.jpg", "pie": "La Luna vista desde el Apolo 13 (NASA)", "insignia": "Historia real", "titulo": "Apolo 13, abril de 1970", "texto": "Contada con transcripciones e informes de la NASA", "lado": "izquierda", "palabras": { "titulo": "Apolo", "texto": "real" } } },
+    "c0-participas": { "plantilla": "fichas", "datos": { "titulo": "En este video participas", "fichas": [
+      { "texto": "Transcripciones", "dibujo": "documento", "palabra": "transcripciones" },
+      { "texto": "Tú votas", "dibujo": "balanza", "palabra": "tú" },
+      { "texto": "Cifras que adivinas", "dibujo": "reloj", "palabra": "cifras", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-fecha", "cortes": [{ "escena": "c0-golpe", "palabra": 11 }] },
+    { "id": "f2", "escena": "c0-distancia", "cortes": [{ "escena": "c0-perdidas", "palabra": 9 }] },
+    { "id": "f3", "escena": "c0-en-su-lugar", "cortes": [{ "escena": "c0-pregunta", "palabra": 10 }] },
+    { "id": "f4", "escena": "c0-historia", "cortes": [{ "escena": "c0-participas", "palabra": 11 }] }
+  ]
+}
