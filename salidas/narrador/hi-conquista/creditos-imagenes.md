@@ -1,0 +1,11 @@
+# Créditos de las imágenes: La conquista del territorio muisca (1536-1538): divisiones, alianzas y enfermedades
+
+Imágenes de Wikimedia Commons con licencia libre (dominio público, CC0, CC BY o CC BY-SA), comprobada al producir el video. Las CC BY y CC BY-SA exigen citar al autor y la licencia: van en la descripción de YouTube.
+
+| Imagen | Qué muestra | Autor | Licencia | Fuente | Aparece en |
+|---|---|---|---|---|---|
+| tunjos_museo_oro | Tunjos muiscas en el Museo del Oro del Banco de la República, Bogotá (foto, CC BY-SA 4.0, Mariordo) | Mariordo (Mario Roberto Durán Ortiz) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Gold Museum Muisca Tunjos BOG 03 2018 8306.jpg](https://commons.wikimedia.org/wiki/File:Gold_Museum_Muisca_Tunjos_BOG_03_2018_8306.jpg) | 00:37, 01:02, 03:38 |
+| mina_nemocon | Mina de sal de Nemocón, Cundinamarca (foto actual, CC BY-SA 3.0, Javadumper) | Javadumper | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [File:Mina de sal de Nemocón (6).JPG](https://commons.wikimedia.org/wiki/File:Mina_de_sal_de_Nemoc%C3%B3n_(6).JPG) | 00:56 |
+| tunjo_met | Tunjo muisca de la región de la laguna de Guatavita, siglos X a XVI, Museo Metropolitano de Arte de Nueva York (foto, CC0) | Muisca | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [File:Muisca tunjo - MET - Art. DT6752.jpg](https://commons.wikimedia.org/wiki/File:Muisca_tunjo_-_MET_-_Art._DT6752.jpg) | 01:02, 05:13, 07:34 |
+| quesada_retrato | Retrato de Gonzalo Jiménez de Quesada (pintura, dominio público, autor sin acreditar); retrato posterior, no tomado del natural | Uncredited | Dominio público | [File:Gonzalo Jiménez de Quesada.png](https://commons.wikimedia.org/wiki/File:Gonzalo_Jim%C3%A9nez_de_Quesada.png) | 02:09, 06:18, 06:26 |
+| chorro_quevedo | Plaza del Chorro de Quevedo, centro histórico de Bogotá (foto actual, CC BY-SA 3.0, Javier Benítez); solo como ambientación del sitio donde se cuenta que acampó la tropa | Javier Benítez | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [File:Plaza del Chorro de Quevedo de Bogotá.JPG](https://commons.wikimedia.org/wiki/File:Plaza_del_Chorro_de_Quevedo_de_Bogot%C3%A1.JPG) | 05:47 |
