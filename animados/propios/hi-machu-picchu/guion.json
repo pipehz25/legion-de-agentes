@@ -20,17 +20,61 @@
   "sonido": {
     "musica": "historia-intriga",
     "efectos": [
-      { "palabra": "perdida", "efecto": "tension", "frase": "f2" },
-      { "palabra": "Mito", "efecto": "error", "frase": "f6" },
-      { "palabra": "agua", "efecto": "agua", "frase": "f15" },
-      { "palabra": "mapa", "efecto": "papel", "frase": "f19" },
-      { "palabra": "escribió", "efecto": "pluma", "frase": "f21" },
-      { "palabra": "llegó", "efecto": "pasos", "frase": "f25" },
-      { "palabra": "niño", "efecto": "revelacion", "frase": "f28" },
-      { "palabra": "fama", "efecto": "golpe", "frase": "f30" },
-      { "palabra": "Mito", "efecto": "error", "frase": "f34" },
-      { "palabra": "miles", "efecto": "cifra", "frase": "f36" },
-      { "palabra": "devolvió", "efecto": "ding", "frase": "f37" }
+      {
+        "palabra": "perdida",
+        "efecto": "tension",
+        "frase": "f2"
+      },
+      {
+        "palabra": "Mito",
+        "efecto": "error",
+        "frase": "f6"
+      },
+      {
+        "palabra": "agua",
+        "efecto": "agua",
+        "frase": "f15"
+      },
+      {
+        "palabra": "mapa",
+        "efecto": "papel",
+        "frase": "f19"
+      },
+      {
+        "palabra": "escribió",
+        "efecto": "pluma",
+        "frase": "f21"
+      },
+      {
+        "palabra": "llegó",
+        "efecto": "pasos",
+        "frase": "f25"
+      },
+      {
+        "palabra": "niño",
+        "efecto": "revelacion",
+        "frase": "f28"
+      },
+      {
+        "palabra": "fama",
+        "efecto": "golpe",
+        "frase": "f30"
+      },
+      {
+        "palabra": "Mito",
+        "efecto": "error",
+        "frase": "f34"
+      },
+      {
+        "palabra": "miles",
+        "efecto": "cifra",
+        "frase": "f36"
+      },
+      {
+        "palabra": "devolvió",
+        "efecto": "ding",
+        "frase": "f37"
+      }
     ]
   },
   "miniatura": {
@@ -248,83 +292,2457 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Piénsalo",
+            "lineas": [
+              "¿Descubrir",
+              "donde ya",
+              "vive gente?"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true,
+            "dibujo": "montana",
+            "palabra_dibujo": "lugar"
+          }
+        },
+        "c0-dos": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "nombre": "Quien llega",
+              "rol": "Dice que descubre",
+              "piel": "#f0c8a4",
+              "pelo": "#6a4e34",
+              "peinado": "corto",
+              "sombrero": "ala",
+              "ropa": "#8a7a52",
+              "cuello": "ninguno",
+              "pose": "senalar",
+              "expresion": "sorprendido"
+            },
+            "derecha": {
+              "nombre": "Quien ya vivía",
+              "rol": "Conoce cada camino",
+              "piel": "#b9825a",
+              "pelo": "#1d1512",
+              "peinado": "recogido",
+              "ropa": "#a8452f",
+              "detalle": "#d4a843",
+              "cuello": "ninguno",
+              "pose": "brazos-cruzados",
+              "expresion": "pensativo"
+            }
+          }
+        },
+        "c0-mapa": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74,
+                  -6
+                ],
+                "ancho": 62
+              },
+              {
+                "centro": [
+                  -73.5,
+                  -11.5
+                ],
+                "ancho": 24,
+                "palabra": "montaña",
+                "dur": 1.4
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -79,
+                    9
+                  ],
+                  [
+                    -82,
+                    -1
+                  ],
+                  [
+                    -78,
+                    -8
+                  ],
+                  [
+                    -73,
+                    -12.8
+                  ]
+                ],
+                "estilo": "flecha",
+                "color": "acento",
+                "grosor": 8,
+                "palabra": "explorador",
+                "dur": 1.8
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Una montaña",
+                "lugar": [
+                  -72.55,
+                  -13.16
+                ],
+                "lado": "derecha",
+                "tam": 52,
+                "palabra": "montaña"
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Perú",
+                "lugar": [
+                  -71.5,
+                  -8.2
+                ],
+                "estilo": "titulo",
+                "tam": 62,
+                "en": 0
+              },
+              {
+                "texto": "Océano Pacífico",
+                "lugar": [
+                  -81.5,
+                  -15
+                ],
+                "estilo": "mar",
+                "tam": 34,
+                "palabra": "montaña"
+              }
+            ],
+            "cartela": {
+              "titulo": "1911",
+              "sub": "Un explorador estadounidense",
+              "palabra": "1911"
+            }
+          }
+        },
+        "c0-perdida": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Machu Picchu.png",
+            "pie": "Foto de la expedición de Bingham",
+            "insignia": "El mundo habló de...",
+            "titulo": "Una ciudad perdida",
+            "texto": "Machu Picchu",
+            "palabras": {
+              "titulo": "mundo",
+              "texto": "Machu"
+            }
+          }
+        },
+        "c0-familias": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Pero allá arriba...",
+            "lineas": [
+              "Había familias",
+              "cultivando"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "familias"
+          }
+        },
+        "c0-pared": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Agustín Lizárraga signature on Temple of Three Windows of Machu Picchu.jpg",
+            "pie": "Foto de la expedición de Bingham",
+            "insignia": "En una pared",
+            "titulo": "Alguien dejó su nombre",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "nombre"
+            }
+          }
+        },
+        "c0-hoy": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Hoy te toca participar",
+            "fichas": [
+              {
+                "texto": "Adivinar",
+                "dibujo": "reloj",
+                "palabra": "adivinar"
+              },
+              {
+                "texto": "¿Mito o realidad?",
+                "dibujo": "balanza",
+                "palabra": "votar"
+              },
+              {
+                "texto": "¿Para qué se construyó?",
+                "dibujo": "montana",
+                "palabra": "conocer",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
-        { "id": "f1", "texto": "¿Se puede descubrir un lugar donde ya vive gente? Piénsalo y respóndelo en voz alta.", "interaccion": "pregunta", "pausa_despues": 2.5 },
-        { "id": "f2", "texto": "En 1911, un explorador estadounidense subió una montaña del Perú, y el mundo terminó hablando de una ciudad perdida: Machu Picchu." },
-        { "id": "f3", "texto": "Pero allá arriba había familias cultivando. Alguien había dejado su nombre en una pared. Hoy vas a adivinar, a votar entre mito y realidad y a conocer para qué se construyó." }
+        {
+          "id": "f1",
+          "escena": "c0-pregunta",
+          "texto": "¿Se puede descubrir un lugar donde ya vive gente? Piénsalo y respóndelo en voz alta.",
+          "cortes": [
+            {
+              "escena": "c0-dos",
+              "palabra": 9
+            }
+          ],
+          "interaccion": "pregunta",
+          "pausa_despues": 2.5
+        },
+        {
+          "id": "f2",
+          "escena": "c0-mapa",
+          "texto": "En 1911, un explorador estadounidense subió una montaña del Perú, y el mundo terminó hablando de una ciudad perdida: Machu Picchu.",
+          "cortes": [
+            {
+              "escena": "c0-perdida",
+              "palabra": 10
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "escena": "c0-familias",
+          "texto": "Pero allá arriba había familias cultivando. Alguien había dejado su nombre en una pared. Hoy vas a adivinar, a votar entre mito y realidad y a conocer para qué se construyó.",
+          "cortes": [
+            {
+              "escena": "c0-pared",
+              "palabra": 6
+            },
+            {
+              "escena": "c0-hoy",
+              "palabra": 14
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c1",
       "titulo": "La obra de los incas",
-      "escenas": {},
+      "escenas": {
+        "c1-andes": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74,
+                  -8
+                ],
+                "ancho": 46
+              },
+              {
+                "centro": [
+                  -73,
+                  -12
+                ],
+                "ancho": 18,
+                "palabra": "Andes",
+                "dur": 1.2
+              }
+            ],
+            "montes": {
+              "puntos": [
+                [
+                  -75.4,
+                  -11.4
+                ],
+                [
+                  -74.2,
+                  -12.6
+                ],
+                [
+                  -72.9,
+                  -13.5
+                ],
+                [
+                  -71.4,
+                  -14.2
+                ],
+                [
+                  -70.2,
+                  -15.2
+                ]
+              ],
+              "tam": 74,
+              "palabra": "Andes"
+            },
+            "marcas": [
+              {
+                "texto": "Machu Picchu",
+                "lugar": [
+                  -72.55,
+                  -13.16
+                ],
+                "lado": "derecha",
+                "tam": 54,
+                "palabra": "Andes"
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Perú",
+                "lugar": [
+                  -75.3,
+                  -9.2
+                ],
+                "estilo": "pais",
+                "tam": 62,
+                "en": 0
+              },
+              {
+                "texto": "Océano Pacífico",
+                "lugar": [
+                  -78.6,
+                  -14.6
+                ],
+                "estilo": "mar",
+                "tam": 36,
+                "en": 0
+              }
+            ],
+            "cartela": {
+              "titulo": "Andes del sur",
+              "sub": "Perú",
+              "palabra": "Andes"
+            }
+          }
+        },
+        "c1-altura": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 2400,
+            "antes": "a unos",
+            "unidad": "metros",
+            "rotulo": "de altura, entre selva y neblina",
+            "dibujo": "montana",
+            "palabra_rotulo": "altura"
+          }
+        },
+        "c1-cusco": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -72.3,
+                  -13.25
+                ],
+                "ancho": 2.2
+              }
+            ],
+            "montes": {
+              "puntos": [
+                [
+                  -72.95,
+                  -13
+                ],
+                [
+                  -72.7,
+                  -13.35
+                ],
+                [
+                  -72.4,
+                  -13
+                ],
+                [
+                  -71.75,
+                  -13.15
+                ],
+                [
+                  -71.55,
+                  -13.35
+                ]
+              ],
+              "tam": 70,
+              "en": 0
+            },
+            "marcas": [
+              {
+                "texto": "Machu Picchu",
+                "lugar": [
+                  -72.545,
+                  -13.163
+                ],
+                "lado": "arriba",
+                "tam": 44,
+                "en": 0
+              },
+              {
+                "texto": "Cusco",
+                "lugar": [
+                  -71.967,
+                  -13.517
+                ],
+                "lado": "derecha",
+                "tam": 44,
+                "palabra": "Cusco"
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -72.545,
+                    -13.163
+                  ],
+                  [
+                    -72.26,
+                    -13.31
+                  ],
+                  [
+                    -71.967,
+                    -13.517
+                  ]
+                ],
+                "estilo": "discontinua",
+                "color": "acento",
+                "grosor": 7,
+                "palabra": "ochenta",
+                "dur": 1.2
+              }
+            ],
+            "cartela": {
+              "titulo": "Unos 80 kilómetros",
+              "sub": "Del Cusco, la antigua capital inca",
+              "palabra": "ochenta"
+            }
+          }
+        },
+        "c1-miles": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "¿Mito o realidad?",
+            "lineas": [
+              "¿Hace miles",
+              "de años?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "reloj"
+          }
+        },
+        "c1-voto": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "«Se construyó hace miles de años»",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "balanza",
+                "en": 0.02
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "reloj",
+                "en": 0.3
+              }
+            ]
+          }
+        },
+        "c1-mito": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Respuesta: mito",
+            "lineas": [
+              "Mito: es del",
+              "siglo XV"
+            ],
+            "resalta": 1,
+            "dibujo": "calendario",
+            "palabra_dibujo": "siglo"
+          }
+        },
+        "c1-restos": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 26,
+            "antes": "restos de",
+            "unidad": "personas",
+            "rotulo": "analizados en un estudio de Yale",
+            "dibujo": "documento",
+            "palabra_rotulo": "estudio"
+          }
+        },
+        "c1-uso": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "En uso, aproximadamente",
+            "actual": 0,
+            "palabra_actual": "estuvo",
+            "hitos": [
+              {
+                "anio": "1420",
+                "texto": "Ya estaba en uso"
+              },
+              {
+                "anio": "1530",
+                "texto": "Hasta cerca de esta fecha"
+              },
+              {
+                "anio": "1911",
+                "texto": "Llega Bingham"
+              }
+            ]
+          }
+        },
+        "c1-antes": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 20,
+            "antes": "al menos",
+            "unidad": "años antes",
+            "rotulo": "de lo calculado con textos coloniales",
+            "dibujo": "calendario",
+            "palabra_rotulo": "documentos"
+          }
+        },
+        "c1-hacienda": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Lo que cree la mayoría",
+            "lineas": [
+              "Una hacienda",
+              "real"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "montana",
+            "palabra_dibujo": "hacienda"
+          }
+        },
+        "c1-pachacutec": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "pachacutec",
+            "anios": "Siglo XV",
+            "rol": "Impulsó la gran expansión inca",
+            "palabra_rol": "gobernante"
+          }
+        },
+        "c1-palacio": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Intihuatana in Machu Picchu.jpg",
+            "pie": "La piedra Intihuatana (foto: Alesegura)",
+            "insignia": "Espacios sagrados",
+            "titulo": "Un palacio de campo",
+            "texto": "Con lugares para el culto",
+            "palabras": {
+              "titulo": "especie",
+              "texto": "campo"
+            }
+          }
+        },
+        "c1-cientos": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Cientos",
+            "antes": "unos",
+            "rotulo": "de personas, no un imperio entero",
+            "palabra_rotulo": "imperio"
+          }
+        },
+        "c1-origenes": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -73,
+                  -12.5
+                ],
+                "ancho": 20
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Machu Picchu",
+                "lugar": [
+                  -72.55,
+                  -13.16
+                ],
+                "lado": "abajo",
+                "tam": 52,
+                "en": 0
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -78.2,
+                    -8.2
+                  ],
+                  [
+                    -75.4,
+                    -10.4
+                  ],
+                  [
+                    -72.9,
+                    -12.9
+                  ]
+                ],
+                "estilo": "flecha",
+                "color": "acento",
+                "grosor": 8,
+                "palabra": "llegado",
+                "dur": 1
+              },
+              {
+                "puntos": [
+                  [
+                    -68.8,
+                    -10
+                  ],
+                  [
+                    -70.6,
+                    -11.4
+                  ],
+                  [
+                    -72.2,
+                    -12.9
+                  ]
+                ],
+                "estilo": "flecha",
+                "color": "acento",
+                "grosor": 8,
+                "palabra": "regiones",
+                "dur": 1
+              },
+              {
+                "puntos": [
+                  [
+                    -68.4,
+                    -16.4
+                  ],
+                  [
+                    -70.4,
+                    -15
+                  ],
+                  [
+                    -72.2,
+                    -13.4
+                  ]
+                ],
+                "estilo": "flecha",
+                "color": "acento",
+                "grosor": 8,
+                "palabra": "distintas",
+                "dur": 0.8
+              }
+            ],
+            "cartela": {
+              "titulo": "Quiénes vivían allí",
+              "sub": "Algunas venían de otras regiones"
+            },
+            "fichas": [
+              {
+                "texto": "Atender la casa",
+                "dibujo": "reloj",
+                "palabra": "atender",
+                "lugar": "abajo-izquierda"
+              }
+            ]
+          }
+        },
+        "c1-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Tú qué crees que era?",
+            "fichas": [
+              {
+                "texto": "¿Una fortaleza?",
+                "dibujo": "bandera",
+                "palabra": "fortaleza"
+              },
+              {
+                "texto": "¿Un santuario?",
+                "dibujo": "montana",
+                "palabra": "santuario"
+              },
+              {
+                "texto": "¿Descanso del poder?",
+                "dibujo": "reloj",
+                "palabra": "descanso"
+              }
+            ]
+          }
+        },
+        "c1-piensa": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Tu respuesta",
+            "lineas": [
+              "Piénsalo",
+              "y elige una"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "Piénsalo"
+          }
+        },
+        "c1-fortaleza": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "¿Fortaleza?",
+            "lineas": [
+              "Convence",
+              "poco"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "bandera",
+            "palabra_dibujo": "fortaleza"
+          }
+        },
+        "c1-encaja": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que encaja mejor",
+            "fichas": [
+              {
+                "texto": "Palacio",
+                "dibujo": "montana",
+                "palabra": "palacio",
+                "resalta": true
+              },
+              {
+                "texto": "Templos",
+                "dibujo": "balanza",
+                "palabra": "templos"
+              }
+            ]
+          }
+        },
+        "c1-discute": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Pocos documentos escritos",
+            "lineas": [
+              "Todavía",
+              "se discute"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "documento",
+            "palabra_dibujo": "documentos"
+          }
+        }
+      },
       "frases": [
-        { "id": "f4", "texto": "Machu Picchu está en los Andes del sur del Perú, a unos dos mil cuatrocientos metros de altura, entre montañas cubiertas de selva y neblina. Queda a unos ochenta kilómetros del Cusco, la antigua capital inca." },
-        { "id": "f5", "texto": "¿Mito o realidad? «Machu Picchu se construyó hace miles de años». Piénsalo.", "interaccion": "mito-realidad", "pausa_despues": 2.5 },
-        { "id": "f6", "texto": "Mito. Es del siglo quince. Un estudio de la Universidad de Yale, con restos de veintiséis personas, indica que estuvo en uso entre 1420 y 1530, aproximadamente. Es al menos veinte años antes de lo que se calculaba con los documentos de la época colonial." },
-        { "id": "f7", "texto": "La mayoría de especialistas cree que fue una hacienda real de Pachacútec, el gobernante que impulsó la gran expansión inca. Una especie de palacio de campo, con espacios sagrados." },
-        { "id": "f8", "texto": "Allí no vivía un imperio entero, sino unos cientos de personas, muchas dedicadas a atender la residencia. Algunas habían llegado desde regiones distintas." },
-        { "id": "f9", "texto": "¿Tú qué crees que era? ¿Una fortaleza, un santuario o un lugar de descanso del poder? Piénsalo.", "interaccion": "pregunta", "pausa_despues": 2.5 },
-        { "id": "f10", "texto": "La idea de fortaleza convence poco. Lo del palacio con templos encaja mejor, aunque los documentos escritos son escasos y todavía se discute." }
+        {
+          "id": "f4",
+          "escena": "c1-andes",
+          "texto": "Machu Picchu está en los Andes del sur del Perú, a unos dos mil cuatrocientos metros de altura, entre montañas cubiertas de selva y neblina. Queda a unos ochenta kilómetros del Cusco, la antigua capital inca.",
+          "cortes": [
+            {
+              "escena": "c1-altura",
+              "palabra": 10
+            },
+            {
+              "escena": "c1-cusco",
+              "palabra": 25
+            }
+          ]
+        },
+        {
+          "id": "f5",
+          "escena": "c1-miles",
+          "texto": "¿Mito o realidad? «Machu Picchu se construyó hace miles de años». Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c1-voto",
+              "palabra": 3
+            }
+          ],
+          "interaccion": "mito-realidad",
+          "pausa_despues": 2.5
+        },
+        {
+          "id": "f6",
+          "escena": "c1-mito",
+          "texto": "Mito. Es del siglo quince. Un estudio de la Universidad de Yale, con restos de veintiséis personas, indica que estuvo en uso entre 1420 y 1530, aproximadamente. Es al menos veinte años antes de lo que se calculaba con los documentos de la época colonial.",
+          "cortes": [
+            {
+              "escena": "c1-restos",
+              "palabra": 5
+            },
+            {
+              "escena": "c1-uso",
+              "palabra": 17
+            },
+            {
+              "escena": "c1-antes",
+              "palabra": 27
+            }
+          ]
+        },
+        {
+          "id": "f7",
+          "escena": "c1-hacienda",
+          "texto": "La mayoría de especialistas cree que fue una hacienda real de Pachacútec, el gobernante que impulsó la gran expansión inca. Una especie de palacio de campo, con espacios sagrados.",
+          "cortes": [
+            {
+              "escena": "c1-pachacutec",
+              "palabra": 10
+            },
+            {
+              "escena": "c1-palacio",
+              "palabra": 20
+            }
+          ]
+        },
+        {
+          "id": "f8",
+          "escena": "c1-cientos",
+          "texto": "Allí no vivía un imperio entero, sino unos cientos de personas, muchas dedicadas a atender la residencia. Algunas habían llegado desde regiones distintas.",
+          "cortes": [
+            {
+              "escena": "c1-origenes",
+              "palabra": 11
+            }
+          ]
+        },
+        {
+          "id": "f9",
+          "escena": "c1-opciones",
+          "texto": "¿Tú qué crees que era? ¿Una fortaleza, un santuario o un lugar de descanso del poder? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c1-piensa",
+              "palabra": 16
+            }
+          ],
+          "interaccion": "pregunta",
+          "pausa_despues": 2.5
+        },
+        {
+          "id": "f10",
+          "escena": "c1-fortaleza",
+          "texto": "La idea de fortaleza convence poco. Lo del palacio con templos encaja mejor, aunque los documentos escritos son escasos y todavía se discute.",
+          "cortes": [
+            {
+              "escena": "c1-encaja",
+              "palabra": 6
+            },
+            {
+              "escena": "c1-discute",
+              "palabra": 13
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c2",
       "titulo": "Ingeniería en la montaña",
-      "escenas": {},
+      "escenas": {
+        "c2-desafio": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Construir allí era un desafío",
+            "fichas": [
+              {
+                "texto": "Cresta empinada",
+                "dibujo": "montana",
+                "palabra": "cresta"
+              },
+              {
+                "texto": "Mucha lluvia",
+                "dibujo": "lluvia",
+                "palabra": "lluvia"
+              },
+              {
+                "texto": "Piedra por todas partes",
+                "dibujo": "derrumbe",
+                "palabra": "piedra"
+              }
+            ]
+          }
+        },
+        "c2-sin-plano": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Machu Picchu.png",
+            "pie": "Foto de la expedición de Bingham",
+            "insignia": "Había que levantar",
+            "titulo": "Casas, templos y caminos",
+            "texto": "Donde casi no existía suelo plano",
+            "marca": {
+              "x": 0.36,
+              "y": 0.72,
+              "r": 0.14,
+              "palabra": "casas"
+            },
+            "palabras": {
+              "titulo": "casas",
+              "texto": "donde"
+            }
+          }
+        },
+        "c2-granito": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "El material",
+            "lineas": [
+              "Granito",
+              "del lugar"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "granito"
+          }
+        },
+        "c2-muros": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "En los muros más finos",
+            "fichas": [
+              {
+                "texto": "Bloques que encajan",
+                "dibujo": "montana",
+                "palabra": "bloques"
+              },
+              {
+                "texto": "Sin mortero a la vista",
+                "dibujo": "derrumbe",
+                "palabra": "sin",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-ventanas": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Agustín Lizárraga signature on Temple of Three Windows of Machu Picchu.jpg",
+            "pie": "Templo de las Tres Ventanas (foto de Bingham)",
+            "insignia": "Puertas y ventanas",
+            "titulo": "Más estrechas arriba",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "estrechan"
+            }
+          }
+        },
+        "c2-canteras": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿De dónde salió tanta piedra?",
+            "fichas": [
+              {
+                "texto": "Canteras",
+                "dibujo": "derrumbe",
+                "palabra": "parte",
+                "resalta": true
+              },
+              {
+                "texto": "En el mismo lugar",
+                "dibujo": "montana",
+                "palabra": "canteras"
+              }
+            ]
+          }
+        },
+        "c2-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Adivina",
+            "lineas": [
+              "¿Para qué",
+              "las terrazas?"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "terrazas"
+          }
+        },
+        "c2-terrazas": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Machu Picchu, Perú, 2015-07-30, DD 49.JPG",
+            "pie": "Las terrazas escalonadas, hoy (foto: Diego Delso)",
+            "insignia": "Mira bien",
+            "titulo": "¿Para qué servían?",
+            "lado": "derecha",
+            "marca": {
+              "x": 0.32,
+              "y": 0.34,
+              "r": 0.13,
+              "palabra": "terrazas"
+            },
+            "palabras": {
+              "titulo": "Piénsalo"
+            }
+          }
+        },
+        "c2-sostener": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Para cultivar, sí",
+            "lineas": [
+              "Y para sostener",
+              "la montaña"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "montana",
+            "palabra_dibujo": "sostener"
+          }
+        },
+        "c2-capas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La lluvia pasa sin deslizar el terreno",
+            "fichas": [
+              {
+                "texto": "Piedra y arena",
+                "dibujo": "derrumbe",
+                "palabra": "piedra"
+              },
+              {
+                "texto": "Y tierra",
+                "dibujo": "montana",
+                "palabra": "tierra"
+              },
+              {
+                "texto": "Pasa la lluvia",
+                "dibujo": "lluvia",
+                "palabra": "lluvia",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-canal": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "manantial",
+                "palabra": "un"
+              },
+              {
+                "texto": "canal",
+                "palabra": "hasta"
+              },
+              {
+                "texto": "fuentes",
+                "palabra": "fuentes"
+              }
+            ]
+          }
+        },
+        "c2-agua": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El trabajo del agua",
+            "fichas": [
+              {
+                "texto": "Traerla",
+                "dibujo": "montana",
+                "palabra": "traer"
+              },
+              {
+                "texto": "Repartirla",
+                "dibujo": "balanza",
+                "palabra": "repartirla"
+              },
+              {
+                "texto": "Sacar la lluvia rápido",
+                "dibujo": "lluvia",
+                "palabra": "caía",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-cuantos": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "?",
+            "antes": "en sus muros",
+            "unidad": "desagües",
+            "rotulo": "salidas que hallaron los ingenieros",
+            "dibujo": "lluvia"
+          }
+        },
+        "c2-numero": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "¿Cuántos desagües?",
+            "lineas": [
+              "Piensa en",
+              "un número"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "número"
+          }
+        },
+        "c2-cifra": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 130,
+            "antes": "cerca de",
+            "unidad": "desagües",
+            "rotulo": "salidas de agua en sus muros",
+            "dibujo": "lluvia",
+            "palabra_rotulo": "Cerca"
+          }
+        },
+        "c2-bajo": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Gran parte del trabajo",
+            "lineas": [
+              "Está donde",
+              "no se ve:",
+              "bajo los pies"
+            ],
+            "resalta": 2,
+            "dibujo": "lluvia",
+            "palabra_dibujo": "donde"
+          }
+        }
+      },
       "frases": [
-        { "id": "f11", "texto": "Construir allí era un desafío: una cresta empinada, mucha lluvia y piedra por todas partes. Había que levantar casas, templos y caminos donde casi no existía suelo plano." },
-        { "id": "f12", "texto": "Los incas aprovecharon el granito del lugar. En los muros más finos, los bloques encajan sin mortero a la vista, y puertas y ventanas se estrechan hacia arriba. Buena parte de esa piedra salió de canteras en el mismo lugar." },
-        { "id": "f13", "texto": "Adivina para qué servían las terrazas escalonadas que rodean la ciudad. Piénsalo.", "interaccion": "adivina", "pausa_despues": 3 },
-        { "id": "f14", "texto": "Para cultivar, sí, pero también para sostener la montaña. Tienen capas de piedra, arena y tierra que dejan pasar la lluvia sin que el terreno se deslice." },
-        { "id": "f15", "texto": "Además, un canal traía agua de un manantial hasta una serie de fuentes, una debajo de otra. Había que traer el agua, repartirla y, cuando caía del cielo, sacarla rápido." },
-        { "id": "f16", "texto": "¿Cuántas salidas de desagüe crees que encontraron los ingenieros en sus muros? Piensa en un número.", "interaccion": "revela-cifra", "pausa_despues": 2.5 },
-        { "id": "f17", "texto": "Cerca de ciento treinta. Buena parte del trabajo de Machu Picchu está donde no se ve: bajo los pies." }
+        {
+          "id": "f11",
+          "escena": "c2-desafio",
+          "texto": "Construir allí era un desafío: una cresta empinada, mucha lluvia y piedra por todas partes. Había que levantar casas, templos y caminos donde casi no existía suelo plano.",
+          "cortes": [
+            {
+              "escena": "c2-sin-plano",
+              "palabra": 15
+            }
+          ]
+        },
+        {
+          "id": "f12",
+          "escena": "c2-granito",
+          "texto": "Los incas aprovecharon el granito del lugar. En los muros más finos, los bloques encajan sin mortero a la vista, y puertas y ventanas se estrechan hacia arriba. Buena parte de esa piedra salió de canteras en el mismo lugar.",
+          "cortes": [
+            {
+              "escena": "c2-muros",
+              "palabra": 7
+            },
+            {
+              "escena": "c2-ventanas",
+              "palabra": 20
+            },
+            {
+              "escena": "c2-canteras",
+              "palabra": 28
+            }
+          ]
+        },
+        {
+          "id": "f13",
+          "escena": "c2-adivina",
+          "texto": "Adivina para qué servían las terrazas escalonadas que rodean la ciudad. Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c2-terrazas",
+              "palabra": 11
+            }
+          ],
+          "interaccion": "adivina",
+          "pausa_despues": 3
+        },
+        {
+          "id": "f14",
+          "escena": "c2-sostener",
+          "texto": "Para cultivar, sí, pero también para sostener la montaña. Tienen capas de piedra, arena y tierra que dejan pasar la lluvia sin que el terreno se deslice.",
+          "cortes": [
+            {
+              "escena": "c2-capas",
+              "palabra": 9
+            }
+          ]
+        },
+        {
+          "id": "f15",
+          "escena": "c2-canal",
+          "texto": "Además, un canal traía agua de un manantial hasta una serie de fuentes, una debajo de otra. Había que traer el agua, repartirla y, cuando caía del cielo, sacarla rápido.",
+          "cortes": [
+            {
+              "escena": "c2-agua",
+              "palabra": 17
+            }
+          ]
+        },
+        {
+          "id": "f16",
+          "escena": "c2-cuantos",
+          "texto": "¿Cuántas salidas de desagüe crees que encontraron los ingenieros en sus muros? Piensa en un número.",
+          "cortes": [
+            {
+              "escena": "c2-numero",
+              "palabra": 12
+            }
+          ],
+          "interaccion": "revela-cifra",
+          "pausa_despues": 2.5
+        },
+        {
+          "id": "f17",
+          "escena": "c2-cifra",
+          "texto": "Cerca de ciento treinta. Buena parte del trabajo de Machu Picchu está donde no se ve: bajo los pies.",
+          "cortes": [
+            {
+              "escena": "c2-bajo",
+              "palabra": 7
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c3",
       "titulo": "Los que ya sabían",
-      "escenas": {},
+      "escenas": {
+        "c3-abandono": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -75.5,
+                  -11
+                ],
+                "ancho": 24
+              },
+              {
+                "centro": [
+                  -74.2,
+                  -12.4
+                ],
+                "ancho": 12,
+                "en": 0.12,
+                "dur": 1.8
+              }
+            ],
+            "montes": {
+              "puntos": [
+                [
+                  -78.3,
+                  -7.2
+                ],
+                [
+                  -77.2,
+                  -9.4
+                ],
+                [
+                  -75.6,
+                  -11.6
+                ],
+                [
+                  -73.6,
+                  -13.9
+                ],
+                [
+                  -71.2,
+                  -14.9
+                ]
+              ],
+              "tam": 34,
+              "en": 0.05
+            },
+            "rotulos": [
+              {
+                "texto": "Océano Pacífico",
+                "lugar": [
+                  -77.9,
+                  -14
+                ],
+                "estilo": "mar",
+                "tam": 34,
+                "en": 0
+              },
+              {
+                "texto": "PERÚ",
+                "lugar": [
+                  -73.6,
+                  -10.6
+                ],
+                "estilo": "pais",
+                "tam": 60,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Machu Picchu",
+                "lugar": [
+                  -72.545,
+                  -13.163
+                ],
+                "lado": "arriba",
+                "tam": 46,
+                "en": 0.25
+              },
+              {
+                "texto": "Cusco",
+                "lugar": [
+                  -71.967,
+                  -13.532
+                ],
+                "lado": "derecha",
+                "tam": 46,
+                "en": 0.35
+              }
+            ],
+            "cartela": {
+              "titulo": "Se cree que se abandonó",
+              "sub": "En la época de la conquista española",
+              "palabra": "lugar"
+            }
+          }
+        },
+        "c3-memoria": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Cubierto, pero no olvidado",
+            "fichas": [
+              {
+                "texto": "La vegetación creció",
+                "dibujo": "montana",
+                "palabra": "vegetación"
+              },
+              {
+                "texto": "La memoria local siguió",
+                "dibujo": "reloj",
+                "palabra": "pero",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-mapa1874": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Hermann Göhring, alemán",
+            "lineas": [
+              "Un mapa",
+              "de 1874"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "mapa"
+          }
+        },
+        "c3-cerros": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Dos nombres en el mapa de 1874",
+            "fichas": [
+              {
+                "texto": "Machu Picchu",
+                "dibujo": "montana",
+                "palabra": "Machu",
+                "resalta": true
+              },
+              {
+                "texto": "Huayna Picchu",
+                "dibujo": "montana",
+                "palabra": "Huayna"
+              }
+            ]
+          }
+        },
+        "c3-papel": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "No era un plano de las ruinas",
+            "todo_al_inicio": true,
+            "lineas": [
+              "La montaña ya",
+              "tenía nombre",
+              "en el papel"
+            ],
+            "resalta": 1,
+            "dibujo": "pluma",
+            "palabra_dibujo": "nombre"
+          }
+        },
+        "c3-julio": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Un agricultor",
+              "cusqueño"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Julio",
+              "numero": "14",
+              "abajo": "1902",
+              "lado": "izquierda",
+              "palabra": "catorce"
+            }
+          }
+        },
+        "c3-lizarraga": {
+          "plantilla": "personaje",
+          "datos": {
+            "anios": "1902",
+            "personaje": "lizarraga",
+            "pose": "senalar",
+            "rol": "Recorrió las ruinas buscando dónde sembrar",
+            "palabra_rol": "recorrió"
+          }
+        },
+        "c3-carbon": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Con carbón",
+            "lineas": [
+              "Su apellido",
+              "y el año"
+            ],
+            "resalta": 1,
+            "dibujo": "pluma",
+            "palabra_dibujo": "escribió"
+          }
+        },
+        "c3-firma": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Agustín Lizárraga signature on Temple of Three Windows of Machu Picchu.jpg",
+            "pie": "La inscripción, en foto de Hiram Bingham",
+            "insignia": "1902",
+            "titulo": "En una piedra",
+            "texto": "Del Templo de las Tres Ventanas",
+            "palabras": {
+              "titulo": "piedra",
+              "texto": "Templo"
+            }
+          }
+        },
+        "c3-siglos": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Nueve años antes de la fecha famosa",
+            "actual": 1,
+            "palabra_actual": "faltaban",
+            "hitos": [
+              {
+                "anio": "s. XVI",
+                "texto": "La conquista española",
+                "palabra": "Habían"
+              },
+              {
+                "anio": "1902",
+                "texto": "Lizárraga deja su nombre",
+                "palabra": "siglos"
+              },
+              {
+                "anio": "1911",
+                "texto": "La fecha que se volvió famosa",
+                "palabra": "nueve"
+              }
+            ]
+          }
+        },
+        "c3-familias": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "nombre": "Familia Recharte",
+              "rol": "Vivían allí en 1911",
+              "piel": "#b9825a",
+              "pelo": "#1d1512",
+              "peinado": "largo",
+              "sombrero": "ala",
+              "ropa": "#a8452f",
+              "detalle": "#efe6cf",
+              "cuello": "ninguno",
+              "expresion": "sonrisa",
+              "pose": "saludar"
+            },
+            "derecha": {
+              "nombre": "Familia Álvarez",
+              "rol": "Cultivaban junto a las ruinas",
+              "piel": "#c9946a",
+              "pelo": "#2a1d16",
+              "peinado": "corto",
+              "sombrero": "ala",
+              "ropa": "#3f5c4a",
+              "detalle": "#d4a843",
+              "cuello": "ninguno",
+              "expresion": "sonrisa",
+              "pose": "jarras"
+            }
+          }
+        },
+        "c3-terrazas": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Machu Picchu.png",
+            "pie": "Foto de la expedición de Bingham",
+            "insignia": "1911",
+            "titulo": "Terrazas en uso",
+            "texto": "Sembraban allí y bebían de un canal inca",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "cultivaban",
+              "texto": "terrazas"
+            }
+          }
+        },
+        "c3-nada": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Para las familias del lugar",
+            "lineas": [
+              "No había nada",
+              "que descubrir"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "nada"
+          }
+        }
+      },
       "frases": [
-        { "id": "f18", "texto": "Se cree que el lugar se abandonó en la época de la conquista española. La vegetación creció, pero no desapareció de la memoria local." },
-        { "id": "f19", "texto": "En 1874, un mapa del alemán Hermann Göhring ya mostraba los nombres de los cerros Machu Picchu y Huayna Picchu. No era un plano de las ruinas, pero la montaña ya tenía nombre en el papel." },
-        { "id": "f20", "texto": "Y el catorce de julio de 1902, un agricultor cusqueño, Agustín Lizárraga, recorrió las ruinas buscando tierras para sembrar." },
-        { "id": "f21", "texto": "Antes de irse, escribió con carbón su apellido y el año en una piedra del Templo de las Tres Ventanas. Habían pasado casi cuatro siglos desde la conquista, y faltaban nueve años para la fecha que se volvió famosa." },
-        { "id": "f22", "texto": "Y en 1911 las familias Recharte y Álvarez vivían allí cerca de las ruinas y cultivaban sus antiguas terrazas, bebiendo agua de un canal inca. Para ellas no había nada que descubrir: era el lugar donde sembraban y vivían." }
+        {
+          "id": "f18",
+          "escena": "c3-abandono",
+          "texto": "Se cree que el lugar se abandonó en la época de la conquista española. La vegetación creció, pero no desapareció de la memoria local.",
+          "cortes": [
+            {
+              "escena": "c3-memoria",
+              "palabra": 14
+            }
+          ]
+        },
+        {
+          "id": "f19",
+          "escena": "c3-mapa1874",
+          "texto": "En 1874, un mapa del alemán Hermann Göhring ya mostraba los nombres de los cerros Machu Picchu y Huayna Picchu. No era un plano de las ruinas, pero la montaña ya tenía nombre en el papel.",
+          "cortes": [
+            {
+              "escena": "c3-cerros",
+              "palabra": 10
+            },
+            {
+              "escena": "c3-papel",
+              "palabra": 20
+            }
+          ]
+        },
+        {
+          "id": "f20",
+          "escena": "c3-julio",
+          "texto": "Y el catorce de julio de 1902, un agricultor cusqueño, Agustín Lizárraga, recorrió las ruinas buscando tierras para sembrar.",
+          "cortes": [
+            {
+              "escena": "c3-lizarraga",
+              "palabra": 10
+            }
+          ]
+        },
+        {
+          "id": "f21",
+          "escena": "c3-carbon",
+          "texto": "Antes de irse, escribió con carbón su apellido y el año en una piedra del Templo de las Tres Ventanas. Habían pasado casi cuatro siglos desde la conquista, y faltaban nueve años para la fecha que se volvió famosa.",
+          "cortes": [
+            {
+              "escena": "c3-firma",
+              "palabra": 12
+            },
+            {
+              "escena": "c3-siglos",
+              "palabra": 20
+            }
+          ]
+        },
+        {
+          "id": "f22",
+          "escena": "c3-familias",
+          "texto": "Y en 1911 las familias Recharte y Álvarez vivían allí cerca de las ruinas y cultivaban sus antiguas terrazas, bebiendo agua de un canal inca. Para ellas no había nada que descubrir: era el lugar donde sembraban y vivían.",
+          "cortes": [
+            {
+              "escena": "c3-terrazas",
+              "palabra": 14
+            },
+            {
+              "escena": "c3-nada",
+              "palabra": 25
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c4",
       "titulo": "La llegada de Bingham",
-      "escenas": {},
+      "escenas": {
+        "c4-bingham": {
+          "plantilla": "personaje",
+          "datos": {
+            "anios": "1911",
+            "personaje": "bingham",
+            "pose": "jarras",
+            "rol": "Profesor de la Universidad de Yale",
+            "palabra_rol": "profesor"
+          }
+        },
+        "c4-vilcabamba": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "El último refugio inca",
+            "lineas": [
+              "Buscaba",
+              "Vilcabamba"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "refugio"
+          }
+        },
+        "c4-cronicas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que movía a Bingham",
+            "fichas": [
+              {
+                "texto": "Historia de América Latina",
+                "dibujo": "documento",
+                "palabra": "historia"
+              },
+              {
+                "texto": "Un lugar de las crónicas",
+                "dibujo": "pluma",
+                "palabra": "encontrar",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-arteaga": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "arteaga",
+              "pose": "senalar"
+            },
+            "derecha": {
+              "personaje": "bingham",
+              "rol": "Buscaba ruinas incas",
+              "pose": "pensar",
+              "expresion": "sorprendido"
+            }
+          }
+        },
+        "c4-fecha": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Bingham llegó",
+              "hasta arriba"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Julio",
+              "numero": "24",
+              "abajo": "1911",
+              "lado": "derecha",
+              "palabra": "veinticuatro"
+            }
+          }
+        },
+        "c4-subida": {
+          "plantilla": "personaje",
+          "datos": {
+            "anios": "1911",
+            "personaje": "arteaga",
+            "pose": "senalar",
+            "rol": "Subió con él. En las ruinas, otro guía",
+            "palabra_rol": "acompañó"
+          }
+        },
+        "c4-adivina": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Adivina: ¿quién fue el otro guía?",
+            "fichas": [
+              {
+                "texto": "Un militar",
+                "dibujo": "canon",
+                "palabra": "militar"
+              },
+              {
+                "texto": "Un profesor",
+                "dibujo": "documento",
+                "palabra": "profesor"
+              },
+              {
+                "texto": "Alguien mucho más joven",
+                "dibujo": "reloj",
+                "palabra": "joven"
+              }
+            ]
+          }
+        },
+        "c4-piensa": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuál es",
+              "tu respuesta?"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": 0.2,
+            "todo_al_inicio": true
+          }
+        },
+        "c4-nino": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El otro guía",
+            "fichas": [
+              {
+                "texto": "Un niño",
+                "dibujo": "reloj",
+                "palabra": "niño",
+                "resalta": true
+              },
+              {
+                "texto": "De una familia del lugar",
+                "dibujo": "montana",
+                "palabra": "familias"
+              }
+            ]
+          }
+        },
+        "c4-pablito": {
+          "plantilla": "personaje",
+          "datos": {
+            "anios": "1911",
+            "personaje": "pablito",
+            "pose": "saludar",
+            "rol": "Él sabía por dónde caminar",
+            "palabra_rol": "visitantes"
+          }
+        },
+        "c4-diario": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Agustín Lizárraga signature on Temple of Three Windows of Machu Picchu.jpg",
+            "pie": "Inscripción de Lizárraga (foto de Bingham)",
+            "insignia": "En su diario",
+            "titulo": "Bingham la vio",
+            "texto": "Anotó que Lizárraga era el descubridor",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "vio",
+              "texto": "anotó"
+            }
+          }
+        },
+        "c4-borrada": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Pero después",
+            "lineas": [
+              "La hizo",
+              "borrar"
+            ],
+            "resalta": 1,
+            "dibujo": "pluma",
+            "palabra_dibujo": "borrarla"
+          }
+        },
+        "c4-regreso": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Machu Picchu.png",
+            "pie": "Foto de la expedición de Bingham",
+            "insignia": "Nuevas expediciones",
+            "titulo": "Limpió y fotografió",
+            "texto": "Volvió en 1912, 1914 y 1915",
+            "palabras": {
+              "titulo": "nuevas",
+              "texto": "expediciones"
+            }
+          }
+        },
+        "c4-natgeo": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Abril de 1913",
+            "lineas": [
+              "National",
+              "Geographic"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "publicó"
+          }
+        },
+        "c4-libro": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1948",
+            "antes": "Años después",
+            "rotulo": "Su libro de la ciudad perdida fue un éxito",
+            "dibujo": "documento",
+            "palabra_rotulo": "libro"
+          }
+        }
+      },
       "frases": [
-        { "id": "f23", "texto": "Entonces apareció Hiram Bingham, profesor de la Universidad de Yale. Buscaba Vilcabamba, el último refugio de los incas que resistieron a los españoles. Enseñaba historia de América Latina y quería encontrar un lugar del que hablaban las crónicas." },
-        { "id": "f24", "texto": "En el valle, un agricultor llamado Melchor Arteaga le habló de unas ruinas en lo alto." },
-        { "id": "f25", "texto": "El veinticuatro de julio de 1911, Bingham llegó hasta arriba." },
-        { "id": "f26", "texto": "Arteaga lo acompañó cerro arriba. Pero para recorrer las ruinas entre la maleza hizo falta otro guía." },
-        { "id": "f27", "texto": "Adivina quién fue. ¿Un militar, un profesor o alguien mucho más joven? Piénsalo.", "interaccion": "adivina", "pausa_despues": 3 },
-        { "id": "f28", "texto": "Fue un niño de una de las familias del lugar, conocido como Pablito Recharte. Mientras los visitantes se abrían paso, él sabía por dónde caminar." },
-        { "id": "f29", "texto": "Bingham vio la inscripción de Lizárraga, y hasta anotó en su diario que él era el descubridor. Pero después hizo borrarla, y en sus relatos le fue quitando protagonismo." },
-        { "id": "f30", "texto": "Regresó con nuevas expediciones, limpió y fotografió el sitio, y en 1913 National Geographic publicó su historia. La fama fue inmediata. Años después, en 1948, su libro sobre la ciudad perdida de los incas fue un éxito de ventas." }
+        {
+          "id": "f23",
+          "escena": "c4-bingham",
+          "texto": "Entonces apareció Hiram Bingham, profesor de la Universidad de Yale. Buscaba Vilcabamba, el último refugio de los incas que resistieron a los españoles. Enseñaba historia de América Latina y quería encontrar un lugar del que hablaban las crónicas.",
+          "cortes": [
+            {
+              "escena": "c4-vilcabamba",
+              "palabra": 10
+            },
+            {
+              "escena": "c4-cronicas",
+              "palabra": 23
+            }
+          ]
+        },
+        {
+          "id": "f24",
+          "escena": "c4-arteaga",
+          "texto": "En el valle, un agricultor llamado Melchor Arteaga le habló de unas ruinas en lo alto."
+        },
+        {
+          "id": "f25",
+          "escena": "c4-fecha",
+          "texto": "El veinticuatro de julio de 1911, Bingham llegó hasta arriba."
+        },
+        {
+          "id": "f26",
+          "escena": "c4-subida",
+          "texto": "Arteaga lo acompañó cerro arriba. Pero para recorrer las ruinas entre la maleza hizo falta otro guía."
+        },
+        {
+          "id": "f27",
+          "escena": "c4-adivina",
+          "texto": "Adivina quién fue. ¿Un militar, un profesor o alguien mucho más joven? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c4-piensa",
+              "palabra": "fin"
+            }
+          ],
+          "interaccion": "adivina",
+          "pausa_despues": 3
+        },
+        {
+          "id": "f28",
+          "escena": "c4-nino",
+          "texto": "Fue un niño de una de las familias del lugar, conocido como Pablito Recharte. Mientras los visitantes se abrían paso, él sabía por dónde caminar.",
+          "cortes": [
+            {
+              "escena": "c4-pablito",
+              "palabra": 10
+            }
+          ]
+        },
+        {
+          "id": "f29",
+          "escena": "c4-diario",
+          "texto": "Bingham vio la inscripción de Lizárraga, y hasta anotó en su diario que él era el descubridor. Pero después hizo borrarla, y en sus relatos le fue quitando protagonismo.",
+          "cortes": [
+            {
+              "escena": "c4-borrada",
+              "palabra": 17
+            }
+          ]
+        },
+        {
+          "id": "f30",
+          "escena": "c4-regreso",
+          "texto": "Regresó con nuevas expediciones, limpió y fotografió el sitio, y en 1913 National Geographic publicó su historia. La fama fue inmediata. Años después, en 1948, su libro sobre la ciudad perdida de los incas fue un éxito de ventas.",
+          "cortes": [
+            {
+              "escena": "c4-natgeo",
+              "palabra": 9
+            },
+            {
+              "escena": "c4-libro",
+              "palabra": 21
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c5",
       "titulo": "La ciudad que no era",
-      "escenas": {},
+      "escenas": {
+        "c5-sostuvo": {
+          "plantilla": "personaje",
+          "datos": {
+            "anios": "1911",
+            "personaje": "bingham",
+            "pose": "discurso",
+            "rol": "Dijo que era la última capital inca",
+            "palabra_rol": "sostuvo"
+          }
+        },
+        "c5-espiritu": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Hiram Bingham at Espiritu Pampa ruins 1911.jpg",
+            "pie": "Bingham en Espíritu Pampa (1911)",
+            "insignia": "1911",
+            "titulo": "Otras ruinas",
+            "texto": "En la selva: Espíritu Pampa",
+            "palabras": {
+              "titulo": "otras",
+              "texto": "selva"
+            }
+          }
+        },
+        "c5-voto": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Machu Picchu fue Vilcabamba?",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "balanza",
+                "palabra": "Mito"
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "montana",
+                "palabra": "realidad"
+              }
+            ]
+          }
+        },
+        "c5-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Veredicto",
+            "todo_al_inicio": true,
+            "lineas": [
+              "Es un",
+              "MITO"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": 0.2
+          }
+        },
+        "c5-mapa": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -72.9,
+                  -13
+                ],
+                "ancho": 4.6
+              },
+              {
+                "centro": [
+                  -72.9,
+                  -13
+                ],
+                "ancho": 4,
+                "en": 0.3,
+                "dur": 2.5
+              }
+            ],
+            "montes": {
+              "puntos": [
+                [
+                  -74.4,
+                  -13.9
+                ],
+                [
+                  -73.4,
+                  -13.6
+                ],
+                [
+                  -72.4,
+                  -14
+                ],
+                [
+                  -71.4,
+                  -14.3
+                ]
+              ],
+              "tam": 40,
+              "en": 0.05
+            },
+            "marcas": [
+              {
+                "texto": "Machu Picchu",
+                "lugar": [
+                  -72.545,
+                  -13.163
+                ],
+                "lado": "derecha",
+                "tam": 40,
+                "en": 0
+              },
+              {
+                "texto": "Espíritu Pampa",
+                "lugar": [
+                  -73.207,
+                  -12.902
+                ],
+                "lado": "izquierda",
+                "tam": 40,
+                "palabra": "Espíritu"
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -72.545,
+                    -13.163
+                  ],
+                  [
+                    -72.9,
+                    -13.1
+                  ],
+                  [
+                    -73.207,
+                    -12.902
+                  ]
+                ],
+                "estilo": "discontinua",
+                "color": "acento",
+                "palabra": "verdadera",
+                "dur": 1.2
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "SELVA",
+                "lugar": [
+                  -72.4,
+                  -12.5
+                ],
+                "estilo": "pais",
+                "tam": 54,
+                "en": 0
+              },
+              {
+                "texto": "ANDES",
+                "lugar": [
+                  -72.2,
+                  -13.75
+                ],
+                "estilo": "pais",
+                "tam": 44,
+                "en": 0
+              }
+            ],
+            "cartela": {
+              "titulo": "La verdadera Vilcabamba",
+              "sub": "Gene Savoy, 1964: Espíritu Pampa",
+              "palabra": "Gene"
+            }
+          }
+        },
+        "c5-1572": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1572",
+            "antes": "hasta",
+            "rotulo": "resistieron allí los gobernantes incas",
+            "dibujo": "reloj"
+          }
+        },
+        "c5-disputa": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Otra disputa",
+            "lineas": [
+              "¿Qué pasó con",
+              "lo que sacó",
+              "de la tierra?"
+            ],
+            "resalta": 2,
+            "dibujo": "derrumbe",
+            "palabra_dibujo": "disputa"
+          }
+        },
+        "c5-miles": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Miles",
+            "rotulo": "de piezas, a la Universidad de Yale",
+            "dibujo": "documento",
+            "palabra_rotulo": "piezas"
+          }
+        },
+        "c5-pidio": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Durante décadas",
+            "lineas": [
+              "El Perú pidió",
+              "que volvieran"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "Perú"
+          }
+        },
+        "c5-acuerdo": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "El regreso de las piezas",
+            "actual": 2,
+            "palabra_actual": "devolvió",
+            "hitos": [
+              {
+                "anio": "1911-1915",
+                "texto": "Las expediciones de Bingham"
+              },
+              {
+                "anio": "2010",
+                "texto": "Yale y el Perú llegan a un acuerdo",
+                "palabra": "2010"
+              },
+              {
+                "anio": "2011",
+                "texto": "Yale empieza a devolverlas",
+                "palabra": "2011"
+              }
+            ]
+          }
+        },
+        "c5-cusco": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -75.5,
+                  -11
+                ],
+                "ancho": 22
+              },
+              {
+                "centro": [
+                  -73.8,
+                  -12.6
+                ],
+                "ancho": 12,
+                "en": 0.05,
+                "dur": 1.4
+              }
+            ],
+            "montes": {
+              "puntos": [
+                [
+                  -78.3,
+                  -7.2
+                ],
+                [
+                  -77.2,
+                  -9.4
+                ],
+                [
+                  -75.6,
+                  -11.6
+                ],
+                [
+                  -73.6,
+                  -13.9
+                ],
+                [
+                  -71.2,
+                  -14.9
+                ]
+              ],
+              "tam": 34,
+              "en": 0.05
+            },
+            "rotulos": [
+              {
+                "texto": "Océano Pacífico",
+                "lugar": [
+                  -77.9,
+                  -14
+                ],
+                "estilo": "mar",
+                "tam": 34,
+                "en": 0
+              },
+              {
+                "texto": "PERÚ",
+                "lugar": [
+                  -73.6,
+                  -10.6
+                ],
+                "estilo": "pais",
+                "tam": 60,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Cusco",
+                "lugar": [
+                  -71.967,
+                  -13.532
+                ],
+                "lado": "derecha",
+                "tam": 52,
+                "en": 0.1
+              }
+            ],
+            "cartela": {
+              "titulo": "Hoy, en el Cusco",
+              "sub": "Casa Concha, con la universidad local",
+              "en": 0.02
+            }
+          }
+        },
+        "c5-unesco": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "UNESCO",
+            "lineas": [
+              "Patrimonio",
+              "Mundial desde",
+              "1983"
+            ],
+            "resalta": 2,
+            "dibujo": "montana",
+            "palabra_dibujo": "Mundial"
+          }
+        },
+        "c5-maravilla": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Machu Picchu, Perú, 2015-07-30, DD 49.JPG",
+            "pie": "Machu Picchu hoy (Diego Delso, CC BY-SA)",
+            "insignia": "2007",
+            "titulo": "Nueva maravilla",
+            "texto": "Una de las nuevas siete del mundo",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "eligieron",
+              "texto": "siete"
+            }
+          }
+        },
+        "c5-nunca": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Perdida para los libros, quizá",
+            "lineas": [
+              "Para quienes",
+              "vivían allí,",
+              "nunca"
+            ],
+            "resalta": 2
+          }
+        },
+        "c5-repaso-a": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "siglo XV",
+                "palabra": "Repaso"
+              },
+              {
+                "texto": "1874: mapa",
+                "palabra": "1874"
+              },
+              {
+                "texto": "1902",
+                "palabra": "1902"
+              }
+            ]
+          }
+        },
+        "c5-repaso-b": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Repaso: ¿cuántas recordabas?",
+            "actual": 4,
+            "palabra_actual": "2011",
+            "hitos": [
+              {
+                "anio": "s. XV",
+                "texto": "La obra inca"
+              },
+              {
+                "anio": "1874",
+                "texto": "El mapa"
+              },
+              {
+                "anio": "1902",
+                "texto": "Lizárraga"
+              },
+              {
+                "anio": "1911",
+                "texto": "Bingham"
+              },
+              {
+                "anio": "2011",
+                "texto": "Vuelven las piezas"
+              }
+            ]
+          }
+        },
+        "c5-comenta": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Quién merece el título? Comenta",
+            "fichas": [
+              {
+                "texto": "Lizárraga",
+                "dibujo": "pluma",
+                "palabra": "quién"
+              },
+              {
+                "texto": "Las familias",
+                "dibujo": "montana",
+                "palabra": "darías"
+              },
+              {
+                "texto": "Bingham",
+                "dibujo": "documento",
+                "palabra": "descubridor"
+              },
+              {
+                "texto": "Nadie",
+                "dibujo": "balanza",
+                "palabra": "nadie",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
-        { "id": "f31", "texto": "Bingham sostuvo que Machu Picchu era aquella última capital inca que buscaba, y popularizó la idea de la ciudad perdida." },
-        { "id": "f32", "texto": "Curiosamente, en 1911 también había pasado por otras ruinas en la selva, en Espíritu Pampa." },
-        { "id": "f33", "texto": "¿Mito o realidad? «Machu Picchu fue Vilcabamba, el último refugio inca». Vota.", "interaccion": "mito-realidad", "pausa_despues": 2.5 },
-        { "id": "f34", "texto": "Mito. Investigaciones posteriores, como las de Gene Savoy en 1964, apuntaron a Espíritu Pampa como la verdadera Vilcabamba. Allí los gobernantes incas resistieron hasta 1572." },
-        { "id": "f35", "texto": "Y hubo otra disputa. ¿Qué pasó con lo que Bingham desenterró? Piénsalo.", "interaccion": "pregunta", "pausa_despues": 2 },
-        { "id": "f36", "texto": "Se llevó miles de piezas a la Universidad de Yale. Durante décadas, el Perú pidió que volvieran." },
-        { "id": "f37", "texto": "En 2010 hubo acuerdo, y desde 2011 Yale las devolvió. Hoy se cuidan en el Cusco, junto a la universidad de la ciudad." },
-        { "id": "f38", "texto": "Machu Picchu es Patrimonio Mundial de la UNESCO desde 1983. En 2007 también la eligieron entre las nuevas siete maravillas del mundo. Perdida para los libros, quizá; para quienes vivían allí, nunca." },
-        { "id": "f39", "texto": "Repaso rápido: siglo quince, la obra inca. 1874, el mapa. 1902, Lizárraga. 1911, Bingham. 2011, vuelven las piezas. ¿Cuántas recordabas?", "interaccion": "repaso" },
-        { "id": "f40", "texto": "Y ahora tú: ¿a quién le darías el título de descubridor, o crees que nadie lo merece? Déjalo en los comentarios.", "interaccion": "comentar" }
+        {
+          "id": "f31",
+          "escena": "c5-sostuvo",
+          "texto": "Bingham sostuvo que Machu Picchu era aquella última capital inca que buscaba, y popularizó la idea de la ciudad perdida."
+        },
+        {
+          "id": "f32",
+          "escena": "c5-espiritu",
+          "texto": "Curiosamente, en 1911 también había pasado por otras ruinas en la selva, en Espíritu Pampa."
+        },
+        {
+          "id": "f33",
+          "escena": "c5-voto",
+          "texto": "¿Mito o realidad? «Machu Picchu fue Vilcabamba, el último refugio inca». Vota.",
+          "interaccion": "mito-realidad",
+          "pausa_despues": 2.5
+        },
+        {
+          "id": "f34",
+          "escena": "c5-veredicto",
+          "texto": "Mito. Investigaciones posteriores, como las de Gene Savoy en 1964, apuntaron a Espíritu Pampa como la verdadera Vilcabamba. Allí los gobernantes incas resistieron hasta 1572.",
+          "cortes": [
+            {
+              "escena": "c5-mapa",
+              "palabra": 3
+            },
+            {
+              "escena": "c5-1572",
+              "palabra": 18
+            }
+          ]
+        },
+        {
+          "id": "f35",
+          "escena": "c5-disputa",
+          "texto": "Y hubo otra disputa. ¿Qué pasó con lo que Bingham desenterró? Piénsalo.",
+          "interaccion": "pregunta",
+          "pausa_despues": 2
+        },
+        {
+          "id": "f36",
+          "escena": "c5-miles",
+          "texto": "Se llevó miles de piezas a la Universidad de Yale. Durante décadas, el Perú pidió que volvieran.",
+          "cortes": [
+            {
+              "escena": "c5-pidio",
+              "palabra": 10
+            }
+          ]
+        },
+        {
+          "id": "f37",
+          "escena": "c5-acuerdo",
+          "texto": "En 2010 hubo acuerdo, y desde 2011 Yale las devolvió. Hoy se cuidan en el Cusco, junto a la universidad de la ciudad.",
+          "cortes": [
+            {
+              "escena": "c5-cusco",
+              "palabra": 10
+            }
+          ]
+        },
+        {
+          "id": "f38",
+          "escena": "c5-unesco",
+          "texto": "Machu Picchu es Patrimonio Mundial de la UNESCO desde 1983. En 2007 también la eligieron entre las nuevas siete maravillas del mundo. Perdida para los libros, quizá; para quienes vivían allí, nunca.",
+          "cortes": [
+            {
+              "escena": "c5-maravilla",
+              "palabra": 10
+            },
+            {
+              "escena": "c5-nunca",
+              "palabra": 22
+            }
+          ]
+        },
+        {
+          "id": "f39",
+          "escena": "c5-repaso-a",
+          "texto": "Repaso rápido: siglo quince, la obra inca. 1874, el mapa. 1902, Lizárraga. 1911, Bingham. 2011, vuelven las piezas. ¿Cuántas recordabas?",
+          "cortes": [
+            {
+              "escena": "c5-repaso-b",
+              "palabra": 12
+            }
+          ],
+          "interaccion": "repaso"
+        },
+        {
+          "id": "f40",
+          "escena": "c5-comenta",
+          "texto": "Y ahora tú: ¿a quién le darías el título de descubridor, o crees que nadie lo merece? Déjalo en los comentarios.",
+          "interaccion": "comentar"
+        }
       ]
     }
   ]

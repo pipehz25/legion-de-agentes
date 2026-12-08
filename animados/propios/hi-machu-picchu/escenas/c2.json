@@ -1,0 +1,52 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-desafio": { "plantilla": "fichas", "datos": { "titulo": "Construir allí era un desafío", "fichas": [
+      { "texto": "Cresta empinada", "dibujo": "montana", "palabra": "cresta" },
+      { "texto": "Mucha lluvia", "dibujo": "lluvia", "palabra": "lluvia" },
+      { "texto": "Piedra por todas partes", "dibujo": "derrumbe", "palabra": "piedra" }
+    ] } },
+    "c2-sin-plano": { "plantilla": "recorte", "datos": { "foto": "File:Machu Picchu.png", "pie": "Foto de la expedición de Bingham", "insignia": "Había que levantar", "titulo": "Casas, templos y caminos", "texto": "Donde casi no existía suelo plano", "marca": { "x": 0.36, "y": 0.72, "r": 0.14, "palabra": "casas" }, "palabras": { "titulo": "casas", "texto": "donde" } } },
+    "c2-granito": { "plantilla": "titular", "datos": { "insignia": "El material", "lineas": ["Granito", "del lugar"], "resalta": 1, "dibujo": "montana", "palabra_dibujo": "granito" } },
+    "c2-muros": { "plantilla": "fichas", "datos": { "titulo": "En los muros más finos", "fichas": [
+      { "texto": "Bloques que encajan", "dibujo": "montana", "palabra": "bloques" },
+      { "texto": "Sin mortero a la vista", "dibujo": "derrumbe", "palabra": "sin", "resalta": true }
+    ] } },
+    "c2-ventanas": { "plantilla": "recorte", "datos": { "foto": "File:Agustín Lizárraga signature on Temple of Three Windows of Machu Picchu.jpg", "pie": "Templo de las Tres Ventanas (foto de Bingham)", "insignia": "Puertas y ventanas", "titulo": "Más estrechas arriba", "lado": "derecha", "palabras": { "titulo": "estrechan" } } },
+    "c2-canteras": { "plantilla": "fichas", "datos": { "titulo": "¿De dónde salió tanta piedra?", "fichas": [
+      { "texto": "Canteras", "dibujo": "derrumbe", "palabra": "parte", "resalta": true },
+      { "texto": "En el mismo lugar", "dibujo": "montana", "palabra": "canteras" }
+    ] } },
+    "c2-adivina": { "plantilla": "titular", "datos": { "insignia": "Adivina", "lineas": ["¿Para qué", "las terrazas?"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "terrazas" } },
+    "c2-terrazas": { "plantilla": "recorte", "datos": { "foto": "File:Machu Picchu, Perú, 2015-07-30, DD 49.JPG", "pie": "Las terrazas escalonadas, hoy (foto: Diego Delso)", "insignia": "Mira bien", "titulo": "¿Para qué servían?", "lado": "derecha", "marca": { "x": 0.32, "y": 0.34, "r": 0.13, "palabra": "terrazas" }, "palabras": { "titulo": "Piénsalo" } } },
+    "c2-sostener": { "plantilla": "titular", "datos": { "insignia": "Para cultivar, sí", "lineas": ["Y para sostener", "la montaña"], "resalta": 1, "todo_al_inicio": true, "dibujo": "montana", "palabra_dibujo": "sostener" } },
+    "c2-capas": { "plantilla": "fichas", "datos": { "titulo": "La lluvia pasa sin deslizar el terreno", "fichas": [
+      { "texto": "Piedra y arena", "dibujo": "derrumbe", "palabra": "piedra" },
+      { "texto": "Y tierra", "dibujo": "montana", "palabra": "tierra" },
+      { "texto": "Pasa la lluvia", "dibujo": "lluvia", "palabra": "lluvia", "resalta": true }
+    ] } },
+    "c2-canal": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "manantial", "palabra": "un" },
+      { "texto": "canal", "palabra": "hasta" },
+      { "texto": "fuentes", "palabra": "fuentes" }
+    ] } },
+    "c2-agua": { "plantilla": "fichas", "datos": { "titulo": "El trabajo del agua", "fichas": [
+      { "texto": "Traerla", "dibujo": "montana", "palabra": "traer" },
+      { "texto": "Repartirla", "dibujo": "balanza", "palabra": "repartirla" },
+      { "texto": "Sacar la lluvia rápido", "dibujo": "lluvia", "palabra": "caía", "resalta": true }
+    ] } },
+    "c2-cuantos": { "plantilla": "cifra", "datos": { "cifra": "?", "antes": "en sus muros", "unidad": "desagües", "rotulo": "salidas que hallaron los ingenieros", "dibujo": "lluvia" } },
+    "c2-numero": { "plantilla": "titular", "datos": { "insignia": "¿Cuántos desagües?", "lineas": ["Piensa en", "un número"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "número" } },
+    "c2-cifra": { "plantilla": "cifra", "datos": { "valor": 130, "antes": "cerca de", "unidad": "desagües", "rotulo": "salidas de agua en sus muros", "dibujo": "lluvia", "palabra_rotulo": "Cerca" } },
+    "c2-bajo": { "plantilla": "titular", "datos": { "insignia": "Gran parte del trabajo", "lineas": ["Está donde", "no se ve:", "bajo los pies"], "resalta": 2, "dibujo": "lluvia", "palabra_dibujo": "donde" } }
+  },
+  "frases": [
+    { "id": "f11", "escena": "c2-desafio", "cortes": [{ "escena": "c2-sin-plano", "palabra": 15 }] },
+    { "id": "f12", "escena": "c2-granito", "cortes": [{ "escena": "c2-muros", "palabra": 7 }, { "escena": "c2-ventanas", "palabra": 20 }, { "escena": "c2-canteras", "palabra": 28 }] },
+    { "id": "f13", "escena": "c2-adivina", "cortes": [{ "escena": "c2-terrazas", "palabra": 11 }] },
+    { "id": "f14", "escena": "c2-sostener", "cortes": [{ "escena": "c2-capas", "palabra": 9 }] },
+    { "id": "f15", "escena": "c2-canal", "cortes": [{ "escena": "c2-agua", "palabra": 17 }] },
+    { "id": "f16", "escena": "c2-cuantos", "cortes": [{ "escena": "c2-numero", "palabra": 12 }] },
+    { "id": "f17", "escena": "c2-cifra", "cortes": [{ "escena": "c2-bajo", "palabra": 7 }] }
+  ]
+}

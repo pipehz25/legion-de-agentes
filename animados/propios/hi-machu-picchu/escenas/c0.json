@@ -1,0 +1,28 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-pregunta": { "plantilla": "titular", "datos": { "insignia": "Piénsalo", "lineas": ["¿Descubrir", "donde ya", "vive gente?"], "resalta": 2, "todo_al_inicio": true, "dibujo": "montana", "palabra_dibujo": "lugar" } },
+    "c0-dos": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "nombre": "Quien llega", "rol": "Dice que descubre", "piel": "#f0c8a4", "pelo": "#6a4e34", "peinado": "corto", "sombrero": "ala", "ropa": "#8a7a52", "cuello": "ninguno", "pose": "senalar", "expresion": "sorprendido" },
+      "derecha": { "nombre": "Quien ya vivía", "rol": "Conoce cada camino", "piel": "#b9825a", "pelo": "#1d1512", "peinado": "recogido", "ropa": "#a8452f", "detalle": "#d4a843", "cuello": "ninguno", "pose": "brazos-cruzados", "expresion": "pensativo" } } },
+    "c0-mapa": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-74, -6], "ancho": 62 }, { "centro": [-73.5, -11.5], "ancho": 24, "palabra": "montaña", "dur": 1.4 }],
+      "rutas": [{ "puntos": [[-79, 9], [-82, -1], [-78, -8], [-73, -12.8]], "estilo": "flecha", "color": "acento", "grosor": 8, "palabra": "explorador", "dur": 1.8 }],
+      "marcas": [{ "texto": "Una montaña", "lugar": [-72.55, -13.16], "lado": "derecha", "tam": 52, "palabra": "montaña" }],
+      "rotulos": [{ "texto": "Perú", "lugar": [-71.5, -8.2], "estilo": "titulo", "tam": 62, "en": 0 }, { "texto": "Océano Pacífico", "lugar": [-81.5, -15], "estilo": "mar", "tam": 34, "palabra": "montaña" }],
+      "cartela": { "titulo": "1911", "sub": "Un explorador estadounidense", "palabra": "1911" } } },
+    "c0-perdida": { "plantilla": "recorte", "datos": { "foto": "File:Machu Picchu.png", "pie": "Foto de la expedición de Bingham", "insignia": "El mundo habló de...", "titulo": "Una ciudad perdida", "texto": "Machu Picchu", "palabras": { "titulo": "mundo", "texto": "Machu" } } },
+    "c0-familias": { "plantilla": "titular", "datos": { "insignia": "Pero allá arriba...", "lineas": ["Había familias", "cultivando"], "resalta": 1, "dibujo": "montana", "palabra_dibujo": "familias" } },
+    "c0-pared": { "plantilla": "recorte", "datos": { "foto": "File:Agustín Lizárraga signature on Temple of Three Windows of Machu Picchu.jpg", "pie": "Foto de la expedición de Bingham", "insignia": "En una pared", "titulo": "Alguien dejó su nombre", "lado": "derecha", "palabras": { "titulo": "nombre" } } },
+    "c0-hoy": { "plantilla": "fichas", "datos": { "titulo": "Hoy te toca participar", "fichas": [
+      { "texto": "Adivinar", "dibujo": "reloj", "palabra": "adivinar" },
+      { "texto": "¿Mito o realidad?", "dibujo": "balanza", "palabra": "votar" },
+      { "texto": "¿Para qué se construyó?", "dibujo": "montana", "palabra": "conocer", "resalta": true }
+    ] } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-pregunta", "cortes": [{ "escena": "c0-dos", "palabra": 9 }] },
+    { "id": "f2", "escena": "c0-mapa", "cortes": [{ "escena": "c0-perdida", "palabra": 10 }] },
+    { "id": "f3", "escena": "c0-familias", "cortes": [{ "escena": "c0-pared", "palabra": 6 }, { "escena": "c0-hoy", "palabra": 14 }] }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-bingham": { "plantilla": "personaje", "datos": {
+      "anios": "1911",
+      "personaje": "bingham",
+      "pose": "jarras",
+      "rol": "Profesor de la Universidad de Yale",
+      "palabra_rol": "profesor"
+    } },
+    "c4-vilcabamba": { "plantilla": "titular", "datos": {
+      "insignia": "El último refugio inca",
+      "lineas": ["Buscaba", "Vilcabamba"],
+      "resalta": 1,
+      "dibujo": "montana",
+      "palabra_dibujo": "refugio"
+    } },
+    "c4-cronicas": { "plantilla": "fichas", "datos": {
+      "titulo": "Lo que movía a Bingham",
+      "fichas": [
+        { "texto": "Historia de América Latina", "dibujo": "documento", "palabra": "historia" },
+        { "texto": "Un lugar de las crónicas", "dibujo": "pluma", "palabra": "encontrar", "resalta": true }
+      ]
+    } },
+    "c4-arteaga": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "arteaga", "pose": "senalar" },
+      "derecha": { "personaje": "bingham", "rol": "Buscaba ruinas incas", "pose": "pensar", "expresion": "sorprendido" }
+    } },
+    "c4-fecha": { "plantilla": "titular", "datos": {
+      "lineas": ["Bingham llegó", "hasta arriba"],
+      "resalta": 1,
+      "calendario": { "arriba": "Julio", "numero": "24", "abajo": "1911", "lado": "derecha", "palabra": "veinticuatro" }
+    } },
+    "c4-subida": { "plantilla": "personaje", "datos": {
+      "anios": "1911",
+      "personaje": "arteaga",
+      "pose": "senalar",
+      "rol": "Subió con él. En las ruinas, otro guía",
+      "palabra_rol": "acompañó"
+    } },
+    "c4-adivina": { "plantilla": "fichas", "datos": {
+      "titulo": "Adivina: ¿quién fue el otro guía?",
+      "fichas": [
+        { "texto": "Un militar", "dibujo": "canon", "palabra": "militar" },
+        { "texto": "Un profesor", "dibujo": "documento", "palabra": "profesor" },
+        { "texto": "Alguien mucho más joven", "dibujo": "reloj", "palabra": "joven" }
+      ]
+    } },
+    "c4-piensa": { "plantilla": "titular", "datos": {
+      "lineas": ["¿Cuál es", "tu respuesta?"],
+      "resalta": 1,
+      "dibujo": "reloj",
+      "palabra_dibujo": 0.2,
+      "todo_al_inicio": true
+    } },
+    "c4-nino": { "plantilla": "fichas", "datos": {
+      "titulo": "El otro guía",
+      "fichas": [
+        { "texto": "Un niño", "dibujo": "reloj", "palabra": "niño", "resalta": true },
+        { "texto": "De una familia del lugar", "dibujo": "montana", "palabra": "familias" }
+      ]
+    } },
+    "c4-pablito": { "plantilla": "personaje", "datos": {
+      "anios": "1911",
+      "personaje": "pablito",
+      "pose": "saludar",
+      "rol": "Él sabía por dónde caminar",
+      "palabra_rol": "visitantes"
+    } },
+    "c4-diario": { "plantilla": "recorte", "datos": {
+      "foto": "File:Agustín Lizárraga signature on Temple of Three Windows of Machu Picchu.jpg",
+      "pie": "Inscripción de Lizárraga (foto de Bingham)",
+      "insignia": "En su diario",
+      "titulo": "Bingham la vio",
+      "texto": "Anotó que Lizárraga era el descubridor",
+      "lado": "derecha",
+      "palabras": { "titulo": "vio", "texto": "anotó" }
+    } },
+    "c4-borrada": { "plantilla": "titular", "datos": {
+      "insignia": "Pero después",
+      "lineas": ["La hizo", "borrar"],
+      "resalta": 1,
+      "dibujo": "pluma",
+      "palabra_dibujo": "borrarla"
+    } },
+    "c4-regreso": { "plantilla": "recorte", "datos": {
+      "foto": "File:Machu Picchu.png",
+      "pie": "Foto de la expedición de Bingham",
+      "insignia": "Nuevas expediciones",
+      "titulo": "Limpió y fotografió",
+      "texto": "Volvió en 1912, 1914 y 1915",
+      "palabras": { "titulo": "nuevas", "texto": "expediciones" }
+    } },
+    "c4-natgeo": { "plantilla": "titular", "datos": {
+      "insignia": "Abril de 1913",
+      "lineas": ["National", "Geographic"],
+      "resalta": 1,
+      "dibujo": "documento",
+      "palabra_dibujo": "publicó"
+    } },
+    "c4-libro": { "plantilla": "cifra", "datos": {
+      "cifra": "1948",
+      "antes": "Años después",
+      "rotulo": "Su libro de la ciudad perdida fue un éxito",
+      "dibujo": "documento",
+      "palabra_rotulo": "libro"
+    } }
+  },
+  "frases": [
+    { "id": "f23", "escena": "c4-bingham", "cortes": [{ "escena": "c4-vilcabamba", "palabra": 10 }, { "escena": "c4-cronicas", "palabra": 23 }] },
+    { "id": "f24", "escena": "c4-arteaga" },
+    { "id": "f25", "escena": "c4-fecha" },
+    { "id": "f26", "escena": "c4-subida" },
+    { "id": "f27", "escena": "c4-adivina", "cortes": [{ "escena": "c4-piensa", "palabra": "fin" }] },
+    { "id": "f28", "escena": "c4-nino", "cortes": [{ "escena": "c4-pablito", "palabra": 10 }] },
+    { "id": "f29", "escena": "c4-diario", "cortes": [{ "escena": "c4-borrada", "palabra": 17 }] },
+    { "id": "f30", "escena": "c4-regreso", "cortes": [{ "escena": "c4-natgeo", "palabra": 9 }, { "escena": "c4-libro", "palabra": 21 }] }
+  ]
+}
