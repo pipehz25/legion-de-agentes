@@ -1,0 +1,15 @@
+# Créditos de las imágenes: ¿Cómo la peste negra cambió el mundo?
+
+Imágenes de Wikimedia Commons con licencia libre (dominio público, CC0, CC BY o CC BY-SA), comprobada al producir el video. Las CC BY y CC BY-SA exigen citar al autor y la licencia: van en la descripción de YouTube.
+
+| Imagen | Qué muestra | Autor | Licencia | Fuente | Aparece en |
+|---|---|---|---|---|---|
+| tournai | Habitantes de Tournai durante la peste, miniatura de Pierart dou Tielt, c. 1353 (dominio público) | Pierart dou Tielt (fl. 1340-1360) | Dominio público | [File:Doutielt3.jpg](https://commons.wikimedia.org/wiki/File:Doutielt3.jpg) | 00:04, 04:17 |
+| pulga | Pulga de la rata, imagen moderna (dominio público) | Centers for Disease Control and Prevention | Dominio público | [File:Xenopsylla chepsis (oriental rat flea).jpg](https://commons.wikimedia.org/wiki/File:Xenopsylla_chepsis_(oriental_rat_flea).jpg) | 02:03 |
+| bacteria | Yersinia pestis al microscopio, imagen moderna de los CDC (dominio público) | Photo Credit= Content Providers= CDC/ Courtesy of Larry Stauffer, Oregon State Public Health Laboratory | Dominio público | [File:Yersinia pestis fluorescent.jpeg](https://commons.wikimedia.org/wiki/File:Yersinia_pestis_fluorescent.jpeg) | 02:13 |
+| doctor | El Doctor Pico de Roma, grabado del siglo XVII (dominio público) | I. Columbina, ad vivum delineavit. Paulus Fürst Excud〈i〉t. | Dominio público | [File:Paul Fürst, Der Doctor Schnabel von Rom (coloured version).png](https://commons.wikimedia.org/wiki/File:Paul_F%C3%BCrst,_Der_Doctor_Schnabel_von_Rom_(coloured_version).png) | 04:08 |
+| foto-9b5815f9 | Dubrovnik hoy (foto moderna) | donald judge | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [File:29.12.16 Dubrovnik Old City Walls 076 (31961457415).jpg](https://commons.wikimedia.org/wiki/File:29.12.16_Dubrovnik_Old_City_Walls_076_(31961457415).jpg) | 04:25 |
+| foto-94bde1a5 | Capataz y siervos (manuscrito, c. 1310) | anonymous (Queen Mary Master) | Dominio público | [File:Reeve and Serfs.jpg](https://commons.wikimedia.org/wiki/File:Reeve_and_Serfs.jpg) | 05:15 |
+| foto-373a7208 | La revuelta, en un manuscrito del siglo XV | Autor desconocido | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [File:The Peasants' Revolt - Froissart, Chroniques de France et d'Angleterre, Book II (c.1460-1480), f.165v - BL Royal MS 18 E I.jpg](https://commons.wikimedia.org/wiki/File:The_Peasants%27_Revolt_-_Froissart,_Chroniques_de_France_et_d%27Angleterre,_Book_II_(c.1460-1480),_f.165v_-_BL_Royal_MS_18_E_I.jpg) | 06:22 |
+| bruegel | El triunfo de la muerte, de Pieter Bruegel el Viejo, siglo XVI (dominio público) | Pieter Bruegel the Elder | Dominio público | [File:The Triumph of Death by Pieter Bruegel the Elder.jpg](https://commons.wikimedia.org/wiki/File:The_Triumph_of_Death_by_Pieter_Bruegel_the_Elder.jpg) | 06:38 |
+| foto-b131df74 | Escena del Decamerón, Waterhouse (1916) | John William Waterhouse | Dominio público | [File:John William Waterhouse - The Decameron.jpg](https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Decameron.jpg) | 06:50 |

@@ -1,0 +1,160 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-siglo": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "La peste",
+          "recorre",
+          "Europa"
+        ],
+        "resalta": 0,
+        "insignia": "A mediados del siglo XIV",
+        "calendario": {
+          "arriba": "Siglo",
+          "numero": "14",
+          "abajo": "Europa",
+          "lado": "derecha",
+          "en": 0
+        },
+        "todo_al_inicio": true
+      }
+    },
+    "c0-tournai": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Doutielt3.jpg",
+        "pie": "Tournai en la peste, miniatura de c. 1353",
+        "insignia": "La peste negra",
+        "titulo": "Un mundo distinto",
+        "texto": "Después, ya no funcionaba igual",
+        "palabras": {
+          "titulo": "enorme",
+          "texto": "mundo"
+        }
+      }
+    },
+    "c0-campesina": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "campesina",
+        "pose": "pensar",
+        "expresion": "pensativo",
+        "nombre": "Campesina",
+        "rol": "¿Y si de repente faltan trabajadores?",
+        "anios": "",
+        "cuello": "ninguno",
+        "palabra_rol": "pasa"
+      }
+    },
+    "c0-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Qué pasa",
+          "con el",
+          "sueldo?"
+        ],
+        "insignia": "Piensa y guarda tu respuesta",
+        "dibujo": "balanza",
+        "todo_al_inicio": true
+      }
+    },
+    "c0-plan": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Hoy vas a ver",
+        "fichas": [
+          {
+            "texto": "Por dónde llegó",
+            "dibujo": "ancla",
+            "palabra": "dónde"
+          },
+          {
+            "texto": "A quién culparon",
+            "dibujo": "balanza",
+            "palabra": "quién"
+          },
+          {
+            "texto": "La cuarentena",
+            "dibujo": "calendario",
+            "palabra": "cuarentena"
+          },
+          {
+            "texto": "Qué cambió en el trabajo",
+            "dibujo": "pluma",
+            "palabra": "cambió",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c0-juego": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Adivinanzas",
+          "y un mito",
+          "famoso"
+        ],
+        "resalta": 1
+      }
+    },
+    "c0-negro": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Todo empieza muy lejos de allí",
+        "fichas": [
+          {
+            "texto": "A orillas del mar Negro",
+            "dibujo": "lluvia",
+            "palabra": "orillas"
+          },
+          {
+            "texto": "Una ciudad sitiada",
+            "dibujo": "canon",
+            "palabra": "ciudad",
+            "resalta": true
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f1",
+      "escena": "c0-siglo",
+      "cortes": [
+        {
+          "escena": "c0-tournai",
+          "palabra": 9
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "escena": "c0-campesina",
+      "cortes": [
+        {
+          "escena": "c0-pregunta",
+          "palabra": 12
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "escena": "c0-plan",
+      "cortes": [
+        {
+          "escena": "c0-juego",
+          "palabra": 24
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "escena": "c0-negro"
+    }
+  ]
+}

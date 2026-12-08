@@ -1,0 +1,254 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-caffa": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Caffa,",
+          "en Crimea"
+        ],
+        "insignia": "1346 · puesto comercial de Génova",
+        "dibujo": "bandera",
+        "palabra_dibujo": "puesto"
+      }
+    },
+    "c1-asedio": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Una ciudad bajo asedio",
+        "fichas": [
+          {
+            "texto": "Un ejército la rodea",
+            "dibujo": "canon",
+            "en": 0.05
+          },
+          {
+            "texto": "Peste entre los atacantes",
+            "dibujo": "cruz",
+            "palabra": "peste",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c1-relato": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Por encima",
+          "de las",
+          "murallas"
+        ],
+        "insignia": "Según un relato de la época",
+        "dibujo": "pluma",
+        "palabra_dibujo": "relato",
+        "todo_al_inicio": true
+      }
+    },
+    "c1-discute": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "¿Cuánto pesó en el contagio?",
+        "fichas": [
+          {
+            "texto": "Lo cuenta un relato",
+            "dibujo": "documento",
+            "en": 0.05
+          },
+          {
+            "texto": "Su peso se discute",
+            "dibujo": "balanza",
+            "palabra": "discuten",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c1-huida": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "mercader",
+        "pose": "senalar",
+        "cuello": "ninguno",
+        "nombre": "Mercaderes",
+        "rol": "Huyen por mar en sus barcos",
+        "anios": "",
+        "palabra_rol": "huyeron"
+      }
+    },
+    "c1-sicilia": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Octubre de 1347: Sicilia",
+        "fichas": [
+          {
+            "texto": "Doce galeras genovesas",
+            "dibujo": "ancla",
+            "palabra": "galeras"
+          },
+          {
+            "texto": "La enfermedad a bordo",
+            "dibujo": "cruz",
+            "palabra": "enfermedad",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c1-hasta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Hasta",
+          "dónde",
+          "llegó?"
+        ],
+        "insignia": "Adivina: en menos de un año",
+        "dibujo": "reloj",
+        "palabra_dibujo": "año",
+        "todo_al_inicio": true
+      }
+    },
+    "c1-opciones": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "¿Solo Italia?",
+            "palabra": "Italia"
+          },
+          {
+            "texto": "¿Tres más?",
+            "palabra": "Francia"
+          }
+        ]
+      }
+    },
+    "c1-respuesta": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Hasta los tres, ya en 1348",
+        "fichas": [
+          {
+            "texto": "Francia",
+            "dibujo": "bandera",
+            "palabra": "tres"
+          },
+          {
+            "texto": "España",
+            "dibujo": "bandera",
+            "palabra": "1348"
+          },
+          {
+            "texto": "Inglaterra",
+            "dibujo": "bandera",
+            "palabra": "estaba"
+          }
+        ]
+      }
+    },
+    "c1-avance": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "El avance por Europa",
+        "actual": 1,
+        "palabra_actual": "siguientes",
+        "hitos": [
+          {
+            "anio": "1347",
+            "texto": "Llega a Sicilia"
+          },
+          {
+            "anio": "1348",
+            "texto": "Francia, España e Inglaterra"
+          },
+          {
+            "anio": "Hacia 1350",
+            "texto": "Alcanza el norte"
+          }
+        ]
+      }
+    },
+    "c1-rutas": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Viajaba con el comercio",
+        "fichas": [
+          {
+            "texto": "Las mismas rutas",
+            "dibujo": "documento",
+            "palabra": "rutas"
+          },
+          {
+            "texto": "Puertos llenos de barcos",
+            "dibujo": "ancla",
+            "palabra": "puertos"
+          },
+          {
+            "texto": "Entre los primeros golpes",
+            "dibujo": "cruz",
+            "palabra": "primeros",
+            "resalta": true
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f5",
+      "escena": "c1-caffa",
+      "cortes": [
+        {
+          "escena": "c1-asedio",
+          "palabra": 13
+        }
+      ]
+    },
+    {
+      "id": "f6",
+      "escena": "c1-relato",
+      "cortes": [
+        {
+          "escena": "c1-discute",
+          "palabra": 14
+        }
+      ]
+    },
+    {
+      "id": "f7",
+      "escena": "c1-huida",
+      "cortes": [
+        {
+          "escena": "c1-sicilia",
+          "palabra": 11
+        }
+      ]
+    },
+    {
+      "id": "f8",
+      "escena": "c1-hasta",
+      "cortes": [
+        {
+          "escena": "c1-opciones",
+          "palabra": 10
+        }
+      ]
+    },
+    {
+      "id": "f9",
+      "escena": "c1-respuesta",
+      "cortes": [
+        {
+          "escena": "c1-avance",
+          "palabra": 13
+        },
+        {
+          "escena": "c1-rutas",
+          "palabra": 21
+        }
+      ]
+    }
+  ]
+}

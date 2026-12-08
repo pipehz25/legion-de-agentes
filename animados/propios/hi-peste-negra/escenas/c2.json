@@ -1,0 +1,292 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-sin-saber": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "medico",
+        "pose": "pensar",
+        "expresion": "pensativo",
+        "nombre": "Nadie lo sabía",
+        "rol": "¿Qué estaba matando a los vecinos?",
+        "anios": "",
+        "palabra_rol": "vecinos",
+        "cuello": "ninguno"
+      }
+    },
+    "c2-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Virus,",
+          "veneno o",
+          "bacteria?"
+        ],
+        "insignia": "¿Qué crees que era?"
+      }
+    },
+    "c2-elige": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "¿Virus?"
+          },
+          {
+            "texto": "¿Veneno?"
+          },
+          {
+            "texto": "¿Bacteria?"
+          }
+        ]
+      }
+    },
+    "c2-bacteria": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Yersinia",
+          "pestis"
+        ],
+        "resalta": 0,
+        "insignia": "La respuesta: una bacteria"
+      }
+    },
+    "c2-pulgas": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Xenopsylla chepsis (oriental rat flea).jpg",
+        "pie": "Pulga de la rata, imagen moderna",
+        "insignia": "Cómo circula",
+        "titulo": "Animales y pulgas",
+        "texto": "Como algunos roedores y sus pulgas",
+        "palabras": {
+          "titulo": "animales",
+          "texto": "roedores"
+        }
+      }
+    },
+    "c2-investiga": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Tan rápido?",
+          "Aún se",
+          "investiga"
+        ],
+        "insignia": "Lo que no está cerrado",
+        "dibujo": "reloj",
+        "palabra_dibujo": "rápido"
+      }
+    },
+    "c2-adn": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Yersinia pestis fluorescent.jpeg",
+        "pie": "Yersinia pestis, imagen moderna (CDC)",
+        "lado": "derecha",
+        "insignia": "Estudios de ADN",
+        "titulo": "Confirmada",
+        "texto": "En restos de víctimas de Londres",
+        "palabras": {
+          "titulo": "ADN",
+          "texto": "ADN"
+        }
+      }
+    },
+    "c2-hoy": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "La peste hoy",
+        "fichas": [
+          {
+            "texto": "Todavía existe",
+            "dibujo": "calendario",
+            "palabra": "existe"
+          },
+          {
+            "texto": "Se trata con antibióticos",
+            "dibujo": "cruz",
+            "palabra": "antibióticos"
+          },
+          {
+            "texto": "Atención médica a tiempo",
+            "dibujo": "reloj",
+            "palabra": "atención",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c2-desde": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "De 1347",
+          "a la década",
+          "siguiente"
+        ],
+        "resalta": 0,
+        "dibujo": "calendario",
+        "todo_al_inicio": true
+      }
+    },
+    "c2-moscu": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Del Mediterráneo a Moscú",
+        "actual": 2,
+        "palabra_actual": "Moscú",
+        "hitos": [
+          {
+            "anio": "1347",
+            "texto": "Sicilia, en el Mediterráneo"
+          },
+          {
+            "anio": "1348",
+            "texto": "Europa occidental"
+          },
+          {
+            "anio": "1353",
+            "texto": "Llega a Moscú"
+          }
+        ]
+      }
+    },
+    "c2-proporcion": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Cuántos",
+          "europeos",
+          "murieron?"
+        ],
+        "insignia": "Ahora adivina la proporción"
+      }
+    },
+    "c2-apuesta": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "1 de 100",
+            "palabra": "cien"
+          },
+          {
+            "texto": "1 de 10",
+            "palabra": "diez"
+          },
+          {
+            "texto": "1 de 3 o más",
+            "palabra": "tres"
+          }
+        ]
+      }
+    },
+    "c2-estimacion": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Parte de la población que murió",
+        "barras": false,
+        "cifras": [
+          {
+            "cifra": "1/3",
+            "rotulo": "Cerca de un tercio",
+            "palabra": "tercio"
+          },
+          {
+            "cifra": "+1/2",
+            "rotulo": "Más de la mitad",
+            "palabra": "mitad",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c2-millones": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Decenas de",
+          "millones de",
+          "personas"
+        ],
+        "insignia": "La cifra exacta se sigue discutiendo",
+        "dibujo": "balanza",
+        "palabra_dibujo": "millones"
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f10",
+      "escena": "c2-sin-saber"
+    },
+    {
+      "id": "f11",
+      "escena": "c2-pregunta",
+      "cortes": [
+        {
+          "escena": "c2-elige",
+          "palabra": 14
+        }
+      ]
+    },
+    {
+      "id": "f12",
+      "escena": "c2-bacteria"
+    },
+    {
+      "id": "f13",
+      "escena": "c2-bacteria",
+      "cortes": [
+        {
+          "escena": "c2-pulgas",
+          "palabra": 2
+        },
+        {
+          "escena": "c2-investiga",
+          "palabra": 11
+        },
+        {
+          "escena": "c2-adn",
+          "palabra": 22
+        }
+      ]
+    },
+    {
+      "id": "f14",
+      "escena": "c2-hoy"
+    },
+    {
+      "id": "f15",
+      "escena": "c2-desde",
+      "cortes": [
+        {
+          "escena": "c2-moscu",
+          "palabra": 10
+        }
+      ]
+    },
+    {
+      "id": "f16",
+      "escena": "c2-proporcion",
+      "cortes": [
+        {
+          "escena": "c2-apuesta",
+          "palabra": 8
+        }
+      ]
+    },
+    {
+      "id": "f17",
+      "escena": "c2-estimacion",
+      "cortes": [
+        {
+          "escena": "c2-millones",
+          "palabra": 16
+        }
+      ]
+    }
+  ]
+}

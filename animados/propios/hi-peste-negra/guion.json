@@ -20,17 +20,61 @@
   "sonido": {
     "musica": "historia-intriga",
     "efectos": [
-      { "frase": "f2", "palabra": "guárdala", "efecto": "tension" },
-      { "frase": "f5", "palabra": "asedio", "efecto": "tension" },
-      { "frase": "f7", "palabra": "barcos", "efecto": "agua" },
-      { "frase": "f13", "palabra": "bacteria", "efecto": "revelacion" },
-      { "frase": "f17", "palabra": "millones", "efecto": "cifra" },
-      { "frase": "f21", "palabra": "planetas", "efecto": "revelacion" },
-      { "frase": "f28", "palabra": "treinta", "efecto": "cifra" },
-      { "frase": "f32", "palabra": "salarios", "efecto": "monedas" },
-      { "frase": "f33", "palabra": "rey", "efecto": "sello" },
-      { "frase": "f35", "palabra": "levantaron", "efecto": "multitud" },
-      { "frase": "f37", "palabra": "Decamerón", "efecto": "papel" }
+      {
+        "frase": "f2",
+        "palabra": "guárdala",
+        "efecto": "tension"
+      },
+      {
+        "frase": "f5",
+        "palabra": "asedio",
+        "efecto": "tension"
+      },
+      {
+        "frase": "f7",
+        "palabra": "barcos",
+        "efecto": "agua"
+      },
+      {
+        "frase": "f13",
+        "palabra": "bacteria",
+        "efecto": "revelacion"
+      },
+      {
+        "frase": "f17",
+        "palabra": "millones",
+        "efecto": "cifra"
+      },
+      {
+        "frase": "f21",
+        "palabra": "planetas",
+        "efecto": "revelacion"
+      },
+      {
+        "frase": "f28",
+        "palabra": "treinta",
+        "efecto": "cifra"
+      },
+      {
+        "frase": "f32",
+        "palabra": "salarios",
+        "efecto": "monedas"
+      },
+      {
+        "frase": "f33",
+        "palabra": "rey",
+        "efecto": "sello"
+      },
+      {
+        "frase": "f35",
+        "palabra": "levantaron",
+        "efecto": "multitud"
+      },
+      {
+        "frase": "f37",
+        "palabra": "Decamerón",
+        "efecto": "papel"
+      }
     ]
   },
   "miniatura": {
@@ -227,24 +271,166 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-siglo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La peste",
+              "recorre",
+              "Europa"
+            ],
+            "resalta": 0,
+            "insignia": "A mediados del siglo XIV",
+            "calendario": {
+              "arriba": "Siglo",
+              "numero": "14",
+              "abajo": "Europa",
+              "lado": "derecha",
+              "en": 0
+            },
+            "todo_al_inicio": true
+          }
+        },
+        "c0-tournai": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Doutielt3.jpg",
+            "pie": "Tournai en la peste, miniatura de c. 1353",
+            "insignia": "La peste negra",
+            "titulo": "Un mundo distinto",
+            "texto": "Después, ya no funcionaba igual",
+            "palabras": {
+              "titulo": "enorme",
+              "texto": "mundo"
+            }
+          }
+        },
+        "c0-campesina": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "campesina",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "nombre": "Campesina",
+            "rol": "¿Y si de repente faltan trabajadores?",
+            "anios": "",
+            "cuello": "ninguno",
+            "palabra_rol": "pasa"
+          }
+        },
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Qué pasa",
+              "con el",
+              "sueldo?"
+            ],
+            "insignia": "Piensa y guarda tu respuesta",
+            "dibujo": "balanza",
+            "todo_al_inicio": true
+          }
+        },
+        "c0-plan": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Hoy vas a ver",
+            "fichas": [
+              {
+                "texto": "Por dónde llegó",
+                "dibujo": "ancla",
+                "palabra": "dónde"
+              },
+              {
+                "texto": "A quién culparon",
+                "dibujo": "balanza",
+                "palabra": "quién"
+              },
+              {
+                "texto": "La cuarentena",
+                "dibujo": "calendario",
+                "palabra": "cuarentena"
+              },
+              {
+                "texto": "Qué cambió en el trabajo",
+                "dibujo": "pluma",
+                "palabra": "cambió",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-juego": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Adivinanzas",
+              "y un mito",
+              "famoso"
+            ],
+            "resalta": 1
+          }
+        },
+        "c0-negro": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Todo empieza muy lejos de allí",
+            "fichas": [
+              {
+                "texto": "A orillas del mar Negro",
+                "dibujo": "lluvia",
+                "palabra": "orillas"
+              },
+              {
+                "texto": "Una ciudad sitiada",
+                "dibujo": "canon",
+                "palabra": "ciudad",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "A mediados del siglo catorce, una enfermedad recorrió Europa y mató a una parte enorme de su gente. Y el mundo que quedó después ya no funcionaba igual."
+          "escena": "c0-siglo",
+          "texto": "A mediados del siglo catorce, una enfermedad recorrió Europa y mató a una parte enorme de su gente. Y el mundo que quedó después ya no funcionaba igual.",
+          "cortes": [
+            {
+              "escena": "c0-tournai",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f2",
+          "escena": "c0-campesina",
           "texto": "¿Qué crees que pasa con el sueldo cuando de repente faltan trabajadores? Piensa tu respuesta y guárdala.",
+          "cortes": [
+            {
+              "escena": "c0-pregunta",
+              "palabra": 12
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f3",
-          "texto": "Hoy vas a ver por dónde llegó la peste negra, a quién culparon, cómo nació la palabra cuarentena y qué cambió en el trabajo. Habrá adivinanzas y un mito muy famoso."
+          "escena": "c0-plan",
+          "texto": "Hoy vas a ver por dónde llegó la peste negra, a quién culparon, cómo nació la palabra cuarentena y qué cambió en el trabajo. Habrá adivinanzas y un mito muy famoso.",
+          "cortes": [
+            {
+              "escena": "c0-juego",
+              "palabra": 24
+            }
+          ]
         },
         {
           "id": "f4",
+          "escena": "c0-negro",
           "texto": "Todo empieza lejos de allí, a orillas del mar Negro, en una ciudad rodeada por un ejército."
         }
       ]
@@ -252,72 +438,567 @@
     {
       "id": "c1",
       "titulo": "Llegó por mar",
-      "escenas": {},
+      "escenas": {
+        "c1-caffa": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Caffa,",
+              "en Crimea"
+            ],
+            "insignia": "1346 · puesto comercial de Génova",
+            "dibujo": "bandera",
+            "palabra_dibujo": "puesto"
+          }
+        },
+        "c1-asedio": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Una ciudad bajo asedio",
+            "fichas": [
+              {
+                "texto": "Un ejército la rodea",
+                "dibujo": "canon",
+                "en": 0.05
+              },
+              {
+                "texto": "Peste entre los atacantes",
+                "dibujo": "cruz",
+                "palabra": "peste",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-relato": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Por encima",
+              "de las",
+              "murallas"
+            ],
+            "insignia": "Según un relato de la época",
+            "dibujo": "pluma",
+            "palabra_dibujo": "relato",
+            "todo_al_inicio": true
+          }
+        },
+        "c1-discute": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Cuánto pesó en el contagio?",
+            "fichas": [
+              {
+                "texto": "Lo cuenta un relato",
+                "dibujo": "documento",
+                "en": 0.05
+              },
+              {
+                "texto": "Su peso se discute",
+                "dibujo": "balanza",
+                "palabra": "discuten",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-huida": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "mercader",
+            "pose": "senalar",
+            "cuello": "ninguno",
+            "nombre": "Mercaderes",
+            "rol": "Huyen por mar en sus barcos",
+            "anios": "",
+            "palabra_rol": "huyeron"
+          }
+        },
+        "c1-sicilia": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Octubre de 1347: Sicilia",
+            "fichas": [
+              {
+                "texto": "Doce galeras genovesas",
+                "dibujo": "ancla",
+                "palabra": "galeras"
+              },
+              {
+                "texto": "La enfermedad a bordo",
+                "dibujo": "cruz",
+                "palabra": "enfermedad",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-hasta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Hasta",
+              "dónde",
+              "llegó?"
+            ],
+            "insignia": "Adivina: en menos de un año",
+            "dibujo": "reloj",
+            "palabra_dibujo": "año",
+            "todo_al_inicio": true
+          }
+        },
+        "c1-opciones": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "¿Solo Italia?",
+                "palabra": "Italia"
+              },
+              {
+                "texto": "¿Tres más?",
+                "palabra": "Francia"
+              }
+            ]
+          }
+        },
+        "c1-respuesta": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Hasta los tres, ya en 1348",
+            "fichas": [
+              {
+                "texto": "Francia",
+                "dibujo": "bandera",
+                "palabra": "tres"
+              },
+              {
+                "texto": "España",
+                "dibujo": "bandera",
+                "palabra": "1348"
+              },
+              {
+                "texto": "Inglaterra",
+                "dibujo": "bandera",
+                "palabra": "estaba"
+              }
+            ]
+          }
+        },
+        "c1-avance": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "El avance por Europa",
+            "actual": 1,
+            "palabra_actual": "siguientes",
+            "hitos": [
+              {
+                "anio": "1347",
+                "texto": "Llega a Sicilia"
+              },
+              {
+                "anio": "1348",
+                "texto": "Francia, España e Inglaterra"
+              },
+              {
+                "anio": "Hacia 1350",
+                "texto": "Alcanza el norte"
+              }
+            ]
+          }
+        },
+        "c1-rutas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Viajaba con el comercio",
+            "fichas": [
+              {
+                "texto": "Las mismas rutas",
+                "dibujo": "documento",
+                "palabra": "rutas"
+              },
+              {
+                "texto": "Puertos llenos de barcos",
+                "dibujo": "ancla",
+                "palabra": "puertos"
+              },
+              {
+                "texto": "Entre los primeros golpes",
+                "dibujo": "cruz",
+                "palabra": "primeros",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
-          "texto": "En 1346, la ciudad de Caffa, en Crimea, un puesto comercial de Génova, sufría un asedio. La peste apareció entre los atacantes."
+          "escena": "c1-caffa",
+          "texto": "En 1346, la ciudad de Caffa, en Crimea, un puesto comercial de Génova, sufría un asedio. La peste apareció entre los atacantes.",
+          "cortes": [
+            {
+              "escena": "c1-asedio",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f6",
-          "texto": "Un relato de la época cuenta que lanzaron cadáveres por encima de las murallas. Los historiadores discuten cuánto pesó eso en el contagio."
+          "escena": "c1-relato",
+          "texto": "Un relato de la época cuenta que lanzaron cadáveres por encima de las murallas. Los historiadores discuten cuánto pesó eso en el contagio.",
+          "cortes": [
+            {
+              "escena": "c1-discute",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f7",
-          "texto": "Los comerciantes huyeron en sus barcos. Y en octubre de 1347, doce galeras genovesas llegaron a Sicilia con la enfermedad a bordo."
+          "escena": "c1-huida",
+          "texto": "Los comerciantes huyeron en sus barcos. Y en octubre de 1347, doce galeras genovesas llegaron a Sicilia con la enfermedad a bordo.",
+          "cortes": [
+            {
+              "escena": "c1-sicilia",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f8",
+          "escena": "c1-hasta",
           "texto": "Adivina: en menos de un año, ¿hasta dónde había llegado? ¿Solo a Italia, o hasta Francia, España e Inglaterra?",
+          "cortes": [
+            {
+              "escena": "c1-opciones",
+              "palabra": 10
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f9",
-          "texto": "Hasta los tres. En 1348 ya estaba en buena parte de Europa occidental, y en los años siguientes alcanzó el norte. Viajaba por las mismas rutas que el comercio, y los puertos llenos de barcos estaban entre los primeros golpeados."
+          "escena": "c1-respuesta",
+          "texto": "Hasta los tres. En 1348 ya estaba en buena parte de Europa occidental, y en los años siguientes alcanzó el norte. Viajaba por las mismas rutas que el comercio, y los puertos llenos de barcos estaban entre los primeros golpeados.",
+          "cortes": [
+            {
+              "escena": "c1-avance",
+              "palabra": 13
+            },
+            {
+              "escena": "c1-rutas",
+              "palabra": 21
+            }
+          ]
         }
       ]
     },
     {
       "id": "c2",
       "titulo": "El enemigo invisible",
-      "escenas": {},
+      "escenas": {
+        "c2-sin-saber": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "medico",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "nombre": "Nadie lo sabía",
+            "rol": "¿Qué estaba matando a los vecinos?",
+            "anios": "",
+            "palabra_rol": "vecinos",
+            "cuello": "ninguno"
+          }
+        },
+        "c2-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Virus,",
+              "veneno o",
+              "bacteria?"
+            ],
+            "insignia": "¿Qué crees que era?"
+          }
+        },
+        "c2-elige": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "¿Virus?"
+              },
+              {
+                "texto": "¿Veneno?"
+              },
+              {
+                "texto": "¿Bacteria?"
+              }
+            ]
+          }
+        },
+        "c2-bacteria": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Yersinia",
+              "pestis"
+            ],
+            "resalta": 0,
+            "insignia": "La respuesta: una bacteria"
+          }
+        },
+        "c2-pulgas": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Xenopsylla chepsis (oriental rat flea).jpg",
+            "pie": "Pulga de la rata, imagen moderna",
+            "insignia": "Cómo circula",
+            "titulo": "Animales y pulgas",
+            "texto": "Como algunos roedores y sus pulgas",
+            "palabras": {
+              "titulo": "animales",
+              "texto": "roedores"
+            }
+          }
+        },
+        "c2-investiga": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Tan rápido?",
+              "Aún se",
+              "investiga"
+            ],
+            "insignia": "Lo que no está cerrado",
+            "dibujo": "reloj",
+            "palabra_dibujo": "rápido"
+          }
+        },
+        "c2-adn": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Yersinia pestis fluorescent.jpeg",
+            "pie": "Yersinia pestis, imagen moderna (CDC)",
+            "lado": "derecha",
+            "insignia": "Estudios de ADN",
+            "titulo": "Confirmada",
+            "texto": "En restos de víctimas de Londres",
+            "palabras": {
+              "titulo": "ADN",
+              "texto": "ADN"
+            }
+          }
+        },
+        "c2-hoy": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La peste hoy",
+            "fichas": [
+              {
+                "texto": "Todavía existe",
+                "dibujo": "calendario",
+                "palabra": "existe"
+              },
+              {
+                "texto": "Se trata con antibióticos",
+                "dibujo": "cruz",
+                "palabra": "antibióticos"
+              },
+              {
+                "texto": "Atención médica a tiempo",
+                "dibujo": "reloj",
+                "palabra": "atención",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-desde": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "De 1347",
+              "a la década",
+              "siguiente"
+            ],
+            "resalta": 0,
+            "dibujo": "calendario",
+            "todo_al_inicio": true
+          }
+        },
+        "c2-moscu": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Del Mediterráneo a Moscú",
+            "actual": 2,
+            "palabra_actual": "Moscú",
+            "hitos": [
+              {
+                "anio": "1347",
+                "texto": "Sicilia, en el Mediterráneo"
+              },
+              {
+                "anio": "1348",
+                "texto": "Europa occidental"
+              },
+              {
+                "anio": "1353",
+                "texto": "Llega a Moscú"
+              }
+            ]
+          }
+        },
+        "c2-proporcion": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuántos",
+              "europeos",
+              "murieron?"
+            ],
+            "insignia": "Ahora adivina la proporción"
+          }
+        },
+        "c2-apuesta": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "1 de 100",
+                "palabra": "cien"
+              },
+              {
+                "texto": "1 de 10",
+                "palabra": "diez"
+              },
+              {
+                "texto": "1 de 3 o más",
+                "palabra": "tres"
+              }
+            ]
+          }
+        },
+        "c2-estimacion": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Parte de la población que murió",
+            "barras": false,
+            "cifras": [
+              {
+                "cifra": "1/3",
+                "rotulo": "Cerca de un tercio",
+                "palabra": "tercio"
+              },
+              {
+                "cifra": "+1/2",
+                "rotulo": "Más de la mitad",
+                "palabra": "mitad",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-millones": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Decenas de",
+              "millones de",
+              "personas"
+            ],
+            "insignia": "La cifra exacta se sigue discutiendo",
+            "dibujo": "balanza",
+            "palabra_dibujo": "millones"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f10",
+          "escena": "c2-sin-saber",
           "texto": "La gente de entonces veía enfermar a sus vecinos sin saber qué los estaba matando. Hoy sí tenemos una respuesta."
         },
         {
           "id": "f11",
+          "escena": "c2-pregunta",
           "texto": "¿Qué crees que era: un virus, un veneno en el agua o una bacteria? Elige antes de que lo diga.",
+          "cortes": [
+            {
+              "escena": "c2-elige",
+              "palabra": 14
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f12",
+          "escena": "c2-bacteria",
           "texto": "Una bacteria llamada Yersinia pestis."
         },
         {
           "id": "f13",
-          "texto": "Esa bacteria circula entre animales, como algunos roedores, y sus pulgas. Cómo se propagó tan rápido en aquellos años todavía se investiga. Estudios de ADN en restos de víctimas de Londres confirmaron su presencia."
+          "escena": "c2-bacteria",
+          "texto": "Esa bacteria circula entre animales, como algunos roedores, y sus pulgas. Cómo se propagó tan rápido en aquellos años todavía se investiga. Estudios de ADN en restos de víctimas de Londres confirmaron su presencia.",
+          "cortes": [
+            {
+              "escena": "c2-pulgas",
+              "palabra": 2
+            },
+            {
+              "escena": "c2-investiga",
+              "palabra": 11
+            },
+            {
+              "escena": "c2-adn",
+              "palabra": 22
+            }
+          ]
         },
         {
           "id": "f14",
+          "escena": "c2-hoy",
           "texto": "Un dato importante: la peste todavía existe, pero hoy se trata con antibióticos, y recibir atención médica a tiempo es clave."
         },
         {
           "id": "f15",
-          "texto": "Entre 1347 y los primeros años de la década siguiente, la epidemia se extendió desde el Mediterráneo hasta tierras lejanas, como Moscú."
+          "escena": "c2-desde",
+          "texto": "Entre 1347 y los primeros años de la década siguiente, la epidemia se extendió desde el Mediterráneo hasta tierras lejanas, como Moscú.",
+          "cortes": [
+            {
+              "escena": "c2-moscu",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f16",
+          "escena": "c2-proporcion",
           "texto": "Ahora adivina la proporción de europeos que murieron: ¿uno de cada cien, uno de cada diez, o al menos uno de cada tres?",
+          "cortes": [
+            {
+              "escena": "c2-apuesta",
+              "palabra": 8
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f17",
+          "escena": "c2-estimacion",
           "texto": "Las estimaciones van de cerca de un tercio a más de la mitad de la población. Hablamos de decenas de millones de personas. La cifra exacta se sigue discutiendo.",
+          "cortes": [
+            {
+              "escena": "c2-millones",
+              "palabra": 16
+            }
+          ],
           "interaccion": "revela-cifra"
         }
       ]
@@ -325,37 +1006,281 @@
     {
       "id": "c3",
       "titulo": "Miedo y culpables",
-      "escenas": {},
+      "escenas": {
+        "c3-explicacion": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Cada quien",
+              "buscó una",
+              "explicación"
+            ],
+            "insignia": "Sin saber la causa"
+          }
+        },
+        "c3-rey": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "nombre": "Felipe VI",
+              "rol": "Rey de Francia",
+              "bandera": "francia",
+              "sombrero": "corona",
+              "peinado": "largo",
+              "barba": "recortada",
+              "ropa": "#2f4a7a",
+              "detalle": "#d6ad4a",
+              "pose": "senalar",
+              "expresion": "serio",
+              "cuello": "ninguno"
+            },
+            "derecha": {
+              "personaje": "medico",
+              "nombre": "Médicos de París",
+              "rol": "Universidad de París",
+              "pose": "pensar",
+              "expresion": "pensativo",
+              "cuello": "ninguno"
+            }
+          }
+        },
+        "c3-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Qué",
+              "respondieron",
+              "los expertos?"
+            ],
+            "insignia": "París, 1348: piénsalo",
+            "dibujo": "reloj",
+            "palabra_dibujo": "Piénsalo"
+          }
+        },
+        "c3-aire": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "medico",
+            "pose": "discurso",
+            "nombre": "El aire",
+            "rol": "«Estaba corrompido», dijeron en París",
+            "anios": "1348",
+            "palabra_rol": "corrompido",
+            "cuello": "ninguno"
+          }
+        },
+        "c3-planetas": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Saturno",
+                "palabra": "Saturno"
+              },
+              {
+                "texto": "Júpiter",
+                "palabra": "Júpiter"
+              },
+              {
+                "texto": "Marte",
+                "palabra": "Marte"
+              }
+            ]
+          }
+        },
+        "c3-ciencia": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La ciencia",
+              "de su",
+              "tiempo"
+            ],
+            "insignia": "Sin microscopios ni idea de bacterias",
+            "dibujo": "documento",
+            "palabra_dibujo": "ciencia"
+          }
+        },
+        "c3-culpables": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El miedo buscó culpables",
+            "fichas": [
+              {
+                "texto": "Una acusación falsa",
+                "dibujo": "documento",
+                "en": 0.08,
+                "resalta": true
+              },
+              {
+                "texto": "Contra los judíos",
+                "dibujo": "balanza",
+                "palabra": "judíos"
+              },
+              {
+                "texto": "«Envenenar pozos»: falso",
+                "dibujo": "lluvia",
+                "palabra": "envenenar"
+              }
+            ]
+          }
+        },
+        "c3-estrasburgo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Estrasburgo,",
+              "febrero",
+              "de 1349"
+            ],
+            "resalta": 0
+          }
+        },
+        "c3-victimas": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 2000,
+            "contar": false,
+            "antes": "cerca de",
+            "rotulo": "judíos asesinados, antes de la peste",
+            "palabra_rotulo": "asesinados"
+          }
+        },
+        "c3-papa": {
+          "plantilla": "personaje",
+          "datos": {
+            "nombre": "Clemente VI",
+            "rol": "El papa declaró falsa la acusación",
+            "anios": "1348",
+            "peinado": "corto",
+            "ropa": "#e9e2d2",
+            "detalle": "#c9a256",
+            "piel": "#e0b390",
+            "cuello": "ninguno",
+            "expresion": "serio",
+            "palabra_rol": "declaró",
+            "pelo": "#9a938a"
+          }
+        },
+        "c3-dolor": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una página",
+              "muy",
+              "dolorosa"
+            ],
+            "insignia": "Las matanzas continuaron"
+          }
+        },
+        "c3-mito": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Máscaras de pico en la peste negra?",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "pluma",
+                "en": 0.12
+              },
+              {
+                "texto": "¿O realidad?",
+                "dibujo": "balanza",
+                "en": 0.28
+              }
+            ]
+          }
+        },
+        "c3-doctor": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Paul Fürst, Der Doctor Schnabel von Rom (coloured version).png",
+            "pie": "Grabado del siglo XVII",
+            "insignia": "Veredicto: mito",
+            "titulo": "Es del siglo XVII",
+            "texto": "Casi trescientos años después",
+            "palabras": {
+              "titulo": "traje",
+              "texto": "trescientos"
+            }
+          }
+        }
+      },
       "frases": [
         {
           "id": "f18",
-          "texto": "Sin saber la causa, cada quien buscó una explicación. El rey de Francia le preguntó a los médicos de la Universidad de París."
+          "escena": "c3-explicacion",
+          "texto": "Sin saber la causa, cada quien buscó una explicación. El rey de Francia le preguntó a los médicos de la Universidad de París.",
+          "cortes": [
+            {
+              "escena": "c3-rey",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f19",
+          "escena": "c3-pregunta",
           "texto": "¿Qué crees que respondieron los expertos de 1348? Piénsalo un momento.",
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f20",
+          "escena": "c3-aire",
           "texto": "Que el aire estaba corrompido."
         },
         {
           "id": "f21",
-          "texto": "Y que el origen remoto estaba en una reunión de planetas: Saturno, Júpiter y Marte. Era la ciencia de su tiempo, sin microscopios y sin idea de que existían las bacterias."
+          "escena": "c3-aire",
+          "texto": "Y que el origen remoto estaba en una reunión de planetas: Saturno, Júpiter y Marte. Era la ciencia de su tiempo, sin microscopios y sin idea de que existían las bacterias.",
+          "cortes": [
+            {
+              "escena": "c3-planetas",
+              "palabra": 8
+            },
+            {
+              "escena": "c3-ciencia",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f22",
-          "texto": "El miedo también buscó culpables. En muchos lugares acusaron falsamente a los judíos de envenenar pozos. En Estrasburgo, en febrero de 1349, cerca de dos mil fueron asesinados, antes de que la peste llegara allí."
+          "escena": "c3-culpables",
+          "texto": "El miedo también buscó culpables. En muchos lugares acusaron falsamente a los judíos de envenenar pozos. En Estrasburgo, en febrero de 1349, cerca de dos mil fueron asesinados, antes de que la peste llegara allí.",
+          "cortes": [
+            {
+              "escena": "c3-estrasburgo",
+              "palabra": 16
+            },
+            {
+              "escena": "c3-victimas",
+              "palabra": 22
+            }
+          ]
         },
         {
           "id": "f23",
-          "texto": "El papa Clemente Sexto declaró falsa la acusación, pero las matanzas continuaron. Es una de las páginas más dolorosas de esta historia."
+          "escena": "c3-papa",
+          "texto": "El papa Clemente Sexto declaró falsa la acusación, pero las matanzas continuaron. Es una de las páginas más dolorosas de esta historia.",
+          "cortes": [
+            {
+              "escena": "c3-dolor",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f24",
+          "escena": "c3-mito",
           "texto": "¿Mito o realidad? «En la peste negra, los médicos usaban máscaras con pico de pájaro.» Mito: ese traje se documenta en el siglo diecisiete, casi trescientos años después.",
+          "cortes": [
+            {
+              "escena": "c3-doctor",
+              "palabra": 15
+            }
+          ],
           "interaccion": "mito-realidad"
         }
       ]
@@ -363,30 +1288,235 @@
     {
       "id": "c4",
       "titulo": "Nace la cuarentena",
-      "escenas": {},
+      "escenas": {
+        "c4-vuelve": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Doutielt3.jpg",
+            "pie": "Tournai en la peste (miniatura, c. 1353)",
+            "insignia": "Siglo XIV",
+            "titulo": "No se fue para siempre",
+            "texto": "Volvió una y otra vez",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "peste",
+              "texto": "siempre"
+            }
+          }
+        },
+        "c4-aprender": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Durante siglos,",
+              "las ciudades",
+              "aprendieron"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "siglos"
+          }
+        },
+        "c4-ragusa": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:29.12.16 Dubrovnik Old City Walls 076 (31961457415).jpg",
+            "pie": "Dubrovnik hoy (foto moderna)",
+            "insignia": "1377",
+            "titulo": "Ragusa",
+            "texto": "La actual Dubrovnik, en Croacia",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "Ragusa",
+              "texto": "Dubrovnik"
+            }
+          }
+        },
+        "c4-orden": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La orden de Ragusa",
+            "fichas": [
+              {
+                "texto": "Vienes de zona con peste",
+                "dibujo": "barco",
+                "en": 0.1
+              },
+              {
+                "texto": "Esperas aislado",
+                "dibujo": "reloj",
+                "palabra": "esperaran",
+                "resalta": true
+              },
+              {
+                "texto": "Solo después entras",
+                "dibujo": "documento",
+                "palabra": "antes"
+              }
+            ]
+          }
+        },
+        "c4-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Tres, treinta",
+              "o trescientos?"
+            ],
+            "resalta": 1,
+            "insignia": "Adivina antes de que lo diga",
+            "calendario": {
+              "arriba": "Espera",
+              "numero": "?",
+              "abajo": "días",
+              "lado": "derecha",
+              "palabra": "días"
+            }
+          }
+        },
+        "c4-plazo": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "La espera obligatoria",
+            "barras": false,
+            "cifras": [
+              {
+                "valor": 30,
+                "unidad": "días",
+                "rotulo": "Al principio",
+                "palabra": "treinta"
+              },
+              {
+                "valor": 40,
+                "unidad": "días",
+                "rotulo": "Más tarde",
+                "palabra": "cuarenta",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-palabra": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "De cuarenta,",
+              "cuarentena"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Plazo",
+              "numero": "40",
+              "abajo": "días",
+              "lado": "izquierda",
+              "en": 0
+            }
+          }
+        },
+        "c4-causa": {
+          "plantilla": "personaje",
+          "datos": {
+            "anios": "Siglo XIV",
+            "personaje": "medico",
+            "cuello": "ninguno",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "rol": "Todavía no conocían la causa",
+            "palabra_rol": "todav"
+          }
+        },
+        "c4-separar": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "medico",
+              "nombre": "La ciudad",
+              "rol": "Separar un tiempo",
+              "cuello": "ninguno",
+              "pose": "senalar"
+            },
+            "derecha": {
+              "personaje": "mercader",
+              "nombre": "Recién llegado",
+              "rol": "Espera antes de entrar",
+              "cuello": "ninguno",
+              "pose": "neutral",
+              "expresion": "pensativo"
+            }
+          }
+        },
+        "c4-tesuena": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Te suena",
+              "la palabra",
+              "cuarentena?"
+            ],
+            "resalta": 2,
+            "insignia": "¿De algún momento de tu vida?",
+            "dibujo": "calendario",
+            "palabra_dibujo": "palabra"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f25",
-          "texto": "La peste no se fue para siempre: volvió una y otra vez durante siglos. Y las ciudades empezaron a aprender."
+          "escena": "c4-vuelve",
+          "texto": "La peste no se fue para siempre: volvió una y otra vez durante siglos. Y las ciudades empezaron a aprender.",
+          "cortes": [
+            {
+              "escena": "c4-aprender",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f26",
-          "texto": "En 1377, Ragusa, la actual Dubrovnik, en Croacia, ordenó que quienes llegaran de zonas con peste esperaran aislados antes de entrar."
+          "escena": "c4-ragusa",
+          "texto": "En 1377, Ragusa, la actual Dubrovnik, en Croacia, ordenó que quienes llegaran de zonas con peste esperaran aislados antes de entrar.",
+          "cortes": [
+            {
+              "escena": "c4-orden",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f27",
+          "escena": "c4-adivina",
           "texto": "Adivina cuántos días: ¿tres, treinta o trescientos?",
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f28",
+          "escena": "c4-plazo",
           "texto": "Al principio, treinta. Más tarde se pasó a cuarenta, y de ahí viene la palabra cuarentena.",
-          "interaccion": "revela-cifra"
+          "cortes": [
+            {
+              "escena": "c4-palabra",
+              "palabra": 9
+            }
+          ],
+          "interaccion": "revela-cifra",
+          "pausa_despues": 1.5
         },
         {
           "id": "f28b",
+          "escena": "c4-causa",
           "texto": "Fíjate en la idea: todavía no conocían la causa, pero ya sospechaban que separar un tiempo a los recién llegados podía proteger a la ciudad. ¿Te suena esa palabra de algún momento de tu vida?",
+          "cortes": [
+            {
+              "escena": "c4-separar",
+              "palabra": 9
+            },
+            {
+              "escena": "c4-tesuena",
+              "palabra": 25
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         }
@@ -395,66 +1525,543 @@
     {
       "id": "c5",
       "titulo": "Menos manos, otro mundo",
-      "escenas": {},
+      "escenas": {
+        "c5-manos": {
+          "plantilla": "personaje",
+          "datos": {
+            "anios": "Siglo XIV",
+            "personaje": "campesina",
+            "cuello": "ninguno",
+            "pose": "jarras",
+            "expresion": "serio",
+            "rol": "Mucho trabajo y muy pocas personas",
+            "palabra_rol": "pocas"
+          }
+        },
+        "c5-atados": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Reeve and Serfs.jpg",
+            "pie": "Capataz y siervos (manuscrito, c. 1310)",
+            "insignia": "Antes de la peste",
+            "titulo": "Atados a la tierra",
+            "texto": "Obligaciones difíciles de dejar",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "atados",
+              "texto": "obligaciones"
+            }
+          }
+        },
+        "c5-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Ahora que los",
+              "necesitaban,",
+              "¿qué hicieron?"
+            ],
+            "resalta": 2,
+            "insignia": "Piensa tu respuesta"
+          }
+        },
+        "c5-pidieron": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Pidieron más",
+            "fichas": [
+              {
+                "texto": "Exigir mejor paga",
+                "dibujo": "balanza",
+                "palabra": "exigir",
+                "resalta": true
+              },
+              {
+                "texto": "Buscar mejor trato",
+                "dibujo": "documento",
+                "palabra": "buscar"
+              }
+            ]
+          }
+        },
+        "c5-salarios": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Salarios arriba,",
+              "precios también"
+            ],
+            "resalta": 0,
+            "insignia": "En muchos lugares",
+            "dibujo": "balanza",
+            "palabra_dibujo": "salarios"
+          }
+        },
+        "c5-disputa": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "mercader",
+              "nombre": "Dueño de tierras",
+              "rol": "Ahora debe competir",
+              "ropa": "#3f4a5c",
+              "sombrero": "ninguno",
+              "peinado": "corto",
+              "cuello": "ninguno",
+              "pose": "pensar",
+              "expresion": "sorprendido"
+            },
+            "derecha": {
+              "personaje": "campesina",
+              "rol": "Ahora puede elegir",
+              "cuello": "ninguno",
+              "pose": "brazos-cruzados"
+            }
+          }
+        },
+        "c5-rey": {
+          "plantilla": "personaje",
+          "datos": {
+            "anios": "Siglo XIV",
+            "personaje": "rey",
+            "cuello": "ninguno",
+            "pose": "discurso",
+            "rol": "Rey de Inglaterra",
+            "palabra_rol": "rey"
+          }
+        },
+        "c5-orden": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La orden de 1349",
+            "fichas": [
+              {
+                "texto": "Sueldos como antes",
+                "dibujo": "balanza",
+                "palabra": "sueldos",
+                "resalta": true
+              },
+              {
+                "texto": "Aceptar el empleo",
+                "dibujo": "documento",
+                "palabra": "quien"
+              }
+            ]
+          }
+        },
+        "c5-norma": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "La ley contra la realidad",
+            "actual": 1,
+            "palabra_actual": "reforzó",
+            "hitos": [
+              {
+                "anio": "1349",
+                "texto": "Ordenanza sobre sueldos y trabajo"
+              },
+              {
+                "anio": "1351",
+                "texto": "Se refuerza la norma"
+              },
+              {
+                "anio": "Después",
+                "texto": "En gran parte no funciona",
+                "palabra": "gran"
+              }
+            ]
+          }
+        },
+        "c5-mito": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Las leyes lograron volver a antes?",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "documento",
+                "en": 0
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "balanza",
+                "en": 0.08
+              }
+            ]
+          }
+        },
+        "c5-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Es un",
+              "MITO"
+            ],
+            "resalta": 1,
+            "insignia": "Los trabajadores siguieron ganando más",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-malestar": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "1381: crece el malestar",
+            "fichas": [
+              {
+                "texto": "Las leyes laborales",
+                "dibujo": "documento",
+                "palabra": "leyes"
+              },
+              {
+                "texto": "La servidumbre",
+                "dibujo": "reloj",
+                "palabra": "servidumbre"
+              },
+              {
+                "texto": "Un impuesto por persona",
+                "dibujo": "balanza",
+                "palabra": "impuesto",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-revuelta": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:The Peasants' Revolt - Froissart, Chroniques de France et d'Angleterre, Book II (c.1460-1480), f.165v - BL Royal MS 18 E I.jpg",
+            "pie": "La revuelta, en un manuscrito del siglo XV",
+            "insignia": "Inglaterra, 1381",
+            "titulo": "Miles se levantan",
+            "texto": "La revuelta fue aplastada",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "miles",
+              "texto": "fue"
+            }
+          }
+        },
+        "c5-despues": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La servidumbre",
+              "fue",
+              "desapareciendo"
+            ],
+            "resalta": 2,
+            "insignia": "Con el tiempo, en Inglaterra"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f29",
+          "escena": "c5-manos",
           "texto": "Ahora volvamos al trabajo. Quedaban muchos campos y talleres, pero muy pocas personas para ocuparlos."
         },
         {
           "id": "f30",
+          "escena": "c5-atados",
           "texto": "Muchos campesinos vivían atados a la tierra de un señor, con obligaciones que no podían dejar fácilmente. ¿Qué crees que hicieron al notar que ahora los necesitaban?",
+          "cortes": [
+            {
+              "escena": "c5-pregunta",
+              "palabra": 17
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f31",
+          "escena": "c5-pidieron",
           "texto": "Pidieron más. Podían exigir mejor paga o buscar a quien les ofreciera mejores condiciones."
         },
         {
           "id": "f32",
-          "texto": "En muchos lugares los salarios subieron, aunque los precios también golpearon a la gente. Y los dueños de la tierra, que antes tenían muchos brazos disponibles, ahora debían disputárselos."
+          "escena": "c5-salarios",
+          "texto": "En muchos lugares los salarios subieron, aunque los precios también golpearon a la gente. Y los dueños de la tierra, que antes tenían muchos brazos disponibles, ahora debían disputárselos.",
+          "cortes": [
+            {
+              "escena": "c5-disputa",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f33",
-          "texto": "En Inglaterra, el rey Eduardo Tercero ordenó en 1349 que los sueldos volvieran al nivel de antes y que quien pudiera trabajar aceptara el empleo. En 1351 reforzó la norma, pero en gran parte no funcionó."
+          "escena": "c5-rey",
+          "texto": "En Inglaterra, el rey Eduardo Tercero ordenó en 1349 que los sueldos volvieran al nivel de antes y que quien pudiera trabajar aceptara el empleo. En 1351 reforzó la norma, pero en gran parte no funcionó.",
+          "cortes": [
+            {
+              "escena": "c5-orden",
+              "palabra": 9
+            },
+            {
+              "escena": "c5-norma",
+              "palabra": 25
+            }
+          ]
         },
         {
           "id": "f34",
+          "escena": "c5-mito",
           "texto": "¿Mito o realidad? «Las leyes lograron que todo volviera a ser como antes.» Mito: los trabajadores siguieron consiguiendo más.",
-          "interaccion": "mito-realidad"
+          "cortes": [
+            {
+              "escena": "c5-veredicto",
+              "palabra": 13
+            }
+          ],
+          "interaccion": "mito-realidad",
+          "pausa_despues": 1.2
         },
         {
           "id": "f35",
-          "texto": "El malestar creció. En 1381, cansados de esas leyes, de la servidumbre y de un impuesto cobrado por persona, miles de ingleses se levantaron. La revuelta fue aplastada, pero con el tiempo la servidumbre fue desapareciendo en Inglaterra."
+          "escena": "c5-malestar",
+          "texto": "El malestar creció. En 1381, cansados de esas leyes, de la servidumbre y de un impuesto cobrado por persona, miles de ingleses se levantaron. La revuelta fue aplastada, pero con el tiempo la servidumbre fue desapareciendo en Inglaterra.",
+          "cortes": [
+            {
+              "escena": "c5-revuelta",
+              "palabra": 19
+            },
+            {
+              "escena": "c5-despues",
+              "palabra": 30
+            }
+          ]
         }
       ]
     },
     {
       "id": "c6",
       "titulo": "Lo que quedó",
-      "escenas": {},
+      "escenas": {
+        "c6-huella": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La peste",
+              "dejó huella",
+              "en la cultura"
+            ],
+            "resalta": 2,
+            "dibujo": "documento",
+            "palabra_dibujo": "huella"
+          }
+        },
+        "c6-arte": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:The Triumph of Death by Pieter Bruegel the Elder.jpg",
+            "pie": "El triunfo de la muerte, Bruegel (siglo XVI)",
+            "insignia": "Siglos después",
+            "titulo": "La muerte en el arte",
+            "texto": "Nadie estaba a salvo",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "muerte",
+              "texto": "nadie"
+            }
+          }
+        },
+        "c6-boccaccio": {
+          "plantilla": "personaje",
+          "datos": {
+            "anios": "Siglo XIV",
+            "personaje": "escritor",
+            "cuello": "ninguno",
+            "pose": "firmar",
+            "rol": "Escritor del Decamerón",
+            "palabra_rol": "escribió"
+          }
+        },
+        "c6-decameron": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:John William Waterhouse - The Decameron.jpg",
+            "pie": "Escena del Decamerón, Waterhouse (1916)",
+            "insignia": "El Decamerón",
+            "titulo": "10 jóvenes, 100 historias",
+            "texto": "Lejos de la ciudad, para resistir",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "jóvenes",
+              "texto": "lejos"
+            }
+          }
+        },
+        "c6-sueldo": {
+          "plantilla": "personaje",
+          "datos": {
+            "anios": "El sueldo",
+            "personaje": "campesina",
+            "cuello": "ninguno",
+            "pose": "jarras",
+            "expresion": "sonrisa",
+            "nombre": "¿Y tu respuesta?",
+            "rol": "Faltaban manos: más poder al trabajar",
+            "palabra_rol": "falta"
+          }
+        },
+        "c6-nopara": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No para todos,",
+              "ni de golpe:",
+              "algo se movió"
+            ],
+            "resalta": 2
+          }
+        },
+        "c6-repaso1": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "1346: Caffa",
+                "palabra": "1346"
+              },
+              {
+                "texto": "1347: barcos",
+                "palabra": "1347"
+              }
+            ]
+          }
+        },
+        "c6-repaso2": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Repaso",
+            "actual": 2,
+            "palabra_actual": "ley",
+            "hitos": [
+              {
+                "anio": "1346",
+                "texto": "Asedio de Caffa"
+              },
+              {
+                "anio": "1347",
+                "texto": "Barcos en Sicilia"
+              },
+              {
+                "anio": "1349",
+                "texto": "Ley inglesa sobre los sueldos"
+              }
+            ]
+          }
+        },
+        "c6-repaso3": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "1377: cuarentena",
+              "1381: revuelta"
+            ],
+            "resalta": 1,
+            "insignia": "Ragusa e Inglaterra"
+          }
+        },
+        "c6-elige": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Qué cambio te sorprendió más?",
+            "fichas": [
+              {
+                "texto": "La cuarentena",
+                "dibujo": "reloj",
+                "en": 0.12
+              },
+              {
+                "texto": "Los salarios",
+                "dibujo": "balanza",
+                "en": 0.22
+              },
+              {
+                "texto": "La revuelta",
+                "dibujo": "bandera",
+                "en": 0.32
+              }
+            ]
+          }
+        },
+        "c6-comenta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Escríbelo",
+              "en los",
+              "comentarios"
+            ],
+            "resalta": 2,
+            "dibujo": "pluma",
+            "palabra_dibujo": "Escríbelo",
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f36",
-          "texto": "La peste también dejó huella en la cultura. La muerte apareció una y otra vez en el arte de los siglos siguientes, recordando que nadie estaba a salvo."
+          "escena": "c6-huella",
+          "texto": "La peste también dejó huella en la cultura. La muerte apareció una y otra vez en el arte de los siglos siguientes, recordando que nadie estaba a salvo.",
+          "cortes": [
+            {
+              "escena": "c6-arte",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f37",
-          "texto": "En Florencia, Giovanni Boccaccio escribió el Decamerón: diez jóvenes que se refugian lejos de la ciudad y se cuentan cien historias para resistir."
+          "escena": "c6-boccaccio",
+          "texto": "En Florencia, Giovanni Boccaccio escribió el Decamerón: diez jóvenes que se refugian lejos de la ciudad y se cuentan cien historias para resistir.",
+          "cortes": [
+            {
+              "escena": "c6-decameron",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f38",
-          "texto": "¿Y tu respuesta sobre el sueldo? En muchos lugares, la falta de manos le dio a quien trabajaba un poder que antes no tenía. No fue para todos ni de un día para otro, pero algo se movió."
+          "escena": "c6-sueldo",
+          "texto": "¿Y tu respuesta sobre el sueldo? En muchos lugares, la falta de manos le dio a quien trabajaba un poder que antes no tenía. No fue para todos ni de un día para otro, pero algo se movió.",
+          "cortes": [
+            {
+              "escena": "c6-nopara",
+              "palabra": 24
+            }
+          ]
         },
         {
           "id": "f39",
+          "escena": "c6-repaso1",
           "texto": "Repaso: 1346, Caffa. 1347, los barcos en Sicilia. 1349, la ley inglesa sobre los sueldos. 1377, la cuarentena de Ragusa. Y 1381, la revuelta.",
+          "cortes": [
+            {
+              "escena": "c6-repaso2",
+              "palabra": 8
+            },
+            {
+              "escena": "c6-repaso3",
+              "palabra": 15
+            }
+          ],
           "interaccion": "repaso"
         },
         {
           "id": "f40",
+          "escena": "c6-elige",
           "texto": "Ahora te leo: ¿qué cambio te sorprendió más, la cuarentena, los salarios o la revuelta? Escríbelo en los comentarios.",
+          "cortes": [
+            {
+              "escena": "c6-comenta",
+              "palabra": 15
+            }
+          ],
           "interaccion": "comentar"
         }
       ]

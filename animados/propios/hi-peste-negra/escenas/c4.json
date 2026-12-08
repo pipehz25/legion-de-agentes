@@ -1,0 +1,226 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-vuelve": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Doutielt3.jpg",
+        "pie": "Tournai en la peste (miniatura, c. 1353)",
+        "insignia": "Siglo XIV",
+        "titulo": "No se fue para siempre",
+        "texto": "Volvió una y otra vez",
+        "lado": "izquierda",
+        "palabras": {
+          "titulo": "peste",
+          "texto": "siempre"
+        }
+      }
+    },
+    "c4-aprender": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Durante siglos,",
+          "las ciudades",
+          "aprendieron"
+        ],
+        "resalta": 2,
+        "dibujo": "reloj",
+        "palabra_dibujo": "siglos"
+      }
+    },
+    "c4-ragusa": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:29.12.16 Dubrovnik Old City Walls 076 (31961457415).jpg",
+        "pie": "Dubrovnik hoy (foto moderna)",
+        "insignia": "1377",
+        "titulo": "Ragusa",
+        "texto": "La actual Dubrovnik, en Croacia",
+        "lado": "derecha",
+        "palabras": {
+          "titulo": "Ragusa",
+          "texto": "Dubrovnik"
+        }
+      }
+    },
+    "c4-orden": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "La orden de Ragusa",
+        "fichas": [
+          {
+            "texto": "Vienes de zona con peste",
+            "dibujo": "barco",
+            "en": 0.1
+          },
+          {
+            "texto": "Esperas aislado",
+            "dibujo": "reloj",
+            "palabra": "esperaran",
+            "resalta": true
+          },
+          {
+            "texto": "Solo después entras",
+            "dibujo": "documento",
+            "palabra": "antes"
+          }
+        ]
+      }
+    },
+    "c4-adivina": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Tres, treinta",
+          "o trescientos?"
+        ],
+        "resalta": 1,
+        "insignia": "Adivina antes de que lo diga",
+        "calendario": {
+          "arriba": "Espera",
+          "numero": "?",
+          "abajo": "días",
+          "lado": "derecha",
+          "palabra": "días"
+        }
+      }
+    },
+    "c4-plazo": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "La espera obligatoria",
+        "barras": false,
+        "cifras": [
+          {
+            "valor": 30,
+            "unidad": "días",
+            "rotulo": "Al principio",
+            "palabra": "treinta"
+          },
+          {
+            "valor": 40,
+            "unidad": "días",
+            "rotulo": "Más tarde",
+            "palabra": "cuarenta",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c4-palabra": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "De cuarenta,",
+          "cuarentena"
+        ],
+        "resalta": 1,
+        "calendario": {
+          "arriba": "Plazo",
+          "numero": "40",
+          "abajo": "días",
+          "lado": "izquierda",
+          "en": 0
+        }
+      }
+    },
+    "c4-causa": {
+      "plantilla": "personaje",
+      "datos": {
+        "anios": "Siglo XIV",
+        "personaje": "medico",
+        "cuello": "ninguno",
+        "pose": "pensar",
+        "expresion": "pensativo",
+        "rol": "Todavía no conocían la causa",
+        "palabra_rol": "todav"
+      }
+    },
+    "c4-separar": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": {
+          "personaje": "medico",
+          "nombre": "La ciudad",
+          "rol": "Separar un tiempo",
+          "cuello": "ninguno",
+          "pose": "senalar"
+        },
+        "derecha": {
+          "personaje": "mercader",
+          "nombre": "Recién llegado",
+          "rol": "Espera antes de entrar",
+          "cuello": "ninguno",
+          "pose": "neutral",
+          "expresion": "pensativo"
+        }
+      }
+    },
+    "c4-tesuena": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Te suena",
+          "la palabra",
+          "cuarentena?"
+        ],
+        "resalta": 2,
+        "insignia": "¿De algún momento de tu vida?",
+        "dibujo": "calendario",
+        "palabra_dibujo": "palabra"
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f25",
+      "escena": "c4-vuelve",
+      "cortes": [
+        {
+          "escena": "c4-aprender",
+          "palabra": 12
+        }
+      ]
+    },
+    {
+      "id": "f26",
+      "escena": "c4-ragusa",
+      "cortes": [
+        {
+          "escena": "c4-orden",
+          "palabra": 8
+        }
+      ]
+    },
+    {
+      "id": "f27",
+      "escena": "c4-adivina"
+    },
+    {
+      "id": "f28",
+      "escena": "c4-plazo",
+      "cortes": [
+        {
+          "escena": "c4-palabra",
+          "palabra": 9
+        }
+      ],
+      "pausa_despues": 1.5
+    },
+    {
+      "id": "f28b",
+      "escena": "c4-causa",
+      "cortes": [
+        {
+          "escena": "c4-separar",
+          "palabra": 9
+        },
+        {
+          "escena": "c4-tesuena",
+          "palabra": 25
+        }
+      ]
+    }
+  ]
+}
