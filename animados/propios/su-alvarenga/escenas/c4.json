@@ -1,0 +1,227 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Cuántos días",
+          "a la deriva?"
+        ],
+        "resalta": 1,
+        "insignia": "Piénsalo",
+        "todo_al_inicio": true,
+        "dibujo": "calendario"
+      }
+    },
+    "c4-438": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 438,
+        "unidad": "días",
+        "rotulo": "a la deriva, más de 14 meses",
+        "dibujo": "calendario",
+        "contar": true
+      }
+    },
+    "c4-fecha": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Por fin,",
+          "tierra"
+        ],
+        "resalta": 1,
+        "calendario": {
+          "arriba": "Enero 2014",
+          "numero": "30",
+          "abajo": "Tierra",
+          "lado": "derecha",
+          "palabra": "30"
+        }
+      }
+    },
+    "c4-nada": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "alvarenga",
+        "pose": "neutral",
+        "expresion": "serio",
+        "anios": "30 ene 2014",
+        "rol": "Se lanzó al agua y nadó hasta la orilla"
+      }
+    },
+    "c4-ubicacion": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Ebon Atoll Map.jpg",
+        "pie": "Mapa del atolón de Ebon (EVS-Islands, CC BY 2.0)",
+        "insignia": "Islas Marshall",
+        "titulo": "Tile, atolón de Ebon",
+        "texto": "El islote donde llegó",
+        "palabras": {
+          "titulo": "Tile",
+          "texto": "Ebon"
+        }
+      }
+    },
+    "c4-distancia": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 10000,
+        "antes": "más de",
+        "unidad": "km",
+        "rotulo": "de donde había salido",
+        "dibujo": "barco",
+        "contar": true
+      }
+    },
+    "c4-atolon": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:EbonAtoll.jpg",
+        "pie": "El atolón de Ebon desde el espacio (NASA, 1984)",
+        "insignia": "Un atolón",
+        "titulo": "Un anillo de coral",
+        "texto": "Islotes alrededor de una laguna",
+        "lado": "derecha",
+        "marca": {
+          "x": 0.5,
+          "y": 0.5,
+          "r": 0.3,
+          "palabra": "laguna"
+        },
+        "palabras": {
+          "titulo": "anillo",
+          "texto": "islotes"
+        }
+      }
+    },
+    "c4-emi": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "emi",
+        "pose": "neutral",
+        "anios": "Con su esposo, Russel Laikidrik",
+        "rol": "Lo encontró en Tile",
+        "palabra_anios": "esposo"
+      }
+    },
+    "c4-refugio": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": {
+          "personaje": "emi",
+          "expresion": "neutral",
+          "pose": "neutral"
+        },
+        "derecha": {
+          "personaje": "alvarenga",
+          "expresion": "serio",
+          "pose": "neutral"
+        }
+      }
+    },
+    "c4-barco": {
+      "plantilla": "vehiculo",
+      "datos": {
+        "tipo": "barco",
+        "anio": "2014",
+        "rotulo": "Barco de la policía",
+        "detalle": "Rumbo a Majuro, la capital",
+        "foto": "File:Majuro Satellite.PNG",
+        "foto_pie": "Majuro desde un satélite (NASA)",
+        "palabras": {
+          "anio": "días",
+          "entra": "barco",
+          "rotulo": "policía",
+          "detalle": "Majuro",
+          "foto": "Majuro,"
+        }
+      }
+    },
+    "c4-hospital": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Al llegar a Majuro",
+        "foto": "File:Landscape, Majuro, Marshall Islands, February 2012. Photo- Erin Magee - DFAT (12426188673).jpg",
+        "foto_pie": "Majuro (2012, DFAT, CC BY 2.0)",
+        "fichas": [
+          {
+            "texto": "Débil",
+            "dibujo": "reloj",
+            "palabra": "débil,"
+          },
+          {
+            "texto": "Tobillos hinchados",
+            "dibujo": "calendario",
+            "palabra": "tobillos"
+          },
+          {
+            "texto": "Presión baja",
+            "dibujo": "balanza",
+            "palabra": "presión"
+          },
+          {
+            "texto": "Varios días en el hospital",
+            "dibujo": "documento",
+            "palabra": "hospital.",
+            "resalta": true
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f22",
+      "escena": "c4-pregunta"
+    },
+    {
+      "id": "f23",
+      "escena": "c4-438"
+    },
+    {
+      "id": "f24",
+      "escena": "c4-fecha",
+      "cortes": [
+        {
+          "escena": "c4-nada",
+          "palabra": 10
+        }
+      ]
+    },
+    {
+      "id": "f25",
+      "escena": "c4-ubicacion",
+      "cortes": [
+        {
+          "escena": "c4-distancia",
+          "palabra": 12
+        },
+        {
+          "escena": "c4-atolon",
+          "palabra": 22
+        }
+      ]
+    },
+    {
+      "id": "f26",
+      "escena": "c4-emi",
+      "cortes": [
+        {
+          "escena": "c4-refugio",
+          "palabra": 9
+        },
+        {
+          "escena": "c4-barco",
+          "palabra": 20
+        }
+      ]
+    },
+    {
+      "id": "f27",
+      "escena": "c4-hospital"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Créditos de las imágenes: 438 días a la deriva: la historia real de José Salvador Alvarenga
+
+Imágenes de Wikimedia Commons con licencia libre (dominio público, CC0, CC BY o CC BY-SA), comprobada al producir el video. Las CC BY y CC BY-SA exigen citar al autor y la licencia: van en la descripción de YouTube.
+
+| Imagen | Qué muestra | Autor | Licencia | Fuente | Aparece en |
+|---|---|---|---|---|---|
+| ebon_nasa | El atolón de Ebon (Islas Marshall) visto desde el espacio, 1984 (NASA, dominio público) | NASA | Dominio público | [File:EbonAtoll.jpg](https://commons.wikimedia.org/wiki/File:EbonAtoll.jpg) | 00:06, 04:06 |
+| estero_pijijiapan | Estero en Pijijiapan, en la costa de Chiapas, cerca de Costa Azul, en 2014 (Lameirasb, CC BY-SA 4.0) | Lameirasb | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [File:Estero en Pijijiapan, Chiapas 01.jpg](https://commons.wikimedia.org/wiki/File:Estero_en_Pijijiapan,_Chiapas_01.jpg) | 00:35 |
+| garita_palmera | Garita Palmera, El Salvador, el pueblo donde nació Alvarenga, en 2012 (davidjoviera, CC BY 3.0) | davidjoviera | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [File:Garita Palmera, El Salvador - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Garita_Palmera,_El_Salvador_-_panoramio.jpg) | 00:46, 05:55 |
+| portacontenedores | Un barco portacontenedores (CSCL Pacific Ocean, en Rotterdam, 2015; kees torn, CC BY-SA 2.0). Foto ilustrativa: NO es un barco que Alvarenga viera, y su pie debe decirlo | kees torn | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | [File:CSCL Pacific Ocean (ship, 2014) 001.jpg](https://commons.wikimedia.org/wiki/File:CSCL_Pacific_Ocean_(ship,_2014)_001.jpg) | 02:07 |
+| ebon_mapa | Mapa del atolón de Ebon, con sus islotes (EVS-Islands, CC BY 2.0) | EVS-Islands | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [File:Ebon Atoll Map.jpg](https://commons.wikimedia.org/wiki/File:Ebon_Atoll_Map.jpg) | 03:28, 03:58 |
+| majuro_satelite | El atolón de Majuro, capital de las Islas Marshall, visto desde un satélite (NASA, dominio público) | NASA | Dominio público | [File:Majuro Satellite.PNG](https://commons.wikimedia.org/wiki/File:Majuro_Satellite.PNG) | 04:20 |
+| majuro_paisaje | Paisaje de Majuro, Islas Marshall, febrero de 2012 (Erin Magee / DFAT, CC BY 2.0) | Department of Foreign Affairs and Trade | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [File:Landscape, Majuro, Marshall Islands, February 2012. Photo- Erin Magee - DFAT (12426188673).jpg](https://commons.wikimedia.org/wiki/File:Landscape,_Majuro,_Marshall_Islands,_February_2012._Photo-_Erin_Magee_-_DFAT_(12426188673).jpg) | 04:25 |

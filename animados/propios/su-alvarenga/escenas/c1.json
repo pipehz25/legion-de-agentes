@@ -1,0 +1,38 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-garita": { "plantilla": "recorte", "datos": { "foto": "File:Garita Palmera, El Salvador - panoramio.jpg", "pie": "Garita Palmera, El Salvador (2012)", "insignia": "El Salvador", "titulo": "Garita Palmera", "texto": "El pueblo costero donde nació", "lado": "derecha", "palabras": { "foto": "nació", "titulo": "Garita", "texto": "pueblo" } } },
+    "c1-ruta": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-91.6, 14.6], "ancho": 12 }],
+      "marcas": [{ "texto": "Garita Palmera", "lugar": [-90, 13.75], "lado": "abajo", "palabra": "ido" }, { "texto": "Costa de Chiapas", "lugar": [-93.2, 15.5], "lado": "izquierda", "palabra": "costa" }],
+      "rutas": [{ "puntos": [[-90, 13.8], [-93.1, 15.4]], "estilo": "flecha", "palabra": "México", "dur": 2 }],
+      "cartela": { "titulo": "De El Salvador a Chiapas", "sub": "Pescador en la costa mexicana", "palabra": "México" } } },
+    "c1-salida": { "plantilla": "titular", "datos": { "lineas": ["Costa Azul,", "a pescar tiburones"], "resalta": 1, "calendario": { "arriba": "Nov", "numero": "17", "abajo": "2012", "lado": "derecha" } } },
+    "c1-lancha": { "plantilla": "cifra", "datos": { "valor": 7, "antes": "unos", "unidad": "metros", "rotulo": "lancha abierta, sin ancla", "dibujo": "barco" } },
+    "c1-ezequiel": { "plantilla": "personaje", "datos": { "personaje": "ezequiel", "anios": "Un joven", "rol": "Con poca experiencia en el mar", "pose": "neutral", "palabra_rol": "poca" } },
+    "c1-juntos": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "alvarenga" }, "derecha": { "personaje": "ezequiel" } } },
+    "c1-lejos": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-94.5, 14.8], "ancho": 9 }],
+      "marcas": [{ "texto": "Costa Azul", "lugar": [-93.2, 15.5], "lado": "izquierda", "palabra": "costa" }],
+      "rutas": [{ "puntos": [[-93.2, 15.4], [-95.8, 13.9]], "estilo": "discontinua", "color": "acento2", "palabra": "decenas", "movil": "barco", "dur": 2.5 }],
+      "rotulos": [{ "texto": "Mar abierto", "lugar": [-96.8, 13], "estilo": "mar", "palabra": "lejos" }],
+      "cartela": { "titulo": "Lejos de la costa", "sub": "La zona de pesca, en el Pacífico", "palabra": "zona" } } },
+    "c1-tormenta": { "plantilla": "titular", "datos": { "lineas": ["Una tormenta", "fuerte"], "resalta": 1, "dibujo": "lluvia", "palabra_dibujo": "tormenta" } },
+    "c1-aligerar": { "plantilla": "fichas", "datos": { "titulo": "Para aligerar la lancha", "fichas": [{ "texto": "Menos peso", "dibujo": "balanza", "palabra": "aligerar" }, { "texto": "La pesca, al mar", "dibujo": "barco", "palabra": "tiraron", "resalta": true }] } },
+    "c1-motor": { "plantilla": "titular", "datos": { "lineas": ["Motor dañado,", "ayuda por radio"], "resalta": 1, "dibujo": "barco" } },
+    "c1-sin-radio": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-94.5, 14.5], "ancho": 12 }, { "centro": [-100, 12], "ancho": 30, "palabra": "comunicarse" }],
+      "rutas": [{ "puntos": [[-93.3, 15.4], [-97, 13.2], [-102, 11.5]], "estilo": "flecha", "palabra": "Sin", "movil": "barco", "dur": 3.5 }],
+      "cartela": { "titulo": "Sin motor ni radio", "sub": "El viento y las corrientes los alejan", "palabra": "Luego" },
+      "fichas": [{ "titulo": "0 %", "texto": "Radio apagada", "dibujo": "reloj", "lugar": "abajo-izquierda", "palabra": "batería" }] } },
+    "c1-dias": { "plantilla": "titular", "datos": { "lineas": ["Más lejos,", "día tras día"], "resalta": 1, "dibujo": "calendario", "palabra_dibujo": "día" } }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-garita", "cortes": [{ "escena": "c1-ruta", "palabra": 12 }] },
+    { "id": "f6", "escena": "c1-salida", "cortes": [{ "escena": "c1-lancha", "palabra": 13 }] },
+    { "id": "f7", "escena": "c1-ezequiel", "cortes": [{ "escena": "c1-juntos", "palabra": 12 }] },
+    { "id": "f8", "escena": "c1-lejos", "cortes": [{ "escena": "c1-tormenta", "palabra": 13 }, { "escena": "c1-aligerar", "palabra": 20 }] },
+    { "id": "f9", "escena": "c1-motor" },
+    { "id": "f10", "escena": "c1-sin-radio", "cortes": [{ "escena": "c1-dias", "palabra": 14 }] }
+  ]
+}

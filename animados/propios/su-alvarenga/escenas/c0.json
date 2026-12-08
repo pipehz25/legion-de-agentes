@@ -1,0 +1,26 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-fecha": { "plantilla": "titular", "datos": { "lineas": ["30 de enero", "de 2014"], "resalta": 1, "calendario": { "arriba": "Ene", "numero": "30", "abajo": "2014", "lado": "derecha" } } },
+    "c0-alvarenga": { "plantilla": "personaje", "datos": { "personaje": "alvarenga", "anios": "30 ene 2014", "rol": "Llega nadando, con el pelo largo y barba", "pose": "neutral", "palabra_rol": "pelo" } },
+    "c0-islote": { "plantilla": "recorte", "datos": { "foto": "File:EbonAtoll.jpg", "pie": "Atolón de Ebon, Islas Marshall (NASA, 1984)", "insignia": "Océano Pacífico", "titulo": "Un islote del Pacífico", "texto": "En el atolón de Ebon, Islas Marshall", "lado": "izquierda", "palabras": { "foto": "llega", "titulo": "islote", "texto": "océano" } } },
+    "c0-mx": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-93, 14.5], "ancho": 14 }],
+      "marcas": [{ "texto": "Chiapas", "lugar": [-93.2, 15.6], "lado": "izquierda", "palabra": "México" }],
+      "rutas": [{ "puntos": [[-93.2, 15.4], [-97.5, 12.8]], "estilo": "flecha", "palabra": "salió", "movil": "barco", "dur": 2.5 }],
+      "rotulos": [{ "texto": "Océano Pacífico", "lugar": [-93, 11.2], "estilo": "mar", "palabra": "México" }],
+      "cartela": { "titulo": "Chiapas, México", "sub": "De aquí salió, en 2012", "palabra": "Dice" } } },
+    "c0-duda": { "plantilla": "titular", "datos": { "lineas": ["Jornada corta", "Más de un año", "Muchos dudan"], "resalta": 2 } },
+    "c0-pregunta-a": { "plantilla": "fichas", "datos": { "titulo": "¿Qué lo mantuvo vivo?", "fichas": [{ "texto": "La fuerza del cuerpo", "dibujo": "montana", "palabra": "cuerpo" }, { "texto": "La fuerza de la cabeza", "dibujo": "balanza", "palabra": "cabeza" }] } },
+    "c0-pregunta-b": { "plantilla": "titular", "datos": { "lineas": ["¿Cuerpo o", "cabeza?"], "resalta": 1, "dibujo": "balanza", "todo_al_inicio": true } },
+    "c0-protagonista": { "plantilla": "personaje", "datos": { "personaje": "alvarenga", "anios": "Pescador", "rol": "De El Salvador; pescador en Chiapas", "pose": "neutral", "expresion": "serio", "palabra_rol": "José" } },
+    "c0-juntos": { "plantilla": "tablero", "datos": { "personajes": ["alvarenga", "ezequiel"], "titulo": "Dos hombres, una lancha", "papeles": [{ "foto": "File:Estero en Pijijiapan, Chiapas 01.jpg", "pie": "Estero en Pijijiapan, Chiapas (2014)" }], "palabras": { "personajes": "contada", "papeles": "respeto", "hilos": "compañero", "titulo": "Ezequiel" } } },
+    "c0-juego": { "plantilla": "titular", "datos": { "lineas": ["Adivina cifras", "y vota"], "resalta": 1, "insignia": "Tú también juegas" } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-fecha", "cortes": [{ "escena": "c0-alvarenga", "palabra": 7 }, { "escena": "c0-islote", "palabra": 18 }] },
+    { "id": "f2", "escena": "c0-mx", "cortes": [{ "escena": "c0-duda", "palabra": 14 }] },
+    { "id": "f3", "escena": "c0-pregunta-a", "cortes": [{ "escena": "c0-pregunta-b", "palabra": 21 }] },
+    { "id": "f4", "escena": "c0-protagonista", "cortes": [{ "escena": "c0-juntos", "palabra": 9 }, { "escena": "c0-juego", "palabra": 19 }] }
+  ]
+}
