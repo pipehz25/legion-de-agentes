@@ -295,57 +295,450 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-fecha": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Noviembre",
+              "de 1944",
+              "Minnesota"
+            ],
+            "resalta": 1,
+            "insignia": "Universidad de Minnesota",
+            "dibujo": "calendario",
+            "palabra_dibujo": "1944"
+          }
+        },
+        "c0-voluntario": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "voluntario",
+            "anios": "1944",
+            "rol": "Uno de 36 jóvenes sanos y voluntarios",
+            "palabra_anios": "seis",
+            "palabra_rol": "jóvenes"
+          }
+        },
+        "c0-seis": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 6,
+            "unidad": "meses",
+            "rotulo": "comiendo menos de lo que necesita",
+            "dibujo": "reloj"
+          }
+        },
+        "c0-noera": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No era un reto",
+              "ni una dieta"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "dieta"
+          }
+        },
+        "c0-guerra": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Después de la guerra",
+            "fichas": [
+              {
+                "texto": "La guerra",
+                "dibujo": "canon",
+                "palabra": "guerra"
+              },
+              {
+                "texto": "Hambre en Europa y Asia",
+                "dibujo": "bandera",
+                "palabra": "Europa"
+              },
+              {
+                "texto": "Aprender a recuperar",
+                "dibujo": "pluma",
+                "palabra": "aprender",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-descubrieron": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:A Full House at the Stadium, University of Minnesota, Minneapolis, Minn. - DPLA - cd288e9fec5fffa5e9ba63c6368f66e2.jpg",
+            "pie": "La universidad en esos años (postal de 1943)",
+            "insignia": "Minnesota, 1944",
+            "titulo": "Una pregunta de todos",
+            "texto": "Lo que descubrieron responde algo que casi todos nos hemos preguntado",
+            "palabras": {
+              "titulo": "descubrieron",
+              "texto": "pregunta"
+            }
+          }
+        },
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuánto aguanta",
+              "el cuerpo",
+              "sin comer?"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "sin"
+          }
+        },
+        "c0-numero": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "?",
+            "rotulo": "Piensa un número y guárdalo",
+            "dibujo": "pluma"
+          }
+        },
+        "c0-info": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Vamos a ver",
+              "qué pasa por dentro"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "dentro"
+          }
+        },
+        "c0-limites": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Información general",
+            "fichas": [
+              {
+                "texto": "No es una guía",
+                "dibujo": "montana",
+                "palabra": "guía"
+              },
+              {
+                "texto": "No es un reto",
+                "dibujo": "bandera",
+                "palabra": "reto"
+              },
+              {
+                "texto": "No reemplaza al médico",
+                "dibujo": "documento",
+                "palabra": "reemplaza",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-emergencia": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "En una emergencia,",
+              "llama al número",
+              "de emergencias"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "llama"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "Noviembre de 1944, Universidad de Minnesota. Treinta y seis jóvenes voluntarios aceptan pasar seis meses comiendo mucho menos de lo que su cuerpo necesita."
+          "escena": "c0-fecha",
+          "texto": "Noviembre de 1944, Universidad de Minnesota. Treinta y seis jóvenes voluntarios aceptan pasar seis meses comiendo mucho menos de lo que su cuerpo necesita.",
+          "cortes": [
+            {
+              "escena": "c0-voluntario",
+              "palabra": 6
+            },
+            {
+              "escena": "c0-seis",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f2",
-          "texto": "No era un reto ni una dieta. La guerra estaba dejando hambre en Europa y en Asia, y había que aprender a recuperar a quienes la sufrían."
+          "escena": "c0-noera",
+          "texto": "No era un reto ni una dieta. La guerra estaba dejando hambre en Europa y en Asia, y había que aprender a recuperar a quienes la sufrían.",
+          "cortes": [
+            {
+              "escena": "c0-guerra",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f3",
+          "escena": "c0-descubrieron",
           "texto": "Lo que descubrieron responde una pregunta que casi todos nos hemos hecho: ¿cuánto aguanta el cuerpo sin comer? Piensa un número y guárdalo: al final lo retomamos.",
+          "cortes": [
+            {
+              "escena": "c0-pregunta",
+              "palabra": 12
+            },
+            {
+              "escena": "c0-numero",
+              "palabra": 18
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 3
         },
         {
           "id": "f4",
-          "texto": "Vamos a ver qué pasa por dentro. Es información general, no una guía ni un reto, y no reemplaza la consulta médica: en una emergencia, llama a los servicios de emergencia."
+          "escena": "c0-info",
+          "texto": "Vamos a ver qué pasa por dentro. Es información general, no una guía ni un reto, y no reemplaza la consulta médica: en una emergencia, llama a los servicios de emergencia.",
+          "cortes": [
+            {
+              "escena": "c0-limites",
+              "palabra": 10
+            },
+            {
+              "escena": "c0-emergencia",
+              "palabra": 22
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "Semanas, no días",
-      "escenas": {},
+      "escenas": {
+        "c1-manuales": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Los manuales",
+              "de supervivencia"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "supervivencia"
+          }
+        },
+        "c1-regla": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La regla de los tres",
+            "fichas": [
+              {
+                "texto": "3 minutos sin aire",
+                "dibujo": "reloj",
+                "palabra": "minutos"
+              },
+              {
+                "texto": "3 días sin agua",
+                "dibujo": "lluvia",
+                "palabra": "días"
+              },
+              {
+                "texto": "3 semanas sin comida",
+                "dibujo": "calendario",
+                "palabra": "semanas",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-mito-a": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Mito o",
+              "realidad?"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "realidad"
+          }
+        },
+        "c1-mito-b": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Sin comida, una persona aguanta exactamente tres semanas",
+            "autor": "¿Mito o realidad?",
+            "fuente": "La regla de los tres"
+          }
+        },
+        "c1-mito-c": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Mito: es una",
+              "regla práctica,",
+              "no una medida"
+            ],
+            "resalta": 0,
+            "dibujo": "pluma",
+            "palabra_dibujo": "medida"
+          }
+        },
+        "c1-depende": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "el peso",
+                "palabra": "peso"
+              },
+              {
+                "texto": "la salud",
+                "palabra": "salud"
+              },
+              {
+                "texto": "el agua",
+                "palabra": "agua"
+              }
+            ]
+          }
+        },
+        "c1-ritmo": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Cada cuerpo es distinto",
+            "fichas": [
+              {
+                "texto": "Sus reservas",
+                "dibujo": "montana",
+                "palabra": "reservas"
+              },
+              {
+                "texto": "Baja su ritmo",
+                "dibujo": "reloj",
+                "palabra": "ritmo",
+                "resalta": true
+              },
+              {
+                "texto": "Ahorra energía",
+                "dibujo": "esclusa",
+                "palabra": "ahorrar"
+              }
+            ]
+          }
+        },
+        "c1-agua": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Con agua o sin agua",
+            "barras": false,
+            "cifras": [
+              {
+                "cifra": "Días",
+                "rotulo": "Sin agua",
+                "palabra": "Sin"
+              },
+              {
+                "cifra": "Semanas",
+                "rotulo": "Con agua",
+                "palabra": "Con",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-antes": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El daño empieza",
+              "mucho antes",
+              "del límite"
+            ],
+            "resalta": 1,
+            "dibujo": "derrumbe",
+            "palabra_dibujo": "daño"
+          }
+        },
+        "c1-paso": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "El combustible, paso a paso",
+            "hitos": [
+              {
+                "anio": "Horas",
+                "texto": "Primero",
+                "palabra": "seguir"
+              },
+              {
+                "anio": "Días",
+                "texto": "Después",
+                "palabra": "combustible"
+              },
+              {
+                "anio": "Semanas",
+                "texto": "Con el tiempo",
+                "palabra": "paso"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
-          "texto": "Los manuales de supervivencia repiten una regla fácil de recordar: tres minutos sin aire, tres días sin agua y tres semanas sin comida."
+          "escena": "c1-manuales",
+          "texto": "Los manuales de supervivencia repiten una regla fácil de recordar: tres minutos sin aire, tres días sin agua y tres semanas sin comida.",
+          "cortes": [
+            {
+              "escena": "c1-regla",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f6",
+          "escena": "c1-mito-a",
           "texto": "¿Mito o realidad? «Sin comida, una persona aguanta exactamente tres semanas». Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c1-mito-b",
+              "palabra": 3
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f7",
-          "texto": "Mito. Es una regla práctica, no una medida. Según Scientific American, el tiempo depende del peso, de la salud de cada persona y, sobre todo, de si hay agua."
+          "escena": "c1-mito-c",
+          "texto": "Mito. Es una regla práctica, no una medida. Según Scientific American, el tiempo depende del peso, de la salud de cada persona y, sobre todo, de si hay agua.",
+          "cortes": [
+            {
+              "escena": "c1-depende",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f8",
+          "escena": "c1-ritmo",
           "texto": "Unas personas tienen más reservas que otras, y el cuerpo, además, baja su ritmo para ahorrar energía."
         },
         {
           "id": "f9",
-          "texto": "Sin agua, todo se acorta a días. Con agua, el margen se cuenta en semanas, pero el daño empieza mucho antes de llegar al límite."
+          "escena": "c1-agua",
+          "texto": "Sin agua, todo se acorta a días. Con agua, el margen se cuenta en semanas, pero el daño empieza mucho antes de llegar al límite.",
+          "cortes": [
+            {
+              "escena": "c1-antes",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f10",
+          "escena": "c1-paso",
           "texto": "Para entender por qué, hay que seguir el combustible del cuerpo, paso a paso."
         }
       ]
@@ -353,34 +746,245 @@
     {
       "id": "c2",
       "titulo": "Tres combustibles",
-      "escenas": {},
+      "escenas": {
+        "c2-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Adivina antes",
+              "de que lo diga"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "diga"
+          }
+        },
+        "c2-reserva": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Qué reserva gasta primero?",
+            "fichas": [
+              {
+                "texto": "La grasa",
+                "dibujo": "esclusa",
+                "palabra": "grasa"
+              },
+              {
+                "texto": "El músculo",
+                "dibujo": "montana",
+                "palabra": "músculo"
+              },
+              {
+                "texto": "El azúcar guardado",
+                "dibujo": "documento",
+                "palabra": "azúcar"
+              }
+            ]
+          }
+        },
+        "c2-azucar": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El azúcar",
+              "guardado:",
+              "glucógeno"
+            ],
+            "resalta": 2,
+            "insignia": "Hígado y músculos",
+            "dibujo": "documento",
+            "palabra_dibujo": "glucógeno"
+          }
+        },
+        "c2-rapida": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El glucógeno",
+            "fichas": [
+              {
+                "texto": "Reserva rápida",
+                "dibujo": "reloj",
+                "palabra": "rápida"
+              },
+              {
+                "texto": "Azúcar estable en sangre",
+                "dibujo": "lluvia",
+                "palabra": "estable"
+              }
+            ]
+          }
+        },
+        "c2-dia": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 1,
+            "antes": "cerca de",
+            "unidad": "día",
+            "rotulo": "y se agota el glucógeno del hígado",
+            "dibujo": "calendario"
+          }
+        },
+        "c2-grasa": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Después entra",
+              "la grasa"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Día",
+              "numero": "2",
+              "abajo": "o 3",
+              "lado": "derecha",
+              "palabra": "segundo"
+            }
+          }
+        },
+        "c2-cetonicos": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "hígado",
+                "palabra": "hígado"
+              },
+              {
+                "texto": "moléculas",
+                "palabra": "moléculas"
+              },
+              {
+                "texto": "cetónicos",
+                "palabra": "cetónicos"
+              }
+            ]
+          }
+        },
+        "c2-cerebro": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El cerebro cambia de combustible",
+            "fichas": [
+              {
+                "texto": "Casi siempre: azúcar",
+                "dibujo": "documento",
+                "palabra": "azúcar"
+              },
+              {
+                "texto": "Aprende a usar cetonas",
+                "dibujo": "volcan",
+                "palabra": "aprende",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-dos": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 2,
+            "antes": "apenas",
+            "unidad": "%",
+            "rotulo": "del peso del cuerpo",
+            "dibujo": "montana"
+          }
+        },
+        "c2-cuanta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuánta energía",
+              "se lleva?"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "lleva"
+          }
+        },
+        "c2-veinte": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "El cerebro: peso y energía",
+            "cifras": [
+              {
+                "valor": 2,
+                "unidad": "%",
+                "rotulo": "del peso del cuerpo",
+                "en": 0.02
+              },
+              {
+                "valor": 20,
+                "antes": "cerca del",
+                "unidad": "%",
+                "rotulo": "de la energía",
+                "palabra": "veinte",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f11",
+          "escena": "c2-adivina",
           "texto": "Adivina antes de que lo diga: cuando el cuerpo no recibe comida, ¿qué reserva gasta primero? ¿La grasa, el músculo o el azúcar guardado? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c2-reserva",
+              "palabra": 6
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f12",
-          "texto": "El azúcar guardado. Se llama glucógeno y está en el hígado y en los músculos. Es la reserva rápida, la que mantiene estable el azúcar en la sangre, y la del hígado se agota en cerca de un día."
+          "escena": "c2-azucar",
+          "texto": "El azúcar guardado. Se llama glucógeno y está en el hígado y en los músculos. Es la reserva rápida, la que mantiene estable el azúcar en la sangre, y la del hígado se agota en cerca de un día.",
+          "cortes": [
+            {
+              "escena": "c2-rapida",
+              "palabra": 15
+            },
+            {
+              "escena": "c2-dia",
+              "palabra": 28
+            }
+          ]
         },
         {
           "id": "f13",
-          "texto": "Después entra la grasa. Hacia el segundo o tercer día, el hígado empieza a fabricar con ella unas moléculas llamadas cuerpos cetónicos, que también sirven de combustible."
+          "escena": "c2-grasa",
+          "texto": "Después entra la grasa. Hacia el segundo o tercer día, el hígado empieza a fabricar con ella unas moléculas llamadas cuerpos cetónicos, que también sirven de combustible.",
+          "cortes": [
+            {
+              "escena": "c2-cetonicos",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f14",
+          "escena": "c2-cerebro",
           "texto": "Y aquí viene lo curioso: el cerebro, que casi siempre funciona con azúcar, aprende a usarlas como combustible."
         },
         {
           "id": "f15",
+          "escena": "c2-dos",
           "texto": "El cerebro pesa apenas un dos por ciento del cuerpo. ¿Cuánta de su energía crees que se lleva? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c2-cuanta",
+              "palabra": 10
+            }
+          ],
           "interaccion": "revela-cifra",
           "pausa_despues": 2.5
         },
         {
           "id": "f16",
+          "escena": "c2-veinte",
           "texto": "Cerca del veinte por ciento. Por eso el cuerpo hace todo lo posible por mantenerlo alimentado, aunque tenga que pagar un precio."
         }
       ]
@@ -388,123 +992,925 @@
     {
       "id": "c3",
       "titulo": "El precio",
-      "escenas": {},
+      "escenas": {
+        "c3-mito-a": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Otro ¿mito",
+              "o realidad?"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "realidad"
+          }
+        },
+        "c3-mito-b": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Sin comida, el cuerpo solo quema grasa",
+            "autor": "¿Mito o realidad?",
+            "fuente": "Segunda ronda"
+          }
+        },
+        "c3-mito-c": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Mito: también",
+              "desarma",
+              "proteínas"
+            ],
+            "resalta": 0,
+            "dibujo": "pluma",
+            "palabra_dibujo": "proteínas"
+          }
+        },
+        "c3-reserva": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La reserva de proteína",
+            "fichas": [
+              {
+                "texto": "Los músculos",
+                "dibujo": "montana",
+                "palabra": "músculos"
+              },
+              {
+                "texto": "Se acaba la grasa",
+                "dibujo": "esclusa",
+                "palabra": "grasa"
+              },
+              {
+                "texto": "Casi no queda otra cosa",
+                "dibujo": "derrumbe",
+                "palabra": "queda",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-corazon": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El corazón",
+              "también es",
+              "un músculo"
+            ],
+            "resalta": 2,
+            "dibujo": "documento",
+            "palabra_dibujo": "músculo"
+          }
+        },
+        "c3-msd": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Según el Manual MSD",
+            "fichas": [
+              {
+                "texto": "Se encoge",
+                "dibujo": "derrumbe",
+                "palabra": "encoge"
+              },
+              {
+                "texto": "Late más despacio",
+                "dibujo": "reloj",
+                "palabra": "despacio"
+              },
+              {
+                "texto": "Baja la presión",
+                "dibujo": "lluvia",
+                "palabra": "presión",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-defensas": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "temperatura",
+                "palabra": "temperatura"
+              },
+              {
+                "texto": "defensas",
+                "palabra": "defensas"
+              },
+              {
+                "texto": "heridas",
+                "palabra": "herida"
+              }
+            ]
+          }
+        },
+        "c3-ahorro": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Todo el cuerpo",
+              "entra en modo",
+              "de ahorro"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "ahorro"
+          }
+        },
+        "c3-minnesota": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "voluntario",
+            "anios": "1944",
+            "rol": "Lo que midieron en Minnesota",
+            "palabra_anios": "Minnesota",
+            "palabra_rol": "midieron"
+          }
+        },
+        "c3-medidas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que midieron",
+            "fichas": [
+              {
+                "texto": "Temperatura",
+                "dibujo": "lluvia",
+                "palabra": "temperatura"
+              },
+              {
+                "texto": "Respiración",
+                "dibujo": "montana",
+                "palabra": "respiración"
+              },
+              {
+                "texto": "Pulso",
+                "dibujo": "reloj",
+                "palabra": "pulso"
+              },
+              {
+                "texto": "Piernas hinchadas",
+                "dibujo": "derrumbe",
+                "palabra": "piernas",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f17",
+          "escena": "c3-mito-a",
           "texto": "Otro ¿mito o realidad?: «Sin comida, el cuerpo solo quema grasa». Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c3-mito-b",
+              "palabra": 4
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f18",
-          "texto": "Mito. Con los días también desarma proteínas, y la reserva más grande de proteína son los músculos. Cuando la grasa se acaba, casi no le queda otra cosa."
+          "escena": "c3-mito-c",
+          "texto": "Mito. Con los días también desarma proteínas, y la reserva más grande de proteína son los músculos. Cuando la grasa se acaba, casi no le queda otra cosa.",
+          "cortes": [
+            {
+              "escena": "c3-reserva",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f19",
-          "texto": "Y ojo: el corazón también es un músculo. Según el Manual MSD, con el hambre prolongada el corazón se encoge, late más despacio y baja la presión."
+          "escena": "c3-corazon",
+          "texto": "Y ojo: el corazón también es un músculo. Según el Manual MSD, con el hambre prolongada el corazón se encoge, late más despacio y baja la presión.",
+          "cortes": [
+            {
+              "escena": "c3-msd",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f20",
-          "texto": "Baja la temperatura del cuerpo, se debilitan las defensas y cuesta más curar una herida. Todo el cuerpo entra en modo de ahorro."
+          "escena": "c3-defensas",
+          "texto": "Baja la temperatura del cuerpo, se debilitan las defensas y cuesta más curar una herida. Todo el cuerpo entra en modo de ahorro.",
+          "cortes": [
+            {
+              "escena": "c3-ahorro",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f21",
-          "texto": "Eso fue justo lo que midieron en Minnesota: a los voluntarios les bajaron la temperatura, la respiración y el pulso, y a algunos se les hincharon las piernas."
+          "escena": "c3-minnesota",
+          "texto": "Eso fue justo lo que midieron en Minnesota: a los voluntarios les bajaron la temperatura, la respiración y el pulso, y a algunos se les hincharon las piernas.",
+          "cortes": [
+            {
+              "escena": "c3-medidas",
+              "palabra": 11
+            }
+          ]
         }
       ]
     },
     {
       "id": "c4",
       "titulo": "El experimento de Minnesota",
-      "escenas": {},
+      "escenas": {
+        "c4-keys": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "keys",
+            "anios": "1944",
+            "rol": "Fisiólogo, Universidad de Minnesota",
+            "palabra_anios": "Keys",
+            "palabra_rol": "fisiólogo"
+          }
+        },
+        "c4-treinta": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 36,
+            "unidad": "voluntarios",
+            "rotulo": "hombres sanos, objetores de conciencia",
+            "palabra_rotulo": "objetores"
+          }
+        },
+        "c4-etapas": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Las tres etapas del estudio",
+            "hitos": [
+              {
+                "anio": "Etapa 1",
+                "texto": "Tres meses comiendo con normalidad",
+                "palabra": "comiendo"
+              },
+              {
+                "anio": "Etapa 2",
+                "texto": "Seis meses de raciones escasas",
+                "palabra": "raciones"
+              },
+              {
+                "anio": "Etapa 3",
+                "texto": "Meses de recuperación",
+                "palabra": "recuperación"
+              }
+            ]
+          }
+        },
+        "c4-estadio": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:A Full House at the Stadium, University of Minnesota, Minneapolis, Minn. - DPLA - cd288e9fec5fffa5e9ba63c6368f66e2.jpg",
+            "pie": "Universidad de Minnesota, postal de 1943",
+            "insignia": "Minnesota, 1944",
+            "titulo": "Seis meses de raciones escasas",
+            "texto": "Parecidas a las de las zonas de guerra",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "seis",
+              "texto": "raciones"
+            }
+          }
+        },
+        "c4-papas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Papas, nabos",
+              "y sopa aguada"
+            ],
+            "resalta": 1
+          }
+        },
+        "c4-mente": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "voluntario",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "anios": "1944",
+            "rol": "Hablaba y soñaba con comida",
+            "palabra_anios": "Pero",
+            "palabra_rol": "sorprendente"
+          }
+        },
+        "c4-hablaban": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Hablaban de",
+              "comida, soñaban",
+              "con comida"
+            ],
+            "resalta": 2
+          }
+        },
+        "c4-animo": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Memorial Stadium, Minneapolis, 1929.jpg",
+            "pie": "La universidad, vista desde el aire (1929)",
+            "insignia": "Minnesota, 1944",
+            "titulo": "Tristeza, irritabilidad y cansancio",
+            "texto": "Y muchos se alejaron de los demás",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "tristeza,",
+              "texto": "alejaron"
+            }
+          }
+        },
+        "c4-pensar": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "El hambre también cambia",
+            "cifra": "la mente",
+            "rotulo": "y la manera de pensar"
+          }
+        },
+        "c4-dificil": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Lo más difícil",
+              "llegó después"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "lenta,"
+          }
+        },
+        "c4-recup": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "La etapa más dura",
+            "actual": 2,
+            "palabra_actual": "dura",
+            "hitos": [
+              {
+                "anio": "Etapa 1",
+                "texto": "Tres meses comiendo con normalidad"
+              },
+              {
+                "anio": "Etapa 2",
+                "texto": "Seis meses de raciones escasas"
+              },
+              {
+                "anio": "Etapa 3",
+                "texto": "Meses de recuperación"
+              }
+            ]
+          }
+        },
+        "c4-folletos": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Primero, folletos",
+              "para la ayuda"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "folletos"
+          }
+        },
+        "c4-1950": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "El informe completo",
+            "cifra": "1950",
+            "rotulo": "en dos tomos",
+            "dibujo": "documento"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f22",
-          "texto": "El fisiólogo Ancel Keys eligió a treinta y seis hombres sanos, objetores de conciencia que servían a su país sin ir a combatir."
+          "escena": "c4-keys",
+          "texto": "El fisiólogo Ancel Keys eligió a treinta y seis hombres sanos, objetores de conciencia que servían a su país sin ir a combatir.",
+          "cortes": [
+            {
+              "escena": "c4-treinta",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f23",
+          "escena": "c4-etapas",
           "texto": "El estudio tuvo tres etapas: tres meses comiendo con normalidad, seis meses de raciones escasas y, al final, meses de recuperación."
         },
         {
           "id": "f24",
-          "texto": "Durante esos seis meses comieron raciones parecidas a las de las zonas de guerra: papas, nabos y sopa aguada. La mayoría perdió cerca de una cuarta parte de su peso."
+          "escena": "c4-estadio",
+          "texto": "Durante esos seis meses comieron raciones parecidas a las de las zonas de guerra: papas, nabos y sopa aguada. La mayoría perdió cerca de una cuarta parte de su peso.",
+          "cortes": [
+            {
+              "escena": "c4-papas",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f25",
-          "texto": "Pero lo más sorprendente no pasó en el cuerpo, sino en la mente. Hablaban de comida, soñaban con comida y casi no podían pensar en otra cosa."
+          "escena": "c4-mente",
+          "texto": "Pero lo más sorprendente no pasó en el cuerpo, sino en la mente. Hablaban de comida, soñaban con comida y casi no podían pensar en otra cosa.",
+          "cortes": [
+            {
+              "escena": "c4-hablaban",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f26",
-          "texto": "Aparecieron la tristeza, la irritabilidad y el cansancio, y muchos se alejaron de los demás. El hambre no solo cambia el cuerpo: también cambia la manera de pensar."
+          "escena": "c4-animo",
+          "texto": "Aparecieron la tristeza, la irritabilidad y el cansancio, y muchos se alejaron de los demás. El hambre no solo cambia el cuerpo: también cambia la manera de pensar.",
+          "cortes": [
+            {
+              "escena": "c4-pensar",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f27",
-          "texto": "Y lo más difícil llegó después. La recuperación fue lenta, y para muchos, volver a comer fue la etapa más dura del experimento."
+          "escena": "c4-dificil",
+          "texto": "Y lo más difícil llegó después. La recuperación fue lenta, y para muchos, volver a comer fue la etapa más dura del experimento.",
+          "cortes": [
+            {
+              "escena": "c4-recup",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f28",
-          "texto": "Sus primeros resultados llegaron en folletos a los trabajadores de ayuda de la posguerra, y el informe completo se publicó en 1950, en dos tomos."
+          "escena": "c4-folletos",
+          "texto": "Sus primeros resultados llegaron en folletos a los trabajadores de ayuda de la posguerra, y el informe completo se publicó en 1950, en dos tomos.",
+          "cortes": [
+            {
+              "escena": "c4-1950",
+              "palabra": 15
+            }
+          ]
         }
       ]
     },
     {
       "id": "c5",
       "titulo": "Volver a comer",
-      "escenas": {},
+      "escenas": {
+        "c5-riesgos": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Volver a comer",
+              "tiene riesgos"
+            ],
+            "resalta": 1
+          }
+        },
+        "c5-sales": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "Síndrome de",
+            "cifra": "realimentación",
+            "rotulo": "mueve de golpe el fósforo y el potasio"
+          }
+        },
+        "c5-corazon": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Puede afectar",
+              "al corazón"
+            ],
+            "resalta": 1
+          }
+        },
+        "c5-vigilancia": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "En el hospital",
+            "fichas": [
+              {
+                "texto": "Poco a poco",
+                "dibujo": "reloj",
+                "palabra": "poco"
+              },
+              {
+                "texto": "Análisis de sangre",
+                "dibujo": "documento",
+                "palabra": "análisis"
+              },
+              {
+                "texto": "Más riesgo: primeros días",
+                "dibujo": "calendario",
+                "palabra": "primeros",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-caso": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Esa vigilancia",
+              "está detrás de",
+              "un caso publicado"
+            ],
+            "resalta": 2
+          }
+        },
+        "c5-tayport": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Tayport Harbour - geograph.org.uk - 6420992.jpg",
+            "pie": "Puerto de Tayport, el pueblo de Barbieri",
+            "insignia": "Escocia, 1965",
+            "titulo": "Angus Barbieri, 27 años",
+            "texto": "Tenía una obesidad muy grave",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "Barbieri,",
+              "texto": "veintisiete"
+            }
+          }
+        },
+        "c5-ayuno": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "barbieri",
+            "anios": "1965",
+            "rol": "Bajo control médico constante",
+            "palabra_anios": "ayuno",
+            "palabra_rol": "controles"
+          }
+        },
+        "c5-dias": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "Bajo control médico",
+            "cifra": "382",
+            "unidad": "días",
+            "rotulo": "No es para imitar"
+          }
+        },
+        "c5-noimitar": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No es un ejemplo",
+              "para imitar"
+            ],
+            "resalta": 1
+          }
+        },
+        "c5-riesgo": {
+          "plantilla": "fichas",
+          "datos": {
+            "fichas": [
+              {
+                "texto": "Vigilado todo el tiempo",
+                "dibujo": "reloj",
+                "palabra": "vigilado"
+              },
+              {
+                "texto": "Otros pacientes murieron",
+                "dibujo": "cruz",
+                "palabra": "murieron",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-guinness": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "No se recomienda y puede ser muy peligroso",
+            "autor": "Libro Guinness de los Récords",
+            "fuente": "Paráfrasis de su artículo de 2023"
+          }
+        },
+        "c5-meta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Un caso médico",
+              "extremo,",
+              "no una meta"
+            ],
+            "resalta": 2
+          }
+        }
+      },
       "frases": [
         {
           "id": "f29",
-          "texto": "Porque volver a comer, después de un hambre prolongada, también tiene riesgos. Se llama síndrome de realimentación, y mueve de golpe sales como el fósforo y el potasio."
+          "escena": "c5-riesgos",
+          "texto": "Porque volver a comer, después de un hambre prolongada, también tiene riesgos. Se llama síndrome de realimentación, y mueve de golpe sales como el fósforo y el potasio.",
+          "cortes": [
+            {
+              "escena": "c5-sales",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f30",
-          "texto": "Puede afectar al corazón, y por eso en los hospitales se hace poco a poco con vigilancia médica y con análisis de sangre, porque el riesgo es mayor en los primeros días."
+          "escena": "c5-corazon",
+          "texto": "Puede afectar al corazón, y por eso en los hospitales se hace poco a poco con vigilancia médica y con análisis de sangre, porque el riesgo es mayor en los primeros días.",
+          "cortes": [
+            {
+              "escena": "c5-vigilancia",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f31",
-          "texto": "Esa vigilancia también está detrás de un caso publicado en una revista médica. En 1965, en Escocia, Angus Barbieri, de veintisiete años, tenía una obesidad muy grave."
+          "escena": "c5-caso",
+          "texto": "Esa vigilancia también está detrás de un caso publicado en una revista médica. En 1965, en Escocia, Angus Barbieri, de veintisiete años, tenía una obesidad muy grave.",
+          "cortes": [
+            {
+              "escena": "c5-tayport",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f32",
-          "texto": "Empezó un ayuno con controles constantes del hospital Maryfield de Dundee, y duró trescientos ochenta y dos días."
+          "escena": "c5-ayuno",
+          "texto": "Empezó un ayuno con controles constantes del hospital Maryfield de Dundee, y duró trescientos ochenta y dos días.",
+          "cortes": [
+            {
+              "escena": "c5-dias",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f33",
-          "texto": "Pero no es un ejemplo para imitar. Partía de reservas enormes y estuvo vigilado todo el tiempo, y en esos años otros pacientes con ayunos así murieron o sufrieron fallas del corazón."
+          "escena": "c5-noimitar",
+          "texto": "Pero no es un ejemplo para imitar. Partía de reservas enormes y estuvo vigilado todo el tiempo, y en esos años otros pacientes con ayunos así murieron o sufrieron fallas del corazón.",
+          "cortes": [
+            {
+              "escena": "c5-riesgo",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f34",
-          "texto": "Según el Libro Guinness, no se recomienda y puede ser muy peligroso. Es un caso médico extremo, no una meta."
+          "escena": "c5-guinness",
+          "texto": "Según el Libro Guinness, no se recomienda y puede ser muy peligroso. Es un caso médico extremo, no una meta.",
+          "cortes": [
+            {
+              "escena": "c5-meta",
+              "palabra": 12
+            }
+          ]
         }
       ]
     },
     {
       "id": "c6",
       "titulo": "Entonces, ¿cuánto?",
-      "escenas": {},
+      "escenas": {
+        "c6-azucar": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Repaso rápido:",
+              "el azúcar guardado"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "día;"
+          }
+        },
+        "c6-orden": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "El combustible del cuerpo, paso a paso",
+            "hitos": [
+              {
+                "anio": "Después",
+                "texto": "La grasa y los cuerpos cetónicos",
+                "palabra": "grasa"
+              },
+              {
+                "anio": "Luego",
+                "texto": "El músculo",
+                "palabra": "músculo,"
+              },
+              {
+                "anio": "También",
+                "texto": "El músculo del corazón",
+                "palabra": "corazón."
+              }
+            ]
+          }
+        },
+        "c6-anios": {
+          "plantilla": "fichas",
+          "datos": {
+            "fichas": [
+              {
+                "texto": "1944: Minnesota",
+                "dibujo": "calendario",
+                "palabra": "1944,"
+              },
+              {
+                "texto": "1965: Dundee",
+                "dibujo": "calendario",
+                "palabra": "1965,"
+              }
+            ]
+          }
+        },
+        "c6-depende": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuánto aguanta",
+              "el cuerpo?",
+              "Depende"
+            ],
+            "resalta": 2
+          }
+        },
+        "c6-factores": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Reservas",
+                "palabra": "reservas,"
+              },
+              {
+                "texto": "Salud",
+                "palabra": "salud"
+              },
+              {
+                "texto": "Agua",
+                "palabra": "agua."
+              }
+            ]
+          }
+        },
+        "c6-limite": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "El daño empieza",
+            "cifra": "antes del límite",
+            "rotulo": "mucho antes de llegar al final"
+          }
+        },
+        "c6-relacion": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Si alguien cercano",
+              "tiene una",
+              "relación difícil"
+            ],
+            "resalta": 2
+          }
+        },
+        "c6-tratable": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "Enfermedades serias que",
+            "cifra": "se pueden tratar",
+            "rotulo": "Pedir ayuda a tiempo importa"
+          }
+        },
+        "c6-profesional": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Busca a un",
+              "profesional",
+              "de la salud"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-emergencia": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "No esperes",
+            "rotulo": "Llama al número de emergencias de tu país",
+            "dibujo": "reloj"
+          }
+        },
+        "c6-toca": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Ahora te toca",
+              "¿Qué te sorprendió",
+              "más?"
+            ],
+            "resalta": 2
+          }
+        },
+        "c6-comentar": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Cerebro o mente: cuéntanoslo abajo",
+            "cifras": [
+              {
+                "valor": 2,
+                "unidad": "%",
+                "rotulo": "aprox. del peso del cuerpo",
+                "palabra": "cerebro"
+              },
+              {
+                "valor": 20,
+                "unidad": "%",
+                "rotulo": "aprox. de la energía",
+                "palabra": "hambre",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f35",
+          "escena": "c6-azucar",
           "texto": "Repaso rápido: primero, el azúcar guardado, en cerca de un día; después, la grasa y los cuerpos cetónicos; y luego, el músculo, también el del corazón. 1944, Minnesota; 1965, Dundee.",
+          "cortes": [
+            {
+              "escena": "c6-orden",
+              "palabra": 11
+            },
+            {
+              "escena": "c6-anios",
+              "palabra": 26
+            }
+          ],
           "interaccion": "repaso"
         },
         {
           "id": "f36",
-          "texto": "Así que la respuesta a la pregunta del principio es: depende. De las reservas, de la salud de cada persona y, sobre todo, del agua. Y el daño empieza mucho antes del límite."
+          "escena": "c6-depende",
+          "texto": "Así que la respuesta a la pregunta del principio es: depende. De las reservas, de la salud de cada persona y, sobre todo, del agua. Y el daño empieza mucho antes del límite.",
+          "cortes": [
+            {
+              "escena": "c6-factores",
+              "palabra": 11
+            },
+            {
+              "escena": "c6-limite",
+              "palabra": 25
+            }
+          ]
         },
         {
           "id": "f37",
-          "texto": "Si tú o alguien cercano tiene una relación difícil con la comida, los trastornos alimentarios son enfermedades serias, pero se pueden tratar, y pedir ayuda a tiempo importa. Busca a un profesional de la salud."
+          "escena": "c6-relacion",
+          "texto": "Si tú o alguien cercano tiene una relación difícil con la comida, los trastornos alimentarios son enfermedades serias, pero se pueden tratar, y pedir ayuda a tiempo importa. Busca a un profesional de la salud.",
+          "cortes": [
+            {
+              "escena": "c6-tratable",
+              "palabra": 12
+            },
+            {
+              "escena": "c6-profesional",
+              "palabra": 28
+            }
+          ]
         },
         {
           "id": "f38",
+          "escena": "c6-emergencia",
           "texto": "Y en una emergencia, no esperes: llama al número de emergencias de tu país."
         },
         {
           "id": "f39",
+          "escena": "c6-toca",
           "texto": "Ahora te toca a ti: ¿qué te sorprendió más, el cerebro que cambia de combustible o lo que el hambre le hizo a la mente? Te leo en los comentarios.",
+          "cortes": [
+            {
+              "escena": "c6-comentar",
+              "palabra": 9
+            }
+          ],
           "interaccion": "comentar"
         }
       ]

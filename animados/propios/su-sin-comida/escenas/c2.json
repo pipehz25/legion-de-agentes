@@ -1,0 +1,36 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-adivina": { "plantilla": "titular", "datos": { "lineas": ["Adivina antes", "de que lo diga"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "diga" } },
+    "c2-reserva": { "plantilla": "fichas", "datos": { "titulo": "¿Qué reserva gasta primero?", "fichas": [
+      { "texto": "La grasa", "dibujo": "esclusa", "palabra": "grasa" },
+      { "texto": "El músculo", "dibujo": "montana", "palabra": "músculo" },
+      { "texto": "El azúcar guardado", "dibujo": "documento", "palabra": "azúcar" } ] } },
+    "c2-azucar": { "plantilla": "titular", "datos": { "lineas": ["El azúcar", "guardado:", "glucógeno"], "resalta": 2, "insignia": "Hígado y músculos", "dibujo": "documento", "palabra_dibujo": "glucógeno" } },
+    "c2-rapida": { "plantilla": "fichas", "datos": { "titulo": "El glucógeno", "fichas": [
+      { "texto": "Reserva rápida", "dibujo": "reloj", "palabra": "rápida" },
+      { "texto": "Azúcar estable en sangre", "dibujo": "lluvia", "palabra": "estable" } ] } },
+    "c2-dia": { "plantilla": "cifra", "datos": { "valor": 1, "antes": "cerca de", "unidad": "día", "rotulo": "y se agota el glucógeno del hígado", "dibujo": "calendario" } },
+    "c2-grasa": { "plantilla": "titular", "datos": { "lineas": ["Después entra", "la grasa"], "resalta": 1, "calendario": { "arriba": "Día", "numero": "2", "abajo": "o 3", "lado": "derecha", "palabra": "segundo" } } },
+    "c2-cetonicos": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "hígado", "palabra": "hígado" },
+      { "texto": "moléculas", "palabra": "moléculas" },
+      { "texto": "cetónicos", "palabra": "cetónicos" } ] } },
+    "c2-cerebro": { "plantilla": "fichas", "datos": { "titulo": "El cerebro cambia de combustible", "fichas": [
+      { "texto": "Casi siempre: azúcar", "dibujo": "documento", "palabra": "azúcar" },
+      { "texto": "Aprende a usar cetonas", "dibujo": "volcan", "palabra": "aprende", "resalta": true } ] } },
+    "c2-dos": { "plantilla": "cifra", "datos": { "valor": 2, "antes": "apenas", "unidad": "%", "rotulo": "del peso del cuerpo", "dibujo": "montana" } },
+    "c2-cuanta": { "plantilla": "titular", "datos": { "lineas": ["¿Cuánta energía", "se lleva?"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "lleva" } },
+    "c2-veinte": { "plantilla": "cifra", "datos": { "titulo": "El cerebro: peso y energía", "cifras": [
+      { "valor": 2, "unidad": "%", "rotulo": "del peso del cuerpo", "en": 0.02 },
+      { "valor": 20, "antes": "cerca del", "unidad": "%", "rotulo": "de la energía", "palabra": "veinte", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f11", "escena": "c2-adivina", "cortes": [{ "escena": "c2-reserva", "palabra": 6 }] },
+    { "id": "f12", "escena": "c2-azucar", "cortes": [{ "escena": "c2-rapida", "palabra": 15 }, { "escena": "c2-dia", "palabra": 28 }] },
+    { "id": "f13", "escena": "c2-grasa", "cortes": [{ "escena": "c2-cetonicos", "palabra": 10 }] },
+    { "id": "f14", "escena": "c2-cerebro" },
+    { "id": "f15", "escena": "c2-dos", "cortes": [{ "escena": "c2-cuanta", "palabra": 10 }] },
+    { "id": "f16", "escena": "c2-veinte" }
+  ]
+}

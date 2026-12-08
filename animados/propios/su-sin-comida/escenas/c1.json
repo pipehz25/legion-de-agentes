@@ -1,0 +1,37 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-manuales": { "plantilla": "titular", "datos": { "lineas": ["Los manuales", "de supervivencia"], "resalta": 1, "dibujo": "montana", "palabra_dibujo": "supervivencia" } },
+    "c1-regla": { "plantilla": "fichas", "datos": { "titulo": "La regla de los tres", "fichas": [
+      { "texto": "3 minutos sin aire", "dibujo": "reloj", "palabra": "minutos" },
+      { "texto": "3 días sin agua", "dibujo": "lluvia", "palabra": "días" },
+      { "texto": "3 semanas sin comida", "dibujo": "calendario", "palabra": "semanas", "resalta": true } ] } },
+    "c1-mito-a": { "plantilla": "titular", "datos": { "lineas": ["¿Mito o", "realidad?"], "resalta": 1, "dibujo": "documento", "palabra_dibujo": "realidad" } },
+    "c1-mito-b": { "plantilla": "cita", "datos": { "texto": "Sin comida, una persona aguanta exactamente tres semanas", "autor": "¿Mito o realidad?", "fuente": "La regla de los tres" } },
+    "c1-mito-c": { "plantilla": "titular", "datos": { "lineas": ["Mito: es una", "regla práctica,", "no una medida"], "resalta": 0, "dibujo": "pluma", "palabra_dibujo": "medida" } },
+    "c1-depende": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "el peso", "palabra": "peso" },
+      { "texto": "la salud", "palabra": "salud" },
+      { "texto": "el agua", "palabra": "agua" } ] } },
+    "c1-ritmo": { "plantilla": "fichas", "datos": { "titulo": "Cada cuerpo es distinto", "fichas": [
+      { "texto": "Sus reservas", "dibujo": "montana", "palabra": "reservas" },
+      { "texto": "Baja su ritmo", "dibujo": "reloj", "palabra": "ritmo", "resalta": true },
+      { "texto": "Ahorra energía", "dibujo": "esclusa", "palabra": "ahorrar" } ] } },
+    "c1-agua": { "plantilla": "cifra", "datos": { "titulo": "Con agua o sin agua", "barras": false, "cifras": [
+      { "cifra": "Días", "rotulo": "Sin agua", "palabra": "Sin" },
+      { "cifra": "Semanas", "rotulo": "Con agua", "palabra": "Con", "resalta": true } ] } },
+    "c1-antes": { "plantilla": "titular", "datos": { "lineas": ["El daño empieza", "mucho antes", "del límite"], "resalta": 1, "dibujo": "derrumbe", "palabra_dibujo": "daño" } },
+    "c1-paso": { "plantilla": "linea-tiempo", "datos": { "titulo": "El combustible, paso a paso", "hitos": [
+      { "anio": "Horas", "texto": "Primero", "palabra": "seguir" },
+      { "anio": "Días", "texto": "Después", "palabra": "combustible" },
+      { "anio": "Semanas", "texto": "Con el tiempo", "palabra": "paso" } ] } }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-manuales", "cortes": [{ "escena": "c1-regla", "palabra": 10 }] },
+    { "id": "f6", "escena": "c1-mito-a", "cortes": [{ "escena": "c1-mito-b", "palabra": 3 }] },
+    { "id": "f7", "escena": "c1-mito-c", "cortes": [{ "escena": "c1-depende", "palabra": 8 }] },
+    { "id": "f8", "escena": "c1-ritmo" },
+    { "id": "f9", "escena": "c1-agua", "cortes": [{ "escena": "c1-antes", "palabra": 15 }] },
+    { "id": "f10", "escena": "c1-paso" }
+  ]
+}

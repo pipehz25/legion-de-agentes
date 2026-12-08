@@ -1,0 +1,34 @@
+{
+  "capitulo": "c6",
+  "escenas": {
+    "c6-azucar": { "plantilla": "titular", "datos": { "lineas": ["Repaso rápido:", "el azúcar guardado"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "día;" } },
+    "c6-orden": { "plantilla": "linea-tiempo", "datos": { "titulo": "El combustible del cuerpo, paso a paso", "hitos": [
+      { "anio": "Después", "texto": "La grasa y los cuerpos cetónicos", "palabra": "grasa" },
+      { "anio": "Luego", "texto": "El músculo", "palabra": "músculo," },
+      { "anio": "También", "texto": "El músculo del corazón", "palabra": "corazón." } ] } },
+    "c6-anios": { "plantilla": "fichas", "datos": { "fichas": [
+      { "texto": "1944: Minnesota", "dibujo": "calendario", "palabra": "1944," },
+      { "texto": "1965: Dundee", "dibujo": "calendario", "palabra": "1965," } ] } },
+    "c6-depende": { "plantilla": "titular", "datos": { "lineas": ["¿Cuánto aguanta", "el cuerpo?", "Depende"], "resalta": 2 } },
+    "c6-factores": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Reservas", "palabra": "reservas," },
+      { "texto": "Salud", "palabra": "salud" },
+      { "texto": "Agua", "palabra": "agua." } ] } },
+    "c6-limite": { "plantilla": "cifra", "datos": { "antes": "El daño empieza", "cifra": "antes del límite", "rotulo": "mucho antes de llegar al final" } },
+    "c6-relacion": { "plantilla": "titular", "datos": { "lineas": ["Si alguien cercano", "tiene una", "relación difícil"], "resalta": 2 } },
+    "c6-tratable": { "plantilla": "cifra", "datos": { "antes": "Enfermedades serias que", "cifra": "se pueden tratar", "rotulo": "Pedir ayuda a tiempo importa" } },
+    "c6-profesional": { "plantilla": "titular", "datos": { "lineas": ["Busca a un", "profesional", "de la salud"], "resalta": 1 } },
+    "c6-emergencia": { "plantilla": "cifra", "datos": { "cifra": "No esperes", "rotulo": "Llama al número de emergencias de tu país", "dibujo": "reloj" } },
+    "c6-toca": { "plantilla": "titular", "datos": { "lineas": ["Ahora te toca", "¿Qué te sorprendió", "más?"], "resalta": 2 } },
+    "c6-comentar": { "plantilla": "cifra", "datos": { "titulo": "Cerebro o mente: cuéntanoslo abajo", "cifras": [
+      { "valor": 2, "unidad": "%", "rotulo": "aprox. del peso del cuerpo", "palabra": "cerebro" },
+      { "valor": 20, "unidad": "%", "rotulo": "aprox. de la energía", "palabra": "hambre", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f35", "escena": "c6-azucar", "cortes": [{ "escena": "c6-orden", "palabra": 11 }, { "escena": "c6-anios", "palabra": 26 }] },
+    { "id": "f36", "escena": "c6-depende", "cortes": [{ "escena": "c6-factores", "palabra": 11 }, { "escena": "c6-limite", "palabra": 25 }] },
+    { "id": "f37", "escena": "c6-relacion", "cortes": [{ "escena": "c6-tratable", "palabra": 12 }, { "escena": "c6-profesional", "palabra": 28 }] },
+    { "id": "f38", "escena": "c6-emergencia" },
+    { "id": "f39", "escena": "c6-toca", "cortes": [{ "escena": "c6-comentar", "palabra": 9 }] }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-mito-a": { "plantilla": "titular", "datos": { "lineas": ["Otro ¿mito", "o realidad?"], "resalta": 1, "dibujo": "documento", "palabra_dibujo": "realidad" } },
+    "c3-mito-b": { "plantilla": "cita", "datos": { "texto": "Sin comida, el cuerpo solo quema grasa", "autor": "¿Mito o realidad?", "fuente": "Segunda ronda" } },
+    "c3-mito-c": { "plantilla": "titular", "datos": { "lineas": ["Mito: también", "desarma", "proteínas"], "resalta": 0, "dibujo": "pluma", "palabra_dibujo": "proteínas" } },
+    "c3-reserva": { "plantilla": "fichas", "datos": { "titulo": "La reserva de proteína", "fichas": [
+      { "texto": "Los músculos", "dibujo": "montana", "palabra": "músculos" },
+      { "texto": "Se acaba la grasa", "dibujo": "esclusa", "palabra": "grasa" },
+      { "texto": "Casi no queda otra cosa", "dibujo": "derrumbe", "palabra": "queda", "resalta": true } ] } },
+    "c3-corazon": { "plantilla": "titular", "datos": { "lineas": ["El corazón", "también es", "un músculo"], "resalta": 2, "dibujo": "documento", "palabra_dibujo": "músculo" } },
+    "c3-msd": { "plantilla": "fichas", "datos": { "titulo": "Según el Manual MSD", "fichas": [
+      { "texto": "Se encoge", "dibujo": "derrumbe", "palabra": "encoge" },
+      { "texto": "Late más despacio", "dibujo": "reloj", "palabra": "despacio" },
+      { "texto": "Baja la presión", "dibujo": "lluvia", "palabra": "presión", "resalta": true } ] } },
+    "c3-defensas": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "temperatura", "palabra": "temperatura" },
+      { "texto": "defensas", "palabra": "defensas" },
+      { "texto": "heridas", "palabra": "herida" } ] } },
+    "c3-ahorro": { "plantilla": "titular", "datos": { "lineas": ["Todo el cuerpo", "entra en modo", "de ahorro"], "resalta": 2, "dibujo": "reloj", "palabra_dibujo": "ahorro" } },
+    "c3-minnesota": { "plantilla": "personaje", "datos": { "personaje": "voluntario", "anios": "1944", "rol": "Lo que midieron en Minnesota", "palabra_anios": "Minnesota", "palabra_rol": "midieron" } },
+    "c3-medidas": { "plantilla": "fichas", "datos": { "titulo": "Lo que midieron", "fichas": [
+      { "texto": "Temperatura", "dibujo": "lluvia", "palabra": "temperatura" },
+      { "texto": "Respiración", "dibujo": "montana", "palabra": "respiración" },
+      { "texto": "Pulso", "dibujo": "reloj", "palabra": "pulso" },
+      { "texto": "Piernas hinchadas", "dibujo": "derrumbe", "palabra": "piernas", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f17", "escena": "c3-mito-a", "cortes": [{ "escena": "c3-mito-b", "palabra": 4 }] },
+    { "id": "f18", "escena": "c3-mito-c", "cortes": [{ "escena": "c3-reserva", "palabra": 7 }] },
+    { "id": "f19", "escena": "c3-corazon", "cortes": [{ "escena": "c3-msd", "palabra": 8 }] },
+    { "id": "f20", "escena": "c3-defensas", "cortes": [{ "escena": "c3-ahorro", "palabra": 15 }] },
+    { "id": "f21", "escena": "c3-minnesota", "cortes": [{ "escena": "c3-medidas", "palabra": 11 }] }
+  ]
+}
