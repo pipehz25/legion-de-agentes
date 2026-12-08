@@ -1,0 +1,5 @@
+# Fuentes: ¿Qué hacer si tu lancha queda a la deriva?
+
+- **«Exija al Capitán de la lancha o a su ayudante el chaleco salvavidas»: ajustado al cuerpo y sin retirarlo hasta el final del recorrido; evitar movimientos bruscos a bordo** — Dimar (Dirección General Marítima), «En el mar sí hay caminos: cuide su vida y la de los suyos» (https://www.dimar.mil.co/en-el-mar-si-hay-caminos-cuide-su-vida-y-la-de-los-suyos)
+- **Antes de la llamada de socorro, «poner a todos con chaleco salvavidas primero»; llamar por el canal 16 de VHF con posición, número de personas y naturaleza del problema; «Stay by the radio if possible»** — Departamento de Energía y Medio Ambiente de Connecticut (DEEP), «Marine VHF Radio: The Basics» (https://portal.ct.gov/deep/boating/safety/marine-vhf-radio--the-basics)
+- **123 es la línea de emergencias en Colombia; sirve para reportar situaciones de riesgo o emergencia** — Alcaldía de Bogotá, «Te contamos para qué sirve la Línea de Emergencias 123 y en cuáles casos llamar» (https://bogota.gov.co/mi-ciudad/seguridad/para-que-sirve-la-linea-123-de-emergencias-y-cuando-llamar-en-bogota)
