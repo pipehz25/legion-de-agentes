@@ -1,0 +1,117 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-segundo": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Segundo mito,", "más de dos siglos"],
+        "resalta": 1,
+        "dibujo": "calendario",
+        "palabra_dibujo": "siglos"
+      }
+    },
+    "c2-larrey": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "larrey",
+        "anios": "Cirujano",
+        "rol": "De los ejércitos de Napoleón"
+      }
+    },
+    "c2-grabado": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Dominique Jean Larrey - engraving.jpg",
+        "pie": "Dominique Larrey, grabado de 1829",
+        "insignia": "Campañas de Napoleón",
+        "titulo": "Frotar con nieve",
+        "texto": "Su consejo para las partes congeladas",
+        "lado": "derecha",
+        "palabras": { "titulo": "frotar", "texto": "partes" }
+      }
+    },
+    "c2-siglo": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Durante más", "de un siglo"],
+        "resalta": 1
+      }
+    },
+    "c2-nieve-agua": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Lo que se hacía entonces",
+        "fichas": [
+          { "texto": "Nieve", "dibujo": "montana", "palabra": "nieve" },
+          { "texto": "Agua fría", "dibujo": "lluvia", "palabra": "agua" }
+        ]
+      }
+    },
+    "c2-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Frotar con nieve", "una congelación", "ayuda?"],
+        "resalta": 2,
+        "insignia": "¿Mito o realidad?"
+      }
+    },
+    "c2-mito": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "MITO",
+        "rotulo": "Lo dicen los CDC y los manuales médicos"
+      }
+    },
+    "c2-no-frotar": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Sobre una congelación",
+        "fichas": [
+          { "texto": "Sin nieve ni masaje", "dibujo": "montana", "palabra": "frota", "resalta": true },
+          { "texto": "Daña el tejido", "dibujo": "derrumbe", "palabra": "daña", "resalta": true }
+        ]
+      }
+    },
+    "c2-cristales": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Dentro de la piel", "cristales de hielo", "en algunas células"],
+        "resalta": 1,
+        "dibujo": "montana",
+        "palabra_dibujo": "cristales"
+      }
+    },
+    "c2-maltrato": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Se maltrata", "palabra": "maltratar" },
+          { "texto": "Ya herido", "palabra": "herido" },
+          { "texto": "No se siente", "palabra": "siente" }
+        ]
+      }
+    },
+    "c2-revision": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "caminante", "expresion": "pensativo" },
+        "derecha": { "personaje": "medica", "expresion": "serio" }
+      }
+    },
+    "c2-tercero": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["El tercer mito:", "el frío"],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    { "id": "f12", "escena": "c2-segundo", "cortes": [{ "escena": "c2-larrey", "palabra": 9 }, { "escena": "c2-grabado", "palabra": 18 }] },
+    { "id": "f13", "escena": "c2-siglo", "cortes": [{ "escena": "c2-nieve-agua", "palabra": 9 }, { "escena": "c2-pregunta", "palabra": 18 }] },
+    { "id": "f14", "escena": "c2-mito", "cortes": [{ "escena": "c2-no-frotar", "palabra": 13 }] },
+    { "id": "f15", "escena": "c2-cristales", "cortes": [{ "escena": "c2-maltrato", "palabra": 20 }] },
+    { "id": "f16", "escena": "c2-revision", "cortes": [{ "escena": "c2-tercero", "palabra": 15 }] }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-grito": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "caminante", "expresion": "sorprendido" },
+        "derecha": { "personaje": "rescatista", "expresion": "serio" }
+      }
+    },
+    "c0-chupale": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["«¡Chúpale", "el veneno!»"],
+        "resalta": 1,
+        "insignia": "Escena de película"
+      }
+    },
+    "c0-medicos": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "medica",
+        "anios": "Médicos",
+        "rol": "Piden no seguir este consejo"
+      }
+    },
+    "c0-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Cuántos de estos", "cuatro has oído?"],
+        "resalta": 1,
+        "insignia": "Una pregunta para ti"
+      }
+    },
+    "c0-cuatro": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Cuatro consejos muy conocidos",
+        "hitos": [
+          { "anio": "Consejo 1", "texto": "Chupar el veneno", "palabra": "Chupar" },
+          { "anio": "Consejo 2", "texto": "Frotar con nieve una congelación", "palabra": "frotar" },
+          { "anio": "Consejo 3", "texto": "Un trago contra el frío", "palabra": "trago" },
+          { "anio": "Consejo 4", "texto": "Orinar sobre una medusa", "palabra": "orinar" }
+        ]
+      }
+    },
+    "c0-cuenta": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "?",
+        "rotulo": "Cuéntalos y guarda el número"
+      }
+    },
+    "c0-prueba": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Cuatro mitos,", "uno por uno"],
+        "resalta": 1
+      }
+    },
+    "c0-fuentes": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "OMS", "palabra": "Organización" },
+          { "texto": "Médicos", "palabra": "médicos" }
+        ]
+      }
+    },
+    "c0-aviso": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Información", "general"],
+        "resalta": 1,
+        "insignia": "No reemplaza la consulta médica",
+        "dibujo": "documento",
+        "palabra_dibujo": "guía"
+      }
+    },
+    "c0-123": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "123",
+        "rotulo": "Emergencias en Colombia (o tu país)"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-grito", "cortes": [{ "escena": "c0-chupale", "palabra": 10 }, { "escena": "c0-medicos", "palabra": 20 }] },
+    { "id": "f2", "escena": "c0-pregunta", "cortes": [{ "escena": "c0-cuatro", "palabra": 10 }, { "escena": "c0-cuenta", "palabra": 28 }] },
+    { "id": "f3", "escena": "c0-prueba", "cortes": [{ "escena": "c0-fuentes", "palabra": 8 }] },
+    { "id": "f4", "escena": "c0-aviso", "cortes": [{ "escena": "c0-123", "palabra": 17 }] }
+  ]
+}

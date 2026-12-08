@@ -1,0 +1,285 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-trago": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "El trago",
+          "para el frío"
+        ],
+        "resalta": 1,
+        "insignia": "Mito 3 de 4",
+        "dibujo": "montana",
+        "palabra_dibujo": "frío"
+      }
+    },
+    "c3-caminante": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "caminante",
+        "pose": "pensar",
+        "expresion": "pensativo",
+        "rol": "Toma un trago en pleno frío",
+        "anios": "Adivina"
+      }
+    },
+    "c3-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Qué les pasa",
+          "a los vasos",
+          "de su piel?"
+        ],
+        "resalta": 2,
+        "todo_al_inicio": true
+      }
+    },
+    "c3-abren": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Los vasos de la piel",
+        "fichas": [
+          {
+            "texto": "Se abren",
+            "dibujo": "esclusa",
+            "palabra": "abren"
+          },
+          {
+            "texto": "Más sangre a la piel",
+            "dibujo": "bandera",
+            "palabra": "sangre"
+          }
+        ]
+      }
+    },
+    "c3-calorcito": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Un calorcito",
+          "en cara y manos"
+        ],
+        "resalta": 1,
+        "dibujo": "esclusa",
+        "palabra_dibujo": "calorcito"
+      }
+    },
+    "c3-centro": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "caminante",
+        "pose": "brazos-cruzados",
+        "expresion": "serio",
+        "rol": "Ese calor sale del centro del cuerpo",
+        "anios": "Aire frío"
+      }
+    },
+    "c3-pregunta2": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Un trago te",
+          "calienta cuando",
+          "hace frío?"
+        ],
+        "resalta": 2
+      }
+    },
+    "c3-opciones": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "¿Un trago te calienta con frío?",
+        "fichas": [
+          {
+            "texto": "Mito",
+            "dibujo": "derrumbe",
+            "palabra": "Mito"
+          },
+          {
+            "texto": "Realidad",
+            "dibujo": "documento",
+            "palabra": "realidad"
+          }
+        ]
+      }
+    },
+    "c3-veredicto": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Mito.",
+          "Se siente calor,",
+          "se pierde calor"
+        ],
+        "resalta": 0,
+        "insignia": "Falso",
+        "dibujo": "balanza",
+        "palabra_dibujo": "caliente"
+      }
+    },
+    "c3-juicio": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "caminante",
+        "pose": "senalar",
+        "expresion": "sorprendido",
+        "rol": "El alcohol nubla el juicio",
+        "anios": "Alcohol"
+      }
+    },
+    "c3-tormenta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Caminar bajo una",
+          "tormenta de nieve"
+        ],
+        "resalta": 1,
+        "insignia": "Puede parecer buena idea",
+        "dibujo": "lluvia",
+        "palabra_dibujo": "tormenta"
+      }
+    },
+    "c3-cdc": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "medica",
+        "pose": "senalar",
+        "expresion": "serio",
+        "rol": "El alcohol, factor de riesgo en hipotermia",
+        "anios": "CDC"
+      }
+    },
+    "c3-afectados": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Entre los más",
+          "afectados"
+        ],
+        "resalta": 1,
+        "insignia": "Hipotermia"
+      }
+    },
+    "c3-35": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 35,
+        "unidad": "°C",
+        "antes": "por debajo de",
+        "rotulo": "Temperatura del cuerpo: hipotermia",
+        "palabra_rotulo": "temperatura"
+      }
+    },
+    "c3-biblioteca": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "La Biblioteca",
+          "de Medicina"
+        ],
+        "resalta": 1,
+        "insignia": "Nacional de EE. UU."
+      }
+    },
+    "c3-no-alcohol": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Con hipotermia",
+        "fichas": [
+          {
+            "texto": "No se le da alcohol",
+            "dibujo": "balanza",
+            "palabra": "hipotermia",
+            "resalta": true
+          },
+          {
+            "texto": "Llama a emergencias",
+            "dibujo": "reloj",
+            "palabra": "alcohol"
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f17",
+      "escena": "c3-trago",
+      "cortes": [
+        {
+          "escena": "c3-caminante",
+          "palabra": 13
+        },
+        {
+          "escena": "c3-pregunta",
+          "palabra": "fin"
+        }
+      ]
+    },
+    {
+      "id": "f18",
+      "escena": "c3-abren",
+      "cortes": [
+        {
+          "escena": "c3-calorcito",
+          "palabra": 14
+        }
+      ]
+    },
+    {
+      "id": "f19",
+      "escena": "c3-centro",
+      "cortes": [
+        {
+          "escena": "c3-pregunta2",
+          "palabra": 15
+        },
+        {
+          "escena": "c3-opciones",
+          "palabra": 23
+        }
+      ]
+    },
+    {
+      "id": "f20",
+      "escena": "c3-veredicto",
+      "cortes": [
+        {
+          "escena": "c3-juicio",
+          "palabra": 11
+        },
+        {
+          "escena": "c3-tormenta",
+          "palabra": 24
+        }
+      ]
+    },
+    {
+      "id": "f21",
+      "escena": "c3-cdc",
+      "cortes": [
+        {
+          "escena": "c3-afectados",
+          "palabra": 14
+        },
+        {
+          "escena": "c3-35",
+          "palabra": 21
+        }
+      ]
+    },
+    {
+      "id": "f22",
+      "escena": "c3-biblioteca",
+      "cortes": [
+        {
+          "escena": "c3-no-alcohol",
+          "palabra": 12
+        }
+      ]
+    }
+  ]
+}

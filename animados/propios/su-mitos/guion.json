@@ -21,20 +21,76 @@
   "sonido": {
     "musica": "expedicion-tension",
     "efectos": [
-      { "palabra": "serpiente", "efecto": "latido", "frase": "f1" },
-      { "palabra": "Piénsalo", "efecto": "tension", "frase": "f5" },
-      { "palabra": "millones.", "efecto": "cifra", "frase": "f6" },
-      { "palabra": "Mito.", "efecto": "revelacion", "frase": "f8" },
-      { "palabra": "cirujano,", "efecto": "papel", "frase": "f12" },
-      { "palabra": "Mito.", "efecto": "revelacion", "frase": "f14" },
-      { "palabra": "frío", "efecto": "viento", "frase": "f16" },
-      { "palabra": "abren.", "efecto": "ding", "frase": "f18" },
-      { "palabra": "Mito.", "efecto": "revelacion", "frase": "f20" },
-      { "palabra": "1997,", "efecto": "pop", "frase": "f23" },
-      { "palabra": "Mito.", "efecto": "revelacion", "frase": "f25" },
-      { "palabra": "veneno.", "efecto": "error", "frase": "f28" },
-      { "palabra": "Repasemos", "efecto": "tic", "frase": "f30" },
-      { "palabra": "123.", "efecto": "ding", "frase": "f33" }
+      {
+        "palabra": "serpiente",
+        "efecto": "latido",
+        "frase": "f1"
+      },
+      {
+        "palabra": "Piénsalo",
+        "efecto": "tension",
+        "frase": "f5"
+      },
+      {
+        "palabra": "millones.",
+        "efecto": "cifra",
+        "frase": "f6"
+      },
+      {
+        "palabra": "Mito.",
+        "efecto": "revelacion",
+        "frase": "f8"
+      },
+      {
+        "palabra": "cirujano,",
+        "efecto": "papel",
+        "frase": "f12"
+      },
+      {
+        "palabra": "Mito.",
+        "efecto": "revelacion",
+        "frase": "f14"
+      },
+      {
+        "palabra": "frío",
+        "efecto": "viento",
+        "frase": "f16"
+      },
+      {
+        "palabra": "abren.",
+        "efecto": "ding",
+        "frase": "f18"
+      },
+      {
+        "palabra": "Mito.",
+        "efecto": "revelacion",
+        "frase": "f20"
+      },
+      {
+        "palabra": "1997,",
+        "efecto": "pop",
+        "frase": "f23"
+      },
+      {
+        "palabra": "Mito.",
+        "efecto": "revelacion",
+        "frase": "f25"
+      },
+      {
+        "palabra": "veneno.",
+        "efecto": "error",
+        "frase": "f28"
+      },
+      {
+        "palabra": "Repasemos",
+        "efecto": "tic",
+        "frase": "f30"
+      },
+      {
+        "palabra": "123.",
+        "efecto": "ding",
+        "frase": "f33"
+      }
     ]
   },
   "miniatura": {
@@ -263,197 +319,1624 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-grito": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "caminante",
+              "expresion": "sorprendido"
+            },
+            "derecha": {
+              "personaje": "rescatista",
+              "expresion": "serio"
+            }
+          }
+        },
+        "c0-chupale": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "«¡Chúpale",
+              "el veneno!»"
+            ],
+            "resalta": 1,
+            "insignia": "Escena de película"
+          }
+        },
+        "c0-medicos": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "medica",
+            "anios": "Médicos",
+            "rol": "Piden no seguir este consejo"
+          }
+        },
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuántos de estos",
+              "cuatro has oído?"
+            ],
+            "resalta": 1,
+            "insignia": "Una pregunta para ti"
+          }
+        },
+        "c0-cuatro": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Cuatro consejos muy conocidos",
+            "hitos": [
+              {
+                "anio": "Consejo 1",
+                "texto": "Chupar el veneno",
+                "palabra": "Chupar"
+              },
+              {
+                "anio": "Consejo 2",
+                "texto": "Frotar con nieve una congelación",
+                "palabra": "frotar"
+              },
+              {
+                "anio": "Consejo 3",
+                "texto": "Un trago contra el frío",
+                "palabra": "trago"
+              },
+              {
+                "anio": "Consejo 4",
+                "texto": "Orinar sobre una medusa",
+                "palabra": "orinar"
+              }
+            ]
+          }
+        },
+        "c0-cuenta": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "?",
+            "rotulo": "Cuéntalos y guarda el número"
+          }
+        },
+        "c0-prueba": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Cuatro mitos,",
+              "uno por uno"
+            ],
+            "resalta": 1
+          }
+        },
+        "c0-fuentes": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "OMS",
+                "palabra": "Organización"
+              },
+              {
+                "texto": "Médicos",
+                "palabra": "médicos"
+              }
+            ]
+          }
+        },
+        "c0-aviso": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Información",
+              "general"
+            ],
+            "resalta": 1,
+            "insignia": "No reemplaza la consulta médica",
+            "dibujo": "documento",
+            "palabra_dibujo": "guía"
+          }
+        },
+        "c0-123": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "123",
+            "rotulo": "Emergencias en Colombia (o tu país)"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "Te muerde una serpiente en el monte y alguien grita: «¡Chúpale el veneno!». Lo has visto mil veces en películas. Y es uno de los consejos que los médicos piden no seguir."
+          "escena": "c0-grito",
+          "texto": "Te muerde una serpiente en el monte y alguien grita: «¡Chúpale el veneno!». Lo has visto mil veces en películas. Y es uno de los consejos que los médicos piden no seguir.",
+          "cortes": [
+            {
+              "escena": "c0-chupale",
+              "palabra": 10
+            },
+            {
+              "escena": "c0-medicos",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f2",
+          "escena": "c0-pregunta",
           "texto": "Una pregunta para ti: ¿cuántos de estos cuatro has oído? Chupar el veneno, frotar con nieve una congelación, un trago contra el frío y orinar sobre una medusa. Cuéntalos y guarda el número.",
+          "cortes": [
+            {
+              "escena": "c0-cuatro",
+              "palabra": 10
+            },
+            {
+              "escena": "c0-cuenta",
+              "palabra": 28
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 3
         },
         {
           "id": "f3",
-          "texto": "Hoy los ponemos a prueba, uno por uno, con la Organización Mundial de la Salud y los médicos."
+          "escena": "c0-prueba",
+          "texto": "Hoy los ponemos a prueba, uno por uno, con la Organización Mundial de la Salud y los médicos.",
+          "cortes": [
+            {
+              "escena": "c0-fuentes",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "Esto es información general: no es una guía de primeros auxilios y no reemplaza la consulta médica. En una emergencia real, llama al 123 en Colombia, o al número de emergencias de tu país."
+          "escena": "c0-aviso",
+          "texto": "Esto es información general: no es una guía de primeros auxilios y no reemplaza la consulta médica. En una emergencia real, llama al 123 en Colombia, o al número de emergencias de tu país.",
+          "cortes": [
+            {
+              "escena": "c0-123",
+              "palabra": 17
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "El veneno que nadie saca",
-      "escenas": {},
+      "escenas": {
+        "c1-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuántas personas",
+              "muerde una",
+              "serpiente al año?"
+            ],
+            "resalta": 2,
+            "insignia": "Primera cifra"
+          }
+        },
+        "c1-piensa": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "caminante",
+            "expresion": "pensativo",
+            "pose": "pensar",
+            "anios": "Piénsalo",
+            "rol": "Un momento antes de la respuesta",
+            "palabra_anios": "Piénsalo"
+          }
+        },
+        "c1-cinco": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 5,
+            "antes": "más de",
+            "unidad": "millones",
+            "rotulo": "mordidas por serpientes cada año"
+          }
+        },
+        "c1-muertes": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Entre 80.000 y",
+              "138.000 mueren",
+              "cada año"
+            ],
+            "resalta": 1,
+            "insignia": "Según la OMS"
+          }
+        },
+        "c1-colombia": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -80,
+                  4.5
+                ],
+                "ancho": 34
+              },
+              {
+                "centro": [
+                  -74,
+                  4.5
+                ],
+                "ancho": 14,
+                "palabra": "miles"
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento",
+                "opacidad": 0.45,
+                "en": 0
+              }
+            ],
+            "cartela": {
+              "titulo": "Colombia",
+              "sub": "Miles de casos al año (INS)",
+              "en": 0.05
+            }
+          }
+        },
+        "c1-mordida": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Bothrops asper - Tortuguero1.jpg",
+            "pie": "Bothrops asper, Costa Rica (CC BY 2.0)",
+            "insignia": "El primer mito",
+            "titulo": "Chupar el veneno",
+            "texto": "¿Le salva la vida a la persona?",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "chupar",
+              "texto": "salva"
+            }
+          }
+        },
+        "c1-mito-realidad": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Mito",
+              "o realidad?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "realidad"
+          }
+        },
+        "c1-veredicto": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "MITO",
+            "rotulo": "Chupar el veneno no salva vidas"
+          }
+        },
+        "c1-oms": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Sin succión",
+                "palabra": "succión"
+              },
+              {
+                "texto": "Sin cortes",
+                "palabra": "cortes"
+              }
+            ]
+          }
+        },
+        "c1-cdc": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Los CDC lo dicen",
+              "sin rodeos"
+            ],
+            "resalta": 1,
+            "insignia": "Centros para el Control de Enfermedades"
+          }
+        },
+        "c1-cita-cdc": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "No intentes chupar el veneno",
+            "fuente": "CDC de EE. UU. (traducción)"
+          }
+        },
+        "c1-porque": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Por qué?",
+              "Casi no funciona"
+            ],
+            "resalta": 1
+          }
+        },
+        "c1-estudio": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "medica",
+              "nombre": "Equipo del estudio",
+              "rol": "Investigación de 2004",
+              "expresion": "neutral"
+            },
+            "derecha": {
+              "personaje": "caminante",
+              "nombre": "Voluntarios",
+              "rol": "Con veneno simulado",
+              "expresion": "neutral"
+            }
+          }
+        },
+        "c1-bomba": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 0.04,
+            "decimales": 2,
+            "antes": "solo",
+            "unidad": "%",
+            "rotulo": "En un estudio, con una bomba de succión"
+          }
+        },
+        "c1-corte": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Otra escena",
+              "de película"
+            ],
+            "resalta": 1,
+            "insignia": "Cortar la herida"
+          }
+        },
+        "c1-lista": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "No chupar",
+                "palabra": "lista"
+              },
+              {
+                "texto": "No cortar",
+                "palabra": "hace"
+              },
+              {
+                "texto": "Sin torniquete",
+                "palabra": "torniquete"
+              }
+            ]
+          }
+        },
+        "c1-tiempo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Se pierde",
+              "un tiempo",
+              "que vale oro"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "tiempo"
+          }
+        },
+        "c1-antiveneno": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "medica",
+            "pose": "senalar",
+            "anios": "Antiveneno",
+            "rol": "Lo da el personal de salud"
+          }
+        },
+        "c1-oms-insiste": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Por eso, la OMS",
+              "insiste"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c1-cita-oms": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Llevar a la persona a un centro de salud sin demora",
+            "fuente": "OMS, recomendación (traducción libre)"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
+          "escena": "c1-pregunta",
           "texto": "Empecemos por una cifra. ¿A cuántas personas muerde una serpiente cada año en el mundo? Piénsalo un momento.",
+          "cortes": [
+            {
+              "escena": "c1-piensa",
+              "palabra": 15
+            }
+          ],
           "interaccion": "revela-cifra",
           "pausa_despues": 3
         },
         {
           "id": "f6",
-          "texto": "A más de cinco millones. Y según la Organización Mundial de la Salud, entre ochenta mil y ciento treinta y ocho mil mueren cada año. En Colombia se notifican miles de casos al año."
+          "escena": "c1-cinco",
+          "texto": "A más de cinco millones. Y según la Organización Mundial de la Salud, entre ochenta mil y ciento treinta y ocho mil mueren cada año. En Colombia se notifican miles de casos al año.",
+          "cortes": [
+            {
+              "escena": "c1-muertes",
+              "palabra": 13
+            },
+            {
+              "escena": "c1-colombia",
+              "palabra": 25
+            }
+          ]
         },
         {
           "id": "f7",
+          "escena": "c1-mordida",
           "texto": "Ahora sí, el primer mito: chupar el veneno de la mordida le salva la vida a la persona. ¿Mito o realidad?",
+          "cortes": [
+            {
+              "escena": "c1-mito-realidad",
+              "palabra": 18
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f8",
-          "texto": "Mito. La Organización Mundial de la Salud pide evitar la succión y los cortes en la herida, y los Centros para el Control de Enfermedades de Estados Unidos lo dicen sin rodeos: no intentes chupar el veneno."
+          "escena": "c1-veredicto",
+          "texto": "Mito. La Organización Mundial de la Salud pide evitar la succión y los cortes en la herida, y los Centros para el Control de Enfermedades de Estados Unidos lo dicen sin rodeos: no intentes chupar el veneno.",
+          "cortes": [
+            {
+              "escena": "c1-oms",
+              "palabra": 7
+            },
+            {
+              "escena": "c1-cdc",
+              "palabra": 19
+            },
+            {
+              "escena": "c1-cita-cdc",
+              "palabra": 30
+            }
+          ]
         },
         {
           "id": "f9",
-          "texto": "¿Por qué? Porque sacar el veneno así casi no funciona. En un estudio de 2004 con voluntarios, ni siquiera una bomba de succión hecha para eso sacó casi nada del veneno simulado."
+          "escena": "c1-porque",
+          "texto": "¿Por qué? Porque sacar el veneno así casi no funciona. En un estudio de 2004 con voluntarios, ni siquiera una bomba de succión hecha para eso sacó casi nada del veneno simulado.",
+          "cortes": [
+            {
+              "escena": "c1-estudio",
+              "palabra": 10
+            },
+            {
+              "escena": "c1-bomba",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f10",
-          "texto": "Y cortar la herida, otra escena de película, está en la misma lista de lo que no se hace, junto con el torniquete apretado. Mientras tanto, se pierde un tiempo que vale oro."
+          "escena": "c1-corte",
+          "texto": "Y cortar la herida, otra escena de película, está en la misma lista de lo que no se hace, junto con el torniquete apretado. Mientras tanto, se pierde un tiempo que vale oro.",
+          "cortes": [
+            {
+              "escena": "c1-lista",
+              "palabra": 8
+            },
+            {
+              "escena": "c1-tiempo",
+              "palabra": 24
+            }
+          ]
         },
         {
           "id": "f11",
-          "texto": "Lo que funciona contra el veneno es el antiveneno, y lo da el personal de salud. Por eso la Organización Mundial de la Salud insiste: llevar a la persona a un centro de salud sin demora."
+          "escena": "c1-antiveneno",
+          "texto": "Lo que funciona contra el veneno es el antiveneno, y lo da el personal de salud. Por eso la Organización Mundial de la Salud insiste: llevar a la persona a un centro de salud sin demora.",
+          "cortes": [
+            {
+              "escena": "c1-oms-insiste",
+              "palabra": 16
+            },
+            {
+              "escena": "c1-cita-oms",
+              "palabra": 25
+            }
+          ]
         }
       ]
     },
     {
       "id": "c2",
       "titulo": "Nieve sobre el hielo",
-      "escenas": {},
+      "escenas": {
+        "c2-segundo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Segundo mito,",
+              "más de dos siglos"
+            ],
+            "resalta": 1,
+            "dibujo": "calendario",
+            "palabra_dibujo": "siglos"
+          }
+        },
+        "c2-larrey": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "larrey",
+            "anios": "Cirujano",
+            "rol": "De los ejércitos de Napoleón"
+          }
+        },
+        "c2-grabado": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Dominique Jean Larrey - engraving.jpg",
+            "pie": "Dominique Larrey, grabado de 1829",
+            "insignia": "Campañas de Napoleón",
+            "titulo": "Frotar con nieve",
+            "texto": "Su consejo para las partes congeladas",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "frotar",
+              "texto": "partes"
+            }
+          }
+        },
+        "c2-siglo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Durante más",
+              "de un siglo"
+            ],
+            "resalta": 1
+          }
+        },
+        "c2-nieve-agua": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que se hacía entonces",
+            "fichas": [
+              {
+                "texto": "Nieve",
+                "dibujo": "montana",
+                "palabra": "nieve"
+              },
+              {
+                "texto": "Agua fría",
+                "dibujo": "lluvia",
+                "palabra": "agua"
+              }
+            ]
+          }
+        },
+        "c2-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Frotar con nieve",
+              "una congelación",
+              "ayuda?"
+            ],
+            "resalta": 2,
+            "insignia": "¿Mito o realidad?"
+          }
+        },
+        "c2-mito": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "MITO",
+            "rotulo": "Lo dicen los CDC y los manuales médicos"
+          }
+        },
+        "c2-no-frotar": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Sobre una congelación",
+            "fichas": [
+              {
+                "texto": "Sin nieve ni masaje",
+                "dibujo": "montana",
+                "palabra": "frota",
+                "resalta": true
+              },
+              {
+                "texto": "Daña el tejido",
+                "dibujo": "derrumbe",
+                "palabra": "daña",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-cristales": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Dentro de la piel",
+              "cristales de hielo",
+              "en algunas células"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "cristales"
+          }
+        },
+        "c2-maltrato": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Se maltrata",
+                "palabra": "maltratar"
+              },
+              {
+                "texto": "Ya herido",
+                "palabra": "herido"
+              },
+              {
+                "texto": "No se siente",
+                "palabra": "siente"
+              }
+            ]
+          }
+        },
+        "c2-revision": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "caminante",
+              "expresion": "pensativo"
+            },
+            "derecha": {
+              "personaje": "medica",
+              "expresion": "serio"
+            }
+          }
+        },
+        "c2-tercero": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El tercer mito:",
+              "el frío"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f12",
-          "texto": "Segundo mito, y este tiene más de dos siglos. En las campañas de Napoleón, su cirujano, Dominique Larrey, aconsejaba frotar con nieve las partes congeladas de los soldados."
+          "escena": "c2-segundo",
+          "texto": "Segundo mito, y este tiene más de dos siglos. En las campañas de Napoleón, su cirujano, Dominique Larrey, aconsejaba frotar con nieve las partes congeladas de los soldados.",
+          "cortes": [
+            {
+              "escena": "c2-larrey",
+              "palabra": 9
+            },
+            {
+              "escena": "c2-grabado",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f13",
+          "escena": "c2-siglo",
           "texto": "Y durante más de un siglo, la medicina siguió tratando el congelamiento con nieve o con agua fría. Así que dime: ¿frotar con nieve una congelación ayuda? ¿Mito o realidad?",
+          "cortes": [
+            {
+              "escena": "c2-nieve-agua",
+              "palabra": 9
+            },
+            {
+              "escena": "c2-pregunta",
+              "palabra": 18
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f14",
-          "texto": "Mito. Los Centros para el Control de Enfermedades y los manuales médicos coinciden: una congelación no se frota con nieve ni se masajea, porque eso daña todavía más el tejido."
+          "escena": "c2-mito",
+          "texto": "Mito. Los Centros para el Control de Enfermedades y los manuales médicos coinciden: una congelación no se frota con nieve ni se masajea, porque eso daña todavía más el tejido.",
+          "cortes": [
+            {
+              "escena": "c2-no-frotar",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f15",
-          "texto": "Piensa en lo que pasa por dentro. Cuando la piel se congela, se forman cristales de hielo en algunas células. Frotarla es maltratar un tejido que ya está herido y que, además, casi no se siente."
+          "escena": "c2-cristales",
+          "texto": "Piensa en lo que pasa por dentro. Cuando la piel se congela, se forman cristales de hielo en algunas células. Frotarla es maltratar un tejido que ya está herido y que, además, casi no se siente.",
+          "cortes": [
+            {
+              "escena": "c2-maltrato",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f16",
-          "texto": "Por eso la indicación oficial es que una congelación la revise el personal de salud. Y el frío nos deja también el tercer mito."
+          "escena": "c2-revision",
+          "texto": "Por eso la indicación oficial es que una congelación la revise el personal de salud. Y el frío nos deja también el tercer mito.",
+          "cortes": [
+            {
+              "escena": "c2-tercero",
+              "palabra": 15
+            }
+          ]
         }
       ]
     },
     {
       "id": "c3",
       "titulo": "El trago que enfría",
-      "escenas": {},
+      "escenas": {
+        "c3-trago": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El trago",
+              "para el frío"
+            ],
+            "resalta": 1,
+            "insignia": "Mito 3 de 4",
+            "dibujo": "montana",
+            "palabra_dibujo": "frío"
+          }
+        },
+        "c3-caminante": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "caminante",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "rol": "Toma un trago en pleno frío",
+            "anios": "Adivina"
+          }
+        },
+        "c3-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Qué les pasa",
+              "a los vasos",
+              "de su piel?"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true
+          }
+        },
+        "c3-abren": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Los vasos de la piel",
+            "fichas": [
+              {
+                "texto": "Se abren",
+                "dibujo": "esclusa",
+                "palabra": "abren"
+              },
+              {
+                "texto": "Más sangre a la piel",
+                "dibujo": "bandera",
+                "palabra": "sangre"
+              }
+            ]
+          }
+        },
+        "c3-calorcito": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Un calorcito",
+              "en cara y manos"
+            ],
+            "resalta": 1,
+            "dibujo": "esclusa",
+            "palabra_dibujo": "calorcito"
+          }
+        },
+        "c3-centro": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "caminante",
+            "pose": "brazos-cruzados",
+            "expresion": "serio",
+            "rol": "Ese calor sale del centro del cuerpo",
+            "anios": "Aire frío"
+          }
+        },
+        "c3-pregunta2": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Un trago te",
+              "calienta cuando",
+              "hace frío?"
+            ],
+            "resalta": 2
+          }
+        },
+        "c3-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Un trago te calienta con frío?",
+            "fichas": [
+              {
+                "texto": "Mito",
+                "dibujo": "derrumbe",
+                "palabra": "Mito"
+              },
+              {
+                "texto": "Realidad",
+                "dibujo": "documento",
+                "palabra": "realidad"
+              }
+            ]
+          }
+        },
+        "c3-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Mito.",
+              "Se siente calor,",
+              "se pierde calor"
+            ],
+            "resalta": 0,
+            "insignia": "Falso",
+            "dibujo": "balanza",
+            "palabra_dibujo": "caliente"
+          }
+        },
+        "c3-juicio": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "caminante",
+            "pose": "senalar",
+            "expresion": "sorprendido",
+            "rol": "El alcohol nubla el juicio",
+            "anios": "Alcohol"
+          }
+        },
+        "c3-tormenta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Caminar bajo una",
+              "tormenta de nieve"
+            ],
+            "resalta": 1,
+            "insignia": "Puede parecer buena idea",
+            "dibujo": "lluvia",
+            "palabra_dibujo": "tormenta"
+          }
+        },
+        "c3-cdc": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "medica",
+            "pose": "senalar",
+            "expresion": "serio",
+            "rol": "El alcohol, factor de riesgo en hipotermia",
+            "anios": "CDC"
+          }
+        },
+        "c3-afectados": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Entre los más",
+              "afectados"
+            ],
+            "resalta": 1,
+            "insignia": "Hipotermia"
+          }
+        },
+        "c3-35": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 35,
+            "unidad": "°C",
+            "antes": "por debajo de",
+            "rotulo": "Temperatura del cuerpo: hipotermia",
+            "palabra_rotulo": "temperatura"
+          }
+        },
+        "c3-biblioteca": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La Biblioteca",
+              "de Medicina"
+            ],
+            "resalta": 1,
+            "insignia": "Nacional de EE. UU."
+          }
+        },
+        "c3-no-alcohol": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Con hipotermia",
+            "fichas": [
+              {
+                "texto": "No se le da alcohol",
+                "dibujo": "balanza",
+                "palabra": "hipotermia",
+                "resalta": true
+              },
+              {
+                "texto": "Llama a emergencias",
+                "dibujo": "reloj",
+                "palabra": "alcohol"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f17",
+          "escena": "c3-trago",
           "texto": "Es el del trago para el frío. Adivina antes de que lo diga: cuando alguien toma alcohol en pleno frío, ¿qué les pasa a los vasos sanguíneos de su piel?",
+          "cortes": [
+            {
+              "escena": "c3-caminante",
+              "palabra": 13
+            },
+            {
+              "escena": "c3-pregunta",
+              "palabra": "fin"
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f18",
-          "texto": "Se abren. El alcohol dilata los vasos y manda más sangre hacia la piel. Por eso se siente ese calorcito en la cara y en las manos."
+          "escena": "c3-abren",
+          "texto": "Se abren. El alcohol dilata los vasos y manda más sangre hacia la piel. Por eso se siente ese calorcito en la cara y en las manos.",
+          "cortes": [
+            {
+              "escena": "c3-calorcito",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f19",
+          "escena": "c3-centro",
           "texto": "Pero ese calor sale del centro del cuerpo, y con el aire frío se escapa. Entonces: ¿un trago te calienta cuando hace frío? ¿Mito o realidad?",
+          "cortes": [
+            {
+              "escena": "c3-pregunta2",
+              "palabra": 15
+            },
+            {
+              "escena": "c3-opciones",
+              "palabra": 23
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f20",
-          "texto": "Mito. Te hace sentir más caliente mientras el cuerpo pierde calor. Y además nubla el juicio, justo cuando más hay que pensar con claridad: seguir caminando bajo una tormenta de nieve puede parecer buena idea."
+          "escena": "c3-veredicto",
+          "texto": "Mito. Te hace sentir más caliente mientras el cuerpo pierde calor. Y además nubla el juicio, justo cuando más hay que pensar con claridad: seguir caminando bajo una tormenta de nieve puede parecer buena idea.",
+          "cortes": [
+            {
+              "escena": "c3-juicio",
+              "palabra": 11
+            },
+            {
+              "escena": "c3-tormenta",
+              "palabra": 24
+            }
+          ]
         },
         {
           "id": "f21",
-          "texto": "Por eso los Centros para el Control de Enfermedades cuentan a quienes toman alcohol entre los más afectados por la hipotermia, que es cuando la temperatura del cuerpo baja de treinta y cinco grados."
+          "escena": "c3-cdc",
+          "texto": "Por eso los Centros para el Control de Enfermedades cuentan a quienes toman alcohol entre los más afectados por la hipotermia, que es cuando la temperatura del cuerpo baja de treinta y cinco grados.",
+          "cortes": [
+            {
+              "escena": "c3-afectados",
+              "palabra": 14
+            },
+            {
+              "escena": "c3-35",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f22",
-          "texto": "Y la Biblioteca Nacional de Medicina de Estados Unidos lo deja claro: a una persona con hipotermia no se le da alcohol."
+          "escena": "c3-biblioteca",
+          "texto": "Y la Biblioteca Nacional de Medicina de Estados Unidos lo deja claro: a una persona con hipotermia no se le da alcohol.",
+          "cortes": [
+            {
+              "escena": "c3-no-alcohol",
+              "palabra": 12
+            }
+          ]
         }
       ]
     },
     {
       "id": "c4",
       "titulo": "La medusa de la televisión",
-      "escenas": {},
+      "escenas": {
+        "c4-nacio": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Cuarto mito:",
+              "lo hizo famoso",
+              "la televisión"
+            ],
+            "resalta": 2,
+            "insignia": "Mito 4 de 4"
+          }
+        },
+        "c4-1997": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1997",
+            "contar": false,
+            "rotulo": "Una serie de los noventa"
+          }
+        },
+        "c4-medusa-serie": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Meduse-Chrysaora hysoscella-Nausicaa-07-2024-Luc-Viatour.jpg",
+            "pie": "Medusa Chrysaora hysoscella (Luc Viatour)",
+            "insignia": "Solo en la ficción",
+            "titulo": "Una medusa en la playa",
+            "texto": "En la serie, la orina la alivia",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "playa",
+              "texto": "orina"
+            }
+          }
+        },
+        "c4-ronda": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Última ronda:",
+              "¿Orinar quita",
+              "el dolor?"
+            ],
+            "resalta": 2
+          }
+        },
+        "c4-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Orinar sobre una medusa quita el dolor?",
+            "fichas": [
+              {
+                "texto": "Mito",
+                "dibujo": "derrumbe",
+                "palabra": "Mito"
+              },
+              {
+                "texto": "Realidad",
+                "dibujo": "documento",
+                "palabra": "realidad"
+              }
+            ]
+          }
+        },
+        "c4-mito": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Mito.",
+              "Lo llamó ficción"
+            ],
+            "resalta": 0,
+            "insignia": "Scientific American",
+            "dibujo": "balanza",
+            "palabra_dibujo": "ficción"
+          }
+        },
+        "c4-cleveland": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Clínica Cleveland",
+            "fichas": [
+              {
+                "texto": "Puede empeorarla",
+                "dibujo": "derrumbe",
+                "palabra": "Clínica",
+                "resalta": true
+              },
+              {
+                "texto": "No la alivia",
+                "dibujo": "lluvia",
+                "palabra": "puede"
+              }
+            ]
+          }
+        },
+        "c4-idea": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "caminante",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "rol": "La idea: amoníaco y urea la calmarían",
+            "anios": "El origen"
+          }
+        },
+        "c4-orina": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Qué hay en la orina?",
+            "fichas": [
+              {
+                "texto": "Amoníaco y urea",
+                "dibujo": "documento",
+                "palabra": "supuestamente"
+              },
+              {
+                "texto": "Casi toda agua",
+                "dibujo": "lluvia",
+                "palabra": "toda",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-tentaculos": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Meduse-Chrysaora hysoscella-Nausicaa-07-2024-Luc-Viatour.jpg",
+            "pie": "Medusa Chrysaora hysoscella (Luc Viatour)",
+            "insignia": "Tentáculos",
+            "titulo": "Células urticantes",
+            "texto": "Como diminutos arpones cargados de veneno",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "células",
+              "texto": "arpones"
+            }
+          }
+        },
+        "c4-arpones": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Algunas quedan",
+              "en la piel"
+            ],
+            "resalta": 1,
+            "insignia": "Después de la picadura"
+          }
+        },
+        "c4-agua-dulce": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Una orina muy diluida",
+            "fichas": [
+              {
+                "texto": "Actúa como agua dulce",
+                "dibujo": "lluvia",
+                "palabra": "agua"
+              },
+              {
+                "texto": "Altera la sal",
+                "dibujo": "balanza",
+                "palabra": "altera",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-mas-veneno": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Disparan",
+              "más veneno"
+            ],
+            "resalta": 1,
+            "insignia": "Justo lo contrario"
+          }
+        },
+        "c4-decide": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "medica",
+            "pose": "senalar",
+            "expresion": "serio",
+            "rol": "Quien decide qué hacer",
+            "anios": "Salud"
+          }
+        },
+        "c4-no-serie": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Personal de salud,",
+              "no una serie",
+              "de televisión"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f23",
-          "texto": "Cuarto mito, y a este lo hizo famoso la televisión. En 1997, en un capítulo de la serie Friends, a Mónica le pica una medusa en la playa y sus amigos la alivian con orina. En la pantalla, funciona."
+          "escena": "c4-nacio",
+          "texto": "Cuarto mito, y a este lo hizo famoso la televisión. En 1997, en un capítulo de la serie Friends, a Mónica le pica una medusa en la playa y sus amigos la alivian con orina. En la pantalla, funciona.",
+          "cortes": [
+            {
+              "escena": "c4-1997",
+              "palabra": 10
+            },
+            {
+              "escena": "c4-medusa-serie",
+              "palabra": 24
+            }
+          ]
         },
         {
           "id": "f24",
+          "escena": "c4-ronda",
           "texto": "Así que vamos con la última ronda: ¿orinar sobre una picadura de medusa quita el dolor? ¿Mito o realidad?",
+          "cortes": [
+            {
+              "escena": "c4-opciones",
+              "palabra": 16
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f25",
-          "texto": "Mito. La revista Scientific American lo llamó ficción, y la Clínica Cleveland advierte que puede empeorar la picadura en lugar de aliviarla."
+          "escena": "c4-mito",
+          "texto": "Mito. La revista Scientific American lo llamó ficción, y la Clínica Cleveland advierte que puede empeorar la picadura en lugar de aliviarla.",
+          "cortes": [
+            {
+              "escena": "c4-cleveland",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f26",
-          "texto": "La idea venía de que la orina tiene sustancias como el amoníaco y la urea, que supuestamente calmarían la picadura. Pero la orina es casi toda agua."
+          "escena": "c4-idea",
+          "texto": "La idea venía de que la orina tiene sustancias como el amoníaco y la urea, que supuestamente calmarían la picadura. Pero la orina es casi toda agua.",
+          "cortes": [
+            {
+              "escena": "c4-orina",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f27",
-          "texto": "Y aquí está el problema: los tentáculos. Están llenos de células urticantes, como diminutos arpones cargados de veneno, y algunas pueden quedar en la piel después de la picadura."
+          "escena": "c4-tentaculos",
+          "texto": "Y aquí está el problema: los tentáculos. Están llenos de células urticantes, como diminutos arpones cargados de veneno, y algunas pueden quedar en la piel después de la picadura.",
+          "cortes": [
+            {
+              "escena": "c4-arpones",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f28",
-          "texto": "Si la orina está muy diluida, actúa como agua dulce: altera la sal que rodea esas células y puede hacer que disparen más veneno. Justo lo contrario de lo que se buscaba."
+          "escena": "c4-agua-dulce",
+          "texto": "Si la orina está muy diluida, actúa como agua dulce: altera la sal que rodea esas células y puede hacer que disparen más veneno. Justo lo contrario de lo que se buscaba.",
+          "cortes": [
+            {
+              "escena": "c4-mas-veneno",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f29",
-          "texto": "Ante una picadura que preocupa, quien decide qué hacer es el personal de salud, no una serie de televisión."
+          "escena": "c4-decide",
+          "texto": "Ante una picadura que preocupa, quien decide qué hacer es el personal de salud, no una serie de televisión.",
+          "cortes": [
+            {
+              "escena": "c4-no-serie",
+              "palabra": 11
+            }
+          ]
         }
       ]
     },
     {
       "id": "c5",
       "titulo": "Lo que sí salva",
-      "escenas": {},
+      "escenas": {
+        "c5-repaso-a": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Repasemos los cuatro",
+            "fichas": [
+              {
+                "texto": "Chupar el veneno: mito",
+                "dibujo": "derrumbe",
+                "palabra": "chupar",
+                "resalta": true
+              },
+              {
+                "texto": "Frotar con nieve: mito",
+                "dibujo": "derrumbe",
+                "palabra": "Frotar",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-repaso-b": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Trago: mito",
+                "palabra": "trago"
+              },
+              {
+                "texto": "Medusa: mito",
+                "palabra": "medusa"
+              }
+            ]
+          }
+        },
+        "c5-numero": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Recuerdas tu",
+              "número del",
+              "principio?"
+            ],
+            "resalta": 2
+          }
+        },
+        "c5-parecen": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "caminante",
+            "pose": "saludar",
+            "expresion": "sonrisa",
+            "rol": "Se repiten tanto que parecen ciertos",
+            "anios": "Tranquilo"
+          }
+        },
+        "c5-comun": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Los cuatro tienen",
+              "algo en común"
+            ],
+            "resalta": 1,
+            "insignia": "Parecen ayudar"
+          }
+        },
+        "c5-tiempo": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Parecen ayudar, pero",
+            "fichas": [
+              {
+                "texto": "Hacen perder tiempo",
+                "dibujo": "reloj",
+                "palabra": "perder",
+                "resalta": true
+              },
+              {
+                "texto": "El tiempo cuenta",
+                "dibujo": "balanza",
+                "palabra": "cuenta"
+              }
+            ]
+          }
+        },
+        "c5-fuentes": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "rescatista",
+            "pose": "senalar",
+            "expresion": "serio",
+            "rol": "Todas las fuentes terminan en lo mismo",
+            "anios": "Rescate"
+          }
+        },
+        "c5-salva": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Lo que sí salva:",
+              "ayuda profesional",
+              "a tiempo"
+            ],
+            "resalta": 1
+          }
+        },
+        "c5-123": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "123",
+            "contar": false,
+            "rotulo": "Línea de emergencias en Colombia"
+          }
+        },
+        "c5-otro-pais": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "En otro país,",
+              "busca tu número",
+              "y guárdalo"
+            ],
+            "resalta": 1,
+            "insignia": "Número de emergencias"
+          }
+        },
+        "c5-aviso": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "medica",
+            "pose": "neutral",
+            "expresion": "serio",
+            "rol": "Información general, con fuentes",
+            "anios": "Aviso"
+          }
+        },
+        "c5-no-reemplaza": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No reemplaza",
+              "la consulta médica"
+            ],
+            "resalta": 1,
+            "insignia": "Aviso de salud"
+          }
+        },
+        "c5-tu-turno": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "caminante",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "rol": "¿Qué otro mito de supervivencia has oído?",
+            "anios": "Tu turno"
+          }
+        },
+        "c5-comentarios": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Déjalo en los",
+              "comentarios"
+            ],
+            "resalta": 1,
+            "insignia": "¿Qué otro mito has oído?"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f30",
+          "escena": "c5-repaso-a",
           "texto": "Repasemos los cuatro: chupar el veneno, mito. Frotar con nieve, mito. El trago contra el frío, mito. Orinar sobre la medusa, mito.",
+          "cortes": [
+            {
+              "escena": "c5-repaso-b",
+              "palabra": 11
+            }
+          ],
           "interaccion": "repaso"
         },
         {
           "id": "f31",
-          "texto": "¿Recuerdas tu número del principio? Si habías oído los cuatro, no te preocupes: se repiten tanto que parecen ciertos."
+          "escena": "c5-numero",
+          "texto": "¿Recuerdas tu número del principio? Si habías oído los cuatro, no te preocupes: se repiten tanto que parecen ciertos.",
+          "cortes": [
+            {
+              "escena": "c5-parecen",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f32",
-          "texto": "Los cuatro tienen algo en común: parecen ayudar, pero hacen perder tiempo, y en una emergencia el tiempo cuenta. Por eso todas las fuentes de este video terminan en lo mismo: lo que sí salva es pedir ayuda profesional a tiempo."
+          "escena": "c5-comun",
+          "texto": "Los cuatro tienen algo en común: parecen ayudar, pero hacen perder tiempo, y en una emergencia el tiempo cuenta. Por eso todas las fuentes de este video terminan en lo mismo: lo que sí salva es pedir ayuda profesional a tiempo.",
+          "cortes": [
+            {
+              "escena": "c5-tiempo",
+              "palabra": 8
+            },
+            {
+              "escena": "c5-fuentes",
+              "palabra": 19
+            },
+            {
+              "escena": "c5-salva",
+              "palabra": 31
+            }
+          ]
         },
         {
           "id": "f33",
-          "texto": "En Colombia, la línea de emergencias es el 123. Si vives en otro país, busca hoy cuál es el tuyo y guárdalo en el teléfono."
+          "escena": "c5-123",
+          "texto": "En Colombia, la línea de emergencias es el 123. Si vives en otro país, busca hoy cuál es el tuyo y guárdalo en el teléfono.",
+          "cortes": [
+            {
+              "escena": "c5-otro-pais",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f34",
-          "texto": "Y recuerda: esto es información general, con fuentes, y no reemplaza la consulta médica ni un curso de primeros auxilios."
+          "escena": "c5-aviso",
+          "texto": "Y recuerda: esto es información general, con fuentes, y no reemplaza la consulta médica ni un curso de primeros auxilios.",
+          "cortes": [
+            {
+              "escena": "c5-no-reemplaza",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f35",
+          "escena": "c5-tu-turno",
           "texto": "Ahora te toca a ti: ¿qué otro mito de supervivencia has oído en películas o en tu familia? Déjalo en los comentarios y tal vez lo pongamos a prueba en otro video.",
+          "cortes": [
+            {
+              "escena": "c5-comentarios",
+              "palabra": 18
+            }
+          ],
           "interaccion": "comentar"
         }
       ]

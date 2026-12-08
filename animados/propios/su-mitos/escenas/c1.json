@@ -1,0 +1,188 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Cuántas personas", "muerde una", "serpiente al año?"],
+        "resalta": 2,
+        "insignia": "Primera cifra"
+      }
+    },
+    "c1-piensa": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "caminante",
+        "expresion": "pensativo",
+        "pose": "pensar",
+        "anios": "Piénsalo",
+        "rol": "Un momento antes de la respuesta",
+        "palabra_anios": "Piénsalo"
+      }
+    },
+    "c1-cinco": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 5,
+        "antes": "más de",
+        "unidad": "millones",
+        "rotulo": "mordidas por serpientes cada año"
+      }
+    },
+    "c1-muertes": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Entre 80.000 y", "138.000 mueren", "cada año"],
+        "resalta": 1,
+        "insignia": "Según la OMS"
+      }
+    },
+    "c1-colombia": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [
+          { "centro": [-80, 4.5], "ancho": 34 },
+          { "centro": [-74, 4.5], "ancho": 14, "palabra": "miles" }
+        ],
+        "paises": [{ "id": "colombia", "color": "acento", "opacidad": 0.45, "en": 0 }],
+        "cartela": { "titulo": "Colombia", "sub": "Miles de casos al año (INS)", "en": 0.05 }
+      }
+    },
+    "c1-mordida": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Bothrops asper - Tortuguero1.jpg",
+        "pie": "Bothrops asper, Costa Rica (CC BY 2.0)",
+        "insignia": "El primer mito",
+        "titulo": "Chupar el veneno",
+        "texto": "¿Le salva la vida a la persona?",
+        "lado": "izquierda",
+        "palabras": { "titulo": "chupar", "texto": "salva" }
+      }
+    },
+    "c1-mito-realidad": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Mito", "o realidad?"],
+        "resalta": 1,
+        "dibujo": "balanza",
+        "palabra_dibujo": "realidad"
+      }
+    },
+    "c1-veredicto": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "MITO",
+        "rotulo": "Chupar el veneno no salva vidas"
+      }
+    },
+    "c1-oms": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Sin succión", "palabra": "succión" },
+          { "texto": "Sin cortes", "palabra": "cortes" }
+        ]
+      }
+    },
+    "c1-cdc": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Los CDC lo dicen", "sin rodeos"],
+        "resalta": 1,
+        "insignia": "Centros para el Control de Enfermedades"
+      }
+    },
+    "c1-cita-cdc": {
+      "plantilla": "cita",
+      "datos": {
+        "texto": "No intentes chupar el veneno",
+        "fuente": "CDC de EE. UU. (traducción)"
+      }
+    },
+    "c1-porque": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Por qué?", "Casi no funciona"],
+        "resalta": 1
+      }
+    },
+    "c1-estudio": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "medica", "nombre": "Equipo del estudio", "rol": "Investigación de 2004", "expresion": "neutral" },
+        "derecha": { "personaje": "caminante", "nombre": "Voluntarios", "rol": "Con veneno simulado", "expresion": "neutral" }
+      }
+    },
+    "c1-bomba": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 0.04,
+        "decimales": 2,
+        "antes": "solo",
+        "unidad": "%",
+        "rotulo": "En un estudio, con una bomba de succión"
+      }
+    },
+    "c1-corte": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Otra escena", "de película"],
+        "resalta": 1,
+        "insignia": "Cortar la herida"
+      }
+    },
+    "c1-lista": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "No chupar", "palabra": "lista" },
+          { "texto": "No cortar", "palabra": "hace" },
+          { "texto": "Sin torniquete", "palabra": "torniquete" }
+        ]
+      }
+    },
+    "c1-tiempo": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Se pierde", "un tiempo", "que vale oro"],
+        "resalta": 2,
+        "dibujo": "reloj",
+        "palabra_dibujo": "tiempo"
+      }
+    },
+    "c1-antiveneno": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "medica",
+        "pose": "senalar",
+        "anios": "Antiveneno",
+        "rol": "Lo da el personal de salud"
+      }
+    },
+    "c1-oms-insiste": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Por eso, la OMS", "insiste"],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c1-cita-oms": {
+      "plantilla": "cita",
+      "datos": {
+        "texto": "Llevar a la persona a un centro de salud sin demora",
+        "fuente": "OMS, recomendación (traducción libre)"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-pregunta", "cortes": [{ "escena": "c1-piensa", "palabra": 15 }] },
+    { "id": "f6", "escena": "c1-cinco", "cortes": [{ "escena": "c1-muertes", "palabra": 13 }, { "escena": "c1-colombia", "palabra": 25 }] },
+    { "id": "f7", "escena": "c1-mordida", "cortes": [{ "escena": "c1-mito-realidad", "palabra": 18 }] },
+    { "id": "f8", "escena": "c1-veredicto", "cortes": [{ "escena": "c1-oms", "palabra": 7 }, { "escena": "c1-cdc", "palabra": 19 }, { "escena": "c1-cita-cdc", "palabra": 30 }] },
+    { "id": "f9", "escena": "c1-porque", "cortes": [{ "escena": "c1-estudio", "palabra": 10 }, { "escena": "c1-bomba", "palabra": 17 }] },
+    { "id": "f10", "escena": "c1-corte", "cortes": [{ "escena": "c1-lista", "palabra": 8 }, { "escena": "c1-tiempo", "palabra": 24 }] },
+    { "id": "f11", "escena": "c1-antiveneno", "cortes": [{ "escena": "c1-oms-insiste", "palabra": 16 }, { "escena": "c1-cita-oms", "palabra": 25 }] }
+  ]
+}
