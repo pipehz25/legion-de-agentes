@@ -1,0 +1,33 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-sitio": { "plantilla": "titular", "datos": { "lineas": ["Los griegos", "sitian", "Troya"], "resalta": 2, "insignia": "Según el relato, por Helena", "calendario": { "arriba": "Asedio", "numero": "10", "abajo": "años", "lado": "derecha", "palabra": "diez" } } },
+    "c1-homero": { "plantilla": "personaje", "datos": { "anios": "", "nombre": "Homero", "rol": "A él se atribuye la Ilíada", "piel": "#d9a77e", "pelo": "#cfc8ba", "peinado": "largo", "barba": "completa", "ropa": "#e8dfc8", "detalle": "#8a5a2a", "cuello": "ninguno", "expresion": "pensativo", "palabra_rol": 1 } },
+    "c1-voto": { "plantilla": "fichas", "datos": { "titulo": "«La Ilíada termina con el caballo»", "fichas": [
+      { "texto": "¿Mito?", "dibujo": "pluma", "palabra": "Mito" },
+      { "texto": "¿Realidad?", "dibujo": "documento", "palabra": "realidad" }
+    ] } },
+    "c1-veredicto": { "plantilla": "titular", "datos": { "lineas": ["Es un", "mito"], "resalta": 1, "insignia": "Solo unas semanas del último año", "todo_al_inicio": true, "dibujo": "reloj", "palabra_dibujo": "semanas" } },
+    "c1-final": { "plantilla": "fichas", "datos": { "titulo": "Cómo termina la Ilíada", "fichas": [
+      { "texto": "Funerales de Héctor", "dibujo": "pluma", "palabra": "funerales" },
+      { "texto": "Defensor de Troya", "dibujo": "bandera", "palabra": "defensor" },
+      { "texto": "El caballo no aparece", "dibujo": "documento", "palabra": "caballo", "resalta": true }
+    ] } },
+    "c1-odisea": { "plantilla": "titular", "datos": { "lineas": ["El caballo", "asoma en la", "Odisea"], "resalta": 2, "insignia": "Al recordar la guerra", "dibujo": "documento", "palabra_dibujo": "Odisea" } },
+    "c1-virgilio": { "plantilla": "linea-tiempo", "datos": { "titulo": "El caballo en tres obras", "actual": 2, "palabra_actual": "Virgilio", "hitos": [{ "anio": "Ilíada", "texto": "No cuenta el caballo" }, { "anio": "Odisea", "texto": "Lo recuerda" }, { "anio": "Eneida", "texto": "Virgilio, siglos después" }] } },
+    "c1-eneas": { "plantilla": "recorte", "datos": { "foto": "File:Federico Barocci - Aeneas' Flight from Troy - WGA01283.jpg", "pie": "«La huida de Eneas», pintura de Barocci", "insignia": "En la Eneida", "titulo": "Lo narra Eneas", "texto": "Un troyano que logró sobrevivir", "lado": "izquierda", "palabras": { "titulo": "Eneas", "texto": "troyano" } } },
+    "c1-fingen": { "plantilla": "titular", "datos": { "lineas": ["Los griegos", "fingen", "irse"], "resalta": 1, "insignia": "En esos relatos", "dibujo": "barco", "palabra_dibujo": "fingen" } },
+    "c1-playa": { "plantilla": "recorte", "datos": { "foto": "File:Giovanni Domenico Tiepolo - The Building of the Trojan Horse, 1773-1774.jpg", "pie": "«La construcción del caballo», Tiepolo", "insignia": "En la playa", "titulo": "Un caballo enorme", "texto": "Con guerreros escondidos dentro", "lado": "derecha", "palabras": { "titulo": "caballo", "texto": "y" } } },
+    "c1-odiseo": { "plantilla": "personaje", "datos": { "anios": "", "personaje": "odiseo", "rol": "Uno de los escondidos", "palabra_rol": 0.8, "pose": "brazos-cruzados" } },
+    "c1-sinon": { "plantilla": "tablero", "datos": { "personajes": [ { "nombre": "Sinón", "corto": "Sinón", "piel": "#d9a77e", "pelo": "#2a1d16", "peinado": "corto", "barba": "candado", "ropa": "#5a4a2a", "detalle": "#c9a256", "cuello": "ninguno", "expresion": "astuto" }, { "nombre": "Troyanos", "corto": "Troyanos", "piel": "#d9a77e", "pelo": "#6a4426", "peinado": "largo", "barba": "completa", "ropa": "#3a5a6a", "detalle": "#e8dfc8", "cuello": "ninguno", "expresion": "pensativo" } ], "titulo": "Una ofrenda para Atenea", "papeles": [ { "foto": "File:Giovanni Domenico Tiepolo - The Procession of the Trojan Horse in Troy - WGA22382.jpg", "pie": "El caballo entra en Troya, Tiepolo" } ], "palabras": { "personajes": "griego", "papeles": "convence", "hilos": "ofrenda", "titulo": "ofrenda" } } },
+    "c1-alivio": { "plantilla": "titular", "datos": { "lineas": ["¿Por fin", "terminó", "todo?"], "resalta": 2, "insignia": "Quieren creerlo", "dibujo": "calendario", "palabra_dibujo": "años" } }
+  },
+  "frases": [
+    { "id": "f4", "escena": "c1-sitio", "cortes": [{ "escena": "c1-homero", "palabra": 15 }], "pausa_despues": 2 },
+    { "id": "f5", "escena": "c1-voto" },
+    { "id": "f6", "escena": "c1-veredicto", "cortes": [{ "escena": "c1-final", "palabra": 13 }], "pausa_despues": 1 },
+    { "id": "f7", "escena": "c1-odisea", "cortes": [{ "escena": "c1-virgilio", "palabra": 11 }, { "escena": "c1-eneas", "palabra": 27 }] },
+    { "id": "f8", "escena": "c1-fingen", "cortes": [{ "escena": "c1-playa", "palabra": 7 }, { "escena": "c1-odiseo", "palabra": 17 }], "pausa_despues": 1.7 },
+    { "id": "f9", "escena": "c1-sinon", "cortes": [{ "escena": "c1-alivio", "palabra": 21 }] }
+  ]
+}

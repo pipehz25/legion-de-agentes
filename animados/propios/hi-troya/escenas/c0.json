@@ -1,0 +1,27 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-regalo": { "plantilla": "titular", "datos": { "lineas": ["Un regalo", "gigante en", "tu puerta"], "resalta": 1, "insignia": "Tus enemigos desaparecen", "todo_al_inicio": true } },
+    "c0-voto": { "plantilla": "fichas", "datos": { "titulo": "¿Lo meterías en tu casa?", "fichas": [
+      { "texto": "Sí, que pase", "dibujo": "balanza", "en": 0.02 },
+      { "texto": "No, desconfío", "dibujo": "reloj", "en": 0.25 }
+    ] } },
+    "c0-cuadro": { "plantilla": "recorte", "datos": { "foto": "File:Giovanni Domenico Tiepolo - The Procession of the Trojan Horse in Troy - WGA22382.jpg", "pie": "Pintura de G. D. Tiepolo", "insignia": "Según la leyenda", "titulo": "Un caballo de madera", "texto": "Y esa noche perdieron su ciudad", "lado": "izquierda", "palabras": { "titulo": "caballo", "texto": "noche" } } },
+    "c0-dudas": { "plantilla": "fichas", "datos": { "titulo": "Tres preguntas", "fichas": [
+      { "texto": "¿Existió Troya?", "dibujo": "montana", "palabra": "existió" },
+      { "texto": "¿Hubo una guerra?", "dibujo": "balanza", "palabra": "Hubo" },
+      { "texto": "¿Y el caballo?", "dibujo": "documento", "palabra": "Y", "resalta": true }
+    ] } },
+    "c0-retos": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Adivina", "palabra": "adivinar" },
+      { "texto": "Vota", "palabra": "votar" },
+      { "texto": "Compara", "palabra": "realidad" }
+    ] } },
+    "c0-tierra": { "plantilla": "recorte", "datos": { "foto": "File:Walls of Troy (1).jpg", "pie": "Murallas del sitio arqueológico de Troya", "insignia": "Poemas contra tierra", "titulo": "Bajo la tierra", "texto": "Lo que apareció al excavar", "lado": "derecha", "palabras": { "titulo": "poemas", "texto": "apareció" } } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-regalo", "cortes": [{ "escena": "c0-voto", "palabra": 13 }] },
+    { "id": "f2", "escena": "c0-cuadro" },
+    { "id": "f3", "escena": "c0-dudas", "cortes": [{ "escena": "c0-retos", "palabra": 10 }, { "escena": "c0-tierra", "palabra": 21 }] }
+  ]
+}
