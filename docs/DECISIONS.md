@@ -30,17 +30,6 @@ Registro de decisiones e hipótesis. Cada una dice qué se decidió, quién, cu�
 ### P-05 · Compra de la Mac mini (tomada: D-11, M6 de 1 TB)
 La M6 existe (Apple la anunció el 2026-08-25) y también la M5 Pro. **Recomendación:** comprar cuando el costo por ciclo y las cargas reales (C4) muestren que las PCs actuales se quedan cortas, o cuando haga falta una máquina siempre encendida. Comparar tres escenarios en `COST_MODEL.md`: equipo actual, Mac y nube. Precio en Colombia por verificar.
 
-### P-13 · Canal de robos y estafas reales
-Sondeo del 2026-12-08 en `docs/investigacion/robos-y-estafas-2026-12-08.md`. Hay videos de 500.000 a 800.000 vistas en canales de 200 a 3.300 suscriptores, tres de ellos de hace 1 o 2 meses, y canales grandes con 3 a 4,6 M en los mismos casos.
-
-**Recomendación:** abrirlo con largos de 12 a 16 min y Shorts de cada uno, con el formato «historia con mecanismo». El primer encargo es el video del túnel del Banco Central de Brasil, y se miden 3 videos durante 4 semanas antes de crecer.
-
-Falta decidir:
-- quién lo produce;
-- el nombre del canal.
-
-La voz ya está decidida (2026-12-08): se alternan Bruno y Ángel, de AI33, un video cada una (formato `robo-con-mecanismo` §6). Felipe crea la cuenta (D-09).
-
 ### P-12 · Categorías de la ola 1 en YouTube (español)
 1. Historia (estilo archivo).
 2. Historia de la medicina (estilo laboratorio).
@@ -86,6 +75,7 @@ Sin definir. Espacio reservado en Mission Control.
 
 | # | Fecha | Decisión | Quién | Por qué |
 |---|---|---|---|---|
+| D-30 | 2026-12-08 | **Canal nuevo de robos y estafas reales: «El Plano del Golpe»** (`@elplanodelgolpe`). Cierra P-13. Largos horizontales de 12 a 16 min con el formato `robo-con-mecanismo` (encargo `enc-robos-famosos`, D-29) y 4 o 5 Shorts de cada uno. Lo produce la PC de Santiago con `/encargo producir enc-robos-famosos`. **Voz:** se alternan dos voces de AI33, Bruno (`elevenlabs_nJix9y1re0Qh2RbMD5Lf`) y Ángel (`elevenlabs_qMcg3QC5gVYdQWvgdscG`), un video cada una, y se mide cuál retiene más. **Imagen:** tema propio `expediente` (azul de plano, carpetas, cinta policial) y la plantilla `plano` (el mecanismo visto desde arriba y en corte), que se programan antes del primer video. Primer caso: el túnel del Banco Central de Fortaleza (2005), y después Valledupar. Se miden 3 videos durante 4 semanas antes de crecer. Felipe crea el canal (D-09) y Santiago lo autoriza (cuenta `robos` del Publicador). Sondeo en `docs/investigacion/robos-y-estafas-2026-12-08.md` | Santiago | Videos de 500.000 a 800.000 vistas en canales de 200 a 3.300 suscriptores con estos mismos casos; el mecanismo dibujado es lo que nadie más hace |
 | D-29 | 2026-12-07 | **Encargos al Narrador con `/encargo`**: una persona le pasa el link de un video que está funcionando (el criterio de Felipe: más de 10.000 vistas en un canal de menos de 10.000 suscriptores) y sus instrucciones. `animados/herramientas/referencia.mjs` baja los números del video y del canal, la transcripción, los cuadros y el ritmo. El Narrador escribe la **receta del formato** en `animados/contenido/formatos/<slug>.md`, propone 5 temas propios y espera el visto bueno antes de gastar voz. Después, `/encargo producir <id>` hace los videos con los pasos de `/turno-shorts` o `/turno-narrador`. Cada corrección de la persona queda escrita en la receta: así aprenden los agentes. Se replica la forma (tema, gancho, estructura, ritmo, título), **nunca el contenido** (guion, frases, miniatura, imágenes, música ni identidad del canal). Las reglas están en `formatos/README.md` §1. Los temas de los encargos van en `datos/narrador/encargos.json`, no en `temas.json`, para que los loops no se los lleven. No hace falta otra «mesa de agentes»: cualquier sesión de Claude Code en el proyecto tiene los mismos agentes | Santiago (pedido de Felipe) | Felipe quiere darles órdenes a los agentes con los videos que él ya replica, no solo que trabajen solos con su banco de temas (audios del 2026-12-06); avanza C19 |
 | D-28 | 2026-12-07 | La línea de historia (PC de Santiago) deja ElevenLabs y narra con **AI33**, voz «Jose» (`"motor": "ai33"`, `"voz": "elevenlabs_C12mZePhNoo0RoTXhSFV"`), la misma voz de los largos ya hechos. Primer video: galeón San José (5.381 caracteres, 6.010 créditos). Sigue pendiente revisar los términos de AI33 antes de publicar (D-20) | Santiago | Santiago deja de pagar ElevenLabs |
 | D-27 | 2026-12-05 | Espacio GTA: un video de gameplay de GTA 6 con la licencia **Creative Commons Attribution (CC BY)** de YouTube cuenta como `autorizado` aunque su descripción no traiga una frase de permiso. La licencia se comprueba en cada video; cada clip lleva el crédito (canal, enlace al video y minuto) y la mención de la licencia, y se respeta cualquier condición que el canal sí escriba. Regla en `espacios/gta/legion/02-clipero/config.json` (`_fuentes_autorizadas`) | Santiago | La CC BY permite reutilizar con atribución, y faltaban persecuciones para gta-chases (H4Community, Nikhil Malankar, Amardeep Arya, Elliot Bradbury) |
