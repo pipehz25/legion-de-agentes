@@ -1,0 +1,202 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-zarpa": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Cómo pudo",
+          "hundirse?"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true,
+        "dibujo": "barco",
+        "palabra_dibujo": 0
+      }
+    },
+    "c0-pregunta": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:RMS Titanic 3.jpg",
+        "pie": "El Titanic al salir de Southampton, 1912",
+        "insignia": "Piensa tu respuesta",
+        "titulo": "El barco más grande",
+        "texto": "¿Cómo se hundió en su primer viaje?",
+        "palabras": {
+          "foto": 0,
+          "titulo": 0,
+          "texto": 0.3
+        }
+      }
+    },
+    "c0-fecha": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "15",
+        "unidad": "de abril",
+        "antes": "la madrugada del",
+        "rotulo": "de 1912"
+      }
+    },
+    "c0-atlantico": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Titanic wreck bow.jpg",
+        "lado": "derecha",
+        "pie": "La proa en el fondo del mar (NOAA)",
+        "insignia": "Atlántico Norte",
+        "titulo": "El Titanic desapareció",
+        "palabras": {
+          "foto": 0,
+          "titulo": 0
+        }
+      }
+    },
+    "c0-muertos": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 1500,
+        "antes": "cerca de",
+        "rotulo": "personas murieron",
+        "dibujo": "cruz"
+      }
+    },
+    "c0-tempano": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Titanic iceberg.jpg",
+        "pie": "Se sospecha que este fue el témpano",
+        "insignia": "Atlántico Norte",
+        "titulo": "¿Solo el hielo?",
+        "texto": "Es cierto, pero no explica todo",
+        "palabras": {
+          "foto": 0,
+          "titulo": 0.1,
+          "texto": "cierto"
+        }
+      }
+    },
+    "c0-causas": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Lo que también pesó",
+        "fichas": [
+          {
+            "texto": "Avisos de hielo",
+            "dibujo": "documento",
+            "en": 0
+          },
+          {
+            "texto": "Mucha velocidad",
+            "dibujo": "reloj",
+            "palabra": "velocidad"
+          },
+          {
+            "texto": "Botes que no alcanzaban",
+            "dibujo": "barco",
+            "palabra": "botes"
+          },
+          {
+            "texto": "Reglas viejas",
+            "dibujo": "balanza",
+            "palabra": "reglas"
+          }
+        ]
+      }
+    },
+    "c0-travesia": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "La travesía, paso a paso",
+        "hitos": [
+          {
+            "anio": "10 abril",
+            "texto": "Zarpa de Southampton"
+          },
+          {
+            "anio": "14 abril",
+            "texto": "Choca con el hielo"
+          },
+          {
+            "anio": "15 abril",
+            "texto": "Se hunde"
+          },
+          {
+            "anio": "1985",
+            "texto": "Hallan los restos"
+          }
+        ]
+      }
+    },
+    "c0-participa": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Tú participas",
+        "fichas": [
+          {
+            "texto": "Adivinar",
+            "dibujo": "reloj",
+            "en": 0
+          },
+          {
+            "texto": "Votar",
+            "dibujo": "balanza",
+            "palabra": "votar"
+          },
+          {
+            "texto": "Decidir qué cambiar",
+            "dibujo": "pluma",
+            "palabra": "decidir",
+            "resalta": true
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f1",
+      "escena": "c0-zarpa",
+      "cortes": [
+        {
+          "escena": "c0-pregunta",
+          "palabra": 7
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "escena": "c0-fecha",
+      "cortes": [
+        {
+          "escena": "c0-atlantico",
+          "palabra": 9
+        },
+        {
+          "escena": "c0-muertos",
+          "palabra": 16
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "escena": "c0-tempano",
+      "cortes": [
+        {
+          "escena": "c0-causas",
+          "palabra": 12
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "escena": "c0-travesia",
+      "cortes": [
+        {
+          "escena": "c0-participa",
+          "palabra": 8
+        }
+      ]
+    }
+  ]
+}

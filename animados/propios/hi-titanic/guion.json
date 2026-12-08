@@ -235,188 +235,1864 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-zarpa": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cómo pudo",
+              "hundirse?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "barco",
+            "palabra_dibujo": 0
+          }
+        },
+        "c0-pregunta": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:RMS Titanic 3.jpg",
+            "pie": "El Titanic al salir de Southampton, 1912",
+            "insignia": "Piensa tu respuesta",
+            "titulo": "El barco más grande",
+            "texto": "¿Cómo se hundió en su primer viaje?",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0,
+              "texto": 0.3
+            }
+          }
+        },
+        "c0-fecha": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "15",
+            "unidad": "de abril",
+            "antes": "la madrugada del",
+            "rotulo": "de 1912"
+          }
+        },
+        "c0-atlantico": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Titanic wreck bow.jpg",
+            "lado": "derecha",
+            "pie": "La proa en el fondo del mar (NOAA)",
+            "insignia": "Atlántico Norte",
+            "titulo": "El Titanic desapareció",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0
+            }
+          }
+        },
+        "c0-muertos": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 1500,
+            "antes": "cerca de",
+            "rotulo": "personas murieron",
+            "dibujo": "cruz"
+          }
+        },
+        "c0-tempano": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Titanic iceberg.jpg",
+            "pie": "Se sospecha que este fue el témpano",
+            "insignia": "Atlántico Norte",
+            "titulo": "¿Solo el hielo?",
+            "texto": "Es cierto, pero no explica todo",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0.1,
+              "texto": "cierto"
+            }
+          }
+        },
+        "c0-causas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que también pesó",
+            "fichas": [
+              {
+                "texto": "Avisos de hielo",
+                "dibujo": "documento",
+                "en": 0
+              },
+              {
+                "texto": "Mucha velocidad",
+                "dibujo": "reloj",
+                "palabra": "velocidad"
+              },
+              {
+                "texto": "Botes que no alcanzaban",
+                "dibujo": "barco",
+                "palabra": "botes"
+              },
+              {
+                "texto": "Reglas viejas",
+                "dibujo": "balanza",
+                "palabra": "reglas"
+              }
+            ]
+          }
+        },
+        "c0-travesia": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "La travesía, paso a paso",
+            "hitos": [
+              {
+                "anio": "10 abril",
+                "texto": "Zarpa de Southampton"
+              },
+              {
+                "anio": "14 abril",
+                "texto": "Choca con el hielo"
+              },
+              {
+                "anio": "15 abril",
+                "texto": "Se hunde"
+              },
+              {
+                "anio": "1985",
+                "texto": "Hallan los restos"
+              }
+            ]
+          }
+        },
+        "c0-participa": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Tú participas",
+            "fichas": [
+              {
+                "texto": "Adivinar",
+                "dibujo": "reloj",
+                "en": 0
+              },
+              {
+                "texto": "Votar",
+                "dibujo": "balanza",
+                "palabra": "votar"
+              },
+              {
+                "texto": "Decidir qué cambiar",
+                "dibujo": "pluma",
+                "palabra": "decidir",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
+          "escena": "c0-zarpa",
           "texto": "¿Cómo puede hundirse, en su primer viaje, el barco más grande que navegaba entonces? Piensa en una respuesta antes de seguir.",
+          "cortes": [
+            {
+              "escena": "c0-pregunta",
+              "palabra": 7
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f2",
-          "texto": "En la madrugada del 15 de abril de 1912, el Titanic desapareció en el Atlántico Norte. Cerca de 1.500 personas murieron."
+          "escena": "c0-fecha",
+          "texto": "En la madrugada del 15 de abril de 1912, el Titanic desapareció en el Atlántico Norte. Cerca de 1.500 personas murieron.",
+          "cortes": [
+            {
+              "escena": "c0-atlantico",
+              "palabra": 9
+            },
+            {
+              "escena": "c0-muertos",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "Seguro dijiste: un témpano de hielo. Es cierto, pero no explica todo. Hubo avisos, mucha velocidad, botes que no alcanzaban y reglas que se habían quedado viejas."
+          "escena": "c0-tempano",
+          "texto": "Seguro dijiste: un témpano de hielo. Es cierto, pero no explica todo. Hubo avisos, mucha velocidad, botes que no alcanzaban y reglas que se habían quedado viejas.",
+          "cortes": [
+            {
+              "escena": "c0-causas",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "Vamos a reconstruir esa travesía paso a paso. Tú vas a adivinar, a votar y, al final, a decidir qué habrías cambiado."
+          "escena": "c0-travesia",
+          "texto": "Vamos a reconstruir esa travesía paso a paso. Tú vas a adivinar, a votar y, al final, a decidir qué habrías cambiado.",
+          "cortes": [
+            {
+              "escena": "c0-participa",
+              "palabra": 8
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "El gigante que zarpó",
-      "escenas": {},
+      "escenas": {
+        "c1-belfast": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Para la White Star Line",
+            "lineas": [
+              "Construido",
+              "en Belfast"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "barco",
+            "palabra_dibujo": 0
+          }
+        },
+        "c1-largo": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 269,
+            "antes": "unos",
+            "unidad": "metros",
+            "rotulo": "de largo: casi tres canchas de fútbol"
+          }
+        },
+        "c1-flote": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:RMS Titanic 3.jpg",
+            "lado": "derecha",
+            "pie": "El Titanic en Southampton, 1912",
+            "insignia": "Al entrar en servicio",
+            "titulo": "El mayor a flote",
+            "texto": "46.329 toneladas de registro bruto",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0,
+              "texto": 0.3
+            }
+          }
+        },
+        "c1-zarpa": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Zarpa de",
+              "Southampton"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Abril",
+              "numero": "10",
+              "abajo": "1912",
+              "lado": "derecha",
+              "en": 0
+            }
+          }
+        },
+        "c1-ruta": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Rumbo a Nueva York",
+            "hitos": [
+              {
+                "anio": "Salida",
+                "texto": "Southampton, Inglaterra"
+              },
+              {
+                "anio": "Escala",
+                "texto": "Cherburgo, Francia"
+              },
+              {
+                "anio": "Escala",
+                "texto": "Queenstown, Irlanda",
+                "palabra": "Irlanda"
+              },
+              {
+                "anio": "Destino",
+                "texto": "Nueva York",
+                "palabra": "Nueva"
+              }
+            ]
+          }
+        },
+        "c1-abordo": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 2200,
+            "antes": "unas",
+            "rotulo": "personas entre pasajeros y tripulantes"
+          }
+        },
+        "c1-compartimentos": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "El casco",
+            "lineas": [
+              "16",
+              "compartimentos"
+            ],
+            "resalta": 0,
+            "todo_al_inicio": true,
+            "dibujo": "barco",
+            "palabra_dibujo": 0
+          }
+        },
+        "c1-puertas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Puertas que se cerraban",
+            "fichas": [
+              {
+                "texto": "Cerrar las puertas",
+                "dibujo": "esclusa",
+                "en": 0
+              },
+              {
+                "texto": "Aislar el agua",
+                "dibujo": "lluvia",
+                "palabra": "aislar",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-cuatro": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 4,
+            "contar": false,
+            "antes": "con los primeros",
+            "unidad": "inundados",
+            "rotulo": "todavía podía seguir a flote"
+          }
+        },
+        "c1-detalle": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Pero había un detalle",
+            "lineas": [
+              "Las paredes",
+              "no llegaban",
+              "hasta arriba"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true,
+            "dibujo": "esclusa",
+            "palabra_dibujo": 0
+          }
+        },
+        "c1-rebose": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "más agua",
+                "palabra": "Con"
+              },
+              {
+                "texto": "proa abajo",
+                "palabra": "proa"
+              },
+              {
+                "texto": "rebosa",
+                "palabra": "pasar"
+              }
+            ]
+          }
+        },
+        "c1-afirmacion": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "En 1912 se prometía, sin ningún matiz, que el Titanic era imposible de hundir",
+            "medallon": false,
+            "autor": "¿Mito o realidad?",
+            "fuente": "Afirmación para votar"
+          }
+        },
+        "c1-vota": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Vota ahora",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "balanza",
+                "en": 0
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "documento",
+                "en": 0
+              }
+            ]
+          }
+        },
+        "c1-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Veredicto",
+            "lineas": [
+              "Mito,",
+              "con matiz"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "balanza",
+            "palabra_dibujo": 0
+          }
+        },
+        "c1-revista": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Prácticamente insumergible",
+            "medallon": false,
+            "autor": "The Shipbuilder",
+            "fuente": "Revista especializada, 1911 (traducción)"
+          }
+        },
+        "c1-palabra": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "La fama creció",
+            "lineas": [
+              "Se perdió el",
+              "«prácticamente»"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "documento",
+            "palabra_dibujo": 0
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
-          "texto": "El Titanic se construyó en Belfast para la naviera White Star Line. Medía unos 269 metros de largo, casi tres canchas de fútbol puestas en fila. Cuando entró en servicio, era el barco más grande a flote."
+          "escena": "c1-belfast",
+          "texto": "El Titanic se construyó en Belfast para la naviera White Star Line. Medía unos 269 metros de largo, casi tres canchas de fútbol puestas en fila. Cuando entró en servicio, era el barco más grande a flote.",
+          "cortes": [
+            {
+              "escena": "c1-largo",
+              "palabra": 12
+            },
+            {
+              "escena": "c1-flote",
+              "palabra": 26
+            }
+          ]
         },
         {
           "id": "f6",
-          "texto": "Zarpó de Southampton, en Inglaterra, el 10 de abril de 1912. Hizo escala en Francia y en Irlanda, y puso rumbo a Nueva York con unas 2.200 personas entre pasajeros y tripulantes."
+          "escena": "c1-zarpa",
+          "texto": "Zarpó de Southampton, en Inglaterra, el 10 de abril de 1912. Hizo escala en Francia y en Irlanda, y puso rumbo a Nueva York con unas 2.200 personas entre pasajeros y tripulantes.",
+          "cortes": [
+            {
+              "escena": "c1-ruta",
+              "palabra": 11
+            },
+            {
+              "escena": "c1-abordo",
+              "palabra": 24
+            }
+          ]
         },
         {
           "id": "f7",
-          "texto": "Su casco estaba dividido en 16 compartimentos, con puertas que podían cerrarse para aislar el agua. Podía seguir a flote incluso con los cuatro primeros inundados."
+          "escena": "c1-compartimentos",
+          "texto": "Su casco estaba dividido en 16 compartimentos, con puertas que podían cerrarse para aislar el agua. Podía seguir a flote incluso con los cuatro primeros inundados.",
+          "cortes": [
+            {
+              "escena": "c1-puertas",
+              "palabra": 7
+            },
+            {
+              "escena": "c1-cuatro",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f7b",
-          "texto": "Pero había un detalle: las paredes que separaban esos compartimentos no subían hasta lo más alto. Con demasiada agua adelante, la proa se inclinaría y el agua podría pasar de uno al siguiente."
+          "escena": "c1-detalle",
+          "texto": "Pero había un detalle: las paredes que separaban esos compartimentos no subían hasta lo más alto. Con demasiada agua adelante, la proa se inclinaría y el agua podría pasar de uno al siguiente.",
+          "cortes": [
+            {
+              "escena": "c1-rebose",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f8",
+          "escena": "c1-afirmacion",
           "texto": "¿Mito o realidad? «En 1912 se prometía, sin ningún matiz, que el Titanic era imposible de hundir.» Vota ahora.",
+          "cortes": [
+            {
+              "escena": "c1-vota",
+              "palabra": 17
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f9",
-          "texto": "Mito, con matiz. En 1911 una revista especializada dijo que era «prácticamente» insumergible. Esa palabra, prácticamente, se fue perdiendo mientras la fama crecía."
+          "escena": "c1-veredicto",
+          "texto": "Mito, con matiz. En 1911 una revista especializada dijo que era «prácticamente» insumergible. Esa palabra, prácticamente, se fue perdiendo mientras la fama crecía.",
+          "cortes": [
+            {
+              "escena": "c1-revista",
+              "palabra": 6
+            },
+            {
+              "escena": "c1-palabra",
+              "palabra": 15
+            }
+          ]
         }
       ]
     },
     {
       "id": "c2",
       "titulo": "Los avisos de hielo",
-      "escenas": {},
+      "escenas": {
+        "c2-avisos": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Por radio, desde otros barcos",
+            "lineas": [
+              "Avisos de",
+              "hielo"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Abril",
+              "numero": "14",
+              "abajo": "1912",
+              "lado": "izquierda",
+              "en": 0
+            }
+          }
+        },
+        "c2-zona": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Titanic iceberg.jpg",
+            "lado": "derecha",
+            "pie": "Se sospecha que este fue el témpano",
+            "insignia": "En la zona",
+            "titulo": "Témpanos",
+            "texto": "Y campos de hielo",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0,
+              "texto": "campos"
+            }
+          }
+        },
+        "c2-puente": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "phillips",
+              "pose": "senalar"
+            },
+            "derecha": {
+              "personaje": "smith",
+              "pose": "brazos-cruzados"
+            }
+          }
+        },
+        "c2-phillips": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "phillips",
+            "anios": "Abril 1912",
+            "pose": "saludar",
+            "rol": "Operador de radio",
+            "palabra_rol": 0.2
+          }
+        },
+        "c2-mensajes": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que pasaba por la radio",
+            "fichas": [
+              {
+                "texto": "Avisos de hielo",
+                "dibujo": "montana",
+                "en": 0
+              },
+              {
+                "texto": "Mensajes de pasajeros",
+                "dibujo": "documento",
+                "palabra": "mensajes"
+              },
+              {
+                "texto": "Sin sistema de seguridad",
+                "dibujo": "balanza",
+                "palabra": "todavía",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Adivina",
+            "lineas": [
+              "¿A qué",
+              "velocidad iba?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "reloj",
+            "palabra_dibujo": 0
+          }
+        },
+        "c2-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Elige una",
+            "fichas": [
+              {
+                "texto": "Casi detenido",
+                "dibujo": "reloj",
+                "en": 0
+              },
+              {
+                "texto": "A media marcha",
+                "dibujo": "balanza",
+                "palabra": "media"
+              },
+              {
+                "texto": "Muy rápido",
+                "dibujo": "barco",
+                "palabra": "muy"
+              }
+            ]
+          }
+        },
+        "c2-nudos": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 40,
+            "antes": "unos",
+            "unidad": "km/h",
+            "rotulo": "más de 20 nudos, cerca de su máximo"
+          }
+        },
+        "c2-masa": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Difícil de esquivar",
+            "fichas": [
+              {
+                "texto": "Una masa enorme",
+                "dibujo": "barco",
+                "en": 0
+              },
+              {
+                "texto": "Casi a toda marcha",
+                "dibujo": "reloj",
+                "en": 0.3
+              },
+              {
+                "texto": "Último momento",
+                "dibujo": "montana",
+                "palabra": "momento",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-hora": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "11:40",
+              "de la noche"
+            ],
+            "resalta": 0,
+            "todo_al_inicio": true,
+            "dibujo": "reloj",
+            "palabra_dibujo": 0
+          }
+        },
+        "c2-fleet": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "fleet",
+            "anios": "Abril 1912",
+            "pose": "senalar",
+            "rol": "Vigía de guardia",
+            "palabra_rol": 0.3
+          }
+        },
+        "c2-choque": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "alarma",
+                "palabra": "El"
+              },
+              {
+                "texto": "maniobra",
+                "palabra": "apartarse"
+              },
+              {
+                "texto": "choque",
+                "palabra": "chocó"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f10",
-          "texto": "El 14 de abril, otros barcos enviaron por radio varios avisos: había témpanos y campos de hielo en la zona. Algunos llegaron al puente; otros nunca se entregaron al capitán, Edward Smith."
+          "escena": "c2-avisos",
+          "texto": "El 14 de abril, otros barcos enviaron por radio varios avisos: había témpanos y campos de hielo en la zona. Algunos llegaron al puente; otros nunca se entregaron al capitán, Edward Smith.",
+          "cortes": [
+            {
+              "escena": "c2-zona",
+              "palabra": 11
+            },
+            {
+              "escena": "c2-puente",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f11",
-          "texto": "Los operadores de radio, como Jack Phillips, también transmitían los mensajes personales de los pasajeros. La radio todavía no funcionaba como un sistema de seguridad organizado."
+          "escena": "c2-phillips",
+          "texto": "Los operadores de radio, como Jack Phillips, también transmitían los mensajes personales de los pasajeros. La radio todavía no funcionaba como un sistema de seguridad organizado.",
+          "cortes": [
+            {
+              "escena": "c2-mensajes",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f12",
+          "escena": "c2-adivina",
           "texto": "Adivina: con esas advertencias y en plena noche, ¿el barco iba casi detenido, a media marcha o muy rápido? Elige una.",
+          "cortes": [
+            {
+              "escena": "c2-opciones",
+              "palabra": 8
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f13",
-          "texto": "Muy rápido: a más de veinte nudos, unos 40 kilómetros por hora, cerca de su máximo. Para una masa de ese tamaño, esquivar algo a último momento era dificilísimo."
+          "escena": "c2-nudos",
+          "texto": "Muy rápido: a más de veinte nudos, unos 40 kilómetros por hora, cerca de su máximo. Para una masa de ese tamaño, esquivar algo a último momento era dificilísimo.",
+          "cortes": [
+            {
+              "escena": "c2-masa",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f14",
-          "texto": "A las 11:40 de la noche, el vigía Frederick Fleet vio el hielo justo delante y dio la alarma. El barco intentó apartarse, pero en cuestión de segundos chocó de costado contra el témpano."
+          "escena": "c2-hora",
+          "texto": "A las 11:40 de la noche, el vigía Frederick Fleet vio el hielo justo delante y dio la alarma. El barco intentó apartarse, pero en cuestión de segundos chocó de costado contra el témpano.",
+          "cortes": [
+            {
+              "escena": "c2-fleet",
+              "palabra": 8
+            },
+            {
+              "escena": "c2-choque",
+              "palabra": 19
+            }
+          ]
         }
       ]
     },
     {
       "id": "c3",
       "titulo": "Botes que no alcanzaban",
-      "escenas": {},
+      "escenas": {
+        "c3-golpe": {
+          "plantilla": "vehiculo",
+          "datos": {
+            "tipo": "barco",
+            "anio": "1912",
+            "rotulo": "El golpe",
+            "detalle": "Bajo la línea de flotación",
+            "palabras": {
+              "anio": 0,
+              "entra": 0,
+              "rotulo": 0.2,
+              "detalle": "bajo"
+            }
+          }
+        },
+        "c3-compartimentos": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "4",
+            "antes": "más de",
+            "unidad": "compartimentos",
+            "rotulo": "se llenaban de agua"
+          }
+        },
+        "c3-sin-remedio": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El hundimiento",
+              "ya no tenía",
+              "remedio"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": 0,
+            "insignia": "Más de lo que podía soportar",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-a-bordo": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 2200,
+            "antes": "unas",
+            "rotulo": "personas a bordo"
+          }
+        },
+        "c3-supuesto": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Imagina el mejor de los casos",
+            "fichas": [
+              {
+                "texto": "Todos los botes",
+                "dibujo": "barco",
+                "en": 0.02
+              },
+              {
+                "texto": "Llenos por completo",
+                "dibujo": "balanza",
+                "palabra": "llenaban"
+              }
+            ]
+          }
+        },
+        "c3-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuántas",
+              "personas",
+              "cabían?"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": 0,
+            "insignia": "Calcúlalo antes de la respuesta",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-plazas": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 1178,
+            "antes": "solo",
+            "unidad": "plazas",
+            "rotulo": "en 20 botes, llenos por completo"
+          }
+        },
+        "c3-sin-sitio": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Ni con una evacuación perfecta",
+            "fichas": [
+              {
+                "texto": "Unas 2.200 a bordo",
+                "dibujo": "barco",
+                "en": 0.02
+              },
+              {
+                "texto": "1.178 plazas",
+                "dibujo": "balanza",
+                "en": 0.12
+              },
+              {
+                "texto": "Muchísimos sin sitio",
+                "dibujo": "cruz",
+                "palabra": "muchísimos",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-ley": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El Titanic",
+              "cumplía",
+              "la ley"
+            ],
+            "resalta": 2,
+            "dibujo": "balanza",
+            "palabra_dibujo": 0,
+            "insignia": "Lo increíble",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-reglas": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Reglas viejas para barcos nuevos",
+            "actual": 0,
+            "palabra_actual": "1894",
+            "hitos": [
+              {
+                "anio": "1894",
+                "texto": "Reglas de botes sin actualizar desde entonces"
+              },
+              {
+                "anio": "1911",
+                "texto": "La prensa lo llama «prácticamente» insumergible"
+              },
+              {
+                "anio": "1912",
+                "texto": "El Titanic zarpa con 20 botes"
+              }
+            ]
+          }
+        },
+        "c3-exigidos": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Barcos de más de 10.000 toneladas",
+            "barras": true,
+            "cifras": [
+              {
+                "valor": 16,
+                "unidad": "botes",
+                "rotulo": "Lo que exigía la ley",
+                "en": 0.02,
+                "resalta": true
+              },
+              {
+                "valor": 20,
+                "unidad": "botes",
+                "rotulo": "Los que llevaba el Titanic",
+                "en": 0.4
+              }
+            ]
+          }
+        },
+        "c3-toneladas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Pasaba de",
+              "46.000",
+              "toneladas"
+            ],
+            "resalta": 1,
+            "dibujo": "barco",
+            "palabra_dibujo": 0,
+            "todo_al_inicio": true
+          }
+        },
+        "c3-radio": {
+          "plantilla": "personaje",
+          "datos": {
+            "anios": "1912",
+            "personaje": "phillips",
+            "pose": "pensar",
+            "rol": "Pedía auxilio por radio",
+            "palabra_rol": 0.2
+          }
+        },
+        "c3-cohetes": {
+          "plantilla": "vehiculo",
+          "datos": {
+            "tipo": "barco",
+            "anio": "1912",
+            "rotulo": "Cohetes de señal",
+            "detalle": "Para llamar a un barco cercano",
+            "palabras": {
+              "anio": 0,
+              "entra": 0,
+              "rotulo": "cohetes",
+              "detalle": 0.4
+            }
+          }
+        },
+        "c3-orden": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Primero,",
+              "mujeres",
+              "y niños"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": 0,
+            "insignia": "La orden en los botes",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-primer-bote": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "El primer bote, a las 00:45",
+            "barras": true,
+            "cifras": [
+              {
+                "valor": 65,
+                "unidad": "puestos",
+                "rotulo": "Lo que cabía",
+                "en": 0.02
+              },
+              {
+                "valor": 28,
+                "unidad": "puestos",
+                "rotulo": "Ocupados, más o menos",
+                "palabra": "botes",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-confusion": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Una evacuación con fallas",
+            "fichas": [
+              {
+                "texto": "Confusión",
+                "dibujo": "derrumbe",
+                "en": 0.02,
+                "resalta": true
+              },
+              {
+                "texto": "Tripulación poco preparada",
+                "dibujo": "documento",
+                "palabra": "tripulación"
+              }
+            ]
+          }
+        },
+        "c3-hora": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "2:20 a. m.",
+              "se hundió"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Abril",
+              "numero": "15",
+              "abajo": "1912",
+              "lado": "derecha",
+              "en": 0
+            }
+          }
+        },
+        "c3-agua": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "-2",
+            "antes": "agua a unos",
+            "unidad": "°C",
+            "rotulo": "muy pocas posibilidades de resistir"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f15",
-          "texto": "El golpe abrió el casco bajo la línea de flotación y el agua entró en más de cuatro compartimentos. Era más de lo que el diseño podía soportar: el hundimiento ya no tenía remedio."
+          "escena": "c3-golpe",
+          "texto": "El golpe abrió el casco bajo la línea de flotación y el agua entró en más de cuatro compartimentos. Era más de lo que el diseño podía soportar: el hundimiento ya no tenía remedio.",
+          "cortes": [
+            {
+              "escena": "c3-compartimentos",
+              "palabra": 12
+            },
+            {
+              "escena": "c3-sin-remedio",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f16",
+          "escena": "c3-a-bordo",
           "texto": "Ahora una cifra. Había unas 2.200 personas a bordo. Si todos los botes salvavidas se llenaban por completo, ¿cuántas cabían? Calcúlalo.",
+          "cortes": [
+            {
+              "escena": "c3-supuesto",
+              "palabra": 9
+            },
+            {
+              "escena": "c3-adivina",
+              "palabra": 18
+            }
+          ],
           "interaccion": "revela-cifra",
           "pausa_despues": 3
         },
         {
           "id": "f17",
-          "texto": "Solo 1.178. Eran 20 botes, y cabía apenas alrededor de la mitad de la gente. Aun con una evacuación perfecta, muchísimos se habrían quedado sin sitio."
+          "escena": "c3-plazas",
+          "texto": "Solo 1.178. Eran 20 botes, y cabía apenas alrededor de la mitad de la gente. Aun con una evacuación perfecta, muchísimos se habrían quedado sin sitio.",
+          "cortes": [
+            {
+              "escena": "c3-sin-sitio",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f18",
-          "texto": "Lo increíble es que el Titanic cumplía la ley. Las reglas británicas, sin actualizar desde 1894, exigían apenas 16 botes a cualquier barco de más de 10.000 toneladas. Este pasaba de las 46.000."
+          "escena": "c3-ley",
+          "texto": "Lo increíble es que el Titanic cumplía la ley. Las reglas británicas, sin actualizar desde 1894, exigían apenas 16 botes a cualquier barco de más de 10.000 toneladas. Este pasaba de las 46.000.",
+          "cortes": [
+            {
+              "escena": "c3-reglas",
+              "palabra": 9
+            },
+            {
+              "escena": "c3-exigidos",
+              "palabra": 16
+            },
+            {
+              "escena": "c3-toneladas",
+              "palabra": 28
+            }
+          ]
         },
         {
           "id": "f18b",
-          "texto": "Mientras tanto, la radio pedía auxilio y desde la cubierta se lanzaban cohetes para llamar la atención de cualquier barco cercano. La orden en los botes era dar prioridad a mujeres y niños."
+          "escena": "c3-radio",
+          "texto": "Mientras tanto, la radio pedía auxilio y desde la cubierta se lanzaban cohetes para llamar la atención de cualquier barco cercano. La orden en los botes era dar prioridad a mujeres y niños.",
+          "cortes": [
+            {
+              "escena": "c3-cohetes",
+              "palabra": 12
+            },
+            {
+              "escena": "c3-orden",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f19",
-          "texto": "Y la evacuación no fue perfecta. Muchos botes bajaron con puestos vacíos, en medio de la confusión y de una tripulación poco preparada para algo así."
+          "escena": "c3-primer-bote",
+          "texto": "Y la evacuación no fue perfecta. Muchos botes bajaron con puestos vacíos, en medio de la confusión y de una tripulación poco preparada para algo así.",
+          "cortes": [
+            {
+              "escena": "c3-confusion",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f20",
-          "texto": "A las 2:20 de la madrugada, el barco se hundió. Quienes quedaron en el agua helada tenían muy pocas posibilidades de resistir."
+          "escena": "c3-hora",
+          "texto": "A las 2:20 de la madrugada, el barco se hundió. Quienes quedaron en el agua helada tenían muy pocas posibilidades de resistir.",
+          "cortes": [
+            {
+              "escena": "c3-agua",
+              "palabra": 10
+            }
+          ]
         }
       ]
     },
     {
       "id": "c4",
       "titulo": "El barco que no llegó",
-      "escenas": {},
+      "escenas": {
+        "c4-californian": {
+          "plantilla": "vehiculo",
+          "datos": {
+            "tipo": "barco",
+            "anio": "1912",
+            "rotulo": "El Californian",
+            "detalle": "Detenido por el hielo",
+            "palabras": {
+              "anio": 0.1,
+              "entra": 0,
+              "rotulo": 0.2,
+              "detalle": "detenido"
+            }
+          }
+        },
+        "c4-radio-apagada": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La radio,",
+              "apagada"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": 0,
+            "insignia": "Antes del choque",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-vieron": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Desde el Californian",
+            "fichas": [
+              {
+                "texto": "Vieron cohetes",
+                "dibujo": "barco",
+                "en": 0.02
+              },
+              {
+                "texto": "No acudió",
+                "dibujo": "cruz",
+                "palabra": "acudió",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-discute": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿A cuántos",
+              "pudo salvar?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": 0,
+            "insignia": "Todavía se discute",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-carpathia": {
+          "plantilla": "vehiculo",
+          "datos": {
+            "tipo": "barco",
+            "anio": "1912",
+            "rotulo": "El Carpathia",
+            "detalle": "El que sí corrió",
+            "palabras": {
+              "anio": 0.1,
+              "entra": 0,
+              "rotulo": 0.2,
+              "detalle": "Estaba"
+            }
+          }
+        },
+        "c4-distancia": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 58,
+            "antes": "a unas",
+            "unidad": "millas",
+            "rotulo": "estaba el Carpathia, entre hielo"
+          }
+        },
+        "c4-rescate": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Hacia las 4",
+              "empieza",
+              "el rescate"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": 0,
+            "insignia": "El Titanic ya no estaba",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-rescatados": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 700,
+            "antes": "unas",
+            "rotulo": "personas rescatadas",
+            "contar": false
+          }
+        },
+        "c4-rostron": {
+          "plantilla": "personaje",
+          "datos": {
+            "anios": "1912",
+            "nombre": "Arthur Rostron",
+            "rol": "Capitán del Carpathia",
+            "piel": "#e2b48c",
+            "pelo": "#6b4a32",
+            "peinado": "corto",
+            "barba": "ninguna",
+            "sombrero": "kepis",
+            "ropa": "#1f2a3a",
+            "detalle": "#c9a256",
+            "cuello": "corbata",
+            "expresion": "serio",
+            "pose": "saludar",
+            "palabra_rol": 0.3
+          }
+        },
+        "c4-nueva-york": {
+          "plantilla": "vehiculo",
+          "datos": {
+            "tipo": "barco",
+            "anio": "18 abril",
+            "rotulo": "Nueva York",
+            "detalle": "Llegan los sobrevivientes",
+            "palabras": {
+              "anio": 0.1,
+              "entra": 0,
+              "rotulo": 0.2,
+              "detalle": 0.8
+            }
+          }
+        },
+        "c4-repaso": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuándo zarpó",
+              "y cuándo",
+              "se hundió?"
+            ],
+            "resalta": 2,
+            "dibujo": "calendario",
+            "palabra_dibujo": 0,
+            "insignia": "Primer repaso",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-fechas": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "El primer y único viaje",
+            "actual": 2,
+            "palabra_actual": "hundió",
+            "hitos": [
+              {
+                "anio": "10 abril",
+                "texto": "Zarpa de Southampton"
+              },
+              {
+                "anio": "14 abril",
+                "texto": "Choca con el témpano"
+              },
+              {
+                "anio": "15 abril",
+                "texto": "Se hunde en la madrugada"
+              }
+            ]
+          }
+        },
+        "c4-semana": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Ni una",
+              "semana",
+              "de viaje"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": 0,
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f21",
-          "texto": "Había otro barco relativamente cerca: el Californian, detenido por el hielo. Su operador de radio había apagado el equipo y se había ido a dormir antes del choque."
+          "escena": "c4-californian",
+          "texto": "Había otro barco relativamente cerca: el Californian, detenido por el hielo. Su operador de radio había apagado el equipo y se había ido a dormir antes del choque.",
+          "cortes": [
+            {
+              "escena": "c4-radio-apagada",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f22",
-          "texto": "Desde su cubierta se vieron cohetes en la noche, pero el barco no acudió. Cuánta gente pudo haber salvado es algo que todavía se discute."
+          "escena": "c4-vieron",
+          "texto": "Desde su cubierta se vieron cohetes en la noche, pero el barco no acudió. Cuánta gente pudo haber salvado es algo que todavía se discute.",
+          "cortes": [
+            {
+              "escena": "c4-discute",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f23",
-          "texto": "Quien sí corrió fue el Carpathia. Estaba mucho más lejos, avanzó entre el hielo y llegó cuando el Titanic ya no estaba. Hacia las cuatro de la mañana empezó a recoger botes y rescató a unas 700 personas."
+          "escena": "c4-carpathia",
+          "texto": "Quien sí corrió fue el Carpathia. Estaba mucho más lejos, avanzó entre el hielo y llegó cuando el Titanic ya no estaba. Hacia las cuatro de la mañana empezó a recoger botes y rescató a unas 700 personas.",
+          "cortes": [
+            {
+              "escena": "c4-distancia",
+              "palabra": 10
+            },
+            {
+              "escena": "c4-rescate",
+              "palabra": 22
+            },
+            {
+              "escena": "c4-rescatados",
+              "palabra": 32
+            }
+          ]
         },
         {
           "id": "f23b",
-          "texto": "Su capitán, Arthur Rostron, fue reconocido después por el Senado de Estados Unidos. El Carpathia llegó con los sobrevivientes a Nueva York el 18 de abril."
+          "escena": "c4-rostron",
+          "texto": "Su capitán, Arthur Rostron, fue reconocido después por el Senado de Estados Unidos. El Carpathia llegó con los sobrevivientes a Nueva York el 18 de abril.",
+          "cortes": [
+            {
+              "escena": "c4-nueva-york",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f24",
+          "escena": "c4-repaso",
           "texto": "Primer repaso: ¿qué día zarpó el Titanic y qué día se hundió? Respóndelo en voz alta.",
           "interaccion": "repaso",
           "pausa_despues": 3
         },
         {
           "id": "f25",
-          "texto": "Zarpó el 10 de abril y se hundió en la madrugada del 15. Su primer viaje no alcanzó a durar una semana."
+          "escena": "c4-fechas",
+          "texto": "Zarpó el 10 de abril y se hundió en la madrugada del 15. Su primer viaje no alcanzó a durar una semana.",
+          "cortes": [
+            {
+              "escena": "c4-semana",
+              "palabra": 13
+            }
+          ]
         }
       ]
     },
     {
       "id": "c5",
       "titulo": "Lo que cambió después",
-      "escenas": {},
+      "escenas": {
+        "c5-dos-paises": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Hubo dos investigaciones",
+            "fichas": [
+              {
+                "texto": "Estados Unidos",
+                "dibujo": "documento",
+                "en": 0.02
+              },
+              {
+                "texto": "Reino Unido",
+                "dibujo": "documento",
+                "en": 0.15
+              }
+            ]
+          }
+        },
+        "c5-velocidad": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Velocidad",
+              "excesiva"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": 0,
+            "insignia": "Informe británico, julio de 1912",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-reglas-viejas": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1894",
+            "antes": "reglas de botes",
+            "rotulo": "sin actualizar desde entonces"
+          }
+        },
+        "c5-reproche": {
+          "plantilla": "vehiculo",
+          "datos": {
+            "tipo": "barco",
+            "anio": "1912",
+            "rotulo": "El Californian",
+            "detalle": "El Senado le reprochó no ayudar",
+            "palabras": {
+              "anio": 0,
+              "entra": 0,
+              "rotulo": "Californian",
+              "detalle": 0.2
+            }
+          }
+        },
+        "c5-ley-radio": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una ley",
+              "para la radio"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": 0,
+            "insignia": "Estados Unidos, 1912",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-convencion": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Convención internacional de 1914",
+            "fichas": [
+              {
+                "texto": "Botes para todos",
+                "dibujo": "barco",
+                "en": 0.02
+              },
+              {
+                "texto": "Escucha permanente",
+                "dibujo": "reloj",
+                "palabra": "escucha",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-guerra": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No entró",
+              "en vigor,",
+              "marcó camino"
+            ],
+            "resalta": 2,
+            "dibujo": "canon",
+            "palabra_dibujo": 0,
+            "insignia": "Primera Guerra Mundial",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-patrulla": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Titanic iceberg.jpg",
+            "pie": "Se sospecha que fue el del choque (1912)",
+            "insignia": "Atlántico Norte",
+            "titulo": "Patrulla Internacional del Hielo",
+            "texto": "Vigila los témpanos y avisa a los barcos",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0.2,
+              "texto": "vigila"
+            }
+          }
+        },
+        "c5-73": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 73,
+            "unidad": "años",
+            "rotulo": "tardaron en aparecer los restos",
+            "contar": false
+          }
+        },
+        "c5-fecha": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Un equipo",
+              "francés y",
+              "de EE. UU."
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Sept.",
+              "numero": "1",
+              "abajo": "1985",
+              "lado": "derecha",
+              "en": 0
+            }
+          }
+        },
+        "c5-equipo": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "nombre": "Jean-Louis Michel",
+              "rol": "Del equipo francés",
+              "piel": "#e2b48c",
+              "pelo": "#3a2a1e",
+              "peinado": "corto",
+              "barba": "ninguna",
+              "ropa": "#2e4a63",
+              "detalle": "#d8d2c4",
+              "cuello": "ninguno",
+              "expresion": "sonrisa",
+              "pose": "senalar"
+            },
+            "derecha": {
+              "personaje": "ballard",
+              "rol": "Oceanógrafo estadounidense",
+              "pose": "jarras"
+            }
+          }
+        },
+        "c5-profundidad": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 3800,
+            "antes": "a unos",
+            "unidad": "metros",
+            "rotulo": "de profundidad"
+          }
+        },
+        "c5-restos": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Titanic wreck bow.jpg",
+            "pie": "La proa en el fondo del mar (2004)",
+            "insignia": "Los restos",
+            "titulo": "El barco, partido",
+            "texto": "La proa, separada de la popa",
+            "palabras": {
+              "foto": 0,
+              "titulo": 0.2,
+              "texto": "proa"
+            }
+          }
+        },
+        "c5-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Entonces,",
+              "¿por qué",
+              "se hundió?"
+            ],
+            "resalta": 2,
+            "dibujo": "barco",
+            "palabra_dibujo": 0,
+            "todo_al_inicio": true
+          }
+        },
+        "c5-causas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "No fue solo una cosa",
+            "fichas": [
+              {
+                "texto": "Hielo",
+                "dibujo": "montana",
+                "en": 0.02
+              },
+              {
+                "texto": "Velocidad",
+                "dibujo": "reloj",
+                "palabra": "velocidad"
+              },
+              {
+                "texto": "Avisos mal atendidos",
+                "dibujo": "documento",
+                "palabra": "avisos"
+              },
+              {
+                "texto": "Confianza de sobra",
+                "dibujo": "balanza",
+                "palabra": "confianza"
+              }
+            ]
+          }
+        },
+        "c5-sin-sitio": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "No había sitio en los botes",
+            "barras": true,
+            "cifras": [
+              {
+                "valor": 2200,
+                "unidad": "personas",
+                "rotulo": "A bordo, más o menos",
+                "en": 0
+              },
+              {
+                "valor": 1178,
+                "unidad": "personas",
+                "rotulo": "Cabían en los botes",
+                "en": 0.15,
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-te-toca": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Qué cosa habrías cambiado?",
+            "fichas": [
+              {
+                "texto": "La velocidad",
+                "dibujo": "reloj",
+                "en": 0.02
+              },
+              {
+                "texto": "Los botes",
+                "dibujo": "barco",
+                "en": 0.2
+              },
+              {
+                "texto": "La radio",
+                "dibujo": "documento",
+                "en": 0.4
+              }
+            ]
+          }
+        },
+        "c5-comenta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Escríbelo en",
+              "los comentarios"
+            ],
+            "resalta": 1,
+            "dibujo": "pluma",
+            "palabra_dibujo": 0,
+            "insignia": "Cuenta por qué y suscríbete",
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f26",
-          "texto": "Hubo investigaciones en Estados Unidos y en el Reino Unido. La británica concluyó que el choque se debió a la velocidad excesiva, y criticó que las reglas de botes no se hubieran actualizado. La estadounidense reprochó al Californian no haber ayudado."
+          "escena": "c5-dos-paises",
+          "texto": "Hubo investigaciones en Estados Unidos y en el Reino Unido. La británica concluyó que el choque se debió a la velocidad excesiva, y criticó que las reglas de botes no se hubieran actualizado. La estadounidense reprochó al Californian no haber ayudado.",
+          "cortes": [
+            {
+              "escena": "c5-velocidad",
+              "palabra": 10
+            },
+            {
+              "escena": "c5-reglas-viejas",
+              "palabra": 22
+            },
+            {
+              "escena": "c5-reproche",
+              "palabra": 33
+            }
+          ]
         },
         {
           "id": "f27",
-          "texto": "Estados Unidos aprobó una ley sobre la radio, y en 1914 una convención internacional pidió botes para todos y escucha permanente. La guerra impidió que entrara en vigor, pero marcó el camino."
+          "escena": "c5-ley-radio",
+          "texto": "Estados Unidos aprobó una ley sobre la radio, y en 1914 una convención internacional pidió botes para todos y escucha permanente. La guerra impidió que entrara en vigor, pero marcó el camino.",
+          "cortes": [
+            {
+              "escena": "c5-convencion",
+              "palabra": 8
+            },
+            {
+              "escena": "c5-guerra",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f28",
+          "escena": "c5-patrulla",
           "texto": "También nació la Patrulla Internacional del Hielo, que desde entonces vigila los témpanos del Atlántico Norte para avisar a los barcos."
         },
         {
           "id": "f29",
-          "texto": "Y los restos tardaron 73 años en aparecer. El 1 de septiembre de 1985, un equipo francés y estadounidense, con Jean-Louis Michel y Robert Ballard, los encontraron a unos 3.800 metros de profundidad. El barco estaba partido, con la proa separada de la popa."
+          "escena": "c5-73",
+          "texto": "Y los restos tardaron 73 años en aparecer. El 1 de septiembre de 1985, un equipo francés y estadounidense, con Jean-Louis Michel y Robert Ballard, los encontraron a unos 3.800 metros de profundidad. El barco estaba partido, con la proa separada de la popa.",
+          "cortes": [
+            {
+              "escena": "c5-fecha",
+              "palabra": 8
+            },
+            {
+              "escena": "c5-equipo",
+              "palabra": 19
+            },
+            {
+              "escena": "c5-profundidad",
+              "palabra": 25
+            },
+            {
+              "escena": "c5-restos",
+              "palabra": 33
+            }
+          ]
         },
         {
           "id": "f30",
-          "texto": "Entonces, ¿por qué se hundió? Por el hielo, sí, pero con velocidad, avisos mal atendidos y confianza de sobra. Y murieron tantos porque no había sitio en los botes."
+          "escena": "c5-pregunta",
+          "texto": "Entonces, ¿por qué se hundió? Por el hielo, sí, pero con velocidad, avisos mal atendidos y confianza de sobra. Y murieron tantos porque no había sitio en los botes.",
+          "cortes": [
+            {
+              "escena": "c5-causas",
+              "palabra": 5
+            },
+            {
+              "escena": "c5-sin-sitio",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f31",
+          "escena": "c5-te-toca",
           "texto": "Te toca: si hubieras podido cambiar una sola cosa, ¿la velocidad, los botes o la radio? Escríbelo en los comentarios y cuenta por qué. Y suscríbete para más historias con fuentes.",
+          "cortes": [
+            {
+              "escena": "c5-comenta",
+              "palabra": 16
+            }
+          ],
           "interaccion": "comentar"
         }
       ]

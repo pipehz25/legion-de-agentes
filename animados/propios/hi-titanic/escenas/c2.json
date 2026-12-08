@@ -1,0 +1,259 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-avisos": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Por radio, desde otros barcos",
+        "lineas": [
+          "Avisos de",
+          "hielo"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true,
+        "calendario": {
+          "arriba": "Abril",
+          "numero": "14",
+          "abajo": "1912",
+          "lado": "izquierda",
+          "en": 0
+        }
+      }
+    },
+    "c2-zona": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Titanic iceberg.jpg",
+        "lado": "derecha",
+        "pie": "Se sospecha que este fue el témpano",
+        "insignia": "En la zona",
+        "titulo": "Témpanos",
+        "texto": "Y campos de hielo",
+        "palabras": {
+          "foto": 0,
+          "titulo": 0,
+          "texto": "campos"
+        }
+      }
+    },
+    "c2-puente": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": {
+          "personaje": "phillips",
+          "pose": "senalar"
+        },
+        "derecha": {
+          "personaje": "smith",
+          "pose": "brazos-cruzados"
+        }
+      }
+    },
+    "c2-phillips": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "phillips",
+        "anios": "Abril 1912",
+        "pose": "saludar",
+        "rol": "Operador de radio",
+        "palabra_rol": 0.2
+      }
+    },
+    "c2-mensajes": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Lo que pasaba por la radio",
+        "fichas": [
+          {
+            "texto": "Avisos de hielo",
+            "dibujo": "montana",
+            "en": 0
+          },
+          {
+            "texto": "Mensajes de pasajeros",
+            "dibujo": "documento",
+            "palabra": "mensajes"
+          },
+          {
+            "texto": "Sin sistema de seguridad",
+            "dibujo": "balanza",
+            "palabra": "todavía",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c2-adivina": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Adivina",
+        "lineas": [
+          "¿A qué",
+          "velocidad iba?"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true,
+        "dibujo": "reloj",
+        "palabra_dibujo": 0
+      }
+    },
+    "c2-opciones": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Elige una",
+        "fichas": [
+          {
+            "texto": "Casi detenido",
+            "dibujo": "reloj",
+            "en": 0
+          },
+          {
+            "texto": "A media marcha",
+            "dibujo": "balanza",
+            "palabra": "media"
+          },
+          {
+            "texto": "Muy rápido",
+            "dibujo": "barco",
+            "palabra": "muy"
+          }
+        ]
+      }
+    },
+    "c2-nudos": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 40,
+        "antes": "unos",
+        "unidad": "km/h",
+        "rotulo": "más de 20 nudos, cerca de su máximo"
+      }
+    },
+    "c2-masa": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Difícil de esquivar",
+        "fichas": [
+          {
+            "texto": "Una masa enorme",
+            "dibujo": "barco",
+            "en": 0
+          },
+          {
+            "texto": "Casi a toda marcha",
+            "dibujo": "reloj",
+            "en": 0.3
+          },
+          {
+            "texto": "Último momento",
+            "dibujo": "montana",
+            "palabra": "momento",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c2-hora": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "11:40",
+          "de la noche"
+        ],
+        "resalta": 0,
+        "todo_al_inicio": true,
+        "dibujo": "reloj",
+        "palabra_dibujo": 0
+      }
+    },
+    "c2-fleet": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "fleet",
+        "anios": "Abril 1912",
+        "pose": "senalar",
+        "rol": "Vigía de guardia",
+        "palabra_rol": 0.3
+      }
+    },
+    "c2-choque": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "alarma",
+            "palabra": "El"
+          },
+          {
+            "texto": "maniobra",
+            "palabra": "apartarse"
+          },
+          {
+            "texto": "choque",
+            "palabra": "chocó"
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f10",
+      "escena": "c2-avisos",
+      "cortes": [
+        {
+          "escena": "c2-zona",
+          "palabra": 11
+        },
+        {
+          "escena": "c2-puente",
+          "palabra": 20
+        }
+      ]
+    },
+    {
+      "id": "f11",
+      "escena": "c2-phillips",
+      "cortes": [
+        {
+          "escena": "c2-mensajes",
+          "palabra": 9
+        }
+      ]
+    },
+    {
+      "id": "f12",
+      "escena": "c2-adivina",
+      "cortes": [
+        {
+          "escena": "c2-opciones",
+          "palabra": 8
+        }
+      ]
+    },
+    {
+      "id": "f13",
+      "escena": "c2-nudos",
+      "cortes": [
+        {
+          "escena": "c2-masa",
+          "palabra": 16
+        }
+      ]
+    },
+    {
+      "id": "f14",
+      "escena": "c2-hora",
+      "cortes": [
+        {
+          "escena": "c2-fleet",
+          "palabra": 8
+        },
+        {
+          "escena": "c2-choque",
+          "palabra": 19
+        }
+      ]
+    }
+  ]
+}

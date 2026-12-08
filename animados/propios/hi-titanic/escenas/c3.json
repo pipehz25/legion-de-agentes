@@ -1,0 +1,33 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-golpe": { "plantilla": "vehiculo", "datos": { "tipo": "barco", "anio": "1912", "rotulo": "El golpe", "detalle": "Bajo la línea de flotación", "palabras": { "anio": 0, "entra": 0, "rotulo": 0.2, "detalle": "bajo" } } },
+    "c3-compartimentos": { "plantilla": "cifra", "datos": { "cifra": "4", "antes": "más de", "unidad": "compartimentos", "rotulo": "se llenaban de agua" } },
+    "c3-sin-remedio": { "plantilla": "titular", "datos": { "lineas": ["El hundimiento", "ya no tenía", "remedio"], "resalta": 2, "dibujo": "reloj", "palabra_dibujo": 0, "insignia": "Más de lo que podía soportar", "todo_al_inicio": true } },
+    "c3-a-bordo": { "plantilla": "cifra", "datos": { "valor": 2200, "antes": "unas", "rotulo": "personas a bordo" } },
+    "c3-supuesto": { "plantilla": "fichas", "datos": { "titulo": "Imagina el mejor de los casos", "fichas": [ { "texto": "Todos los botes", "dibujo": "barco", "en": 0.02 }, { "texto": "Llenos por completo", "dibujo": "balanza", "palabra": "llenaban" } ] } },
+    "c3-adivina": { "plantilla": "titular", "datos": { "lineas": ["¿Cuántas", "personas", "cabían?"], "resalta": 2, "dibujo": "reloj", "palabra_dibujo": 0, "insignia": "Calcúlalo antes de la respuesta", "todo_al_inicio": true } },
+    "c3-plazas": { "plantilla": "cifra", "datos": { "valor": 1178, "antes": "solo", "unidad": "plazas", "rotulo": "en 20 botes, llenos por completo" } },
+    "c3-sin-sitio": { "plantilla": "fichas", "datos": { "titulo": "Ni con una evacuación perfecta", "fichas": [ { "texto": "Unas 2.200 a bordo", "dibujo": "barco", "en": 0.02 }, { "texto": "1.178 plazas", "dibujo": "balanza", "en": 0.12 }, { "texto": "Muchísimos sin sitio", "dibujo": "cruz", "palabra": "muchísimos", "resalta": true } ] } },
+    "c3-ley": { "plantilla": "titular", "datos": { "lineas": ["El Titanic", "cumplía", "la ley"], "resalta": 2, "dibujo": "balanza", "palabra_dibujo": 0, "insignia": "Lo increíble", "todo_al_inicio": true } },
+    "c3-reglas": { "plantilla": "linea-tiempo", "datos": { "titulo": "Reglas viejas para barcos nuevos", "actual": 0, "palabra_actual": "1894", "hitos": [ { "anio": "1894", "texto": "Reglas de botes sin actualizar desde entonces" }, { "anio": "1911", "texto": "La prensa lo llama «prácticamente» insumergible" }, { "anio": "1912", "texto": "El Titanic zarpa con 20 botes" } ] } },
+    "c3-exigidos": { "plantilla": "cifra", "datos": { "titulo": "Barcos de más de 10.000 toneladas", "barras": true, "cifras": [ { "valor": 16, "unidad": "botes", "rotulo": "Lo que exigía la ley", "en": 0.02, "resalta": true }, { "valor": 20, "unidad": "botes", "rotulo": "Los que llevaba el Titanic", "en": 0.4 } ] } },
+    "c3-toneladas": { "plantilla": "titular", "datos": { "lineas": ["Pasaba de", "46.000", "toneladas"], "resalta": 1, "dibujo": "barco", "palabra_dibujo": 0, "todo_al_inicio": true } },
+    "c3-radio": { "plantilla": "personaje", "datos": { "anios":"1912", "personaje": "phillips", "pose": "pensar", "rol": "Pedía auxilio por radio", "palabra_rol": 0.2 } },
+    "c3-cohetes": { "plantilla": "vehiculo", "datos": { "tipo": "barco", "anio": "1912", "rotulo": "Cohetes de señal", "detalle": "Para llamar a un barco cercano", "palabras": { "anio": 0, "entra": 0, "rotulo": "cohetes", "detalle": 0.4 } } },
+    "c3-orden": { "plantilla": "titular", "datos": { "lineas": ["Primero,", "mujeres", "y niños"], "resalta": 1, "dibujo": "documento", "palabra_dibujo": 0, "insignia": "La orden en los botes", "todo_al_inicio": true } },
+    "c3-primer-bote": { "plantilla": "cifra", "datos": { "titulo": "El primer bote, a las 00:45", "barras": true, "cifras": [ { "valor": 65, "unidad": "puestos", "rotulo": "Lo que cabía", "en": 0.02 }, { "valor": 28, "unidad": "puestos", "rotulo": "Ocupados, más o menos", "palabra": "botes", "resalta": true } ] } },
+    "c3-confusion": { "plantilla": "fichas", "datos": { "titulo": "Una evacuación con fallas", "fichas": [ { "texto": "Confusión", "dibujo": "derrumbe", "en": 0.02, "resalta": true }, { "texto": "Tripulación poco preparada", "dibujo": "documento", "palabra": "tripulación" } ] } },
+    "c3-hora": { "plantilla": "titular", "datos": { "lineas": ["2:20 a. m.", "se hundió"], "resalta": 1, "todo_al_inicio": true, "calendario": { "arriba": "Abril", "numero": "15", "abajo": "1912", "lado": "derecha", "en": 0 } } },
+    "c3-agua": { "plantilla": "cifra", "datos": { "cifra": "-2", "antes": "agua a unos", "unidad": "°C", "rotulo": "muy pocas posibilidades de resistir" } }
+  },
+  "frases": [
+    { "id": "f15", "escena": "c3-golpe", "cortes": [ { "escena": "c3-compartimentos", "palabra": 12 }, { "escena": "c3-sin-remedio", "palabra": 19 } ] },
+    { "id": "f16", "escena": "c3-a-bordo", "cortes": [ { "escena": "c3-supuesto", "palabra": 9 }, { "escena": "c3-adivina", "palabra": 18 } ] },
+    { "id": "f17", "escena": "c3-plazas", "cortes": [ { "escena": "c3-sin-sitio", "palabra": 15 } ] },
+    { "id": "f18", "escena": "c3-ley", "cortes": [ { "escena": "c3-reglas", "palabra": 9 }, { "escena": "c3-exigidos", "palabra": 16 }, { "escena": "c3-toneladas", "palabra": 28 } ] },
+    { "id": "f18b", "escena": "c3-radio", "cortes": [ { "escena": "c3-cohetes", "palabra": 12 }, { "escena": "c3-orden", "palabra": 21 } ] },
+    { "id": "f19", "escena": "c3-primer-bote", "cortes": [ { "escena": "c3-confusion", "palabra": 12 } ] },
+    { "id": "f20", "escena": "c3-hora", "cortes": [ { "escena": "c3-agua", "palabra": 10 } ] }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-californian": { "plantilla": "vehiculo", "datos": { "tipo": "barco", "anio": "1912", "rotulo": "El Californian", "detalle": "Detenido por el hielo", "palabras": {"anio":0.1,"entra":0,"rotulo":0.2,"detalle":"detenido"} } },
+    "c4-radio-apagada": { "plantilla": "titular", "datos": { "lineas": ["La radio,", "apagada"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": 0, "insignia": "Antes del choque", "todo_al_inicio": true } },
+    "c4-vieron": { "plantilla": "fichas", "datos": { "titulo": "Desde el Californian", "fichas": [ { "texto": "Vieron cohetes", "dibujo": "barco", "en": 0.02 }, { "texto": "No acudió", "dibujo": "cruz", "palabra": "acudió", "resalta": true } ] } },
+    "c4-discute": { "plantilla": "titular", "datos": { "lineas": ["¿A cuántos", "pudo salvar?"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": 0, "insignia": "Todavía se discute", "todo_al_inicio": true } },
+    "c4-carpathia": { "plantilla": "vehiculo", "datos": { "tipo": "barco", "anio": "1912", "rotulo": "El Carpathia", "detalle": "El que sí corrió", "palabras": {"anio":0.1,"entra":0,"rotulo":0.2,"detalle":"Estaba"} } },
+    "c4-distancia": { "plantilla": "cifra", "datos": { "valor": 58, "antes": "a unas", "unidad": "millas", "rotulo": "estaba el Carpathia, entre hielo" } },
+    "c4-rescate": { "plantilla": "titular", "datos": { "lineas": ["Hacia las 4", "empieza", "el rescate"], "resalta": 2, "dibujo": "reloj", "palabra_dibujo": 0, "insignia": "El Titanic ya no estaba", "todo_al_inicio": true } },
+    "c4-rescatados": { "plantilla": "cifra", "datos": { "valor": 700, "antes": "unas", "rotulo": "personas rescatadas", "contar": false } },
+    "c4-rostron": { "plantilla": "personaje", "datos": { "anios":"1912", "nombre": "Arthur Rostron", "rol": "Capitán del Carpathia", "piel": "#e2b48c", "pelo": "#6b4a32", "peinado": "corto", "barba": "ninguna", "sombrero": "kepis", "ropa": "#1f2a3a", "detalle": "#c9a256", "cuello": "corbata", "expresion": "serio", "pose": "saludar", "palabra_rol": 0.3 } },
+    "c4-nueva-york": { "plantilla": "vehiculo", "datos": { "tipo": "barco", "anio": "18 abril", "rotulo": "Nueva York", "detalle": "Llegan los sobrevivientes", "palabras": {"anio":0.1,"entra":0,"rotulo":0.2,"detalle":0.8} } },
+    "c4-repaso": { "plantilla": "titular", "datos": { "lineas": ["¿Cuándo zarpó", "y cuándo", "se hundió?"], "resalta": 2, "dibujo": "calendario", "palabra_dibujo": 0, "insignia": "Primer repaso", "todo_al_inicio": true } },
+    "c4-fechas": { "plantilla": "linea-tiempo", "datos": { "titulo": "El primer y único viaje", "actual": 2, "palabra_actual": "hundió", "hitos": [ { "anio": "10 abril", "texto": "Zarpa de Southampton" }, { "anio": "14 abril", "texto": "Choca con el témpano" }, { "anio": "15 abril", "texto": "Se hunde en la madrugada" } ] } },
+    "c4-semana": { "plantilla": "titular", "datos": { "lineas": ["Ni una", "semana", "de viaje"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": 0, "todo_al_inicio": true } }
+  },
+  "frases": [
+    { "id": "f21", "escena": "c4-californian", "cortes": [ { "escena": "c4-radio-apagada", "palabra": 11 } ] },
+    { "id": "f22", "escena": "c4-vieron", "cortes": [ { "escena": "c4-discute", "palabra": 14 } ] },
+    { "id": "f23", "escena": "c4-carpathia", "cortes": [ { "escena": "c4-distancia", "palabra": 10 }, { "escena": "c4-rescate", "palabra": 22 }, { "escena": "c4-rescatados", "palabra": 32 } ] },
+    { "id": "f23b", "escena": "c4-rostron", "cortes": [ { "escena": "c4-nueva-york", "palabra": 13 } ] },
+    { "id": "f24", "escena": "c4-repaso" },
+    { "id": "f25", "escena": "c4-fechas", "cortes": [ { "escena": "c4-semana", "palabra": 13 } ] }
+  ]
+}
