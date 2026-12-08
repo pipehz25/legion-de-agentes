@@ -20,16 +20,56 @@
   "sonido": {
     "musica": "historia-intriga",
     "efectos": [
-      { "palabra": "maldita", "efecto": "tension", "frase": "f1" },
-      { "palabra": "escalón", "efecto": "revelacion", "frase": "f8" },
-      { "palabra": "oro", "efecto": "ding", "frase": "f10" },
-      { "palabra": "firmó", "efecto": "pluma", "frase": "f17" },
-      { "palabra": "mosquito", "efecto": "tension", "frase": "f20" },
-      { "palabra": "murió", "efecto": "latido", "frase": "f22" },
-      { "palabra": "Mito", "efecto": "error", "frase": "f27" },
-      { "palabra": "setenta", "efecto": "cifra", "frase": "f31" },
-      { "palabra": "Mito", "efecto": "error", "frase": "f34" },
-      { "palabra": "máscara", "efecto": "revelacion", "frase": "f37" }
+      {
+        "palabra": "maldita",
+        "efecto": "tension",
+        "frase": "f1"
+      },
+      {
+        "palabra": "escalón",
+        "efecto": "revelacion",
+        "frase": "f8"
+      },
+      {
+        "palabra": "oro",
+        "efecto": "ding",
+        "frase": "f10"
+      },
+      {
+        "palabra": "firmó",
+        "efecto": "pluma",
+        "frase": "f17"
+      },
+      {
+        "palabra": "mosquito",
+        "efecto": "tension",
+        "frase": "f20"
+      },
+      {
+        "palabra": "murió",
+        "efecto": "latido",
+        "frase": "f22"
+      },
+      {
+        "palabra": "Mito",
+        "efecto": "error",
+        "frase": "f27"
+      },
+      {
+        "palabra": "setenta",
+        "efecto": "cifra",
+        "frase": "f31"
+      },
+      {
+        "palabra": "Mito",
+        "efecto": "error",
+        "frase": "f34"
+      },
+      {
+        "palabra": "máscara",
+        "efecto": "revelacion",
+        "frase": "f37"
+      }
     ]
   },
   "miniatura": {
@@ -271,83 +311,1757 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "todo_al_inicio": true,
+            "insignia": "Una pregunta para empezar",
+            "lineas": [
+              "¿Entrarías",
+              "a una tumba",
+              "maldita?"
+            ],
+            "resalta": 2,
+            "dibujo": "derrumbe",
+            "palabra_dibujo": "tumba"
+          }
+        },
+        "c0-voto": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Responde en voz alta",
+            "fichas": [
+              {
+                "texto": "Sí, entro",
+                "dibujo": "montana",
+                "en": 0.05
+              },
+              {
+                "texto": "Ni loco",
+                "dibujo": "cruz",
+                "en": 0.25
+              },
+              {
+                "texto": "Lo pienso un poco",
+                "dibujo": "reloj",
+                "en": 0.5,
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-1922": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Howard Carter, Lord Carnarvon and Lady Evelyn Herbert at Tutankhamen's tomb.jpg",
+            "pie": "En la entrada de la tumba, 1922",
+            "insignia": "Egipto, 1922",
+            "titulo": "Abren una tumba",
+            "texto": "La de un faraón casi olvidado",
+            "palabras": {
+              "titulo": "equipo",
+              "texto": "Egipto"
+            }
+          }
+        },
+        "c0-muerto": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "carnarvon",
+            "nombre": "El mecenas",
+            "pose": "neutral",
+            "expresion": "serio",
+            "anios": "Meses después",
+            "rol": "El que pagaba la excavación había muerto",
+            "palabra_anios": "meses",
+            "palabra_rol": "hombre"
+          }
+        },
+        "c0-culpable": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Tutankhamun's mask, Burton photograph P0744, 1922.jpg",
+            "pie": "La máscara, foto de Harry Burton",
+            "insignia": "Los periódicos",
+            "titulo": "Hallan un culpable",
+            "texto": "La maldición de Tutankamón",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "encontraron",
+              "texto": "culpable"
+            }
+          }
+        },
+        "c0-cien": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 100,
+            "unidad": "años",
+            "rotulo": "después, mucha gente aún la cree",
+            "palabra_rotulo": "mucha"
+          }
+        },
+        "c0-juegos": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Hoy te toca participar",
+            "fichas": [
+              {
+                "texto": "Adivinar",
+                "dibujo": "reloj",
+                "palabra": "adivinar"
+              },
+              {
+                "texto": "¿Mito o realidad?",
+                "dibujo": "balanza",
+                "palabra": "mito",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-arena": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Empecemos bajo la arena",
+            "lineas": [
+              "¿Cómo nació",
+              "la leyenda?"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "nació"
+          }
+        }
+      },
       "frases": [
-        { "id": "f1", "texto": "¿Entrarías a una tumba si te dijeran que está maldita? Piénsalo y respóndelo en voz alta.", "interaccion": "pregunta", "pausa_despues": 2.5 },
-        { "id": "f2", "texto": "En 1922, un equipo abrió en Egipto la tumba de un faraón casi olvidado. Pocos meses después, el hombre que pagaba la excavación estaba muerto." },
-        { "id": "f3", "texto": "Los periódicos encontraron enseguida un culpable: la maldición de Tutankamón. Cien años después, mucha gente todavía la cree." },
-        { "id": "f4", "texto": "Hoy vas a adivinar, a votar entre mito y realidad y a descubrir cómo nació la leyenda. Empecemos bajo la arena." }
+        {
+          "id": "f1",
+          "escena": "c0-pregunta",
+          "texto": "¿Entrarías a una tumba si te dijeran que está maldita? Piénsalo y respóndelo en voz alta.",
+          "cortes": [
+            {
+              "escena": "c0-voto",
+              "palabra": 10
+            }
+          ],
+          "interaccion": "pregunta",
+          "pausa_despues": 2.5
+        },
+        {
+          "id": "f2",
+          "escena": "c0-1922",
+          "texto": "En 1922, un equipo abrió en Egipto la tumba de un faraón casi olvidado. Pocos meses después, el hombre que pagaba la excavación estaba muerto.",
+          "cortes": [
+            {
+              "escena": "c0-muerto",
+              "palabra": 14
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "escena": "c0-culpable",
+          "texto": "Los periódicos encontraron enseguida un culpable: la maldición de Tutankamón. Cien años después, mucha gente todavía la cree.",
+          "cortes": [
+            {
+              "escena": "c0-cien",
+              "palabra": 10
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "escena": "c0-juegos",
+          "texto": "Hoy vas a adivinar, a votar entre mito y realidad y a descubrir cómo nació la leyenda. Empecemos bajo la arena.",
+          "cortes": [
+            {
+              "escena": "c0-arena",
+              "palabra": 13
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c1",
       "titulo": "La última temporada",
-      "escenas": {},
+      "escenas": {
+        "c1-rey": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "tutankamon",
+            "pose": "neutral",
+            "anios": "† 1323 a. C.",
+            "rol": "De los 9 a los 19 años",
+            "palabra_rol": "trono",
+            "palabra_anios": "murió"
+          }
+        },
+        "c1-siglos": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 3300,
+            "antes": "hace más de",
+            "unidad": "años",
+            "rotulo": "vivió aquel joven rey",
+            "palabra_rotulo": "tres"
+          }
+        },
+        "c1-olvido": {
+          "plantilla": "titular",
+          "datos": {
+            "todo_al_inicio": true,
+            "insignia": "Otros ocuparon el trono",
+            "lineas": [
+              "Su nombre",
+              "quedó casi",
+              "olvidado"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "ocuparon"
+          }
+        },
+        "c1-carter": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "carter",
+            "pose": "jarras",
+            "anios": "Desde 1907",
+            "rol": "Excavaba en el Valle de los Reyes",
+            "palabra_rol": "excavaba"
+          }
+        },
+        "c1-socios": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "carter",
+              "pose": "senalar"
+            },
+            "derecha": {
+              "personaje": "carnarvon",
+              "pose": "neutral",
+              "expresion": "pensativo"
+            }
+          }
+        },
+        "c1-ultima": {
+          "plantilla": "titular",
+          "datos": {
+            "todo_al_inicio": true,
+            "insignia": "Los resultados no llegaban",
+            "lineas": [
+              "Una última",
+              "temporada"
+            ],
+            "resalta": 1,
+            "dibujo": "calendario",
+            "palabra_dibujo": "aceptó"
+          }
+        },
+        "c1-terreno": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Carter conocía Egipto",
+            "fichas": [
+              {
+                "texto": "Llegó muy joven",
+                "dibujo": "reloj",
+                "palabra": "llegado"
+              },
+              {
+                "texto": "Copiaba relieves",
+                "dibujo": "pluma",
+                "palabra": "copiar"
+              },
+              {
+                "texto": "Conocía el terreno",
+                "dibujo": "montana",
+                "palabra": "conocía",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Adivina antes de que lo diga",
+            "lineas": [
+              "¿Quién halló",
+              "la primera",
+              "pista?"
+            ],
+            "resalta": 2,
+            "dibujo": "derrumbe",
+            "palabra_dibujo": "pista"
+          }
+        },
+        "c1-opciones": {
+          "plantilla": "tablero",
+          "datos": {
+            "personajes": [
+              "carter",
+              "carnarvon",
+              {
+                "nombre": "Alguien más",
+                "corto": "¿Otro?",
+                "piel": "#6f6a66",
+                "pelo": "#3b3836",
+                "peinado": "corto",
+                "barba": "ninguna",
+                "sombrero": "ninguno",
+                "ropa": "#57524e",
+                "detalle": "#8d8782",
+                "cuello": "ninguno",
+                "expresion": "neutral"
+              }
+            ],
+            "papeles": [
+              {
+                "foto": "File:Howard Carter, Lord Carnarvon and Lady Evelyn Herbert at Tutankhamen's tomb.jpg",
+                "pie": "En la entrada de la tumba, 1922"
+              }
+            ],
+            "titulo": "¿Quién fue?",
+            "palabras": {
+              "personajes": "Carter",
+              "papeles": "Carter",
+              "titulo": "recuerda"
+            }
+          }
+        },
+        "c1-escalon": {
+          "plantilla": "titular",
+          "datos": {
+            "todo_al_inicio": true,
+            "insignia": "Y apareció la primera pista",
+            "lineas": [
+              "El primer",
+              "escalón"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Noviembre",
+              "numero": "4",
+              "abajo": "1922",
+              "lado": "izquierda",
+              "palabra": "cuatro"
+            }
+          }
+        },
+        "c1-aguador": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "aguador",
+            "nombre": "Hussein Abdel Rassul",
+            "pose": "saludar",
+            "anios": "1922",
+            "rol": "A este niño se le suele atribuir el hallazgo",
+            "palabra_rol": "atribuir"
+          }
+        },
+        "c1-puerta": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "La escalera bajaba",
+            "lineas": [
+              "Una puerta",
+              "sellada"
+            ],
+            "resalta": 1,
+            "dibujo": "derrumbe",
+            "palabra_dibujo": "bajaba"
+          }
+        },
+        "c1-ladrones": {
+          "plantilla": "personaje",
+          "datos": {
+            "nombre": "Los ladrones",
+            "pose": "senalar",
+            "expresion": "astuto",
+            "anios": "Antiguo",
+            "piel": "#b9825a",
+            "pelo": "#1d1512",
+            "peinado": "corto",
+            "barba": "completa",
+            "sombrero": "ninguno",
+            "ropa": "#7b6a52",
+            "detalle": "#3d3328",
+            "cuello": "ninguno",
+            "rol": "Entraron poco después del entierro",
+            "palabra_rol": "entrado"
+          }
+        },
+        "c1-escondida": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La tumba volvió a cerrarse",
+            "fichas": [
+              {
+                "texto": "Sellada otra vez",
+                "dibujo": "documento",
+                "palabra": "cerrarse"
+              },
+              {
+                "texto": "Bajo escombros",
+                "dibujo": "derrumbe",
+                "palabra": "escombros",
+                "resalta": true
+              },
+              {
+                "texto": "Chozas de obreros",
+                "dibujo": "montana",
+                "palabra": "chozas"
+              }
+            ]
+          }
+        },
+        "c1-agujero": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Carter abre un pequeño agujero",
+            "lineas": [
+              "La primera",
+              "mirada"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Noviembre",
+              "numero": "26",
+              "abajo": "1922",
+              "lado": "derecha",
+              "palabra": "veintiséis"
+            }
+          }
+        },
+        "c1-pregunta": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "carnarvon",
+              "pose": "senalar",
+              "expresion": "sorprendido"
+            },
+            "derecha": {
+              "personaje": "carter",
+              "pose": "pensar",
+              "expresion": "sorprendido"
+            }
+          }
+        },
+        "c1-cita": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "carter",
+            "expresion": "sorprendido",
+            "texto": "Sí, veo cosas maravillosas",
+            "fuente": "Según se cuenta",
+            "rol": "Mirando por el agujero"
+          }
+        },
+        "c1-cuantos": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Piensa en un número",
+            "lineas": [
+              "¿Cuántos",
+              "objetos",
+              "salieron?"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "Piensa"
+          }
+        },
+        "c1-cifra": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "La respuesta",
+            "cifras": [
+              {
+                "valor": 5398,
+                "unidad": "objetos",
+                "rotulo": "numerados",
+                "palabra": "cinco",
+                "resalta": true
+              },
+              {
+                "valor": 10,
+                "unidad": "años",
+                "rotulo": "de vaciado",
+                "palabra": "vaciar"
+              }
+            ]
+          }
+        },
+        "c1-pasos": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Pieza por pieza",
+            "fichas": [
+              {
+                "texto": "Registrar",
+                "dibujo": "pluma",
+                "palabra": "registrarla"
+              },
+              {
+                "texto": "Proteger",
+                "dibujo": "balanza",
+                "palabra": "protegerla"
+              },
+              {
+                "texto": "Empacar",
+                "dibujo": "documento",
+                "palabra": "empacarla"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
-        { "id": "f5", "texto": "Tutankamón llegó al trono con unos nueve años y murió cuando tenía cerca de diecinueve, hace más de tres mil trescientos años. Después de él, otros gobernantes ocuparon el trono, y su nombre quedó casi olvidado." },
-        { "id": "f6", "texto": "El arqueólogo inglés Howard Carter excavaba en el Valle de los Reyes con el dinero de un aristócrata, Lord Carnarvon. Los resultados no llegaban, y Carnarvon aceptó pagar una última temporada. Carter había llegado a Egipto siendo muy joven, a copiar relieves antiguos, y conocía bien el terreno." },
-        { "id": "f7", "texto": "Adivina quién tropezó con la primera pista de la tumba. ¿Carter, Carnarvon o alguien que casi nadie recuerda? Piénsalo.", "interaccion": "adivina", "pausa_despues": 3 },
-        { "id": "f8", "texto": "El cuatro de noviembre de 1922, el aguador del equipo dio con un escalón. Se le suele atribuir a un niño egipcio, Hussein Abdel Rassul, a quien Carter no nombró en sus relatos." },
-        { "id": "f9", "texto": "La escalera bajaba hasta una puerta sellada. Los ladrones habían entrado poco después del entierro, pero la tumba volvió a cerrarse y quedó escondida bajo escombros y chozas de obreros." },
-        { "id": "f10", "texto": "El veintiséis de noviembre, Carter abrió un pequeño agujero y miró. Según se cuenta, Carnarvon le preguntó si veía algo, y él respondió que veía cosas maravillosas. Había oro por todas partes." },
-        { "id": "f11", "texto": "¿Cuántos objetos crees que salieron de esa tumba? Piensa en un número.", "interaccion": "revela-cifra", "pausa_despues": 2.5 },
-        { "id": "f12", "texto": "Más de cinco mil trescientos. Eran tantos y tan frágiles que vaciar la tumba tomó cerca de diez años. Cada pieza había que registrarla, protegerla y empacarla antes de sacarla." }
+        {
+          "id": "f5",
+          "escena": "c1-rey",
+          "texto": "Tutankamón llegó al trono con unos nueve años y murió cuando tenía cerca de diecinueve, hace más de tres mil trescientos años. Después de él, otros gobernantes ocuparon el trono, y su nombre quedó casi olvidado.",
+          "cortes": [
+            {
+              "escena": "c1-siglos",
+              "palabra": 15
+            },
+            {
+              "escena": "c1-olvido",
+              "palabra": 25
+            }
+          ]
+        },
+        {
+          "id": "f6",
+          "escena": "c1-carter",
+          "texto": "El arqueólogo inglés Howard Carter excavaba en el Valle de los Reyes con el dinero de un aristócrata, Lord Carnarvon. Los resultados no llegaban, y Carnarvon aceptó pagar una última temporada. Carter había llegado a Egipto siendo muy joven, a copiar relieves antiguos, y conocía bien el terreno.",
+          "cortes": [
+            {
+              "escena": "c1-socios",
+              "palabra": 12
+            },
+            {
+              "escena": "c1-ultima",
+              "palabra": 20
+            },
+            {
+              "escena": "c1-terreno",
+              "palabra": 31
+            }
+          ]
+        },
+        {
+          "id": "f7",
+          "escena": "c1-adivina",
+          "texto": "Adivina quién tropezó con la primera pista de la tumba. ¿Carter, Carnarvon o alguien que casi nadie recuerda? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c1-opciones",
+              "palabra": 10
+            }
+          ],
+          "interaccion": "adivina",
+          "pausa_despues": 3
+        },
+        {
+          "id": "f8",
+          "escena": "c1-escalon",
+          "texto": "El cuatro de noviembre de 1922, el aguador del equipo dio con un escalón. Se le suele atribuir a un niño egipcio, Hussein Abdel Rassul, a quien Carter no nombró en sus relatos.",
+          "cortes": [
+            {
+              "escena": "c1-aguador",
+              "palabra": 14
+            }
+          ]
+        },
+        {
+          "id": "f9",
+          "escena": "c1-puerta",
+          "texto": "La escalera bajaba hasta una puerta sellada. Los ladrones habían entrado poco después del entierro, pero la tumba volvió a cerrarse y quedó escondida bajo escombros y chozas de obreros.",
+          "cortes": [
+            {
+              "escena": "c1-ladrones",
+              "palabra": 7
+            },
+            {
+              "escena": "c1-escondida",
+              "palabra": 15
+            }
+          ]
+        },
+        {
+          "id": "f10",
+          "escena": "c1-agujero",
+          "texto": "El veintiséis de noviembre, Carter abrió un pequeño agujero y miró. Según se cuenta, Carnarvon le preguntó si veía algo, y él respondió que veía cosas maravillosas. Había oro por todas partes.",
+          "cortes": [
+            {
+              "escena": "c1-pregunta",
+              "palabra": 11
+            },
+            {
+              "escena": "c1-cita",
+              "palabra": 20
+            }
+          ]
+        },
+        {
+          "id": "f11",
+          "escena": "c1-cuantos",
+          "texto": "¿Cuántos objetos crees que salieron de esa tumba? Piensa en un número.",
+          "interaccion": "revela-cifra",
+          "pausa_despues": 2.5
+        },
+        {
+          "id": "f12",
+          "escena": "c1-cifra",
+          "texto": "Más de cinco mil trescientos. Eran tantos y tan frágiles que vaciar la tumba tomó cerca de diez años. Cada pieza había que registrarla, protegerla y empacarla antes de sacarla.",
+          "cortes": [
+            {
+              "escena": "c1-pasos",
+              "palabra": 20
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c2",
       "titulo": "Una sola exclusiva",
-      "escenas": {},
+      "escenas": {
+        "c2-mundo": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "El hallazgo",
+            "lineas": [
+              "La noticia",
+              "dio la vuelta",
+              "al mundo"
+            ],
+            "resalta": 2,
+            "dibujo": "barco",
+            "palabra_dibujo": "vuelta"
+          }
+        },
+        "c2-masa": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Howard Carter and Arthur Callender in Tutankhamun's tomb.jpg",
+            "pie": "Carter y Callender dentro de la tumba",
+            "insignia": "Foto de Harry Burton",
+            "titulo": "Todos querían contar",
+            "texto": "Llegaron en masa",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "todos",
+              "texto": "llegaron"
+            }
+          }
+        },
+        "c2-lugar": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "carnarvon",
+            "pose": "pensar",
+            "anios": "1922",
+            "rol": "¿Qué harías tú en su lugar?",
+            "palabra_rol": "harías"
+          }
+        },
+        "c2-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Piénsalo: ¿qué harías?",
+            "fichas": [
+              {
+                "texto": "Contarle a todos",
+                "dibujo": "documento",
+                "en": 0.02
+              },
+              {
+                "texto": "Elegir a uno solo",
+                "dibujo": "pluma",
+                "en": 0.1
+              },
+              {
+                "texto": "No decir nada",
+                "dibujo": "cruz",
+                "en": 0.18
+              }
+            ]
+          }
+        },
+        "c2-enero": {
+          "plantilla": "titular",
+          "datos": {
+            "todo_al_inicio": true,
+            "insignia": "Una decisión con consecuencias",
+            "lineas": [
+              "Una sola",
+              "exclusiva"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Enero",
+              "numero": "9",
+              "abajo": "1923",
+              "lado": "izquierda",
+              "palabra": "decisión"
+            }
+          }
+        },
+        "c2-times": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "carnarvon",
+              "pose": "firmar"
+            },
+            "derecha": {
+              "nombre": "The Times",
+              "rol": "Periódico de Londres",
+              "piel": "#e8bf98",
+              "pelo": "#4a3a2a",
+              "peinado": "raya",
+              "barba": "ninguna",
+              "sombrero": "bombin",
+              "ropa": "#2f3140",
+              "detalle": "#d8d2c0",
+              "cuello": "corbata",
+              "expresion": "sonrisa",
+              "pose": "neutral"
+            },
+            "firma": "izquierda",
+            "palabra_firma": "exclusiva"
+          }
+        },
+        "c2-fuera": {
+          "plantilla": "titular",
+          "datos": {
+            "todo_al_inicio": true,
+            "insignia": "Y no les hizo ninguna gracia",
+            "lineas": [
+              "Los demás",
+              "diarios,",
+              "por fuera"
+            ],
+            "resalta": 2,
+            "dibujo": "documento",
+            "palabra_dibujo": "historia"
+          }
+        },
+        "c2-vacio": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El problema",
+            "fichas": [
+              {
+                "texto": "Lectores esperando",
+                "dibujo": "reloj",
+                "palabra": "lectores"
+              },
+              {
+                "texto": "Poco que contar",
+                "dibujo": "documento",
+                "palabra": "esperando",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-reportero": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "nombre": "La competencia",
+              "rol": "Con la puerta abierta",
+              "piel": "#e8bf98",
+              "pelo": "#4a3a2a",
+              "peinado": "raya",
+              "barba": "ninguna",
+              "sombrero": "bombin",
+              "ropa": "#2f3140",
+              "detalle": "#d8d2c0",
+              "cuello": "corbata",
+              "expresion": "sonrisa",
+              "pose": "saludar"
+            },
+            "derecha": {
+              "nombre": "Tú",
+              "rol": "Reportero bajo el sol",
+              "piel": "#e8b08a",
+              "pelo": "#2c1f16",
+              "peinado": "corto",
+              "barba": "ninguna",
+              "sombrero": "canotier",
+              "ropa": "#b7a27a",
+              "detalle": "#6a5a42",
+              "cuello": "lazo",
+              "expresion": "enojado",
+              "pose": "brazos-cruzados"
+            }
+          }
+        },
+        "c2-trato": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "carnarvon",
+            "pose": "firmar",
+            "anios": "1923",
+            "rol": "Buscaba orden y dinero para la excavación",
+            "palabra_rol": "orden"
+          }
+        },
+        "c2-cadena": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "exclusiva",
+                "palabra": "querer"
+              },
+              {
+                "texto": "periodistas",
+                "palabra": "periodistas"
+              },
+              {
+                "texto": "otra noticia",
+                "palabra": "otra"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
-        { "id": "f13", "texto": "La noticia dio la vuelta al mundo. Periodistas y curiosos llegaron en masa a las puertas de la tumba, y todos querían contar algo." },
-        { "id": "f14", "texto": "¿Qué harías tú si fueras Carnarvon, con la excavación llena de reporteros? Piénsalo.", "interaccion": "pregunta", "pausa_despues": 2.5 },
-        { "id": "f15", "texto": "Él tomó una decisión que tendría consecuencias. En enero de 1923 le dio la exclusiva a un solo periódico, el Times de Londres." },
-        { "id": "f16", "texto": "Los demás diarios quedaron por fuera de la gran historia, y no les hizo ninguna gracia. Tenían lectores esperando y muy poco que contar. Imagina ser uno de esos reporteros, bajo el sol, mirando cómo la competencia tenía la puerta abierta y tú no." },
-        { "id": "f17", "texto": "Carnarvon firmó ese trato buscando orden y dinero para la excavación. Sin querer, dejó a muchos periodistas buscando otra historia." }
+        {
+          "id": "f13",
+          "escena": "c2-mundo",
+          "texto": "La noticia dio la vuelta al mundo. Periodistas y curiosos llegaron en masa a las puertas de la tumba, y todos querían contar algo.",
+          "cortes": [
+            {
+              "escena": "c2-masa",
+              "palabra": 10
+            }
+          ]
+        },
+        {
+          "id": "f14",
+          "escena": "c2-lugar",
+          "texto": "¿Qué harías tú si fueras Carnarvon, con la excavación llena de reporteros? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c2-opciones",
+              "palabra": 11
+            }
+          ],
+          "interaccion": "pregunta",
+          "pausa_despues": 2.5
+        },
+        {
+          "id": "f15",
+          "escena": "c2-enero",
+          "texto": "Él tomó una decisión que tendría consecuencias. En enero de 1923 le dio la exclusiva a un solo periódico, el Times de Londres.",
+          "cortes": [
+            {
+              "escena": "c2-times",
+              "palabra": 11
+            }
+          ]
+        },
+        {
+          "id": "f16",
+          "escena": "c2-fuera",
+          "texto": "Los demás diarios quedaron por fuera de la gran historia, y no les hizo ninguna gracia. Tenían lectores esperando y muy poco que contar. Imagina ser uno de esos reporteros, bajo el sol, mirando cómo la competencia tenía la puerta abierta y tú no.",
+          "cortes": [
+            {
+              "escena": "c2-vacio",
+              "palabra": 16
+            },
+            {
+              "escena": "c2-reportero",
+              "palabra": 24
+            }
+          ]
+        },
+        {
+          "id": "f17",
+          "escena": "c2-trato",
+          "texto": "Carnarvon firmó ese trato buscando orden y dinero para la excavación. Sin querer, dejó a muchos periodistas buscando otra historia.",
+          "cortes": [
+            {
+              "escena": "c2-cadena",
+              "palabra": 11
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c3",
       "titulo": "Nace la maldición",
-      "escenas": {},
+      "escenas": {
+        "c3-camara": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Tuts Tomb Opened.JPG",
+            "pie": "Carter abre el santuario interior (foto de época)",
+            "insignia": "16 de febrero de 1923",
+            "titulo": "La cámara funeraria",
+            "texto": "Apertura oficial: todo parecía un triunfo",
+            "palabras": {
+              "titulo": "cámara",
+              "texto": "funeraria"
+            }
+          }
+        },
+        "c3-accidente": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "carnarvon",
+            "anios": "1909",
+            "rol": "Un grave accidente de auto dañó su salud",
+            "palabra_anios": "delicada",
+            "palabra_rol": "accidente"
+          }
+        },
+        "c3-mosquito": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Marzo de 1923",
+            "lineas": [
+              "La picadura",
+              "de un",
+              "mosquito"
+            ],
+            "resalta": 2,
+            "dibujo": "mosquito",
+            "palabra_dibujo": "mosquito"
+          }
+        },
+        "c3-infeccion": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "De un corte a algo grave",
+            "fichas": [
+              {
+                "texto": "La herida se infecta",
+                "dibujo": "mosquito",
+                "palabra": "herida"
+              },
+              {
+                "texto": "Muy enfermo en El Cairo",
+                "dibujo": "reloj",
+                "palabra": "terminó",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-corelli": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "corelli_p",
+            "anios": "1923",
+            "rol": "La novelista que lanzó la advertencia",
+            "pose": "senalar",
+            "palabra_rol": "cama"
+          }
+        },
+        "c3-advertencia": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Portrait of Marie Corelli.jpg",
+            "pie": "Retrato de Marie Corelli",
+            "insignia": "24 de marzo de 1923",
+            "titulo": "Su advertencia",
+            "texto": "Un castigo terrible a quien entrara en una tumba sellada",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "libro",
+              "texto": "quien"
+            }
+          }
+        },
+        "c3-muerte": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Carnarvon",
+              "muere"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Abril",
+              "numero": "5",
+              "abajo": "1923",
+              "lado": "derecha",
+              "palabra": "cinco"
+            }
+          }
+        },
+        "c3-edad": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 56,
+            "unidad": "años",
+            "rotulo": "Los médicos: infección y neumonía",
+            "dibujo": "cruz",
+            "palabra": "cincuenta",
+            "palabra_rotulo": "médicos"
+          }
+        },
+        "c3-impresa": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Ya estaba",
+              "impresa"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "advertencia"
+          }
+        },
+        "c3-doyle": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "doyle",
+            "anios": "1923",
+            "rol": "El creador de Sherlock Holmes",
+            "pose": "pensar",
+            "palabra_rol": "creador"
+          }
+        },
+        "c3-espiritus": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "The New York Times, 6 de abril de 1923",
+            "lineas": [
+              "¿Espíritus",
+              "guardianes?"
+            ],
+            "resalta": 1
+          }
+        },
+        "c3-lista": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Todo podía entrar en la lista",
+            "fichas": [
+              {
+                "texto": "Una enfermedad",
+                "dibujo": "calendario",
+                "palabra": "enfermedad"
+              },
+              {
+                "texto": "Un accidente",
+                "dibujo": "derrumbe",
+                "palabra": "accidente"
+              },
+              {
+                "texto": "La leyenda camina sola",
+                "dibujo": "documento",
+                "palabra": "leyenda",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-nueva": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Momias vengativas",
+            "lineas": [
+              "La idea",
+              "no era",
+              "nueva"
+            ],
+            "resalta": 2
+          }
+        },
+        "c3-cadena": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "momias",
+                "palabra": "Ya"
+              },
+              {
+                "texto": "cuentos",
+                "palabra": "cuentos"
+              },
+              {
+                "texto": "novelas",
+                "palabra": "novelas"
+              }
+            ],
+            "anios": [
+              "1922"
+            ],
+            "palabra_atras": "antes",
+            "rotulo_atras": "Mucho antes de 1922"
+          }
+        }
+      },
       "frases": [
-        { "id": "f18", "texto": "En febrero se abrió oficialmente la cámara funeraria. Todo parecía un triunfo." },
-        { "id": "f19", "texto": "Carnarvon tenía la salud delicada desde un grave accidente de automóvil, años atrás." },
-        { "id": "f20", "texto": "En marzo lo picó un mosquito. Al afeitarse se cortó la picadura, la herida se infectó y él terminó muy enfermo en El Cairo." },
-        { "id": "f21", "texto": "Mientras seguía en cama, la novelista Marie Corelli publicó una advertencia: según un libro raro que ella tenía, quien entrara en una tumba sellada sufriría un castigo terrible." },
-        { "id": "f22", "texto": "El cinco de abril de 1923, Carnarvon murió. Tenía cincuenta y seis años. Los médicos hablaron de la infección y de una neumonía." },
-        { "id": "f23", "texto": "Pero la advertencia ya estaba impresa. Arthur Conan Doyle, el creador de Sherlock Holmes, dijo que quizá unos espíritus guardianes habían provocado la muerte." },
-        { "id": "f24", "texto": "Desde entonces, cada enfermedad o accidente de alguien cercano a la tumba podía entrar en la lista. La leyenda ya caminaba sola." },
-        { "id": "f25", "texto": "Y la idea de las momias vengativas tampoco era nueva. Ya circulaba en cuentos y novelas mucho antes de 1922." }
+        {
+          "id": "f18",
+          "escena": "c3-camara",
+          "texto": "En febrero se abrió oficialmente la cámara funeraria. Todo parecía un triunfo."
+        },
+        {
+          "id": "f19",
+          "escena": "c3-accidente",
+          "texto": "Carnarvon tenía la salud delicada desde un grave accidente de automóvil, años atrás."
+        },
+        {
+          "id": "f20",
+          "escena": "c3-mosquito",
+          "texto": "En marzo lo picó un mosquito. Al afeitarse se cortó la picadura, la herida se infectó y él terminó muy enfermo en El Cairo.",
+          "cortes": [
+            {
+              "escena": "c3-infeccion",
+              "palabra": 12
+            }
+          ]
+        },
+        {
+          "id": "f21",
+          "escena": "c3-corelli",
+          "texto": "Mientras seguía en cama, la novelista Marie Corelli publicó una advertencia: según un libro raro que ella tenía, quien entrara en una tumba sellada sufriría un castigo terrible.",
+          "cortes": [
+            {
+              "escena": "c3-advertencia",
+              "palabra": 12
+            }
+          ]
+        },
+        {
+          "id": "f22",
+          "escena": "c3-muerte",
+          "texto": "El cinco de abril de 1923, Carnarvon murió. Tenía cincuenta y seis años. Los médicos hablaron de la infección y de una neumonía.",
+          "cortes": [
+            {
+              "escena": "c3-edad",
+              "palabra": 8
+            }
+          ]
+        },
+        {
+          "id": "f23",
+          "escena": "c3-impresa",
+          "texto": "Pero la advertencia ya estaba impresa. Arthur Conan Doyle, el creador de Sherlock Holmes, dijo que quizá unos espíritus guardianes habían provocado la muerte.",
+          "cortes": [
+            {
+              "escena": "c3-doyle",
+              "palabra": 6
+            },
+            {
+              "escena": "c3-espiritus",
+              "palabra": 14
+            }
+          ]
+        },
+        {
+          "id": "f24",
+          "escena": "c3-lista",
+          "texto": "Desde entonces, cada enfermedad o accidente de alguien cercano a la tumba podía entrar en la lista. La leyenda ya caminaba sola."
+        },
+        {
+          "id": "f25",
+          "escena": "c3-nueva",
+          "texto": "Y la idea de las momias vengativas tampoco era nueva. Ya circulaba en cuentos y novelas mucho antes de 1922.",
+          "cortes": [
+            {
+              "escena": "c3-cadena",
+              "palabra": 10
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c4",
       "titulo": "Lo que dicen los datos",
-      "escenas": {},
+      "escenas": {
+        "c4-pregunta-inscripcion": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "En la tumba había una inscripción que amenazaba de muerte a quien entrara",
+            "autor": "¿Mito o realidad?",
+            "medallon": false
+          }
+        },
+        "c4-voto-inscripcion": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Mito o realidad?",
+            "fichas": [
+              {
+                "texto": "Mito",
+                "dibujo": "pluma",
+                "en": 0
+              },
+              {
+                "texto": "Realidad",
+                "dibujo": "documento",
+                "en": 0.1
+              }
+            ]
+          }
+        },
+        "c4-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Veredicto",
+            "lineas": [
+              "Es un",
+              "mito"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c4-sin-texto": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Howard Carter and Arthur Callender in Tutankhamun's tomb.jpg",
+            "pie": "Carter y Callender dentro de la tumba",
+            "insignia": "En la tumba",
+            "titulo": "Ninguna maldición escrita",
+            "texto": "La amenaza llegó por la prensa",
+            "palabras": {
+              "titulo": "escrita",
+              "texto": "amenaza"
+            }
+          }
+        },
+        "c4-estudio": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Revista médica británica BMJ",
+            "lineas": [
+              "2002:",
+              "un estudio",
+              "médico"
+            ],
+            "resalta": 0,
+            "dibujo": "documento",
+            "palabra_dibujo": "estudio"
+          }
+        },
+        "c4-occidentales": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 44,
+            "unidad": "personas",
+            "rotulo": "occidentales que Carter registró en Egipto",
+            "palabra_rotulo": "occidentales"
+          }
+        },
+        "c4-comparacion": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La comparación",
+            "fichas": [
+              {
+                "texto": "25 personas expuestas",
+                "dibujo": "balanza",
+                "palabra": "veinticinco",
+                "resalta": true
+              },
+              {
+                "texto": "Otras, no expuestas",
+                "dibujo": "balanza",
+                "palabra": "supuesta"
+              }
+            ]
+          }
+        },
+        "c4-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Adivina: promedio de los expuestos",
+            "lineas": [
+              "¿A qué edad",
+              "murieron?"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "edad"
+          }
+        },
+        "c4-setenta": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 70,
+            "unidad": "años",
+            "rotulo": "edad promedio de los expuestos al morir",
+            "palabra": "setenta",
+            "palabra_rotulo": "los"
+          }
+        },
+        "c4-sin-diferencia": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "En cuánto vivieron unos y otros",
+            "lineas": [
+              "Sin gran",
+              "diferencia"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "importante"
+          }
+        },
+        "c4-limites": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que concluye el autor",
+            "fichas": [
+              {
+                "texto": "El grupo era pequeño",
+                "dibujo": "documento",
+                "palabra": "grupo"
+              },
+              {
+                "texto": "Sin señales de maldición",
+                "dibujo": "balanza",
+                "palabra": "señales",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-hongos": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Una hipótesis para alguna muerte",
+            "lineas": [
+              "¿Hongos o",
+              "bacterias?",
+              "Sin prueba"
+            ],
+            "resalta": 2
+          }
+        },
+        "c4-pregunta-carter": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Howard Carter, el primero que debía pagar, murió pocos meses después",
+            "autor": "¿Mito o realidad?",
+            "medallon": false
+          }
+        },
+        "c4-voto-carter": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¡Vota!",
+            "fichas": [
+              {
+                "texto": "Mito",
+                "dibujo": "pluma",
+                "en": 0
+              },
+              {
+                "texto": "Realidad",
+                "dibujo": "documento",
+                "en": 0.1
+              }
+            ]
+          }
+        },
+        "c4-linea-carter": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Mito: Carter vivió muchos años más",
+            "actual": 2,
+            "palabra_actual": "1939",
+            "hitos": [
+              {
+                "anio": "1922",
+                "texto": "Se encuentra la tumba"
+              },
+              {
+                "anio": "1923",
+                "texto": "Muere Lord Carnarvon"
+              },
+              {
+                "anio": "1939",
+                "texto": "Muere Howard Carter"
+              }
+            ]
+          }
+        },
+        "c4-evelyn": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Howard Carter, Lord Carnarvon and Lady Evelyn Herbert at Tutankhamen's tomb.jpg",
+            "pie": "En la entrada de la tumba, 1922",
+            "insignia": "La hija de Carnarvon",
+            "titulo": "Lady Evelyn Herbert",
+            "texto": "Estuvo en la primera mirada y vivió hasta 1980",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "hija",
+              "texto": "vivió"
+            },
+            "marca": {
+              "x": 0.295,
+              "y": 0.26,
+              "r": 0.08,
+              "palabra": "asomó"
+            }
+          }
+        }
+      },
       "frases": [
-        { "id": "f26", "texto": "¿Mito o realidad? «En la tumba había una inscripción que amenazaba de muerte a quien entrara». Piénsalo.", "interaccion": "mito-realidad", "pausa_despues": 2.5 },
-        { "id": "f27", "texto": "Mito. No se encontró ninguna maldición escrita en la tumba de Tutankamón. La amenaza llegó por la prensa." },
-        { "id": "f28", "texto": "En 2002, un investigador publicó un estudio en una revista médica británica. Revisó a los occidentales que Carter registró en Egipto en aquella época." },
-        { "id": "f29", "texto": "Comparó a veinticinco personas que habían estado expuestas a la supuesta maldición con otras que no." },
-        { "id": "f30", "texto": "¿A qué edad crees que murieron, en promedio, los expuestos? Piénsalo.", "interaccion": "revela-cifra", "pausa_despues": 2.5 },
-        { "id": "f31", "texto": "A los setenta años. Y no hubo una diferencia importante en cuánto vivieron unos y otros. El autor advierte que el grupo era pequeño, pero no halló señales de maldición." },
-        { "id": "f32", "texto": "Se han propuesto hongos o bacterias encerrados en la tumba como explicación de alguna muerte, pero no está demostrado." },
-        { "id": "f33", "texto": "¿Mito o realidad? «Howard Carter, el primero que debía pagar, murió pocos meses después». Vota.", "interaccion": "mito-realidad", "pausa_despues": 2.5 },
-        { "id": "f34", "texto": "Mito. Carter murió en 1939, unos dieciséis años después de abrir la tumba. Y la hija de Carnarvon, que se asomó con ellos aquel noviembre, vivió hasta 1980." }
+        {
+          "id": "f26",
+          "escena": "c4-pregunta-inscripcion",
+          "texto": "¿Mito o realidad? «En la tumba había una inscripción que amenazaba de muerte a quien entrara». Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c4-voto-inscripcion",
+              "palabra": 16
+            }
+          ],
+          "interaccion": "mito-realidad",
+          "pausa_despues": 2.5
+        },
+        {
+          "id": "f27",
+          "escena": "c4-veredicto",
+          "texto": "Mito. No se encontró ninguna maldición escrita en la tumba de Tutankamón. La amenaza llegó por la prensa.",
+          "cortes": [
+            {
+              "escena": "c4-sin-texto",
+              "palabra": 6
+            }
+          ]
+        },
+        {
+          "id": "f28",
+          "escena": "c4-estudio",
+          "texto": "En 2002, un investigador publicó un estudio en una revista médica británica. Revisó a los occidentales que Carter registró en Egipto en aquella época.",
+          "cortes": [
+            {
+              "escena": "c4-occidentales",
+              "palabra": 12
+            }
+          ]
+        },
+        {
+          "id": "f29",
+          "escena": "c4-comparacion",
+          "texto": "Comparó a veinticinco personas que habían estado expuestas a la supuesta maldición con otras que no."
+        },
+        {
+          "id": "f30",
+          "escena": "c4-adivina",
+          "texto": "¿A qué edad crees que murieron, en promedio, los expuestos? Piénsalo.",
+          "interaccion": "revela-cifra",
+          "pausa_despues": 2.5
+        },
+        {
+          "id": "f31",
+          "escena": "c4-setenta",
+          "texto": "A los setenta años. Y no hubo una diferencia importante en cuánto vivieron unos y otros. El autor advierte que el grupo era pequeño, pero no halló señales de maldición.",
+          "cortes": [
+            {
+              "escena": "c4-sin-diferencia",
+              "palabra": 9
+            },
+            {
+              "escena": "c4-limites",
+              "palabra": 16
+            }
+          ]
+        },
+        {
+          "id": "f32",
+          "escena": "c4-hongos",
+          "texto": "Se han propuesto hongos o bacterias encerrados en la tumba como explicación de alguna muerte, pero no está demostrado."
+        },
+        {
+          "id": "f33",
+          "escena": "c4-pregunta-carter",
+          "texto": "¿Mito o realidad? «Howard Carter, el primero que debía pagar, murió pocos meses después». Vota.",
+          "cortes": [
+            {
+              "escena": "c4-voto-carter",
+              "palabra": 14
+            }
+          ],
+          "interaccion": "mito-realidad",
+          "pausa_despues": 2.5
+        },
+        {
+          "id": "f34",
+          "escena": "c4-linea-carter",
+          "texto": "Mito. Carter murió en 1939, unos dieciséis años después de abrir la tumba. Y la hija de Carnarvon, que se asomó con ellos aquel noviembre, vivió hasta 1980.",
+          "cortes": [
+            {
+              "escena": "c4-evelyn",
+              "palabra": 13
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c5",
       "titulo": "El rey que volvió",
-      "escenas": {},
+      "escenas": {
+        "c5-hallazgo": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Detrás del susto",
+            "lineas": [
+              "Un hallazgo",
+              "enorme"
+            ],
+            "resalta": 1
+          }
+        },
+        "c5-ajuar": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Tutankhamun tomb photographs 2 020.jpg",
+            "pie": "Objetos tal como estaban (foto de H. Burton)",
+            "insignia": "Antiguo Egipto",
+            "titulo": "Una tumba real",
+            "texto": "Con buena parte de su ajuar todavía dentro: algo rarísimo",
+            "palabras": {
+              "titulo": "tumba",
+              "texto": "buena"
+            }
+          }
+        },
+        "c5-pequena": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Cuatro cámaras llenas de objetos",
+            "lineas": [
+              "Pequeña para",
+              "un faraón"
+            ],
+            "resalta": 0
+          }
+        },
+        "c5-ataud": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 110,
+            "antes": "unos",
+            "unidad": "kilos",
+            "rotulo": "pesa el ataúd interior, de oro",
+            "palabra_rotulo": "Dentro"
+          }
+        },
+        "c5-mascara": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Tutankhamun's mask, Burton photograph P0744, 1922.jpg",
+            "pie": "La máscara (foto de Harry Burton)",
+            "insignia": "Sobre su rostro",
+            "titulo": "La máscara de oro",
+            "texto": "Unos 10 kilos y una imagen conocida en todo el mundo",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "máscara",
+              "texto": "diez"
+            }
+          }
+        },
+        "c5-incrustaciones": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "tutankamon",
+            "anios": "† 1323 a. C.",
+            "rol": "Máscara con piedras y vidrio de colores",
+            "pose": "brazos-cruzados",
+            "palabra_anios": "Lleva",
+            "palabra_rol": "incrustaciones"
+          }
+        },
+        "c5-museo": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Noviembre de 2025, en Guiza",
+            "lineas": [
+              "Gran Museo",
+              "Egipcio"
+            ],
+            "resalta": 1,
+            "dibujo": "calendario",
+            "palabra_dibujo": "noviembre"
+          }
+        },
+        "c5-hoy": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Dónde está cada cosa",
+            "fichas": [
+              {
+                "texto": "Tesoro: en el museo",
+                "dibujo": "documento",
+                "palabra": "tesoro"
+              },
+              {
+                "texto": "Momia: en su tumba",
+                "dibujo": "montana",
+                "palabra": "momia",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-repaso": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Repaso rápido",
+            "actual": 2,
+            "palabra_actual": "Abril",
+            "hitos": [
+              {
+                "anio": "1922",
+                "texto": "Carter encuentra la tumba",
+                "palabra": "1922"
+              },
+              {
+                "anio": "Ene 1923",
+                "texto": "La exclusiva",
+                "palabra": "Enero"
+              },
+              {
+                "anio": "Abr 1923",
+                "texto": "Muere Carnarvon",
+                "palabra": "Abril"
+              }
+            ]
+          }
+        },
+        "c5-eleccion": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Qué lo hizo más famoso?",
+            "fichas": [
+              {
+                "texto": "Su tesoro",
+                "dibujo": "documento",
+                "palabra": "crees"
+              },
+              {
+                "texto": "Su maldición",
+                "dibujo": "mosquito",
+                "palabra": "famoso",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-comenta": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "¿Tesoro o maldición?",
+            "lineas": [
+              "Déjalo en los",
+              "comentarios"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "pluma"
+          }
+        },
+        "c5-repaso-2002": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "¿Cuántas recordabas?",
+            "lineas": [
+              "2002:",
+              "el estudio"
+            ],
+            "resalta": 0,
+            "dibujo": "balanza",
+            "palabra_dibujo": "estudio"
+          }
+        }
+      },
       "frases": [
-        { "id": "f35", "texto": "Detrás del susto quedó un hallazgo extraordinario. Una tumba real del Antiguo Egipto con buena parte de su ajuar todavía dentro, algo rarísimo. La tumba era pequeña para un faraón, y los objetos apenas cabían en sus cuatro cámaras." },
-        { "id": "f36", "texto": "El ataúd interior es de oro y pesa unos ciento diez kilos. Dentro estaba el joven rey." },
-        { "id": "f37", "texto": "Y sobre su rostro, la famosa máscara de oro, de unos diez kilos, hoy una de las imágenes más reconocidas del mundo. Lleva incrustaciones de piedras y vidrio de colores." },
-        { "id": "f38", "texto": "En noviembre de 2025, el Gran Museo Egipcio, junto a las pirámides de Guiza, abrió por completo y reunió su tesoro. Su momia sigue en la tumba, en el Valle de los Reyes." },
-        { "id": "f39", "texto": "Repaso rápido: 1922, Carter encuentra la tumba. Enero de 1923, la exclusiva. Abril de 1923, muere Carnarvon. 2002, el estudio que revisó la maldición. ¿Cuántas recordabas?", "interaccion": "repaso" },
-        { "id": "f40", "texto": "Ahora te toca: ¿qué crees que hizo más famoso a Tutankamón, su tesoro o su maldición? Déjalo en los comentarios.", "interaccion": "comentar" }
+        {
+          "id": "f35",
+          "escena": "c5-hallazgo",
+          "texto": "Detrás del susto quedó un hallazgo extraordinario. Una tumba real del Antiguo Egipto con buena parte de su ajuar todavía dentro, algo rarísimo. La tumba era pequeña para un faraón, y los objetos apenas cabían en sus cuatro cámaras.",
+          "cortes": [
+            {
+              "escena": "c5-ajuar",
+              "palabra": 7
+            },
+            {
+              "escena": "c5-pequena",
+              "palabra": 23
+            }
+          ]
+        },
+        {
+          "id": "f36",
+          "escena": "c5-ataud",
+          "texto": "El ataúd interior es de oro y pesa unos ciento diez kilos. Dentro estaba el joven rey."
+        },
+        {
+          "id": "f37",
+          "escena": "c5-mascara",
+          "texto": "Y sobre su rostro, la famosa máscara de oro, de unos diez kilos, hoy una de las imágenes más reconocidas del mundo. Lleva incrustaciones de piedras y vidrio de colores.",
+          "cortes": [
+            {
+              "escena": "c5-incrustaciones",
+              "palabra": 22
+            }
+          ]
+        },
+        {
+          "id": "f38",
+          "escena": "c5-museo",
+          "texto": "En noviembre de 2025, el Gran Museo Egipcio, junto a las pirámides de Guiza, abrió por completo y reunió su tesoro. Su momia sigue en la tumba, en el Valle de los Reyes.",
+          "cortes": [
+            {
+              "escena": "c5-hoy",
+              "palabra": 14
+            }
+          ]
+        },
+        {
+          "id": "f39",
+          "escena": "c5-repaso",
+          "texto": "Repaso rápido: 1922, Carter encuentra la tumba. Enero de 1923, la exclusiva. Abril de 1923, muere Carnarvon. 2002, el estudio que revisó la maldición. ¿Cuántas recordabas?",
+          "cortes": [
+            {
+              "escena": "c5-repaso-2002",
+              "palabra": 17
+            }
+          ],
+          "interaccion": "repaso"
+        },
+        {
+          "id": "f40",
+          "escena": "c5-eleccion",
+          "texto": "Ahora te toca: ¿qué crees que hizo más famoso a Tutankamón, su tesoro o su maldición? Déjalo en los comentarios.",
+          "cortes": [
+            {
+              "escena": "c5-comenta",
+              "palabra": 16
+            }
+          ],
+          "interaccion": "comentar"
+        }
       ]
     }
   ]

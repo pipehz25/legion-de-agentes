@@ -1,0 +1,19 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-pregunta": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "insignia": "Una pregunta para empezar", "lineas": ["¿Entrarías", "a una tumba", "maldita?"], "resalta": 2, "dibujo": "derrumbe", "palabra_dibujo": "tumba" } },
+    "c0-voto": { "plantilla": "fichas", "datos": { "titulo": "Responde en voz alta", "fichas": [ { "texto": "Sí, entro", "dibujo": "montana", "en": 0.05 }, { "texto": "Ni loco", "dibujo": "cruz", "en": 0.25 }, { "texto": "Lo pienso un poco", "dibujo": "reloj", "en": 0.5, "resalta": true } ] } },
+    "c0-1922": { "plantilla": "recorte", "datos": { "foto": "File:Howard Carter, Lord Carnarvon and Lady Evelyn Herbert at Tutankhamen's tomb.jpg", "pie": "En la entrada de la tumba, 1922", "insignia": "Egipto, 1922", "titulo": "Abren una tumba", "texto": "La de un faraón casi olvidado", "palabras": { "titulo": "equipo", "texto": "Egipto" } } },
+    "c0-muerto": { "plantilla": "personaje", "datos": { "personaje": "carnarvon", "nombre": "El mecenas", "pose": "neutral", "expresion": "serio", "anios": "Meses después", "rol": "El que pagaba la excavación había muerto", "palabra_anios": "meses", "palabra_rol": "hombre" } },
+    "c0-culpable": { "plantilla": "recorte", "datos": { "foto": "File:Tutankhamun's mask, Burton photograph P0744, 1922.jpg", "pie": "La máscara, foto de Harry Burton", "insignia": "Los periódicos", "titulo": "Hallan un culpable", "texto": "La maldición de Tutankamón", "lado": "derecha", "palabras": { "titulo": "encontraron", "texto": "culpable" } } },
+    "c0-cien": { "plantilla": "cifra", "datos": { "valor": 100, "unidad": "años", "rotulo": "después, mucha gente aún la cree", "palabra_rotulo": "mucha" } },
+    "c0-juegos": { "plantilla": "fichas", "datos": { "titulo": "Hoy te toca participar", "fichas": [ { "texto": "Adivinar", "dibujo": "reloj", "palabra": "adivinar" }, { "texto": "¿Mito o realidad?", "dibujo": "balanza", "palabra": "mito", "resalta": true } ] } },
+    "c0-arena": { "plantilla": "titular", "datos": { "insignia": "Empecemos bajo la arena", "lineas": ["¿Cómo nació", "la leyenda?"], "resalta": 1, "dibujo": "montana", "palabra_dibujo": "nació" } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-pregunta", "cortes": [ { "escena": "c0-voto", "palabra": 10 } ] },
+    { "id": "f2", "escena": "c0-1922", "cortes": [ { "escena": "c0-muerto", "palabra": 14 } ] },
+    { "id": "f3", "escena": "c0-culpable", "cortes": [ { "escena": "c0-cien", "palabra": 10 } ] },
+    { "id": "f4", "escena": "c0-juegos", "cortes": [ { "escena": "c0-arena", "palabra": 13 } ] }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-mundo": { "plantilla": "titular", "datos": { "insignia": "El hallazgo", "lineas": ["La noticia", "dio la vuelta", "al mundo"], "resalta": 2, "dibujo": "barco", "palabra_dibujo": "vuelta" } },
+    "c2-masa": { "plantilla": "recorte", "datos": { "foto": "File:Howard Carter and Arthur Callender in Tutankhamun's tomb.jpg", "pie": "Carter y Callender dentro de la tumba", "insignia": "Foto de Harry Burton", "titulo": "Todos querían contar", "texto": "Llegaron en masa", "lado": "derecha", "palabras": { "titulo": "todos", "texto": "llegaron" } } },
+    "c2-lugar": { "plantilla": "personaje", "datos": { "personaje": "carnarvon", "pose": "pensar", "anios": "1922", "rol": "¿Qué harías tú en su lugar?", "palabra_rol": "harías" } },
+    "c2-opciones": { "plantilla": "fichas", "datos": { "titulo": "Piénsalo: ¿qué harías?", "fichas": [ { "texto": "Contarle a todos", "dibujo": "documento", "en": 0.02 }, { "texto": "Elegir a uno solo", "dibujo": "pluma", "en": 0.1 }, { "texto": "No decir nada", "dibujo": "cruz", "en": 0.18 } ] } },
+    "c2-enero": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "insignia": "Una decisión con consecuencias", "lineas": ["Una sola", "exclusiva"], "resalta": 1, "calendario": { "arriba": "Enero", "numero": "9", "abajo": "1923", "lado": "izquierda", "palabra": "decisión" } } },
+    "c2-times": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "carnarvon", "pose": "firmar" }, "derecha": { "nombre": "The Times", "rol": "Periódico de Londres", "piel": "#e8bf98", "pelo": "#4a3a2a", "peinado": "raya", "barba": "ninguna", "sombrero": "bombin", "ropa": "#2f3140", "detalle": "#d8d2c0", "cuello": "corbata", "expresion": "sonrisa", "pose": "neutral" }, "firma": "izquierda", "palabra_firma": "exclusiva" } },
+    "c2-fuera": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "insignia": "Y no les hizo ninguna gracia", "lineas": ["Los demás", "diarios,", "por fuera"], "resalta": 2, "dibujo": "documento", "palabra_dibujo": "historia" } },
+    "c2-vacio": { "plantilla": "fichas", "datos": { "titulo": "El problema", "fichas": [ { "texto": "Lectores esperando", "dibujo": "reloj", "palabra": "lectores" }, { "texto": "Poco que contar", "dibujo": "documento", "palabra": "esperando", "resalta": true } ] } },
+    "c2-reportero": { "plantilla": "dos-personajes", "datos": { "izquierda": { "nombre": "La competencia", "rol": "Con la puerta abierta", "piel": "#e8bf98", "pelo": "#4a3a2a", "peinado": "raya", "barba": "ninguna", "sombrero": "bombin", "ropa": "#2f3140", "detalle": "#d8d2c0", "cuello": "corbata", "expresion": "sonrisa", "pose": "saludar" }, "derecha": { "nombre": "Tú", "rol": "Reportero bajo el sol", "piel": "#e8b08a", "pelo": "#2c1f16", "peinado": "corto", "barba": "ninguna", "sombrero": "canotier", "ropa": "#b7a27a", "detalle": "#6a5a42", "cuello": "lazo", "expresion": "enojado", "pose": "brazos-cruzados" } } },
+    "c2-trato": { "plantilla": "personaje", "datos": { "personaje": "carnarvon", "pose": "firmar", "anios": "1923", "rol": "Buscaba orden y dinero para la excavación", "palabra_rol": "orden" } },
+    "c2-cadena": { "plantilla": "cadena", "datos": { "eslabones": [ { "texto": "exclusiva", "palabra": "querer" }, { "texto": "periodistas", "palabra": "periodistas" }, { "texto": "otra noticia", "palabra": "otra" } ] } }
+  },
+  "frases": [
+    { "id": "f13", "escena": "c2-mundo", "cortes": [ { "escena": "c2-masa", "palabra": 10 } ] },
+    { "id": "f14", "escena": "c2-lugar", "cortes": [ { "escena": "c2-opciones", "palabra": 11 } ] },
+    { "id": "f15", "escena": "c2-enero", "cortes": [ { "escena": "c2-times", "palabra": 11 } ] },
+    { "id": "f16", "escena": "c2-fuera", "cortes": [ { "escena": "c2-vacio", "palabra": 16 }, { "escena": "c2-reportero", "palabra": 24 } ] },
+    { "id": "f17", "escena": "c2-trato", "cortes": [ { "escena": "c2-cadena", "palabra": 11 } ] }
+  ]
+}
