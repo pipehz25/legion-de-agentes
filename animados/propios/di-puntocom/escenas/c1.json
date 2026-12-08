@@ -1,0 +1,219 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-fecha": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "El 9 de agosto",
+          "de 1995"
+        ],
+        "resalta": 1,
+        "calendario": {
+          "arriba": "Agosto",
+          "numero": "9",
+          "abajo": "1995",
+          "lado": "izquierda",
+          "palabra": "nueve"
+        }
+      }
+    },
+    "c1-salida": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "fundador",
+        "nombre": "Una empresa nueva",
+        "anios": "1995",
+        "rol": "Netscape: navegador que sale a la bolsa",
+        "palabra_anios": "Netscape"
+      }
+    },
+    "c1-precios": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Netscape, primer día en bolsa",
+        "cifras": [
+          {
+            "valor": 28,
+            "moneda": "US$",
+            "rotulo": "Precio de oferta",
+            "en": 0.02
+          },
+          {
+            "valor": 58,
+            "moneda": "US$",
+            "rotulo": "Cierre del primer día (unos)",
+            "palabra": "cerraron",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c1-sin-ganancias": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Más del doble,",
+          "y todavía sin",
+          "ganancias"
+        ],
+        "resalta": 2,
+        "todo_al_inicio": true
+      }
+    },
+    "c1-internet": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Modem bank.jpg",
+        "pie": "Banco de módems de un proveedor de internet",
+        "insignia": "Años noventa",
+        "titulo": "Internet crecía muy rápido",
+        "texto": "Y prometía cambiarlo todo",
+        "lado": "derecha",
+        "palabras": {
+          "titulo": "Internet",
+          "texto": "prometía"
+        }
+      }
+    },
+    "c1-miraban": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Lo que miraban los inversionistas",
+        "fichas": [
+          {
+            "texto": "Las ganancias",
+            "dibujo": "documento",
+            "palabra": "ganancias"
+          },
+          {
+            "texto": "Cuánto subía el precio",
+            "dibujo": "montana",
+            "palabra": "cuánto",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c1-chispa": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "La chispa",
+          "del auge"
+        ],
+        "resalta": 1,
+        "dibujo": "volcan",
+        "palabra_dibujo": "chispa",
+        "todo_al_inicio": true
+      }
+    },
+    "c1-nasdaq": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 1005.1,
+        "decimales": 2,
+        "unidad": "puntos",
+        "rotulo": "Nasdaq, 9 de agosto de 1995"
+      }
+    },
+    "c1-greenspan": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "greenspan",
+        "pose": "discurso",
+        "anios": "1996",
+        "rol": "Presidente de la Reserva Federal",
+        "palabra_anios": "diciembre",
+        "palabra_rol": "presidente"
+      }
+    },
+    "c1-cita": {
+      "plantilla": "cita",
+      "datos": {
+        "texto": "¿Cómo sabemos cuándo la exuberancia irracional ha elevado indebidamente el valor de los activos?",
+        "autor": "Alan Greenspan",
+        "fuente": "Discurso del 5 de diciembre de 1996 (traducción)",
+        "medallon": false
+      }
+    },
+    "c1-tres-anios": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "El índice siguió subiendo",
+        "actual": 2,
+        "palabra_actual": "subiendo",
+        "hitos": [
+          {
+            "anio": "1995",
+            "texto": "Netscape sale a la bolsa"
+          },
+          {
+            "anio": "1996",
+            "texto": "Greenspan habla de «exuberancia irracional»"
+          },
+          {
+            "anio": "Mar 2000",
+            "texto": "El Nasdaq llega a su máximo"
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f4",
+      "escena": "c1-fecha",
+      "cortes": [
+        {
+          "escena": "c1-salida",
+          "palabra": 11
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "escena": "c1-precios",
+      "cortes": [
+        {
+          "escena": "c1-sin-ganancias",
+          "palabra": 17
+        }
+      ]
+    },
+    {
+      "id": "f6",
+      "escena": "c1-internet",
+      "cortes": [
+        {
+          "escena": "c1-miraban",
+          "palabra": 8
+        }
+      ]
+    },
+    {
+      "id": "f7",
+      "escena": "c1-chispa",
+      "cortes": [
+        {
+          "escena": "c1-nasdaq",
+          "palabra": 11
+        }
+      ]
+    },
+    {
+      "id": "f8",
+      "escena": "c1-greenspan",
+      "cortes": [
+        {
+          "escena": "c1-cita",
+          "palabra": 15
+        }
+      ]
+    },
+    {
+      "id": "f9",
+      "escena": "c1-tres-anios"
+    }
+  ]
+}

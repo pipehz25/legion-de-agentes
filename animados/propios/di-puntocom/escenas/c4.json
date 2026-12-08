@@ -1,0 +1,32 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-mito-t": { "plantilla": "titular", "datos": { "lineas": ["¿Mito o", "realidad?"], "resalta": 1, "insignia": "Ahora te toca votar" } },
+    "c4-afirma": { "plantilla": "cita", "datos": { "texto": "La caída demostró que internet era una moda pasajera", "fuente": "Juzga esta idea" } },
+    "c4-urna": { "plantilla": "cifra", "datos": { "titulo": "Tú decides", "barras": false, "cifras": [
+      { "cifra": "Mito", "rotulo": "Opción 1", "en": 0.1 },
+      { "cifra": "Realidad", "rotulo": "Opción 2", "en": 0.4 } ] } },
+
+    "c4-veredicto": { "plantilla": "fichas", "datos": { "titulo": "Veredicto: mito", "fichas": [
+      { "texto": "La tecnología era real", "dibujo": "tren", "palabra": "tecnología" },
+      { "texto": "Los precios, inflados", "dibujo": "balanza", "palabra": "inflado", "resalta": true } ] } },
+    "c4-pew-t": { "plantilla": "titular", "datos": { "lineas": ["Adultos de EE. UU.", "usando internet"], "resalta": 1, "insignia": "Pew Research Center" } },
+    "c4-pew": { "plantilla": "cifra", "datos": { "titulo": "Adultos de EE. UU. que usan internet", "cifras": [
+      { "valor": 52, "unidad": "%", "rotulo": "En 2000", "palabra": "cincuenta" },
+      { "valor": 84, "unidad": "%", "rotulo": "En 2015", "palabra": "ochenta", "resalta": true } ] } },
+
+    "c4-sobrevivieron": { "plantilla": "personaje", "datos": { "personaje": "fundador", "nombre": "Fundador", "anios": "Desaparecen", "rol": "Unas pocas sobrevivieron y crecieron", "palabra_anios": "desaparecieron", "palabra_rol": "sobrevivieron" } },
+    "c4-tardo": { "plantilla": "titular", "datos": { "lineas": ["El índice tardó", "mucho en volver", "a su cima"], "resalta": 2, "insignia": "Pero no todo se recuperó rápido" } },
+
+    "c4-cuantos": { "plantilla": "cita", "datos": { "texto": "¿Cuántos años tardó el Nasdaq en cerrar otra vez por encima de su máximo de 2000?", "fuente": "Piénsalo antes de seguir" } },
+
+    "c4-quince": { "plantilla": "cifra", "datos": { "valor": 15, "unidad": "años", "rotulo": "hasta cerrar sobre su máximo: 23 abr. 2015", "dibujo": "calendario", "palabra": "Quince", "palabra_rotulo": "logró" } }
+  },
+  "frases": [
+    { "id": "f23", "escena": "c4-mito-t", "cortes": [{ "escena": "c4-afirma", "palabra": 3 }, { "escena": "c4-urna", "palabra": "fin" }] },
+    { "id": "f24", "escena": "c4-veredicto", "cortes": [{ "escena": "c4-pew-t", "palabra": 12 }, { "escena": "c4-pew", "palabra": 27 }] },
+    { "id": "f25", "escena": "c4-sobrevivieron", "cortes": [{ "escena": "c4-tardo", "palabra": 9 }] },
+    { "id": "f26", "escena": "c4-cuantos" },
+    { "id": "f27", "escena": "c4-quince" }
+  ]
+}

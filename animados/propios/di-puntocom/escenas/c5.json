@@ -1,0 +1,55 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-burbuja": { "plantilla": "titular", "datos": { "lineas": ["Precio y valor", "se separan"], "resalta": 1, "todo_al_inicio": true, "insignia": "Qué es una burbuja" } },
+    "c5-shiller": { "plantilla": "personaje", "datos": { "personaje": "shiller", "anios": "Nobel 2013", "rol": "La describe como un contagio", "palabra_anios": "Shiller", "palabra_rol": "describe" } },
+    "c5-contagio": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Precios", "palabra": "precios" },
+      { "texto": "Entusiasmo", "palabra": "entusiasmo" },
+      { "texto": "Más gente", "palabra": "gente" } ] } },
+
+    "c5-adentro": { "plantilla": "titular", "datos": { "lineas": ["Cuesta verla", "desde adentro"], "resalta": 1, "insignia": "Una burbuja en formación" } },
+    "c5-bernanke": { "plantilla": "personaje", "datos": { "personaje": "bernanke", "anios": "2002", "rol": "Entonces gobernador de la Reserva Federal", "palabra_anios": "dos", "palabra_rol": "gobernador" } },
+    "c5-bernanke-cita": { "plantilla": "cita", "datos": { "personaje": "bernanke", "texto": "Identificar una burbuja mientras se forma es intrínsecamente difícil", "autor": "Ben Bernanke, 2002", "fuente": "Traducción", "rol": "Reserva Federal" } },
+
+    "c5-patron": { "plantilla": "fichas", "datos": { "titulo": "El patrón", "fichas": [
+      { "texto": "Una novedad real", "dibujo": "documento", "palabra": "novedad" },
+      { "texto": "Una gran promesa", "dibujo": "bandera", "palabra": "promesa" } ] } },
+    "c5-patron-t": { "plantilla": "titular", "datos": { "lineas": ["Suben porque suben", "y al final:", "faltan compradores"], "resalta": 2, "insignia": "El momento en que todo cambia" } },
+
+    "c5-repaso-t": { "plantilla": "cita", "datos": { "texto": "Repaso rápido: ¿en qué año salió a la bolsa Netscape?", "fuente": "Piénsalo" } },
+    "c5-1995": { "plantilla": "cifra", "datos": { "cifra": "1995", "contar": false, "rotulo": "Netscape sale a la bolsa" } },
+    "c5-cima-t": { "plantilla": "titular", "datos": { "lineas": ["La cima del Nasdaq:", "marzo de 2000"], "resalta": 1, "insignia": "Segundo hito" } },
+    "c5-fondo": { "plantilla": "cifra", "datos": { "cifra": "Oct. 2002", "contar": false, "rotulo": "El fondo del Nasdaq" } },
+    "c5-recap": { "plantilla": "linea-tiempo", "datos": { "titulo": "Cuatro fechas", "actual": 3, "palabra_actual": "cima", "hitos": [
+      { "anio": "1995", "texto": "Netscape sale a la bolsa" },
+      { "anio": "2000", "texto": "Marzo: la cima del Nasdaq" },
+      { "anio": "2002", "texto": "Octubre: el fondo, 1.114 puntos" },
+      { "anio": "2015", "texto": "Abril: vuelve a cerrar sobre su cima" } ] } },
+
+    "c5-leccion": { "plantilla": "titular", "datos": { "lineas": ["La lección:", "idea real,", "precio exagerado"], "resalta": 2, "insignia": "No son lo mismo" } },
+    "c5-dos": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "fundador", "nombre": "Fundador", "rol": "Una idea real" },
+      "derecha": { "personaje": "inversionista", "nombre": "Inversionista", "rol": "Un precio exagerado", "expresion": "sorprendido" } } },
+    "c5-no-todo": { "plantilla": "titular", "datos": { "lineas": ["No toda acción", "con punto com", "valía lo pagado"], "resalta": 2, "insignia": "Internet sí cambió el mundo" } },
+
+    "c5-sorpresa": { "plantilla": "fichas", "datos": { "titulo": "¿Qué te sorprendió más?", "fichas": [
+      { "texto": "El truco del nombre", "dibujo": "pluma", "palabra": "truco" },
+      { "texto": "La caída", "dibujo": "derrumbe", "palabra": "caída" },
+      { "texto": "Los quince años", "dibujo": "reloj", "palabra": "o" } ] } },
+    "c5-tu-turno": { "plantilla": "cifra", "datos": { "cifra": "Tu turno", "contar": false, "rotulo": "Cuéntanoslo en los comentarios" } },
+
+    "c5-aviso": { "plantilla": "titular", "datos": { "lineas": ["Educativo:", "no es asesoría", "financiera"], "resalta": 2, "insignia": "Solo historia, sin consejos" } }
+  },
+  "frases": [
+    { "id": "f28", "escena": "c5-burbuja", "cortes": [{ "escena": "c5-shiller", "palabra": 17 }, { "escena": "c5-contagio", "palabra": 24 }] },
+    { "id": "f29", "escena": "c5-adentro", "cortes": [{ "escena": "c5-bernanke", "palabra": 11 }, { "escena": "c5-bernanke-cita", "palabra": 19 }] },
+    { "id": "f30", "escena": "c5-patron", "cortes": [{ "escena": "c5-patron-t", "palabra": 11 }] },
+    { "id": "f31", "escena": "c5-repaso-t" },
+    { "id": "f32", "escena": "c5-1995", "cortes": [{ "escena": "c5-cima-t", "palabra": 6 }] },
+    { "id": "f33", "escena": "c5-fondo", "cortes": [{ "escena": "c5-recap", "palabra": 8 }] },
+    { "id": "f34", "escena": "c5-leccion", "cortes": [{ "escena": "c5-dos", "palabra": 11 }, { "escena": "c5-no-todo", "palabra": 20 }] },
+    { "id": "f35", "escena": "c5-sorpresa", "cortes": [{ "escena": "c5-tu-turno", "palabra": 14 }] },
+    { "id": "f36", "escena": "c5-aviso" }
+  ]
+}
