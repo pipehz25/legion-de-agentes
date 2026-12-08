@@ -80,8 +80,11 @@ ventanas.forEach((v, n) => {
     ...cuesFiltro,
   ].join(";");
   const destino = path.join(salida, `short-${k}.mp4`);
-  const r = spawnSync(ffmpeg, ["-y", "-ss", String(v.ini), "-t", String(v.fin - v.ini), "-i", mp4, "-filter_complex", filtro, "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", destino], { cwd: tmp, encoding: "utf8" });
-  if (r.status !== 0) { console.error(`short-${k} fallo:\n` + (r.stderr || "").split("\n").slice(-8).join("\n")); process.exit(1); }
+  // -aac_coder fast: el codificador AAC por defecto (twoloop) se queda en un bucle sin fin con algunos
+  // tramos de silencio exacto (paso con di-dmg, short-1, en el segundo 33). -nostats y el tiempo maximo
+  // evitan que un render lento llene el bufer de stderr o se quede colgado horas.
+  const r = spawnSync(ffmpeg, ["-y", "-nostats", "-loglevel", "warning", "-ss", String(v.ini), "-t", String(v.fin - v.ini), "-i", mp4, "-filter_complex", filtro, "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-aac_coder", "fast", "-b:a", "160k", "-movflags", "+faststart", destino], { cwd: tmp, encoding: "utf8", timeout: 20 * 60 * 1000, maxBuffer: 64 * 1024 * 1024 });
+  if (r.status !== 0) { console.error(`short-${k} fallo${r.error ? " (" + r.error.code + ")" : ""}:\n` + (r.stderr || "").split("\n").slice(-8).join("\n")); process.exit(1); }
   const dur = (v.fin - v.ini).toFixed(0);
   console.log(`short-${k}: ${dur} s, ${titulo}`);
   informe.push(`## short-${k}.mp4 (${dur} s)`, "", `- **Titulo (60 letras o menos):** ${titulo.slice(0, 60)}`, `- **Descripcion:** ${v.cues.slice(0, 2).map((c) => c.texto).join(" ")} Video completo en el canal.`, `- **Hashtags:** #Shorts #Historia #Educativo`, `- **Empieza en el minuto:** ${Math.floor(v.ini / 60)}:${String(Math.floor(v.ini % 60)).padStart(2, "0")} del video largo`, "");
