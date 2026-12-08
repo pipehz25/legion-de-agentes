@@ -30,6 +30,17 @@ Registro de decisiones e hipótesis. Cada una dice qué se decidió, quién, cu�
 ### P-05 · Compra de la Mac mini (tomada: D-11, M6 de 1 TB)
 La M6 existe (Apple la anunció el 2026-08-25) y también la M5 Pro. **Recomendación:** comprar cuando el costo por ciclo y las cargas reales (C4) muestren que las PCs actuales se quedan cortas, o cuando haga falta una máquina siempre encendida. Comparar tres escenarios en `COST_MODEL.md`: equipo actual, Mac y nube. Precio en Colombia por verificar.
 
+### P-13 · Canal de robos y estafas reales
+Sondeo del 2026-12-08 en `docs/investigacion/robos-y-estafas-2026-12-08.md`. Hay videos de 500.000 a 800.000 vistas en canales de 200 a 3.300 suscriptores, tres de ellos de hace 1 o 2 meses, y canales grandes con 3 a 4,6 M en los mismos casos.
+
+**Recomendación:** abrirlo con largos de 12 a 16 min y Shorts de cada uno, con el formato «historia con mecanismo». El primer encargo es el video del túnel del Banco Central de Brasil, y se miden 3 videos durante 4 semanas antes de crecer.
+
+Falta decidir:
+- quién lo produce;
+- su voz, distinta de historia y de dinero (D-17).
+
+Felipe crea la cuenta (D-09).
+
 ### P-12 · Categorías de la ola 1 en YouTube (español)
 1. Historia (estilo archivo).
 2. Historia de la medicina (estilo laboratorio).
