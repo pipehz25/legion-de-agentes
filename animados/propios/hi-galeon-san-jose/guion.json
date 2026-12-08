@@ -221,107 +221,1389 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿De quién es",
+              "un tesoro",
+              "hundido?"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true,
+            "dibujo": "moneda",
+            "palabra_dibujo": "tesoro"
+          }
+        },
+        "c0-piensa": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿De quién es? Piénsalo",
+            "fichas": [
+              {
+                "texto": "Más de 300 años",
+                "dibujo": "reloj",
+                "en": 0.02
+              },
+              {
+                "texto": "En el fondo del mar",
+                "dibujo": "ancla",
+                "en": 0.15
+              },
+              {
+                "texto": "Al final me respondes",
+                "dibujo": "pluma",
+                "palabra": "final",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-hundimiento": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Wager's Action off Cartagena, 28 May 1708.jpg",
+            "pie": "El combate, por Samuel Scott (siglo XVIII)",
+            "insignia": "Año 1708",
+            "titulo": "El galeón San José",
+            "texto": "Se hundió en combate frente a Cartagena de Indias",
+            "palabras": {
+              "titulo": "galeón",
+              "texto": "hundió"
+            }
+          }
+        },
+        "c0-carga": {
+          "plantilla": "titular",
+          "datos": {
+            "todo_al_inicio": true,
+            "lineas": [
+              "Oro, plata",
+              "y esmeraldas"
+            ],
+            "resalta": 1,
+            "insignia": "A bordo",
+            "dibujo": "moneda",
+            "palabra_dibujo": "oro"
+          }
+        },
+        "c0-reclaman": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Hoy sigue allá abajo",
+            "fichas": [
+              {
+                "texto": "Colombia",
+                "dibujo": "bandera",
+                "en": 0.02
+              },
+              {
+                "texto": "España",
+                "dibujo": "documento",
+                "palabra": "España"
+              },
+              {
+                "texto": "Una nación indígena",
+                "dibujo": "montana",
+                "palabra": "nación"
+              },
+              {
+                "texto": "Una empresa",
+                "dibujo": "draga",
+                "palabra": "empresa"
+              }
+            ]
+          }
+        },
+        "c0-discusion": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -76,
+                  11
+                ],
+                "ancho": 22
+              },
+              {
+                "centro": [
+                  -75.8,
+                  10.5
+                ],
+                "ancho": 10,
+                "en": 0.15,
+                "dur": 2
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.35,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Cartagena",
+                "lugar": "cartagena",
+                "lado": "derecha",
+                "tam": 42,
+                "en": 0.05
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Mar Caribe",
+                "lugar": [
+                  -75.6,
+                  11.9
+                ],
+                "estilo": "mar",
+                "tam": 44,
+                "en": 0
+              }
+            ],
+            "cartela": {
+              "titulo": "¿Qué pasó?",
+              "sub": "Y qué sigue en discusión",
+              "en": 0.05
+            }
+          }
+        },
+        "c0-juegas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Adivina,",
+              "vota",
+              "y decide"
+            ],
+            "resalta": 2,
+            "insignia": "Tú participas",
+            "dibujo": "balanza",
+            "palabra_dibujo": "votar"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
+          "escena": "c0-pregunta",
           "texto": "¿De quién es un tesoro que lleva más de 300 años en el fondo del mar? Piensa en tu respuesta, porque al final te la voy a pedir.",
+          "cortes": [
+            {
+              "escena": "c0-piensa",
+              "palabra": 16
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f2",
-          "texto": "En 1708, el galeón español San José se hundió frente a Cartagena de Indias, en pleno combate, con oro, plata y esmeraldas a bordo."
+          "escena": "c0-hundimiento",
+          "texto": "En 1708, el galeón español San José se hundió frente a Cartagena de Indias, en pleno combate, con oro, plata y esmeraldas a bordo.",
+          "cortes": [
+            {
+              "escena": "c0-carga",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "Hoy sigue allá abajo, mientras Colombia, España, una nación indígena y una empresa tienen algo que reclamar. Vamos a ver qué pasó y qué sigue en discusión. Tú vas a adivinar, a votar y a decidir."
+          "escena": "c0-reclaman",
+          "texto": "Hoy sigue allá abajo, mientras Colombia, España, una nación indígena y una empresa tienen algo que reclamar. Vamos a ver qué pasó y qué sigue en discusión. Tú vas a adivinar, a votar y a decidir.",
+          "cortes": [
+            {
+              "escena": "c0-discusion",
+              "palabra": 17
+            },
+            {
+              "escena": "c0-juegas",
+              "palabra": 27
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "La nave capitana",
-      "escenas": {},
+      "escenas": {
+        "c1-vasco": {
+          "plantilla": "titular",
+          "datos": {
+            "todo_al_inicio": true,
+            "lineas": [
+              "Hecho en el",
+              "País Vasco"
+            ],
+            "resalta": 1,
+            "insignia": "Finales del siglo XVII",
+            "dibujo": "bandera",
+            "palabra_dibujo": "construyó"
+          }
+        },
+        "c1-canones": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 60,
+            "antes": "más de",
+            "unidad": "cañones",
+            "rotulo": "Un galeón de guerra",
+            "dibujo": "canon"
+          }
+        },
+        "c1-doble": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Hecho para dos tareas",
+            "fichas": [
+              {
+                "texto": "Transportar riquezas",
+                "dibujo": "moneda",
+                "palabra": "transportar"
+              },
+              {
+                "texto": "Y también defenderlas",
+                "dibujo": "canon",
+                "palabra": "defenderlas",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-flota": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74,
+                  6
+                ],
+                "ancho": 40
+              },
+              {
+                "centro": [
+                  -68,
+                  13
+                ],
+                "ancho": 48,
+                "palabra": "convoy",
+                "dur": 2
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.3,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Cartagena",
+                "lugar": "cartagena",
+                "lado": "abajo",
+                "tam": 36,
+                "en": 0.05
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -75.6,
+                    10.5
+                  ],
+                  [
+                    -71,
+                    15
+                  ],
+                  [
+                    -64,
+                    19
+                  ],
+                  [
+                    -57,
+                    21.5
+                  ]
+                ],
+                "estilo": "flecha",
+                "grosor": 9,
+                "color": "acento",
+                "palabra": "hacia",
+                "dur": 1.6
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Suramérica",
+                "lugar": [
+                  -67,
+                  3
+                ],
+                "estilo": "pais",
+                "tam": 52,
+                "palabra": "Suramérica"
+              },
+              {
+                "texto": "Hacia España",
+                "lugar": [
+                  -57,
+                  18
+                ],
+                "estilo": "titulo",
+                "tam": 42,
+                "palabra": "España"
+              }
+            ],
+            "cartela": {
+              "titulo": "Flota de Tierra Firme",
+              "sub": "El San José, nave capitana",
+              "palabra": "capitana"
+            }
+          }
+        },
+        "c1-general": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "casa_alegre",
+            "anios": "En 1708",
+            "pose": "senalar",
+            "nombre": "General Santillán",
+            "rol": "José Fernández, conde de Casa Alegre",
+            "palabra_rol": "conde"
+          }
+        },
+        "c1-bodegas": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "oro",
+                "palabra": "oro"
+              },
+              {
+                "texto": "plata",
+                "palabra": "plata"
+              },
+              {
+                "texto": "esmeraldas",
+                "palabra": "esmeraldas"
+              }
+            ]
+          }
+        },
+        "c1-guerra": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Guerra de Sucesión Española",
+            "fichas": [
+              {
+                "texto": "España, en guerra",
+                "dibujo": "documento",
+                "en": 0.02
+              },
+              {
+                "texto": "Una pelea por el trono",
+                "dibujo": "balanza",
+                "palabra": "pelea"
+              },
+              {
+                "texto": "Inglaterra, en contra",
+                "dibujo": "canon",
+                "palabra": "Inglaterra",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-blanco": {
+          "plantilla": "titular",
+          "datos": {
+            "todo_al_inicio": true,
+            "lineas": [
+              "Un blanco",
+              "perfecto"
+            ],
+            "resalta": 1,
+            "insignia": "Un barco cargado de riquezas",
+            "dibujo": "moneda",
+            "palabra_dibujo": "barco"
+          }
+        },
+        "c1-ruta": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -77.5,
+                  9.9
+                ],
+                "ancho": 9.5
+              }
+            ],
+            "paises": [
+              {
+                "id": "panama",
+                "color": "acento2",
+                "opacidad": 0.4,
+                "en": 0
+              },
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.2,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Portobelo",
+                "lugar": [
+                  -79.65,
+                  9.55
+                ],
+                "lado": "abajo",
+                "tam": 40,
+                "palabra": "Portobelo"
+              },
+              {
+                "texto": "Cartagena",
+                "lugar": "cartagena",
+                "lado": "derecha",
+                "tam": 40,
+                "palabra": "Cartagena"
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -79.65,
+                    9.65
+                  ],
+                  [
+                    -78.4,
+                    10.3
+                  ],
+                  [
+                    -77,
+                    10.55
+                  ],
+                  [
+                    -75.8,
+                    10.38
+                  ]
+                ],
+                "estilo": "discontinua",
+                "color": "tinta",
+                "grosor": 6,
+                "palabra": "salió",
+                "dur": 3.2,
+                "movil": "barco",
+                "tam_icono": 90
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Mar Caribe",
+                "lugar": [
+                  -77.6,
+                  11.4
+                ],
+                "estilo": "mar",
+                "tam": 42,
+                "en": 0
+              },
+              {
+                "texto": "Panamá",
+                "lugar": [
+                  -80.4,
+                  8.7
+                ],
+                "estilo": "pais",
+                "tam": 40,
+                "palabra": "Panamá"
+              }
+            ],
+            "cartela": {
+              "titulo": "1708",
+              "sub": "De Portobelo a Cartagena",
+              "en": 0.03
+            }
+          }
+        },
+        "c1-escuadra": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una escuadra",
+              "inglesa",
+              "rondaba"
+            ],
+            "resalta": 1,
+            "insignia": "El viaje era corto",
+            "dibujo": "canon",
+            "palabra_dibujo": "escuadra"
+          }
+        },
+        "c1-aviso": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Castillo San Felipe de Barajas, Cartagena 07.jpg",
+            "pie": "Castillo San Felipe, Cartagena (hoy)",
+            "insignia": "Cartagena",
+            "titulo": "El gobernador avisó",
+            "texto": "Aun así, el convoy se hizo a la mar",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "avisó",
+              "texto": "convoy"
+            }
+          }
+        },
+        "c1-emboscada": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -75.9,
+                  10.3
+                ],
+                "ancho": 7
+              },
+              {
+                "centro": [
+                  -75.8,
+                  10.25
+                ],
+                "ancho": 4.2,
+                "palabra": "islas",
+                "dur": 1.4
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.3,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Cartagena",
+                "lugar": "cartagena",
+                "lado": "derecha",
+                "tam": 40,
+                "en": 0.02
+              },
+              {
+                "texto": "Islas del Rosario",
+                "lugar": [
+                  -75.77,
+                  10.17
+                ],
+                "lado": "izquierda",
+                "tam": 48,
+                "palabra": "Rosario"
+              },
+              {
+                "texto": "Barú",
+                "lugar": [
+                  -75.62,
+                  10.17
+                ],
+                "lado": "abajo",
+                "tam": 48,
+                "palabra": "Barú"
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -77.6,
+                    10.6
+                  ],
+                  [
+                    -76.8,
+                    10.5
+                  ],
+                  [
+                    -76.2,
+                    10.35
+                  ]
+                ],
+                "estilo": "discontinua",
+                "color": "tinta",
+                "grosor": 6,
+                "en": 0.02,
+                "dur": 2.2,
+                "movil": "barco",
+                "tam_icono": 80
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "¡Esperando!",
+                "lugar": [
+                  -76.2,
+                  10.85
+                ],
+                "estilo": "titulo",
+                "tam": 44,
+                "palabra": "esperando"
+              }
+            ],
+            "cartela": {
+              "titulo": "Cerca de la meta",
+              "sub": "Zona aproximada",
+              "en": 0.03
+            }
+          }
+        }
+      },
       "frases": [
         {
           "id": "f4",
-          "texto": "El San José se construyó en el País Vasco a finales del siglo XVII. Era un galeón de guerra, con más de 60 cañones. Estaba hecho para transportar riquezas y también para defenderlas."
+          "escena": "c1-vasco",
+          "texto": "El San José se construyó en el País Vasco a finales del siglo XVII. Era un galeón de guerra, con más de 60 cañones. Estaba hecho para transportar riquezas y también para defenderlas.",
+          "cortes": [
+            {
+              "escena": "c1-canones",
+              "palabra": 14
+            },
+            {
+              "escena": "c1-doble",
+              "palabra": 24
+            }
+          ]
         },
         {
           "id": "f5",
-          "texto": "Fue la nave capitana de la Flota de Tierra Firme, el convoy que llevaba hacia España las riquezas de Suramérica. La mandaba el general José Fernández de Santillán, conde de Casa Alegre. En sus bodegas viajaban oro, monedas de plata y esmeraldas."
+          "escena": "c1-flota",
+          "texto": "Fue la nave capitana de la Flota de Tierra Firme, el convoy que llevaba hacia España las riquezas de Suramérica. La mandaba el general José Fernández de Santillán, conde de Casa Alegre. En sus bodegas viajaban oro, monedas de plata y esmeraldas.",
+          "cortes": [
+            {
+              "escena": "c1-general",
+              "palabra": 20
+            },
+            {
+              "escena": "c1-bodegas",
+              "palabra": 32
+            }
+          ]
         },
         {
           "id": "f6",
-          "texto": "Era un momento peligroso: España vivía la Guerra de Sucesión, una pelea por la corona, e Inglaterra estaba en el bando contrario. Un barco cargado de riquezas era un blanco perfecto."
+          "escena": "c1-guerra",
+          "texto": "Era un momento peligroso: España vivía la Guerra de Sucesión, una pelea por la corona, e Inglaterra estaba en el bando contrario. Un barco cargado de riquezas era un blanco perfecto.",
+          "cortes": [
+            {
+              "escena": "c1-blanco",
+              "palabra": 22
+            }
+          ]
         },
         {
           "id": "f7",
-          "texto": "En 1708, la flota salió de Portobelo, en la actual Panamá, rumbo a Cartagena. El viaje era corto, pero había una escuadra inglesa rondando."
+          "escena": "c1-ruta",
+          "texto": "En 1708, la flota salió de Portobelo, en la actual Panamá, rumbo a Cartagena. El viaje era corto, pero había una escuadra inglesa rondando.",
+          "cortes": [
+            {
+              "escena": "c1-escuadra",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f8",
-          "texto": "El gobernador de Cartagena avisó del peligro. Aun así, el convoy se hizo a la mar. Cerca de la meta, entre las islas del Rosario y Barú, lo estaban esperando."
+          "escena": "c1-aviso",
+          "texto": "El gobernador de Cartagena avisó del peligro. Aun así, el convoy se hizo a la mar. Cerca de la meta, entre las islas del Rosario y Barú, lo estaban esperando.",
+          "cortes": [
+            {
+              "escena": "c1-emboscada",
+              "palabra": 16
+            }
+          ]
         }
       ]
     },
     {
       "id": "c2",
       "titulo": "La batalla de Barú",
-      "escenas": {},
+      "escenas": {
+        "c2-fecha": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Los ingleses",
+              "atacan"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Junio",
+              "numero": "8",
+              "abajo": "1708",
+              "lado": "izquierda",
+              "en": 0.02
+            }
+          }
+        },
+        "c2-wager": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "wager",
+            "anios": "En 1708",
+            "pose": "senalar",
+            "rol": "Comodoro al mando del ataque inglés",
+            "palabra_rol": "comodoro"
+          }
+        },
+        "c2-objetivo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No solo",
+              "hundir:",
+              "capturar"
+            ],
+            "resalta": 2,
+            "insignia": "Querían la carga",
+            "dibujo": "moneda",
+            "palabra_dibujo": "carga"
+          }
+        },
+        "c2-duelo": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -76,
+                  10.3
+                ],
+                "ancho": 6
+              },
+              {
+                "centro": [
+                  -76.1,
+                  10.2
+                ],
+                "ancho": 3.6,
+                "palabra": "dispararon",
+                "dur": 1.4
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.3,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Cartagena",
+                "lugar": "cartagena",
+                "lado": "derecha",
+                "tam": 46,
+                "en": 0.02
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -77.3,
+                    9.8
+                  ],
+                  [
+                    -76.9,
+                    10.05
+                  ],
+                  [
+                    -76.5,
+                    10.15
+                  ]
+                ],
+                "estilo": "discontinua",
+                "color": "tinta",
+                "grosor": 7,
+                "en": 0.02,
+                "dur": 2.4,
+                "movil": "barco",
+                "tam_icono": 100
+              },
+              {
+                "puntos": [
+                  [
+                    -75.75,
+                    10
+                  ],
+                  [
+                    -75.95,
+                    10.1
+                  ],
+                  [
+                    -76.15,
+                    10.17
+                  ]
+                ],
+                "estilo": "discontinua",
+                "color": "acento",
+                "grosor": 7,
+                "en": 0.02,
+                "dur": 2.4,
+                "movil": "barco",
+                "tam_icono": 100
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Wager",
+                "lugar": [
+                  -76.65,
+                  10.4
+                ],
+                "estilo": "titulo",
+                "tam": 48,
+                "palabra": "Wager"
+              },
+              {
+                "texto": "San José",
+                "lugar": [
+                  -76.05,
+                  9.9
+                ],
+                "estilo": "titulo",
+                "tam": 48,
+                "palabra": "capitana"
+              }
+            ],
+            "cartela": {
+              "titulo": "Duelo de cerca",
+              "sub": "Zona aproximada",
+              "en": 0.03
+            }
+          }
+        },
+        "c2-cuadro": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Wager's Action off Cartagena, 28 May 1708.jpg",
+            "pie": "Combate frente a Cartagena, 1708 (pintura)",
+            "insignia": "Entre el humo",
+            "titulo": "El San José desaparece",
+            "texto": "Bajo el agua en muy poco tiempo",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "San",
+              "texto": "agua"
+            }
+          }
+        },
+        "c2-perdido": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Todo se fue al fondo",
+            "fichas": [
+              {
+                "texto": "Su gente",
+                "dibujo": "cruz",
+                "palabra": "gente"
+              },
+              {
+                "texto": "Su carga",
+                "dibujo": "moneda",
+                "palabra": "carga"
+              },
+              {
+                "texto": "Ingleses sin premio",
+                "dibujo": "canon",
+                "palabra": "premio",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-abordo": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 600,
+            "antes": "unas",
+            "rotulo": "personas iban a bordo"
+          }
+        },
+        "c2-cuantas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuántas",
+              "sobrevivieron?"
+            ],
+            "resalta": 1,
+            "insignia": "Di un número",
+            "dibujo": "reloj",
+            "palabra_dibujo": "número"
+          }
+        },
+        "c2-once": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 11,
+            "antes": "apenas",
+            "rotulo": "sobrevivientes",
+            "contar": false
+          }
+        },
+        "c2-tumba": {
+          "plantilla": "titular",
+          "datos": {
+            "todo_al_inicio": true,
+            "lineas": [
+              "Ese lugar es",
+              "también",
+              "una tumba"
+            ],
+            "resalta": 2,
+            "dibujo": "cruz",
+            "palabra_dibujo": "lugar"
+          }
+        },
+        "c2-joaquin": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -76,
+                  10.4
+                ],
+                "ancho": 6
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.3,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Cartagena",
+                "lugar": "cartagena",
+                "lado": "derecha",
+                "tam": 50,
+                "en": 0.02
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -76.5,
+                    9.95
+                  ],
+                  [
+                    -76.35,
+                    10.35
+                  ],
+                  [
+                    -75.95,
+                    10.52
+                  ],
+                  [
+                    -75.62,
+                    10.43
+                  ]
+                ],
+                "estilo": "discontinua",
+                "color": "acento",
+                "grosor": 7,
+                "palabra": "logró",
+                "dur": 2.4,
+                "movil": "barco",
+                "tam_icono": 90
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Mar Caribe",
+                "lugar": [
+                  -77.5,
+                  10.9
+                ],
+                "estilo": "mar",
+                "tam": 42,
+                "en": 0
+              },
+              {
+                "texto": "San Joaquín",
+                "lugar": [
+                  -76.75,
+                  10.25
+                ],
+                "estilo": "titulo",
+                "tam": 54,
+                "palabra": "San"
+              }
+            ],
+            "cartela": {
+              "titulo": "La batalla siguió",
+              "sub": "Un galeón logra escapar",
+              "en": 0.03
+            }
+          }
+        },
+        "c2-santacruz": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La Santa Cruz",
+            "fichas": [
+              {
+                "texto": "Capturada",
+                "dibujo": "bandera",
+                "palabra": "capturada"
+              },
+              {
+                "texto": "De madrugada",
+                "dibujo": "reloj",
+                "palabra": "madrugada"
+              },
+              {
+                "texto": "Con mucho menos tesoro",
+                "dibujo": "moneda",
+                "palabra": "menos",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-amargo": {
+          "plantilla": "titular",
+          "datos": {
+            "todo_al_inicio": true,
+            "lineas": [
+              "Una victoria",
+              "amarga"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "sabor"
+          }
+        },
+        "c2-juicio": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "nombre": "Capitán Bridge",
+              "rol": "Juzgado tras la batalla",
+              "sombrero": "bicornio",
+              "peinado": "peluca",
+              "pelo": "#8a7a66",
+              "ropa": "#2b3f5c",
+              "cuello": "lazo",
+              "expresion": "serio",
+              "pose": "brazos-cruzados"
+            },
+            "derecha": {
+              "nombre": "Capitán Windsor",
+              "rol": "Juzgado tras la batalla",
+              "sombrero": "bicornio",
+              "peinado": "peluca",
+              "pelo": "#5a4636",
+              "ropa": "#3d4a3a",
+              "cuello": "lazo",
+              "expresion": "sorprendido",
+              "pose": "pensar"
+            }
+          }
+        }
+      },
       "frases": [
         {
           "id": "f9",
-          "texto": "El 8 de junio de 1708, los barcos ingleses del comodoro Charles Wager atacaron. Su objetivo no era solo hundir: querían capturar la carga."
+          "escena": "c2-fecha",
+          "texto": "El 8 de junio de 1708, los barcos ingleses del comodoro Charles Wager atacaron. Su objetivo no era solo hundir: querían capturar la carga.",
+          "cortes": [
+            {
+              "escena": "c2-wager",
+              "palabra": 9
+            },
+            {
+              "escena": "c2-objetivo",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f10",
+          "escena": "c2-duelo",
           "texto": "Wager fue directo contra la capitana. Los dos barcos se dispararon de cerca mientras caía la tarde."
         },
         {
           "id": "f11",
-          "texto": "Y de repente, entre el humo y los cañones, el San José desapareció bajo el agua en muy poco tiempo, con su gente y su carga. Los ingleses se quedaron sin el premio que más querían."
+          "escena": "c2-cuadro",
+          "texto": "Y de repente, entre el humo y los cañones, el San José desapareció bajo el agua en muy poco tiempo, con su gente y su carga. Los ingleses se quedaron sin el premio que más querían.",
+          "cortes": [
+            {
+              "escena": "c2-perdido",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f12",
+          "escena": "c2-abordo",
           "texto": "Ahora una cifra. A bordo iban unas 600 personas. ¿Cuántas crees que sobrevivieron? Di un número.",
+          "cortes": [
+            {
+              "escena": "c2-cuantas",
+              "palabra": 9
+            }
+          ],
           "interaccion": "revela-cifra",
           "pausa_despues": 3
         },
         {
           "id": "f13",
-          "texto": "Apenas once. Casi todos murieron esa noche, y por eso conviene recordar que ese lugar es también una tumba."
+          "escena": "c2-once",
+          "texto": "Apenas once. Casi todos murieron esa noche, y por eso conviene recordar que ese lugar es también una tumba.",
+          "cortes": [
+            {
+              "escena": "c2-tumba",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f14",
-          "texto": "La batalla siguió. Otro galeón, el San Joaquín, logró escapar hasta Cartagena. La Santa Cruz fue capturada de madrugada, pero llevaba mucho menos de lo que los ingleses soñaban."
+          "escena": "c2-joaquin",
+          "texto": "La batalla siguió. Otro galeón, el San Joaquín, logró escapar hasta Cartagena. La Santa Cruz fue capturada de madrugada, pero llevaba mucho menos de lo que los ingleses soñaban.",
+          "cortes": [
+            {
+              "escena": "c2-santacruz",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f15",
-          "texto": "La victoria inglesa dejó un sabor amargo: dos capitanes de Wager terminaron juzgados por no haber actuado como se esperaba en aquella jornada."
+          "escena": "c2-amargo",
+          "texto": "La victoria inglesa dejó un sabor amargo: dos capitanes de Wager terminaron juzgados por no haber actuado como se esperaba en aquella jornada.",
+          "cortes": [
+            {
+              "escena": "c2-juicio",
+              "palabra": 7
+            }
+          ]
         }
       ]
     },
     {
       "id": "c3",
       "titulo": "¿Explotó o no?",
-      "escenas": {},
+      "escenas": {
+        "c3-polvora": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Wager's Action off Cartagena, 28 May 1708.jpg",
+            "pie": "Combate frente a Cartagena, 1708 (Samuel Scott)",
+            "insignia": "Se ha repetido",
+            "titulo": "¿Voló por los aires?",
+            "texto": "La versión: estalló la pólvora",
+            "palabras": {
+              "titulo": "San",
+              "texto": "aires"
+            }
+          }
+        },
+        "c3-discusion": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "La versión de la explosión",
+            "lineas": [
+              "Hoy está en",
+              "discusión"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "versión"
+          }
+        },
+        "c3-importa": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "No es un detalle menor",
+            "fichas": [
+              {
+                "texto": "Cómo se hundió",
+                "dibujo": "barco",
+                "en": 0.05
+              },
+              {
+                "texto": "Qué hay hoy en el fondo",
+                "dibujo": "ancla",
+                "palabra": "entender",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-diario": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "wager",
+            "pose": "firmar",
+            "expresion": "pensativo",
+            "anios": "Diario",
+            "rol": "Una anotación destacada en 2025",
+            "palabra_anios": "diario",
+            "palabra_rol": "destacaron"
+          }
+        },
+        "c3-anota": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que anotó y creía Wager",
+            "fichas": [
+              {
+                "texto": "Poca o ninguna explosión",
+                "dibujo": "canon",
+                "palabra": "poca"
+              },
+              {
+                "texto": "Reventaron los costados",
+                "dibujo": "derrumbe",
+                "palabra": "reventó",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-relatos": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Coincide con relatos españoles",
+            "lineas": [
+              "Un casco",
+              "abierto"
+            ],
+            "resalta": 1,
+            "dibujo": "derrumbe",
+            "palabra_dibujo": "coincide",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-agrupados": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "buscador",
+            "pose": "pensar",
+            "anios": "En el fondo",
+            "rol": "Muchos objetos siguen agrupados",
+            "palabra_anios": "fondo",
+            "palabra_rol": "agrupados"
+          }
+        },
+        "c3-hipotesis": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Cómo se hundió? Hay discusión",
+            "fichas": [
+              {
+                "texto": "Falla del casco",
+                "dibujo": "derrumbe",
+                "palabra": "plantea"
+              },
+              {
+                "texto": "Explosión",
+                "dibujo": "canon",
+                "palabra": "defienden"
+              },
+              {
+                "texto": "Sigue la investigación",
+                "dibujo": "balanza",
+                "palabra": "investigación"
+              }
+            ]
+          }
+        },
+        "c3-repaso": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Primer repaso",
+            "lineas": [
+              "¿En qué año",
+              "y frente a",
+              "qué ciudad?"
+            ],
+            "resalta": 2,
+            "dibujo": "calendario",
+            "palabra_dibujo": "año"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f16",
-          "texto": "Durante tres siglos se ha repetido que el San José voló por los aires cuando estalló la pólvora. Pero esa versión hoy está en discusión. Y no es un detalle menor: saber cómo se hundió ayuda a entender lo que hoy hay en el fondo."
+          "escena": "c3-polvora",
+          "texto": "Durante tres siglos se ha repetido que el San José voló por los aires cuando estalló la pólvora. Pero esa versión hoy está en discusión. Y no es un detalle menor: saber cómo se hundió ayuda a entender lo que hoy hay en el fondo.",
+          "cortes": [
+            {
+              "escena": "c3-discusion",
+              "palabra": 18
+            },
+            {
+              "escena": "c3-importa",
+              "palabra": 31
+            }
+          ]
         },
         {
           "id": "f17",
-          "texto": "En 2025, investigadores colombianos destacaron una anotación en el diario del propio Wager: hubo poca o ninguna explosión, y él creía que lo que reventó fueron los costados del barco. Eso coincide con relatos españoles de un casco abierto."
+          "escena": "c3-diario",
+          "texto": "En 2025, investigadores colombianos destacaron una anotación en el diario del propio Wager: hubo poca o ninguna explosión, y él creía que lo que reventó fueron los costados del barco. Eso coincide con relatos españoles de un casco abierto.",
+          "cortes": [
+            {
+              "escena": "c3-anota",
+              "palabra": 13
+            },
+            {
+              "escena": "c3-relatos",
+              "palabra": 30
+            }
+          ]
         },
         {
           "id": "f18",
-          "texto": "Además, en el fondo muchos objetos siguen agrupados, algo difícil de esperar tras un gran estallido. Por eso se plantea una falla del casco. Otros, como la empresa que reclama, defienden la explosión. La investigación continúa."
+          "escena": "c3-agrupados",
+          "texto": "Además, en el fondo muchos objetos siguen agrupados, algo difícil de esperar tras un gran estallido. Por eso se plantea una falla del casco. Otros, como la empresa que reclama, defienden la explosión. La investigación continúa.",
+          "cortes": [
+            {
+              "escena": "c3-hipotesis",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f19",
+          "escena": "c3-repaso",
           "texto": "Primer repaso: ¿en qué año se hundió el galeón y frente a qué ciudad? Responde en voz alta.",
           "interaccion": "repaso",
           "pausa_despues": 3
@@ -331,70 +1613,970 @@
     {
       "id": "c4",
       "titulo": "El hallazgo",
-      "escenas": {},
+      "escenas": {
+        "c4-respuesta": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -75.6,
+                  10
+                ],
+                "ancho": 12
+              },
+              {
+                "centro": [
+                  -75.7,
+                  10.2
+                ],
+                "ancho": 8,
+                "palabra": "Después",
+                "dur": 1.5
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.35,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Cartagena",
+                "lugar": "cartagena",
+                "lado": "derecha",
+                "tam": 46,
+                "palabra": "Cartagena"
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Mar Caribe",
+                "lugar": [
+                  -77.4,
+                  11.1
+                ],
+                "estilo": "mar",
+                "tam": 40,
+                "en": 0
+              }
+            ],
+            "cartela": {
+              "titulo": "La respuesta: 1708",
+              "sub": "Frente a Cartagena de Indias",
+              "palabra": "1708"
+            }
+          }
+        },
+        "c4-silencio": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Después, un largo silencio",
+            "actual": 1,
+            "palabra_actual": "ochenta",
+            "hitos": [
+              {
+                "anio": "1708",
+                "texto": "El galeón se hunde frente a Cartagena"
+              },
+              {
+                "anio": "Años 80",
+                "texto": "Sea Search Armada asegura haber ubicado el sitio"
+              },
+              {
+                "anio": "2015",
+                "texto": "Una expedición encuentra el pecio"
+              }
+            ]
+          }
+        },
+        "c4-niega": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Colombia sostiene que la empresa",
+            "lineas": [
+              "Nunca halló",
+              "el galeón"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "nunca"
+          }
+        },
+        "c4-expedicion": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -76,
+                  10.6
+                ],
+                "ancho": 12
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.35,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Cartagena",
+                "lugar": "cartagena",
+                "lado": "derecha",
+                "tam": 44,
+                "en": 0
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Zona aproximada",
+                "lugar": [
+                  -77.1,
+                  10.5
+                ],
+                "estilo": "titulo",
+                "tam": 42,
+                "en": 0.4
+              }
+            ],
+            "cartela": {
+              "titulo": "27 de noviembre de 2015",
+              "sub": "Expedición apoyada por Colombia",
+              "palabra": "noviembre"
+            }
+          }
+        },
+        "c4-robot": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 600,
+            "antes": "a más de",
+            "unidad": "metros",
+            "rotulo": "hallado con un robot submarino",
+            "dibujo": "ancla",
+            "palabra_rotulo": "más"
+          }
+        },
+        "c4-anuncio": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Comienzos de diciembre de 2015",
+            "lineas": [
+              "El presidente",
+              "Santos lo",
+              "anunció"
+            ],
+            "resalta": 2,
+            "dibujo": "documento",
+            "palabra_dibujo": "presidente"
+          }
+        },
+        "c4-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Adivina",
+            "lineas": [
+              "¿Qué detalle",
+              "lo confirmó?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "fotos"
+          }
+        },
+        "c4-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Elige una",
+            "fichas": [
+              {
+                "texto": "Un nombre pintado",
+                "dibujo": "pluma",
+                "palabra": "nombre"
+              },
+              {
+                "texto": "Cañones con delfines",
+                "dibujo": "canon",
+                "palabra": "cañones"
+              },
+              {
+                "texto": "Una campana",
+                "dibujo": "ancla",
+                "palabra": "campana"
+              }
+            ]
+          }
+        },
+        "c4-delfines": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "La respuesta",
+            "lineas": [
+              "Cañones de",
+              "bronce con",
+              "delfines"
+            ],
+            "resalta": 2,
+            "dibujo": "canon",
+            "palabra_dibujo": "cañones"
+          }
+        },
+        "c4-fotos": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "buscador",
+            "pose": "senalar",
+            "expresion": "sonrisa",
+            "anios": "El robot",
+            "rol": "Bajó cerca de los cañones y los fotografió",
+            "palabra_anios": "robot",
+            "palabra_rol": "metros"
+          }
+        },
+        "c4-monedas": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1707",
+            "antes": "acuñadas en Lima en",
+            "rotulo": "monedas de oro vistas en imágenes",
+            "dibujo": "moneda",
+            "palabra_rotulo": "monedas"
+          }
+        },
+        "c4-ruta": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -77,
+                  -1
+                ],
+                "ancho": 58
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Lima",
+                "lugar": [
+                  -77.03,
+                  -12.05
+                ],
+                "lado": "derecha",
+                "tam": 46,
+                "en": 0.05
+              },
+              {
+                "texto": "Portobelo",
+                "lugar": [
+                  -79.65,
+                  9.55
+                ],
+                "lado": "izquierda",
+                "tam": 40,
+                "en": 0.12
+              },
+              {
+                "texto": "Cartagena",
+                "lugar": "cartagena",
+                "lado": "derecha",
+                "tam": 40,
+                "en": 0.2
+              }
+            ],
+            "rutas": [
+              {
+                "puntos": [
+                  [
+                    -79.65,
+                    9.55
+                  ],
+                  [
+                    -77.9,
+                    10.4
+                  ],
+                  [
+                    -75.55,
+                    10.4
+                  ]
+                ],
+                "estilo": "discontinua",
+                "color": "acento",
+                "grosor": 7,
+                "movil": "barco",
+                "dur": 1.6,
+                "en": 0.35
+              }
+            ],
+            "cartela": {
+              "titulo": "Otra pista fuerte",
+              "sub": "Coinciden con la época y la ruta",
+              "palabra": "pista"
+            }
+          }
+        },
+        "c4-mito": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "«Ya sacaron todo el tesoro»",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "balanza",
+                "en": 0.05
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "moneda",
+                "palabra": "realidad"
+              }
+            ]
+          }
+        },
+        "c4-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Veredicto",
+            "lineas": [
+              "Es un",
+              "mito"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "noviembre",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-piezas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Recuperado en noviembre de 2025",
+            "fichas": [
+              {
+                "texto": "Un cañón",
+                "dibujo": "canon",
+                "palabra": "cañón"
+              },
+              {
+                "texto": "Porcelana",
+                "dibujo": "documento",
+                "palabra": "porcelana"
+              },
+              {
+                "texto": "Tres monedas",
+                "dibujo": "moneda",
+                "palabra": "tres"
+              },
+              {
+                "texto": "Algunos fragmentos",
+                "dibujo": "derrumbe",
+                "palabra": "fragmentos"
+              }
+            ]
+          }
+        },
+        "c4-reserva": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -76,
+                  10.3
+                ],
+                "ancho": 10
+              },
+              {
+                "centro": [
+                  -76,
+                  10.2
+                ],
+                "ancho": 8,
+                "palabra": "ubicación",
+                "dur": 1.5
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.35,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Cartagena",
+                "lugar": "cartagena",
+                "lado": "derecha",
+                "tam": 44,
+                "en": 0.05
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "?",
+                "lugar": [
+                  -76.9,
+                  10.2
+                ],
+                "estilo": "titulo",
+                "tam": 120,
+                "palabra": "abajo"
+              }
+            ],
+            "cartela": {
+              "titulo": "El resto sigue abajo",
+              "sub": "Ubicación exacta en reserva",
+              "palabra": "abajo"
+            }
+          }
+        },
+        "c4-responde": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Piensa antes de oírlo",
+            "lineas": [
+              "¿Año y",
+              "ciudad?"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f20",
-          "texto": "En 1708, frente a Cartagena. Después vino un largo silencio. A comienzos de los años ochenta, la empresa Sea Search Armada aseguró haber ubicado el sitio. Colombia sostiene que nunca halló el galeón."
+          "escena": "c4-respuesta",
+          "texto": "En 1708, frente a Cartagena. Después vino un largo silencio. A comienzos de los años ochenta, la empresa Sea Search Armada aseguró haber ubicado el sitio. Colombia sostiene que nunca halló el galeón.",
+          "cortes": [
+            {
+              "escena": "c4-silencio",
+              "palabra": 10
+            },
+            {
+              "escena": "c4-niega",
+              "palabra": 26
+            }
+          ]
         },
         {
           "id": "f21",
-          "texto": "El 27 de noviembre de 2015, una expedición apoyada por Colombia encontró el pecio a más de 600 metros, usando un robot submarino. Días después, el presidente Juan Manuel Santos lo anunció, y la noticia dio la vuelta al mundo."
+          "escena": "c4-expedicion",
+          "texto": "El 27 de noviembre de 2015, una expedición apoyada por Colombia encontró el pecio a más de 600 metros, usando un robot submarino. Días después, el presidente Juan Manuel Santos lo anunció, y la noticia dio la vuelta al mundo.",
+          "cortes": [
+            {
+              "escena": "c4-robot",
+              "palabra": 14
+            },
+            {
+              "escena": "c4-anuncio",
+              "palabra": 23
+            }
+          ]
         },
         {
           "id": "f22",
+          "escena": "c4-adivina",
           "texto": "Adivina: ¿qué detalle de las fotos confirmó que era el San José? ¿Un nombre pintado, unos cañones con delfines o una campana? Elige.",
+          "cortes": [
+            {
+              "escena": "c4-opciones",
+              "palabra": 12
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f23",
-          "texto": "Los cañones de bronce, adornados con delfines. El robot bajó a pocos metros de ellos y los fotografió."
+          "escena": "c4-delfines",
+          "texto": "Los cañones de bronce, adornados con delfines. El robot bajó a pocos metros de ellos y los fotografió.",
+          "cortes": [
+            {
+              "escena": "c4-fotos",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f24",
-          "texto": "En 2025, un estudio de imágenes submarinas reconoció monedas de oro acuñadas en Lima en 1707. Es otra pista fuerte, porque coinciden con la época y la ruta."
+          "escena": "c4-monedas",
+          "texto": "En 2025, un estudio de imágenes submarinas reconoció monedas de oro acuñadas en Lima en 1707. Es otra pista fuerte, porque coinciden con la época y la ruta.",
+          "cortes": [
+            {
+              "escena": "c4-ruta",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f25",
+          "escena": "c4-mito",
           "texto": "¿Mito o realidad? «Ya sacaron todo el tesoro.» Vota.",
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f26",
-          "texto": "Mito. En noviembre de 2025 se recuperaron unas pocas piezas para estudiarlas: un cañón, porcelana, tres monedas y algunos fragmentos. Pasaron a un proceso de conservación. El resto sigue abajo, y la ubicación exacta se mantiene en reserva."
+          "escena": "c4-veredicto",
+          "texto": "Mito. En noviembre de 2025 se recuperaron unas pocas piezas para estudiarlas: un cañón, porcelana, tres monedas y algunos fragmentos. Pasaron a un proceso de conservación. El resto sigue abajo, y la ubicación exacta se mantiene en reserva.",
+          "cortes": [
+            {
+              "escena": "c4-piezas",
+              "palabra": 12
+            },
+            {
+              "escena": "c4-reserva",
+              "palabra": 26
+            }
+          ]
         }
-      ]
+      ],
+      "tarjeta": "c4-responde"
     },
     {
       "id": "c5",
       "titulo": "¿De quién es?",
-      "escenas": {},
+      "escenas": {
+        "c5-patrimonio": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "La posición de Colombia",
+            "lineas": [
+              "Patrimonio",
+              "cultural de",
+              "la nación"
+            ],
+            "resalta": 2,
+            "dibujo": "bandera",
+            "palabra_dibujo": "defiende"
+          }
+        },
+        "c5-corte": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Corte Suprema, 2007: a la empresa",
+            "fichas": [
+              {
+                "texto": "La mitad del tesoro",
+                "dibujo": "moneda",
+                "palabra": "2007"
+              },
+              {
+                "texto": "No del patrimonio cultural",
+                "dibujo": "balanza",
+                "palabra": "pero",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-grupos": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Parte del pleito",
+            "lineas": [
+              "¿Qué entra",
+              "en cada",
+              "grupo?"
+            ],
+            "resalta": 2,
+            "dibujo": "documento",
+            "palabra_dibujo": "grupo"
+          }
+        },
+        "c5-espana": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Wager's Action off Cartagena, 28 May 1708.jpg",
+            "pie": "Combate frente a Cartagena, 1708 (Samuel Scott)",
+            "lado": "derecha",
+            "insignia": "Lo que sostiene España",
+            "titulo": "Barco de Estado",
+            "texto": "Era un barco de guerra español",
+            "palabras": {
+              "titulo": "sostiene",
+              "texto": "barco"
+            }
+          }
+        },
+        "c5-qhara": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -68,
+                  -14
+                ],
+                "ancho": 50
+              },
+              {
+                "centro": [
+                  -67,
+                  -18
+                ],
+                "ancho": 34,
+                "palabra": "Bolivia",
+                "dur": 1.4
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Potosí",
+                "lugar": [
+                  -65.75,
+                  -19.58
+                ],
+                "lado": "derecha",
+                "tam": 46,
+                "palabra": "Bolivia"
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Bolivia",
+                "lugar": [
+                  -65,
+                  -15.5
+                ],
+                "estilo": "pais",
+                "tam": 46,
+                "palabra": "Bolivia"
+              }
+            ],
+            "cartela": {
+              "titulo": "Nación Qhara Qhara",
+              "sub": "También reclama, desde Bolivia",
+              "palabra": "Qhara"
+            }
+          }
+        },
+        "c5-plata": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Según la nación Qhara Qhara",
+            "lineas": [
+              "Plata de",
+              "Potosí, con",
+              "su trabajo"
+            ],
+            "resalta": 2,
+            "dibujo": "moneda",
+            "palabra_dibujo": "plata"
+          }
+        },
+        "c5-haya": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Arbitraje en La Haya",
+            "fichas": [
+              {
+                "texto": "Demanda la empresa",
+                "dibujo": "documento",
+                "palabra": "empresa"
+              },
+              {
+                "texto": "Responde Colombia",
+                "dibujo": "balanza",
+                "palabra": "Colombia"
+              }
+            ]
+          }
+        },
+        "c5-demanda": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Lo que pide la empresa a Colombia",
+            "cifras": [
+              {
+                "valor": 10000,
+                "moneda": "US$",
+                "unidad": "millones",
+                "rotulo": "Pedía unos",
+                "palabra": "10.000"
+              },
+              {
+                "valor": 6600,
+                "moneda": "US$",
+                "unidad": "millones",
+                "rotulo": "Nov. 2026, según la prensa",
+                "palabra": "rebajó",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-sin-fallo": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "El arbitraje",
+            "lineas": [
+              "Todavía sin",
+              "decisión"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-cuanto": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "?",
+            "antes": "¿cuánto vale?",
+            "rotulo": "Solo estimaciones: nadie lo ha contado",
+            "dibujo": "moneda",
+            "palabra_rotulo": "estimaciones"
+          }
+        },
+        "c5-valor": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "buscador",
+            "pose": "discurso",
+            "expresion": "sonrisa",
+            "nombre": "Arqueólogos",
+            "anios": "Su mirada",
+            "rol": "El mayor valor: la historia que guarda",
+            "palabra_anios": "arqueólogos",
+            "palabra_rol": "mayor"
+          }
+        },
+        "c5-historia": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Hace tres siglos, cómo se...",
+            "fichas": [
+              {
+                "texto": "Viajaba",
+                "dibujo": "barco",
+                "palabra": "viajaba"
+              },
+              {
+                "texto": "Comerciaba",
+                "dibujo": "moneda",
+                "palabra": "comerciaba"
+              },
+              {
+                "texto": "Combatía",
+                "dibujo": "canon",
+                "palabra": "combatía"
+              }
+            ]
+          }
+        },
+        "c5-donde": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -76,
+                  13
+                ],
+                "ancho": 36
+              },
+              {
+                "centro": [
+                  -76,
+                  10.4
+                ],
+                "ancho": 9,
+                "palabra": "frente",
+                "dur": 1.2
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento2",
+                "opacidad": 0.35,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Cartagena",
+                "lugar": "cartagena",
+                "lado": "derecha",
+                "tam": 44,
+                "palabra": "Cartagena"
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Mar Caribe",
+                "lugar": [
+                  -76,
+                  14.5
+                ],
+                "estilo": "mar",
+                "tam": 44,
+                "en": 0,
+                "hasta": "frente"
+              },
+              {
+                "texto": "Zona aproximada",
+                "lugar": [
+                  -77.1,
+                  10.6
+                ],
+                "estilo": "titulo",
+                "tam": 42,
+                "palabra": "Cartagena"
+              }
+            ],
+            "cartela": {
+              "titulo": "¿Dónde está el tesoro?",
+              "sub": "En el fondo del Caribe",
+              "palabra": "dónde"
+            }
+          }
+        },
+        "c5-profundidad": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 600,
+            "antes": "a unos",
+            "unidad": "metros",
+            "rotulo": "en un punto que el Estado no revela",
+            "dibujo": "ancla",
+            "palabra_rotulo": "punto"
+          }
+        },
+        "c5-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "La pregunta del principio",
+            "lineas": [
+              "¿De quién",
+              "debería ser?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "quién"
+          }
+        },
+        "c5-comenta": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Escríbelo en los comentarios",
+            "fichas": [
+              {
+                "texto": "Tu respuesta",
+                "dibujo": "pluma",
+                "en": 0.05
+              },
+              {
+                "texto": "Tu razón",
+                "dibujo": "balanza",
+                "palabra": "razón"
+              },
+              {
+                "texto": "Suscríbete",
+                "dibujo": "bandera",
+                "palabra": "suscríbete",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f27",
-          "texto": "Colombia lo defiende como patrimonio cultural de la nación. En 2007, la Corte Suprema había reconocido a la empresa la mitad de lo que contara como tesoro, pero no del patrimonio cultural. Qué entra en cada grupo ha sido parte del pleito."
+          "escena": "c5-patrimonio",
+          "texto": "Colombia lo defiende como patrimonio cultural de la nación. En 2007, la Corte Suprema había reconocido a la empresa la mitad de lo que contara como tesoro, pero no del patrimonio cultural. Qué entra en cada grupo ha sido parte del pleito.",
+          "cortes": [
+            {
+              "escena": "c5-corte",
+              "palabra": 9
+            },
+            {
+              "escena": "c5-grupos",
+              "palabra": 32
+            }
+          ]
         },
         {
           "id": "f28",
-          "texto": "España sostiene que era un barco de guerra de su Estado. Y la nación Qhara Qhara, de Bolivia, reclama porque, según afirma, parte de la plata salió de Potosí con el trabajo de sus antepasados."
+          "escena": "c5-espana",
+          "texto": "España sostiene que era un barco de guerra de su Estado. Y la nación Qhara Qhara, de Bolivia, reclama porque, según afirma, parte de la plata salió de Potosí con el trabajo de sus antepasados.",
+          "cortes": [
+            {
+              "escena": "c5-qhara",
+              "palabra": 11
+            },
+            {
+              "escena": "c5-plata",
+              "palabra": 22
+            }
+          ]
         },
         {
           "id": "f29",
-          "texto": "La empresa llevó a Colombia a un arbitraje en La Haya. Pedía unos 10.000 millones de dólares y, según la prensa, en noviembre de 2026 rebajó la cifra a 6.600. Todavía no hay decisión."
+          "escena": "c5-haya",
+          "texto": "La empresa llevó a Colombia a un arbitraje en La Haya. Pedía unos 10.000 millones de dólares y, según la prensa, en noviembre de 2026 rebajó la cifra a 6.600. Todavía no hay decisión.",
+          "cortes": [
+            {
+              "escena": "c5-demanda",
+              "palabra": 11
+            },
+            {
+              "escena": "c5-sin-fallo",
+              "palabra": 30
+            }
+          ],
+          "pausa_despues": 1.4
         },
         {
           "id": "f30",
-          "texto": "¿Y cuánto vale lo que hay abajo? Circulan cifras enormes, pero son estimaciones: nadie ha contado el contenido. Para los arqueólogos, además, el mayor valor está en la historia que guarda: cómo se viajaba, se comerciaba y se combatía hace tres siglos."
+          "escena": "c5-cuanto",
+          "texto": "¿Y cuánto vale lo que hay abajo? Circulan cifras enormes, pero son estimaciones: nadie ha contado el contenido. Para los arqueólogos, además, el mayor valor está en la historia que guarda: cómo se viajaba, se comerciaba y se combatía hace tres siglos.",
+          "cortes": [
+            {
+              "escena": "c5-valor",
+              "palabra": 18
+            },
+            {
+              "escena": "c5-historia",
+              "palabra": 31
+            }
+          ]
         },
         {
           "id": "f31",
-          "texto": "Entonces, ¿dónde está el tesoro? En el fondo del Caribe, frente a Cartagena, a unos 600 metros, en un punto que el Estado colombiano no revela."
+          "escena": "c5-donde",
+          "texto": "Entonces, ¿dónde está el tesoro? En el fondo del Caribe, frente a Cartagena, a unos 600 metros, en un punto que el Estado colombiano no revela.",
+          "cortes": [
+            {
+              "escena": "c5-profundidad",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f32",
+          "escena": "c5-pregunta",
           "texto": "Te dejo la pregunta del principio: ¿de quién debería ser, o qué habría que hacer con él? Escríbelo en los comentarios, con tu razón. Y suscríbete para más historias contadas con fuentes.",
+          "cortes": [
+            {
+              "escena": "c5-comenta",
+              "palabra": 17
+            }
+          ],
           "interaccion": "comentar"
         }
       ]

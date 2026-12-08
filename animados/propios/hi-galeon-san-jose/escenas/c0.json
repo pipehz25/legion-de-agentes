@@ -1,0 +1,29 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿De quién es", "un tesoro", "hundido?"], "resalta": 2, "todo_al_inicio": true, "dibujo": "moneda", "palabra_dibujo": "tesoro" } },
+    "c0-piensa": { "plantilla": "fichas", "datos": { "titulo": "¿De quién es? Piénsalo", "fichas": [
+      { "texto": "Más de 300 años", "dibujo": "reloj", "en": 0.02 },
+      { "texto": "En el fondo del mar", "dibujo": "ancla", "en": 0.15 },
+      { "texto": "Al final me respondes", "dibujo": "pluma", "palabra": "final", "resalta": true } ] } },
+    "c0-hundimiento": { "plantilla": "recorte", "datos": { "foto": "File:Wager's Action off Cartagena, 28 May 1708.jpg", "pie": "El combate, por Samuel Scott (siglo XVIII)", "insignia": "Año 1708", "titulo": "El galeón San José", "texto": "Se hundió en combate frente a Cartagena de Indias", "palabras": { "titulo": "galeón", "texto": "hundió" } } },
+    "c0-carga": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "lineas": ["Oro, plata", "y esmeraldas"], "resalta": 1, "insignia": "A bordo", "dibujo": "moneda", "palabra_dibujo": "oro" } },
+    "c0-reclaman": { "plantilla": "fichas", "datos": { "titulo": "Hoy sigue allá abajo", "fichas": [
+      { "texto": "Colombia", "dibujo": "bandera", "en": 0.02 },
+      { "texto": "España", "dibujo": "documento", "palabra": "España" },
+      { "texto": "Una nación indígena", "dibujo": "montana", "palabra": "nación" },
+      { "texto": "Una empresa", "dibujo": "draga", "palabra": "empresa" } ] } },
+    "c0-discusion": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-76, 11], "ancho": 22 }, { "centro": [-75.8, 10.5], "ancho": 10, "en": 0.15, "dur": 2 }],
+      "paises": [{ "id": "colombia", "color": "acento2", "opacidad": 0.35, "en": 0 }],
+      "marcas": [{ "texto": "Cartagena", "lugar": "cartagena", "lado": "derecha", "tam": 42, "en": 0.05 }],
+      "rotulos": [{ "texto": "Mar Caribe", "lugar": [-75.6, 11.9], "estilo": "mar", "tam": 44, "en": 0 }],
+      "cartela": { "titulo": "¿Qué pasó?", "sub": "Y qué sigue en discusión", "en": 0.05 } } },
+    "c0-juegas": { "plantilla": "titular", "datos": { "lineas": ["Adivina,", "vota", "y decide"], "resalta": 2, "insignia": "Tú participas", "dibujo": "balanza", "palabra_dibujo": "votar" } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-pregunta", "cortes": [{ "escena": "c0-piensa", "palabra": 16 }] },
+    { "id": "f2", "escena": "c0-hundimiento", "cortes": [{ "escena": "c0-carga", "palabra": 14 }] },
+    { "id": "f3", "escena": "c0-reclaman", "cortes": [{ "escena": "c0-discusion", "palabra": 17 }, { "escena": "c0-juegas", "palabra": 27 }] }
+  ]
+}
