@@ -1,0 +1,97 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-policia": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Mauro Prosperi",
+        "lineas": ["Policía italiano", "y pentatleta"],
+        "resalta": 1
+      }
+    },
+    "c1-corredores": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Running the Marathon des Sable.jpg",
+        "pie": "Corredores del Maratón, 2004 (no 1994)",
+        "insignia": "Maratón de las Arenas",
+        "titulo": "El desierto, a pie",
+        "texto": "Sahara marroquí, abril de 1994",
+        "lado": "derecha",
+        "palabras": { "titulo": "Maratón", "texto": "Arenas:" }
+      }
+    },
+    "c1-recorrido": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "El recorrido",
+        "cifras": [
+          { "valor": 250, "unidad": "km", "rotulo": "Unos, por el Sahara", "en": 0.05 },
+          { "valor": 6, "unidad": "etapas", "rotulo": "Repartidos en", "palabra": "seis", "resalta": true }
+        ]
+      }
+    },
+    "c1-primera": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Y una regla dura",
+        "lineas": ["Su primera", "carrera en", "el desierto"],
+        "resalta": 2
+      }
+    },
+    "c1-regla": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "La regla dura",
+        "fichas": [
+          { "texto": "Comida y equipo a cuestas", "dibujo": "montana", "palabra": "comida" },
+          { "texto": "Agua en los controles", "dibujo": "bandera", "palabra": "agua" }
+        ]
+      }
+    },
+    "c1-adivina": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Adivina antes de que lo diga",
+        "lineas": ["¿Cuántos", "corredores", "salieron?"],
+        "resalta": 2
+      }
+    },
+    "c1-opciones": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "¿Cuántos tomaron la salida?",
+        "cifras": [
+          { "valor": 80, "unidad": "corredores", "rotulo": "¿Ochenta?", "palabra": "Ochenta," },
+          { "valor": 500, "unidad": "corredores", "rotulo": "¿Quinientos?", "palabra": "quinientos" },
+          { "valor": 1000, "unidad": "corredores", "rotulo": "¿Mil?", "palabra": "mil?" }
+        ]
+      }
+    },
+    "c1-ochenta": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "La respuesta",
+        "lineas": ["Solo unos", "ochenta"],
+        "resalta": 1
+      }
+    },
+    "c1-antes-despues": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Corredores en la salida",
+        "cifras": [
+          { "valor": 80, "unidad": "corredores", "rotulo": "En 1994", "en": 0.05 },
+          { "valor": 1000, "unidad": "corredores", "rotulo": "Años después, más de", "palabra": "mil,", "resalta": true }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-policia" },
+    { "id": "f6", "escena": "c1-corredores", "cortes": [{ "escena": "c1-recorrido", "palabra": 13 }] },
+    { "id": "f7", "escena": "c1-primera", "cortes": [{ "escena": "c1-regla", "palabra": 12 }] },
+    { "id": "f8", "escena": "c1-adivina", "cortes": [{ "escena": "c1-opciones", "palabra": 13 }] },
+    { "id": "f9", "escena": "c1-ochenta", "cortes": [{ "escena": "c1-antes-despues", "palabra": 6 }] }
+  ]
+}

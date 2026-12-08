@@ -1,0 +1,97 @@
+{
+  "capitulo": "c6",
+  "escenas": {
+    "c6-fecha": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Repaso rápido:", "la tormenta"],
+        "resalta": 1,
+        "calendario": { "arriba": "Abril", "numero": "14", "abajo": "1994", "lado": "derecha", "palabra": "14" }
+      }
+    },
+    "c6-repaso": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Lo que pasó, en orden",
+        "actual": 2,
+        "palabra_actual": "oasis;",
+        "hitos": [
+          { "anio": "1994", "texto": "La tormenta de arena" },
+          { "anio": "Días", "texto": "Refugio en el santuario", "palabra": "santuario;" },
+          { "anio": "Día 8", "texto": "Llega a un oasis", "palabra": "octavo" }
+        ]
+      }
+    },
+    "c6-argelia": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 290,
+        "antes": "unos",
+        "unidad": "km",
+        "rotulo": "de la ruta: en Argelia",
+        "dibujo": "montana"
+      }
+    },
+    "c6-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Quedarse quieto", "o echar a caminar?"],
+        "resalta": 1,
+        "dibujo": "reloj",
+        "palabra_dibujo": "pregunta"
+      }
+    },
+    "c6-hizo": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Lo que hizo él",
+        "fichas": [
+          { "texto": "Primero, esperó", "dibujo": "reloj", "palabra": "esperó" },
+          { "texto": "Después, caminó", "dibujo": "montana", "palabra": "caminó." }
+        ]
+      }
+    },
+    "c6-manual": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Su historia", "no es un manual"],
+        "resalta": 1,
+        "dibujo": "documento",
+        "palabra_dibujo": "manual:"
+      }
+    },
+    "c6-ayuda": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Si te pierdes,", "pide ayuda"],
+        "resalta": 1,
+        "dibujo": "bandera",
+        "palabra_dibujo": "ayuda:"
+      }
+    },
+    "c6-123": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "123",
+        "rotulo": "Emergencias en Colombia",
+        "palabra": "número"
+      }
+    },
+    "c6-comentar": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Crees su relato", "o a sus críticos?"],
+        "resalta": 1,
+        "dibujo": "balanza",
+        "insignia": "Te leo en los comentarios",
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    { "id": "f38", "escena": "c6-fecha", "cortes": [{ "escena": "c6-repaso", "palabra": 9 }, { "escena": "c6-argelia", "palabra": 22 }] },
+    { "id": "f39", "escena": "c6-pregunta", "cortes": [{ "escena": "c6-hizo", "palabra": 10 }, { "escena": "c6-manual", "palabra": 18 }] },
+    { "id": "f40", "escena": "c6-ayuda", "cortes": [{ "escena": "c6-123", "palabra": 17 }] },
+    { "id": "f41", "escena": "c6-comentar" }
+  ]
+}

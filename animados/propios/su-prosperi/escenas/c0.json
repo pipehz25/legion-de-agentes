@@ -1,0 +1,82 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-dunas": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Maroc , dune de Chegaga.JPG",
+        "pie": "Dunas de Chegaga (foto actual, no el lugar)",
+        "insignia": "Sahara, Marruecos",
+        "titulo": "Abril de 1994",
+        "texto": "Un corredor italiano, solo en el desierto",
+        "palabras": { "titulo": "Abril", "texto": "corredor" }
+      }
+    },
+    "c0-tormenta": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Una tormenta de arena",
+        "foto": "File:Sandstorm-Niger-1991.jpg",
+        "foto_pie": "Níger, 1991 (no es la de 1994)",
+        "fichas": [
+          { "texto": "Viento y arena", "dibujo": "lluvia", "palabra": "tormenta", "resalta": true },
+          { "texto": "Nadie alrededor", "dibujo": "montana", "palabra": "calma," }
+        ]
+      }
+    },
+    "c0-sin-nada": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Lo buscarán durante días",
+        "lineas": ["Ni corredores,", "ni marcas,", "ni camino"],
+        "resalta": 2
+      }
+    },
+    "c0-quieto-o-camino": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "¿Qué harías tú en su lugar?",
+        "fichas": [
+          { "texto": "Quedarte quieto", "dibujo": "reloj", "palabra": "quedarte" },
+          { "texto": "Echar a caminar", "dibujo": "montana", "palabra": "echar" }
+        ]
+      }
+    },
+    "c0-piensalo": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Al final vemos qué decidió",
+        "lineas": ["Piénsalo:", "¿quieto o", "caminando?"],
+        "resalta": 2
+      }
+    },
+    "c0-prosperi": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "prosperi",
+        "pose": "neutral",
+        "anios": "Italia, 1994",
+        "rol": "Policía y corredor, según su propio relato",
+        "palabra_anios": "Mauro",
+        "palabra_rol": "contado"
+      }
+    },
+    "c0-aviso": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Antes de empezar",
+        "fichas": [
+          { "texto": "Se cuenta lo que pasó", "dibujo": "documento", "palabra": "pasó," },
+          { "texto": "No es una guía", "dibujo": "balanza", "palabra": "hacerlo," },
+          { "texto": "Un momento delicado", "dibujo": "bandera", "palabra": "delicado", "resalta": true }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-dunas", "cortes": [{ "escena": "c0-tormenta", "palabra": 16 }] },
+    { "id": "f2", "escena": "c0-sin-nada" },
+    { "id": "f3", "escena": "c0-quieto-o-camino", "cortes": [{ "escena": "c0-piensalo", "palabra": 12 }] },
+    { "id": "f4", "escena": "c0-prosperi", "cortes": [{ "escena": "c0-aviso", "palabra": 13 }] }
+  ]
+}

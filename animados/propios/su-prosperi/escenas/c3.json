@@ -1,0 +1,132 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-sombra": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Buscando sombra,", "con poca agua"],
+        "resalta": 0,
+        "dibujo": "montana",
+        "palabra_dibujo": "sombra,"
+      }
+    },
+    "c3-morabito": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Marabout aux portes de Marrakech - A926.jpg",
+        "pie": "Un morabito de Marrakech, 1912 (no es el suyo)",
+        "insignia": "Un morabito",
+        "titulo": "Santuario abandonado",
+        "texto": "Un pequeño santuario musulmán en medio de la nada",
+        "palabras": { "titulo": "morabito:", "texto": "pequeño" }
+      }
+    },
+    "c3-refugio": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Allí se refugió",
+        "fichas": [
+          { "texto": "Varios días", "dibujo": "calendario", "palabra": "varios" },
+          { "texto": "Bandera en el techo", "dibujo": "bandera", "palabra": "bandera", "resalta": true }
+        ]
+      }
+    },
+    "c3-busqueda": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "La búsqueda",
+        "lineas": ["La organización", "y equipos de", "búsqueda lo buscan"],
+        "resalta": 2
+      }
+    },
+    "c3-enorme": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Maroc , dune de Chegaga.JPG",
+        "pie": "Dunas de Chegaga (foto actual, no el lugar)",
+        "insignia": "Un desierto enorme",
+        "titulo": "No daban con él",
+        "texto": "El Sahara es inmenso",
+        "lado": "derecha",
+        "palabras": { "titulo": "enorme", "texto": "daban" }
+      }
+    },
+    "c3-comio": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "prosperi",
+        "pose": "pensar",
+        "anios": "Según él",
+        "rol": "Comió lo poco que encontró en el santuario",
+        "palabra_anios": "relato,",
+        "palabra_rol": "poco"
+      }
+    },
+    "c3-avion": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Pidió ayuda",
+        "lineas": ["Oyó un avión", "Hizo fuego", "S O S en la arena"],
+        "resalta": 2
+      }
+    },
+    "c3-doce": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 12,
+        "antes": "unas",
+        "unidad": "horas",
+        "rotulo": "otra tormenta; el avión siguió de largo",
+        "dibujo": "reloj",
+        "en": 0.3
+      }
+    },
+    "c3-duro": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Según su relato",
+        "lineas": ["El momento", "más duro", "de su historia"],
+        "resalta": 1
+      }
+    },
+    "c3-senal": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Según él",
+        "fichas": [
+          { "texto": "Sobrevivió", "dibujo": "montana", "en": 0.02 },
+          { "texto": "Lo tomó como una señal", "dibujo": "bandera", "palabra": "señal" },
+          { "texto": "Seguir adelante", "dibujo": "calendario", "palabra": "seguir" }
+        ]
+      }
+    },
+    "c3-ayuda": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "No estás solo",
+        "lineas": ["No lo enfrentes", "solo: busca ayuda"],
+        "todo_al_inicio": true,
+        "resalta": 1
+      }
+    },
+    "c3-linea-106": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "106",
+        "antes": "Línea",
+        "rotulo": "En Colombia: gratis, 24 horas",
+        "contar": false
+      }
+    }
+  },
+  "frases": [
+    { "id": "f17", "escena": "c3-sombra", "cortes": [{ "escena": "c3-morabito", "palabra": 16 }] },
+    { "id": "f18", "escena": "c3-refugio" },
+    { "id": "f19", "escena": "c3-busqueda", "cortes": [{ "escena": "c3-enorme", "palabra": 13 }] },
+    { "id": "f20", "escena": "c3-comio" },
+    { "id": "f21", "escena": "c3-avion", "cortes": [{ "escena": "c3-doce", "palabra": 18 }] },
+    { "id": "f22", "escena": "c3-duro" },
+    { "id": "f23", "escena": "c3-senal" },
+    { "id": "f24", "escena": "c3-ayuda", "cortes": [{ "escena": "c3-linea-106", "palabra": 15 }] }
+  ]
+}

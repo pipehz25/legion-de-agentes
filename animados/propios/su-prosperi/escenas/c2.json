@@ -1,0 +1,136 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-dia": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Cuarto día,", "la etapa", "más larga"],
+        "resalta": 2,
+        "calendario": { "arriba": "Abril", "numero": "14", "abajo": "1994", "lado": "derecha", "palabra": "14" }
+      }
+    },
+    "c2-satelite": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Released to Public Massive Sandstorm from the Northwest African Desert (NASA) (470812817).jpg",
+        "pie": "NASA: tormenta de arena, no la de 1994",
+        "insignia": "Etapa más larga",
+        "titulo": "Entre los primeros",
+        "texto": "Hasta que se levantó una tormenta de arena",
+        "palabras": { "titulo": "Prosperi", "texto": "tormenta" }
+      }
+    },
+    "c2-ciegas": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Casi a ciegas,", "viento de frente", "y arena en la cara"],
+        "resalta": 2
+      }
+    },
+    "c2-horas": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "La tormenta",
+        "cifras": [
+          { "valor": 1, "unidad": "p. m.", "rotulo": "Empezó poco después", "en": 0.02 },
+          { "valor": 8, "unidad": "horas", "rotulo": "Duró unas", "palabra": "ocho", "resalta": true }
+        ]
+      }
+    },
+    "c2-dunas": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Maroc , dune de Chegaga.JPG",
+        "pie": "Dunas de Chegaga (foto actual, no el lugar)",
+        "insignia": "Sin marcas ni huellas",
+        "titulo": "Se borró el camino",
+        "texto": "La arena lo cubrió todo",
+        "lado": "derecha",
+        "palabras": { "titulo": "camino", "texto": "arena." }
+      }
+    },
+    "c2-dias": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Después de la tormenta",
+        "actual": 1,
+        "palabra_actual": "Corrió",
+        "hitos": [
+          { "anio": "14 abr", "texto": "La tormenta borra el camino" },
+          { "anio": "15 abr", "texto": "Corre horas buscando a los demás", "palabra": "mañana" },
+          { "anio": "Después", "texto": "No encuentra a nadie", "palabra": "nadie," }
+        ]
+      }
+    },
+    "c2-espera": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Según su relato",
+        "fichas": [
+          { "texto": "Se quedó esperando", "dibujo": "reloj", "palabra": "esperando" },
+          { "texto": "Como pedían las reglas", "dibujo": "documento", "palabra": "reglas." }
+        ]
+      }
+    },
+    "c2-dificil": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "prosperi",
+        "expresion": "pensativo",
+        "pose": "pensar",
+        "anios": "Abril, 1994",
+        "rol": "Lo que viene es difícil de creer",
+        "palabra_anios": "aquí",
+        "palabra_rol": "difícil"
+      }
+    },
+    "c2-mito": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Pasó un helicóptero y no lo vio",
+        "lineas": ["¿Mito o", "realidad?"],
+        "resalta": 1,
+        "dibujo": "balanza",
+        "palabra_dibujo": "realidad?"
+      }
+    },
+    "c2-piensalo": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "¿Qué crees?",
+        "fichas": [
+          { "texto": "Mito", "dibujo": "derrumbe", "en": 0.1 },
+          { "texto": "Realidad", "dibujo": "documento", "en": 0.25 }
+        ]
+      }
+    },
+    "c2-veredicto": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Veredicto",
+        "lineas": ["¡Realidad!", "Sí pasó un", "helicóptero"],
+        "resalta": 0
+      }
+    },
+    "c2-bengala": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Al atardecer",
+        "fichas": [
+          { "texto": "Pasa un helicóptero", "dibujo": "montana", "en": 0.02 },
+          { "texto": "Dispara una bengala", "dibujo": "bandera", "palabra": "bengala" },
+          { "texto": "El piloto no la ve", "dibujo": "derrumbe", "palabra": "piloto", "resalta": true }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f10", "escena": "c2-dia", "cortes": [{ "escena": "c2-satelite", "palabra": 11 }] },
+    { "id": "f11", "escena": "c2-ciegas", "cortes": [{ "escena": "c2-horas", "palabra": 16 }] },
+    { "id": "f12", "escena": "c2-dunas" },
+    { "id": "f13", "escena": "c2-dias", "cortes": [{ "escena": "c2-espera", "palabra": 21 }] },
+    { "id": "f14", "escena": "c2-dificil" },
+    { "id": "f15", "escena": "c2-mito", "cortes": [{ "escena": "c2-piensalo", "palabra": 15 }] },
+    { "id": "f16", "escena": "c2-veredicto", "cortes": [{ "escena": "c2-bengala", "palabra": 3 }] }
+  ]
+}

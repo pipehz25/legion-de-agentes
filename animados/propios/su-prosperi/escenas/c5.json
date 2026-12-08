@@ -1,0 +1,123 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-no-todos": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Una historia", "que no todos creen"],
+        "resalta": 1,
+        "dibujo": "balanza",
+        "palabra_dibujo": "creen."
+      }
+    },
+    "c5-bauer": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "bauer",
+        "pose": "neutral",
+        "anios": "1998",
+        "rol": "Fundador de la carrera",
+        "palabra_anios": "1998,",
+        "palabra_rol": "fundador"
+      }
+    },
+    "c5-bauer-cita": {
+      "plantilla": "cita",
+      "datos": {
+        "personaje": "bauer",
+        "expresion": "serio",
+        "texto": "Inventado y físicamente imposible",
+        "autor": "Patrick Bauer",
+        "fuente": "Men's Journal, 1998 (traducción)",
+        "rol": "Fundador de la carrera"
+      }
+    },
+    "c5-expertos": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Algunos expertos", "también dudan"],
+        "resalta": 1,
+        "dibujo": "documento",
+        "palabra_dibujo": "duda."
+      }
+    },
+    "c5-prosperi": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "prosperi",
+        "pose": "neutral",
+        "expresion": "serio",
+        "anios": "Su versión",
+        "rol": "Pensó en demandar, pero no lo hizo",
+        "palabra_anios": "versión,",
+        "palabra_rol": "demandar"
+      }
+    },
+    "c5-dias": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "¿Cuántos días perdido?",
+        "cifras": [
+          { "valor": 9, "unidad": "días", "rotulo": "Unas fuentes", "palabra": "unas" },
+          { "valor": 10, "unidad": "días", "rotulo": "Otras fuentes", "palabra": "nueve," }
+        ],
+        "barras": false
+      }
+    },
+    "c5-sin-prueba": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Cada detalle,", "sin comprobar"],
+        "resalta": 1,
+        "dibujo": "calendario",
+        "palabra_dibujo": "probar"
+      }
+    },
+    "c5-coinciden": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Lo que sí coincide: apareció vivo",
+        "fichas": [
+          { "texto": "En Argelia", "dibujo": "bandera", "palabra": "Argelia," },
+          { "texto": "Lejos de la ruta", "dibujo": "montana", "palabra": "lejos", "resalta": true }
+        ]
+      }
+    },
+    "c5-dos-voces": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "bauer", "bandera": "", "expresion": "serio", "rol": "Su opinión: fue inventado" },
+        "derecha": { "personaje": "prosperi", "bandera": "", "expresion": "serio", "rol": "Su relato: así lo cuenta" }
+      }
+    },
+    "c5-bengalas": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Después, bengalas", "más grandes"],
+        "resalta": 1,
+        "dibujo": "bandera",
+        "palabra_dibujo": "bengalas"
+      }
+    },
+    "c5-vuelve": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "prosperi",
+        "pose": "saludar",
+        "expresion": "sonrisa",
+        "anios": "Varias veces",
+        "rol": "Volvió a correr el Maratón de las Arenas",
+        "palabra_anios": "volvió",
+        "palabra_rol": "correr"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f32", "escena": "c5-no-todos", "cortes": [{ "escena": "c5-bauer", "palabra": 12 }, { "escena": "c5-bauer-cita", "palabra": 27 }] },
+    { "id": "f33", "escena": "c5-expertos", "cortes": [{ "escena": "c5-prosperi", "palabra": 11 }] },
+    { "id": "f34", "escena": "c5-dias" },
+    { "id": "f35", "escena": "c5-sin-prueba", "cortes": [{ "escena": "c5-coinciden", "palabra": 12 }] },
+    { "id": "f36", "escena": "c5-dos-voces" },
+    { "id": "f37", "escena": "c5-bengalas", "cortes": [{ "escena": "c5-vuelve", "palabra": 17 }] }
+  ]
+}

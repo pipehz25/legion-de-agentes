@@ -211,221 +211,1526 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-dunas": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Maroc , dune de Chegaga.JPG",
+            "pie": "Dunas de Chegaga (foto actual, no el lugar)",
+            "insignia": "Sahara, Marruecos",
+            "titulo": "Abril de 1994",
+            "texto": "Un corredor italiano, solo en el desierto",
+            "palabras": {
+              "titulo": "Abril",
+              "texto": "corredor"
+            }
+          }
+        },
+        "c0-tormenta": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Una tormenta de arena",
+            "foto": "File:Sandstorm-Niger-1991.jpg",
+            "foto_pie": "Níger, 1991 (no es la de 1994)",
+            "fichas": [
+              {
+                "texto": "Viento y arena",
+                "dibujo": "lluvia",
+                "palabra": "tormenta",
+                "resalta": true
+              },
+              {
+                "texto": "Nadie alrededor",
+                "dibujo": "montana",
+                "palabra": "calma,"
+              }
+            ]
+          }
+        },
+        "c0-sin-nada": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Lo buscarán durante días",
+            "lineas": [
+              "Ni corredores,",
+              "ni marcas,",
+              "ni camino"
+            ],
+            "resalta": 2
+          }
+        },
+        "c0-quieto-o-camino": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Qué harías tú en su lugar?",
+            "fichas": [
+              {
+                "texto": "Quedarte quieto",
+                "dibujo": "reloj",
+                "palabra": "quedarte"
+              },
+              {
+                "texto": "Echar a caminar",
+                "dibujo": "montana",
+                "palabra": "echar"
+              }
+            ]
+          }
+        },
+        "c0-piensalo": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Al final vemos qué decidió",
+            "lineas": [
+              "Piénsalo:",
+              "¿quieto o",
+              "caminando?"
+            ],
+            "resalta": 2
+          }
+        },
+        "c0-prosperi": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "prosperi",
+            "pose": "neutral",
+            "anios": "Italia, 1994",
+            "rol": "Policía y corredor, según su propio relato",
+            "palabra_anios": "Mauro",
+            "palabra_rol": "contado"
+          }
+        },
+        "c0-aviso": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Antes de empezar",
+            "fichas": [
+              {
+                "texto": "Se cuenta lo que pasó",
+                "dibujo": "documento",
+                "palabra": "pasó,"
+              },
+              {
+                "texto": "No es una guía",
+                "dibujo": "balanza",
+                "palabra": "hacerlo,"
+              },
+              {
+                "texto": "Un momento delicado",
+                "dibujo": "bandera",
+                "palabra": "delicado",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "Abril de 1994, desierto del Sahara, en Marruecos. Un corredor italiano avanza solo dentro de una tormenta de arena, y cuando el viento por fin se calma, ya no hay nadie a su alrededor."
+          "escena": "c0-dunas",
+          "texto": "Abril de 1994, desierto del Sahara, en Marruecos. Un corredor italiano avanza solo dentro de una tormenta de arena, y cuando el viento por fin se calma, ya no hay nadie a su alrededor.",
+          "cortes": [
+            {
+              "escena": "c0-tormenta",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f2",
+          "escena": "c0-sin-nada",
           "texto": "Ni corredores, ni marcas, ni camino. Lo buscarán durante días, y hasta su esposa llegará a creer que ha muerto."
         },
         {
           "id": "f3",
+          "escena": "c0-quieto-o-camino",
           "texto": "¿Qué harías tú en su lugar: quedarte quieto o echar a caminar? Piénsalo: al final vemos qué decidió él.",
+          "cortes": [
+            {
+              "escena": "c0-piensalo",
+              "palabra": 12
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 3
         },
         {
           "id": "f4",
-          "texto": "Esta es la historia de Mauro Prosperi, tal como él la ha contado. Ojo: aquí se cuenta lo que pasó, no cómo hacerlo, y hay un momento delicado de salud mental."
+          "escena": "c0-prosperi",
+          "texto": "Esta es la historia de Mauro Prosperi, tal como él la ha contado. Ojo: aquí se cuenta lo que pasó, no cómo hacerlo, y hay un momento delicado de salud mental.",
+          "cortes": [
+            {
+              "escena": "c0-aviso",
+              "palabra": 13
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "La carrera de las arenas",
-      "escenas": {},
+      "escenas": {
+        "c1-policia": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Mauro Prosperi",
+            "lineas": [
+              "Policía italiano",
+              "y pentatleta"
+            ],
+            "resalta": 1
+          }
+        },
+        "c1-corredores": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Running the Marathon des Sable.jpg",
+            "pie": "Corredores del Maratón, 2004 (no 1994)",
+            "insignia": "Maratón de las Arenas",
+            "titulo": "El desierto, a pie",
+            "texto": "Sahara marroquí, abril de 1994",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "Maratón",
+              "texto": "Arenas:"
+            }
+          }
+        },
+        "c1-recorrido": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "El recorrido",
+            "cifras": [
+              {
+                "valor": 250,
+                "unidad": "km",
+                "rotulo": "Unos, por el Sahara",
+                "en": 0.05
+              },
+              {
+                "valor": 6,
+                "unidad": "etapas",
+                "rotulo": "Repartidos en",
+                "palabra": "seis",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-primera": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Y una regla dura",
+            "lineas": [
+              "Su primera",
+              "carrera en",
+              "el desierto"
+            ],
+            "resalta": 2
+          }
+        },
+        "c1-regla": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La regla dura",
+            "fichas": [
+              {
+                "texto": "Comida y equipo a cuestas",
+                "dibujo": "montana",
+                "palabra": "comida"
+              },
+              {
+                "texto": "Agua en los controles",
+                "dibujo": "bandera",
+                "palabra": "agua"
+              }
+            ]
+          }
+        },
+        "c1-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Adivina antes de que lo diga",
+            "lineas": [
+              "¿Cuántos",
+              "corredores",
+              "salieron?"
+            ],
+            "resalta": 2
+          }
+        },
+        "c1-opciones": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "¿Cuántos tomaron la salida?",
+            "cifras": [
+              {
+                "valor": 80,
+                "unidad": "corredores",
+                "rotulo": "¿Ochenta?",
+                "palabra": "Ochenta,"
+              },
+              {
+                "valor": 500,
+                "unidad": "corredores",
+                "rotulo": "¿Quinientos?",
+                "palabra": "quinientos"
+              },
+              {
+                "valor": 1000,
+                "unidad": "corredores",
+                "rotulo": "¿Mil?",
+                "palabra": "mil?"
+              }
+            ]
+          }
+        },
+        "c1-ochenta": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "La respuesta",
+            "lineas": [
+              "Solo unos",
+              "ochenta"
+            ],
+            "resalta": 1
+          }
+        },
+        "c1-antes-despues": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Corredores en la salida",
+            "cifras": [
+              {
+                "valor": 80,
+                "unidad": "corredores",
+                "rotulo": "En 1994",
+                "en": 0.05
+              },
+              {
+                "valor": 1000,
+                "unidad": "corredores",
+                "rotulo": "Años después, más de",
+                "palabra": "mil,",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
+          "escena": "c1-policia",
           "texto": "Prosperi era policía en Italia y atleta de pentatlón, un hombre acostumbrado a entrenar duro y a sufrir en la competencia."
         },
         {
           "id": "f6",
-          "texto": "En 1994 se inscribió en el Maratón de las Arenas: unos doscientos cincuenta kilómetros por el Sahara marroquí, repartidos en seis etapas."
+          "escena": "c1-corredores",
+          "texto": "En 1994 se inscribió en el Maratón de las Arenas: unos doscientos cincuenta kilómetros por el Sahara marroquí, repartidos en seis etapas.",
+          "cortes": [
+            {
+              "escena": "c1-recorrido",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f7",
-          "texto": "Era su primera carrera en el desierto, y había una regla dura: cada corredor cargaba su propia comida y su equipo, y el agua se repartía en los puestos de control."
+          "escena": "c1-primera",
+          "texto": "Era su primera carrera en el desierto, y había una regla dura: cada corredor cargaba su propia comida y su equipo, y el agua se repartía en los puestos de control.",
+          "cortes": [
+            {
+              "escena": "c1-regla",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f8",
+          "escena": "c1-adivina",
           "texto": "Adivina antes de que lo diga: ¿cuántos corredores tomaron la salida ese año? ¿Ochenta, quinientos o mil? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c1-opciones",
+              "palabra": 13
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f9",
-          "texto": "Solo unos ochenta. Años después serían más de mil, pero en 1994 era casi una aventura en solitario."
+          "escena": "c1-ochenta",
+          "texto": "Solo unos ochenta. Años después serían más de mil, pero en 1994 era casi una aventura en solitario.",
+          "cortes": [
+            {
+              "escena": "c1-antes-despues",
+              "palabra": 6
+            }
+          ]
         }
       ]
     },
     {
       "id": "c2",
       "titulo": "La tormenta",
-      "escenas": {},
+      "escenas": {
+        "c2-dia": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Cuarto día,",
+              "la etapa",
+              "más larga"
+            ],
+            "resalta": 2,
+            "calendario": {
+              "arriba": "Abril",
+              "numero": "14",
+              "abajo": "1994",
+              "lado": "derecha",
+              "palabra": "14"
+            }
+          }
+        },
+        "c2-satelite": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Released to Public Massive Sandstorm from the Northwest African Desert (NASA) (470812817).jpg",
+            "pie": "NASA: tormenta de arena, no la de 1994",
+            "insignia": "Etapa más larga",
+            "titulo": "Entre los primeros",
+            "texto": "Hasta que se levantó una tormenta de arena",
+            "palabras": {
+              "titulo": "Prosperi",
+              "texto": "tormenta"
+            }
+          }
+        },
+        "c2-ciegas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Casi a ciegas,",
+              "viento de frente",
+              "y arena en la cara"
+            ],
+            "resalta": 2
+          }
+        },
+        "c2-horas": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "La tormenta",
+            "cifras": [
+              {
+                "valor": 1,
+                "unidad": "p. m.",
+                "rotulo": "Empezó poco después",
+                "en": 0.02
+              },
+              {
+                "valor": 8,
+                "unidad": "horas",
+                "rotulo": "Duró unas",
+                "palabra": "ocho",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-dunas": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Maroc , dune de Chegaga.JPG",
+            "pie": "Dunas de Chegaga (foto actual, no el lugar)",
+            "insignia": "Sin marcas ni huellas",
+            "titulo": "Se borró el camino",
+            "texto": "La arena lo cubrió todo",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "camino",
+              "texto": "arena."
+            }
+          }
+        },
+        "c2-dias": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Después de la tormenta",
+            "actual": 1,
+            "palabra_actual": "Corrió",
+            "hitos": [
+              {
+                "anio": "14 abr",
+                "texto": "La tormenta borra el camino"
+              },
+              {
+                "anio": "15 abr",
+                "texto": "Corre horas buscando a los demás",
+                "palabra": "mañana"
+              },
+              {
+                "anio": "Después",
+                "texto": "No encuentra a nadie",
+                "palabra": "nadie,"
+              }
+            ]
+          }
+        },
+        "c2-espera": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Según su relato",
+            "fichas": [
+              {
+                "texto": "Se quedó esperando",
+                "dibujo": "reloj",
+                "palabra": "esperando"
+              },
+              {
+                "texto": "Como pedían las reglas",
+                "dibujo": "documento",
+                "palabra": "reglas."
+              }
+            ]
+          }
+        },
+        "c2-dificil": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "prosperi",
+            "expresion": "pensativo",
+            "pose": "pensar",
+            "anios": "Abril, 1994",
+            "rol": "Lo que viene es difícil de creer",
+            "palabra_anios": "aquí",
+            "palabra_rol": "difícil"
+          }
+        },
+        "c2-mito": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Pasó un helicóptero y no lo vio",
+            "lineas": [
+              "¿Mito o",
+              "realidad?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "realidad?"
+          }
+        },
+        "c2-piensalo": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Qué crees?",
+            "fichas": [
+              {
+                "texto": "Mito",
+                "dibujo": "derrumbe",
+                "en": 0.1
+              },
+              {
+                "texto": "Realidad",
+                "dibujo": "documento",
+                "en": 0.25
+              }
+            ]
+          }
+        },
+        "c2-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Veredicto",
+            "lineas": [
+              "¡Realidad!",
+              "Sí pasó un",
+              "helicóptero"
+            ],
+            "resalta": 0
+          }
+        },
+        "c2-bengala": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Al atardecer",
+            "fichas": [
+              {
+                "texto": "Pasa un helicóptero",
+                "dibujo": "montana",
+                "en": 0.02
+              },
+              {
+                "texto": "Dispara una bengala",
+                "dibujo": "bandera",
+                "palabra": "bengala"
+              },
+              {
+                "texto": "El piloto no la ve",
+                "dibujo": "derrumbe",
+                "palabra": "piloto",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f10",
-          "texto": "El 14 de abril, cuarto día, tocaba la etapa más larga. Prosperi iba entre los primeros cuando se levantó una tormenta de arena."
+          "escena": "c2-dia",
+          "texto": "El 14 de abril, cuarto día, tocaba la etapa más larga. Prosperi iba entre los primeros cuando se levantó una tormenta de arena.",
+          "cortes": [
+            {
+              "escena": "c2-satelite",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f11",
-          "texto": "Siguió corriendo casi a ciegas, con el viento de frente y la arena en la cara. La tormenta había empezado poco después de la una de la tarde, y duró unas ocho horas."
+          "escena": "c2-ciegas",
+          "texto": "Siguió corriendo casi a ciegas, con el viento de frente y la arena en la cara. La tormenta había empezado poco después de la una de la tarde, y duró unas ocho horas.",
+          "cortes": [
+            {
+              "escena": "c2-horas",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f12",
+          "escena": "c2-dunas",
           "texto": "Cuando por fin pasó, no había marcas ni huellas. El camino había desaparecido bajo la arena."
         },
         {
           "id": "f13",
-          "texto": "A la mañana siguiente el viento había parado. Corrió varias horas buscando a los demás, sin encontrar a nadie, y entonces, según su relato, se quedó esperando a que lo rescataran, como pedían las reglas."
+          "escena": "c2-dias",
+          "texto": "A la mañana siguiente el viento había parado. Corrió varias horas buscando a los demás, sin encontrar a nadie, y entonces, según su relato, se quedó esperando a que lo rescataran, como pedían las reglas.",
+          "cortes": [
+            {
+              "escena": "c2-espera",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f14",
+          "escena": "c2-dificil",
           "texto": "Y aquí viene algo difícil de creer."
         },
         {
           "id": "f15",
+          "escena": "c2-mito",
           "texto": "¿Mito o realidad? «Un helicóptero de búsqueda pasó cerca de él y no lo vio». Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c2-piensalo",
+              "palabra": 15
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f16",
-          "texto": "Realidad. Al atardecer vio pasar un helicóptero y disparó una bengala de emergencia, pero el piloto nunca la vio."
+          "escena": "c2-veredicto",
+          "texto": "Realidad. Al atardecer vio pasar un helicóptero y disparó una bengala de emergencia, pero el piloto nunca la vio.",
+          "cortes": [
+            {
+              "escena": "c2-bengala",
+              "palabra": 3
+            }
+          ]
         }
       ]
     },
     {
       "id": "c3",
       "titulo": "El santuario",
-      "escenas": {},
+      "escenas": {
+        "c3-sombra": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Buscando sombra,",
+              "con poca agua"
+            ],
+            "resalta": 0,
+            "dibujo": "montana",
+            "palabra_dibujo": "sombra,"
+          }
+        },
+        "c3-morabito": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Marabout aux portes de Marrakech - A926.jpg",
+            "pie": "Un morabito de Marrakech, 1912 (no es el suyo)",
+            "insignia": "Un morabito",
+            "titulo": "Santuario abandonado",
+            "texto": "Un pequeño santuario musulmán en medio de la nada",
+            "palabras": {
+              "titulo": "morabito:",
+              "texto": "pequeño"
+            }
+          }
+        },
+        "c3-refugio": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Allí se refugió",
+            "fichas": [
+              {
+                "texto": "Varios días",
+                "dibujo": "calendario",
+                "palabra": "varios"
+              },
+              {
+                "texto": "Bandera en el techo",
+                "dibujo": "bandera",
+                "palabra": "bandera",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-busqueda": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "La búsqueda",
+            "lineas": [
+              "La organización",
+              "y equipos de",
+              "búsqueda lo buscan"
+            ],
+            "resalta": 2
+          }
+        },
+        "c3-enorme": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Maroc , dune de Chegaga.JPG",
+            "pie": "Dunas de Chegaga (foto actual, no el lugar)",
+            "insignia": "Un desierto enorme",
+            "titulo": "No daban con él",
+            "texto": "El Sahara es inmenso",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "enorme",
+              "texto": "daban"
+            }
+          }
+        },
+        "c3-comio": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "prosperi",
+            "pose": "pensar",
+            "anios": "Según él",
+            "rol": "Comió lo poco que encontró en el santuario",
+            "palabra_anios": "relato,",
+            "palabra_rol": "poco"
+          }
+        },
+        "c3-avion": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Pidió ayuda",
+            "lineas": [
+              "Oyó un avión",
+              "Hizo fuego",
+              "S O S en la arena"
+            ],
+            "resalta": 2
+          }
+        },
+        "c3-doce": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 12,
+            "antes": "unas",
+            "unidad": "horas",
+            "rotulo": "otra tormenta; el avión siguió de largo",
+            "dibujo": "reloj",
+            "en": 0.3
+          }
+        },
+        "c3-duro": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Según su relato",
+            "lineas": [
+              "El momento",
+              "más duro",
+              "de su historia"
+            ],
+            "resalta": 1
+          }
+        },
+        "c3-senal": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Según él",
+            "fichas": [
+              {
+                "texto": "Sobrevivió",
+                "dibujo": "montana",
+                "en": 0.02
+              },
+              {
+                "texto": "Lo tomó como una señal",
+                "dibujo": "bandera",
+                "palabra": "señal"
+              },
+              {
+                "texto": "Seguir adelante",
+                "dibujo": "calendario",
+                "palabra": "seguir"
+              }
+            ]
+          }
+        },
+        "c3-ayuda": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "No estás solo",
+            "lineas": [
+              "No lo enfrentes",
+              "solo: busca ayuda"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 1
+          }
+        },
+        "c3-linea-106": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "106",
+            "antes": "Línea",
+            "rotulo": "En Colombia: gratis, 24 horas",
+            "contar": false
+          }
+        }
+      },
       "frases": [
         {
           "id": "f17",
-          "texto": "Caminó buscando sombra, con la poca agua que le quedaba, y en medio de la nada encontró un morabito: un pequeño santuario musulmán, abandonado."
+          "escena": "c3-sombra",
+          "texto": "Caminó buscando sombra, con la poca agua que le quedaba, y en medio de la nada encontró un morabito: un pequeño santuario musulmán, abandonado.",
+          "cortes": [
+            {
+              "escena": "c3-morabito",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f18",
+          "escena": "c3-refugio",
           "texto": "Allí se refugió varios días. En el techo puso una pequeña bandera de Italia, para que alguien la viera desde el aire."
         },
         {
           "id": "f19",
-          "texto": "Mientras tanto, la organización de la carrera y equipos de búsqueda lo buscaban, pero el desierto es enorme y no daban con él."
+          "escena": "c3-busqueda",
+          "texto": "Mientras tanto, la organización de la carrera y equipos de búsqueda lo buscaban, pero el desierto es enorme y no daban con él.",
+          "cortes": [
+            {
+              "escena": "c3-enorme",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f20",
+          "escena": "c3-comio",
           "texto": "Según su relato, comió lo poco que encontró, incluso murciélagos que vivían en el santuario."
         },
         {
           "id": "f21",
-          "texto": "Un día oyó el motor de un avión. Hizo fuego y escribió S O S en la arena, pero llegó otra tormenta, de unas doce horas, y el avión siguió de largo."
+          "escena": "c3-avion",
+          "texto": "Un día oyó el motor de un avión. Hizo fuego y escribió S O S en la arena, pero llegó otra tormenta, de unas doce horas, y el avión siguió de largo.",
+          "cortes": [
+            {
+              "escena": "c3-doce",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f22",
+          "escena": "c3-duro",
           "texto": "Aquí está el momento más duro de su historia. Prosperi ha contado que, sin esperanza, intentó quitarse la vida en ese santuario."
         },
         {
           "id": "f23",
+          "escena": "c3-senal",
           "texto": "Sobrevivió, y dice que lo tomó como una señal para seguir adelante."
         },
         {
           "id": "f24",
-          "texto": "Si tú o alguien cercano está pasando por un momento así, no lo enfrentes solo: busca ayuda. En Colombia puedes llamar gratis a la línea 106, a cualquier hora."
+          "escena": "c3-ayuda",
+          "texto": "Si tú o alguien cercano está pasando por un momento así, no lo enfrentes solo: busca ayuda. En Colombia puedes llamar gratis a la línea 106, a cualquier hora.",
+          "cortes": [
+            {
+              "escena": "c3-linea-106",
+              "palabra": 15
+            }
+          ]
         }
       ]
     },
     {
       "id": "c4",
       "titulo": "Al otro lado de la frontera",
-      "escenas": {},
+      "escenas": {
+        "c4-sin-rumbo": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Maroc , dune de Chegaga.JPG",
+            "lado": "izquierda",
+            "pie": "Chegaga, foto actual: no es el lugar exacto",
+            "insignia": "Sahara, 1994",
+            "titulo": "Sin rumbo claro",
+            "texto": "Camina sin saber muy bien hacia dónde va",
+            "palabras": {
+              "foto": "Entonces",
+              "titulo": "siguió",
+              "texto": "sin"
+            }
+          }
+        },
+        "c4-oasis": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Octavo día:",
+              "llega a un oasis"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Día",
+              "numero": "8",
+              "abajo": "del relato",
+              "lado": "derecha",
+              "palabra": "octavo"
+            }
+          }
+        },
+        "c4-nina": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "prosperi",
+            "expresion": "sorprendido",
+            "pose": "senalar",
+            "anios": "Octavo día",
+            "rol": "Ve a una niña que cuida un rebaño",
+            "palabra_anios": "después",
+            "palabra_rol": "vio"
+          }
+        },
+        "c4-campamento": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Del oasis al campamento",
+            "actual": 2,
+            "palabra_actual": "nómadas,",
+            "hitos": [
+              {
+                "anio": "Día 8",
+                "texto": "Llega a un oasis"
+              },
+              {
+                "anio": "Después",
+                "texto": "Una niña con su rebaño se asusta al verlo",
+                "palabra": "asustó"
+              },
+              {
+                "anio": "Al fin",
+                "texto": "Un campamento de pastores nómadas lo ayuda",
+                "palabra": "campamento"
+              }
+            ]
+          }
+        },
+        "c4-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Ahora, la cifra:",
+              "¿cuántos km?"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "kilómetros"
+          }
+        },
+        "c4-pensando": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "prosperi",
+            "expresion": "pensativo",
+            "pose": "pensar",
+            "anios": "¿Cuánto?",
+            "rol": "¿Cuánto se desvió de la ruta?",
+            "palabra_anios": "de",
+            "palabra_rol": "ruta"
+          }
+        },
+        "c4-cifra": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 290,
+            "antes": "unos",
+            "unidad": "km",
+            "rotulo": "fuera de la ruta de la carrera",
+            "dibujo": "montana"
+          }
+        },
+        "c4-frontera": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "De Marruecos",
+              "a Argelia"
+            ],
+            "resalta": 1,
+            "dibujo": "bandera",
+            "palabra_dibujo": "frontera:"
+          }
+        },
+        "c4-hospital": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Interrogado,",
+              "al hospital"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "interrogó"
+          }
+        },
+        "c4-esposa": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "prosperi",
+            "expresion": "serio",
+            "pose": "neutral",
+            "anios": "En el hospital",
+            "rol": "Habla con su esposa",
+            "palabra_anios": "Desde",
+            "palabra_rol": "habló"
+          }
+        },
+        "c4-peso": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Lo que le costó el desierto",
+            "cifras": [
+              {
+                "cifra": "15 a 16",
+                "unidad": "kg",
+                "rotulo": "de peso perdido",
+                "palabra": "perdido"
+              },
+              {
+                "cifra": "unos 45",
+                "unidad": "kg",
+                "rotulo": "quedó pesando",
+                "palabra": "cuarenta"
+              }
+            ],
+            "barras": false
+          }
+        },
+        "c4-recuperacion": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La recuperación",
+            "fichas": [
+              {
+                "texto": "Meses sin sólidos",
+                "dibujo": "calendario",
+                "palabra": "meses"
+              },
+              {
+                "texto": "Casi dos años",
+                "dibujo": "reloj",
+                "palabra": "dos",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f25",
+          "escena": "c4-sin-rumbo",
           "texto": "Entonces dejó el santuario y siguió caminando, sin saber muy bien hacia dónde iba."
         },
         {
           "id": "f26",
-          "texto": "El octavo día llegó a un oasis, el primer rastro de vida en mucho tiempo. Y poco después vio a una niña que cuidaba un rebaño."
+          "escena": "c4-oasis",
+          "texto": "El octavo día llegó a un oasis, el primer rastro de vida en mucho tiempo. Y poco después vio a una niña que cuidaba un rebaño.",
+          "cortes": [
+            {
+              "escena": "c4-nina",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f27",
+          "escena": "c4-campamento",
           "texto": "La niña se asustó al verlo, pero así llegó a un campamento de pastores nómadas, que lo recibieron y lo ayudaron."
         },
         {
           "id": "f28",
+          "escena": "c4-pregunta",
           "texto": "Ahora, la cifra: ¿cuántos kilómetros crees que se había desviado de la ruta de la carrera? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c4-pensando",
+              "palabra": 10
+            }
+          ],
           "interaccion": "revela-cifra",
           "pausa_despues": 2.5
         },
         {
           "id": "f29",
-          "texto": "Unos doscientos noventa. Sin saberlo, había cruzado la frontera: ya no estaba en Marruecos, sino en Argelia."
+          "escena": "c4-cifra",
+          "texto": "Unos doscientos noventa. Sin saberlo, había cruzado la frontera: ya no estaba en Marruecos, sino en Argelia.",
+          "cortes": [
+            {
+              "escena": "c4-frontera",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f30",
-          "texto": "La policía militar lo interrogó y lo llevó a un hospital. Desde allí habló con su esposa, que ya lo daba por muerto."
+          "escena": "c4-hospital",
+          "texto": "La policía militar lo interrogó y lo llevó a un hospital. Desde allí habló con su esposa, que ya lo daba por muerto.",
+          "cortes": [
+            {
+              "escena": "c4-esposa",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f31",
-          "texto": "Había perdido entre quince y dieciséis kilos y quedó en unos cuarenta y cinco. Durante meses no pudo comer alimentos sólidos, y tardó casi dos años en recuperarse del todo."
+          "escena": "c4-peso",
+          "texto": "Había perdido entre quince y dieciséis kilos y quedó en unos cuarenta y cinco. Durante meses no pudo comer alimentos sólidos, y tardó casi dos años en recuperarse del todo.",
+          "cortes": [
+            {
+              "escena": "c4-recuperacion",
+              "palabra": 14
+            }
+          ]
         }
       ]
     },
     {
       "id": "c5",
       "titulo": "¿Pasó así?",
-      "escenas": {},
+      "escenas": {
+        "c5-no-todos": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una historia",
+              "que no todos creen"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "creen."
+          }
+        },
+        "c5-bauer": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "bauer",
+            "pose": "neutral",
+            "anios": "1998",
+            "rol": "Fundador de la carrera",
+            "palabra_anios": "1998,",
+            "palabra_rol": "fundador"
+          }
+        },
+        "c5-bauer-cita": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "bauer",
+            "expresion": "serio",
+            "texto": "Inventado y físicamente imposible",
+            "autor": "Patrick Bauer",
+            "fuente": "Men's Journal, 1998 (traducción)",
+            "rol": "Fundador de la carrera"
+          }
+        },
+        "c5-expertos": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Algunos expertos",
+              "también dudan"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "duda."
+          }
+        },
+        "c5-prosperi": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "prosperi",
+            "pose": "neutral",
+            "expresion": "serio",
+            "anios": "Su versión",
+            "rol": "Pensó en demandar, pero no lo hizo",
+            "palabra_anios": "versión,",
+            "palabra_rol": "demandar"
+          }
+        },
+        "c5-dias": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "¿Cuántos días perdido?",
+            "cifras": [
+              {
+                "valor": 9,
+                "unidad": "días",
+                "rotulo": "Unas fuentes",
+                "palabra": "unas"
+              },
+              {
+                "valor": 10,
+                "unidad": "días",
+                "rotulo": "Otras fuentes",
+                "palabra": "nueve,"
+              }
+            ],
+            "barras": false
+          }
+        },
+        "c5-sin-prueba": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Cada detalle,",
+              "sin comprobar"
+            ],
+            "resalta": 1,
+            "dibujo": "calendario",
+            "palabra_dibujo": "probar"
+          }
+        },
+        "c5-coinciden": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que sí coincide: apareció vivo",
+            "fichas": [
+              {
+                "texto": "En Argelia",
+                "dibujo": "bandera",
+                "palabra": "Argelia,"
+              },
+              {
+                "texto": "Lejos de la ruta",
+                "dibujo": "montana",
+                "palabra": "lejos",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-dos-voces": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "bauer",
+              "bandera": "",
+              "expresion": "serio",
+              "rol": "Su opinión: fue inventado"
+            },
+            "derecha": {
+              "personaje": "prosperi",
+              "bandera": "",
+              "expresion": "serio",
+              "rol": "Su relato: así lo cuenta"
+            }
+          }
+        },
+        "c5-bengalas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Después, bengalas",
+              "más grandes"
+            ],
+            "resalta": 1,
+            "dibujo": "bandera",
+            "palabra_dibujo": "bengalas"
+          }
+        },
+        "c5-vuelve": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "prosperi",
+            "pose": "saludar",
+            "expresion": "sonrisa",
+            "anios": "Varias veces",
+            "rol": "Volvió a correr el Maratón de las Arenas",
+            "palabra_anios": "volvió",
+            "palabra_rol": "correr"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f32",
-          "texto": "Su historia dio la vuelta al mundo, pero no todos la creen. En 1998, el fundador de la carrera, Patrick Bauer, dijo a la revista Men's Journal que el relato era inventado y físicamente imposible."
+          "escena": "c5-no-todos",
+          "texto": "Su historia dio la vuelta al mundo, pero no todos la creen. En 1998, el fundador de la carrera, Patrick Bauer, dijo a la revista Men's Journal que el relato era inventado y físicamente imposible.",
+          "cortes": [
+            {
+              "escena": "c5-bauer",
+              "palabra": 12
+            },
+            {
+              "escena": "c5-bauer-cita",
+              "palabra": 27
+            }
+          ]
         },
         {
           "id": "f33",
-          "texto": "Algunos expertos en fisiología del deporte también lo pusieron en duda. Prosperi mantiene su versión, y pensó en demandar a Bauer, aunque nunca lo hizo."
+          "escena": "c5-expertos",
+          "texto": "Algunos expertos en fisiología del deporte también lo pusieron en duda. Prosperi mantiene su versión, y pensó en demandar a Bauer, aunque nunca lo hizo.",
+          "cortes": [
+            {
+              "escena": "c5-prosperi",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f34",
+          "escena": "c5-dias",
           "texto": "Ni siquiera el número de días es exacto: unas fuentes hablan de nueve, y otras, de diez."
         },
         {
           "id": "f35",
-          "texto": "Nadie ha podido probar cada detalle de esos días. Lo que coinciden en contar las fuentes es que apareció vivo en Argelia, muy lejos de la ruta."
+          "escena": "c5-sin-prueba",
+          "texto": "Nadie ha podido probar cada detalle de esos días. Lo que coinciden en contar las fuentes es que apareció vivo en Argelia, muy lejos de la ruta.",
+          "cortes": [
+            {
+              "escena": "c5-coinciden",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f36",
+          "escena": "c5-dos-voces",
           "texto": "Lo que dijo Bauer es su opinión, y lo que cuenta Prosperi es su relato. Aquí te mostramos las dos cosas para que tú decidas."
         },
         {
           "id": "f37",
-          "texto": "Su caso dejó una huella en la carrera, que pasó a usar bengalas más grandes y pesadas. Y él volvió a correr el Maratón de las Arenas varias veces."
+          "escena": "c5-bengalas",
+          "texto": "Su caso dejó una huella en la carrera, que pasó a usar bengalas más grandes y pesadas. Y él volvió a correr el Maratón de las Arenas varias veces.",
+          "cortes": [
+            {
+              "escena": "c5-vuelve",
+              "palabra": 17
+            }
+          ]
         }
       ]
     },
     {
       "id": "c6",
       "titulo": "Lo que queda",
-      "escenas": {},
+      "escenas": {
+        "c6-fecha": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Repaso rápido:",
+              "la tormenta"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Abril",
+              "numero": "14",
+              "abajo": "1994",
+              "lado": "derecha",
+              "palabra": "14"
+            }
+          }
+        },
+        "c6-repaso": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Lo que pasó, en orden",
+            "actual": 2,
+            "palabra_actual": "oasis;",
+            "hitos": [
+              {
+                "anio": "1994",
+                "texto": "La tormenta de arena"
+              },
+              {
+                "anio": "Días",
+                "texto": "Refugio en el santuario",
+                "palabra": "santuario;"
+              },
+              {
+                "anio": "Día 8",
+                "texto": "Llega a un oasis",
+                "palabra": "octavo"
+              }
+            ]
+          }
+        },
+        "c6-argelia": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 290,
+            "antes": "unos",
+            "unidad": "km",
+            "rotulo": "de la ruta: en Argelia",
+            "dibujo": "montana"
+          }
+        },
+        "c6-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Quedarse quieto",
+              "o echar a caminar?"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "pregunta"
+          }
+        },
+        "c6-hizo": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que hizo él",
+            "fichas": [
+              {
+                "texto": "Primero, esperó",
+                "dibujo": "reloj",
+                "palabra": "esperó"
+              },
+              {
+                "texto": "Después, caminó",
+                "dibujo": "montana",
+                "palabra": "caminó."
+              }
+            ]
+          }
+        },
+        "c6-manual": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Su historia",
+              "no es un manual"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "manual:"
+          }
+        },
+        "c6-ayuda": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Si te pierdes,",
+              "pide ayuda"
+            ],
+            "resalta": 1,
+            "dibujo": "bandera",
+            "palabra_dibujo": "ayuda:"
+          }
+        },
+        "c6-123": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "123",
+            "rotulo": "Emergencias en Colombia",
+            "palabra": "número"
+          }
+        },
+        "c6-comentar": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Crees su relato",
+              "o a sus críticos?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "insignia": "Te leo en los comentarios",
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f38",
+          "escena": "c6-fecha",
           "texto": "Repaso rápido: 14 de abril de 1994, la tormenta; luego, días en el santuario; el octavo día, el oasis; y al final, Argelia, a unos doscientos noventa kilómetros de la ruta.",
+          "cortes": [
+            {
+              "escena": "c6-repaso",
+              "palabra": 9
+            },
+            {
+              "escena": "c6-argelia",
+              "palabra": 22
+            }
+          ],
           "interaccion": "repaso"
         },
         {
           "id": "f39",
-          "texto": "¿Y la pregunta del principio? Él hizo las dos cosas: primero esperó y después caminó. Pero su historia no es un manual: es la de alguien que llegó al límite y tuvo suerte."
+          "escena": "c6-pregunta",
+          "texto": "¿Y la pregunta del principio? Él hizo las dos cosas: primero esperó y después caminó. Pero su historia no es un manual: es la de alguien que llegó al límite y tuvo suerte.",
+          "cortes": [
+            {
+              "escena": "c6-hizo",
+              "palabra": 10
+            },
+            {
+              "escena": "c6-manual",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f40",
-          "texto": "Si alguna vez tú o alguien se pierde en la naturaleza, lo primero es pedir ayuda: llama al número de emergencias de tu país. En Colombia, el 123."
+          "escena": "c6-ayuda",
+          "texto": "Si alguna vez tú o alguien se pierde en la naturaleza, lo primero es pedir ayuda: llama al número de emergencias de tu país. En Colombia, el 123.",
+          "cortes": [
+            {
+              "escena": "c6-123",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f41",
+          "escena": "c6-comentar",
           "texto": "Y ahora te toca a ti: ¿crees su relato completo, o piensas como sus críticos? Te leo en los comentarios.",
           "interaccion": "comentar"
         }
