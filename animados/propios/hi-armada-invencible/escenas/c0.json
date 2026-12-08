@@ -1,0 +1,16 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-flota": { "plantilla": "recorte", "datos": { "foto": "File:Loutherbourg-Spanish Armada.jpg", "pie": "La derrota de la Armada, Loutherbourg", "insignia": "1588", "titulo": "Una flota gigantesca", "texto": "España la envió contra Inglaterra", "palabras": { "titulo": "flota", "texto": "volvió" } } },
+    "c0-quien": { "plantilla": "titular", "datos": { "insignia": "Responde en voz alta", "lineas": ["¿Quién la", "derrotó?"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "Piénsalo" } },
+    "c0-sospechosos": { "plantilla": "fichas", "datos": { "titulo": "Tres sospechosos", "fichas": [ { "texto": "Los cañones ingleses", "dibujo": "canon", "palabra": "cañones" }, { "texto": "Las tormentas", "dibujo": "lluvia", "palabra": "tormentas" }, { "texto": "El plan español", "dibujo": "documento", "palabra": "errores" } ] } },
+    "c0-voto": { "plantilla": "titular", "datos": { "insignia": "Elige uno ahora", "lineas": ["Guarda", "tu voto"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "uno" } },
+    "c0-ruta": { "plantilla": "cadena", "datos": { "eslabones": [ { "texto": "Lisboa", "palabra": "Lisboa" }, { "texto": "el regreso", "palabra": "regreso" }, { "texto": "tu voto", "palabra": "final" } ] } },
+    "c0-aviso": { "plantilla": "tablero", "datos": { "personajes": [ "felipe", "isabel", "medina" ], "papeles": [ { "foto": "File:Expeditionis Hispanorum in Angliam vera descriptio. Anno Do- M D LXXXVIII. LOC 2004629175-1.jpg", "pie": "Carta inglesa de la campaña de 1588" }, { "foto": "File:Elizabeth I (Armada Portrait).jpg", "pie": "Retrato de la Armada, Isabel I" } ], "titulo": "No es tan sencillo", "palabras": { "personajes": "Te", "papeles": "aviso", "hilos": "respuesta", "titulo": "sencilla" } } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-flota", "cortes": [ { "escena": "c0-quien", "palabra": 12 } ] },
+    { "id": "f2", "escena": "c0-sospechosos", "cortes": [ { "escena": "c0-voto", "palabra": 15 } ] },
+    { "id": "f3", "escena": "c0-ruta", "cortes": [ { "escena": "c0-aviso", "palabra": 16 } ] }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-nosola": { "plantilla": "recorte", "datos": { "foto": "File:Expeditionis Hispanorum in Angliam vera descriptio. Anno Do- M D LXXXVIII. LOC 2004629175-6.jpg", "pie": "Carta inglesa de la campaña, Robert Adams", "insignia": "El plan", "titulo": "No iba sola", "texto": "Debía subir por el canal de la Mancha", "palabras": { "titulo": "iba", "texto": "Debía" } } },
+    "c2-pasos": { "plantilla": "cadena", "datos": { "eslabones": [ { "texto": "reunirse", "palabra": "reunirse" }, { "texto": "en Flandes", "palabra": "Flandes" }, { "texto": "escoltar", "palabra": "escoltarlo" } ] } },
+    "c2-distancia": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "medina", "nombre": "Medina Sidonia", "rol": "Con la flota", "pose": "senalar" }, "derecha": { "nombre": "Duque de Parma", "rol": "Con el ejército, en Flandes", "bandera": "espana", "piel": "#deb08a", "pelo": "#4a3322", "peinado": "corto", "barba": "completa", "sombrero": "ninguno", "ropa": "#4b2a24", "detalle": "#c9a256", "cuello": "ninguno", "expresion": "pensativo", "pose": "pensar" } } },
+    "c2-mensajes": { "plantilla": "fichas", "datos": { "titulo": "Coordinar a distancia", "fichas": [ { "texto": "Mensajes por mar", "dibujo": "documento", "palabra": "barco" }, { "texto": "O a caballo", "dibujo": "pluma", "palabra": "caballo" }, { "texto": "Un retraso lo arruina", "dibujo": "reloj", "palabra": "retraso", "resalta": true } ] } },
+    "c2-adivina": { "plantilla": "recorte", "datos": { "foto": "File:Expeditionis Hispanorum in Angliam vera descriptio. Anno Do- M D LXXXVIII. LOC 2004629175-2.jpg", "pie": "La flota española, según Robert Adams", "insignia": "Adivina antes", "titulo": "¿Cuántos barcos?", "texto": "Salieron de Lisboa a finales de mayo", "lado": "derecha", "palabras": { "titulo": "cuántos", "texto": "salieron" } } },
+    "c2-opciones": { "plantilla": "titular", "datos": { "insignia": "Elige una respuesta", "lineas": ["¿Cincuenta?", "¿Ciento treinta?", "¿Quinientos?"], "resalta": -1, "todo_al_inicio": true, "dibujo": "reloj" } },
+    "c2-cifras": { "plantilla": "cifra", "datos": { "titulo": "Salieron de Lisboa", "barras": false, "cifras": [ { "valor": 130, "unidad": "barcos", "rotulo": "unos", "en": 0.02 }, { "valor": 25000, "unidad": "hombres", "rotulo": "más de", "palabra": "veinticinco", "resalta": true } ] } },
+    "c2-temporal": { "plantilla": "titular", "datos": { "insignia": "Frente a La Coruña", "lineas": ["Un temporal", "dispersa", "la flota"], "resalta": 2, "dibujo": "lluvia", "palabra_dibujo": "temporal" } },
+    "c2-mito": { "plantilla": "fichas", "datos": { "titulo": "¿España la llamó «Invencible»?", "fichas": [ { "texto": "¿Mito?", "dibujo": "balanza", "palabra": "Mito" }, { "texto": "¿Realidad?", "dibujo": "documento", "palabra": "realidad" } ] } },
+    "c2-veredicto": { "plantilla": "titular", "datos": { "insignia": "Mito: su nombre oficial", "lineas": ["La Grande y", "Felicísima", "Armada"], "resalta": 1, "dibujo": "pluma", "palabra_dibujo": "oficial" } },
+    "c2-apodo": { "plantilla": "fichas", "datos": { "titulo": "¿Y lo de «Invencible»?", "fichas": [ { "texto": "Un apodo", "dibujo": "pluma", "palabra": "apodo" }, { "texto": "¿Ironía inglesa?", "dibujo": "documento", "palabra": "ironía" }, { "texto": "Su origen se discute", "dibujo": "balanza", "palabra": "origen", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f8", "escena": "c2-nosola", "cortes": [ { "escena": "c2-pasos", "palabra": 15 } ] },
+    { "id": "f9", "escena": "c2-distancia", "cortes": [ { "escena": "c2-mensajes", "palabra": 11 } ] },
+    { "id": "f10", "escena": "c2-adivina", "cortes": [ { "escena": "c2-opciones", "palabra": 17 } ] },
+    { "id": "f11", "escena": "c2-cifras", "cortes": [ { "escena": "c2-temporal", "palabra": 12 } ] },
+    { "id": "f12", "escena": "c2-mito" },
+    { "id": "f13", "escena": "c2-veredicto", "cortes": [ { "escena": "c2-apodo", "palabra": 10 } ] }
+  ]
+}

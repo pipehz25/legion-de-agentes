@@ -1,0 +1,20 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-rivales": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "felipe", "pose": "brazos-cruzados" }, "derecha": { "personaje": "isabel", "pose": "jarras" } } },
+    "c1-fe": { "plantilla": "fichas", "datos": { "titulo": "Dos reinos, dos credos", "fichas": [ { "texto": "Felipe: defensor católico", "dibujo": "cruz", "palabra": "defensor" }, { "texto": "Isabel: país protestante", "dibujo": "bandera", "palabra": "ella", "resalta": true } ] } },
+    "c1-rebeldes": { "plantilla": "titular", "datos": { "insignia": "Países Bajos", "lineas": ["Inglaterra", "ayuda a los", "rebeldes"], "resalta": 2, "dibujo": "canon", "palabra_dibujo": "luchaban" } },
+    "c1-maria": { "plantilla": "personaje", "datos": { "nombre": "María Estuardo", "anios": "1587", "rol": "Reina católica, ejecutada por orden de Isabel", "piel": "#efd0b8", "pelo": "#5a3a28", "peinado": "largo", "barba": "ninguna", "sombrero": "ninguno", "ropa": "#2b2730", "detalle": "#e6d7b0", "cuello": "ninguno", "expresion": "serio", "palabra_anios": "1587", "palabra_rol": "católica" } },
+    "c1-drake": { "plantilla": "personaje", "datos": { "personaje": "drake", "anios": "1587", "rol": "Marino inglés", "pose": "jarras", "palabra_rol": "marino" } },
+    "c1-cadiz": { "plantilla": "recorte", "datos": { "foto": "File:William Borough Sir Francis Drake in Cadiz.jpg", "pie": "Plano inglés del ataque, de William Borough", "insignia": "Cádiz, 1587", "titulo": "Golpe al puerto", "texto": "Destruyó barcos y provisiones", "lado": "derecha", "palabras": { "titulo": "puerto", "texto": "destruyó" } } },
+    "c1-retraso": { "plantilla": "cifra", "datos": { "cifra": "1", "antes": "cerca de", "unidad": "año", "rotulo": "se retrasaron los planes españoles", "dibujo": "reloj" } },
+    "c1-golpes": { "plantilla": "linea-tiempo", "datos": { "titulo": "Golpe tras golpe", "actual": 2, "palabra_actual": "murió", "hitos": [ { "anio": "1587", "texto": "Ejecutan a María Estuardo" }, { "anio": "1587", "texto": "Drake ataca Cádiz" }, { "anio": "Feb 1588", "texto": "Muere el marqués de Santa Cruz" } ] } },
+    "c1-relevo": { "plantilla": "dos-personajes", "datos": { "izquierda": { "nombre": "Marqués de Santa Cruz", "rol": "Iba a mandar la flota", "bandera": "espana", "piel": "#d8a882", "pelo": "#a8a29a", "peinado": "corto", "barba": "completa", "sombrero": "ninguno", "ropa": "#3a2f2a", "detalle": "#c9a256", "cuello": "ninguno", "expresion": "serio" }, "derecha": { "personaje": "medina", "nombre": "Medina Sidonia", "rol": "Poca experiencia en el mar", "pose": "pensar" } } }
+  },
+  "frases": [
+    { "id": "f4", "escena": "c1-rivales", "cortes": [ { "escena": "c1-fe", "palabra": 12 } ] },
+    { "id": "f5", "escena": "c1-rebeldes", "cortes": [ { "escena": "c1-maria", "palabra": 14 } ] },
+    { "id": "f6", "escena": "c1-drake", "cortes": [ { "escena": "c1-cadiz", "palabra": 8 }, { "escena": "c1-retraso", "palabra": 23 } ] },
+    { "id": "f7", "escena": "c1-golpes", "cortes": [ { "escena": "c1-relevo", "palabra": 22 } ] }
+  ]
+}
