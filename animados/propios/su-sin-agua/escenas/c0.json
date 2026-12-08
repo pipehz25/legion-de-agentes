@@ -1,0 +1,141 @@
+{
+    "capitulo":  "c0",
+    "escenas":  {
+                    "c0-mapa":  {
+                                    "plantilla":  "recorte",
+                                    "datos":  {
+                                                  "foto":  "File:Desert on the Cabeza Prieta national wildlife refuge.jpg",
+                                                  "pie":  "Desierto de Sonora (foto actual)",
+                                                  "insignia":  "Agosto de 1905",
+                                                  "titulo":  "Desierto de Sonora",
+                                                  "texto":  "Cerca de la frontera entre México y Estados Unidos",
+                                                  "lado": "izquierda",
+                                                  "palabras":  {
+                                                                   "titulo":  "Sonora,",
+                                                                   "texto":  "frontera"
+                                                               }
+                                              }
+                                },
+                    "c0-perdido":  {
+                                       "plantilla":  "titular",
+                                       "datos":  {
+                                                     "lineas":  [
+                                                                    "Un hombre,",
+                                                                    "perdido bajo",
+                                                                    "el sol"
+                                                                ],
+                                                     "resalta":  1,
+                                                     "dibujo": "calendario", "palabra_dibujo": "Un"
+                                                 }
+                                   },
+                    "c0-saguaros":  {
+                                        "plantilla":  "recorte",
+                                        "datos":  {
+                                                      "foto":  "File:Saguaro cacti on Sonoran desert at the Cabeza Prieta national park.jpg",
+                                                      "pie":  "Saguaros en el desierto de Sonora (foto actual)",
+                                                      "insignia":  "Un relato clásico",
+                                                      "titulo":  "La historia de la sed",
+                                                      "texto":  "Deja una pregunta que todos nos hemos hecho",
+                                                      "lado":  "izquierda",
+                                                      "palabras":  {
+                                                                       "foto":  "Su",
+                                                                       "titulo":  "clásico",
+                                                                       "texto":  "pregunta"
+                                                                   }
+                                                  }
+                                    },
+                    "c0-pregunta":  {
+                                        "plantilla":  "titular",
+                                        "datos":  {
+                                                      "lineas":  [
+                                                                     "¿Cuánto aguanta",
+                                                                     "el cuerpo",
+                                                                     "sin agua?"
+                                                                 ],
+                                                      "resalta":  2,
+                                                      "dibujo":  "reloj",
+                                                      "palabra_dibujo":  "cuerpo"
+                                                  }
+                                    },
+                    "c0-numero":  {
+                                      "plantilla":  "cifra",
+                                      "datos":  {
+                                                    "cifra":  "?",
+                                                    "contar":  false,
+                                                    "rotulo":  "Piensa un número y guárdalo",
+                                                    "dibujo":  "reloj"
+                                                }
+                                  },
+                    "c0-ver":  {
+                                   "plantilla":  "titular",
+                                   "datos":  {
+                                                 "lineas":  [
+                                                                "Qué le pasa al",
+                                                                "cuerpo cuando",
+                                                                "falta agua"
+                                                            ],
+                                                 "resalta":  2
+                                             }
+                               },
+                    "c0-aviso":  {
+                                     "plantilla":  "fichas",
+                                     "datos":  {
+                                                   "titulo":  "Antes de seguir",
+                                                   "fichas":  [
+                                                                  {
+                                                                      "texto":  "Información general",
+                                                                      "dibujo":  "documento",
+                                                                      "palabra":  "información"
+                                                                  },
+                                                                  {
+                                                                      "texto":  "No reemplaza al médico",
+                                                                      "dibujo":  "balanza",
+                                                                      "palabra":  "reemplaza"
+                                                                  },
+                                                                  {
+                                                                      "texto":  "Emergencia: llama",
+                                                                      "dibujo":  "reloj",
+                                                                      "palabra":  "llama",
+                                                                      "resalta":  true
+                                                                  }
+                                                              ]
+                                               }
+                                 }
+                },
+    "frases":  [
+                   {
+                       "id":  "f1",
+                       "escena":  "c0-mapa",
+                       "cortes":  [
+                                      {
+                                          "escena":  "c0-perdido",
+                                          "palabra":  15
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "f2",
+                       "escena":  "c0-saguaros"
+                   },
+                   {
+                       "id":  "f3",
+                       "escena":  "c0-pregunta",
+                       "cortes":  [
+                                      {
+                                          "escena":  "c0-numero",
+                                          "palabra":  7
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "f4",
+                       "escena":  "c0-ver",
+                       "cortes":  [
+                                      {
+                                          "escena":  "c0-aviso",
+                                          "palabra":  12
+                                      }
+                                  ]
+                   }
+               ]
+}

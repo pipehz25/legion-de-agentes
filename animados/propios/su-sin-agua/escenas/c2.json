@@ -1,0 +1,50 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-parte": { "plantilla": "titular", "datos": {
+      "lineas": ["¿Qué parte de tu", "cuerpo es agua?"], "resalta": 1, "dibujo": "lluvia", "palabra_dibujo": "cuerpo" } },
+    "c2-opciones": { "plantilla": "fichas", "datos": {
+      "titulo": "Piénsalo",
+      "fichas": [
+        { "texto": "Un cuarto", "dibujo": "lluvia", "palabra": "cuarto" },
+        { "texto": "La mitad", "dibujo": "lluvia", "palabra": "mitad" },
+        { "texto": "Más de la mitad", "dibujo": "lluvia", "palabra": "más" }
+      ] } },
+    "c2-mitad": { "plantilla": "titular", "datos": {
+      "lineas": ["Más de", "la mitad"], "resalta": 1, "dibujo": "lluvia", "palabra_dibujo": "mitad" } },
+    "c2-usgs": { "plantilla": "cifra", "datos": {
+      "valor": 60, "unidad": "%", "antes": "hasta", "rotulo": "Servicio Geológico de EE. UU.", "dibujo": "lluvia", "palabra": "sesenta" } },
+    "c2-tercios": { "plantilla": "titular", "datos": {
+      "lineas": ["Más de dos", "tercios"], "resalta": 1, "insignia": "Biblioteca Nacional de Medicina", "todo_al_inicio": true } },
+    "c2-todas": { "plantilla": "cifra", "datos": {
+      "cifra": "TODAS", "contar": false, "rotulo": "tus células y tus órganos la necesitan", "dibujo": "lluvia" } },
+    "c2-se-va": { "plantilla": "cadena", "datos": {
+      "eslabones": [
+        { "texto": "Sudas", "palabra": "sudas" },
+        { "texto": "Vas al baño", "palabra": "baño" },
+        { "texto": "Respiras", "palabra": "respiras" }
+      ] } },
+    "c2-sudor": { "plantilla": "titular", "datos": {
+      "lineas": ["El sudor enfría", "tu cuerpo"], "resalta": 1, "dibujo": "lluvia", "palabra_dibujo": "enfriamiento" } },
+    "c2-calor": { "plantilla": "fichas", "datos": {
+      "titulo": "Cuando hace calor",
+      "fichas": [
+        { "texto": "Sudas para enfriarte", "dibujo": "lluvia", "palabra": "sudas" },
+        { "texto": "Eso cuesta agua", "dibujo": "balanza", "palabra": "cuesta", "resalta": true }
+      ] } },
+    "c2-repone": { "plantilla": "titular", "datos": {
+      "lineas": ["Si el agua", "no se repone"], "resalta": 1 } },
+    "c2-cadena": { "plantilla": "cadena", "datos": {
+      "eslabones": [
+        { "texto": "Una señal", "palabra": "una" },
+        { "texto": "Otra señal", "palabra": "otra," }
+      ] } }
+  },
+  "frases": [
+    { "id": "f11", "escena": "c2-parte", "cortes": [{ "escena": "c2-opciones", "palabra": 13 }] },
+    { "id": "f12", "escena": "c2-mitad", "cortes": [{ "escena": "c2-usgs", "palabra": 12 }, { "escena": "c2-tercios", "palabra": 20 }] },
+    { "id": "f13", "escena": "c2-todas", "cortes": [{ "escena": "c2-se-va", "palabra": 10 }] },
+    { "id": "f14", "escena": "c2-sudor", "cortes": [{ "escena": "c2-calor", "palabra": 10 }] },
+    { "id": "f15", "escena": "c2-repone", "cortes": [{ "escena": "c2-cadena", "palabra": 12 }] }
+  ]
+}

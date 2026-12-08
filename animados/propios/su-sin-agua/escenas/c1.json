@@ -1,0 +1,60 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-regla": { "plantilla": "titular", "datos": {
+      "lineas": ["Una regla fácil", "de recordar"], "resalta": 1, "dibujo": "documento", "palabra_dibujo": "regla" } },
+    "c1-tres": { "plantilla": "cifra", "datos": {
+      "titulo": "La regla de los tres", "barras": false,
+      "cifras": [
+        { "valor": 3, "unidad": "minutos", "rotulo": "sin aire", "palabra": "minutos" },
+        { "valor": 3, "unidad": "días", "rotulo": "sin agua", "palabra": "días", "resalta": true },
+        { "valor": 3, "unidad": "semanas", "rotulo": "sin comida", "palabra": "semanas" }
+      ] } },
+    "c1-mito": { "plantilla": "titular", "datos": {
+      "lineas": ["¿Mito o", "realidad?"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "realidad" } },
+    "c1-afirma": { "plantilla": "cita", "datos": {
+      "texto": "Sin agua, una persona aguanta exactamente tres días", "medallon": false,
+      "autor": "Una afirmación común", "fuente": "¿Mito o realidad?" } },
+    "c1-veredicto": { "plantilla": "titular", "datos": {
+      "lineas": ["Mito:", "solo una regla", "práctica"], "resalta": 0,
+      "calendario": { "arriba": "Sin agua", "numero": "3", "abajo": "días", "lado": "derecha", "palabra": "Mito.", "tachar": "científica," } } },
+    "c1-cambia": { "plantilla": "fichas", "datos": {
+      "titulo": "El número real cambia",
+      "fichas": [
+        { "texto": "Una situación", "dibujo": "montana", "palabra": "situación" },
+        { "texto": "Otra situación", "dibujo": "lluvia", "palabra": "otra" }
+      ] } },
+    "c1-packer": { "plantilla": "personaje", "datos": {
+      "personaje": "packer", "anios": "Biólogo", "rol": "Universidad George Washington",
+      "palabra_anios": "biólogo", "palabra_rol": "Universidad" } },
+    "c1-sola": { "plantilla": "cita", "datos": {
+      "personaje": "packer", "texto": "Es imposible dar una sola respuesta", "autor": "Randall Packer", "fuente": "Scientific American" } },
+    "c1-extremo": { "plantilla": "titular", "datos": {
+      "lineas": ["Calor extremo", "y esfuerzo"], "resalta": 0, "dibujo": "reloj", "palabra_dibujo": "esfuerzo" } },
+    "c1-horas": { "plantilla": "fichas", "datos": {
+      "titulo": "Con calor y esfuerzo",
+      "fichas": [
+        { "texto": "Deshidratarse", "dibujo": "lluvia", "palabra": "deshidratarse" },
+        { "texto": "Recalentarse", "dibujo": "balanza", "palabra": "recalentarse" },
+        { "texto": "Riesgo en horas", "dibujo": "reloj", "palabra": "morir", "resalta": true }
+      ] } },
+    "c1-dias": { "plantilla": "cifra", "datos": {
+      "cifra": "días", "contar": false, "rotulo": "En un lugar fresco y en reposo", "dibujo": "calendario" } },
+    "c1-tres-cosas": { "plantilla": "cadena", "datos": {
+      "eslabones": [
+        { "texto": "El calor", "palabra": "calor," },
+        { "texto": "El esfuerzo", "palabra": "esfuerzo" },
+        { "texto": "La persona", "palabra": "persona." }
+      ] } },
+    "c1-dentro": { "plantilla": "titular", "datos": {
+      "lineas": ["Hay que mirar", "por dentro"], "resalta": 1 } }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-regla", "cortes": [{ "escena": "c1-tres", "palabra": 14 }] },
+    { "id": "f6", "escena": "c1-mito", "cortes": [{ "escena": "c1-afirma", "palabra": 3 }] },
+    { "id": "f7", "escena": "c1-veredicto", "cortes": [{ "escena": "c1-cambia", "palabra": 11 }] },
+    { "id": "f8", "escena": "c1-packer", "cortes": [{ "escena": "c1-sola", "palabra": 11 }] },
+    { "id": "f9", "escena": "c1-extremo", "cortes": [{ "escena": "c1-horas", "palabra": 9 }, { "escena": "c1-dias", "palabra": 17 }] },
+    { "id": "f10", "escena": "c1-tres-cosas", "cortes": [{ "escena": "c1-dentro", "palabra": 14 }] }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-cerebro": { "plantilla": "titular", "datos": {
+      "lineas": ["Primera alarma:", "el cerebro"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "cerebro" } },
+    "c3-sangre": { "plantilla": "fichas", "datos": {
+      "titulo": "En la sangre",
+      "fichas": [
+        { "texto": "Menos líquido", "dibujo": "lluvia", "palabra": "menos" },
+        { "texto": "Más concentrada", "dibujo": "balanza", "palabra": "concentrada" },
+        { "texto": "El cerebro lo detecta", "dibujo": "reloj", "palabra": "cerebro", "resalta": true }
+      ] } },
+    "c3-hormona": { "plantilla": "cadena", "datos": {
+      "eslabones": [
+        { "texto": "Hormona ADH", "palabra": "hormona," },
+        { "texto": "Riñones", "palabra": "riñones" },
+        { "texto": "Guardan agua", "palabra": "guarden" }
+      ] } },
+    "c3-resultado": { "plantilla": "fichas", "datos": {
+      "titulo": "El resultado",
+      "fichas": [
+        { "texto": "Orinas menos", "dibujo": "lluvia", "palabra": "menos" },
+        { "texto": "Orina más oscura", "dibujo": "balanza", "palabra": "sale", "resalta": true }
+      ] } },
+    "c3-sed": { "plantilla": "titular", "datos": {
+      "lineas": ["Segunda alarma:", "la sed"], "resalta": 1, "dibujo": "lluvia", "palabra_dibujo": "sed." } },
+    "c3-tempranas": { "plantilla": "fichas", "datos": {
+      "titulo": "Señales tempranas",
+      "fichas": [
+        { "texto": "Boca seca", "dibujo": "lluvia", "palabra": "boca" },
+        { "texto": "Dolor de cabeza", "dibujo": "balanza", "palabra": "dolor" },
+        { "texto": "Cansancio", "dibujo": "reloj", "palabra": "cansancio" }
+      ] } },
+    "c3-mayor": { "plantilla": "personaje", "datos": {
+      "nombre": "Adulto mayor", "anios": "Con los años", "rol": "Siente menos la sed",
+      "piel": "#e6c4a2", "pelo": "#c8c8c8", "peinado": "corto", "ropa": "#6a5a4a", "expresion": "neutral",
+      "palabra_anios": "años", "palabra_rol": "muchas" } },
+    "c3-bebe": { "plantilla": "titular", "datos": {
+      "lineas": ["Un bebé no", "puede decir", "que tiene sed"], "resalta": 2 } },
+    "c3-riesgo": { "plantilla": "fichas", "datos": {
+      "titulo": "Más riesgo de deshidratarse",
+      "fichas": [
+        { "texto": "Bebés", "dibujo": "lluvia", "palabra": "bebés" },
+        { "texto": "Niños", "dibujo": "balanza", "palabra": "niños" },
+        { "texto": "Adultos mayores", "dibujo": "reloj", "palabra": "adultos", "resalta": true }
+      ] } }
+  },
+  "frases": [
+    { "id": "f16", "escena": "c3-cerebro", "cortes": [{ "escena": "c3-sangre", "palabra": 10 }] },
+    { "id": "f17", "escena": "c3-hormona", "cortes": [{ "escena": "c3-resultado", "palabra": 14 }] },
+    { "id": "f18", "escena": "c3-sed", "cortes": [{ "escena": "c3-tempranas", "palabra": 9 }] },
+    { "id": "f19", "escena": "c3-mayor", "cortes": [{ "escena": "c3-bebe", "palabra": 15 }] },
+    { "id": "f20", "escena": "c3-riesgo" }
+  ]
+}

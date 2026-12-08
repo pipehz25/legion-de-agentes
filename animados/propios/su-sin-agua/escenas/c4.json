@@ -1,0 +1,194 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-cuerpo": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Menos sangre",
+            "palabra": "vol"
+          },
+          {
+            "texto": "Late rápido",
+            "palabra": "cor"
+          },
+          {
+            "texto": "Respira más",
+            "palabra": "res"
+          }
+        ]
+      }
+    },
+    "c4-senales": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Señales de alarma",
+        "fichas": [
+          {
+            "texto": "Mareo",
+            "dibujo": "reloj",
+            "palabra": "mar"
+          },
+          {
+            "texto": "Confusión",
+            "dibujo": "balanza",
+            "palabra": "con"
+          },
+          {
+            "texto": "Casi no se orina",
+            "dibujo": "lluvia",
+            "palabra": "se"
+          }
+        ]
+      }
+    },
+    "c4-grave": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Deshidratación",
+          "grave:",
+          "una emergencia"
+        ],
+        "resalta": 2,
+        "insignia": "Pide ayuda médica"
+      }
+    },
+    "c4-choque": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Sin atención médica",
+        "fichas": [
+          {
+            "texto": "Choque",
+            "dibujo": "derrumbe",
+            "palabra": "cho"
+          },
+          {
+            "texto": "Órganos con poca sangre",
+            "dibujo": "balanza",
+            "palabra": "órg"
+          },
+          {
+            "texto": "Riñones dañados",
+            "dibujo": "documento",
+            "palabra": "dañ",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c4-calor": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Desert on the Cabeza Prieta national wildlife refuge.jpg",
+        "pie": "Desierto de Sonora, Arizona",
+        "insignia": "Calor extremo",
+        "titulo": "El calor lo acelera todo",
+        "texto": "El cuerpo pierde agua más rápido"
+      }
+    },
+    "c4-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "¿Cuánto sudor",
+          "en una hora?"
+        ],
+        "resalta": 1,
+        "insignia": "Piénsalo",
+        "todo_al_inicio": true
+      }
+    },
+    "c4-sudor": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "1 a 1,5",
+        "unidad": "litros",
+        "rotulo": "de sudor en una hora de calor extremo",
+        "dibujo": "lluvia",
+        "palabra_rotulo": "seg"
+      }
+    },
+    "c4-sin-sudor": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "Sin agua,",
+          "suda menos",
+          "y no se enfría"
+        ],
+        "resalta": 2
+      }
+    },
+    "c4-horas": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "Horas",
+        "rotulo": "no días: con calor extremo",
+        "dibujo": "reloj"
+      }
+    },
+    "c4-hombre": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Saguaro cacti on Sonoran desert at the Cabeza Prieta national park.jpg",
+        "pie": "Saguaros en el desierto de Sonora",
+        "insignia": "Sonora, 1905",
+        "titulo": "El hombre del desierto",
+        "texto": "Una historia real"
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f21",
+      "escena": "c4-cuerpo"
+    },
+    {
+      "id": "f22",
+      "escena": "c4-senales",
+      "cortes": [
+        {
+          "escena": "c4-grave",
+          "palabra": 11
+        }
+      ]
+    },
+    {
+      "id": "f23",
+      "escena": "c4-choque"
+    },
+    {
+      "id": "f24",
+      "escena": "c4-calor",
+      "cortes": [
+        {
+          "escena": "c4-pregunta",
+          "palabra": 9
+        }
+      ]
+    },
+    {
+      "id": "f25",
+      "escena": "c4-sudor",
+      "cortes": [
+        {
+          "escena": "c4-sin-sudor",
+          "palabra": 10
+        }
+      ]
+    },
+    {
+      "id": "f26",
+      "escena": "c4-horas",
+      "cortes": [
+        {
+          "escena": "c4-hombre",
+          "palabra": 15
+        }
+      ]
+    }
+  ]
+}
