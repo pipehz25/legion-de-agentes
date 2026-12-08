@@ -1,0 +1,25 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-oreja": {"plantilla":"titular","datos":{"lineas":["Todo empieza","con una oreja"],"resalta":1,"dibujo":"pluma","palabra_dibujo":"empieza"}},
+    "c1-jenkins": {"plantilla":"personaje","datos":{"anios":"","nombre":"Robert Jenkins","rol":"El capitán inglés","piel":"#e6b896","pelo":"#6b4a32","peinado":"largo","barba":"ninguna","sombrero":"ala","ropa":"#37503f","detalle":"#c9a256","cuello":"lazo","expresion":"enojado","palabra_rol":0.1}},
+    "c1-abordaje": {"plantilla":"titular","datos":{"insignia":"Según su denuncia, en 1731","lineas":["Un guardacostas","español"],"resalta":1,"todo_al_inicio":true,"dibujo":"canon","palabra_dibujo":"abordó"}},
+    "c1-linea": {"plantilla":"linea-tiempo","datos":{"titulo":"Según la versión más repetida","actual":1,"palabra_actual":"mostró","hitos":[{"anio":"1731","texto":"Jenkins denuncia que le cortaron una oreja"},{"anio":"1738","texto":"La muestra ante el Parlamento"},{"anio":"1739","texto":"Estalla la guerra"}]}},
+    "c1-comercio": {"plantilla":"mapa","datos":{"vistas":[{"centro":[-73,14],"ancho":46},{"centro":[-74,13.5],"ancho":36,"palabra":"comercio","dur":2}],"rutas":[{"puntos":[[-79.8,9.7],[-76.5,12.5],[-71,17.5],[-64,20.5]],"estilo":"discontinua","color":"tinta","grosor":6,"palabra":"disputas","dur":2},{"puntos":[[-75.5,10.6],[-79,15],[-83.5,20]],"estilo":"discontinua","color":"acento","grosor":6,"palabra":"comercio","dur":1.6}],"rotulos":[{"texto":"Mar Caribe","lugar":[-72,14],"estilo":"mar","tam":48,"en":0}],"cartela":{"titulo":"Disputas de comercio","sub":"Lo que había detrás","palabra":"Detrás"},"fichas":[{"titulo":"1739","texto":"guerra","dibujo":"canon","palabra":"1739","lugar":"abajo-derecha"}]}},
+    "c1-pretexto": {"plantilla":"fichas","datos":{"titulo":"¿Causa o pretexto?","fichas":[{"texto":"La oreja: un buen pretexto","dibujo":"documento","palabra":"oreja","resalta":true},{"texto":"Al fondo, el comercio","dibujo":"balanza","palabra":"verdadera"}]}},
+    "c1-portobelo": {"plantilla":"mapa","datos":{"vistas":[{"centro":[-78.5,10],"ancho":20},{"centro":[-79.6,9.3],"ancho":9,"palabra":"tomó","dur":1.2}],"paises":[{"id":"panama","color":"acento2","opacidad":0.35,"en":0}],"marcas":[{"texto":"Portobelo","lugar":[-79.65,9.55],"lado":"arriba","tam":46,"palabra":"Portobelo"}],"rutas":[{"puntos":[[-77.4,11.8],[-78.4,10.6],[-79.5,9.68]],"estilo":"flecha","color":"acento","grosor":9,"palabra":"tomó","dur":0.8}],"rotulos":[{"texto":"Panamá","lugar":[-80.7,8.5],"estilo":"pais","tam":46,"palabra":"actual"}],"cartela":{"titulo":"Noviembre de 1739","sub":"Vernon toma Portobelo","en":0}}},
+    "c1-vernon": {"plantilla":"personaje","datos":{"anios":"","personaje":"vernon","pose":"saludar","expresion":"sonrisa","rol":"Almirante británico, héroe en Londres","palabra_rol":"héroe"}},
+    "c1-objetivo": {"plantilla":"mapa","datos":{"vistas":[{"centro":[-77.5,10.5],"ancho":24},{"centro":[-75.6,10.4],"ancho":14,"en":0.2,"dur":2}],"marcas":[{"texto":"Cartagena","lugar":"cartagena","lado":"derecha","tam":50,"en":0}],"rutas":[{"puntos":[[-79.65,9.65],[-78,11],[-75.9,10.6]],"estilo":"flecha","color":"acento","grosor":9,"en":0.1,"dur":1.2}],"rotulos":[{"texto":"Mar Caribe","lugar":[-73.6,12],"estilo":"mar","tam":40,"en":0}],"cartela":{"titulo":"El siguiente objetivo","sub":"Un puerto clave del imperio español","en":0}}},
+    "c1-mito": {"plantilla":"titular","datos":{"insignia":"¿Una simple escuadra de asalto rápido?","lineas":["¿Mito o","realidad?"],"resalta":1,"dibujo":"reloj","palabra_dibujo":"rápido"}},
+    "c1-voto": {"plantilla":"fichas","datos":{"titulo":"¿Solo un asalto rápido? Piénsalo","fichas":[{"texto":"Mito","dibujo":"documento","en":0},{"texto":"Realidad","dibujo":"balanza","en":0.1}]}},
+    "c1-veredicto": {"plantilla":"titular","datos":{"insignia":"El veredicto","lineas":["Es un","mito"],"resalta":1,"todo_al_inicio":true,"dibujo":"balanza","palabra_dibujo":"Mito"}},
+    "c1-operacion": {"plantilla":"fichas","datos":{"titulo":"Una enorme operación combinada","fichas":[{"texto":"Flota","dibujo":"ancla","palabra":"flota"},{"texto":"Ejército","dibujo":"canon","palabra":"ejército"},{"texto":"Semanas de campaña","dibujo":"calendario","palabra":"campaña","resalta":true}]}}
+  },
+  "frases": [
+    {"id":"f4","escena":"c1-oreja","cortes":[{"escena":"c1-jenkins","palabra":7},{"escena":"c1-abordaje","palabra":15}]},
+    {"id":"f5","escena":"c1-linea","cortes":[{"escena":"c1-comercio","palabra":12},{"escena":"c1-pretexto","palabra":27}]},
+    {"id":"f6","escena":"c1-portobelo","cortes":[{"escena":"c1-vernon","palabra":10},{"escena":"c1-objetivo","palabra":22}]},
+    {"id":"f6b","escena":"c1-mito","cortes":[{"escena":"c1-voto","palabra":8}]},
+    {"id":"f6c","escena":"c1-veredicto","cortes":[{"escena":"c1-operacion","palabra":6}]}
+  ]
+}

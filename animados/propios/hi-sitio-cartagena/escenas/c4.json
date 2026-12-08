@@ -1,0 +1,24 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-fortaleza": { "plantilla": "recorte", "datos": { "foto": "File:Castillo San Felipe de Barajas, Cartagena 14.jpg", "pie": "San Felipe de Barajas (foto actual)", "insignia": "Cartagena", "titulo": "San Felipe de Barajas", "texto": "La fortaleza que dominaba la ciudad", "palabras": { "titulo": "castillo", "texto": "fortaleza" } } },
+    "c4-llave": { "plantilla": "titular", "datos": { "lineas": ["La llave de", "Cartagena"], "resalta": 1, "insignia": "Quien tome el castillo", "dibujo": "bandera", "palabra_dibujo": "tomara" } },
+    "c4-fecha": { "plantilla": "titular", "datos": { "lineas": ["De noche,", "el asalto"], "resalta": 1, "todo_al_inicio": true, "calendario": { "arriba": "Abril", "numero": "19", "abajo": "1741", "lado": "izquierda", "en": 0 } } },
+    "c4-wentworth": {"plantilla":"personaje","datos":{"personaje":"wentworth","anios":"1741","pose":"senalar","rol":"El general que lanzó el asalto","palabra_rol":"general","palabra_anios":"general"}},
+    "c4-columna": {"plantilla":"fichas","datos":{"titulo":"Imagina: cargas una escalera","fichas":[{"texto":"A oscuras","dibujo":"reloj","palabra":"oscuras"},{"texto":"Muros por subir","dibujo":"montana","palabra":"subir"}]}},
+    "c4-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Qué podría", "salir mal?"], "resalta": 1, "insignia": "Piensa tu respuesta" } },
+    "c4-cortas": { "plantilla": "titular", "datos": { "lineas": ["Las escaleras", "no alcanzaron"], "resalta": 1, "insignia": "Demasiado cortas", "dibujo": "derrumbe", "palabra_dibujo": "cortas" } },
+    "c4-expuestos": {"plantilla":"fichas","datos":{"titulo":"Atrapados al pie de la fortaleza","fichas":[{"texto":"Muros sin alcanzar","dibujo":"montana","en":0.02},{"texto":"Expuestos","dibujo":"cruz","palabra":"expuestos"},{"texto":"Bajo el fuego","dibujo":"canon","palabra":"fuego","resalta":true}]}},
+    "c4-contraataque": { "plantilla": "dos-personajes", "datos": { "izquierda": { "nombre": "Los defensores", "rol": "Contraatacan a la bayoneta", "bandera": "espana", "piel": "#d9a77f", "pelo": "#3b2a20", "sombrero": "ala", "ropa": "#e8dfc8", "detalle": "#8a2f2a", "cuello": "ninguno", "pose": "senalar", "expresion": "enojado" }, "derecha": { "personaje": "wentworth", "rol": "Ordena la retirada", "pose": "neutral", "expresion": "sorprendido" } } },
+    "c4-bajas": { "plantilla": "cifra", "datos": { "valor": 600, "antes": "cerca de", "unidad": "bajas", "rotulo": "sufrieron los británicos", "dibujo": "cruz" } },
+    "c4-giro": { "plantilla": "titular", "datos": { "lineas": ["Aquí cambió", "la campaña"], "resalta": 1, "todo_al_inicio": true, "dibujo": "balanza" } },
+    "c4-rina": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "vernon", "rol": "Almirante: manda la flota", "pose": "brazos-cruzados", "expresion": "enojado" }, "derecha": { "personaje": "wentworth", "rol": "General: manda las tropas", "pose": "brazos-cruzados", "expresion": "enojado" } } }
+  },
+  "frases": [
+    { "id": "f18", "escena": "c4-fortaleza", "cortes": [ { "escena": "c4-llave", "palabra": 17 } ] },
+    { "id": "f19", "escena": "c4-fecha", "pausa_despues": 3, "cortes": [ { "escena": "c4-wentworth", "palabra": 8 }, { "escena": "c4-columna", "palabra": 15 }, { "escena": "c4-pregunta", "palabra": 29 } ] },
+    { "id": "f20", "escena": "c4-cortas", "cortes": [ { "escena": "c4-expuestos", "palabra": 7 } ] },
+    { "id": "f21", "escena": "c4-contraataque", "cortes": [ { "escena": "c4-bajas", "palabra": 12 } ] },
+    { "id": "f22", "escena": "c4-giro", "cortes": [ { "escena": "c4-rina", "palabra": 7 } ] }
+  ]
+}

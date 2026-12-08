@@ -1,0 +1,25 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-lluvias": { "plantilla": "fichas", "datos": { "titulo": "Un nuevo enemigo", "fichas": [ { "texto": "Las lluvias", "dibujo": "lluvia", "palabra": "lluvias" }, { "texto": "El peor enemigo", "dibujo": "mosquito", "palabra": "peor", "resalta": true } ] } },
+    "c5-adivina": { "plantilla": "titular", "datos": { "lineas": ["¿Qué hizo", "más daño?"], "resalta": 1, "insignia": "Adivina" } },
+    "c5-opciones": {"plantilla":"fichas","datos":{"titulo":"Elige tu respuesta","fichas":[{"texto":"¿Los cañones?","dibujo":"canon","en":0.02},{"texto":"¿La enfermedad?","dibujo":"mosquito","palabra":"enfermedad"}]}},
+    "c5-fiebre": { "plantilla": "titular", "datos": { "lineas": ["La fiebre", "amarilla"], "resalta": 1, "insignia": "Respuesta: la enfermedad", "dibujo": "mosquito", "palabra_dibujo": "enfermedad" } },
+    "c5-apinados": {"plantilla":"personaje","datos":{"nombre":"Los soldados","anios":"1741","rol":"Apiñados en barcos y campamentos","piel":"#e8bfa2","pelo":"#6b4a33","sombrero":"ala","ropa":"#8a2f2a","detalle":"#e0c987","cuello":"ninguno","pose":"pensar","expresion":"pensativo","palabra_anios":"hombres","palabra_rol":"apiñados"}},
+    "c5-voluntarios": { "plantilla": "titular", "datos": { "lineas": ["Muy pocos", "volvieron"], "resalta": 1, "insignia": "Voluntarios de Norteamérica" } },
+    "c5-abandonar": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "vernon", "pose": "pensar", "expresion": "serio" }, "derecha": { "personaje": "wentworth", "pose": "pensar", "expresion": "pensativo" } } },
+    "c5-retirada": {"plantilla":"mapa","datos":{"vistas":[{"centro":[-76,12],"ancho":15},{"centro":[-76.5,12.8],"ancho":20,"en":0.35,"dur":3}],"paises":[{"id":"colombia","color":"acento2","opacidad":0.35,"en":0}],"marcas":[{"texto":"Cartagena","lugar":"cartagena","lado":"derecha","en":0,"tam":46}],"rutas":[{"puntos":[[-75.7,10.6],[-76.4,12.4],[-77.6,15]],"estilo":"flecha","color":"acento","en":0.05,"dur":4,"grosor":10}],"rotulos":[{"texto":"Mar Caribe","lugar":[-78.6,13],"estilo":"mar","tam":54,"en":0}],"cartela":{"titulo":"Mayo de 1741","sub":"La flota se va sin la ciudad","palabra":"mayo"}}},
+    "c5-cuantos": { "plantilla": "titular", "datos": { "lineas": ["¿Cuántos", "murieron?"], "resalta": 1, "insignia": "Las cuentas no coinciden", "dibujo": "documento", "palabra_dibujo": "cálculos" } },
+    "c5-rango": { "plantilla": "cifra", "datos": { "cifra": "Miles", "antes": "desde unos pocos", "rotulo": "hasta más de 10.000, según quién cuente" } },
+    "c5-defensores": {"plantilla":"personaje","datos":{"nombre":"Los defensores","anios":"1741","rol":"También lo pagaron: cientos de muertos","piel":"#c99370","pelo":"#2f221b","sombrero":"ala","ropa":"#e8dfc8","detalle":"#8a2f2a","cuello":"ninguno","bandera":"espana","pose":"neutral","expresion":"serio","palabra_rol":"también","palabra_anios":"defensores"}},
+    "c5-walpole": {"plantilla":"titular","datos":{"lineas":["El golpe llega","a Londres"],"resalta":1,"insignia":"Cayó el gobierno de Walpole","dibujo":"derrumbe","palabra_dibujo":"golpeó","todo_al_inicio":true}},
+    "c5-regreso": {"plantilla":"dos-personajes","datos":{"izquierda":{"personaje":"vernon","rol":"Vuelve sin la gloria","pose":"brazos-cruzados","expresion":"serio"},"derecha":{"personaje":"wentworth","rol":"Vuelve sin la gloria","pose":"neutral","expresion":"pensativo"}}}
+  },
+  "frases": [
+    { "id": "f23", "escena": "c5-lluvias", "pausa_despues": 3, "cortes": [ { "escena": "c5-adivina", "palabra": 10 }, { "escena": "c5-opciones", "palabra": 18 } ] },
+    { "id": "f24", "escena": "c5-fiebre", "cortes": [ { "escena": "c5-apinados", "palabra": 7 }, { "escena": "c5-voluntarios", "palabra": 17 } ] },
+    { "id": "f25", "escena": "c5-abandonar", "cortes": [ { "escena": "c5-retirada", "palabra": 5 } ] },
+    { "id": "f26", "escena": "c5-cuantos", "cortes": [ { "escena": "c5-rango", "palabra": 9 }, { "escena": "c5-defensores", "palabra": 20 } ] },
+    { "id": "f27", "escena": "c5-walpole", "cortes": [ { "escena": "c5-regreso", "palabra": 14 } ] }
+  ]
+}

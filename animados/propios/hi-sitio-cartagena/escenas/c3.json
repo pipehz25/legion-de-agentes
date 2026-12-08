@@ -1,0 +1,26 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-llegada": {"plantilla":"mapa","datos":{"vistas":[{"centro":[-76,11.4],"ancho":16},{"centro":[-75.8,10.9],"ancho":13,"palabra":"entrar","dur":1.8}],"marcas":[{"texto":"Cartagena","lugar":"cartagena","lado":"derecha","tam":48,"en":0}],"rutas":[{"puntos":[[-79,13.5],[-77.4,11.4],[-75.8,10.45]],"estilo":"flecha","color":"acento","grosor":9,"en":0.03,"dur":1.4}],"rotulos":[{"texto":"Mar Caribe","lugar":[-72.8,12.3],"estilo":"mar","tam":40,"en":0}],"cartela":{"titulo":"Marzo de 1741","sub":"La flota llega a Cartagena","en":0}}},
+    "c3-puerta": {"plantilla":"fichas","datos":{"titulo":"Bocachica","fichas":[{"texto":"Un canal estrecho","dibujo":"esclusa","en":0},{"texto":"Castillo de San Luis","dibujo":"bandera","palabra":"castillo","resalta":true}]}},
+    "c3-dominio": {"plantilla":"titular","datos":{"insignia":"Quien dominara esa puerta","lineas":["La ciudad,","más cerca"],"resalta":1,"todo_al_inicio":true,"dibujo":"bandera","palabra_dibujo":"puerta"}},
+    "c3-bombardeo": {"plantilla":"fichas","datos":{"titulo":"Bombardeo contra Bocachica","fichas":[{"texto":"Durante días","dibujo":"calendario","palabra":"durante"},{"texto":"Desde el mar","dibujo":"ancla","palabra":"mar"},{"texto":"Desde tierra","dibujo":"canon","palabra":"tierra"}]}},
+    "c3-repliegue": {"plantilla":"titular","datos":{"insignia":"Los defensores de Bocachica","lineas":["Resisten y","se repliegan"],"resalta":1,"dibujo":"canon","palabra_dibujo":"defensores"}},
+    "c3-hundidos": {"plantilla":"fichas","datos":{"titulo":"Para frenar al enemigo","fichas":[{"texto":"Hunden barcos propios","dibujo":"ancla","palabra":"hundieron","resalta":true},{"texto":"Intentan cerrar el paso","dibujo":"derrumbe","palabra":"cerrar"}]}},
+    "c3-entra": {"plantilla":"mapa","datos":{"vistas":[{"centro":[-76,11],"ancho":15},{"centro":[-75.7,10.6],"ancho":9,"en":0.1,"dur":2}],"marcas":[{"texto":"Cartagena","lugar":"cartagena","lado":"derecha","tam":50,"en":0}],"rutas":[{"puntos":[[-79.2,11.6],[-77.4,10.5],[-75.68,10.4]],"estilo":"flecha","color":"acento","grosor":10,"palabra":"logró","dur":1.2}],"rotulos":[{"texto":"Mar Caribe","lugar":[-77.2,11.1],"estilo":"mar","tam":44,"en":0}],"cartela":{"titulo":"Vernon logra entrar","sub":"La ciudad, en grave peligro","palabra":"Vernon"}}},
+    "c3-decidido": {"plantilla":"titular","datos":{"lineas":["Todo parecía","decidido"],"resalta":1,"todo_al_inicio":true,"dibujo":"reloj"}},
+    "c3-noticias": {"plantilla":"personaje","datos":{"anios":"","personaje":"vernon","pose":"firmar","expresion":"sonrisa","rol":"Envía a Inglaterra noticias de sus éxitos","palabra_rol":"noticias"}},
+    "c3-pregunta": {"plantilla":"titular","datos":{"insignia":"¿Mito o realidad?","lineas":["Medallas por","una conquista"],"resalta":1,"dibujo":"documento","palabra_dibujo":"medallas","todo_al_inicio":true}},
+    "c3-voto": {"plantilla":"fichas","datos":{"titulo":"¿Medallas sin victoria? Vota","fichas":[{"texto":"Mito","dibujo":"documento","en":0.05},{"texto":"Realidad","dibujo":"balanza","en":0.2}]}},
+    "c3-realidad": {"plantilla":"recorte","datos":{"foto":"File:Penning voor Admiraal Vernon voor de inname van Carthagena in 1741 en de overgave van Don Blass op één knie 1741 barcode 800000087800.jpg","pie":"Medalla de 1741: Lezo ante Vernon","insignia":"Veredicto","titulo":"¡Realidad!","texto":"Algunas mostraban a Lezo de rodillas","lado":"derecha","palabras":{"titulo":"Realidad","texto":"mostraban"}}},
+    "c3-museos": {"plantilla":"titular","datos":{"insignia":"Hoy se conservan en museos","lineas":["Celebraron","demasiado","pronto"],"resalta":2,"todo_al_inicio":true,"dibujo":"reloj","palabra_dibujo":"prueba"}}
+  },
+  "frases": [
+    {"id":"f12","escena":"c3-llegada","cortes":[{"escena":"c3-puerta","palabra":15},{"escena":"c3-dominio","palabra":25}]},
+    {"id":"f13","escena":"c3-bombardeo","cortes":[{"escena":"c3-repliegue","palabra":12}]},
+    {"id":"f14","escena":"c3-hundidos","cortes":[{"escena":"c3-entra","palabra":18}]},
+    {"id":"f15","escena":"c3-decidido","cortes":[{"escena":"c3-noticias","palabra":3}]},
+    {"id":"f16","escena":"c3-pregunta","cortes":[{"escena":"c3-voto","palabra":12}]},
+    {"id":"f17","escena":"c3-realidad","cortes":[{"escena":"c3-museos","palabra":12}]}
+  ]
+}

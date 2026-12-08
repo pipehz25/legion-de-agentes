@@ -1,0 +1,25 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-eslava": {"plantilla":"personaje","datos":{"anios":"","personaje":"eslava","pose":"jarras","rol":"Virrey, al mando","palabra_rol":0.1}},
+    "c2-lezo": {"plantilla":"recorte","datos":{"foto":"File:Blas de Lezo (Museo Naval de Madrid).jpg","pie":"Retrato de Lezo, Museo Naval de Madrid","insignia":"El marino","titulo":"Blas de Lezo","texto":"Veterano de varias guerras","palabras":{"titulo":0.1,"texto":"marino"}}},
+    "c2-heridas": {"plantilla":"linea-tiempo","datos":{"titulo":"Heridas de guerras anteriores","hitos":[{"anio":"1704","texto":"Pierna izquierda","palabra":"pierna"},{"anio":"1707","texto":"Ojo izquierdo","palabra":"ojo"},{"anio":"1714","texto":"Brazo derecho sin uso","palabra":"brazo"}]}},
+    "c2-malaga": {"plantilla":"titular","datos":{"insignia":"En una batalla naval, siendo muy joven","lineas":["Frente a","Málaga, 1704"],"resalta":1,"todo_al_inicio":true,"dibujo":"canon","palabra_dibujo":"batalla"}},
+    "c2-soldados": {"plantilla":"cifra","datos":{"cifra":"3.000 a 4.000","unidad":"soldados","antes":"los defensores: entre","rotulo":"además de marineros y milicianos","palabra_rotulo":"además"}},
+    "c2-navios": {"plantilla":"titular","datos":{"insignia":"Para defender la ciudad","lineas":["Apenas seis","navíos"],"resalta":1,"todo_al_inicio":true,"dibujo":"bandera","palabra_dibujo":"navíos"}},
+    "c2-favor": {"plantilla":"recorte","datos":{"foto":"File:Castillo San Felipe de Barajas, Cartagena 14.jpg","pie":"San Felipe de Barajas (foto actual)","insignia":"A su favor","titulo":"Murallas y castillos","texto":"Y una bahía difícil de entrar","lado":"derecha","palabras":{"titulo":"murallas","texto":"bahía"}}},
+    "c2-adivina": {"plantilla":"titular","datos":{"insignia":"Adivina antes de que lo diga","lineas":["¿Cuántos","barcos traía?"],"resalta":1,"dibujo":"reloj","palabra_dibujo":"barcos"}},
+    "c2-opciones": {"plantilla":"cifra","datos":{"titulo":"¿Cuántos barcos traía Vernon?","barras":false,"cifras":[{"valor":30,"unidad":"barcos","rotulo":"Opción A","palabra":"Treinta"},{"valor":80,"unidad":"barcos","rotulo":"Opción B","palabra":"ochenta"},{"valor":170,"moneda":"+","unidad":"barcos","rotulo":"Opción C","palabra":"más"}]}},
+    "c2-flota": {"plantilla":"titular","datos":{"insignia":"Buques de guerra y transportes","lineas":["Más de","170 barcos"],"resalta":1,"todo_al_inicio":true,"dibujo":"ancla","palabra_dibujo":"buques"}},
+    "c2-hombres": {"plantilla":"cifra","datos":{"valor":30000,"antes":"alrededor de","rotulo":"hombres entre marineros y soldados","palabra_rotulo":"hombres"}},
+    "c2-voluntarios": {"plantilla":"mapa","datos":{"vistas":[{"centro":[-78,17],"ancho":48},{"centro":[-76.5,15],"ancho":36,"en":0.2,"dur":2.2}],"marcas":[{"texto":"Cartagena","lugar":"cartagena","lado":"abajo","tam":44,"en":0}],"rutas":[{"puntos":[[-79,26],[-74,21.5],[-73.8,17],[-75.4,11.2]],"estilo":"flecha","color":"acento","grosor":9,"en":0.05,"dur":2}],"rotulos":[{"texto":"Desde Norteamérica","lugar":[-69.5,21.5],"estilo":"titulo","tam":40,"palabra":"colonias"},{"texto":"Mar Caribe","lugar":[-81.5,15],"estilo":"mar","tam":40,"en":0}],"cartela":{"titulo":"También iban voluntarios","sub":"De las colonias de Norteamérica","en":0}}},
+    "c2-desproporcion": {"plantilla":"titular","datos":{"insignia":"Las cuentas cambian según la fuente","lineas":["Desproporción","enorme"],"resalta":1,"todo_al_inicio":true,"dibujo":"balanza","palabra_dibujo":"desproporción"}}
+  },
+  "frases": [
+    {"id":"f7","escena":"c2-eslava","cortes":[{"escena":"c2-lezo","palabra":10},{"escena":"c2-heridas","palabra":19},{"escena":"c2-malaga","palabra":35}]},
+    {"id":"f8","escena":"c2-soldados","cortes":[{"escena":"c2-navios","palabra":13},{"escena":"c2-favor","palabra":20}]},
+    {"id":"f9","escena":"c2-adivina","cortes":[{"escena":"c2-opciones","palabra":12}]},
+    {"id":"f10","escena":"c2-flota"},
+    {"id":"f11","escena":"c2-flota","cortes":[{"escena":"c2-hombres","palabra":5},{"escena":"c2-voluntarios","palabra":12},{"escena":"c2-desproporcion","palabra":19}]}
+  ]
+}
