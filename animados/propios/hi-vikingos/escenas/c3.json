@@ -1,0 +1,25 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-sinfecha": { "plantilla": "titular", "datos": { "insignia": "Durante décadas", "lineas": ["Hacia el 1000,", "sin año", "exacto"], "resalta": 2, "dibujo": "reloj", "palabra_dibujo": "supo" } },
+    "c3-nature": { "plantilla": "cifra", "datos": { "cifra": "2021", "antes": "hasta que en", "rotulo": "un estudio en la revista Nature", "dibujo": "documento", "palabra_rotulo": "estudio" } },
+    "c3-tormenta": {"plantilla":"cifra","datos":{"cifra":"993","antes":"hacia el año","rotulo":"una enorme tormenta solar","palabra_rotulo":"enorme"}},
+    "c3-anillos": {"plantilla":"fichas","datos":{"titulo":"La huella de la tormenta","fichas":[{"texto":"Marca en los anillos","dibujo":"reloj","resalta":true,"en":0.02},{"texto":"Árboles de todo el planeta","dibujo":"montana","palabra":"árboles"}]}},
+    "c3-madera": { "plantilla": "titular", "datos": { "insignia": "Una especie de", "lineas": ["Fecha escrita", "en la", "madera"], "resalta": 2, "dibujo": "calendario", "palabra_dibujo": "fecha" } },
+    "c3-tres": { "plantilla": "cifra", "datos": { "cifra": "3", "antes": "la buscaron en", "unidad": "trozos", "rotulo": "de madera, cortados con metal", "palabra_rotulo": "cortados" } },
+    "c3-contar": { "plantilla": "cadena", "datos": { "eslabones": [ { "texto": "la marca", "palabra": "Luego" }, { "texto": "los anillos", "palabra": "anillos" }, { "texto": "la corteza", "palabra": "corteza" } ] } },
+    "c3-adivina": { "plantilla": "titular", "datos": { "insignia": "Adivina", "lineas": ["¿En qué año", "se cortó", "la madera?"], "resalta": 0, "dibujo": "reloj", "palabra_dibujo": "Piénsalo" } },
+    "c3-1021": { "plantilla": "cifra", "datos": { "cifra": "1021", "antes": "fue en el año", "rotulo": "se cortó esa madera" } },
+    "c3-resta": { "plantilla": "titular", "datos": { "insignia": "Haz la resta", "lineas": ["Colón: 1492", "Madera: 1021", "¿Diferencia?"], "resalta": 2, "dibujo": "balanza", "palabra_dibujo": "resta" } },
+    "c3-471": { "plantilla": "cifra", "datos": { "valor": 471, "unidad": "años", "rotulo": "antes que Colón", "contar": false } },
+    "c3-prueba": { "plantilla": "linea-tiempo", "datos": { "titulo": "La prueba más antigua", "actual": 1, "palabra_actual": "antiguo", "hitos": [ { "anio": "Hacia 1000", "texto": "Leif desembarca, según las sagas" }, { "anio": "1021", "texto": "Europeos en América, probado por la ciencia" }, { "anio": "1492", "texto": "Llega Colón" } ] } }
+  },
+  "frases": [
+    { "id": "f17", "escena": "c3-sinfecha", "cortes": [ { "escena": "c3-nature", "palabra": 18 } ] },
+    { "id": "f18", "escena": "c3-tormenta", "cortes": [ { "escena": "c3-anillos", "palabra": 9 }, { "escena": "c3-madera", "palabra": 21 } ] },
+    { "id": "f19", "escena": "c3-tres", "cortes": [ { "escena": "c3-contar", "palabra": 19 } ] },
+    { "id": "f20", "escena": "c3-adivina", "cortes": [ { "escena": "c3-1021", "palabra": 13 } ] },
+    { "id": "f21", "escena": "c3-resta", "cortes": [ { "escena": "c3-471", "palabra": 14 } ] },
+    { "id": "f22", "escena": "c3-prueba" }
+  ]
+}

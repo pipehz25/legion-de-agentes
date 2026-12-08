@@ -127,7 +127,7 @@
     },
     "anse_poblado": {
       "commons": "File:Norse settlement, L'Anse aux Meadows, NL.JPG",
-      "que_muestra": "Reconstrucción del asentamiento nórdico en L'Anse aux Meadows, Terranova (foto, CC BY-SA 3.0, Mo Laidlaw)",
+      "que_muestra": "El sitio del asentamiento nórdico en L'Anse aux Meadows, Terranova (foto, CC BY-SA 3.0, Mo Laidlaw)",
       "encuadre": "centro",
       "movimiento": "derecha"
     },
@@ -267,24 +267,167 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "todo_al_inicio": true,
+            "insignia": "Una pregunta para empezar",
+            "lineas": [
+              "¿Quién llegó",
+              "primero a",
+              "América?"
+            ],
+            "resalta": 2,
+            "dibujo": "bandera",
+            "palabra_dibujo": "primero"
+          }
+        },
+        "c0-voto": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Quién llegó primero desde Europa?",
+            "fichas": [
+              {
+                "texto": "Cristóbal Colón",
+                "dibujo": "calendario",
+                "en": 0.02
+              },
+              {
+                "texto": "¿Alguien antes?",
+                "dibujo": "reloj",
+                "palabra": "otra",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-quinientos": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 500,
+            "antes": "casi",
+            "unidad": "años",
+            "rotulo": "antes que Colón",
+            "palabra_rotulo": "antes"
+          }
+        },
+        "c0-nordicos": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Norse settlement, L'Anse aux Meadows, NL.JPG",
+            "pie": "El sitio nórdico de L'Anse aux Meadows, hoy",
+            "insignia": "Desde el norte",
+            "titulo": "Los vikingos",
+            "texto": "Eran nórdicos",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "estas",
+              "texto": "nórdicos"
+            }
+          }
+        },
+        "c0-juegos": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Hoy te toca participar",
+            "fichas": [
+              {
+                "texto": "Adivinar",
+                "dibujo": "reloj",
+                "palabra": "adivinar"
+              },
+              {
+                "texto": "¿Mito o realidad?",
+                "dibujo": "balanza",
+                "palabra": "mito",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-separar": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Tú pones las respuestas",
+            "lineas": [
+              "¿Leyenda",
+              "o prueba",
+              "científica?"
+            ],
+            "resalta": 2,
+            "dibujo": "documento",
+            "palabra_dibujo": "leyendas"
+          }
+        },
+        "c0-familia": {
+          "plantilla": "tablero",
+          "datos": {
+            "personajes": [
+              {
+                "personaje": "erik",
+                "rol": "El padre"
+              },
+              {
+                "personaje": "leif",
+                "rol": "El hijo"
+              }
+            ],
+            "papeles": [
+              {
+                "foto": "File:Christian-krohg-leiv-eriksson.jpg",
+                "pie": "Pintura de Krohg, 1893"
+              }
+            ],
+            "titulo": "Familia de navegantes",
+            "palabras": {
+              "personajes": "Empecemos",
+              "papeles": "navegantes",
+              "hilos": "navegantes",
+              "titulo": "familia"
+            }
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
+          "escena": "c0-pregunta",
           "texto": "¿Quién llegó primero a América desde Europa? Si dijiste Cristóbal Colón, piénsalo otra vez y responde en voz alta.",
+          "cortes": [
+            {
+              "escena": "c0-voto",
+              "palabra": 11
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f2",
-          "texto": "Casi quinientos años antes que él, unos barcos venidos del norte ya habían tocado estas costas. Eran nórdicos, los que hoy llamamos vikingos."
+          "escena": "c0-quinientos",
+          "texto": "Casi quinientos años antes que él, unos barcos venidos del norte ya habían tocado estas costas. Eran nórdicos, los que hoy llamamos vikingos.",
+          "cortes": [
+            {
+              "escena": "c0-nordicos",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "En este video vas a adivinar, a votar entre mito y realidad, y a separar lo que cuentan las leyendas de lo que prueba la ciencia. Tú pones las respuestas."
+          "escena": "c0-juegos",
+          "texto": "En este video vas a adivinar, a votar entre mito y realidad, y a separar lo que cuentan las leyendas de lo que prueba la ciencia. Tú pones las respuestas.",
+          "cortes": [
+            {
+              "escena": "c0-separar",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f4",
+          "escena": "c0-familia",
           "texto": "Empecemos por una familia de navegantes y una isla de hielo."
         }
       ]
@@ -292,100 +435,745 @@
     {
       "id": "c1",
       "titulo": "Una tierra al oeste",
-      "escenas": {},
+      "escenas": {
+        "c1-erik": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "erik",
+            "anios": "Hacia 985",
+            "rol": "Fundó la colonia nórdica de Groenlandia",
+            "pose": "jarras",
+            "palabra_anios": "985",
+            "palabra_rol": "fundó"
+          }
+        },
+        "c1-groenlandia": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "En el Atlántico norte",
+            "lineas": [
+              "Groenlandia:",
+              "enorme",
+              "y helada"
+            ],
+            "resalta": 2,
+            "dibujo": "montana",
+            "palabra_dibujo": "isla"
+          }
+        },
+        "c1-bjarni": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "bjarni",
+            "anios": "Hacia 986",
+            "rol": "Un navegante que vio tierra al oeste",
+            "pose": "senalar",
+            "palabra_anios": "después",
+            "palabra_rol": "navegante"
+          }
+        },
+        "c1-nobajo": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Tierras desconocidas",
+            "lineas": [
+              "Las vio,",
+              "pero no",
+              "bajó"
+            ],
+            "resalta": 2
+          }
+        },
+        "c1-leif": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "leif",
+            "anios": "Hacia 1000",
+            "rol": "Hijo de Erik el Rojo",
+            "pose": "senalar",
+            "palabra_anios": "1000",
+            "palabra_rol": "hijo"
+          }
+        },
+        "c1-desembarco": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Christian-krohg-leiv-eriksson.jpg",
+            "pie": "Pintura romántica de Krohg, 1893",
+            "insignia": "Siguió esa ruta",
+            "titulo": "Y esta vez, sí",
+            "texto": "Leif desembarcó",
+            "palabras": {
+              "titulo": "esta",
+              "texto": "desembarcó"
+            }
+          }
+        },
+        "c1-helluland": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Primera tierra",
+            "lineas": [
+              "Helluland:",
+              "piedras",
+              "planas"
+            ],
+            "resalta": 0,
+            "dibujo": "montana",
+            "palabra_dibujo": "piedras",
+            "todo_al_inicio": true
+          }
+        },
+        "c1-tierras": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Helluland",
+                "palabra": "Luego"
+              },
+              {
+                "texto": "Markland",
+                "palabra": "Markland"
+              },
+              {
+                "texto": "Vinlandia",
+                "palabra": "sur"
+              }
+            ]
+          }
+        },
+        "c1-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Adivina antes de que lo diga",
+            "lineas": [
+              "¿Por qué",
+              "la llamó",
+              "Vinlandia?"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "Adivina"
+          }
+        },
+        "c1-piensa": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "?",
+            "antes": "piénsalo",
+            "rotulo": "¿Por qué Vinlandia?"
+          }
+        },
+        "c1-uvas": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Según la saga",
+            "lineas": [
+              "Uvas",
+              "silvestres:",
+              "tierra del vino"
+            ],
+            "resalta": 2
+          }
+        },
+        "c1-discusion": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El nombre se discute",
+            "fichas": [
+              {
+                "texto": "¿Tierra del vino?",
+                "dibujo": "balanza",
+                "en": 0.02
+              },
+              {
+                "texto": "¿O pradera?",
+                "dibujo": "montana",
+                "palabra": "discuten",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
-          "texto": "Hacia el año 985, un hombre llamado Erik el Rojo fundó una colonia nórdica en Groenlandia, una isla enorme y helada en el norte del Atlántico."
+          "escena": "c1-erik",
+          "texto": "Hacia el año 985, un hombre llamado Erik el Rojo fundó una colonia nórdica en Groenlandia, una isla enorme y helada en el norte del Atlántico.",
+          "cortes": [
+            {
+              "escena": "c1-groenlandia",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f6",
-          "texto": "Según las sagas, poco después un navegante llamado Bjarni vio tierras desconocidas más al oeste. Las vio, pero no bajó de su barco."
+          "escena": "c1-bjarni",
+          "texto": "Según las sagas, poco después un navegante llamado Bjarni vio tierras desconocidas más al oeste. Las vio, pero no bajó de su barco.",
+          "cortes": [
+            {
+              "escena": "c1-nobajo",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f7",
-          "texto": "Hacia el año 1000, Leif Erikson, hijo de Erik el Rojo, siguió esa ruta. Y esta vez sí desembarcó."
+          "escena": "c1-leif",
+          "texto": "Hacia el año 1000, Leif Erikson, hijo de Erik el Rojo, siguió esa ruta. Y esta vez sí desembarcó.",
+          "cortes": [
+            {
+              "escena": "c1-desembarco",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f8",
-          "texto": "Encontró primero una tierra de piedras planas, que llamó Helluland. Luego una tierra de bosques, Markland. Y más al sur, una tierra que llamó Vinlandia."
+          "escena": "c1-helluland",
+          "texto": "Encontró primero una tierra de piedras planas, que llamó Helluland. Luego una tierra de bosques, Markland. Y más al sur, una tierra que llamó Vinlandia.",
+          "cortes": [
+            {
+              "escena": "c1-tierras",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f9",
+          "escena": "c1-adivina",
           "texto": "Adivina antes de que lo diga: ¿por qué crees que la llamó Vinlandia? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c1-piensa",
+              "palabra": 13
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f10",
-          "texto": "Según la saga, por las uvas silvestres que encontraron allí: Vinlandia sería la tierra del vino. Aunque hay estudiosos que discuten el significado del nombre."
+          "escena": "c1-uvas",
+          "texto": "Según la saga, por las uvas silvestres que encontraron allí: Vinlandia sería la tierra del vino. Aunque hay estudiosos que discuten el significado del nombre.",
+          "cortes": [
+            {
+              "escena": "c1-discusion",
+              "palabra": 16
+            }
+          ]
         }
       ]
     },
     {
       "id": "c2",
       "titulo": "¿Leyenda o realidad?",
-      "escenas": {},
+      "escenas": {
+        "c2-sagas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Dos sagas islandesas",
+            "fichas": [
+              {
+                "texto": "Saga de los groenlandeses",
+                "dibujo": "documento",
+                "palabra": "groenlandeses"
+              },
+              {
+                "texto": "Saga de Erik el Rojo",
+                "dibujo": "pluma",
+                "palabra": "y"
+              }
+            ]
+          }
+        },
+        "c2-siglos": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "2",
+            "antes": "escritas unos",
+            "unidad": "siglos",
+            "rotulo": "después de los viajes",
+            "palabra_rotulo": "después"
+          }
+        },
+        "c2-duda": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "La duda era lógica",
+            "lineas": [
+              "¿Y si solo",
+              "eran",
+              "leyendas?"
+            ],
+            "resalta": 2,
+            "dibujo": "documento",
+            "palabra_dibujo": "duda"
+          }
+        },
+        "c2-creerias": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Tú creerías esa historia?",
+            "fichas": [
+              {
+                "texto": "Sí, la creo",
+                "dibujo": "pluma",
+                "palabra": "creerías"
+              },
+              {
+                "texto": "No me fío",
+                "dibujo": "balanza",
+                "palabra": "historia"
+              },
+              {
+                "texto": "200 años de boca en boca",
+                "dibujo": "reloj",
+                "palabra": "doscientos",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-helge": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "helge",
+            "anios": "1960",
+            "rol": "Explorador noruego",
+            "pose": "pensar",
+            "palabra_anios": "1960",
+            "palabra_rol": "explorador"
+          }
+        },
+        "c2-terranova": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Buscaba huellas nórdicas",
+            "lineas": [
+              "En la isla",
+              "de Terranova,",
+              "Canadá"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "huellas"
+          }
+        },
+        "c2-monticulos": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:L'Anse aux Meadows, mounds from original Viking Longhouse.JPG",
+            "pie": "Montículos en L'Anse aux Meadows",
+            "insignia": "George Decker",
+            "titulo": "Un vecino lo guía",
+            "texto": "Montículos cubiertos de hierba",
+            "palabras": {
+              "titulo": "llevó",
+              "texto": "montículos"
+            }
+          }
+        },
+        "c2-pareja": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "anne_stine",
+            "anios": "Arqueóloga",
+            "rol": "Excavó con Helge, su esposo",
+            "pose": "pensar",
+            "expresion": "sonrisa",
+            "palabra_anios": "Anne",
+            "palabra_rol": "Stine"
+          }
+        },
+        "c2-edificios": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Norse settlement, L'Anse aux Meadows, NL.JPG",
+            "pie": "El sitio hoy, con las huellas en la hierba",
+            "insignia": "Bajo la hierba",
+            "titulo": "Ocho edificios",
+            "texto": "El lugar: L'Anse aux Meadows",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "ocho",
+              "texto": "El"
+            }
+          }
+        },
+        "c2-hierro": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "escoria",
+                "palabra": "escoria"
+              },
+              {
+                "texto": "fragua",
+                "palabra": "fragua"
+              },
+              {
+                "texto": "clavos",
+                "palabra": "clavos"
+              }
+            ]
+          }
+        },
+        "c2-mujeres": {
+          "plantilla": "personaje",
+          "datos": {
+            "nombre": "También mujeres",
+            "anios": "Siglo XI",
+            "rol": "Piezas para hilar y una aguja de hueso",
+            "piel": "#f0cdb0",
+            "pelo": "#7a4a2a",
+            "peinado": "recogido",
+            "barba": "ninguna",
+            "sombrero": "ninguno",
+            "ropa": "#5b6a58",
+            "detalle": "#d8c8a0",
+            "cuello": "ninguno",
+            "expresion": "sonrisa",
+            "pose": "neutral",
+            "palabra_anios": "También",
+            "palabra_rol": "piezas"
+          }
+        },
+        "c2-nueces": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Un árbol que no crece tan al norte",
+            "lineas": [
+              "Las nueces:",
+              "viajaron",
+              "más al sur"
+            ],
+            "resalta": 2
+          }
+        },
+        "c2-unesco": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1978",
+            "antes": "la Unesco, en",
+            "rotulo": "Patrimonio de la Humanidad",
+            "palabra_rotulo": "Patrimonio"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f11",
-          "texto": "Todo esto lo cuentan dos sagas islandesas: la de los groenlandeses y la de Erik el Rojo. Pero se pusieron por escrito unos dos siglos después de los viajes."
+          "escena": "c2-sagas",
+          "texto": "Todo esto lo cuentan dos sagas islandesas: la de los groenlandeses y la de Erik el Rojo. Pero se pusieron por escrito unos dos siglos después de los viajes.",
+          "cortes": [
+            {
+              "escena": "c2-siglos",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f12",
+          "escena": "c2-duda",
           "texto": "Así que la duda era lógica: ¿y si solo eran leyendas? ¿Tú le creerías a una historia contada de boca en boca durante doscientos años?",
+          "cortes": [
+            {
+              "escena": "c2-creerias",
+              "palabra": 11
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f13",
-          "texto": "La respuesta llegó en 1960. Un explorador noruego, Helge Ingstad, buscaba huellas nórdicas en la isla de Terranova, en Canadá. Un vecino del lugar, George Decker, lo llevó a unos montículos cubiertos de hierba."
+          "escena": "c2-helge",
+          "texto": "La respuesta llegó en 1960. Un explorador noruego, Helge Ingstad, buscaba huellas nórdicas en la isla de Terranova, en Canadá. Un vecino del lugar, George Decker, lo llevó a unos montículos cubiertos de hierba.",
+          "cortes": [
+            {
+              "escena": "c2-terranova",
+              "palabra": 12
+            },
+            {
+              "escena": "c2-monticulos",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f14",
-          "texto": "Con la arqueóloga Anne Stine Ingstad, su esposa, excavaron durante ocho años. Bajo la hierba había restos de ocho edificios de estilo nórdico. El lugar se llama L'Anse aux Meadows."
+          "escena": "c2-pareja",
+          "texto": "Con la arqueóloga Anne Stine Ingstad, su esposa, excavaron durante ocho años. Bajo la hierba había restos de ocho edificios de estilo nórdico. El lugar se llama L'Anse aux Meadows.",
+          "cortes": [
+            {
+              "escena": "c2-edificios",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f15",
-          "texto": "La prueba clave fue el hierro: escoria de una fragua y clavos de barco. También aparecieron piezas para hilar y una aguja de hueso, herramientas que solían usar las mujeres."
+          "escena": "c2-hierro",
+          "texto": "La prueba clave fue el hierro: escoria de una fragua y clavos de barco. También aparecieron piezas para hilar y una aguja de hueso, herramientas que solían usar las mujeres.",
+          "cortes": [
+            {
+              "escena": "c2-mujeres",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f16",
-          "texto": "Y unas nueces de un árbol que no crece tan al norte. O sea, que los nórdicos viajaron todavía más al sur. En 1978, la Unesco declaró el lugar Patrimonio de la Humanidad."
+          "escena": "c2-nueces",
+          "texto": "Y unas nueces de un árbol que no crece tan al norte. O sea, que los nórdicos viajaron todavía más al sur. En 1978, la Unesco declaró el lugar Patrimonio de la Humanidad.",
+          "cortes": [
+            {
+              "escena": "c2-unesco",
+              "palabra": 22
+            }
+          ]
         }
       ]
     },
     {
       "id": "c3",
       "titulo": "El año exacto",
-      "escenas": {},
+      "escenas": {
+        "c3-sinfecha": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Durante décadas",
+            "lineas": [
+              "Hacia el 1000,",
+              "sin año",
+              "exacto"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "supo"
+          }
+        },
+        "c3-nature": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "2021",
+            "antes": "hasta que en",
+            "rotulo": "un estudio en la revista Nature",
+            "dibujo": "documento",
+            "palabra_rotulo": "estudio"
+          }
+        },
+        "c3-tormenta": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "993",
+            "antes": "hacia el año",
+            "rotulo": "una enorme tormenta solar",
+            "palabra_rotulo": "enorme"
+          }
+        },
+        "c3-anillos": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La huella de la tormenta",
+            "fichas": [
+              {
+                "texto": "Marca en los anillos",
+                "dibujo": "reloj",
+                "resalta": true,
+                "en": 0.02
+              },
+              {
+                "texto": "Árboles de todo el planeta",
+                "dibujo": "montana",
+                "palabra": "árboles"
+              }
+            ]
+          }
+        },
+        "c3-madera": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Una especie de",
+            "lineas": [
+              "Fecha escrita",
+              "en la",
+              "madera"
+            ],
+            "resalta": 2,
+            "dibujo": "calendario",
+            "palabra_dibujo": "fecha"
+          }
+        },
+        "c3-tres": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "3",
+            "antes": "la buscaron en",
+            "unidad": "trozos",
+            "rotulo": "de madera, cortados con metal",
+            "palabra_rotulo": "cortados"
+          }
+        },
+        "c3-contar": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "la marca",
+                "palabra": "Luego"
+              },
+              {
+                "texto": "los anillos",
+                "palabra": "anillos"
+              },
+              {
+                "texto": "la corteza",
+                "palabra": "corteza"
+              }
+            ]
+          }
+        },
+        "c3-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Adivina",
+            "lineas": [
+              "¿En qué año",
+              "se cortó",
+              "la madera?"
+            ],
+            "resalta": 0,
+            "dibujo": "reloj",
+            "palabra_dibujo": "Piénsalo"
+          }
+        },
+        "c3-1021": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1021",
+            "antes": "fue en el año",
+            "rotulo": "se cortó esa madera"
+          }
+        },
+        "c3-resta": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Haz la resta",
+            "lineas": [
+              "Colón: 1492",
+              "Madera: 1021",
+              "¿Diferencia?"
+            ],
+            "resalta": 2,
+            "dibujo": "balanza",
+            "palabra_dibujo": "resta"
+          }
+        },
+        "c3-471": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 471,
+            "unidad": "años",
+            "rotulo": "antes que Colón",
+            "contar": false
+          }
+        },
+        "c3-prueba": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "La prueba más antigua",
+            "actual": 1,
+            "palabra_actual": "antiguo",
+            "hitos": [
+              {
+                "anio": "Hacia 1000",
+                "texto": "Leif desembarca, según las sagas"
+              },
+              {
+                "anio": "1021",
+                "texto": "Europeos en América, probado por la ciencia"
+              },
+              {
+                "anio": "1492",
+                "texto": "Llega Colón"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f17",
-          "texto": "Durante décadas se supo que el lugar era de hacia el año 1000, pero sin un año exacto. Hasta que en 2021 un estudio publicado en la revista Nature lo encontró."
+          "escena": "c3-sinfecha",
+          "texto": "Durante décadas se supo que el lugar era de hacia el año 1000, pero sin un año exacto. Hasta que en 2021 un estudio publicado en la revista Nature lo encontró.",
+          "cortes": [
+            {
+              "escena": "c3-nature",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f18",
-          "texto": "Hacia el año 993, una enorme tormenta solar dejó una marca en los anillos de los árboles de todo el planeta. Una especie de fecha escrita en la madera."
+          "escena": "c3-tormenta",
+          "texto": "Hacia el año 993, una enorme tormenta solar dejó una marca en los anillos de los árboles de todo el planeta. Una especie de fecha escrita en la madera.",
+          "cortes": [
+            {
+              "escena": "c3-anillos",
+              "palabra": 9
+            },
+            {
+              "escena": "c3-madera",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f19",
-          "texto": "Los científicos buscaron esa marca en tres trozos de madera cortados con herramientas de metal en L'Anse aux Meadows. Luego contaron los anillos hasta la corteza, uno por uno."
+          "escena": "c3-tres",
+          "texto": "Los científicos buscaron esa marca en tres trozos de madera cortados con herramientas de metal en L'Anse aux Meadows. Luego contaron los anillos hasta la corteza, uno por uno.",
+          "cortes": [
+            {
+              "escena": "c3-contar",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f20",
+          "escena": "c3-adivina",
           "texto": "Adivina: ¿en qué año se cortó esa madera? Piénsalo. Fue en el año 1021.",
+          "cortes": [
+            {
+              "escena": "c3-1021",
+              "palabra": 13
+            }
+          ],
           "interaccion": "revela-cifra",
           "pausa_despues": 3
         },
         {
           "id": "f21",
+          "escena": "c3-resta",
           "texto": "Ahora haz la resta con Colón, que llegó en 1492. ¿Cuántos años de diferencia? Cuatrocientos setenta y uno.",
+          "cortes": [
+            {
+              "escena": "c3-471",
+              "palabra": 14
+            }
+          ],
           "interaccion": "revela-cifra",
           "pausa_despues": 2
         },
         {
           "id": "f22",
+          "escena": "c3-prueba",
           "texto": "Es el año más antiguo en que la ciencia puede probar que hubo europeos en América."
         }
       ]
@@ -393,66 +1181,566 @@
     {
       "id": "c4",
       "titulo": "Los skrælings",
-      "escenas": {},
+      "escenas": {
+        "c4-vacia": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No era una",
+              "tierra vacía"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "tierra"
+          }
+        },
+        "c4-skraelings": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "nativo",
+            "nombre": "Pueblos nativos",
+            "anios": "skrælings",
+            "rol": "Nombre que les dan las sagas"
+          }
+        },
+        "c4-quienes": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Qué pueblo",
+              "eran?"
+            ],
+            "resalta": 0,
+            "insignia": "No se sabe con certeza",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-karlsefni": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "karlsefni",
+            "anios": "Según sagas",
+            "rol": "Comerciante que intentó quedarse",
+            "pose": "senalar",
+            "palabra_anios": "sagas",
+            "palabra_rol": "comerciante"
+          }
+        },
+        "c4-colonia": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "hombres",
+                "palabra": "hombres"
+              },
+              {
+                "texto": "mujeres",
+                "palabra": "mujeres"
+              },
+              {
+                "texto": "ganado",
+                "palabra": "ganado"
+              }
+            ]
+          }
+        },
+        "c4-encuentro": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "karlsefni",
+              "expresion": "sorprendido"
+            },
+            "derecha": {
+              "personaje": "nativo",
+              "nombre": "Habitante nativo",
+              "rol": "Un desconocido para ellos",
+              "expresion": "sorprendido"
+            }
+          }
+        },
+        "c4-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Comerciar",
+              "o pelear?"
+            ],
+            "resalta": 1,
+            "insignia": "Piénsalo: ¿qué harías tú?",
+            "dibujo": "balanza",
+            "palabra_dibujo": "comerciar"
+          }
+        },
+        "c4-trueque": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "nativo",
+              "rol": "Traían pieles",
+              "pose": "saludar",
+              "expresion": "sonrisa"
+            },
+            "derecha": {
+              "personaje": "karlsefni",
+              "rol": "Les daban lácteos",
+              "expresion": "sonrisa"
+            }
+          }
+        },
+        "c4-leche": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Pieles",
+              "por leche"
+            ],
+            "resalta": 1,
+            "insignia": "El trueque, según la saga",
+            "dibujo": "balanza",
+            "palabra_dibujo": "leche",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-armas": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "karlsefni",
+            "anios": "Eso sí",
+            "rol": "Prohibió cambiar armas",
+            "pose": "brazos-cruzados",
+            "expresion": "enojado",
+            "palabra_anios": "sí",
+            "palabra_rol": "prohibió"
+          }
+        },
+        "c4-toro": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Un toro",
+              "empezó a bramar"
+            ],
+            "resalta": 1,
+            "insignia": "Cuenta la saga"
+          }
+        },
+        "c4-choques": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "karlsefni",
+              "rol": "Los nórdicos",
+              "pose": "jarras",
+              "expresion": "enojado"
+            },
+            "derecha": {
+              "personaje": "nativo",
+              "rol": "Los nativos",
+              "pose": "brazos-cruzados",
+              "expresion": "enojado"
+            }
+          }
+        },
+        "c4-hacha": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Un hacha",
+              "de hierro"
+            ],
+            "resalta": 1,
+            "insignia": "Cuenta la saga",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-jefe": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "nativo",
+            "nombre": "El jefe nativo",
+            "anios": "La saga",
+            "rol": "Miró el hacha y la lanzó al mar",
+            "pose": "pensar",
+            "expresion": "serio",
+            "palabra_anios": "Su",
+            "palabra_rol": "miró"
+          }
+        },
+        "c4-padres": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "karlsefni",
+              "rol": "El padre",
+              "expresion": "sonrisa"
+            },
+            "derecha": {
+              "personaje": "gudrid",
+              "rol": "La madre",
+              "expresion": "sonrisa"
+            }
+          }
+        },
+        "c4-snorri": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Nació",
+              "Snorri"
+            ],
+            "resalta": 1,
+            "insignia": "Según las sagas",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-primero": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Norse settlement, L'Anse aux Meadows, NL.JPG",
+            "pie": "Reconstrucción nórdica en Terranova",
+            "lado": "derecha",
+            "insignia": "Así se le llama",
+            "titulo": "Nacido en América",
+            "texto": "A menudo: el primer niño de origen europeo nacido allí",
+            "palabras": {
+              "titulo": "menudo",
+              "texto": "primer"
+            }
+          }
+        }
+      },
       "frases": [
         {
           "id": "f23",
-          "texto": "Pero los nórdicos no llegaron a una tierra vacía. Allí vivían pueblos nativos, a los que las sagas llaman skrælings. Hoy no se sabe con certeza qué pueblo eran."
+          "escena": "c4-vacia",
+          "texto": "Pero los nórdicos no llegaron a una tierra vacía. Allí vivían pueblos nativos, a los que las sagas llaman skrælings. Hoy no se sabe con certeza qué pueblo eran.",
+          "cortes": [
+            {
+              "escena": "c4-skraelings",
+              "palabra": 9
+            },
+            {
+              "escena": "c4-quienes",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f24",
-          "texto": "Según las sagas, un comerciante llamado Thorfinn Karlsefni intentó después quedarse en Vinlandia, con hombres, mujeres y ganado."
+          "escena": "c4-karlsefni",
+          "texto": "Según las sagas, un comerciante llamado Thorfinn Karlsefni intentó después quedarse en Vinlandia, con hombres, mujeres y ganado.",
+          "cortes": [
+            {
+              "escena": "c4-colonia",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f25",
+          "escena": "c4-encuentro",
           "texto": "Pregunta: si te encuentras con extranjeros que nunca has visto, ¿qué haces primero, comerciar o pelear? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c4-pregunta",
+              "palabra": 10
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f26",
-          "texto": "Al principio, comerciaron. Los nativos traían pieles, y los nórdicos les daban leche y otros productos lácteos. Eso sí: Karlsefni prohibió cambiar armas."
+          "escena": "c4-trueque",
+          "texto": "Al principio, comerciaron. Los nativos traían pieles, y los nórdicos les daban leche y otros productos lácteos. Eso sí: Karlsefni prohibió cambiar armas.",
+          "cortes": [
+            {
+              "escena": "c4-leche",
+              "palabra": 7
+            },
+            {
+              "escena": "c4-armas",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f27",
-          "texto": "Cuenta la saga que un toro de los nórdicos empezó a bramar, y los nativos huyeron asustados. Después llegaron los choques, y hubo muertos."
+          "escena": "c4-toro",
+          "texto": "Cuenta la saga que un toro de los nórdicos empezó a bramar, y los nativos huyeron asustados. Después llegaron los choques, y hubo muertos.",
+          "cortes": [
+            {
+              "escena": "c4-choques",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f27b",
-          "texto": "En una de esas peleas, cuenta la saga, un nativo tomó un hacha de hierro de los nórdicos y la probó. Su jefe la miró un rato y luego la lanzó lejos, al mar."
+          "escena": "c4-hacha",
+          "texto": "En una de esas peleas, cuenta la saga, un nativo tomó un hacha de hierro de los nórdicos y la probó. Su jefe la miró un rato y luego la lanzó lejos, al mar.",
+          "cortes": [
+            {
+              "escena": "c4-jefe",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f28",
-          "texto": "En medio de todo, según las sagas, allí nació un niño, Snorri, hijo de Karlsefni y de Gudrid. A menudo se le llama el primer niño de origen europeo nacido en América."
+          "escena": "c4-padres",
+          "texto": "En medio de todo, según las sagas, allí nació un niño, Snorri, hijo de Karlsefni y de Gudrid. A menudo se le llama el primer niño de origen europeo nacido en América.",
+          "cortes": [
+            {
+              "escena": "c4-snorri",
+              "palabra": 11
+            },
+            {
+              "escena": "c4-primero",
+              "palabra": 18
+            }
+          ]
         }
       ]
     },
     {
       "id": "c5",
       "titulo": "¿Por qué no se quedaron?",
-      "escenas": {},
+      "escenas": {
+        "c5-casas": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:L'Anse aux Meadows, mounds from original Viking Longhouse.JPG",
+            "pie": "Montículos de una casa larga nórdica",
+            "insignia": "Terranova",
+            "titulo": "Llegaron y construyeron",
+            "texto": "Y, según las sagas, hasta tuvieron hijos allí",
+            "palabras": {
+              "titulo": "construyeron",
+              "texto": "casas"
+            }
+          }
+        },
+        "c5-porque": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Por qué no",
+              "se quedaron?"
+            ],
+            "resalta": 1,
+            "insignia": "Piénsalo un momento",
+            "dibujo": "reloj",
+            "palabra_dibujo": "quedaron",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-guerra": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "karlsefni",
+              "nombre": "Los colonos",
+              "rol": "Temían una guerra sin fin",
+              "expresion": "sorprendido"
+            },
+            "derecha": {
+              "personaje": "nativo",
+              "nombre": "Los nativos",
+              "rol": "Según una de las sagas",
+              "pose": "brazos-cruzados",
+              "expresion": "enojado"
+            }
+          }
+        },
+        "c5-colonos": {
+          "plantilla": "tablero",
+          "datos": {
+            "personajes": [
+              {
+                "personaje": "karlsefni",
+                "nombre": "Un colono",
+                "corto": "Colono",
+                "rol": "",
+                "pose": "jarras",
+                "expresion": "enojado"
+              },
+              {
+                "personaje": "bjarni",
+                "nombre": "Otro colono",
+                "corto": "Colono",
+                "rol": "",
+                "pose": "brazos-cruzados",
+                "expresion": "enojado"
+              }
+            ],
+            "titulo": "Peleas entre colonos",
+            "palabras": {
+              "personajes": "otra",
+              "hilos": "peleas",
+              "titulo": "peleas",
+              "papeles": "otra"
+            },
+            "papeles": [
+              {
+                "foto": "File:Norse settlement, L'Anse aux Meadows, NL.JPG",
+                "pie": "Reconstrucción nórdica en Terranova"
+              },
+              {
+                "foto": "File:L'Anse aux Meadows, mounds from original Viking Longhouse.JPG",
+                "pie": "Restos de una casa larga"
+              }
+            ]
+          }
+        },
+        "c5-groenlandia": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "erik",
+            "anios": "Groenlandia",
+            "rol": "La colonia de origen tenía muy poca gente",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "palabra_anios": "Groenlandia",
+            "palabra_rol": "poca"
+          }
+        },
+        "c5-poco": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Norse settlement, L'Anse aux Meadows, NL.JPG",
+            "pie": "Reconstrucción en L'Anse aux Meadows",
+            "lado": "derecha",
+            "insignia": "Según la arqueología",
+            "titulo": "Se usó poco tiempo",
+            "texto": "Los cálculos sobre cuánto varían",
+            "palabras": {
+              "titulo": "usó",
+              "texto": "lugar"
+            }
+          }
+        },
+        "c5-corto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No fue una",
+              "conquista"
+            ],
+            "resalta": 1,
+            "insignia": "Fue un intento corto",
+            "dibujo": "bandera",
+            "palabra_dibujo": "intento"
+          }
+        },
+        "c5-reto": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Repaso",
+                "palabra": "Repaso"
+              },
+              {
+                "texto": "en cadena",
+                "palabra": "cadena"
+              },
+              {
+                "texto": "conmigo",
+                "palabra": "conmigo"
+              }
+            ]
+          }
+        },
+        "c5-repaso": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "De la saga al hallazgo",
+            "actual": 4,
+            "palabra_actual": "1960",
+            "hitos": [
+              {
+                "anio": "986",
+                "texto": "Bjarni ve tierra",
+                "palabra": "986"
+              },
+              {
+                "anio": "hacia 1000",
+                "texto": "Llega Leif",
+                "palabra": "Hacia"
+              },
+              {
+                "anio": "1021",
+                "texto": "La madera cortada",
+                "palabra": "1021"
+              },
+              {
+                "anio": "1492",
+                "texto": "Colón",
+                "palabra": "1492"
+              },
+              {
+                "anio": "1960",
+                "texto": "El hallazgo",
+                "palabra": "1960"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f29",
+          "escena": "c5-casas",
           "texto": "Entonces, si llegaron, construyeron casas y hasta tuvieron hijos allí, ¿por qué no se quedaron?",
+          "cortes": [
+            {
+              "escena": "c5-porque",
+              "palabra": 10
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2
         },
         {
           "id": "f30",
-          "texto": "Las sagas dan dos razones. Una cuenta que temían una guerra sin fin con los nativos. La otra, que hubo peleas entre los propios colonos."
+          "escena": "c5-guerra",
+          "texto": "Las sagas dan dos razones. Una cuenta que temían una guerra sin fin con los nativos. La otra, que hubo peleas entre los propios colonos.",
+          "cortes": [
+            {
+              "escena": "c5-colonos",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f31",
-          "texto": "Y hay más: Groenlandia, de donde venían, tenía muy poca gente para sostener una colonia tan lejos. Los arqueólogos creen que el lugar se usó poco tiempo, aunque los cálculos varían."
+          "escena": "c5-groenlandia",
+          "texto": "Y hay más: Groenlandia, de donde venían, tenía muy poca gente para sostener una colonia tan lejos. Los arqueólogos creen que el lugar se usó poco tiempo, aunque los cálculos varían.",
+          "cortes": [
+            {
+              "escena": "c5-poco",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f32",
+          "escena": "c5-corto",
           "texto": "No fue una conquista. Fue un intento corto, en el borde del mundo que ellos conocían."
         },
         {
           "id": "f33",
+          "escena": "c5-reto",
           "texto": "Repaso en cadena, dilo conmigo: 986, Bjarni ve tierra. Hacia el año 1000, llega Leif. 1021, la madera cortada. 1492, Colón. Y 1960, el hallazgo.",
+          "cortes": [
+            {
+              "escena": "c5-repaso",
+              "palabra": 5
+            }
+          ],
           "interaccion": "repaso"
         }
       ]
@@ -460,33 +1748,274 @@
     {
       "id": "c6",
       "titulo": "Los cascos con cuernos",
-      "escenas": {},
+      "escenas": {
+        "c6-reto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Mito o",
+              "realidad?"
+            ],
+            "resalta": 1,
+            "insignia": "El último reto",
+            "dibujo": "balanza",
+            "palabra_dibujo": "Mito",
+            "todo_al_inicio": true
+          }
+        },
+        "c6-frase": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Los vikingos iban a la guerra con cascos con cuernos",
+            "medallon": false
+          }
+        },
+        "c6-vota": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Vota en voz alta",
+            "fichas": [
+              {
+                "texto": "Mito",
+                "dibujo": "pluma",
+                "en": 0.05
+              },
+              {
+                "texto": "Realidad",
+                "dibujo": "documento",
+                "en": 0.3
+              }
+            ]
+          }
+        },
+        "c6-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Es un",
+              "MITO"
+            ],
+            "resalta": 1,
+            "insignia": "Ninguna fuente de la época los menciona",
+            "todo_al_inicio": true
+          }
+        },
+        "c6-gjermundbu": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Hjelm av jern fra vikingtid fra Gjermundbu.jpg",
+            "pie": "Casco de Gjermundbu, Noruega",
+            "insignia": "Hallado en 1943",
+            "titulo": "El único conservado",
+            "texto": "Casco de la época vikinga hallado en Gjermundbu",
+            "palabras": {
+              "titulo": "único",
+              "texto": "Noruega"
+            }
+          }
+        },
+        "c6-casco": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "de hierro",
+                "palabra": "hierro"
+              },
+              {
+                "texto": "redondo",
+                "palabra": "redondo"
+              },
+              {
+                "texto": "sin cuernos",
+                "palabra": "no"
+              }
+            ]
+          }
+        },
+        "c6-opera": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1876",
+            "antes": "La imagen famosa",
+            "rotulo": "Estreno de una ópera de Richard Wagner",
+            "contar": false,
+            "palabra_rotulo": "estreno"
+          }
+        },
+        "c6-doepler": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Cuernos",
+              "en escena"
+            ],
+            "resalta": 1,
+            "insignia": "Vestuario: Carl Emil Doepler",
+            "todo_al_inicio": true
+          }
+        },
+        "c6-vekso": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Bronze Age Helmets, Nationalmuseet Copenhagen.jpg",
+            "pie": "Cascos de Veksø, museo de Copenhague",
+            "lado": "derecha",
+            "insignia": "Dinamarca",
+            "titulo": "Estos sí tienen cuernos",
+            "texto": "Pero son de la Edad del Bronce",
+            "palabras": {
+              "titulo": "famosos",
+              "texto": "Dinamarca"
+            }
+          }
+        },
+        "c6-antiguos": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "2.000",
+            "antes": "casi",
+            "unidad": "años",
+            "rotulo": "más antiguos que los vikingos",
+            "contar": false
+          }
+        },
+        "c6-sin": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "leif",
+            "anios": "Hacia 1000",
+            "rol": "Llegó a América, y sin cuernos",
+            "pose": "saludar",
+            "expresion": "sonrisa",
+            "palabra_anios": "vikingos",
+            "palabra_rol": "llegaron"
+          }
+        },
+        "c6-mejor": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Christian-krohg-leiv-eriksson.jpg",
+            "pie": "Pintura de Christian Krohg, 1893",
+            "insignia": "Imagen romántica",
+            "titulo": "La historia real",
+            "texto": "Es todavía mejor",
+            "palabras": {
+              "titulo": "historia",
+              "texto": "todavía"
+            }
+          }
+        },
+        "c6-comentar": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Y si se",
+              "hubieran quedado?"
+            ],
+            "resalta": 1,
+            "insignia": "Ahora te toca a ti",
+            "dibujo": "pluma",
+            "palabra_dibujo": "quedado",
+            "todo_al_inicio": true
+          }
+        },
+        "c6-mito": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Escríbelo en los comentarios",
+            "fichas": [
+              {
+                "texto": "Tu respuesta",
+                "dibujo": "pluma",
+                "palabra": "Déjalo"
+              },
+              {
+                "texto": "¿Qué otro mito revisamos?",
+                "dibujo": "documento",
+                "palabra": "cuéntanos",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f34",
+          "escena": "c6-reto",
           "texto": "Y ahora, el último reto. ¿Mito o realidad? «Los vikingos iban a la guerra con cascos con cuernos». Vota en voz alta.",
+          "cortes": [
+            {
+              "escena": "c6-frase",
+              "palabra": 8
+            },
+            {
+              "escena": "c6-vota",
+              "palabra": 18
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f35",
-          "texto": "Mito. Ninguna fuente de la época habla de cascos con cuernos. El único casco vikingo conservado se halló en Noruega en 1943, en un lugar llamado Gjermundbu. Es de hierro, redondo, y no tiene cuernos."
+          "escena": "c6-veredicto",
+          "texto": "Mito. Ninguna fuente de la época habla de cascos con cuernos. El único casco vikingo conservado se halló en Noruega en 1943, en un lugar llamado Gjermundbu. Es de hierro, redondo, y no tiene cuernos.",
+          "cortes": [
+            {
+              "escena": "c6-gjermundbu",
+              "palabra": 11
+            },
+            {
+              "escena": "c6-casco",
+              "palabra": 27
+            }
+          ]
         },
         {
           "id": "f36",
-          "texto": "La imagen famosa se popularizó en 1876, en el estreno de una ópera de Richard Wagner. El diseñador de vestuario, Carl Emil Doepler, puso cascos con cuernos en escena, y la idea se quedó."
+          "escena": "c6-opera",
+          "texto": "La imagen famosa se popularizó en 1876, en el estreno de una ópera de Richard Wagner. El diseñador de vestuario, Carl Emil Doepler, puso cascos con cuernos en escena, y la idea se quedó.",
+          "cortes": [
+            {
+              "escena": "c6-doepler",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f37",
-          "texto": "¿Y los cascos con cuernos de los museos? Hay unos famosos en Dinamarca, pero son de la Edad del Bronce, casi dos mil años más antiguos que los vikingos."
+          "escena": "c6-vekso",
+          "texto": "¿Y los cascos con cuernos de los museos? Hay unos famosos en Dinamarca, pero son de la Edad del Bronce, casi dos mil años más antiguos que los vikingos.",
+          "cortes": [
+            {
+              "escena": "c6-antiguos",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f38",
-          "texto": "Así que los vikingos sí llegaron a América, pero sin cuernos. Y la historia real, como ves, es todavía mejor."
+          "escena": "c6-sin",
+          "texto": "Así que los vikingos sí llegaron a América, pero sin cuernos. Y la historia real, como ves, es todavía mejor.",
+          "cortes": [
+            {
+              "escena": "c6-mejor",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f39",
+          "escena": "c6-comentar",
           "texto": "Ahora te toca a ti: ¿qué crees que habría pasado si los vikingos se hubieran quedado en América? Déjalo en los comentarios, y cuéntanos qué otro mito quieres que revisemos.",
+          "cortes": [
+            {
+              "escena": "c6-mito",
+              "palabra": 18
+            }
+          ],
           "interaccion": "comentar"
         }
       ]

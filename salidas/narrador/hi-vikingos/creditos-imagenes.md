@@ -1,0 +1,11 @@
+# Créditos de las imágenes: Los vikingos en América: casi 500 años antes que Colón
+
+Imágenes de Wikimedia Commons con licencia libre (dominio público, CC0, CC BY o CC BY-SA), comprobada al producir el video. Las CC BY y CC BY-SA exigen citar al autor y la licencia: van en la descripción de YouTube.
+
+| Imagen | Qué muestra | Autor | Licencia | Fuente | Aparece en |
+|---|---|---|---|---|---|
+| anse_poblado | El sitio del asentamiento nórdico en L'Anse aux Meadows, Terranova (foto, CC BY-SA 3.0, Mo Laidlaw) | Mo Laidlaw | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [File:Norse settlement, L'Anse aux Meadows, NL.JPG](https://commons.wikimedia.org/wiki/File:Norse_settlement,_L%27Anse_aux_Meadows,_NL.JPG) | 00:14, 02:26, 05:16, 05:39, 05:50 |
+| leif_krohg | «Leiv Eiriksson descubre América», pintura de Christian Krohg, 1893 (dominio público); imagen romántica, no retrato real | Christian Krohg | Dominio público | [File:Christian-krohg-leiv-eriksson.jpg](https://commons.wikimedia.org/wiki/File:Christian-krohg-leiv-eriksson.jpg) | 00:30, 01:05, 07:18 |
+| anse_monticulos | Montículos de la casa larga nórdica original en L'Anse aux Meadows (foto, CC BY-SA 3.0, Acunsolo) | Acunsolo | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [File:L'Anse aux Meadows, mounds from original Viking Longhouse.JPG](https://commons.wikimedia.org/wiki/File:L%27Anse_aux_Meadows,_mounds_from_original_Viking_Longhouse.JPG) | 02:13, 05:23, 05:39 |
+| casco_gjermundbu | Casco de hierro de la época vikinga hallado en Gjermundbu, Noruega; Museo de Historia de la Universidad de Oslo (foto, CC BY 2.0, NTNU Vitenskapsmuseet) | NTNU Vitenskapsmuseet | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [File:Hjelm av jern fra vikingtid fra Gjermundbu.jpg](https://commons.wikimedia.org/wiki/File:Hjelm_av_jern_fra_vikingtid_fra_Gjermundbu.jpg) | 06:37 |
+| cascos_vekso | Cascos con cuernos de la Edad del Bronce hallados en Veksø, Dinamarca; Museo Nacional de Dinamarca (foto, CC BY-SA 3.0, Simon Burchell) | Simon Burchell | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [File:Bronze Age Helmets, Nationalmuseet Copenhagen.jpg](https://commons.wikimedia.org/wiki/File:Bronze_Age_Helmets,_Nationalmuseet_Copenhagen.jpg) | 07:04 |

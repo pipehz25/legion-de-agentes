@@ -1,0 +1,25 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-erik": { "plantilla": "personaje", "datos": { "personaje": "erik", "anios": "Hacia 985", "rol": "Fundó la colonia nórdica de Groenlandia", "pose": "jarras", "palabra_anios": "985", "palabra_rol": "fundó" } },
+    "c1-groenlandia": { "plantilla": "titular", "datos": { "insignia": "En el Atlántico norte", "lineas": ["Groenlandia:", "enorme", "y helada"], "resalta": 2, "dibujo": "montana", "palabra_dibujo": "isla" } },
+    "c1-bjarni": {"plantilla":"personaje","datos":{"personaje":"bjarni","anios":"Hacia 986","rol":"Un navegante que vio tierra al oeste","pose":"senalar","palabra_anios":"después","palabra_rol":"navegante"}},
+    "c1-nobajo": { "plantilla": "titular", "datos": { "insignia": "Tierras desconocidas", "lineas": ["Las vio,", "pero no", "bajó"], "resalta": 2 } },
+    "c1-leif": { "plantilla": "personaje", "datos": { "personaje": "leif", "anios": "Hacia 1000", "rol": "Hijo de Erik el Rojo", "pose": "senalar", "palabra_anios": "1000", "palabra_rol": "hijo" } },
+    "c1-desembarco": { "plantilla": "recorte", "datos": { "foto": "File:Christian-krohg-leiv-eriksson.jpg", "pie": "Pintura romántica de Krohg, 1893", "insignia": "Siguió esa ruta", "titulo": "Y esta vez, sí", "texto": "Leif desembarcó", "palabras": { "titulo": "esta", "texto": "desembarcó" } } },
+    "c1-helluland": {"plantilla":"titular","datos":{"insignia":"Primera tierra","lineas":["Helluland:","piedras","planas"],"resalta":0,"dibujo":"montana","palabra_dibujo":"piedras","todo_al_inicio":true}},
+    "c1-tierras": { "plantilla": "cadena", "datos": { "eslabones": [ { "texto": "Helluland", "palabra": "Luego" }, { "texto": "Markland", "palabra": "Markland" }, { "texto": "Vinlandia", "palabra": "sur" } ] } },
+    "c1-adivina": { "plantilla": "titular", "datos": { "insignia": "Adivina antes de que lo diga", "lineas": ["¿Por qué", "la llamó", "Vinlandia?"], "resalta": 2, "dibujo": "reloj", "palabra_dibujo": "Adivina" } },
+    "c1-piensa": {"plantilla":"cifra","datos":{"cifra":"?","antes":"piénsalo","rotulo":"¿Por qué Vinlandia?"}},
+    "c1-uvas": { "plantilla": "titular", "datos": { "insignia": "Según la saga", "lineas": ["Uvas", "silvestres:", "tierra del vino"], "resalta": 2 } },
+    "c1-discusion": { "plantilla": "fichas", "datos": { "titulo": "El nombre se discute", "fichas": [ { "texto": "¿Tierra del vino?", "dibujo": "balanza", "en": 0.02 }, { "texto": "¿O pradera?", "dibujo": "montana", "palabra": "discuten", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-erik", "cortes": [ { "escena": "c1-groenlandia", "palabra": 15 } ] },
+    { "id": "f6", "escena": "c1-bjarni", "cortes": [ { "escena": "c1-nobajo", "palabra": 15 } ] },
+    { "id": "f7", "escena": "c1-leif", "cortes": [ { "escena": "c1-desembarco", "palabra": 11 } ] },
+    { "id": "f8", "escena": "c1-helluland", "cortes": [ { "escena": "c1-tierras", "palabra": 10 } ] },
+    { "id": "f9", "escena": "c1-adivina", "cortes": [ { "escena": "c1-piensa", "palabra": 13 } ] },
+    { "id": "f10", "escena": "c1-uvas", "cortes": [ { "escena": "c1-discusion", "palabra": 16 } ] }
+  ]
+}

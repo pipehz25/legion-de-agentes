@@ -1,0 +1,18 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-pregunta": { "plantilla": "titular", "datos": { "todo_al_inicio": true, "insignia": "Una pregunta para empezar", "lineas": ["¿Quién llegó", "primero a", "América?"], "resalta": 2, "dibujo": "bandera", "palabra_dibujo": "primero" } },
+    "c0-voto": { "plantilla": "fichas", "datos": { "titulo": "¿Quién llegó primero desde Europa?", "fichas": [ { "texto": "Cristóbal Colón", "dibujo": "calendario", "en": 0.02 }, { "texto": "¿Alguien antes?", "dibujo": "reloj", "palabra": "otra", "resalta": true } ] } },
+    "c0-quinientos": { "plantilla": "cifra", "datos": { "valor": 500, "antes": "casi", "unidad": "años", "rotulo": "antes que Colón", "palabra_rotulo": "antes" } },
+    "c0-nordicos": {"plantilla":"recorte","datos":{"foto":"File:Norse settlement, L'Anse aux Meadows, NL.JPG","pie":"El sitio nórdico de L'Anse aux Meadows, hoy","insignia":"Desde el norte","titulo":"Los vikingos","texto":"Eran nórdicos","lado":"derecha","palabras":{"titulo":"estas","texto":"nórdicos"}}},
+    "c0-juegos": { "plantilla": "fichas", "datos": { "titulo": "Hoy te toca participar", "fichas": [ { "texto": "Adivinar", "dibujo": "reloj", "palabra": "adivinar" }, { "texto": "¿Mito o realidad?", "dibujo": "balanza", "palabra": "mito", "resalta": true } ] } },
+    "c0-separar": { "plantilla": "titular", "datos": { "insignia": "Tú pones las respuestas", "lineas": ["¿Leyenda", "o prueba", "científica?"], "resalta": 2, "dibujo": "documento", "palabra_dibujo": "leyendas" } },
+    "c0-familia": {"plantilla":"tablero","datos":{"personajes":[{"personaje":"erik","rol":"El padre"},{"personaje":"leif","rol":"El hijo"}],"papeles":[{"foto":"File:Christian-krohg-leiv-eriksson.jpg","pie":"Pintura de Krohg, 1893"}],"titulo":"Familia de navegantes","palabras":{"personajes":"Empecemos","papeles":"navegantes","hilos":"navegantes","titulo":"familia"}}}
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-pregunta", "cortes": [ { "escena": "c0-voto", "palabra": 11 } ] },
+    { "id": "f2", "escena": "c0-quinientos", "cortes": [ { "escena": "c0-nordicos", "palabra": 11 } ] },
+    { "id": "f3", "escena": "c0-juegos", "cortes": [ { "escena": "c0-separar", "palabra": 12 } ] },
+    { "id": "f4", "escena": "c0-familia" }
+  ]
+}
