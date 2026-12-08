@@ -8,7 +8,7 @@ palabras: 1650-2000
 caracteres_max: 11600    # total de `texto` del guion
 voz_velocidad: 1.0       # medido: la referencia va a 136 palabras por minuto y nuestros largos a 125-136 sin acelerar
 pausa: 0.35              # y pausa_capitulo: 3
-voz: por decidir con Santiago (no Jose ni Nico, D-17)
+voz: ai33 · alternan bruno (elevenlabs_nJix9y1re0Qh2RbMD5Lf) y angel (elevenlabs_qMcg3QC5gVYdQWvgdscG), un video cada una, empezando por bruno; cada tema anota la suya en encargos.json (§6)
 musica: misterio         # provisional; propuesta robo-suspenso en §6
 nicho: robos
 tema_visual: cosmos      # provisional: es el único tema horizontal que no usa hoy ningún canal; propuesta de tema propio «expediente» en §5
@@ -169,7 +169,11 @@ Pega: el cielo de estrellas del fondo no se quita con `fondo` y `brillo`, y si C
 
 - **Persona:** narrador en tercera persona. El relato va en presente («el lunes abren la bóveda») y el contexto en pretérito simple. Al espectador se le habla de tú, y solo en las interacciones. Español neutro de Latinoamérica: «carro», «celular»; nada de «imaginadlo».
 - **Tono:** sobrio y con tensión, con ironía al final y nunca admiración por los ladrones. Nada de «genios» ni «héroes», y «el golpe perfecto» solo para desmentirlo. A los rehenes, las víctimas y los empleados, con respeto.
-- **Voz:** por decidir con Santiago (pregunta en la ficha del encargo). No puede ser la de historia (Jose) ni la de dinero (Nico): D-17. Velocidad 1,0.
+- **Voz:** dos voces de AI33 que se alternan, decidido por Santiago el 2026-12-08:
+  - **Bruno** (`elevenlabs_nJix9y1re0Qh2RbMD5Lf`), suspenso;
+  - **Ángel** (`elevenlabs_qMcg3QC5gVYdQWvgdscG`), grave.
+
+  Un video lleva una y el siguiente la otra, empezando por Bruno. La voz se escoge al apartar el tema (la contraria de la del último tema apartado o hecho del encargo) y queda en el campo `voz` del tema en `encargos.json`. Los Shorts de un largo llevan su misma voz. Así se puede medir qué voz retiene más. Se usan sin `modelo_voz` (el de AI33 por defecto) y a velocidad 1,0. Nunca la voz de historia (Jose) ni la de dinero (Nico): D-17.
 - **Música:** `misterio` mientras no exista `robo-suspenso` (propuesta: un pulso grave tipo reloj y cuerdas bajas, sin melodía; lo genera una persona con `--biblioteca`).
 - **Efectos que ya existen:**
 
@@ -249,3 +253,4 @@ Pega: el cielo de estrellas del fondo no se quita con `fondo` y `brillo`, y si C
 | 2026-12-08 | santiago | «córrelo, empieza a hacer esos videos que ya gustaron pero con nuestro diferenciador y empezamos a crear el canal» | §1, y los temas de `enc-robos-famosos` |
 | 2026-12-08 | santiago | «Canal nuevo de robos y estafas reales (P-13; sondeo en docs/investigacion/robos-y-estafas-2026-12-08.md, léelo: trae los videos que explotaron, los canales y la fórmula de título). Largos horizontales de 12 a 16 min, y de cada uno 4 o 5 Shorts. Hacer los casos que ya probaron que gustan (túnel del Banco Central de Fortaleza 2005, Banco Río de Acassuso 2006, Banco de la República de Valledupar 1994, Carbanak, diamantes de Amberes 2003) con nuestro diferenciador: el mecanismo del golpe explicado con mapas, planos y cifras animadas (formato «historia con mecanismo», animados/contenido/short-historia.md, adaptado a largo), un ángulo propio en cada uno (el detalle que los delató, el caso contado desde Colombia y Latinoamérica) y nada copiado de los otros canales. Título con la fórmula que funciona (Así ROBARON + lugar más seguro + país + cifra), con nuestras palabras. Nicho nuevo «robos»: agrégalo a animados/contenido/nichos.json (tienes permiso para ese archivo) con sus límites: contar el caso, nunca enseñar a robar ni dar pasos que se puedan copiar; sin violencia gráfica; personas reales solo con hechos con fuente y lo no probado como acusación; estafas a gente común contadas como prevención, sin consejos financieros. Santiago aprueba producir.» | Cabecera (duración y nicho), §1, §3 (estructura y línea roja), §5 (mapas y planos), §7 (título), §8, `nichos.json` (nicho `robos`) |
 | 2026-12-08 | orquestador de /encargo | «esa voz y ese tema son los del canal de historia; el canal nuevo debe verse y sonar distinto (D-17). En la cabecera del formato pon el tema visual existente que mejor sirva […] y, si haría falta uno nuevo (por ejemplo, de planos o expediente), proponlo en §5. La voz déjala como pregunta para Santiago en la ficha.» | Cabecera (`tema_visual`, `voz`), §5 (tema `expediente`), §6 |
+| 2026-12-08 | santiago | «combinen bruno y angel, en algunos videos bruno y en otros angel» | Cabecera (`voz`), §6 (alternancia y campo `voz` de cada tema) |

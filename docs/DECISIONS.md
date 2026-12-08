@@ -37,9 +37,9 @@ Sondeo del 2026-12-08 en `docs/investigacion/robos-y-estafas-2026-12-08.md`. Hay
 
 Falta decidir:
 - quién lo produce;
-- su voz, distinta de historia y de dinero (D-17).
+- el nombre del canal.
 
-Felipe crea la cuenta (D-09).
+La voz ya está decidida (2026-12-08): se alternan Bruno y Ángel, de AI33, un video cada una (formato `robo-con-mecanismo` §6). Felipe crea la cuenta (D-09).
 
 ### P-12 · Categorías de la ola 1 en YouTube (español)
 1. Historia (estilo archivo).
