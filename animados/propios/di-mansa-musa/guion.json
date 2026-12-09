@@ -20,21 +20,81 @@
   },
   "sonido": {
     "efectos": [
-      { "palabra": "oro", "frase": "f2", "efecto": "monedas" },
-      { "palabra": "caravanas", "frase": "f7", "efecto": "viento" },
-      { "palabra": "camellos", "frase": "f11", "efecto": "pasos" },
-      { "palabra": "negó", "frase": "f13", "efecto": "tension" },
-      { "palabra": "oro", "frase": "f14", "efecto": "monedas" },
-      { "palabra": "ganancias", "frase": "f15", "efecto": "dinero" },
-      { "palabra": "veintidós", "frase": "f18", "efecto": "cifra" },
-      { "palabra": "Adivina", "frase": "f19", "efecto": "tension" },
-      { "palabra": "doce", "frase": "f20", "efecto": "revelacion" },
-      { "palabra": "Ojo", "frase": "f21", "efecto": "ding" },
-      { "palabra": "inflación", "frase": "f23", "efecto": "ding" },
-      { "palabra": "endeudado", "frase": "f25", "efecto": "error" },
-      { "palabra": "atlas", "frase": "f26", "efecto": "papel" },
-      { "palabra": "Mito", "frase": "f29", "efecto": "revelacion" },
-      { "palabra": "Repaso", "frase": "f33", "efecto": "tic" }
+      {
+        "palabra": "oro",
+        "frase": "f2",
+        "efecto": "monedas"
+      },
+      {
+        "palabra": "caravanas",
+        "frase": "f7",
+        "efecto": "viento"
+      },
+      {
+        "palabra": "camellos",
+        "frase": "f11",
+        "efecto": "pasos"
+      },
+      {
+        "palabra": "negó",
+        "frase": "f13",
+        "efecto": "tension"
+      },
+      {
+        "palabra": "oro",
+        "frase": "f14",
+        "efecto": "monedas"
+      },
+      {
+        "palabra": "ganancias",
+        "frase": "f15",
+        "efecto": "dinero"
+      },
+      {
+        "palabra": "veintidós",
+        "frase": "f18",
+        "efecto": "cifra"
+      },
+      {
+        "palabra": "Adivina",
+        "frase": "f19",
+        "efecto": "tension"
+      },
+      {
+        "palabra": "doce",
+        "frase": "f20",
+        "efecto": "revelacion"
+      },
+      {
+        "palabra": "Ojo",
+        "frase": "f21",
+        "efecto": "ding"
+      },
+      {
+        "palabra": "inflación",
+        "frase": "f23",
+        "efecto": "ding"
+      },
+      {
+        "palabra": "endeudado",
+        "frase": "f25",
+        "efecto": "error"
+      },
+      {
+        "palabra": "atlas",
+        "frase": "f26",
+        "efecto": "papel"
+      },
+      {
+        "palabra": "Mito",
+        "frase": "f29",
+        "efecto": "revelacion"
+      },
+      {
+        "palabra": "Repaso",
+        "frase": "f33",
+        "efecto": "tic"
+      }
     ]
   },
   "miniatura": {
@@ -260,81 +320,1296 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Puede un solo",
+              "viajero abaratar",
+              "el oro?"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true,
+            "dibujo": "moneda",
+            "palabra_dibujo": "oro"
+          }
+        },
+        "c0-sino": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "¿Sí o no?",
+            "rotulo": "Piénsalo antes de seguir",
+            "dibujo": "balanza"
+          }
+        },
+        "c0-1324": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "En 1324, un rey",
+              "africano llega",
+              "a El Cairo"
+            ],
+            "resalta": 2,
+            "dibujo": "calendario",
+            "palabra_dibujo": "veinticuatro,"
+          }
+        },
+        "c0-bajo": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Según un cronista de la época",
+            "fichas": [
+              {
+                "texto": "Su valor bajó",
+                "dibujo": "moneda",
+                "palabra": "valor",
+                "resalta": true
+              },
+              {
+                "texto": "Y siguió bajo años",
+                "dibujo": "reloj",
+                "palabra": "siguió"
+              }
+            ]
+          }
+        },
+        "c0-musa": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "musa",
+            "pose": "neutral",
+            "anios": "Siglo XIV",
+            "rol": "Rey de Malí",
+            "palabra_anios": "Mansa",
+            "palabra_rol": "Musa,"
+          }
+        },
+        "c0-veremos": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "El oro",
+                "palabra": "oro,"
+              },
+              {
+                "texto": "El Cairo",
+                "palabra": "Cairo"
+              },
+              {
+                "texto": "Inflación",
+                "palabra": "inflación."
+              }
+            ]
+          }
+        },
+        "c0-habra": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que viene",
+            "fichas": [
+              {
+                "texto": "Una adivinanza",
+                "dibujo": "reloj",
+                "palabra": "adivinanza,"
+              },
+              {
+                "texto": "¿Mito o realidad?",
+                "dibujo": "balanza",
+                "palabra": "mito"
+              },
+              {
+                "texto": "Un repaso",
+                "dibujo": "calendario",
+                "palabra": "repaso"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
-        { "id": "f1", "texto": "¿Puede un solo viajero hacer que el oro valga menos en una de las ciudades más ricas del mundo? Antes de seguir, piénsalo: ¿sí o no?", "interaccion": "pregunta", "pausa_despues": 2.5 },
-        { "id": "f2", "texto": "En mil trescientos veinticuatro, un rey africano llegó a El Cairo con tanto oro que, según un cronista de la época, su valor bajó y siguió bajo durante años." },
-        { "id": "f3", "texto": "Era Mansa Musa, rey de Malí. Veremos de dónde salía su oro, qué pasó de verdad en El Cairo y qué tiene que ver todo eso con la inflación." },
-        { "id": "f4", "texto": "Habrá una adivinanza, un mito o realidad y un repaso al final." }
+        {
+          "id": "f1",
+          "escena": "c0-pregunta",
+          "texto": "¿Puede un solo viajero hacer que el oro valga menos en una de las ciudades más ricas del mundo? Antes de seguir, piénsalo: ¿sí o no?",
+          "cortes": [
+            {
+              "escena": "c0-sino",
+              "palabra": 19
+            }
+          ],
+          "interaccion": "pregunta",
+          "pausa_despues": 2.5
+        },
+        {
+          "id": "f2",
+          "escena": "c0-1324",
+          "texto": "En mil trescientos veinticuatro, un rey africano llegó a El Cairo con tanto oro que, según un cronista de la época, su valor bajó y siguió bajo durante años.",
+          "cortes": [
+            {
+              "escena": "c0-bajo",
+              "palabra": 15
+            }
+          ]
+        },
+        {
+          "id": "f3",
+          "escena": "c0-musa",
+          "texto": "Era Mansa Musa, rey de Malí. Veremos de dónde salía su oro, qué pasó de verdad en El Cairo y qué tiene que ver todo eso con la inflación.",
+          "cortes": [
+            {
+              "escena": "c0-veremos",
+              "palabra": 8
+            }
+          ]
+        },
+        {
+          "id": "f4",
+          "escena": "c0-habra",
+          "texto": "Habrá una adivinanza, un mito o realidad y un repaso al final."
+        }
       ]
     },
     {
       "id": "c1",
       "titulo": "Un imperio de oro y sal",
-      "escenas": {},
+      "escenas": {
+        "c1-mansa": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Mansa no es",
+              "un nombre:",
+              "es un título"
+            ],
+            "resalta": 2,
+            "insignia": "Título mandinga: rey o emperador",
+            "dibujo": "documento",
+            "palabra_dibujo": "título:"
+          }
+        },
+        "c1-musa": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "musa",
+            "pose": "senalar",
+            "anios": "c. 1312-1337",
+            "rol": "Rey de Malí, en África occidental",
+            "palabra_anios": "mil",
+            "palabra_rol": "imperio"
+          }
+        },
+        "c1-imperio": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Map of the Mali Empire.png",
+            "pie": "Imperio de Malí (mapa moderno)",
+            "insignia": "África occidental",
+            "titulo": "Un imperio enorme",
+            "texto": "Más de 1,29 millones de km²",
+            "lado": "izquierda",
+            "palabras": {
+              "foto": "imperio",
+              "titulo": "enorme,",
+              "texto": "comercios"
+            }
+          }
+        },
+        "c1-oro-sal": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El comercio del imperio",
+            "foto": "File:Camel caravan in the Amatlich erg, Sahara, Mauritania (49211446447).jpg",
+            "foto_pie": "Sahara en 2019, solo ambientación",
+            "fichas": [
+              {
+                "texto": "Oro: Bambuk y Buré",
+                "dibujo": "moneda",
+                "palabra": "yacimientos",
+                "resalta": true
+              },
+              {
+                "texto": "Sal: minas del Sahara",
+                "dibujo": "derrumbe",
+                "palabra": "sal"
+              }
+            ]
+          }
+        },
+        "c1-tributos": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Tributos",
+                "palabra": "tributos"
+              },
+              {
+                "texto": "Impuestos",
+                "palabra": "impuestos"
+              },
+              {
+                "texto": "Riqueza",
+                "palabra": "riqueza."
+              }
+            ]
+          }
+        },
+        "c1-viaje": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Fuera de Malí,",
+              "pocos conocían",
+              "esa riqueza"
+            ],
+            "resalta": 2
+          }
+        }
+      },
       "frases": [
-        { "id": "f5", "texto": "Por cierto, mansa no era su nombre, sino su título: algo así como rey. Musa llegó al trono hacia mil trescientos doce, en el imperio de Malí, en África occidental." },
-        { "id": "f6", "texto": "Era un imperio enorme, y por sus tierras pasaba uno de los grandes comercios de su tiempo: oro hacia el norte y sal hacia el sur." },
-        { "id": "f7", "texto": "El oro salía de los yacimientos de Bambuk y Buré. La sal llegaba en caravanas desde las minas del desierto del Sahara." },
-        { "id": "f8", "texto": "Malí cobraba tributos e impuestos sobre ese ir y venir, y de ahí salía buena parte de su riqueza." },
-        { "id": "f9", "texto": "Pero fuera de sus fronteras, pocos conocían esa riqueza. Un viaje iba a cambiar eso." }
+        {
+          "id": "f5",
+          "escena": "c1-mansa",
+          "texto": "Por cierto, mansa no era su nombre, sino su título: algo así como rey. Musa llegó al trono hacia mil trescientos doce, en el imperio de Malí, en África occidental.",
+          "cortes": [
+            {
+              "escena": "c1-musa",
+              "palabra": 14
+            }
+          ]
+        },
+        {
+          "id": "f6",
+          "escena": "c1-imperio",
+          "texto": "Era un imperio enorme, y por sus tierras pasaba uno de los grandes comercios de su tiempo: oro hacia el norte y sal hacia el sur."
+        },
+        {
+          "id": "f7",
+          "escena": "c1-oro-sal",
+          "texto": "El oro salía de los yacimientos de Bambuk y Buré. La sal llegaba en caravanas desde las minas del desierto del Sahara."
+        },
+        {
+          "id": "f8",
+          "escena": "c1-tributos",
+          "texto": "Malí cobraba tributos e impuestos sobre ese ir y venir, y de ahí salía buena parte de su riqueza."
+        },
+        {
+          "id": "f9",
+          "escena": "c1-viaje",
+          "texto": "Pero fuera de sus fronteras, pocos conocían esa riqueza. Un viaje iba a cambiar eso."
+        }
       ]
     },
     {
       "id": "c2",
       "titulo": "El viaje de 1324",
-      "escenas": {},
+      "escenas": {
+        "c2-ruta": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "La vida de un rey peregrino",
+            "actual": 1,
+            "palabra_actual": "emprendió",
+            "hitos": [
+              {
+                "anio": "c. 1312",
+                "texto": "Musa llega al trono de Malí"
+              },
+              {
+                "anio": "1324",
+                "texto": "Emprende la peregrinación a La Meca",
+                "palabra": "veinticuatro"
+              },
+              {
+                "anio": "c. 1337",
+                "texto": "Termina su reinado (fechas inciertas)",
+                "palabra": "Meca,"
+              }
+            ]
+          }
+        },
+        "c2-cifras": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Camel caravan in the Amatlich erg, Sahara, Mauritania (49211446447).jpg",
+            "pie": "Sahara, 2019 (ambientación)",
+            "insignia": "Según los cronistas",
+            "titulo": "Decenas de miles",
+            "texto": "Acompañantes y camellos con oro",
+            "lado": "derecha",
+            "palabras": {
+              "foto": "cronistas",
+              "titulo": "decenas",
+              "texto": "camellos"
+            }
+          }
+        },
+        "c2-exagerado": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Hoy se toman",
+              "como exageración,",
+              "no como conteo"
+            ],
+            "resalta": 1
+          }
+        },
+        "c2-nasir": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "nasir",
+            "pose": "neutral",
+            "anios": "Egipto, 1324",
+            "rol": "Sultán mameluco de Egipto, en El Cairo",
+            "palabra_rol": "Cairo,"
+          }
+        },
+        "c2-protocolo": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "musa",
+              "pose": "brazos-cruzados",
+              "expresion": "serio"
+            },
+            "derecha": {
+              "personaje": "nasir",
+              "pose": "neutral",
+              "expresion": "serio"
+            }
+          }
+        },
+        "c2-dios": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Se inclinó,",
+              "pero solo",
+              "ante Dios"
+            ],
+            "resalta": 2,
+            "dibujo": "balanza",
+            "palabra_dibujo": "Dios."
+          }
+        },
+        "c2-regalos": {
+          "plantilla": "tablero",
+          "datos": {
+            "personajes": [
+              "nasir",
+              "musa"
+            ],
+            "titulo": "Vestidos de honor y caballos",
+            "palabras": {
+              "personajes": "sultán",
+              "titulo": "vestidos"
+            }
+          }
+        },
+        "c2-umari": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "umari",
+            "texto": "No dejó emir de la corte ni titular de un cargo real sin el regalo de una carga de oro",
+            "autor": "Al-Umari, cronista de Damasco",
+            "fuente": "Levtzion y Hopkins, 1981 (traducción)",
+            "rol": "Cronista de Damasco"
+          }
+        },
+        "c2-mercado": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "comerciante",
+            "pose": "senalar",
+            "anios": "Cairo, 1324",
+            "rol": "Ganancias incalculables, según al-Umari",
+            "palabra_rol": "ganancias"
+          }
+        }
+      },
       "frases": [
-        { "id": "f10", "texto": "Musa era musulmán, y en mil trescientos veinticuatro emprendió la peregrinación a La Meca, el viaje más famoso de su vida." },
-        { "id": "f11", "texto": "Los cronistas árabes hablan de decenas de miles de acompañantes y de camellos cargados de oro. Los historiadores de hoy toman esas cifras como exageraciones, no como un conteo." },
-        { "id": "f12", "texto": "En julio llegó a las afueras de El Cairo, capital del sultanato de los mamelucos, que gobernaba el sultán al-Násir Muhammad." },
-        { "id": "f13", "texto": "Ahí hubo un momento tenso: el protocolo pedía besar el suelo ante el sultán, y Musa se negó. Al final se inclinó, pero dijo que lo hacía solo ante Dios." },
-        { "id": "f14", "texto": "El sultán lo sentó a su lado y le regaló vestidos de honor y caballos. Musa respondió con oro: según el cronista al-Umari, no dejó a ningún emir ni funcionario de la corte sin su regalo." },
-        { "id": "f15", "texto": "Y su gente compraba de todo en los mercados. Los comerciantes de El Cairo, cuenta el mismo cronista, hicieron ganancias incalculables." }
+        {
+          "id": "f10",
+          "escena": "c2-ruta",
+          "texto": "Musa era musulmán, y en mil trescientos veinticuatro emprendió la peregrinación a La Meca, el viaje más famoso de su vida."
+        },
+        {
+          "id": "f11",
+          "escena": "c2-cifras",
+          "texto": "Los cronistas árabes hablan de decenas de miles de acompañantes y de camellos cargados de oro. Los historiadores de hoy toman esas cifras como exageraciones, no como un conteo.",
+          "cortes": [
+            {
+              "escena": "c2-exagerado",
+              "palabra": 16
+            }
+          ]
+        },
+        {
+          "id": "f12",
+          "escena": "c2-nasir",
+          "texto": "En julio llegó a las afueras de El Cairo, capital del sultanato de los mamelucos, que gobernaba el sultán al-Násir Muhammad."
+        },
+        {
+          "id": "f13",
+          "escena": "c2-protocolo",
+          "texto": "Ahí hubo un momento tenso: el protocolo pedía besar el suelo ante el sultán, y Musa se negó. Al final se inclinó, pero dijo que lo hacía solo ante Dios.",
+          "cortes": [
+            {
+              "escena": "c2-dios",
+              "palabra": 18
+            }
+          ]
+        },
+        {
+          "id": "f14",
+          "escena": "c2-regalos",
+          "texto": "El sultán lo sentó a su lado y le regaló vestidos de honor y caballos. Musa respondió con oro: según el cronista al-Umari, no dejó a ningún emir ni funcionario de la corte sin su regalo.",
+          "cortes": [
+            {
+              "escena": "c2-umari",
+              "palabra": 15
+            }
+          ]
+        },
+        {
+          "id": "f15",
+          "escena": "c2-mercado",
+          "texto": "Y su gente compraba de todo en los mercados. Los comerciantes de El Cairo, cuenta el mismo cronista, hicieron ganancias incalculables."
+        }
       ]
     },
     {
       "id": "c3",
       "titulo": "El oro que perdió valor",
-      "escenas": {},
+      "escenas": {
+        "c3-comerciante": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "comerciante",
+            "nombre": "Comerciante",
+            "anios": "El Cairo, 1324",
+            "rol": "Vende en un mercado de El Cairo",
+            "pose": "pensar",
+            "expresion": "astuto",
+            "palabra_rol": "comerciantes."
+          }
+        },
+        "c3-precios": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Qué haces con",
+              "tus precios?"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "precios?"
+          }
+        },
+        "c3-abunda": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Cuando algo abunda",
+            "fichas": [
+              {
+                "texto": "Los precios suben",
+                "dibujo": "documento",
+                "palabra": "subes."
+              },
+              {
+                "texto": "Cada pedazo vale menos",
+                "dibujo": "balanza",
+                "palabra": "cada",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-umari": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "umari",
+            "anios": "Siglo XIV",
+            "rol": "Cronista de Damasco",
+            "pose": "pensar",
+            "palabra_rol": "al-Umari,"
+          }
+        },
+        "c3-mitcal": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Un mitcal de oro",
+            "foto": "File:Gold dinar of an-Nasir Muhammad.jpg",
+            "foto_pie": "Dinar de oro de 1340 (posterior a la visita)",
+            "fichas": [
+              {
+                "texto": "Una medida de peso",
+                "dibujo": "balanza",
+                "palabra": "Antes"
+              },
+              {
+                "texto": "Se pagaba en plata",
+                "dibujo": "documento",
+                "palabra": "visita,"
+              }
+            ]
+          }
+        },
+        "c3-dirhams": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Un mitcal de oro, según al-Umari",
+            "cifras": [
+              {
+                "valor": 25,
+                "unidad": "dírhams",
+                "rotulo": "Antes: al menos",
+                "en": 0.02
+              },
+              {
+                "valor": 22,
+                "unidad": "dírhams",
+                "rotulo": "Después: o menos",
+                "palabra": "veintidós",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Adivina antes",
+              "de que lo diga"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "diga:"
+          }
+        },
+        "c3-cuantos": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "¿?",
+            "unidad": "años",
+            "rotulo": "¿Cuánto siguió barato el oro?",
+            "dibujo": "reloj",
+            "contar": false
+          }
+        },
+        "c3-doce": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Unos doce años,",
+              "según al-Umari"
+            ],
+            "resalta": 0,
+            "calendario": {
+              "arriba": "Unos",
+              "numero": "12",
+              "abajo": "años",
+              "lado": "derecha",
+              "palabra": "doce"
+            }
+          }
+        },
+        "c3-fuente": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "De dónde sale la cifra",
+            "fichas": [
+              {
+                "texto": "Cronista de Damasco",
+                "dibujo": "documento",
+                "palabra": "cronista"
+              },
+              {
+                "texto": "No lo vio: se lo contaron",
+                "dibujo": "pluma",
+                "palabra": "oyó",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-solo-el": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Esos doce años",
+              "los cuenta solo él"
+            ],
+            "resalta": 1,
+            "dibujo": "pluma",
+            "palabra_dibujo": "solo"
+          }
+        },
+        "c3-schultz": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Warren C. Schultz, 2006",
+            "fichas": [
+              {
+                "texto": "Revisó los precios",
+                "dibujo": "documento",
+                "palabra": "registros"
+              },
+              {
+                "texto": "Baja real",
+                "dibujo": "balanza",
+                "palabra": "baja",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-pasajera": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una baja real,",
+              "pero pasajera"
+            ],
+            "resalta": 1,
+            "insignia": "Se discute",
+            "dibujo": "reloj",
+            "palabra_dibujo": "pasajeras"
+          }
+        },
+        "c3-seguro": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo seguro y lo que se discute",
+            "fichas": [
+              {
+                "texto": "Seguro: el oro bajó",
+                "dibujo": "balanza",
+                "palabra": "sí"
+              },
+              {
+                "texto": "Se discute: cuánto bajó",
+                "dibujo": "documento",
+                "palabra": "bajó",
+                "resalta": true
+              },
+              {
+                "texto": "Se discute: cuánto duró",
+                "dibujo": "reloj",
+                "palabra": "duró",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-leccion": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La lección",
+              "de economía"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "economía:"
+          }
+        },
+        "c3-cadena": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Más dinero",
+                "palabra": "dinero"
+              },
+              {
+                "texto": "Mismas cosas",
+                "palabra": "cosas"
+              },
+              {
+                "texto": "Compra menos",
+                "palabra": "menos."
+              }
+            ]
+          }
+        },
+        "c3-inflacion": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La idea detrás",
+              "de la inflación"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "inflación."
+          }
+        }
+      },
       "frases": [
-        { "id": "f16", "texto": "Ahora piensa como uno de esos comerciantes. Si de repente medio mercado te paga con oro, ¿qué haces con tus precios?", "interaccion": "pregunta", "pausa_despues": 2 },
-        { "id": "f17", "texto": "Los subes. Y cuando algo abunda, cada pedazo vale menos frente a lo demás. Según al-Umari, eso le pasó al oro en El Cairo." },
-        { "id": "f18", "texto": "Antes de la visita, un mitcal de oro, una medida de peso, se cambiaba por al menos veinticinco dírhams de plata. Después, por veintidós o menos." },
-        { "id": "f19", "texto": "Adivina antes de que lo diga: según el cronista, ¿cuántos años siguió barato el oro en El Cairo?", "interaccion": "adivina", "pausa_despues": 3 },
-        { "id": "f20", "texto": "Unos doce años. Eso escribió al-Umari, un cronista de Damasco que vivió en El Cairo poco después y se la oyó contar a un emir que recibió al rey.", "interaccion": "revela-cifra" },
-        { "id": "f21", "texto": "Ojo: esos doce años los cuenta solo él. El historiador Warren Schultz revisó los registros de precios de la época y concluyó que la baja fue real, pero una más de las subidas y bajadas pasajeras del oro." },
-        { "id": "f22", "texto": "Lo seguro es esto: el oro de Musa sí hizo bajar su valor en El Cairo. Cuánto bajó y cuánto duró es lo que todavía se discute." },
-        { "id": "f23", "texto": "Y aquí está la lección de economía: si el dinero abunda más rápido que las cosas que se pueden comprar, cada moneda compra menos. Esa es la idea detrás de la inflación." }
+        {
+          "id": "f16",
+          "escena": "c3-comerciante",
+          "texto": "Ahora piensa como uno de esos comerciantes. Si de repente medio mercado te paga con oro, ¿qué haces con tus precios?",
+          "cortes": [
+            {
+              "escena": "c3-precios",
+              "palabra": 16
+            }
+          ],
+          "interaccion": "pregunta",
+          "pausa_despues": 2
+        },
+        {
+          "id": "f17",
+          "escena": "c3-abunda",
+          "texto": "Los subes. Y cuando algo abunda, cada pedazo vale menos frente a lo demás. Según al-Umari, eso le pasó al oro en El Cairo.",
+          "cortes": [
+            {
+              "escena": "c3-umari",
+              "palabra": 14
+            }
+          ]
+        },
+        {
+          "id": "f18",
+          "escena": "c3-mitcal",
+          "texto": "Antes de la visita, un mitcal de oro, una medida de peso, se cambiaba por al menos veinticinco dírhams de plata. Después, por veintidós o menos.",
+          "cortes": [
+            {
+              "escena": "c3-dirhams",
+              "palabra": 12
+            }
+          ]
+        },
+        {
+          "id": "f19",
+          "escena": "c3-adivina",
+          "texto": "Adivina antes de que lo diga: según el cronista, ¿cuántos años siguió barato el oro en El Cairo?",
+          "cortes": [
+            {
+              "escena": "c3-cuantos",
+              "palabra": 9
+            }
+          ],
+          "interaccion": "adivina",
+          "pausa_despues": 3
+        },
+        {
+          "id": "f20",
+          "escena": "c3-doce",
+          "texto": "Unos doce años. Eso escribió al-Umari, un cronista de Damasco que vivió en El Cairo poco después y se la oyó contar a un emir que recibió al rey.",
+          "cortes": [
+            {
+              "escena": "c3-fuente",
+              "palabra": 6
+            }
+          ],
+          "interaccion": "revela-cifra"
+        },
+        {
+          "id": "f21",
+          "escena": "c3-solo-el",
+          "texto": "Ojo: esos doce años los cuenta solo él. El historiador Warren Schultz revisó los registros de precios de la época y concluyó que la baja fue real, pero una más de las subidas y bajadas pasajeras del oro.",
+          "cortes": [
+            {
+              "escena": "c3-schultz",
+              "palabra": 8
+            },
+            {
+              "escena": "c3-pasajera",
+              "palabra": 27
+            }
+          ]
+        },
+        {
+          "id": "f22",
+          "escena": "c3-seguro",
+          "texto": "Lo seguro es esto: el oro de Musa sí hizo bajar su valor en El Cairo. Cuánto bajó y cuánto duró es lo que todavía se discute."
+        },
+        {
+          "id": "f23",
+          "escena": "c3-leccion",
+          "texto": "Y aquí está la lección de economía: si el dinero abunda más rápido que las cosas que se pueden comprar, cada moneda compra menos. Esa es la idea detrás de la inflación.",
+          "cortes": [
+            {
+              "escena": "c3-cadena",
+              "palabra": 7
+            },
+            {
+              "escena": "c3-inflacion",
+              "palabra": 24
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c4",
       "titulo": "¿El más rico de la historia?",
-      "escenas": {},
+      "escenas": {
+        "c4-regreso": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Map of the Mali Empire.png",
+            "pie": "Imperio de Malí (mapa moderno, Gomez 2018)",
+            "insignia": "El regreso",
+            "titulo": "Sin dinero",
+            "texto": "La caravana sufrió pérdidas",
+            "palabras": {
+              "foto": "El",
+              "titulo": "final",
+              "texto": "regreso"
+            }
+          }
+        },
+        "c4-prestamo": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "comerciante",
+              "nombre": "Comerciante",
+              "rol": "Presta en El Cairo",
+              "expresion": "astuto"
+            },
+            "derecha": {
+              "personaje": "musa",
+              "expresion": "serio"
+            },
+            "firma": "derecha",
+            "palabra_firma": "prestado"
+          }
+        },
+        "c4-endeudado": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Repartió oro,",
+              "volvió endeudado"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "endeudado."
+          }
+        },
+        "c4-tiempo": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "La fama de Musa",
+            "actual": 2,
+            "palabra_actual": "setenta",
+            "hitos": [
+              {
+                "anio": "1312",
+                "texto": "Musa llega al trono de Malí"
+              },
+              {
+                "anio": "1324",
+                "texto": "Viaja a La Meca y llega a El Cairo"
+              },
+              {
+                "anio": "1375",
+                "texto": "Un atlas catalán lo pinta con oro"
+              }
+            ]
+          }
+        },
+        "c4-atlas": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Catalan Atlas BNF Sheet 6 Mansa Musa (cropped).jpg",
+            "pie": "Atlas Catalán, hacia 1375 (BnF)",
+            "insignia": "Atlas Catalán",
+            "titulo": "Un rey con oro en la mano",
+            "texto": "Corona, cetro y un objeto de oro",
+            "lado": "izquierda",
+            "palabras": {
+              "foto": "atlas",
+              "titulo": "trono,",
+              "texto": "corona"
+            }
+          }
+        },
+        "c4-leyenda": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "musa",
+            "expresion": "serio",
+            "texto": "Este rey es el más rico y distinguido gobernante de toda esta región",
+            "autor": "Leyenda del Atlas Catalán",
+            "fuente": "Hacia 1375 (traducción)",
+            "rol": "Mansa Musa, según el atlas"
+          }
+        },
+        "c4-mito": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Mito o",
+              "realidad?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "realidad?"
+          }
+        },
+        "c4-400": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 400000,
+            "moneda": "US$",
+            "unidad": "millones",
+            "rotulo": "La cifra de internet (2012)",
+            "dibujo": "documento",
+            "palabra": "cuatrocientos"
+          }
+        },
+        "c4-lista": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "MITO: sale de",
+              "una lista de 2012"
+            ],
+            "resalta": 0,
+            "dibujo": "documento",
+            "palabra_dibujo": "lista"
+          }
+        },
+        "c4-imposible": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "¿?",
+            "rotulo": "Su riqueza: imposible de calcular",
+            "dibujo": "balanza",
+            "contar": false
+          }
+        },
+        "c4-mas-rico": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿El más rico",
+              "de la historia?",
+              "No se puede medir"
+            ],
+            "resalta": 2
+          }
+        },
+        "c4-metodo": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Del oro de entonces al dólar",
+            "fichas": [
+              {
+                "texto": "Oro del siglo catorce",
+                "dibujo": "balanza",
+                "palabra": "oro"
+              },
+              {
+                "texto": "Dólares de hoy",
+                "dibujo": "documento",
+                "palabra": "dólares"
+              },
+              {
+                "texto": "Sin método confiable",
+                "dibujo": "cruz",
+                "palabra": "tiene",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
-        { "id": "f24", "texto": "El viaje tuvo un final inesperado. De regreso de La Meca, la caravana sufrió pérdidas y Musa se quedó sin dinero." },
-        { "id": "f25", "texto": "Tuvo que vender bienes y pedir prestado a comerciantes de El Cairo, con intereses altos. El rey que repartió oro volvió endeudado." },
-        { "id": "f26", "texto": "Aun así, su fama cruzó el mar. Hacia mil trescientos setenta y cinco, un atlas catalán lo pintó en su trono, con corona y un objeto de oro en la mano." },
-        { "id": "f27", "texto": "La leyenda junto a él dice que era el rey más rico y noble de toda esa región, por la abundancia de oro de sus tierras." },
-        { "id": "f28", "texto": "¿Mito o realidad? Hoy se sabe con una cifra exacta cuánto tenía Mansa Musa: cuatrocientos mil millones de dólares. Piénsalo.", "interaccion": "mito-realidad", "pausa_despues": 3 },
-        { "id": "f29", "texto": "Mito. Esa cifra salió en dos mil doce de una lista de fortunas de un sitio web, ajustada por inflación. Los historiadores dicen que su riqueza es imposible de calcular." },
-        { "id": "f30", "texto": "¿Fue el hombre más rico de la historia? Puede ser, pero no hay forma de medirlo: convertir el oro de un rey del siglo catorce a dólares de hoy no tiene un método confiable." }
+        {
+          "id": "f24",
+          "escena": "c4-regreso",
+          "texto": "El viaje tuvo un final inesperado. De regreso de La Meca, la caravana sufrió pérdidas y Musa se quedó sin dinero."
+        },
+        {
+          "id": "f25",
+          "escena": "c4-prestamo",
+          "texto": "Tuvo que vender bienes y pedir prestado a comerciantes de El Cairo, con intereses altos. El rey que repartió oro volvió endeudado.",
+          "cortes": [
+            {
+              "escena": "c4-endeudado",
+              "palabra": 15
+            }
+          ]
+        },
+        {
+          "id": "f26",
+          "escena": "c4-tiempo",
+          "texto": "Aun así, su fama cruzó el mar. Hacia mil trescientos setenta y cinco, un atlas catalán lo pintó en su trono, con corona y un objeto de oro en la mano.",
+          "cortes": [
+            {
+              "escena": "c4-atlas",
+              "palabra": 13
+            }
+          ]
+        },
+        {
+          "id": "f27",
+          "escena": "c4-leyenda",
+          "texto": "La leyenda junto a él dice que era el rey más rico y noble de toda esa región, por la abundancia de oro de sus tierras."
+        },
+        {
+          "id": "f28",
+          "escena": "c4-mito",
+          "texto": "¿Mito o realidad? Hoy se sabe con una cifra exacta cuánto tenía Mansa Musa: cuatrocientos mil millones de dólares. Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c4-400",
+              "palabra": 14
+            }
+          ],
+          "interaccion": "mito-realidad",
+          "pausa_despues": 3
+        },
+        {
+          "id": "f29",
+          "escena": "c4-lista",
+          "texto": "Mito. Esa cifra salió en dos mil doce de una lista de fortunas de un sitio web, ajustada por inflación. Los historiadores dicen que su riqueza es imposible de calcular.",
+          "cortes": [
+            {
+              "escena": "c4-imposible",
+              "palabra": 20
+            }
+          ]
+        },
+        {
+          "id": "f30",
+          "escena": "c4-mas-rico",
+          "texto": "¿Fue el hombre más rico de la historia? Puede ser, pero no hay forma de medirlo: convertir el oro de un rey del siglo catorce a dólares de hoy no tiene un método confiable.",
+          "cortes": [
+            {
+              "escena": "c4-metodo",
+              "palabra": 16
+            }
+          ]
+        }
       ]
     },
     {
       "id": "c5",
       "titulo": "Lo que dejó el viaje",
-      "escenas": {},
+      "escenas": {
+        "c5-mezquita": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Fortier 372 Timbuktu Djingereber Mosque.jpg",
+            "pie": "Djinguereber, hacia 1905 (Fortier)",
+            "insignia": "Tombuctú",
+            "titulo": "La gran mezquita",
+            "texto": "Atribuida a Musa, hacia 1325-1327",
+            "lado": "izquierda",
+            "marca": {
+              "x": 0.5,
+              "y": 0.5,
+              "r": 0.22,
+              "palabra": "mezquita."
+            },
+            "palabras": {
+              "foto": "Musa",
+              "titulo": "Tombuctú",
+              "texto": "levantar"
+            }
+          }
+        },
+        "c5-sigue": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Y hoy sigue en pie",
+            "foto": "File:Djinguereber Mosque, Timbuktu, Mali.jpg",
+            "foto_pie": "Djinguereber hoy (foto de 2020)",
+            "fichas": [
+              {
+                "texto": "Ampliada en 1570-1583",
+                "dibujo": "calendario",
+                "palabra": "Reconstruida"
+              },
+              {
+                "texto": "Patrimonio Mundial",
+                "dibujo": "bandera",
+                "palabra": "pie.",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-estudio": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Tombuctú:",
+              "un centro de estudio",
+              "del mundo islámico"
+            ],
+            "resalta": 2,
+            "dibujo": "documento",
+            "palabra_dibujo": "estudio"
+          }
+        },
+        "c5-repaso": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "¿Qué año?",
+            "rotulo": "Repaso: llegada a El Cairo",
+            "dibujo": "reloj"
+          }
+        },
+        "c5-fechas": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Repaso de fechas",
+            "actual": 1,
+            "palabra_actual": "veinticuatro.",
+            "hitos": [
+              {
+                "anio": "c. 1312",
+                "texto": "Musa llega al trono de Malí"
+              },
+              {
+                "anio": "1324",
+                "texto": "Llega a El Cairo",
+                "palabra": "mil"
+              },
+              {
+                "anio": "c. 1375",
+                "texto": "El Atlas Catalán lo pinta con oro",
+                "palabra": "atlas"
+              }
+            ]
+          }
+        },
+        "c5-pregunta-anios": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuántos años",
+              "siguió barato",
+              "el oro?"
+            ],
+            "resalta": 2
+          }
+        },
+        "c5-doce": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 12,
+            "antes": "unos",
+            "unidad": "años",
+            "rotulo": "según al-Umari (se discute)",
+            "dibujo": "reloj"
+          }
+        },
+        "c5-leccion": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El dinero vale",
+              "según cuánto hay",
+              "frente a las cosas"
+            ],
+            "resalta": 2,
+            "dibujo": "balanza",
+            "palabra_dibujo": "dinero"
+          }
+        },
+        "c5-comentar": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Cuéntanoslo en los comentarios",
+            "fichas": [
+              {
+                "texto": "El más rico de la historia",
+                "dibujo": "moneda",
+                "palabra": "rico"
+              },
+              {
+                "texto": "Imposible saberlo",
+                "dibujo": "balanza",
+                "palabra": "imposible",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-aviso": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Contenido educativo",
+              "No es asesoría",
+              "financiera"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
-        { "id": "f31", "texto": "De vuelta en Malí, Musa hizo levantar en Tombuctú una gran mezquita. Reconstruida y ampliada con los siglos, sigue en pie." },
-        { "id": "f32", "texto": "Tombuctú se volvió un centro de estudio del mundo islámico, al que llegaban sabios de muchas partes." },
-        { "id": "f33", "texto": "Repaso rápido: ¿en qué año llegó Mansa Musa a El Cairo?", "interaccion": "repaso", "pausa_despues": 2.5 },
-        { "id": "f34", "texto": "En mil trescientos veinticuatro. ¿Y el atlas que lo pintó con oro en la mano? Hacia mil trescientos setenta y cinco." },
-        { "id": "f35", "texto": "¿Y cuántos años dice al-Umari que siguió barato el oro? Unos doce, aunque eso se discute." },
-        { "id": "f36", "texto": "La lección de Mansa Musa: el dinero no vale por sí solo, sino por cuánto hay frente a lo que se puede comprar. Lo que sobra, se abarata." },
-        { "id": "f37", "texto": "¿Tú qué crees: fue el hombre más rico de la historia o es imposible saberlo? Cuéntanoslo en los comentarios.", "interaccion": "comentar" },
-        { "id": "f38", "texto": "Contenido educativo, no es asesoría financiera." }
+        {
+          "id": "f31",
+          "escena": "c5-mezquita",
+          "texto": "De vuelta en Malí, Musa hizo levantar en Tombuctú una gran mezquita. Reconstruida y ampliada con los siglos, sigue en pie.",
+          "cortes": [
+            {
+              "escena": "c5-sigue",
+              "palabra": 12
+            }
+          ]
+        },
+        {
+          "id": "f32",
+          "escena": "c5-estudio",
+          "texto": "Tombuctú se volvió un centro de estudio del mundo islámico, al que llegaban sabios de muchas partes."
+        },
+        {
+          "id": "f33",
+          "escena": "c5-repaso",
+          "texto": "Repaso rápido: ¿en qué año llegó Mansa Musa a El Cairo?",
+          "interaccion": "repaso",
+          "pausa_despues": 2.5
+        },
+        {
+          "id": "f34",
+          "escena": "c5-fechas",
+          "texto": "En mil trescientos veinticuatro. ¿Y el atlas que lo pintó con oro en la mano? Hacia mil trescientos setenta y cinco."
+        },
+        {
+          "id": "f35",
+          "escena": "c5-pregunta-anios",
+          "texto": "¿Y cuántos años dice al-Umari que siguió barato el oro? Unos doce, aunque eso se discute.",
+          "cortes": [
+            {
+              "escena": "c5-doce",
+              "palabra": 10
+            }
+          ]
+        },
+        {
+          "id": "f36",
+          "escena": "c5-leccion",
+          "texto": "La lección de Mansa Musa: el dinero no vale por sí solo, sino por cuánto hay frente a lo que se puede comprar. Lo que sobra, se abarata."
+        },
+        {
+          "id": "f37",
+          "escena": "c5-comentar",
+          "texto": "¿Tú qué crees: fue el hombre más rico de la historia o es imposible saberlo? Cuéntanoslo en los comentarios.",
+          "interaccion": "comentar"
+        },
+        {
+          "id": "f38",
+          "escena": "c5-aviso",
+          "texto": "Contenido educativo, no es asesoría financiera."
+        }
       ]
     }
   ]

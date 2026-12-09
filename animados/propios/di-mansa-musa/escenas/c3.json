@@ -1,0 +1,48 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-comerciante": { "plantilla": "personaje", "datos": { "personaje": "comerciante", "nombre": "Comerciante", "anios": "El Cairo, 1324", "rol": "Vende en un mercado de El Cairo", "pose": "pensar", "expresion": "astuto", "palabra_rol": "comerciantes." } },
+    "c3-precios": { "plantilla": "titular", "datos": { "lineas": ["¿Qué haces con", "tus precios?"], "resalta": 1, "dibujo": "documento", "palabra_dibujo": "precios?" } },
+    "c3-abunda": { "plantilla": "fichas", "datos": { "titulo": "Cuando algo abunda", "fichas": [
+      { "texto": "Los precios suben", "dibujo": "documento", "palabra": "subes." },
+      { "texto": "Cada pedazo vale menos", "dibujo": "balanza", "palabra": "cada", "resalta": true } ] } },
+    "c3-umari": { "plantilla": "personaje", "datos": { "personaje": "umari", "anios": "Siglo XIV", "rol": "Cronista de Damasco", "pose": "pensar", "palabra_rol": "al-Umari," } },
+    "c3-mitcal": { "plantilla": "fichas", "datos": { "titulo": "Un mitcal de oro", "foto": "File:Gold dinar of an-Nasir Muhammad.jpg", "foto_pie": "Dinar de oro de 1340 (posterior a la visita)", "fichas": [
+      { "texto": "Una medida de peso", "dibujo": "balanza", "palabra": "Antes" },
+      { "texto": "Se pagaba en plata", "dibujo": "documento", "palabra": "visita," } ] } },
+    "c3-dirhams": { "plantilla": "cifra", "datos": { "titulo": "Un mitcal de oro, según al-Umari", "cifras": [
+      { "valor": 25, "unidad": "dírhams", "rotulo": "Antes: al menos", "en": 0.02 },
+      { "valor": 22, "unidad": "dírhams", "rotulo": "Después: o menos", "palabra": "veintidós", "resalta": true } ] } },
+    "c3-adivina": { "plantilla": "titular", "datos": { "lineas": ["Adivina antes", "de que lo diga"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "diga:" } },
+    "c3-cuantos": { "plantilla": "cifra", "datos": { "cifra": "¿?", "unidad": "años", "rotulo": "¿Cuánto siguió barato el oro?", "dibujo": "reloj", "contar": false } },
+    "c3-doce": { "plantilla": "titular", "datos": { "lineas": ["Unos doce años,", "según al-Umari"], "resalta": 0, "calendario": { "arriba": "Unos", "numero": "12", "abajo": "años", "lado": "derecha", "palabra": "doce" } } },
+    "c3-fuente": { "plantilla": "fichas", "datos": { "titulo": "De dónde sale la cifra", "fichas": [
+      { "texto": "Cronista de Damasco", "dibujo": "documento", "palabra": "cronista" },
+      { "texto": "No lo vio: se lo contaron", "dibujo": "pluma", "palabra": "oyó", "resalta": true } ] } },
+    "c3-solo-el": { "plantilla": "titular", "datos": { "lineas": ["Esos doce años", "los cuenta solo él"], "resalta": 1, "dibujo": "pluma", "palabra_dibujo": "solo" } },
+    "c3-schultz": { "plantilla": "fichas", "datos": { "titulo": "Warren C. Schultz, 2006", "fichas": [
+      { "texto": "Revisó los precios", "dibujo": "documento", "palabra": "registros" },
+      { "texto": "Baja real", "dibujo": "balanza", "palabra": "baja", "resalta": true } ] } },
+    "c3-pasajera": { "plantilla": "titular", "datos": { "lineas": ["Una baja real,", "pero pasajera"], "resalta": 1, "insignia": "Se discute", "dibujo": "reloj", "palabra_dibujo": "pasajeras" } },
+    "c3-seguro": { "plantilla": "fichas", "datos": { "titulo": "Lo seguro y lo que se discute", "fichas": [
+      { "texto": "Seguro: el oro bajó", "dibujo": "balanza", "palabra": "sí" },
+      { "texto": "Se discute: cuánto bajó", "dibujo": "documento", "palabra": "bajó", "resalta": true },
+      { "texto": "Se discute: cuánto duró", "dibujo": "reloj", "palabra": "duró", "resalta": true } ] } },
+    "c3-leccion": { "plantilla": "titular", "datos": { "lineas": ["La lección", "de economía"], "resalta": 1, "dibujo": "documento", "palabra_dibujo": "economía:" } },
+    "c3-cadena": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Más dinero", "palabra": "dinero" },
+      { "texto": "Mismas cosas", "palabra": "cosas" },
+      { "texto": "Compra menos", "palabra": "menos." } ] } },
+    "c3-inflacion": { "plantilla": "titular", "datos": { "lineas": ["La idea detrás", "de la inflación"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "inflación." } }
+  },
+  "frases": [
+    { "id": "f16", "escena": "c3-comerciante", "cortes": [ { "escena": "c3-precios", "palabra": 16 } ] },
+    { "id": "f17", "escena": "c3-abunda", "cortes": [ { "escena": "c3-umari", "palabra": 14 } ] },
+    { "id": "f18", "escena": "c3-mitcal", "cortes": [ { "escena": "c3-dirhams", "palabra": 12 } ] },
+    { "id": "f19", "escena": "c3-adivina", "cortes": [ { "escena": "c3-cuantos", "palabra": 9 } ] },
+    { "id": "f20", "escena": "c3-doce", "cortes": [ { "escena": "c3-fuente", "palabra": 6 } ] },
+    { "id": "f21", "escena": "c3-solo-el", "cortes": [ { "escena": "c3-schultz", "palabra": 8 }, { "escena": "c3-pasajera", "palabra": 27 } ] },
+    { "id": "f22", "escena": "c3-seguro" },
+    { "id": "f23", "escena": "c3-leccion", "cortes": [ { "escena": "c3-cadena", "palabra": 7 }, { "escena": "c3-inflacion", "palabra": 24 } ] }
+  ]
+}

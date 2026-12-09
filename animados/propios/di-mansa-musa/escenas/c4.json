@@ -1,0 +1,32 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-regreso": { "plantilla": "recorte", "datos": { "foto": "File:Map of the Mali Empire.png", "pie": "Imperio de Malí (mapa moderno, Gomez 2018)", "insignia": "El regreso", "titulo": "Sin dinero", "texto": "La caravana sufrió pérdidas", "palabras": { "foto": "El", "titulo": "final", "texto": "regreso" } } },
+    "c4-prestamo": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "comerciante", "nombre": "Comerciante", "rol": "Presta en El Cairo", "expresion": "astuto" }, "derecha": { "personaje": "musa", "expresion": "serio" }, "firma": "derecha", "palabra_firma": "prestado" } },
+    "c4-endeudado": { "plantilla": "titular", "datos": { "lineas": ["Repartió oro,", "volvió endeudado"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "endeudado." } },
+    "c4-tiempo": { "plantilla": "linea-tiempo", "datos": { "titulo": "La fama de Musa", "actual": 2, "palabra_actual": "setenta", "hitos": [
+      { "anio": "1312", "texto": "Musa llega al trono de Malí" },
+      { "anio": "1324", "texto": "Viaja a La Meca y llega a El Cairo" },
+      { "anio": "1375", "texto": "Un atlas catalán lo pinta con oro" } ] } },
+    "c4-atlas": { "plantilla": "recorte", "datos": { "foto": "File:Catalan Atlas BNF Sheet 6 Mansa Musa (cropped).jpg", "pie": "Atlas Catalán, hacia 1375 (BnF)", "insignia": "Atlas Catalán", "titulo": "Un rey con oro en la mano", "texto": "Corona, cetro y un objeto de oro", "lado": "izquierda", "palabras": { "foto": "atlas", "titulo": "trono,", "texto": "corona" } } },
+    "c4-leyenda": { "plantilla": "cita", "datos": { "personaje": "musa", "expresion": "serio", "texto": "Este rey es el más rico y distinguido gobernante de toda esta región", "autor": "Leyenda del Atlas Catalán", "fuente": "Hacia 1375 (traducción)", "rol": "Mansa Musa, según el atlas" } },
+    "c4-mito": { "plantilla": "titular", "datos": { "lineas": ["¿Mito o", "realidad?"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "realidad?" } },
+    "c4-400": { "plantilla": "cifra", "datos": { "valor": 400000, "moneda": "US$", "unidad": "millones", "rotulo": "La cifra de internet (2012)", "dibujo": "documento", "palabra": "cuatrocientos" } },
+    "c4-lista": { "plantilla": "titular", "datos": { "lineas": ["MITO: sale de", "una lista de 2012"], "resalta": 0, "dibujo": "documento", "palabra_dibujo": "lista" } },
+    "c4-imposible": { "plantilla": "cifra", "datos": { "cifra": "¿?", "rotulo": "Su riqueza: imposible de calcular", "dibujo": "balanza", "contar": false } },
+    "c4-mas-rico": { "plantilla": "titular", "datos": { "lineas": ["¿El más rico", "de la historia?", "No se puede medir"], "resalta": 2 } },
+    "c4-metodo": { "plantilla": "fichas", "datos": { "titulo": "Del oro de entonces al dólar", "fichas": [
+      { "texto": "Oro del siglo catorce", "dibujo": "balanza", "palabra": "oro" },
+      { "texto": "Dólares de hoy", "dibujo": "documento", "palabra": "dólares" },
+      { "texto": "Sin método confiable", "dibujo": "cruz", "palabra": "tiene", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f24", "escena": "c4-regreso" },
+    { "id": "f25", "escena": "c4-prestamo", "cortes": [ { "escena": "c4-endeudado", "palabra": 15 } ] },
+    { "id": "f26", "escena": "c4-tiempo", "cortes": [ { "escena": "c4-atlas", "palabra": 13 } ] },
+    { "id": "f27", "escena": "c4-leyenda" },
+    { "id": "f28", "escena": "c4-mito", "cortes": [ { "escena": "c4-400", "palabra": 14 } ] },
+    { "id": "f29", "escena": "c4-lista", "cortes": [ { "escena": "c4-imposible", "palabra": 20 } ] },
+    { "id": "f30", "escena": "c4-mas-rico", "cortes": [ { "escena": "c4-metodo", "palabra": 16 } ] }
+  ]
+}

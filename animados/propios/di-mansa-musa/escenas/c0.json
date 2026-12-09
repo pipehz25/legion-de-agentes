@@ -1,0 +1,18 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Puede un solo", "viajero abaratar", "el oro?"], "resalta": 2, "todo_al_inicio": true, "dibujo": "moneda", "palabra_dibujo": "oro" } },
+    "c0-sino": { "plantilla": "cifra", "datos": { "cifra": "¿Sí o no?", "rotulo": "Piénsalo antes de seguir", "dibujo": "balanza" } },
+    "c0-1324": { "plantilla": "titular", "datos": { "lineas": ["En 1324, un rey", "africano llega", "a El Cairo"], "resalta": 2, "dibujo": "calendario", "palabra_dibujo": "veinticuatro," } },
+    "c0-bajo": { "plantilla": "fichas", "datos": { "titulo": "Según un cronista de la época", "fichas": [ { "texto": "Su valor bajó", "dibujo": "moneda", "palabra": "valor", "resalta": true }, { "texto": "Y siguió bajo años", "dibujo": "reloj", "palabra": "siguió" } ] } },
+    "c0-musa": { "plantilla": "personaje", "datos": { "personaje": "musa", "pose": "neutral", "anios": "Siglo XIV", "rol": "Rey de Malí", "palabra_anios": "Mansa", "palabra_rol": "Musa," } },
+    "c0-veremos": { "plantilla": "cadena", "datos": { "eslabones": [ { "texto": "El oro", "palabra": "oro," }, { "texto": "El Cairo", "palabra": "Cairo" }, { "texto": "Inflación", "palabra": "inflación." } ] } },
+    "c0-habra": { "plantilla": "fichas", "datos": { "titulo": "Lo que viene", "fichas": [ { "texto": "Una adivinanza", "dibujo": "reloj", "palabra": "adivinanza," }, { "texto": "¿Mito o realidad?", "dibujo": "balanza", "palabra": "mito" }, { "texto": "Un repaso", "dibujo": "calendario", "palabra": "repaso" } ] } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-pregunta", "cortes": [ { "escena": "c0-sino", "palabra": 19 } ] },
+    { "id": "f2", "escena": "c0-1324", "cortes": [ { "escena": "c0-bajo", "palabra": 15 } ] },
+    { "id": "f3", "escena": "c0-musa", "cortes": [ { "escena": "c0-veremos", "palabra": 8 } ] },
+    { "id": "f4", "escena": "c0-habra" }
+  ]
+}
