@@ -6,6 +6,7 @@
       pieza=logo     800x800 PNG; se lee a 98 px: el disco de atardecer, «GK» y la corona de estrellas
       pieza=banner   2560x1440 PNG; lo importante va dentro de los 1546x423 del centro
       pieza=zona     el banner con la zona segura marcada (solo para revisar)
+      pieza=miniatura  1280x720 JPG/PNG de un video: &l1=&l2=&sello=&estrellas=&dato= (ver miniaturaGK)
   Tipografias libres (SIL OFL, Google Fonts): Anton, Outfit, Chakra Petch. Nada de logos, letras ni arte
   de Rockstar ni del juego: las letras van blancas (nunca con el degradado rosa y naranja).
   Captura:
@@ -117,7 +118,7 @@
         </svg>`;
       }
 
-      function bannerGK(conZona) {
+      function bannerGK(conZona, soloFondo) {
         const W = 2560;
         const H = 1440;
         const HOR = 1010; // horizonte
@@ -257,6 +258,7 @@
           <rect x="88" y="50" width="30" height="22" rx="5" fill="#05030d" />
         </g>`;
         s += `<path d="${palmera(150, H, 980, 70)}${palmera(330, H, 700, 40)}${palmera(2420, H, 920, -70)}${palmera(2240, H, 640, -36)}" fill="#07040f" />`;
+        if (soloFondo) return s;
         // Adorno: un minimapa completo arriba a la izquierda, con margen y fuera de la zona segura (solo se ve en TV).
         s += `<g opacity="0.9" transform="translate(90 170) scale(0.9) translate(60 -250)">
           <rect x="-60" y="250" width="420" height="300" rx="34" fill="#0a1838" fill-opacity="0.72" stroke="#2de2e6" stroke-width="4" />
@@ -291,8 +293,66 @@
         return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${s}</svg>`;
       }
 
+      // Miniatura de un video (1280x720), sobre el fondo del banner. Parametros: l1 y l2 (las dos lineas
+      // grandes; l2 va en dorado), sello (BUSTED, CLOSED, ESCAPED...), estrellas (0 a 5, las del medidor)
+      // y dato (la pildora de arriba, p. ej. «CHARLOTTE · 1997»). El texto lo decide el paquete de YouTube y
+      // debe cumplirse en el video (manual-youtube.md).
+      function miniaturaGK() {
+        const l1 = (q.get("l1") || "").toUpperCase();
+        const l2 = (q.get("l2") || "").toUpperCase();
+        const sello = (q.get("sello") || "").toUpperCase();
+        const nEst = Math.max(0, Math.min(5, Number(q.get("estrellas") ?? 5)));
+        const dato = (q.get("dato") || "").toUpperCase();
+        const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+        let s = bannerGK(false, true);
+        s += `<defs>
+          <linearGradient id="velo" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#0d0a24" stop-opacity="0.94" />
+            <stop offset="0.42" stop-color="#0d0a24" stop-opacity="0.8" />
+            <stop offset="0.62" stop-color="#0d0a24" stop-opacity="0" />
+          </linearGradient>
+          <filter id="neonRojo" x="-20%" y="-40%" width="140%" height="180%">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="16" result="b" />
+            <feFlood flood-color="#ff3b5c" flood-opacity="0.95" />
+            <feComposite in2="b" operator="in" result="g" />
+            <feMerge><feMergeNode in="g" /><feMergeNode in="g" /><feMergeNode in="SourceGraphic" /></feMerge>
+          </filter>
+        </defs>
+        <rect width="2560" height="1440" fill="url(#velo)" />`;
+        if (dato) {
+          const dw = 90 + dato.length * 31;
+          s += `<rect x="110" y="150" width="${dw}" height="88" rx="44" fill="#ff2e88" />
+            <text x="${110 + dw / 2}" y="210" text-anchor="middle" font-family="Chakra Petch" font-weight="700" font-size="44" letter-spacing="6" fill="#ffffff">${esc(dato)}</text>`;
+        }
+        if (l1) s += `<g filter="url(#neon)"><text class="ajusta" data-max="1380" x="110" y="${dato ? 600 : 560}" font-family="Anton" font-size="300" fill="#ffffff" stroke="#ff2e88" stroke-width="10" paint-order="stroke">${esc(l1)}</text></g>`;
+        if (l2) s += `<text class="ajusta" data-max="1380" x="110" y="${dato ? 920 : 880}" font-family="Anton" font-size="280" fill="#ffd166" stroke="#120826" stroke-width="16" paint-order="stroke" stroke-linejoin="round">${esc(l2)}</text>`;
+        // Medidor y sello a la derecha.
+        const SX = 1990;
+        const PW = 500;
+        const px = SX - PW / 2;
+        const py = 330;
+        let est = "";
+        for (let k = 0; k < 5; k++) {
+          const on = k < nEst;
+          est += `<path d="${estrella(px + 236 + k * 54, py + 38, 21)}" fill="${on ? "#fff4c2" : "none"}" stroke="${on ? "#fff4c2" : "#8a7fb0"}" stroke-width="4" stroke-linejoin="round" />`;
+        }
+        s += `<g>
+          <rect x="${px}" y="${py}" width="${PW}" height="76" rx="38" fill="#0d0820" fill-opacity="0.9" stroke="#ff3b5c" stroke-width="4" />
+          <rect x="${px - 6}" y="${py - 6}" width="${PW + 12}" height="88" rx="44" fill="none" stroke="#3d7bff" stroke-width="3" stroke-opacity="0.8" />
+          <text x="${px + 34}" y="${py + 48}" font-family="Chakra Petch" font-weight="700" font-size="28" letter-spacing="4" fill="#2de2e6">MANHUNT</text>
+          <g filter="url(#brillo)">${est}</g>
+        </g>`;
+        if (sello)
+          s += `<g transform="translate(${SX} 720) rotate(-8)">
+            <rect x="-500" y="-190" width="1000" height="380" rx="34" fill="#0d0820" fill-opacity="0.72" stroke="#ff3b5c" stroke-width="20" filter="url(#neonRojo)" />
+            <rect x="-470" y="-160" width="940" height="320" rx="20" fill="none" stroke="#fff4fb" stroke-width="5" stroke-opacity="0.85" />
+            <text class="ajusta" data-max="860" data-centro="1" x="0" y="100" text-anchor="middle" font-family="Anton" font-size="270" letter-spacing="6" fill="#fff4fb" stroke="#ff3b5c" stroke-width="8" paint-order="stroke">${esc(sello)}</text>
+          </g>`;
+        return `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 2560 1440">${s}</svg>`;
+      }
+
       const PIEZAS = {
-        "getaway-kings": { logo: [800, 800, logoGK], banner: [2560, 1440, () => bannerGK(false)], zona: [2560, 1440, () => bannerGK(true)] },
+        "getaway-kings": { logo: [800, 800, logoGK], banner: [2560, 1440, () => bannerGK(false)], zona: [2560, 1440, () => bannerGK(true)], miniatura: [1280, 720, miniaturaGK] },
       };
       const p = (PIEZAS[canal] || {})[pieza];
       const lienzo = document.getElementById("lienzo");
@@ -304,6 +364,12 @@
         lienzo.style.width = p[0] + "px";
         lienzo.style.height = p[1] + "px";
         lienzo.innerHTML = p[2]();
+        // Las lineas largas se achican hasta caber en su ancho (data-max, en unidades del dibujo).
+        for (const t of lienzo.querySelectorAll("text.ajusta")) {
+          const max = Number(t.dataset.max);
+          const largo = t.getComputedTextLength();
+          if (largo > max) t.setAttribute("font-size", f((Number(t.getAttribute("font-size")) * max) / largo));
+        }
       }
     </script>
   </body>

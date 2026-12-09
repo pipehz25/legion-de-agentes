@@ -633,7 +633,7 @@ La foto de perfil y las portadas de las historias destacadas de Instagram salen 
 
 Las portadas van a 1080×1920. Todo lo de la cuenta (biografía, orden de publicación, guiones de respuesta) está en [salidas/animador/instagram/KIT.md](../salidas/animador/instagram/KIT.md).
 
-Las piezas de un canal (logo 800×800 y banner 2560×1440, con todo lo importante en los 1546×423 del centro) salen de [marca/canal.html](marca/canal.html) (`?canal=getaway-kings&pieza=logo`, `banner` o `zona`, que marca la zona segura para revisar):
+Las piezas de un canal (logo 800×800 y banner 2560×1440, con todo lo importante en los 1546×423 del centro) salen de [marca/canal.html](marca/canal.html) (`?canal=getaway-kings&pieza=logo`, `banner` o `zona`, que marca la zona segura para revisar). Las miniaturas de Getaway Kings también: `pieza=miniatura&l1=$17 MILLION&l2=ONE NIGHT&sello=BUSTED&estrellas=5&dato=CHARLOTTE · 1997` (con `--window-size=1280,720` y los parámetros codificados para URL), sobre el fondo del banner. Se guardan como `miniatura-gk.jpg`, para que `producir.mjs` no las pise, y `youtube.json` apunta a ese archivo. La de una escena (`miniatura.escena`) quedaba floja, con el texto encima de la cifra.
 
 ```powershell
 & "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --hide-scrollbars --window-size=2560,1440 --virtual-time-budget=8000 --screenshot="<carpeta>\banner.png" "file:///<ruta del proyecto>/animados/marca/canal.html?canal=getaway-kings&pieza=banner"

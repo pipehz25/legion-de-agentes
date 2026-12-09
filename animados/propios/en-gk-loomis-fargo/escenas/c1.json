@@ -1,0 +1,161 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-year": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "1997", "rotulo": "Cash still moves by truck", "dibujo": "calendario" }
+    },
+    "c1-us": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-90, 36], "ancho": 30 }, { "centro": [-80.84, 35.22], "ancho": 5, "palabra": "ones", "dur": 2 }],
+        "lugares": [{ "texto": "Charlotte, NC", "lugar": [-80.84, 35.22], "tipo": "destino", "palabra": "Loomis" }],
+        "panel": { "titulo": "Loomis Fargo", "filas": [{ "etiqueta": "Business", "valor": "Armored cars", "palabra": "companies" }] }
+      }
+    },
+    "c1-company": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Loomis Fargo:", "armored cars"],
+        "resalta": 1,
+        "insignia": "The company"
+      }
+    },
+    "c1-promise": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Moving cash", "palabra": "moving" },
+          { "texto": "Guarding it", "palabra": "guarding" },
+          { "texto": "Safe with us", "palabra": "safe" }
+        ]
+      }
+    },
+    "c1-warehouse": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Skyline of Charlotte, North Carolina (2005).jpg",
+        "pie": "Charlotte, North Carolina (2005 photo)",
+        "insignia": "West Charlotte",
+        "titulo": "Just a warehouse",
+        "texto": "From the street, nothing stands out",
+        "palabras": { "foto": "street,", "titulo": "warehouse", "texto": "Inside" }
+      }
+    },
+    "c1-vault": {
+      "plantilla": "cifra",
+      "datos": { "valor": 17, "moneda": "$", "unidad": "million", "antes": "more than", "rotulo": "in the vault, October 1997", "dibujo": "moneda" }
+    },
+    "c1-watch": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Watching the vault",
+        "fichas": [
+          { "texto": "Cameras on the area", "dibujo": "reloj", "palabra": "Cameras" },
+          { "texto": "A fortune at stake", "dibujo": "balanza", "palabra": "stake", "resalta": true }
+        ]
+      }
+    },
+    "c1-hit": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Hit once", "that year"],
+        "resalta": 0,
+        "insignia": "Jacksonville, Florida",
+        "calendario": { "arriba": "Mar", "numero": "29", "abajo": "1997", "lado": "derecha", "palabra": "Jacksonville," }
+      }
+    },
+    "c1-jax": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Jacksonville, March 1997",
+        "cifras": [
+          { "cifra": "18.8", "moneda": "$", "unidad": "million", "rotulo": "taken by an employee", "palabra": "eighteen" },
+          { "valor": 186, "moneda": "$", "unidad": "thousand", "rotulo": "never recovered", "palabra": "hundred", "resalta": true }
+        ]
+      }
+    },
+    "c1-pattern": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Two cases,", "one company"],
+        "resalta": 1,
+        "insignia": "A pattern"
+      }
+    },
+    "c1-insider": {
+      "plantilla": "personaje",
+      "datos": {
+        "nombre": "An insider",
+        "piel": "#d9a77f", "pelo": "#3a2a1e", "peinado": "corto", "ropa": "#3d4a5e", "detalle": "#8aa0c8", "cuello": "ninguno", "expresion": "serio",
+        "anios": "Both cases",
+        "rol": "Not a stranger: someone who worked there",
+        "palabra_anios": "both",
+        "palabra_rol": "stranger."
+      }
+    },
+    "c1-two-thefts": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-81.2, 32.8], "ancho": 14 }],
+        "lugares": [
+          { "texto": "Jacksonville, FL", "lugar": [-81.66, 30.33], "tipo": "x", "palabra": "history.", "lado": "derecha" },
+          { "texto": "Charlotte, NC", "lugar": [-80.84, 35.22], "tipo": "x", "palabra": "Charlotte", "lado": "derecha" }
+        ]
+      }
+    },
+    "c1-inside": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Jacksonville", "palabra": "Two" },
+          { "texto": "Charlotte", "palabra": "huge" },
+          { "texto": "From inside", "palabra": "inside." }
+        ],
+        "anios": ["Mar 1997", "Oct 1997"],
+        "palabra_atras": "both",
+        "rotulo_atras": "The same year"
+      }
+    },
+    "c1-you": {
+      "plantilla": "personaje",
+      "datos": {
+        "nombre": "You",
+        "piel": "#e2b48c", "pelo": "#2a1d16", "peinado": "corto", "ropa": "#1c2a44", "detalle": "#8aa0c8", "cuello": "ninguno", "expresion": "pensativo",
+        "anios": "Quick question",
+        "rol": "Guarding a vault full of cash",
+        "palabra_anios": "Quick",
+        "palabra_rol": "guard"
+      }
+    },
+    "c1-trust": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "The locks", "palabra": "locks," },
+          { "texto": "The cameras", "palabra": "cameras," },
+          { "texto": "The people", "palabra": "people?" }
+        ]
+      }
+    },
+    "c1-keep": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Keep your", "answer in mind"],
+        "resalta": 1,
+        "insignia": "We will come back to it"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f11", "escena": "c1-year", "cortes": [{ "escena": "c1-us", "palabra": 11 }] },
+    { "id": "f12", "escena": "c1-company", "cortes": [{ "escena": "c1-promise", "palabra": 9 }] },
+    { "id": "f13", "escena": "c1-warehouse" },
+    { "id": "f14", "escena": "c1-vault", "cortes": [{ "escena": "c1-watch", "palabra": 11 }] },
+    { "id": "f15", "escena": "c1-hit", "cortes": [{ "escena": "c1-jax", "palabra": 11 }] },
+    { "id": "f16", "escena": "c1-pattern", "cortes": [{ "escena": "c1-insider", "palabra": 6 }] },
+    { "id": "f17", "escena": "c1-two-thefts", "cortes": [{ "escena": "c1-inside", "palabra": 16 }] },
+    { "id": "f18", "escena": "c1-you", "cortes": [{ "escena": "c1-trust", "palabra": 21 }], "pausa_despues": 2.5 },
+    { "id": "f19", "escena": "c1-keep" }
+  ]
+}

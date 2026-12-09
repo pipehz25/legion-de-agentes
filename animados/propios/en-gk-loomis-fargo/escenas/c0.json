@@ -1,0 +1,143 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-hook": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["$17 MILLION", "ONE TON OF CASH", "ONE NIGHT"],
+        "resalta": 0,
+        "insignia": "Charlotte, 1997",
+        "todo_al_inicio": true,
+        "calendario": { "arriba": "Oct", "numero": "4", "abajo": "1997", "lado": "derecha" }
+      }
+    },
+    "c0-charlotte": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-80.84, 35.22], "ancho": 12 }],
+        "lugares": [{ "texto": "Charlotte, NC", "lugar": [-80.84, 35.22], "tipo": "origen", "palabra": "Charlotte," }],
+        "panel": { "titulo": "Oct 4, 1997", "filas": [{ "etiqueta": "Loot", "valor": "$17M", "palabra": "vault" }] }
+      }
+    },
+    "c0-supervisor": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "ghantt",
+        "nombre": "The supervisor",
+        "anios": "Oct 4, 1997",
+        "rol": "Loomis Fargo vault supervisor",
+        "palabra_anios": "drives",
+        "palabra_rol": "morning,"
+      }
+    },
+    "c0-nowall": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "What did not happen",
+        "fichas": [
+          { "texto": "No blown wall", "dibujo": "derrumbe", "palabra": "wall" },
+          { "texto": "No smashed gate", "dibujo": "esclusa", "palabra": "gate." },
+          { "texto": "Just a supervisor", "dibujo": "documento", "palabra": "supervisor,", "resalta": true }
+        ]
+      }
+    },
+    "c0-camera": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["A camera", "caught it all"],
+        "resalta": 1,
+        "insignia": "The tape"
+      }
+    },
+    "c0-months": {
+      "plantilla": "cifra",
+      "datos": { "valor": 5, "antes": "nearly", "unidad": "months", "rotulo": "to find him", "dibujo": "calendario" }
+    },
+    "c0-route": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-81.5, 32.8], "ancho": 20 }, { "centro": [-86, 24.5], "ancho": 20, "palabra": "plays", "dur": 2.5 }],
+        "ruta": { "puntos": [[-80.84, 35.22], [-83.6, 28.4], [-86.9, 20.45]], "estilo": "discontinua", "movil": "ninguno", "palabra": "getaway", "hasta": "real." },
+        "lugares": [
+          { "texto": "Charlotte", "lugar": [-80.84, 35.22], "tipo": "origen", "lado": "derecha" },
+          { "texto": "Mexico", "lugar": [-86.9, 20.45], "tipo": "destino", "palabra": "real.", "lado": "izquierda" }
+        ]
+      }
+    },
+    "c0-weak": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Not the runner:", "the money left", "and its guards"],
+        "resalta": 2,
+        "insignia": "The weak point",
+        "dibujo": "balanza",
+        "palabra_dibujo": "guard"
+      }
+    },
+    "c0-months-pass": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Weeks, then months",
+        "actual": 1,
+        "palabra_actual": "months.",
+        "hitos": [
+          { "anio": "Oct 5", "texto": "The vault is found empty" },
+          { "anio": "Oct 1997", "texto": "A nationwide FBI manhunt", "palabra": "pass," },
+          { "anio": "Mar 1998", "texto": "The first arrests", "palabra": "months." }
+        ]
+      }
+    },
+    "c0-stayed": {
+      "plantilla": "tablero",
+      "datos": {
+        "personajes": ["chambers", "michelle", "campbell"],
+        "titulo": "The ones who stayed",
+        "palabras": { "personajes": "cash", "titulo": "watching" }
+      }
+    },
+    "c0-question": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["How does he", "end up", "arrested?"],
+        "resalta": 2,
+        "insignia": "The question"
+      }
+    },
+    "c0-house": {
+      "plantilla": "cifra",
+      "datos": { "valor": 635000, "moneda": "$", "rotulo": "One brand-new house" }
+    },
+    "c0-preview": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Six missions ahead",
+        "fichas": [
+          { "texto": "The plan", "dibujo": "documento", "palabra": "plan," },
+          { "texto": "The vault", "dibujo": "moneda", "palabra": "vault," },
+          { "texto": "The night", "dibujo": "reloj", "palabra": "night" },
+          { "texto": "The manhunt", "dibujo": "bandera", "palabra": "manhunt", "resalta": true }
+        ]
+      }
+    },
+    "c0-title": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["The Loomis", "Fargo heist"],
+        "resalta": 1,
+        "insignia": "Getaway Kings"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-hook" },
+    { "id": "f2", "escena": "c0-charlotte", "cortes": [{ "escena": "c0-supervisor", "palabra": 11 }] },
+    { "id": "f3", "escena": "c0-nowall" },
+    { "id": "f4", "escena": "c0-camera", "cortes": [{ "escena": "c0-months", "palabra": 10 }] },
+    { "id": "f5", "escena": "c0-route" },
+    { "id": "f6", "escena": "c0-route", "cortes": [{ "escena": "c0-weak", "palabra": 9 }] },
+    { "id": "f7", "escena": "c0-months-pass", "cortes": [{ "escena": "c0-stayed", "palabra": 10 }] },
+    { "id": "f8", "escena": "c0-question", "cortes": [{ "escena": "c0-house", "palabra": 13 }] },
+    { "id": "f9", "escena": "c0-preview" },
+    { "id": "f10", "escena": "c0-title" }
+  ]
+}

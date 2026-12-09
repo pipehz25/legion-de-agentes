@@ -1,0 +1,128 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-ghantt": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "ghantt",
+        "anios": "Age 28",
+        "rol": "Former driver, now vault supervisor",
+        "palabra_anios": "twenty-eight,",
+        "palabra_rol": "supervisor"
+      }
+    },
+    "c2-career": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "From driver to vault supervisor",
+        "actual": 1,
+        "palabra_actual": "runs",
+        "hitos": [
+          { "anio": "Driver", "texto": "Drove the company's trucks", "palabra": "driven" },
+          { "anio": "Promoted", "texto": "Now he runs the vault", "palabra": "runs" },
+          { "anio": "Trusted", "texto": "Access, a title and the company's trust", "palabra": "access," }
+        ]
+      }
+    },
+    "c2-threat": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Nothing about", "him looks like", "a threat"],
+        "resalta": 2,
+        "insignia": "Exactly the point"
+      }
+    },
+    "c2-around": {
+      "plantilla": "tablero",
+      "datos": {
+        "personajes": ["campbell", "chambers", "michelle"],
+        "titulo": "Around him: three more",
+        "palabras": { "personajes": "Kelly", "titulo": "Around" }
+      }
+    },
+    "c2-duo": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "ghantt", "rol": "The access", "expresion": "serio" },
+        "derecha": { "personaje": "chambers", "rol": "The idea", "expresion": "astuto" }
+      }
+    },
+    "c2-poor": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Very little", "money"],
+        "resalta": 1,
+        "insignia": "Remember this",
+        "dibujo": "moneda",
+        "palabra_dibujo": "little"
+      }
+    },
+    "c2-plan": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The plan",
+        "fichas": [
+          { "texto": "Ghantt takes the cash", "dibujo": "moneda", "palabra": "takes" },
+          { "texto": "He leaves the country", "dibujo": "bandera", "palabra": "leaves", "resalta": true }
+        ]
+      }
+    },
+    "c2-hold": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Keep it safe", "palabra": "keep" },
+          { "texto": "Send some", "palabra": "send" },
+          { "texto": "Split later", "palabra": "split" }
+        ]
+      }
+    },
+    "c2-behind": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["The fortune", "stays behind"],
+        "resalta": 1,
+        "insignia": "In other people's hands"
+      }
+    },
+    "c2-four": {
+      "plantilla": "cifra",
+      "datos": { "valor": 4, "unidad": "people", "rotulo": "who had to stay patient" }
+    },
+    "c2-title": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["A supervisor is", "who the system", "believes"],
+        "resalta": 2,
+        "insignia": "Think about the title",
+        "dibujo": "balanza",
+        "palabra_dibujo": "believe."
+      }
+    },
+    "c2-after": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "One night, then months",
+        "actual": 1,
+        "palabra_actual": "months,",
+        "hitos": [
+          { "anio": "Oct 1997", "texto": "The robbery: one night", "palabra": "night." },
+          { "anio": "Months", "texto": "The wait: where it went wrong", "palabra": "months," },
+          { "anio": "Mar 1998", "texto": "The arrests", "palabra": "right." }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f20", "escena": "c2-ghantt" },
+    { "id": "f21", "escena": "c2-career" },
+    { "id": "f22", "escena": "c2-threat" },
+    { "id": "f23", "escena": "c2-around" },
+    { "id": "f24", "escena": "c2-duo" },
+    { "id": "f25", "escena": "c2-poor" },
+    { "id": "f26", "escena": "c2-plan", "cortes": [{ "escena": "c2-hold", "palabra": 12 }] },
+    { "id": "f27", "escena": "c2-behind", "cortes": [{ "escena": "c2-four", "palabra": 16 }] },
+    { "id": "f28", "escena": "c2-title" },
+    { "id": "f29", "escena": "c2-after" }
+  ]
+}

@@ -1014,7 +1014,7 @@ export const TEMAS = {
       "--espaciado-titulo": "0.01em",
       "--fuente-texto": '"Outfit", sans-serif',
       "--peso-texto": "600",
-      "--fuente-cifra": '"Chakra Petch", "Share Tech Mono", monospace',
+      "--fuente-cifra": '"Chakra Petch", monospace',
       "--fuente-sub": '"Outfit", sans-serif',
       "--peso-sub": "800",
       "--sub-tinta": "#ffffff",
