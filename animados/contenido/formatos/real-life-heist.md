@@ -403,7 +403,13 @@ Razones:
 - trae a gente que busca gameplay y se va enseguida, y eso hunde la retención;
 - un metadato engañoso es motivo de `HOLD_MISLEADING_METADATA` (§14.4).
 
-**Miniatura** (`miniatura.escena`, normalmente el cuadro 0 o una escena de c5):
+**Miniatura (desde el 2026-12-09):** se hace con la plantilla del canal, no con `miniatura.escena`. La miniatura sacada de una escena salió floja en Loomis Fargo: el texto quedaba encima de la cifra de la escena y competía con ella.
+- **Plantilla:** `animados/marca/canal.html?canal=getaway-kings&pieza=miniatura&l1=…&l2=…&sello=…&estrellas=…&dato=…`, con Chrome sin ventana a 1280×720 (`animados/GUIA.md`, «Piezas de la marca»).
+- **Archivo:** se guarda como `miniatura-gk.jpg` y `youtube.json` apunta a ese archivo.
+- **Textos:** `l1` es la cifra (blanco neón), `l2` son 2 o 3 palabras (dorado), y van con el sello del veredicto y la píldora del lugar y el año. Complementa el título: no lo repite.
+- **Ejemplo (Loomis Fargo):** «$17 MILLION / ONE NIGHT» con el sello BUSTED, 5 estrellas y «CHARLOTTE · 1997».
+
+Lo que sigue vale para el contenido de la miniatura, con cualquiera de las dos formas:
 - **Fondo:** noche neón con la franja de atardecer.
 - **A un lado**, la silueta o el personaje dibujado (nunca su cara real) o el objeto del golpe: el furgón, la bóveda, la escalera del jet.
 - **Arriba a la derecha**, el medidor con las estrellas que llegó a tener el caso.
@@ -456,6 +462,14 @@ Razones:
 - [ ] Hay una escena nueva cada 4 a 6 s, de 15 a 25 efectos, y la paleta es distinta de la del video anterior del canal.
 - [ ] Las capturas están revisadas y una persona oye el MP4 (también la pronunciación en inglés) antes del paquete `youtube <id>`.
 
+**Aprendido con los dos primeros (Loomis Fargo y Bonnie and Clyde, 2026-12-09):**
+- **Fuentes de lo que se ve:** los agentes de escenas ponen en pantalla datos que la voz no dice, como fechas, pueblos, edades o «$1,500 per job». El guion trae en `fuentes` desde el principio cada lugar, fecha y cifra que pueda salir en un minimapa o una ficha. Lo que se agregue en escenas se anota en el informe, y el paquete de YouTube le busca fuente.
+- **Efectos:** `sonido.efectos` solo lleva ids de `animados/sonidos/catalogo.json`. «motor» no existe, y se omitía sin avisar.
+- **Muertes:** en las escenas de muertes va `hud: false` (sin medidor ni estrellas), sin armas ni cuerpos. No se sube una estrella en una frase con el HUD apagado, porque no se ve.
+- **Minimapa:** con zoom cerrado (un condado o un pueblo), el fondo casi no muestra tierra. Hay que preferir la vista de estado o de región con el pin, o subir el contraste de la tierra en la plantilla (pendiente).
+- **Disco:** cada largo necesita unos 3 GB libres en C: para los renders de prueba y el final. Con menos, los renders abortan (ENOSPC). Antes de un lote se borran las copias `-tmp-*` y el historial de HyperFrames de esas copias (`~/.cache/hyperframes/history`, carpetas cuyo `project.json` apunta a una copia que ya no existe).
+- **Subida:** `publicar.ps1` solo sube archivos de su espacio. El MP4 va a `espacios/gta/salidas/narrador/<id>/` de la copia gta como enlace duro (no ocupa disco), y el envío, a `espacios/gta/datos/publicador/envios/<id>__youtube.json`. Ese envío es el `youtube.json` con `archivo` y `miniatura` relativos a la copia. Después se corre `subir` y luego `completar`, que pone la miniatura cuando YouTube termina de procesar. Queda privado hasta el visto bueno de Santiago.
+
 ## 10. Instrucciones recibidas
 
 | Fecha | De | Instrucción (literal) | Dónde quedó |
@@ -463,4 +477,5 @@ Razones:
 | 2026-12-09 | santiago | «podemos hacer estos canales como los de robos y atracos famosos de la historia y logrando como ponerlo similar a gta 6 / si por favor empieza y subámoslo con la estrategia que ya tenemos en github, paso a paso, creando títulos llamativos, creando banners llamativos también» | §1, §5, §7 y `docs/canales/getaway-kings.md` |
 | 2026-12-09 | santiago | «El canal Getaway Kings pasa a ser un canal de robos y atracos reales famosos, en inglés para EE. UU., con estética inspirada en GTA 6 (D-31). Misma receta que enc-robos-famosos (robo-con-mecanismo: el lugar imposible, la fachada, cómo vencieron la barrera, el golpe, la huida y el detalle que los delató), adaptada al público de EE. UU. y a la estética: neón de atardecer de Miami, contador de estrellas de búsqueda que sube cuando la policía se acerca, ruta de escape en un minimapa, carteles de misión por capítulo y un final tipo BUSTED cuando los atrapan. Nada de logos, tipografías ni arte de Rockstar; no se dice que es GTA (la comparación solo como gancho honesto); se cuenta qué pasó y cómo los atraparon, nunca cómo repetirlo. Largos horizontales y 4 o 5 Shorts de cada uno. Títulos y miniaturas llamativos, y logo y banner del canal llamativos, dibujados con nuestro motor. Primer caso propuesto: Bonnie and Clyde; después Amberes 2003, Loomis Fargo 1997, Fortaleza 2005 y D. B. Cooper. La voz en inglés se elige con Santiago antes de gastar.» | Cabecera, §1, §2 (comparación honesta), §3 (estructura y línea roja), §5 (tema `leonida`, HUD, minimapa, misión, veredicto), §6 (voz por elegir), §7, §8, y los temas de `enc-getaway-kings` |
 | 2026-12-09 | santiago | «usas las tres y combinalas» | Cabecera (`voz`) y §6: se alternan verdict, maven y phil-o, un video cada una |
+| 2026-12-09 | santiago | «empieza a hacer todos los videos, por ejemplo si hacemos 5 videos, subamos uno por día» | Se producen los 5 temas seguidos. Cada uno se sube privado en cuanto está listo, y se programan de a uno por día, después del visto bueno (§9, «Subida») |
 | 2026-12-09 | orquestador de /encargo | «Duración y medidas: pensadas para monetizar, de 10 a 14 min, con capítulos de misión. […] Puede usar la palabra «GTA» solo si es una comparación honesta, y nunca como clickbait engañoso (manual de YouTube §9). […] Lo que nunca se hace: nada de Rockstar, nada de enseñar a robar y nada de violencia gráfica.» | Cabecera (`duracion`), §3, §7 («GTA»), §8 |

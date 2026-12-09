@@ -1,0 +1,152 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-joplin": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          { "centro": [-94.5, 37.0], "ancho": 10 },
+          { "centro": [-94.51, 37.08], "ancho": 1.6, "palabra": "Joplin,", "dur": 2 }
+        ],
+        "lugares": [
+          { "texto": "Joplin, Missouri", "lugar": [-94.513, 37.084], "tipo": "punto", "palabra": "garage" }
+        ],
+        "panel": { "titulo": "Joplin hideout", "filas": [{ "etiqueta": "Stay", "valor": "2 weeks", "palabra": "two" }] }
+      }
+    },
+    "c4-policia": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["POLICE AT THE", "GARAGE APARTMENT"],
+        "resalta": 1,
+        "calendario": { "arriba": "April", "numero": "13", "abajo": "1933", "lado": "derecha", "palabra": "April" }
+      }
+    },
+    "c4-dos": {
+      "plantilla": "cifra",
+      "datos": { "valor": 2, "unidad": "lawmen", "rotulo": "killed. The gang escapes.", "palabra": "Two", "hud": false }
+    },
+    "c4-prisa": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["THEY LEFT IT ALL", "BEHIND"], "resalta": 1, "insignia": "IN A HURRY" }
+    },
+    "c4-camara": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "CAMERA + FILM", "rotulo": "Rolls of undeveloped film, left behind" }
+    },
+    "c4-globe": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE JOPLIN GLOBE", "DEVELOPS THE FILM"],
+        "resalta": 1,
+        "insignia": "A LOCAL PAPER",
+        "calendario": { "arriba": "After", "numero": "2", "abajo": "days", "lado": "derecha", "palabra": "Two" }
+      }
+    },
+    "c4-pareja": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "clyde", "nombre": "Clyde Barrow", "rol": "Posing next to a Ford", "pose": "brazos-cruzados", "expresion": "astuto" },
+        "derecha": { "personaje": "bonnie", "nombre": "Bonnie Parker", "rol": "Cigar between her teeth", "pose": "neutral", "expresion": "astuto" }
+      }
+    },
+    "c4-cable": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-95.5, 38.5], "ancho": 40 }],
+        "ruta": {
+          "puntos": [[-94.51, 37.08], [-76.0, 40.0]],
+          "estilo": "aerea",
+          "movil": "ninguno",
+          "palabra": "carry",
+          "hasta": "country"
+        },
+        "lugares": [
+          { "texto": "Joplin", "lugar": [-94.51, 37.08], "tipo": "origen", "palabra": "wire" },
+          { "texto": "Newspapers nationwide", "lugar": [-76.0, 40.0], "tipo": "destino", "lado": "izquierda", "palabra": "country" }
+        ]
+      }
+    },
+    "c4-pbs": {
+      "plantilla": "cita",
+      "datos": {
+        "texto": "The photographs brought the pair national attention",
+        "autor": "PBS American Experience",
+        "fuente": "Paraphrased from PBS"
+      }
+    },
+    "c4-caras": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "BEFORE AND NOW",
+        "fichas": [
+          { "texto": "Local crime reports", "dibujo": "documento", "palabra": "pile" },
+          { "texto": "Faces and a story", "dibujo": "pluma", "palabra": "faces", "resalta": true }
+        ]
+      }
+    },
+    "c4-pregunta": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["DOES FAME MAKE A", "FUGITIVE EASIER", "TO CATCH?"], "resalta": 2, "insignia": "QUICK QUESTION" }
+    },
+    "c4-esconder": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "OR HIDE?", "rotulo": "Make a guess" }
+    },
+    "c4-ambas": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "THE ANSWER IS BOTH",
+        "fichas": [
+          { "texto": "Everyone knows the faces", "dibujo": "bandera", "palabra": "faces" },
+          { "texto": "Police know who to find", "dibujo": "balanza", "palabra": "police", "resalta": true }
+        ]
+      }
+    },
+    "c4-personajes": {
+      "plantilla": "tablero",
+      "datos": {
+        "personajes": ["clyde", "bonnie"],
+        "titulo": "CHARACTERS IN A STORY",
+        "palabras": { "personajes": "But", "titulo": "characters" }
+      }
+    },
+    "c4-leyenda": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["THE LEGEND GROWS", "FASTER THAN", "THE FACTS"], "resalta": 2 }
+    },
+    "c4-no-muestran": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "NOT SHOWN", "rotulo": "The cars, the cash, the dead", "hud": false }
+    },
+    "c4-foto": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["THE LEGEND IS A", "FRAMED PHOTO"], "resalta": 1 }
+    },
+    "c4-realidad": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Stolen car", "palabra": "stolen" },
+          { "texto": "Few dollars", "palabra": "dollars" },
+          { "texto": "Looking back", "palabra": "looking" }
+        ]
+      }
+    },
+    "c4-caza": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["WHO IS", "HUNTING THEM?"], "resalta": 1, "todo_al_inicio": true }
+    }
+  },
+  "frases": [
+    { "id": "f33", "escena": "c4-joplin" },
+    { "id": "f34", "escena": "c4-policia", "cortes": [{ "escena": "c4-dos", "palabra": 15 }] },
+    { "id": "f35", "escena": "c4-prisa", "cortes": [{ "escena": "c4-camara", "palabra": 8 }] },
+    { "id": "f36", "escena": "c4-globe", "cortes": [{ "escena": "c4-pareja", "palabra": 16 }] },
+    { "id": "f37", "escena": "c4-cable", "cortes": [{ "escena": "c4-pbs", "palabra": 9 }, { "escena": "c4-caras", "palabra": 19 }] },
+    { "id": "f38", "escena": "c4-pregunta", "cortes": [{ "escena": "c4-esconder", "palabra": 10 }] },
+    { "id": "f39", "escena": "c4-ambas", "cortes": [{ "escena": "c4-personajes", "palabra": 17 }, { "escena": "c4-leyenda", "palabra": 29 }] },
+    { "id": "f40", "escena": "c4-no-muestran", "cortes": [{ "escena": "c4-foto", "palabra": 13 }, { "escena": "c4-realidad", "palabra": 20 }] },
+    { "id": "f41", "escena": "c4-caza" }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-por-que": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "WHY?", "rotulo": "Why couldn't the police just catch them?" }
+    },
+    "c3-linea-mapa": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          { "centro": [-96.5, 34.5], "ancho": 12 },
+          { "centro": [-97.0, 33.9], "ancho": 5, "palabra": "line", "dur": 1.5 }
+        ],
+        "lugares": [
+          { "texto": "Oklahoma", "lugar": [-98.6, 35.9], "tipo": "punto", "en": 0.1 },
+          { "texto": "Texas", "lugar": [-98.6, 32.6], "tipo": "punto", "en": 0.1 },
+          { "texto": "State line", "lugar": [-97.0, 33.9], "tipo": "punto", "palabra": "line" }
+        ]
+      }
+    },
+    "c3-condado": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "sheriff", "nombre": "County sheriff", "rol": "Power ends at the county line", "pose": "senalar", "expresion": "neutral" },
+        "derecha": { "personaje": "agente", "nombre": "State officer", "rol": "Power ends at the state line", "pose": "senalar", "expresion": "serio" }
+      }
+    },
+    "c3-cruzar": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["CROSS THE LINE,", "SOMEBODY ELSE'S", "PROBLEM"], "resalta": 2 }
+    },
+    "c3-federal": {
+      "plantilla": "personaje",
+      "datos": { "personaje": "agente", "nombre": "Federal agents", "pose": "brazos-cruzados", "expresion": "pensativo", "anios": "1930s", "rol": "Not much help either" }
+    },
+    "c3-sin-poder": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "THE FBI HAS SAID",
+        "fichas": [
+          { "texto": "No federal authority", "dibujo": "balanza", "palabra": "lacked" },
+          { "texto": "Only local crimes", "dibujo": "documento", "palabra": "local", "resalta": true }
+        ]
+      }
+    },
+    "c3-gasolinera": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["A GAS STATION", "ROBBERY WAS", "A LOCAL CRIME"], "resalta": 2 }
+    },
+    "c3-condado-ford": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-96.9, 33.2], "ancho": 2.4 }],
+        "ruta": {
+          "puntos": [[-97.4, 33.2], [-96.4, 33.2]],
+          "estilo": "solida",
+          "movil": "carro",
+          "palabra": "fast",
+          "hasta": "start"
+        },
+        "lugares": [
+          { "texto": "Home county", "lugar": [-97.4, 33.2], "tipo": "origen" },
+          { "texto": "County line", "lugar": [-96.9, 33.2], "tipo": "punto", "lado": "arriba", "palabra": "county" },
+          { "texto": "Next county", "lugar": [-96.4, 33.2], "tipo": "destino", "palabra": "head" }
+        ]
+      }
+    },
+    "c3-adivina": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["GUESS BEFORE", "I TELL YOU"], "resalta": 1, "insignia": "THE BIGGEST SCORE" }
+    },
+    "c3-apuestas": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "WHAT'S YOUR GUESS?",
+        "cifras": [
+          { "valor": 100000, "moneda": "$", "rotulo": "Guess one", "palabra": "hundred" },
+          { "valor": 50000, "moneda": "$", "rotulo": "Guess two", "palabra": "fifty" }
+        ]
+      }
+    },
+    "c3-piensa": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["THINK", "ABOUT IT"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "Think" }
+    },
+    "c3-real": {
+      "plantilla": "cifra",
+      "datos": { "valor": 1500, "moneda": "$", "antes": "no more than about", "rotulo": "the most, by most estimates", "dibujo": "balanza" }
+    },
+    "c3-cajon": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["NOT A VAULT.", "A CASH DRAWER."], "resalta": 1 }
+    },
+    "c3-sheriff-local": {
+      "plantilla": "personaje",
+      "datos": { "personaje": "sheriff", "nombre": "Small-town sheriff", "pose": "neutral", "expresion": "pensativo", "anios": "1930s", "rol": "To him, it looks like a local problem" }
+    },
+    "c3-reporte": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "ONE MORE REPORT",
+        "fichas": [
+          { "texto": "A local problem", "dibujo": "balanza", "palabra": "looks" },
+          { "texto": "One more desk", "dibujo": "documento", "palabra": "report", "resalta": true }
+        ]
+      }
+    },
+    "c3-nadie": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          { "centro": [-97.3, 35.4], "ancho": 12 },
+          { "centro": [-97.3, 35.4], "ancho": 16, "palabra": "whole", "dur": 1.5 }
+        ],
+        "lugares": [
+          { "texto": "Dallas", "lugar": [-96.8, 32.78], "tipo": "punto", "en": 0.1 },
+          { "texto": "Wellington, TX", "lugar": [-100.21, 34.86], "tipo": "punto", "en": 0.3 },
+          { "texto": "Joplin, MO", "lugar": [-94.51, 37.08], "tipo": "punto", "en": 0.5 }
+        ]
+      }
+    },
+    "c3-una-via": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["ONE WAY IN", "FOR FEDERAL AGENTS"], "resalta": 1, "insignia": "A FEDERAL LAW" }
+    },
+    "c3-cadena": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Stolen car", "palabra": "stolen" },
+          { "texto": "State line", "palabra": "state" },
+          { "texto": "Federal law", "palabra": "Clyde's" }
+        ]
+      }
+    },
+    "c3-recuerda": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["REMEMBER", "THAT LAW"], "resalta": 1, "insignia": "THE THREAD" }
+    },
+    "c3-agente": {
+      "plantilla": "personaje",
+      "datos": { "personaje": "agente", "nombre": "Federal agent", "pose": "senalar", "expresion": "serio", "anios": "Later on", "rol": "Eventually pulled into the story" }
+    },
+    "c3-puerta": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["EVERY STATE LINE", "A DOOR CLOSING", "BEHIND THEM"], "resalta": 2, "todo_al_inicio": true }
+    }
+  },
+  "frases": [
+    { "id": "f24", "escena": "c3-por-que", "cortes": [{ "escena": "c3-linea-mapa", "palabra": 12 }] },
+    { "id": "f25", "escena": "c3-condado", "cortes": [{ "escena": "c3-cruzar", "palabra": 22 }] },
+    { "id": "f26", "escena": "c3-federal", "cortes": [{ "escena": "c3-sin-poder", "palabra": 12 }, { "escena": "c3-gasolinera", "palabra": 26 }] },
+    { "id": "f27", "escena": "c3-condado-ford" },
+    { "id": "f28", "escena": "c3-adivina", "cortes": [{ "escena": "c3-apuestas", "palabra": 17 }, { "escena": "c3-piensa", "palabra": 23 }] },
+    { "id": "f29", "escena": "c3-real", "cortes": [{ "escena": "c3-cajon", "palabra": 10 }] },
+    { "id": "f30", "escena": "c3-sheriff-local", "cortes": [{ "escena": "c3-reporte", "palabra": 14 }, { "escena": "c3-nadie", "palabra": 30 }] },
+    { "id": "f31", "escena": "c3-una-via", "cortes": [{ "escena": "c3-cadena", "palabra": 16 }] },
+    { "id": "f32", "escena": "c3-recuerda", "cortes": [{ "escena": "c3-agente", "palabra": 10 }, { "escena": "c3-puerta", "palabra": 17 }] }
+  ]
+}
