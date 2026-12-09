@@ -1,0 +1,24 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-grieta": { "plantilla": "titular", "datos": { "lineas": ["Dentro de", "la grieta"], "resalta": 1, "dibujo": "montana", "lado_dibujo": "derecha", "palabra_dibujo": "grieta," } },
+    "c4-pensar": { "plantilla": "personaje", "datos": { "personaje": "simpson", "pose": "pensar", "expresion": "pensativo", "anios": "Unos 25 años", "rol": "Alpinista, solo en la grieta, sin poder subir", "palabra_anios": "Simpson", "palabra_rol": "subir." } },
+    "c4-bajar": { "plantilla": "fichas", "datos": { "titulo": "Una decisión al revés", "fichas": [ { "texto": "Bajar más hondo", "dibujo": "draga", "palabra": "bajar", "resalta": true }, { "texto": "A ciegas", "dibujo": "montana", "palabra": "ciegas," } ] } },
+    "c4-paso": { "plantilla": "titular", "datos": { "lineas": ["La encontró:", "un paso al glaciar"], "resalta": 1, "dibujo": "montana", "lado_dibujo": "izquierda", "palabra_dibujo": "paso" } },
+    "c4-lejos": { "plantilla": "recorte", "datos": { "foto": "File:Siula Grande 072330032013.jpg", "pie": "El Siula Grande visto desde Queropalca (2013)", "insignia": "A kilómetros", "titulo": "Lejos del campamento", "texto": "No podía caminar y nadie sabía que seguía vivo", "lado": "izquierda", "palabras": { "titulo": "campamento", "texto": "caminar" } } },
+    "c4-adivina": { "plantilla": "titular", "datos": { "lineas": ["¿Cuánto tardó", "en llegar?"], "resalta": 1, "todo_al_inicio": true, "insignia": "Adivina antes de que lo diga" } },
+    "c4-opciones": { "plantilla": "fichas", "datos": { "titulo": "¿Cuánto tardó?", "fichas": [ { "texto": "Un día", "dibujo": "reloj", "palabra": "Un" }, { "texto": "Tres días", "dibujo": "calendario", "palabra": "tres" }, { "texto": "Diez días", "dibujo": "calendario", "palabra": "diez?" } ] } },
+    "c4-tres": { "plantilla": "cifra", "datos": { "valor": 3, "antes": "unos", "unidad": "días", "rotulo": "arrastrándose y saltando con una pierna", "dibujo": "calendario", "palabra": "tres", "palabra_rotulo": "arrastrándose" } },
+    "c4-sin": { "plantilla": "titular", "datos": { "lineas": ["Sin comida y", "casi sin agua"], "resalta": 1 } },
+    "c4-rocas": { "plantilla": "fichas", "datos": { "titulo": "Rumbo al campamento", "fichas": [ { "texto": "Entre rocas", "dibujo": "derrumbe", "palabra": "rocas" }, { "texto": "Y hielo", "dibujo": "montana", "palabra": "hielo," }, { "texto": "No se detuvo", "dibujo": "reloj", "palabra": "débil,", "resalta": true } ] } },
+    "c4-llego": { "plantilla": "titular", "datos": { "lineas": ["Llegó al", "campamento"], "resalta": 1, "dibujo": "bandera", "lado_dibujo": "derecha", "palabra_dibujo": "campamento." } }
+  },
+  "frases": [
+    { "id": "f22", "escena": "c4-grieta", "cortes": [ { "escena": "c4-pensar", "palabra": 8 }, { "escena": "c4-bajar", "palabra": 16 } ] },
+    { "id": "f23", "escena": "c4-paso" },
+    { "id": "f24", "escena": "c4-lejos" },
+    { "id": "f25", "escena": "c4-adivina", "cortes": [ { "escena": "c4-opciones", "palabra": 10 } ] },
+    { "id": "f26", "escena": "c4-tres", "cortes": [ { "escena": "c4-sin", "palabra": 11 } ] },
+    { "id": "f27", "escena": "c4-rocas", "cortes": [ { "escena": "c4-llego", "palabra": 11 } ] }
+  ]
+}

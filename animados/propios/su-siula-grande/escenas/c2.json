@@ -1,0 +1,104 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-pierna": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "simpson",
+        "pose": "neutral",
+        "expresion": "serio",
+        "anios": "Pierna rota",
+        "rol": "Cayó desde un escalón de hielo",
+        "palabra_anios": "pierna",
+        "palabra_rol": "cayó"
+      }
+    },
+    "c2-lejos": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Cordillera Huayhuash from space.jpg",
+        "pie": "La cordillera Huayhuash desde el espacio (NASA)",
+        "insignia": "Perú",
+        "titulo": "Lejos de todo",
+        "texto": "Muy alto y sin nadie más",
+        "lado": "derecha",
+        "marca": { "x": 0.5, "y": 0.5, "r": 0.16, "palabra": "montaña" },
+        "palabras": { "titulo": "lejos", "texto": "sin" }
+      }
+    },
+    "c2-lesion": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Allá arriba,", "una lesión así"],
+        "todo_al_inicio": true,
+        "resalta": 1,
+        "dibujo": "montana",
+        "palabra_dibujo": "allá"
+      }
+    },
+    "c2-pareja": {
+      "plantilla": "tablero",
+      "datos": {
+        "personajes": [{ "personaje": "yates", "rol": "Alpinista" }, { "personaje": "simpson", "rol": "Alpinista" }],
+        "titulo": "No lo dejó atrás",
+        "palabras": { "personajes": "Yates", "titulo": "dejó" }
+      }
+    },
+    "c2-horas": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Horas bajando",
+        "fichas": [
+          { "texto": "En plena tormenta", "dibujo": "lluvia", "en": 0.05, "resalta": true },
+          { "texto": "Un tramo tras otro", "dibujo": "montana", "palabra": "tramo" }
+        ]
+      }
+    },
+    "c2-decision": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Primera decisión:", "no separarse"],
+        "resalta": 1,
+        "calendario": { "arriba": "Decisión", "numero": "1", "abajo": "de 3", "lado": "derecha", "palabra": "primera" }
+      }
+    },
+    "c2-riesgo": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Uno cae", "palabra": "caía" },
+          { "texto": "Arrastra", "palabra": "arrastrar" },
+          { "texto": "Al otro", "palabra": "otro." }
+        ]
+      }
+    },
+    "c2-cientos": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "Cientos",
+        "unidad": "de metros",
+        "rotulo": "poco a poco, entre viento y nieve",
+        "dibujo": "montana"
+      }
+    },
+    "c2-noche": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Esa noche",
+        "fichas": [
+          { "texto": "Llegó la noche", "dibujo": "reloj", "en": 0.05 },
+          { "texto": "Casi no se veía nada", "dibujo": "montana", "palabra": "veía" },
+          { "texto": "La tormenta no paraba", "dibujo": "lluvia", "palabra": "tormenta", "resalta": true }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f11", "escena": "c2-pierna" },
+    { "id": "f12", "escena": "c2-lejos", "cortes": [{ "escena": "c2-lesion", "palabra": 13 }] },
+    { "id": "f13", "escena": "c2-pareja", "cortes": [{ "escena": "c2-horas", "palabra": 10 }] },
+    { "id": "f14", "escena": "c2-decision" },
+    { "id": "f15", "escena": "c2-riesgo", "cortes": [{ "escena": "c2-cientos", "palabra": 15 }] },
+    { "id": "f16", "escena": "c2-noche" }
+  ]
+}

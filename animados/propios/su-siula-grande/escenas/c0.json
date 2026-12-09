@@ -1,0 +1,84 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-peru": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [
+          { "centro": [-76, -11], "ancho": 40 }
+        ],
+        "rotulos": [
+          { "texto": "Océano Pacífico", "lugar": [-84, -14], "estilo": "mar", "tam": 34, "en": 0 },
+          { "texto": "Perú", "lugar": [-74, -9], "estilo": "pais", "tam": 52, "palabra": "Perú," }
+        ],
+        "marcas": [
+          { "texto": "Los Andes", "lugar": [-75.9, -10.3], "lado": "izquierda", "tam": 34, "palabra": "Andes" }
+        ],
+        "cartela": { "titulo": "Perú, 1985", "sub": "Los Andes, en plena tormenta", "palabra": "Andes" }
+      }
+    },
+    "c0-pareja": {
+      "plantilla": "tablero",
+      "datos": {
+        "personajes": [{ "personaje": "simpson", "rol": "Alpinista" }, { "personaje": "yates", "rol": "Alpinista" }],
+        "titulo": "Atados a la misma cuerda",
+        "palabras": { "personajes": "Joe", "titulo": "atados" }
+      }
+    },
+    "c0-dos": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "yates", "rol": "Arriba: la nieve empieza a ceder", "expresion": "serio" },
+        "derecha": { "personaje": "simpson", "rol": "Cuelga en el vacío, no puede subir", "expresion": "sorprendido" }
+      }
+    },
+    "c0-yates": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "yates",
+        "pose": "pensar",
+        "expresion": "pensativo",
+        "anios": "Arriba",
+        "rol": "No ve ni oye a su compañero",
+        "palabra_anios": "Ponte",
+        "palabra_rol": "sin"
+      }
+    },
+    "c0-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Qué harías", "tú?"],
+        "resalta": 1,
+        "dibujo": "balanza",
+        "palabra_dibujo": "harías"
+      }
+    },
+    "c0-libro": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Joe Simpson - 2013.jpg",
+        "pie": "Joe Simpson firmando su libro (2013)",
+        "insignia": "Libro, 1988",
+        "titulo": "Contada por ellos",
+        "texto": "Libros, entrevistas y una película",
+        "lado": "izquierda",
+        "palabras": { "titulo": "contado", "texto": "libros," }
+      }
+    },
+    "c0-no-manual": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Lo que pasó,", "no cómo se escala"],
+        "resalta": 1,
+        "dibujo": "montana",
+        "palabra_dibujo": "pasó,"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-peru", "cortes": [{ "escena": "c0-pareja", "palabra": 8 }] },
+    { "id": "f2", "escena": "c0-dos" },
+    { "id": "f3", "escena": "c0-yates", "cortes": [{ "escena": "c0-pregunta", "palabra": 13 }] },
+    { "id": "f4", "escena": "c0-libro", "cortes": [{ "escena": "c0-no-manual", "palabra": 13 }] }
+  ]
+}

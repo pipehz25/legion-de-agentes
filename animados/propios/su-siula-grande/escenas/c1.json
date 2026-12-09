@@ -1,0 +1,120 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-siula": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Siula Grande 072330032013.jpg",
+        "pie": "El Siula Grande desde Queropalca (2013)",
+        "insignia": "Perú",
+        "titulo": "Siula Grande",
+        "texto": "Cordillera Huayhuash",
+        "lado": "derecha",
+        "palabras": { "titulo": "Siula", "texto": "Huayhuash," }
+      }
+    },
+    "c1-huayhuash": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [
+          { "centro": [-76.9, -10.3], "ancho": 9 }
+        ],
+        "rotulos": [
+          { "texto": "Andes del Perú", "lugar": [-77.6, -9.8], "estilo": "titulo", "tam": 38, "palabra": "Andes" }
+        ],
+        "marcas": [
+          { "texto": "Siula Grande", "lugar": [-76.89, -10.27], "lado": "derecha", "tam": 34, "en": 0.05 }
+        ],
+        "cartela": { "titulo": "Cordillera Huayhuash", "sub": "Picos nevados, glaciares y lagunas", "palabra": "picos" }
+      }
+    },
+    "c1-cuanto": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Cuántos metros", "mide?"],
+        "resalta": 1,
+        "dibujo": "montana",
+        "palabra_dibujo": "metros"
+      }
+    },
+    "c1-alturas": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Altura sobre el nivel del mar",
+        "cifras": [
+          { "valor": 6344, "unidad": "m", "rotulo": "Siula Grande", "en": 0.02, "resalta": true },
+          { "valor": 5895, "unidad": "m", "rotulo": "Kilimanjaro (África)", "palabra": "África" },
+          { "valor": 5642, "unidad": "m", "rotulo": "Elbrus (Europa)", "palabra": "Europa." }
+        ],
+        "barras": true
+      }
+    },
+    "c1-cara-oeste": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Siula Grande West Face.jpg",
+        "pie": "La cara oeste del Siula Grande",
+        "insignia": "1985",
+        "titulo": "La cara oeste",
+        "texto": "Una pared de hielo y nieve",
+        "lado": "izquierda",
+        "palabras": { "titulo": "cara", "texto": "pared" }
+      }
+    },
+    "c1-primera": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Una pared que", "nadie escaló antes"],
+        "resalta": 1,
+        "dibujo": "montana",
+        "palabra_dibujo": "nadie"
+      }
+    },
+    "c1-edades": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "simpson", "rol": "Unos 25 años", "expresion": "serio", "pose": "brazos-cruzados" },
+        "derecha": { "personaje": "yates", "rol": "Unos 21 años", "expresion": "sonrisa" }
+      }
+    },
+    "c1-campamento": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Campamento base,", "al pie del Siula"],
+        "resalta": 0,
+        "dibujo": "bandera",
+        "palabra_dibujo": "campamento"
+      }
+    },
+    "c1-hawking": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "hawking",
+        "pose": "neutral",
+        "expresion": "neutral",
+        "anios": "Abajo",
+        "rol": "Compañero de viaje que no escalaba",
+        "palabra_anios": "Él",
+        "palabra_rol": "compañero"
+      }
+    },
+    "c1-bajar": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Habían logrado lo más difícil",
+        "fichas": [
+          { "texto": "Ahora tocaba bajar", "dibujo": "montana", "en": 0.05 },
+          { "texto": "El tiempo empeoraba", "dibujo": "lluvia", "palabra": "tiempo", "resalta": true }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-siula", "cortes": [{ "escena": "c1-huayhuash", "palabra": 11 }] },
+    { "id": "f6", "escena": "c1-cuanto" },
+    { "id": "f7", "escena": "c1-alturas" },
+    { "id": "f8", "escena": "c1-cara-oeste", "cortes": [{ "escena": "c1-primera", "palabra": 10 }, { "escena": "c1-edades", "palabra": 21 }] },
+    { "id": "f9", "escena": "c1-campamento", "cortes": [{ "escena": "c1-hawking", "palabra": 11 }] },
+    { "id": "f10", "escena": "c1-bajar" }
+  ]
+}

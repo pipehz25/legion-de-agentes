@@ -1,0 +1,107 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-precipicio": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Sin saberlo,", "un precipicio"],
+        "resalta": 1,
+        "dibujo": "derrumbe",
+        "palabra_dibujo": "precipicio."
+      }
+    },
+    "c3-colgando": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "simpson",
+        "pose": "neutral",
+        "expresion": "sorprendido",
+        "anios": "Colgando",
+        "rol": "En el vacío, sin poder subir",
+        "palabra_anios": "colgando",
+        "palabra_rol": "vacío,"
+      }
+    },
+    "c3-yates": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "yates",
+        "pose": "neutral",
+        "expresion": "serio",
+        "anios": "Arriba",
+        "rol": "No lo veía ni lo oía",
+        "palabra_anios": "Arriba,",
+        "palabra_rol": "veía"
+      }
+    },
+    "c3-nieve": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["La nieve", "empieza a ceder"],
+        "resalta": 1,
+        "dibujo": "derrumbe",
+        "palabra_dibujo": "nieve"
+      }
+    },
+    "c3-hora": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 90,
+        "antes": "más de",
+        "unidad": "minutos",
+        "rotulo": "según el cálculo de Yates",
+        "en": 0.05,
+        "dibujo": "reloj"
+      }
+    },
+    "c3-corte": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Si no lo hacía,", "caían los dos"],
+        "resalta": 1,
+        "dibujo": "montana",
+        "palabra_dibujo": "caer"
+      }
+    },
+    "c3-grieta": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "simpson",
+        "pose": "neutral",
+        "expresion": "pensativo",
+        "anios": "Estaba vivo",
+        "rol": "En una grieta, sobre un saliente de hielo",
+        "palabra_anios": "Estaba",
+        "palabra_rol": "grieta"
+      }
+    },
+    "c3-siguiente": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Al día siguiente,", "ninguna respuesta"],
+        "resalta": 1,
+        "dibujo": "reloj",
+        "palabra_dibujo": "siguiente,"
+      }
+    },
+    "c3-solo": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "yates",
+        "pose": "neutral",
+        "expresion": "serio",
+        "anios": "Solo",
+        "rol": "Bajó hasta el campamento",
+        "palabra_anios": "amigo",
+        "palabra_rol": "bajó"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f17", "escena": "c3-precipicio", "cortes": [{ "escena": "c3-colgando", "palabra": 13 }] },
+    { "id": "f18", "escena": "c3-yates", "cortes": [{ "escena": "c3-nieve", "palabra": 11 }] },
+    { "id": "f19", "escena": "c3-hora", "cortes": [{ "escena": "c3-corte", "palabra": 13 }] },
+    { "id": "f20", "escena": "c3-grieta" },
+    { "id": "f21", "escena": "c3-siguiente", "cortes": [{ "escena": "c3-solo", "palabra": 11 }] }
+  ]
+}

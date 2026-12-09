@@ -292,57 +292,432 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-peru": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -76,
+                  -11
+                ],
+                "ancho": 40
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Océano Pacífico",
+                "lugar": [
+                  -84,
+                  -14
+                ],
+                "estilo": "mar",
+                "tam": 34,
+                "en": 0
+              },
+              {
+                "texto": "Perú",
+                "lugar": [
+                  -74,
+                  -9
+                ],
+                "estilo": "pais",
+                "tam": 52,
+                "palabra": "Perú,"
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Los Andes",
+                "lugar": [
+                  -75.9,
+                  -10.3
+                ],
+                "lado": "izquierda",
+                "tam": 34,
+                "palabra": "Andes"
+              }
+            ],
+            "cartela": {
+              "titulo": "Perú, 1985",
+              "sub": "Los Andes, en plena tormenta",
+              "palabra": "Andes"
+            }
+          }
+        },
+        "c0-pareja": {
+          "plantilla": "tablero",
+          "datos": {
+            "personajes": [
+              {
+                "personaje": "simpson",
+                "rol": "Alpinista"
+              },
+              {
+                "personaje": "yates",
+                "rol": "Alpinista"
+              }
+            ],
+            "titulo": "Atados a la misma cuerda",
+            "palabras": {
+              "personajes": "Joe",
+              "titulo": "atados"
+            }
+          }
+        },
+        "c0-dos": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "yates",
+              "rol": "Arriba: la nieve empieza a ceder",
+              "expresion": "serio"
+            },
+            "derecha": {
+              "personaje": "simpson",
+              "rol": "Cuelga en el vacío, no puede subir",
+              "expresion": "sorprendido"
+            }
+          }
+        },
+        "c0-yates": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "yates",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "anios": "Arriba",
+            "rol": "No ve ni oye a su compañero",
+            "palabra_anios": "Ponte",
+            "palabra_rol": "sin"
+          }
+        },
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Qué harías",
+              "tú?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "harías"
+          }
+        },
+        "c0-libro": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Joe Simpson - 2013.jpg",
+            "pie": "Joe Simpson firmando su libro (2013)",
+            "insignia": "Libro, 1988",
+            "titulo": "Contada por ellos",
+            "texto": "Libros, entrevistas y una película",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "contado",
+              "texto": "libros,"
+            }
+          }
+        },
+        "c0-no-manual": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Lo que pasó,",
+              "no cómo se escala"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "pasó,"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "Andes del Perú, 1985. Dos jóvenes alpinistas británicos, Joe Simpson y Simon Yates, bajan de una cumbre en plena tormenta, atados a la misma cuerda."
+          "escena": "c0-peru",
+          "texto": "Andes del Perú, 1985. Dos jóvenes alpinistas británicos, Joe Simpson y Simon Yates, bajan de una cumbre en plena tormenta, atados a la misma cuerda.",
+          "cortes": [
+            {
+              "escena": "c0-pareja",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f2",
+          "escena": "c0-dos",
           "texto": "Uno de ellos cuelga en el vacío y no puede subir. El otro, arriba, siente que la nieve donde está sentado empieza a ceder."
         },
         {
           "id": "f3",
+          "escena": "c0-yates",
           "texto": "Ponte un segundo en su lugar: sin ver ni oír a tu compañero, ¿qué harías tú? No hay una respuesta fácil. Al final te cuento qué dice el propio Simpson.",
+          "cortes": [
+            {
+              "escena": "c0-pregunta",
+              "palabra": 13
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 3
         },
         {
           "id": "f4",
-          "texto": "Esta historia la han contado ellos dos, en libros, entrevistas y una película. Aquí se cuenta lo que pasó, no cómo se escala una montaña."
+          "escena": "c0-libro",
+          "texto": "Esta historia la han contado ellos dos, en libros, entrevistas y una película. Aquí se cuenta lo que pasó, no cómo se escala una montaña.",
+          "cortes": [
+            {
+              "escena": "c0-no-manual",
+              "palabra": 13
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "La cara oeste",
-      "escenas": {},
+      "escenas": {
+        "c1-siula": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Siula Grande 072330032013.jpg",
+            "pie": "El Siula Grande desde Queropalca (2013)",
+            "insignia": "Perú",
+            "titulo": "Siula Grande",
+            "texto": "Cordillera Huayhuash",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "Siula",
+              "texto": "Huayhuash,"
+            }
+          }
+        },
+        "c1-huayhuash": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -76.9,
+                  -10.3
+                ],
+                "ancho": 9
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Andes del Perú",
+                "lugar": [
+                  -77.6,
+                  -9.8
+                ],
+                "estilo": "titulo",
+                "tam": 38,
+                "palabra": "Andes"
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Siula Grande",
+                "lugar": [
+                  -76.89,
+                  -10.27
+                ],
+                "lado": "derecha",
+                "tam": 34,
+                "en": 0.05
+              }
+            ],
+            "cartela": {
+              "titulo": "Cordillera Huayhuash",
+              "sub": "Picos nevados, glaciares y lagunas",
+              "palabra": "picos"
+            }
+          }
+        },
+        "c1-cuanto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuántos metros",
+              "mide?"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "metros"
+          }
+        },
+        "c1-alturas": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Altura sobre el nivel del mar",
+            "cifras": [
+              {
+                "valor": 6344,
+                "unidad": "m",
+                "rotulo": "Siula Grande",
+                "en": 0.02,
+                "resalta": true
+              },
+              {
+                "valor": 5895,
+                "unidad": "m",
+                "rotulo": "Kilimanjaro (África)",
+                "palabra": "África"
+              },
+              {
+                "valor": 5642,
+                "unidad": "m",
+                "rotulo": "Elbrus (Europa)",
+                "palabra": "Europa."
+              }
+            ],
+            "barras": true
+          }
+        },
+        "c1-cara-oeste": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Siula Grande West Face.jpg",
+            "pie": "La cara oeste del Siula Grande",
+            "insignia": "1985",
+            "titulo": "La cara oeste",
+            "texto": "Una pared de hielo y nieve",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "cara",
+              "texto": "pared"
+            }
+          }
+        },
+        "c1-primera": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una pared que",
+              "nadie escaló antes"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "nadie"
+          }
+        },
+        "c1-edades": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "simpson",
+              "rol": "Unos 25 años",
+              "expresion": "serio",
+              "pose": "brazos-cruzados"
+            },
+            "derecha": {
+              "personaje": "yates",
+              "rol": "Unos 21 años",
+              "expresion": "sonrisa"
+            }
+          }
+        },
+        "c1-campamento": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Campamento base,",
+              "al pie del Siula"
+            ],
+            "resalta": 0,
+            "dibujo": "bandera",
+            "palabra_dibujo": "campamento"
+          }
+        },
+        "c1-hawking": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "hawking",
+            "pose": "neutral",
+            "expresion": "neutral",
+            "anios": "Abajo",
+            "rol": "Compañero de viaje que no escalaba",
+            "palabra_anios": "Él",
+            "palabra_rol": "compañero"
+          }
+        },
+        "c1-bajar": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Habían logrado lo más difícil",
+            "fichas": [
+              {
+                "texto": "Ahora tocaba bajar",
+                "dibujo": "montana",
+                "en": 0.05
+              },
+              {
+                "texto": "El tiempo empeoraba",
+                "dibujo": "lluvia",
+                "palabra": "tiempo",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
-          "texto": "La montaña se llama Siula Grande. Está en la cordillera Huayhuash, en los Andes del Perú, una zona de picos nevados, glaciares y lagunas."
+          "escena": "c1-siula",
+          "texto": "La montaña se llama Siula Grande. Está en la cordillera Huayhuash, en los Andes del Perú, una zona de picos nevados, glaciares y lagunas.",
+          "cortes": [
+            {
+              "escena": "c1-huayhuash",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f6",
+          "escena": "c1-cuanto",
           "texto": "Ahora, la cifra: ¿cuántos metros crees que mide? Piensa un número antes de que lo diga.",
           "interaccion": "revela-cifra",
           "pausa_despues": 2.5
         },
         {
           "id": "f7",
+          "escena": "c1-alturas",
           "texto": "Seis mil trescientos cuarenta y cuatro metros sobre el nivel del mar. Más alta que la cumbre más alta de África y que la de Europa."
         },
         {
           "id": "f8",
-          "texto": "En 1985, Simpson y Yates subieron por su cara oeste, una pared de hielo y nieve que nadie había escalado antes. Simpson tenía unos veinticinco años; Yates, unos veintiuno. Y llegaron a la cumbre."
+          "escena": "c1-cara-oeste",
+          "texto": "En 1985, Simpson y Yates subieron por su cara oeste, una pared de hielo y nieve que nadie había escalado antes. Simpson tenía unos veinticinco años; Yates, unos veintiuno. Y llegaron a la cumbre.",
+          "cortes": [
+            {
+              "escena": "c1-primera",
+              "palabra": 10
+            },
+            {
+              "escena": "c1-edades",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f9",
-          "texto": "En el campamento base, al pie de la montaña, los esperaba Richard Hawking, un compañero de viaje que no escalaba. Él se quedó abajo, esperando."
+          "escena": "c1-campamento",
+          "texto": "En el campamento base, al pie de la montaña, los esperaba Richard Hawking, un compañero de viaje que no escalaba. Él se quedó abajo, esperando.",
+          "cortes": [
+            {
+              "escena": "c1-hawking",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f10",
+          "escena": "c1-bajar",
           "texto": "Habían logrado lo más difícil, o eso parecía. Ahora tocaba bajar, y el tiempo empeoraba."
         }
       ]
@@ -350,30 +725,209 @@
     {
       "id": "c2",
       "titulo": "La pierna rota",
-      "escenas": {},
+      "escenas": {
+        "c2-pierna": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "simpson",
+            "pose": "neutral",
+            "expresion": "serio",
+            "anios": "Pierna rota",
+            "rol": "Cayó desde un escalón de hielo",
+            "palabra_anios": "pierna",
+            "palabra_rol": "cayó"
+          }
+        },
+        "c2-lejos": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Cordillera Huayhuash from space.jpg",
+            "pie": "La cordillera Huayhuash desde el espacio (NASA)",
+            "insignia": "Perú",
+            "titulo": "Lejos de todo",
+            "texto": "Muy alto y sin nadie más",
+            "lado": "derecha",
+            "marca": {
+              "x": 0.5,
+              "y": 0.5,
+              "r": 0.16,
+              "palabra": "montaña"
+            },
+            "palabras": {
+              "titulo": "lejos",
+              "texto": "sin"
+            }
+          }
+        },
+        "c2-lesion": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Allá arriba,",
+              "una lesión así"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "allá"
+          }
+        },
+        "c2-pareja": {
+          "plantilla": "tablero",
+          "datos": {
+            "personajes": [
+              {
+                "personaje": "yates",
+                "rol": "Alpinista"
+              },
+              {
+                "personaje": "simpson",
+                "rol": "Alpinista"
+              }
+            ],
+            "titulo": "No lo dejó atrás",
+            "palabras": {
+              "personajes": "Yates",
+              "titulo": "dejó"
+            }
+          }
+        },
+        "c2-horas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Horas bajando",
+            "fichas": [
+              {
+                "texto": "En plena tormenta",
+                "dibujo": "lluvia",
+                "en": 0.05,
+                "resalta": true
+              },
+              {
+                "texto": "Un tramo tras otro",
+                "dibujo": "montana",
+                "palabra": "tramo"
+              }
+            ]
+          }
+        },
+        "c2-decision": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Primera decisión:",
+              "no separarse"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Decisión",
+              "numero": "1",
+              "abajo": "de 3",
+              "lado": "derecha",
+              "palabra": "primera"
+            }
+          }
+        },
+        "c2-riesgo": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Uno cae",
+                "palabra": "caía"
+              },
+              {
+                "texto": "Arrastra",
+                "palabra": "arrastrar"
+              },
+              {
+                "texto": "Al otro",
+                "palabra": "otro."
+              }
+            ]
+          }
+        },
+        "c2-cientos": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Cientos",
+            "unidad": "de metros",
+            "rotulo": "poco a poco, entre viento y nieve",
+            "dibujo": "montana"
+          }
+        },
+        "c2-noche": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Esa noche",
+            "fichas": [
+              {
+                "texto": "Llegó la noche",
+                "dibujo": "reloj",
+                "en": 0.05
+              },
+              {
+                "texto": "Casi no se veía nada",
+                "dibujo": "montana",
+                "palabra": "veía"
+              },
+              {
+                "texto": "La tormenta no paraba",
+                "dibujo": "lluvia",
+                "palabra": "tormenta",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f11",
+          "escena": "c2-pierna",
           "texto": "En el descenso, Simpson cayó desde un escalón de hielo y se rompió la pierna derecha, a la altura de la rodilla."
         },
         {
           "id": "f12",
-          "texto": "Estaban lejos de todo, muy alto y sin nadie más en la montaña que pudiera ayudarlos. Una lesión así, allá arriba, podía ser el final."
+          "escena": "c2-lejos",
+          "texto": "Estaban lejos de todo, muy alto y sin nadie más en la montaña que pudiera ayudarlos. Una lesión así, allá arriba, podía ser el final.",
+          "cortes": [
+            {
+              "escena": "c2-lesion",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f13",
-          "texto": "Yates no lo dejó atrás. Durante horas, en plena tormenta, lo fue bajando por la ladera con la cuerda, un tramo tras otro."
+          "escena": "c2-pareja",
+          "texto": "Yates no lo dejó atrás. Durante horas, en plena tormenta, lo fue bajando por la ladera con la cuerda, un tramo tras otro.",
+          "cortes": [
+            {
+              "escena": "c2-horas",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f14",
+          "escena": "c2-decision",
           "texto": "Esa fue la primera gran decisión de esta historia: no separarse."
         },
         {
           "id": "f15",
-          "texto": "Era arriesgado para los dos, porque si uno caía podía arrastrar al otro. Pero avanzaban: cientos de metros, poco a poco, en medio del viento y la nieve."
+          "escena": "c2-riesgo",
+          "texto": "Era arriesgado para los dos, porque si uno caía podía arrastrar al otro. Pero avanzaban: cientos de metros, poco a poco, en medio del viento y la nieve.",
+          "cortes": [
+            {
+              "escena": "c2-cientos",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f16",
+          "escena": "c2-noche",
           "texto": "Hasta que llegó la noche, y con ella la oscuridad. Ya no se veía casi nada, y la tormenta no paraba."
         }
       ]
@@ -381,137 +935,1112 @@
     {
       "id": "c3",
       "titulo": "La cuerda",
-      "escenas": {},
+      "escenas": {
+        "c3-precipicio": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Sin saberlo,",
+              "un precipicio"
+            ],
+            "resalta": 1,
+            "dibujo": "derrumbe",
+            "palabra_dibujo": "precipicio."
+          }
+        },
+        "c3-colgando": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "simpson",
+            "pose": "neutral",
+            "expresion": "sorprendido",
+            "anios": "Colgando",
+            "rol": "En el vacío, sin poder subir",
+            "palabra_anios": "colgando",
+            "palabra_rol": "vacío,"
+          }
+        },
+        "c3-yates": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "yates",
+            "pose": "neutral",
+            "expresion": "serio",
+            "anios": "Arriba",
+            "rol": "No lo veía ni lo oía",
+            "palabra_anios": "Arriba,",
+            "palabra_rol": "veía"
+          }
+        },
+        "c3-nieve": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La nieve",
+              "empieza a ceder"
+            ],
+            "resalta": 1,
+            "dibujo": "derrumbe",
+            "palabra_dibujo": "nieve"
+          }
+        },
+        "c3-hora": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 90,
+            "antes": "más de",
+            "unidad": "minutos",
+            "rotulo": "según el cálculo de Yates",
+            "en": 0.05,
+            "dibujo": "reloj"
+          }
+        },
+        "c3-corte": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Si no lo hacía,",
+              "caían los dos"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "caer"
+          }
+        },
+        "c3-grieta": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "simpson",
+            "pose": "neutral",
+            "expresion": "pensativo",
+            "anios": "Estaba vivo",
+            "rol": "En una grieta, sobre un saliente de hielo",
+            "palabra_anios": "Estaba",
+            "palabra_rol": "grieta"
+          }
+        },
+        "c3-siguiente": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Al día siguiente,",
+              "ninguna respuesta"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "siguiente,"
+          }
+        },
+        "c3-solo": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "yates",
+            "pose": "neutral",
+            "expresion": "serio",
+            "anios": "Solo",
+            "rol": "Bajó hasta el campamento",
+            "palabra_anios": "amigo",
+            "palabra_rol": "bajó"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f17",
-          "texto": "Sin saberlo, Yates bajó a su compañero por el borde de un precipicio. Simpson quedó colgando en el vacío, sin poder subir."
+          "escena": "c3-precipicio",
+          "texto": "Sin saberlo, Yates bajó a su compañero por el borde de un precipicio. Simpson quedó colgando en el vacío, sin poder subir.",
+          "cortes": [
+            {
+              "escena": "c3-colgando",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f18",
-          "texto": "Arriba, por el viento, Yates no lo veía ni lo oía. Y la nieve donde se sostenía empezaba a ceder."
+          "escena": "c3-yates",
+          "texto": "Arriba, por el viento, Yates no lo veía ni lo oía. Y la nieve donde se sostenía empezaba a ceder.",
+          "cortes": [
+            {
+              "escena": "c3-nieve",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f19",
-          "texto": "Según el cálculo de Yates, aguantó así más de una hora y media. Al final, convencido de que si no lo hacía iban a caer los dos, cortó la cuerda."
+          "escena": "c3-hora",
+          "texto": "Según el cálculo de Yates, aguantó así más de una hora y media. Al final, convencido de que si no lo hacía iban a caer los dos, cortó la cuerda.",
+          "cortes": [
+            {
+              "escena": "c3-corte",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f20",
+          "escena": "c3-grieta",
           "texto": "Simpson cayó a una grieta del glaciar y quedó sobre un saliente de hielo. Estaba vivo."
         },
         {
           "id": "f21",
-          "texto": "Al día siguiente, Yates no oyó ninguna respuesta desde la grieta. Creyó que su amigo había muerto y bajó solo hasta el campamento."
+          "escena": "c3-siguiente",
+          "texto": "Al día siguiente, Yates no oyó ninguna respuesta desde la grieta. Creyó que su amigo había muerto y bajó solo hasta el campamento.",
+          "cortes": [
+            {
+              "escena": "c3-solo",
+              "palabra": 11
+            }
+          ]
         }
       ]
     },
     {
       "id": "c4",
       "titulo": "Tres días",
-      "escenas": {},
+      "escenas": {
+        "c4-grieta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Dentro de",
+              "la grieta"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "lado_dibujo": "derecha",
+            "palabra_dibujo": "grieta,"
+          }
+        },
+        "c4-pensar": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "simpson",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "anios": "Unos 25 años",
+            "rol": "Alpinista, solo en la grieta, sin poder subir",
+            "palabra_anios": "Simpson",
+            "palabra_rol": "subir."
+          }
+        },
+        "c4-bajar": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Una decisión al revés",
+            "fichas": [
+              {
+                "texto": "Bajar más hondo",
+                "dibujo": "draga",
+                "palabra": "bajar",
+                "resalta": true
+              },
+              {
+                "texto": "A ciegas",
+                "dibujo": "montana",
+                "palabra": "ciegas,"
+              }
+            ]
+          }
+        },
+        "c4-paso": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La encontró:",
+              "un paso al glaciar"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "lado_dibujo": "izquierda",
+            "palabra_dibujo": "paso"
+          }
+        },
+        "c4-lejos": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Siula Grande 072330032013.jpg",
+            "pie": "El Siula Grande visto desde Queropalca (2013)",
+            "insignia": "A kilómetros",
+            "titulo": "Lejos del campamento",
+            "texto": "No podía caminar y nadie sabía que seguía vivo",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "campamento",
+              "texto": "caminar"
+            }
+          }
+        },
+        "c4-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuánto tardó",
+              "en llegar?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "insignia": "Adivina antes de que lo diga"
+          }
+        },
+        "c4-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Cuánto tardó?",
+            "fichas": [
+              {
+                "texto": "Un día",
+                "dibujo": "reloj",
+                "palabra": "Un"
+              },
+              {
+                "texto": "Tres días",
+                "dibujo": "calendario",
+                "palabra": "tres"
+              },
+              {
+                "texto": "Diez días",
+                "dibujo": "calendario",
+                "palabra": "diez?"
+              }
+            ]
+          }
+        },
+        "c4-tres": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 3,
+            "antes": "unos",
+            "unidad": "días",
+            "rotulo": "arrastrándose y saltando con una pierna",
+            "dibujo": "calendario",
+            "palabra": "tres",
+            "palabra_rotulo": "arrastrándose"
+          }
+        },
+        "c4-sin": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Sin comida y",
+              "casi sin agua"
+            ],
+            "resalta": 1
+          }
+        },
+        "c4-rocas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Rumbo al campamento",
+            "fichas": [
+              {
+                "texto": "Entre rocas",
+                "dibujo": "derrumbe",
+                "palabra": "rocas"
+              },
+              {
+                "texto": "Y hielo",
+                "dibujo": "montana",
+                "palabra": "hielo,"
+              },
+              {
+                "texto": "No se detuvo",
+                "dibujo": "reloj",
+                "palabra": "débil,",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-llego": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Llegó al",
+              "campamento"
+            ],
+            "resalta": 1,
+            "dibujo": "bandera",
+            "lado_dibujo": "derecha",
+            "palabra_dibujo": "campamento."
+          }
+        }
+      },
       "frases": [
         {
           "id": "f22",
-          "texto": "Dentro de la grieta, Simpson no podía subir. Entonces tomó una decisión que parecía al revés: bajar más hondo, a ciegas, a ver si había otra salida."
+          "escena": "c4-grieta",
+          "texto": "Dentro de la grieta, Simpson no podía subir. Entonces tomó una decisión que parecía al revés: bajar más hondo, a ciegas, a ver si había otra salida.",
+          "cortes": [
+            {
+              "escena": "c4-pensar",
+              "palabra": 8
+            },
+            {
+              "escena": "c4-bajar",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f23",
+          "escena": "c4-paso",
           "texto": "La encontró. Allá abajo había un paso que lo devolvió al glaciar."
         },
         {
           "id": "f24",
+          "escena": "c4-lejos",
           "texto": "Pero el campamento estaba a kilómetros, él no podía caminar y nadie sabía que seguía vivo."
         },
         {
           "id": "f25",
+          "escena": "c4-adivina",
           "texto": "Adivina antes de que lo diga: ¿cuánto tardó en llegar? ¿Un día, tres días o diez? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c4-opciones",
+              "palabra": 10
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f26",
-          "texto": "Unos tres días. Tres días arrastrándose y saltando sobre una sola pierna, sin comida y casi sin agua."
+          "escena": "c4-tres",
+          "texto": "Unos tres días. Tres días arrastrándose y saltando sobre una sola pierna, sin comida y casi sin agua.",
+          "cortes": [
+            {
+              "escena": "c4-sin",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f27",
-          "texto": "Entre rocas y hielo, cada vez más débil, no se detuvo. Y al final llegó al campamento."
+          "escena": "c4-rocas",
+          "texto": "Entre rocas y hielo, cada vez más débil, no se detuvo. Y al final llegó al campamento.",
+          "cortes": [
+            {
+              "escena": "c4-llego",
+              "palabra": 11
+            }
+          ]
         }
       ]
     },
     {
       "id": "c5",
       "titulo": "Justo a tiempo",
-      "escenas": {},
+      "escenas": {
+        "c5-campamento": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "yates",
+              "pose": "neutral",
+              "expresion": "serio"
+            },
+            "derecha": {
+              "personaje": "hawking",
+              "pose": "neutral",
+              "expresion": "neutral"
+            }
+          }
+        },
+        "c5-creian": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Creían que",
+              "no volvería"
+            ],
+            "resalta": 1
+          }
+        },
+        "c5-llega": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "simpson",
+            "pose": "neutral",
+            "expresion": "serio",
+            "anios": "Unos 25 años",
+            "rol": "Llega al campamento, agotado"
+          }
+        },
+        "c5-horas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Pocas horas",
+              "antes de irse"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "lado_dibujo": "derecha",
+            "palabra_dibujo": "horas"
+          }
+        },
+        "c5-camino": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Un largo camino",
+              "hasta el hospital"
+            ],
+            "resalta": 1
+          }
+        },
+        "c5-seis": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 6,
+            "unidad": "operaciones",
+            "rotulo": "en la pierna",
+            "dibujo": "calendario",
+            "palabra": "seis",
+            "palabra_rotulo": "pierna."
+          }
+        },
+        "c5-despues": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Con los años",
+            "foto": "File:Joe Simpson - 2013.jpg",
+            "foto_pie": "Joe Simpson firmando su libro (2013)",
+            "fichas": [
+              {
+                "texto": "Volvió a escalar",
+                "dibujo": "montana",
+                "palabra": "escalar"
+              },
+              {
+                "texto": "Siguió escribiendo",
+                "dibujo": "pluma",
+                "palabra": "escribiendo"
+              }
+            ]
+          }
+        },
+        "c5-mito": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Mito o",
+              "realidad?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "insignia": "Simpson nunca le perdonó a Yates"
+          }
+        },
+        "c5-frente": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "simpson",
+              "pose": "neutral",
+              "expresion": "pensativo"
+            },
+            "derecha": {
+              "personaje": "yates",
+              "pose": "neutral",
+              "expresion": "pensativo"
+            }
+          }
+        },
+        "c5-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Veredicto:",
+              "MITO"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c5-unica": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que ha dicho Simpson",
+            "fichas": [
+              {
+                "texto": "Siempre defendió a Yates",
+                "dibujo": "balanza",
+                "palabra": "defendido"
+              },
+              {
+                "texto": "La única forma de salvarse",
+                "dibujo": "reloj",
+                "palabra": "única",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-yates": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "yates",
+            "pose": "pensar",
+            "expresion": "serio",
+            "anios": "Unos 21 años",
+            "rol": "Alpinista, compañero de cordada",
+            "palabra_anios": "Yates",
+            "palabra_rol": "contado"
+          }
+        },
+        "c5-quedaba": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La única",
+              "decisión que",
+              "le quedaba"
+            ],
+            "resalta": 2
+          }
+        }
+      },
       "frases": [
         {
           "id": "f28",
-          "texto": "En el campamento, Yates y Hawking ya se preparaban para irse. Creían que Simpson había muerto en la montaña."
+          "escena": "c5-campamento",
+          "texto": "En el campamento, Yates y Hawking ya se preparaban para irse. Creían que Simpson había muerto en la montaña.",
+          "cortes": [
+            {
+              "escena": "c5-creian",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f29",
-          "texto": "Y entonces llegó él, delirando y agotado, pocas horas antes de que se marcharan. Lo encontraron con vida, apenas a tiempo."
+          "escena": "c5-llega",
+          "texto": "Y entonces llegó él, delirando y agotado, pocas horas antes de que se marcharan. Lo encontraron con vida, apenas a tiempo.",
+          "cortes": [
+            {
+              "escena": "c5-horas",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f30",
-          "texto": "Después vino el largo camino hasta un hospital, y seis operaciones en la pierna. Aun así, con los años, volvió a escalar y siguió escribiendo sobre la montaña."
+          "escena": "c5-camino",
+          "texto": "Después vino el largo camino hasta un hospital, y seis operaciones en la pierna. Aun así, con los años, volvió a escalar y siguió escribiendo sobre la montaña.",
+          "cortes": [
+            {
+              "escena": "c5-seis",
+              "palabra": 9
+            },
+            {
+              "escena": "c5-despues",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f31",
+          "escena": "c5-mito",
           "texto": "¿Mito o realidad? Simpson nunca le perdonó a Yates que cortara la cuerda.",
+          "cortes": [
+            {
+              "escena": "c5-frente",
+              "palabra": 6
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f32",
-          "texto": "Mito. Simpson siempre ha defendido a Yates, y ha dicho que esa decisión fue la única forma de que alguno de los dos sobreviviera."
+          "escena": "c5-veredicto",
+          "texto": "Mito. Simpson siempre ha defendido a Yates, y ha dicho que esa decisión fue la única forma de que alguno de los dos sobreviviera.",
+          "cortes": [
+            {
+              "escena": "c5-unica",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f33",
-          "texto": "Y Yates ha contado que, en ese momento, cortar la cuerda era la única decisión que le quedaba para seguir con vida."
+          "escena": "c5-yates",
+          "texto": "Y Yates ha contado que, en ese momento, cortar la cuerda era la única decisión que le quedaba para seguir con vida.",
+          "cortes": [
+            {
+              "escena": "c5-quedaba",
+              "palabra": 14
+            }
+          ]
         }
       ]
     },
     {
       "id": "c6",
       "titulo": "Lo que contaron",
-      "escenas": {},
+      "escenas": {
+        "c6-criticas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Algunos criticaron",
+              "a Yates"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-1988": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1988",
+            "rotulo": "Se publica «Tocando el vacío»",
+            "dibujo": "pluma",
+            "palabra": "1988,",
+            "palabra_rotulo": "Tocando"
+          }
+        },
+        "c6-libro": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Siula Grande West Face.jpg",
+            "pie": "La cara oeste del Siula Grande",
+            "insignia": "El libro",
+            "titulo": "Lo que pasó en la montaña",
+            "texto": "Simpson lo cuenta en «Tocando el vacío»",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "donde",
+              "texto": "cuenta"
+            }
+          }
+        },
+        "c6-clasico": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Un clásico",
+              "de la montaña"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-2003": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "2003",
+            "rotulo": "La película, con los dos frente a la cámara",
+            "palabra": "2003",
+            "palabra_rotulo": "película,"
+          }
+        },
+        "c6-bafta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Premio BAFTA a la",
+              "mejor película",
+              "británica"
+            ],
+            "resalta": 0,
+            "insignia": "BAFTA"
+          }
+        },
+        "c6-peru": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -76,
+                  -9
+                ],
+                "ancho": 40
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Cordillera Huayhuash",
+                "lugar": [
+                  -76.9,
+                  -10.3
+                ],
+                "lado": "derecha",
+                "tam": 30,
+                "palabra": "Andes"
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "PERÚ",
+                "lugar": [
+                  -74,
+                  -6
+                ],
+                "estilo": "pais",
+                "tam": 44,
+                "palabra": "Perú."
+              }
+            ],
+            "cartela": {
+              "titulo": "Los Andes del Perú",
+              "sub": "Donde también se filmó la película",
+              "en": 0.05
+            }
+          }
+        },
+        "c6-teatro": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Años después,",
+              "al teatro"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-repaso1": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "la cumbre",
+                "palabra": "cumbre,"
+              },
+              {
+                "texto": "pierna rota",
+                "palabra": "pierna"
+              },
+              {
+                "texto": "la cuerda",
+                "palabra": "cuerda"
+              }
+            ]
+          }
+        },
+        "c6-repaso2": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El resto del camino",
+            "fichas": [
+              {
+                "texto": "La grieta",
+                "dibujo": "montana",
+                "palabra": "grieta,"
+              },
+              {
+                "texto": "Tres días",
+                "dibujo": "calendario",
+                "palabra": "tres"
+              },
+              {
+                "texto": "El campamento",
+                "dibujo": "bandera",
+                "palabra": "campamento,"
+              },
+              {
+                "texto": "Justo a tiempo",
+                "dibujo": "reloj",
+                "palabra": "justo",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-tres": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Tres",
+              "decisiones"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "lado_dibujo": "derecha",
+            "palabra_dibujo": "decisiones"
+          }
+        },
+        "c6-decisiones": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Las tres decisiones",
+            "hitos": [
+              {
+                "anio": "1.ª",
+                "texto": "No dejar atrás al compañero herido",
+                "palabra": "dejar"
+              },
+              {
+                "anio": "2.ª",
+                "texto": "Cortar la cuerda: Yates no vio otra salida",
+                "palabra": "cortar"
+              },
+              {
+                "anio": "3.ª",
+                "texto": "En la grieta, bajar en vez de subir",
+                "palabra": "dentro"
+              }
+            ]
+          }
+        },
+        "c6-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Y la pregunta",
+              "del principio?"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-habria": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "simpson",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "anios": "Unos 25 años",
+            "rol": "Ha dicho que habría hecho lo mismo",
+            "palabra_rol": "lugar"
+          }
+        },
+        "c6-vivos": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "simpson",
+              "pose": "neutral",
+              "expresion": "sonrisa"
+            },
+            "derecha": {
+              "personaje": "yates",
+              "pose": "neutral",
+              "expresion": "sonrisa"
+            }
+          }
+        },
+        "c6-manual": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No es un manual",
+              "de montaña"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-dos": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 2,
+            "unidad": "personas",
+            "rotulo": "hicieron lo que pudieron",
+            "palabra": "dos",
+            "palabra_rotulo": "hicieron"
+          }
+        },
+        "c6-contado": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Lo han contado",
+              "muchas veces"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-emergencia": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Si hay una emergencia",
+            "fichas": [
+              {
+                "texto": "En la montaña",
+                "dibujo": "montana"
+              },
+              {
+                "texto": "O en cualquier lugar",
+                "dibujo": "bandera",
+                "palabra": "o"
+              }
+            ]
+          }
+        },
+        "c6-llama": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Llama al número",
+              "de emergencias"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-123": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "123",
+            "rotulo": "Emergencias en Colombia",
+            "contar": false
+          }
+        },
+        "c6-toca": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Ahora te toca",
+              "a ti"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-comenta": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Qué te impresiona más?",
+            "fichas": [
+              {
+                "texto": "La decisión de Yates",
+                "dibujo": "balanza",
+                "palabra": "decisión"
+              },
+              {
+                "texto": "La salida de la grieta",
+                "dibujo": "montana",
+                "palabra": "salida"
+              },
+              {
+                "texto": "Esos tres días",
+                "dibujo": "calendario",
+                "palabra": "tres"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f34",
-          "texto": "Algunos alpinistas criticaron a Yates en su momento. En 1988, Simpson publicó «Tocando el vacío», el libro donde cuenta todo lo que pasó en la montaña."
+          "escena": "c6-criticas",
+          "texto": "Algunos alpinistas criticaron a Yates en su momento. En 1988, Simpson publicó «Tocando el vacío», el libro donde cuenta todo lo que pasó en la montaña.",
+          "cortes": [
+            {
+              "escena": "c6-1988",
+              "palabra": 8
+            },
+            {
+              "escena": "c6-libro",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f35",
-          "texto": "El libro se volvió un clásico de la montaña. En 2003 llegó la película, con los dos contando la historia frente a la cámara, y ganó el premio BAFTA a la mejor película británica."
+          "escena": "c6-clasico",
+          "texto": "El libro se volvió un clásico de la montaña. En 2003 llegó la película, con los dos contando la historia frente a la cámara, y ganó el premio BAFTA a la mejor película británica.",
+          "cortes": [
+            {
+              "escena": "c6-2003",
+              "palabra": 9
+            },
+            {
+              "escena": "c6-bafta",
+              "palabra": 24
+            }
+          ]
         },
         {
           "id": "f36",
-          "texto": "Para filmarla, los dos volvieron a los Andes del Perú. Años después, la historia llegó también al teatro."
+          "escena": "c6-peru",
+          "texto": "Para filmarla, los dos volvieron a los Andes del Perú. Años después, la historia llegó también al teatro.",
+          "cortes": [
+            {
+              "escena": "c6-teatro",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f37",
+          "escena": "c6-repaso1",
           "texto": "Repaso rápido: la cumbre, la pierna rota, la cuerda cortada, la grieta, tres días arrastrándose y el campamento, justo a tiempo.",
+          "cortes": [
+            {
+              "escena": "c6-repaso2",
+              "palabra": 10
+            }
+          ],
           "interaccion": "repaso"
         },
         {
           "id": "f38",
-          "texto": "Tres decisiones marcan esta historia: no dejar atrás al compañero herido; cortar la cuerda, cuando Yates creyó que no había otra salida; y, dentro de la grieta, bajar en vez de subir."
+          "escena": "c6-tres",
+          "texto": "Tres decisiones marcan esta historia: no dejar atrás al compañero herido; cortar la cuerda, cuando Yates creyó que no había otra salida; y, dentro de la grieta, bajar en vez de subir.",
+          "cortes": [
+            {
+              "escena": "c6-decisiones",
+              "palabra": 5
+            }
+          ]
         },
         {
           "id": "f39",
-          "texto": "¿Y la pregunta del principio? Simpson ha dicho que, en el lugar de Yates, también habría cortado la cuerda. Los dos sobrevivieron, y los dos siguieron escalando."
+          "escena": "c6-pregunta",
+          "texto": "¿Y la pregunta del principio? Simpson ha dicho que, en el lugar de Yates, también habría cortado la cuerda. Los dos sobrevivieron, y los dos siguieron escalando.",
+          "cortes": [
+            {
+              "escena": "c6-habria",
+              "palabra": 9
+            },
+            {
+              "escena": "c6-vivos",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f40",
-          "texto": "Esta historia no es un manual de montaña: es la de dos personas que hicieron lo que pudieron en el peor momento, y que la han contado muchas veces desde entonces."
+          "escena": "c6-manual",
+          "texto": "Esta historia no es un manual de montaña: es la de dos personas que hicieron lo que pudieron en el peor momento, y que la han contado muchas veces desde entonces.",
+          "cortes": [
+            {
+              "escena": "c6-dos",
+              "palabra": 8
+            },
+            {
+              "escena": "c6-contado",
+              "palabra": 22
+            }
+          ]
         },
         {
           "id": "f41",
-          "texto": "Si alguna vez estás en una emergencia, en la montaña o en cualquier lugar, llama al número de emergencias de tu país. En Colombia, el 123."
+          "escena": "c6-emergencia",
+          "texto": "Si alguna vez estás en una emergencia, en la montaña o en cualquier lugar, llama al número de emergencias de tu país. En Colombia, el 123.",
+          "cortes": [
+            {
+              "escena": "c6-llama",
+              "palabra": 14
+            },
+            {
+              "escena": "c6-123",
+              "palabra": 22
+            }
+          ]
         },
         {
           "id": "f42",
+          "escena": "c6-toca",
           "texto": "Y ahora te toca a ti: ¿qué te impresiona más: la decisión de Yates, la salida de la grieta o esos tres días? Te leo en los comentarios.",
+          "cortes": [
+            {
+              "escena": "c6-comenta",
+              "palabra": 6
+            }
+          ],
           "interaccion": "comentar"
         }
       ]
