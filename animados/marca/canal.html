@@ -6,7 +6,8 @@
       pieza=logo     800x800 PNG; se lee a 98 px: el disco de atardecer, «GK» y la corona de estrellas
       pieza=banner   2560x1440 PNG; lo importante va dentro de los 1546x423 del centro
       pieza=zona     el banner con la zona segura marcada (solo para revisar)
-      pieza=miniatura  1280x720 JPG/PNG de un video: &l1=&l2=&sello=&estrellas=&dato= (ver miniaturaGK)
+      pieza=miniatura  1280x720 JPG/PNG de un video: &l1=&l2=&sello=&estrellas=&dato= y, opcional, &arte=
+                       (file:/// del dibujo cuadrado de los protagonistas, hecho con IA; ver miniaturaGK)
   Tipografias libres (SIL OFL, Google Fonts): Anton, Outfit, Chakra Petch. Nada de logos, letras ni arte
   de Rockstar ni del juego: las letras van blancas (nunca con el degradado rosa y naranja).
   Captura:
@@ -303,13 +304,34 @@
         const sello = (q.get("sello") || "").toUpperCase();
         const nEst = Math.max(0, Math.min(5, Number(q.get("estrellas") ?? 5)));
         const dato = (q.get("dato") || "").toUpperCase();
-        const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+        // arte: URL (file:///...) del dibujo cuadrado de los protagonistas (ilustrado o caricatura, nunca
+        // foto real). Va a la derecha, fundido con el fondo; el medidor baja a la izquierda y el sello se
+        // achica abajo a la derecha para no tapar las caras.
+        const arte = q.get("arte") || "";
+        const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+        const maxTexto = arte ? 1300 : 1380;
         let s = bannerGK(false, true);
+        if (arte)
+          s += `<defs>
+            <linearGradient id="fundido" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#000" />
+              <stop offset="0.28" stop-color="#fff" />
+            </linearGradient>
+            <mask id="mascaraArte" maskUnits="userSpaceOnUse" x="1120" y="0" width="1440" height="1440">
+              <rect x="1120" y="0" width="1440" height="1440" fill="url(#fundido)" />
+            </mask>
+            <linearGradient id="tapa" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#0d0a24" stop-opacity="0" />
+              <stop offset="0.3" stop-color="#0d0a24" stop-opacity="1" />
+            </linearGradient>
+          </defs>
+          <rect x="800" y="0" width="1760" height="1440" fill="url(#tapa)" />
+          <image href="${esc(arte)}" x="1120" y="0" width="1440" height="1440" preserveAspectRatio="xMidYMid slice" mask="url(#mascaraArte)" />`;
         s += `<defs>
           <linearGradient id="velo" x1="0" y1="0" x2="1" y2="0">
             <stop offset="0" stop-color="#0d0a24" stop-opacity="0.94" />
-            <stop offset="0.42" stop-color="#0d0a24" stop-opacity="0.8" />
-            <stop offset="0.62" stop-color="#0d0a24" stop-opacity="0" />
+            <stop offset="${arte ? 0.36 : 0.42}" stop-color="#0d0a24" stop-opacity="${arte ? 0.85 : 0.8}" />
+            <stop offset="${arte ? 0.56 : 0.62}" stop-color="#0d0a24" stop-opacity="0" />
           </linearGradient>
           <filter id="neonRojo" x="-20%" y="-40%" width="140%" height="180%">
             <feGaussianBlur in="SourceAlpha" stdDeviation="16" result="b" />
@@ -324,13 +346,13 @@
           s += `<rect x="110" y="150" width="${dw}" height="88" rx="44" fill="#ff2e88" />
             <text x="${110 + dw / 2}" y="210" text-anchor="middle" font-family="Chakra Petch" font-weight="700" font-size="44" letter-spacing="6" fill="#ffffff">${esc(dato)}</text>`;
         }
-        if (l1) s += `<g filter="url(#neon)"><text class="ajusta" data-max="1380" x="110" y="${dato ? 600 : 560}" font-family="Anton" font-size="300" fill="#ffffff" stroke="#ff2e88" stroke-width="10" paint-order="stroke">${esc(l1)}</text></g>`;
-        if (l2) s += `<text class="ajusta" data-max="1380" x="110" y="${dato ? 920 : 880}" font-family="Anton" font-size="280" fill="#ffd166" stroke="#120826" stroke-width="16" paint-order="stroke" stroke-linejoin="round">${esc(l2)}</text>`;
-        // Medidor y sello a la derecha.
+        if (l1) s += `<g filter="url(#neon)"><text class="ajusta" data-max="${maxTexto}" x="110" y="${dato ? 600 : 560}" font-family="Anton" font-size="300" fill="#ffffff" stroke="#ff2e88" stroke-width="10" paint-order="stroke">${esc(l1)}</text></g>`;
+        if (l2) s += `<text class="ajusta" data-max="${maxTexto}" x="110" y="${dato ? 920 : 880}" font-family="Anton" font-size="280" fill="#ffd166" stroke="#120826" stroke-width="16" paint-order="stroke" stroke-linejoin="round">${esc(l2)}</text>`;
+        // Medidor y sello: a la derecha; con arte, el medidor va bajo el texto y el sello abajo a la derecha.
         const SX = 1990;
         const PW = 500;
-        const px = SX - PW / 2;
-        const py = 330;
+        const px = arte ? 110 : SX - PW / 2;
+        const py = arte ? 1030 : 330;
         let est = "";
         for (let k = 0; k < 5; k++) {
           const on = k < nEst;
@@ -343,7 +365,7 @@
           <g filter="url(#brillo)">${est}</g>
         </g>`;
         if (sello)
-          s += `<g transform="translate(${SX} 720) rotate(-8)">
+          s += `<g transform="${arte ? "translate(2120 1170) rotate(-8) scale(0.55)" : `translate(${SX} 720) rotate(-8)`}">
             <rect x="-500" y="-190" width="1000" height="380" rx="34" fill="#0d0820" fill-opacity="0.72" stroke="#ff3b5c" stroke-width="20" filter="url(#neonRojo)" />
             <rect x="-470" y="-160" width="940" height="320" rx="20" fill="none" stroke="#fff4fb" stroke-width="5" stroke-opacity="0.85" />
             <text class="ajusta" data-max="860" data-centro="1" x="0" y="100" text-anchor="middle" font-family="Anton" font-size="270" letter-spacing="6" fill="#fff4fb" stroke="#ff3b5c" stroke-width="8" paint-order="stroke">${esc(sello)}</text>
