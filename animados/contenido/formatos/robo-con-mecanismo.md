@@ -9,7 +9,7 @@ caracteres_max: 11600    # total de `texto` del guion
 voz_velocidad: 1.0       # medido: la referencia va a 136 palabras por minuto y nuestros largos a 125-136 sin acelerar
 pausa: 0.35              # y pausa_capitulo: 3
 voz: ai33 · alternan bruno (elevenlabs_nJix9y1re0Qh2RbMD5Lf) y angel (elevenlabs_qMcg3QC5gVYdQWvgdscG), un video cada una, empezando por bruno; cada tema anota la suya en encargos.json (§6)
-musica: misterio         # provisional; propuesta robo-suspenso en §6
+musica: robo-suspenso    # §6
 nicho: robos
 tema_visual: expediente  # propio del canal El Plano del Golpe (D-30), desde el 2026-12-08; con la plantilla plano (§5)
 referencias:
@@ -161,8 +161,8 @@ Para 14 min. Con 12 o 16 min, todo se escala un 15 %. Los títulos de capítulo 
   - **Ángel** (`elevenlabs_qMcg3QC5gVYdQWvgdscG`), grave.
 
   Un video lleva una y el siguiente la otra, empezando por Bruno. La voz se escoge al apartar el tema (la contraria de la del último tema apartado o hecho del encargo) y queda en el campo `voz` del tema en `encargos.json`. Los Shorts de un largo llevan su misma voz. Así se puede medir qué voz retiene más. Se usan sin `modelo_voz` (el de AI33 por defecto) y a velocidad 1,0. Nunca la voz de historia (Jose) ni la de dinero (Nico): D-17.
-- **Música:** `misterio` mientras no exista `robo-suspenso` (propuesta: un pulso grave tipo reloj y cuerdas bajas, sin melodía; lo genera una persona con `--biblioteca`).
-- **Efectos que ya existen:**
+- **Música:** `robo-suspenso`: un pulso grave tipo reloj con cuerdas bajas, sin melodía. Es la que toma por defecto el tema `expediente` (`animados/sonidos/catalogo.json`).
+- **Efectos del catálogo:**
 
   | Efecto | Dónde va |
   |---|---|
@@ -177,8 +177,13 @@ Para 14 min. Con 12 o 16 min, todo se escala un 15 %. Los títulos de capítulo 
   | `error` | La pista que los delata |
   | `sello` | La condena |
   | `ding` | La pregunta final |
+  | `alarma` | El descubrimiento del golpe |
+  | `cerrojo` | La puerta de la bóveda, una celda |
+  | `sirena` | La policía, la captura |
+  | `teclado` | Hackeos, correos y transferencias |
+  | `obturador` | Una foto de evidencia, una cámara de seguridad |
 
-- **Efectos propuestos:** `alarma`, `cerrojo` (puerta de bóveda), `sirena`, `teclado` y `obturador`.
+  Los cinco últimos son propios del canal y se agregaron al catálogo el 2026-12-09. Como todos, suenan cuando la biblioteca está generada (`sonido.mjs --biblioteca`); si falta, el video sale solo con voz.
 
 ## 7. Título, miniatura y textos
 

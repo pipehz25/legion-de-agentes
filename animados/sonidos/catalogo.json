@@ -25,7 +25,12 @@
     { "id": "trueno", "uso": "tormenta, mal presagio", "segundos": 2.5, "db": -15, "prompt": "Thunder crack rolling in the distance" },
     { "id": "viento", "uso": "frio, paramo, tormenta, desierto", "segundos": 2.0, "db": -17, "prompt": "Strong wind gust howling" },
     { "id": "agua", "uso": "algo cae al agua, rio, mar", "segundos": 1.0, "db": -15, "prompt": "Water splash, object falling into water" },
-    { "id": "latido", "uso": "peligro, miedo, cuenta regresiva", "segundos": 1.5, "db": -13, "prompt": "Slow heavy heartbeat, two deep beats" }
+    { "id": "latido", "uso": "peligro, miedo, cuenta regresiva", "segundos": 1.5, "db": -13, "prompt": "Slow heavy heartbeat, two deep beats" },
+    { "id": "alarma", "uso": "robos: suena la alarma, descubren el golpe", "segundos": 1.5, "db": -15, "prompt": "Bank security alarm bell ringing, urgent electronic alarm, short burst, no voices" },
+    { "id": "cerrojo", "uso": "robos: la puerta de la boveda, una cerradura, una celda", "segundos": 1.2, "db": -12, "prompt": "Heavy steel vault door lock clunk, metallic bolt sliding shut, deep and solid" },
+    { "id": "sirena", "uso": "robos: llega la policia, la captura", "segundos": 2, "db": -17, "prompt": "Distant police siren wail passing by, short, no voices" },
+    { "id": "teclado", "uso": "robos: hackeo, correo, transferencia, base de datos", "segundos": 1.2, "db": -16, "prompt": "Fast typing on a computer keyboard, short burst of keystrokes" },
+    { "id": "obturador", "uso": "robos: una foto de evidencia, una camara de seguridad", "segundos": 0.5, "db": -12, "prompt": "Single crisp camera shutter click" }
   ],
   "musica": [
     { "id": "curiosidad-ligera", "uso": "Shorts de historia con mecanismo: fondo ligero y jugueton", "segundos": 90, "prompt": "Light playful instrumental background for a fast animated explainer: pizzicato strings, marimba and soft claps, curious and mischievous mood, steady medium tempo, no big drops, no vocals, loops well" },
@@ -33,12 +38,13 @@
     { "id": "historia-epica", "uso": "batallas, conquistas, independencia", "segundos": 90, "prompt": "Restrained epic orchestral background for a history documentary: low strings ostinato, distant war drums and horns, tension building slowly, never too loud, no vocals, loops well" },
     { "id": "mercado-pulso", "uso": "dinero e historia economica (tema mercado)", "segundos": 90, "prompt": "Minimal modern background for a business history documentary: pulsing synth bass, soft electric piano and light percussion, focused and slightly tense mood, steady tempo, no vocals, loops well" },
     { "id": "expedicion-tension", "uso": "supervivencia (tema expedicion)", "segundos": 90, "prompt": "Survival documentary background: low drones, deep taiko drums and distant wind textures, tense but controlled, steady, no vocals, loops well" },
-    { "id": "misterio", "uso": "ciencia y misterios (temas cosmos, laboratorio, pizarra); robos (tema expediente) mientras no exista robo-suspenso", "segundos": 90, "prompt": "Ambient mysterious background for a science documentary: warm synth pads, soft arpeggios and subtle pulses, curious and spacious mood, no vocals, loops well" }
+    { "id": "misterio", "uso": "ciencia y misterios (temas cosmos, laboratorio, pizarra)", "segundos": 90, "prompt": "Ambient mysterious background for a science documentary: warm synth pads, soft arpeggios and subtle pulses, curious and spacious mood, no vocals, loops well" },
+    { "id": "robo-suspenso", "uso": "robos y estafas reales (tema expediente, canal El Plano del Golpe)", "segundos": 90, "prompt": "Tense heist documentary background: low ticking clock pulse, deep bass strings, subtle muted percussion, suspenseful and restrained, no melody, no vocals, loops well" }
   ],
   "musica_por_defecto": {
     "_info": "Que musica toma un video sin \"sonido.musica\": primero por su formato y despues por su tema visual.",
     "formato": { "historia con mecanismo": "curiosidad-ligera", "qué hacer si…": "expedicion-tension" },
-    "tema": { "archivo": "historia-intriga", "mercado": "mercado-pulso", "expedicion": "expedicion-tension", "cosmos": "misterio", "laboratorio": "misterio", "pizarra": "misterio", "expediente": "misterio" },
+    "tema": { "archivo": "historia-intriga", "mercado": "mercado-pulso", "expedicion": "expedicion-tension", "cosmos": "misterio", "laboratorio": "misterio", "pizarra": "misterio", "expediente": "robo-suspenso" },
     "otro": "curiosidad-ligera"
   }
 }
