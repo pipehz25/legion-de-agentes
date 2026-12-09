@@ -1,0 +1,61 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-signo": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "$", "rotulo": "El signo del dólar" }
+    },
+    "c0-sin-ese": {
+      "plantilla": "titular",
+      "datos": { "insignia": "Una rareza", "lineas": ["La palabra", "dólar no tiene", "ninguna ese"], "resalta": 2 }
+    },
+    "c0-pregunta": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "$", "antes": "¿Tú qué crees?", "rotulo": "¿De dónde salió esa ese tachada?", "palabra_rotulo": "salió" }
+    },
+    "c0-no-eeuu": {
+      "plantilla": "titular",
+      "datos": { "insignia": "La explicación más aceptada", "lineas": ["No empieza en", "Estados Unidos"], "resalta": 1 }
+    },
+    "c0-andes": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [
+          { "centro": [-67, -19], "ancho": 26, "en": 0 },
+          { "centro": [-72, 4], "ancho": 78, "palabra": "moneda" }
+        ],
+        "marcas": [
+          { "texto": "Potosí", "lugar": [-65.75, -19.58], "lado": "derecha", "palabra": "plata" }
+        ],
+        "montes": { "puntos": [[-69.5, -12], [-68.5, -15.5], [-67.5, -18.5], [-66.5, -22]], "tam": 30, "palabra": "montaña" },
+        "rotulos": [
+          { "texto": "Los Andes", "lugar": [-62.5, -14], "estilo": "titulo", "tam": 38, "palabra": "Andes" }
+        ],
+        "rutas": [
+          { "puntos": [[-65.75, -19.58], [-52, -16], [-38, -6]], "estilo": "flecha", "palabra": "vuelta", "dur": 1.6 }
+        ],
+        "cartela": { "titulo": "La plata de Potosí", "sub": "Una moneda que dio la vuelta al mundo" }
+      }
+    },
+    "c0-preguntas": {
+      "plantilla": "titular",
+      "datos": { "insignia": "Antes de empezar", "lineas": ["Preguntas", "en el camino"], "resalta": 0 }
+    },
+    "c0-sin-consejos": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Aquí no hay",
+        "fichas": [
+          { "texto": "Consejos de inversión", "dibujo": "balanza", "palabra": "consejos" },
+          { "texto": "Solo historia", "dibujo": "documento", "palabra": "historia", "resalta": true }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-signo" },
+    { "id": "f2", "escena": "c0-sin-ese", "cortes": [{ "escena": "c0-pregunta", "palabra": 11 }] },
+    { "id": "f3", "escena": "c0-no-eeuu", "cortes": [{ "escena": "c0-andes", "palabra": 9 }] },
+    { "id": "f4", "escena": "c0-preguntas", "cortes": [{ "escena": "c0-sin-consejos", "palabra": 10 }] }
+  ]
+}

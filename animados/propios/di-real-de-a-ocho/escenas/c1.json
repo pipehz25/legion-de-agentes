@@ -1,0 +1,88 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-descubre": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [{ "centro": [-66, -17.5], "ancho": 24, "en": 0 }],
+        "marcas": [
+          { "texto": "Potosí", "lugar": [-65.75, -19.58], "lado": "derecha", "palabra": "plata" }
+        ],
+        "montes": { "puntos": [[-69.5, -12], [-68.5, -15.5], [-67.5, -18.5], [-66.5, -22]], "tam": 30, "en": 0.2 },
+        "rotulos": [
+          { "texto": "Bolivia", "lugar": [-64.5, -15.5], "estilo": "pais", "tam": 44, "palabra": "Bolivia" }
+        ],
+        "cartela": { "titulo": "Potosí, hoy Bolivia", "sub": "Un cerro con mucha plata" },
+        "fichas": [
+          { "titulo": "1545", "texto": "plata hallada", "dibujo": "montana", "lugar": "abajo-derecha", "palabra": "Mil" }
+        ]
+      }
+    },
+    "c1-cerro": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Cerro Rico over Potosí, Bolivia.jpg",
+        "pie": "El Cerro Rico sobre Potosí (foto de 2019)",
+        "insignia": "Bolivia",
+        "titulo": "El Cerro Rico",
+        "texto": "Una montaña de plata",
+        "lado": "izquierda",
+        "palabras": { "titulo": "cerro", "texto": "pasaría" }
+      }
+    },
+    "c1-potosi-1600": {
+      "plantilla": "titular",
+      "datos": { "insignia": "Potosí, hacia 1600", "lineas": ["A sus pies creció", "una ciudad de más", "de 100.000 personas"], "resalta": 2 }
+    },
+    "c1-casas": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [{ "centro": [-71.5, -17.5], "ancho": 20, "en": 0 }],
+        "marcas": [
+          { "texto": "Potosí", "lugar": [-65.75, -19.58], "lado": "derecha", "palabra": "abrió" },
+          { "texto": "Lima", "lugar": [-77.04, -12.05], "lado": "izquierda", "palabra": "Lima" }
+        ],
+        "cartela": { "titulo": "Casas de moneda", "sub": "Potosí y Lima" }
+      }
+    },
+    "c1-mexico-1535": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "1535", "rotulo": "Casa de Moneda de la Ciudad de México", "palabra_rotulo": "Ciudad" }
+    },
+    "c1-real-potosi": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:8 Reales, 1770, British Museum.jpg",
+        "pie": "Real de a ocho de Potosí (1770), Museo Británico",
+        "insignia": "Potosí, 1770",
+        "titulo": "Una moneda grande",
+        "texto": "El real de a ocho",
+        "lado": "izquierda",
+        "palabras": { "titulo": "moneda", "texto": "real" }
+      }
+    },
+    "c1-ocho-reales": {
+      "plantilla": "titular",
+      "datos": { "insignia": "Pieza de a ocho", "lineas": ["Ocho reales", "= un peso"], "resalta": 1 }
+    },
+    "c1-confiable": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:1796 Spanish Colonial 8 Reales (25575356177).jpg",
+        "pie": "Real de a ocho de México (1796)",
+        "insignia": "México, 1796",
+        "titulo": "De las más confiables",
+        "texto": "Siglos XVIII y XIX",
+        "lado": "derecha",
+        "palabras": { "texto": "siglos", "titulo": "confiables" }
+      }
+    }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-descubre", "cortes": [{ "escena": "c1-cerro", "palabra": 14 }] },
+    { "id": "f6", "escena": "c1-potosi-1600" },
+    { "id": "f7", "escena": "c1-casas", "cortes": [{ "escena": "c1-mexico-1535", "palabra": 11 }] },
+    { "id": "f8", "escena": "c1-real-potosi", "cortes": [{ "escena": "c1-ocho-reales", "palabra": 17 }] },
+    { "id": "f9", "escena": "c1-confiable" }
+  ]
+}

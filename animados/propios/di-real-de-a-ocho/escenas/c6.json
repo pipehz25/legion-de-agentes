@@ -1,0 +1,46 @@
+{
+  "capitulo": "c6",
+  "escenas": {
+    "c6-independencia": { "plantilla": "titular", "datos": { "insignia": "Repúblicas nuevas", "lineas": ["Las colonias", "se independizan"], "resalta": 1, "dibujo": "bandera", "palabra_dibujo": "independizaron," } },
+    "c6-imagen": { "plantilla": "recorte", "datos": { "foto": "File:8 Reales, 1770, British Museum.jpg", "pie": "Real de a ocho de Potosí (1770)", "insignia": "Potosí, 1770", "titulo": "A imagen de esta moneda", "lado": "izquierda" } },
+    "c6-mapa": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-80, -6], "ancho": 120 }],
+      "paises": [{ "id": "colombia", "color": "acento2", "opacidad": 0.35, "palabra": "Colombia," }],
+      "rotulos": [
+        { "texto": "México", "lugar": [-101, 20], "estilo": "pais", "tam": 36, "palabra": "México," },
+        { "texto": "Colombia", "lugar": [-73.5, 4], "estilo": "pais", "tam": 36, "palabra": "Colombia," },
+        { "texto": "Chile", "lugar": [-75, -23], "estilo": "pais", "tam": 32, "palabra": "Chile" },
+        { "texto": "Argentina", "lugar": [-60, -27], "estilo": "pais", "tam": 32, "palabra": "Argentina," } ],
+      "cartela": { "titulo": "El peso hoy", "sub": "Con el mismo signo", "en": 0.05 } } },
+    "c6-volvio": { "plantilla": "titular", "datos": { "insignia": "El peso se escribe así", "lineas": ["El signo $", "volvió a casa"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "volvió" } },
+    "c6-repaso": { "plantilla": "titular", "datos": { "insignia": "¿Te acuerdas?", "lineas": ["Repaso", "rápido"], "resalta": 1, "dibujo": "calendario", "palabra_dibujo": "acuerdas." } },
+    "c6-fechas": { "plantilla": "linea-tiempo", "datos": { "titulo": "¿Qué pasó en cada año?", "hitos": [
+      { "anio": "1545", "texto": "¿Qué pasó?", "palabra": "cuarenta" },
+      { "anio": "1565", "texto": "¿Qué pasó?", "palabra": "sesenta" },
+      { "anio": "1792", "texto": "¿Qué pasó?", "palabra": "noventa" } ] } },
+    "c6-r1545": { "plantilla": "recorte", "datos": { "foto": "File:Cerro Rico over Potosí, Bolivia.jpg", "pie": "El Cerro Rico sobre Potosí (foto de 2019)", "insignia": "1545", "titulo": "La plata del Cerro Rico", "lado": "derecha" } },
+    "c6-r1565": { "plantilla": "vehiculo", "datos": { "tipo": "barco", "bandera": "espana", "anio": "1565", "rotulo": "Galeón de Manila", "detalle": "Plata hacia Asia", "foto": "File:Galleon after González Cabrera Bueno 1734.png", "foto_pie": "Galeón de Manila (grabado de 1734)" } },
+    "c6-r1792": { "plantilla": "cifra", "datos": { "titulo": "1792: la ley del dólar", "cifras": [
+      { "valor": 1, "unidad": "dólar", "rotulo": "Estados Unidos", "en": 0.05 },
+      { "valor": 1, "unidad": "peso español", "rotulo": "El de a ocho", "en": 0.3, "resalta": true } ] } },
+    "c6-vez": { "plantilla": "titular", "datos": { "insignia": "Para recordar", "lineas": ["La próxima vez", "que veas el $"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "vez" } },
+    "c6-ps": { "plantilla": "cifra", "datos": { "cifra": "ps", "contar": false, "antes": "Probablemente", "rotulo": "Un peso escrito a mano", "dibujo": "pluma" } },
+    "c6-plata": { "plantilla": "fichas", "datos": { "titulo": "Detrás del signo", "fichas": [
+      { "texto": "Plata de Potosí", "dibujo": "montana", "en": 0.1 },
+      { "texto": "Plata de México", "dibujo": "volcan", "en": 0.35 } ] } },
+    "c6-comentar": { "plantilla": "titular", "datos": { "insignia": "Te toca a ti", "lineas": ["¿Tu moneda", "también usa $?"], "resalta": 1, "dibujo": "bandera", "palabra_dibujo": "país" } },
+    "c6-comentarios": { "plantilla": "fichas", "datos": { "titulo": "Cuéntanos en los comentarios", "fichas": [
+      { "texto": "Tu país", "dibujo": "bandera", "en": 0.1 },
+      { "texto": "El nombre de tu moneda", "dibujo": "documento", "en": 0.2, "resalta": true } ] } },
+    "c6-aviso": { "plantilla": "titular", "datos": { "insignia": "No es asesoría financiera", "lineas": ["Contenido", "educativo"], "resalta": 1, "todo_al_inicio": true } }
+  },
+  "frases": [
+    { "id": "f35", "escena": "c6-independencia", "cortes": [{ "escena": "c6-imagen", "palabra": 6 }] },
+    { "id": "f36", "escena": "c6-mapa", "cortes": [{ "escena": "c6-volvio", "palabra": 9 }] },
+    { "id": "f37", "escena": "c6-repaso", "cortes": [{ "escena": "c6-fechas", "palabra": 10 }] },
+    { "id": "f38", "escena": "c6-r1545", "cortes": [{ "escena": "c6-r1565", "palabra": 10 }, { "escena": "c6-r1792", "palabra": 21 }] },
+    { "id": "f39", "escena": "c6-vez", "cortes": [{ "escena": "c6-ps", "palabra": 11 }, { "escena": "c6-plata", "palabra": 18 }] },
+    { "id": "f40", "escena": "c6-comentar", "cortes": [{ "escena": "c6-comentarios", "palabra": 16 }] },
+    { "id": "f41", "escena": "c6-aviso" }
+  ]
+}

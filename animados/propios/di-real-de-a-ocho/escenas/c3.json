@@ -1,0 +1,99 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-atlantico": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [{ "centro": [-62, 14], "ancho": 78, "en": 0 }],
+        "rutas": [
+          { "puntos": [[-76, 11], [-56, 22], [-31, 29]], "estilo": "flecha", "palabra": "Cruzaba", "dur": 2.5 }
+        ],
+        "rotulos": [
+          { "texto": "Océano Atlántico", "lugar": [-46, 10], "estilo": "mar", "tam": 40, "en": 0 }
+        ],
+        "banderas": [{ "pais": "espana", "lugar": [-27, 31], "tam": 90, "palabra": "España" }],
+        "cartela": { "titulo": "Rumbo a España", "sub": "La plata cruzaba el Atlántico" }
+      }
+    },
+    "c3-galeon": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Galleon after González Cabrera Bueno 1734.png",
+        "pie": "Galeón de Manila, grabado de 1734",
+        "insignia": "Grabado de 1734",
+        "titulo": "Otro camino",
+        "texto": "Desde 1565",
+        "lado": "derecha",
+        "palabras": { "titulo": "camino", "texto": "sesenta" }
+      }
+    },
+    "c3-pacifico": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [{ "centro": [-100, 12], "ancho": 50, "en": 0 }],
+        "marcas": [{ "texto": "Acapulco", "lugar": [-99.9, 16.85], "lado": "derecha", "palabra": "Acapulco" }],
+        "rutas": [
+          { "puntos": [[-99.9, 16.85], [-108, 14.5], [-123, 12]], "estilo": "flecha", "palabra": "cruzaba", "dur": 2.2 }
+        ],
+        "rotulos": [
+          { "texto": "Océano Pacífico", "lugar": [-108, 8], "estilo": "mar", "tam": 40, "palabra": "Pacífico" },
+          { "texto": "Rumbo a Filipinas", "lugar": [-113, 18], "estilo": "titulo", "tam": 32, "palabra": "Pacífico" }
+        ],
+        "cartela": { "titulo": "El galeón de Manila", "sub": "Acapulco y Filipinas, desde 1565" }
+      }
+    },
+    "c3-pregunta-pais": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "?", "rotulo": "¿A qué país iba esa plata?", "palabra_rotulo": "país" }
+    },
+    "c3-china": {
+      "plantilla": "titular",
+      "datos": { "insignia": "La respuesta", "lineas": ["Destino:", "China"], "resalta": 1 }
+    },
+    "c3-lujos": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:GoodsManilaGalleonSanDiego.JPG",
+        "pie": "Mercancías del galeón, Fuerte de San Diego",
+        "insignia": "A cambio",
+        "titulo": "Seda, porcelana, lujos",
+        "texto": "A cambio de la plata",
+        "lado": "derecha",
+        "palabras": { "texto": "cambio", "titulo": "seda" }
+      }
+    },
+    "c3-resellos": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Marcas de comerciantes chinos",
+        "foto": "File:1888 México 8 Reals Trade Coin Silver.jpg",
+        "foto_pie": "Peso mexicano de 1888 con resellos chinos",
+        "fichas": [
+          { "texto": "Pequeños sellos", "dibujo": "sello", "palabra": "sellos" },
+          { "texto": "Plata certificada", "dibujo": "balanza", "palabra": "certificar", "resalta": true }
+        ]
+      }
+    },
+    "c3-cuantos": {
+      "plantilla": "titular",
+      "datos": { "insignia": "Otra pregunta", "lineas": ["¿Cuántos años", "navegó el galeón", "de Manila?"], "resalta": 2 }
+    },
+    "c3-250": {
+      "plantilla": "cifra",
+      "datos": { "valor": 250, "unidad": "años", "rotulo": "Del galeón de Manila, hasta 1815", "dibujo": "barco", "palabra": "Doscientos", "palabra_rotulo": "hasta" }
+    },
+    "c3-global": {
+      "plantilla": "titular",
+      "datos": { "insignia": "Se la suele llamar", "lineas": ["La primera", "moneda global"], "resalta": 1 }
+    }
+  },
+  "frases": [
+    { "id": "f15", "escena": "c3-atlantico" },
+    { "id": "f16", "escena": "c3-galeon", "cortes": [{ "escena": "c3-pacifico", "palabra": 11 }] },
+    { "id": "f17", "escena": "c3-pregunta-pais" },
+    { "id": "f18", "escena": "c3-china", "cortes": [{ "escena": "c3-lujos", "palabra": 10 }] },
+    { "id": "f19", "escena": "c3-resellos" },
+    { "id": "f20", "escena": "c3-cuantos" },
+    { "id": "f21", "escena": "c3-250", "cortes": [{ "escena": "c3-global", "palabra": 7 }] }
+  ]
+}

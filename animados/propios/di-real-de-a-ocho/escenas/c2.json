@@ -1,0 +1,80 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-montana": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Capitulo-CIX.jpg",
+        "pie": "El cerro de Potosí en la «Crónica del Perú» (1553)",
+        "insignia": "Potosí, 1553",
+        "titulo": "Quienes la trabajaron",
+        "texto": "En la montaña de Potosí",
+        "lado": "izquierda",
+        "palabras": { "titulo": "antes", "texto": "quienes" }
+      }
+    },
+    "c2-toledo": {
+      "plantilla": "personaje",
+      "datos": { "personaje": "toledo", "anios": "Desde 1569", "rol": "Virrey del Perú, organizador de la mita" }
+    },
+    "c2-trabajo-forzado": {
+      "plantilla": "titular",
+      "datos": { "insignia": "La mita", "lineas": ["Un sistema de", "trabajo forzado"], "resalta": 1, "dibujo": "montana", "palabra_dibujo": "minas" }
+    },
+    "c2-comunidades": {
+      "plantilla": "cifra",
+      "datos": { "valor": 200, "antes": "unas", "unidad": "comunidades", "rotulo": "indígenas de los Andes", "palabra": "doscientas", "palabra_rotulo": "indígenas" }
+    },
+    "c2-uno-de-siete": {
+      "plantilla": "titular",
+      "datos": { "insignia": "Hombres adultos", "lineas": ["Por turnos:", "uno de cada siete"], "resalta": 1 }
+    },
+    "c2-mitayo": {
+      "plantilla": "personaje",
+      "datos": { "personaje": "mitayo", "anios": "Los Andes", "rol": "Trabajador forzado por turnos en Potosí" }
+    },
+    "c2-peligros": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Un trabajo",
+        "fichas": [
+          { "texto": "Peligroso", "dibujo": "derrumbe", "palabra": "peligroso", "resalta": true },
+          { "texto": "Insalubre", "dibujo": "lluvia", "palabra": "insalubre" },
+          { "texto": "Muy mal pagado", "dibujo": "balanza", "palabra": "mal" }
+        ]
+      }
+    },
+    "c2-linea": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "La mita",
+        "hitos": [
+          { "anio": "1545", "texto": "Se descubre la plata del Cerro Rico" },
+          { "anio": "1570s", "texto": "El virrey Toledo organiza la mita" },
+          { "anio": "1812", "texto": "La mita llega a su fin" }
+        ],
+        "actual": 2,
+        "palabra_actual": "doce"
+      }
+    },
+    "c2-monedas": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:8 reales, Spanish coins, King Charles IV, left 1807 from the Mexico City mint, right 1793 from the Potosi Mint in Bolivia, silver - Winterthur Museum - DSC01592.JPG",
+        "pie": "Reales de a ocho de México (1807) y Potosí (1793)",
+        "insignia": "Museo Winterthur",
+        "titulo": "Detrás de cada moneda",
+        "texto": "El trabajo de miles de personas",
+        "lado": "izquierda",
+        "palabras": { "titulo": "monedas", "texto": "trabajo" }
+      }
+    }
+  },
+  "frases": [
+    { "id": "f10", "escena": "c2-montana" },
+    { "id": "f11", "escena": "c2-toledo", "cortes": [{ "escena": "c2-trabajo-forzado", "palabra": 12 }] },
+    { "id": "f12", "escena": "c2-comunidades", "cortes": [{ "escena": "c2-uno-de-siete", "palabra": 9 }] },
+    { "id": "f13", "escena": "c2-mitayo", "cortes": [{ "escena": "c2-peligros", "palabra": 9 }] },
+    { "id": "f14", "escena": "c2-linea", "cortes": [{ "escena": "c2-monedas", "palabra": 13 }] }
+  ]
+}
