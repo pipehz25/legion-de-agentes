@@ -1,0 +1,31 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-jueves": { "plantilla": "fichas", "datos": { "titulo": "Jueves 23 de febrero", "fichas": [
+      { "texto": "Leeson deja Singapur", "dibujo": "reloj", "palabra": "dejó" },
+      { "texto": "Pérdidas a la luz", "dibujo": "derrumbe", "palabra": "pérdidas", "resalta": true } ] } },
+    "c4-rescate": { "plantilla": "personaje", "datos": { "personaje": "funcionario", "pose": "pensar", "anios": "Fin de semana", "rol": "Busca un rescate y no lo logra", "palabra_rol": "rescate" } },
+    "c4-semana": { "plantilla": "linea-tiempo", "datos": { "titulo": "Una semana que lo cambió todo", "actual": 2, "palabra_actual": "domingo", "hitos": [
+      { "anio": "23 feb", "texto": "Leeson deja Singapur" },
+      { "anio": "Rescate", "texto": "El Banco de Inglaterra lo busca y no lo logra" },
+      { "anio": "26 feb", "texto": "Barings queda en manos de administradores" } ] } },
+    "c4-cuanto": { "plantilla": "titular", "datos": { "lineas": ["¿Cuánto sumaban", "las pérdidas?"], "resalta": 1, "insignia": "Adivina", "dibujo": "balanza", "palabra_dibujo": "pérdidas" } },
+    "c4-827": { "plantilla": "cifra", "datos": { "valor": 827, "moneda": "£", "unidad": "millones", "rotulo": "de pérdidas: el doble del capital", "dibujo": "documento", "palabra_rotulo": "doble" } },
+    "c4-extrana": { "plantilla": "fichas", "datos": { "titulo": "La cifra más extraña", "fichas": [
+      { "texto": "Pérdidas: £827 millones", "dibujo": "documento" },
+      { "texto": "Venta: ¿cuánto?", "dibujo": "balanza", "palabra": "cuánto", "resalta": true } ] } },
+    "c4-una-libra": { "plantilla": "cifra", "datos": { "cifra": "£1", "rotulo": "Comienzos de marzo: una libra simbólica", "dibujo": "documento", "contar": false } },
+    "c4-compra": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "nombre": "Banco holandés", "rol": "Compra Barings por una libra", "piel": "#e4bb98", "pelo": "#5b4a3a", "peinado": "corto", "barba": "ninguna", "ropa": "#2a3a5a", "detalle": "#9aa3ad", "corbata": "#3a5a8a", "cuello": "corbata", "expresion": "sonrisa", "pose": "firmar" },
+      "derecha": { "personaje": "directivo", "rol": "Barings, con todas sus deudas", "pose": "neutral", "expresion": "serio" },
+      "firma": "izquierda", "palabra_firma": "compró" } }
+  },
+  "frases": [
+    { "id": "f25", "escena": "c4-jueves" },
+    { "id": "f26", "escena": "c4-rescate", "cortes": [{ "escena": "c4-semana", "palabra": 15 }] },
+    { "id": "f27", "escena": "c4-cuanto" },
+    { "id": "f28", "escena": "c4-827" },
+    { "id": "f29", "escena": "c4-extrana" },
+    { "id": "f30", "escena": "c4-una-libra", "cortes": [{ "escena": "c4-compra", "palabra": 10 }] }
+  ]
+}

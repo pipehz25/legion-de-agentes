@@ -1,0 +1,39 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-londres": { "plantilla": "titular", "datos": { "lineas": ["Londres,", "1762"], "resalta": 1, "insignia": "Una casa de comercio", "dibujo": "documento", "palabra_dibujo": "mil" } },
+    "c1-hermanos": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "john_baring", "rol": "Hermano y socio" },
+      "derecha": { "personaje": "francis_baring", "rol": "Cofundador de Barings" },
+      "firma": "derecha", "palabra_firma": "fundaron",
+      "foto": "File:Sir Francis Baring, 1st Bt, John Baring; Charles Wall by Sir Thomas Lawrence.jpg", "foto_pie": "Los Baring, óleo de T. Lawrence", "palabra_foto": "hermanos" } },
+    "c1-luisiana": { "plantilla": "recorte", "datos": { "foto": "File:Map of the Louisiana Purchase Territory - NARA - 594889.jpg", "pie": "Territorio de la compra (mapa de 1903)", "insignia": "1803", "titulo": "La compra de Luisiana", "texto": "Barings ayudó a financiarla", "lado": "izquierda", "palabras": { "titulo": "ochocientos", "texto": "Barings" } } },
+    "c1-bonos": { "plantilla": "cifra", "datos": { "valor": 11.25, "decimales": 2, "moneda": "US$", "unidad": "millones", "rotulo": "en bonos, con Hope & Co. (1803)", "dibujo": "documento" } },
+    "c1-siglo": { "plantilla": "linea-tiempo", "datos": { "titulo": "Un banco con historia", "actual": 2, "palabra_actual": "noventa", "hitos": [
+      { "anio": "1762", "texto": "Los hermanos Baring fundan la casa" },
+      { "anio": "1803", "texto": "Ayuda a financiar la compra de Luisiana" },
+      { "anio": "1890", "texto": "Casi cae por su deuda de Argentina" } ] } },
+    "c1-rescate": { "plantilla": "recorte", "datos": { "foto": "File:Saturday in the City, 1983, Threadneedle Street and Bank of England - geograph.org.uk - 4645960.jpg", "pie": "El Banco de Inglaterra, en una foto de 1983", "insignia": "El rescate de 1890", "titulo": "Sobrevivió", "texto": "Un siglo después, no habría rescate", "lado": "derecha", "palabras": { "titulo": "Sobrevivió", "texto": "siglo" } } },
+    "c1-singapur": { "plantilla": "cifra", "datos": { "cifra": "1992", "rotulo": "Barings abre una oficina en Singapur", "dibujo": "documento", "contar": false } },
+    "c1-futuros-oficina": { "plantilla": "titular", "datos": { "lineas": ["Una oficina para", "operar futuros"], "resalta": 1, "insignia": "Singapur, 1992" } },
+    "c1-leeson": { "plantilla": "personaje", "datos": { "personaje": "leeson", "pose": "neutral", "anios": "Singapur", "rol": "Gerente general" } },
+    "c1-futuro": { "plantilla": "fichas", "datos": { "titulo": "Un futuro", "fichas": [
+      { "texto": "Un contrato", "dibujo": "documento", "palabra": "contrato" },
+      { "texto": "Se cumple más adelante", "dibujo": "calendario", "palabra": "adelante" },
+      { "texto": "Precio fijado hoy", "dibujo": "balanza", "palabra": "precio", "resalta": true } ] } },
+    "c1-nikkei": { "plantilla": "titular", "datos": { "lineas": ["Futuros del Nikkei", "la bolsa de Tokio"], "resalta": 0, "insignia": "El índice de la bolsa de Tokio" } },
+    "c1-autorizado": { "plantilla": "personaje", "datos": { "personaje": "leeson", "pose": "senalar", "anios": "Autorizado", "rol": "Arbitraje: operar con poco riesgo", "palabra_anios": "autorizado", "palabra_rol": "poco" } },
+    "c1-arbitraje": { "plantilla": "fichas", "datos": { "titulo": "El mismo contrato en dos bolsas", "fichas": [
+      { "texto": "Singapur", "dibujo": "documento", "palabra": "Singapur" },
+      { "texto": "Osaka", "dibujo": "documento", "palabra": "Osaka" } ] } },
+    "c1-barato": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Compra barato", "palabra": "compraba" }, { "texto": "Vende caro", "palabra": "vendía" }] } }
+  },
+  "frases": [
+    { "id": "f4", "escena": "c1-londres", "cortes": [{ "escena": "c1-hermanos", "palabra": 10 }] },
+    { "id": "f5", "escena": "c1-luisiana", "cortes": [{ "escena": "c1-bonos", "palabra": 12 }] },
+    { "id": "f6", "escena": "c1-siglo", "cortes": [{ "escena": "c1-rescate", "palabra": 13 }] },
+    { "id": "f7", "escena": "c1-singapur", "cortes": [{ "escena": "c1-futuros-oficina", "palabra": 12 }, { "escena": "c1-leeson", "palabra": 20 }] },
+    { "id": "f8", "escena": "c1-futuro", "cortes": [{ "escena": "c1-nikkei", "palabra": 17 }] },
+    { "id": "f9", "escena": "c1-autorizado", "cortes": [{ "escena": "c1-arbitraje", "palabra": 9 }, { "escena": "c1-barato", "palabra": 19 }] }
+  ]
+}

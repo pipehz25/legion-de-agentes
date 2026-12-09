@@ -1,0 +1,43 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-apuestas": { "plantilla": "titular", "datos": { "lineas": ["Más apuestas,", "sin autorización"], "resalta": 1, "insignia": "Operaciones no autorizadas", "dibujo": "balanza", "palabra_dibujo": "fuerte" } },
+    "c3-opciones": { "plantilla": "fichas", "datos": { "titulo": "Vender opciones del Nikkei", "fichas": [
+      { "texto": "Vende opciones", "dibujo": "documento", "palabra": "opciones" },
+      { "texto": "Cobra por adelantado", "dibujo": "calendario", "palabra": "cobraba" },
+      { "texto": "Si se mueve mucho, paga", "dibujo": "derrumbe", "palabra": "pero", "resalta": true } ] } },
+    "c3-tranquila": { "plantilla": "titular", "datos": { "lineas": ["Apostaba a que", "Tokio se quedaría", "tranquila"], "resalta": 2, "insignia": "El fondo de la apuesta", "dibujo": "reloj", "palabra_dibujo": "bolsa" } },
+    "c3-madrugada": { "plantilla": "cifra", "datos": { "cifra": "1995", "rotulo": "17 de enero, de madrugada", "dibujo": "calendario", "contar": false } },
+    "c3-kobe": { "plantilla": "recorte", "datos": { "foto": "File:Hanshin-Awaji earthquake 1995 344.jpg", "pie": "Casas dañadas en Kobe, 17 de enero de 1995", "insignia": "Kobe, Japón, 1995", "titulo": "Un terremoto sacude Kobe", "texto": "Murieron más de seis mil personas", "lado": "izquierda", "palabras": { "texto": "Murieron" } } },
+    "c3-desplome": { "plantilla": "fichas", "datos": { "titulo": "La bolsa de Tokio", "fichas": [
+      { "texto": "Se desploma", "dibujo": "derrumbe", "palabra": "desplomó", "resalta": true },
+      { "texto": "La apuesta se viene abajo", "dibujo": "balanza", "palabra": "apuesta" } ] } },
+    "c3-hizo": { "plantilla": "personaje", "datos": { "personaje": "leeson", "pose": "jarras", "expresion": "serio", "anios": "¿Y qué hizo?", "rol": "Compró miles de contratos más", "palabra_rol": "compró" } },
+    "c3-no-subio": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Apostó: sube", "palabra": "apostando" }, { "texto": "No subió", "palabra": "No" }] } },
+    "c3-cobran": { "plantilla": "fichas", "datos": { "titulo": "En los futuros, las pérdidas", "fichas": [
+      { "texto": "Se cobran cada día", "dibujo": "calendario", "palabra": "cobran" },
+      { "texto": "Más dinero de garantía", "dibujo": "balanza", "palabra": "poner", "resalta": true } ] } },
+    "c3-londres-paga": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "directivo", "rol": "Envía, sin revisión independiente", "pose": "neutral", "expresion": "serio" },
+      "derecha": { "personaje": "leeson", "rol": "Singapur: pide más garantía", "pose": "senalar" } } },
+    "c3-mito-real": { "plantilla": "fichas", "datos": { "titulo": "«Un terremoto quebró a Barings»", "fichas": [
+      { "texto": "Mito", "dibujo": "balanza", "palabra": "Mito" },
+      { "texto": "Realidad", "dibujo": "documento", "palabra": "realidad" } ] } },
+    "c3-veredicto": { "plantilla": "titular", "datos": { "lineas": ["Mito.", "El hueco ya", "existía antes"], "resalta": 0, "insignia": "Veredicto", "todo_al_inicio": true } },
+    "c3-linea-hueco": { "plantilla": "linea-tiempo", "datos": { "titulo": "Las pérdidas escondidas", "actual": 1, "palabra_actual": "doscientos", "hitos": [
+      { "anio": "1992", "texto": "Se abre la cuenta de errores" },
+      { "anio": "Fin 1994", "texto": "Más de 200 millones de libras escondidos" },
+      { "anio": "Ene 1995", "texto": "El terremoto de Kobe" } ] } },
+    "c3-imposible": { "plantilla": "titular", "datos": { "lineas": ["No abrió el hueco:", "lo hizo imposible", "de esconder"], "resalta": 1, "insignia": "El terremoto", "todo_al_inicio": true } }
+  },
+  "frases": [
+    { "id": "f17", "escena": "c3-apuestas", "cortes": [{ "escena": "c3-opciones", "palabra": 10 }] },
+    { "id": "f18", "escena": "c3-tranquila" },
+    { "id": "f19", "escena": "c3-madrugada", "cortes": [{ "escena": "c3-kobe", "palabra": 12 }] },
+    { "id": "f20", "escena": "c3-desplome" },
+    { "id": "f21", "escena": "c3-hizo", "cortes": [{ "escena": "c3-no-subio", "palabra": 12 }] },
+    { "id": "f22", "escena": "c3-cobran", "cortes": [{ "escena": "c3-londres-paga", "palabra": 17 }] },
+    { "id": "f23", "escena": "c3-mito-real" },
+    { "id": "f24", "escena": "c3-veredicto", "cortes": [{ "escena": "c3-linea-hueco", "palabra": 12 }, { "escena": "c3-imposible", "palabra": 22 }] }
+  ]
+}

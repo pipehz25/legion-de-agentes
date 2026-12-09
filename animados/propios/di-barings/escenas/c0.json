@@ -1,0 +1,19 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Puede una persona", "quebrar un banco", "de 233 años?"], "resalta": 2, "dibujo": "balanza", "palabra_dibujo": "banco" } },
+    "c0-233": { "plantilla": "cifra", "datos": { "valor": 233, "unidad": "años", "rotulo": "de historia. ¿Lo quiebra una persona?", "dibujo": "reloj" } },
+    "c0-1995": { "plantilla": "titular", "datos": { "lineas": ["Pasó en", "1995"], "resalta": 1, "insignia": "Barings, Londres", "dibujo": "derrumbe" } },
+    "c0-28": { "plantilla": "cifra", "datos": { "valor": 28, "unidad": "años", "antes": "de", "rotulo": "tenía el operador, en Singapur" } },
+    "c0-hoy": { "plantilla": "fichas", "datos": { "titulo": "Lo que vas a hacer hoy", "fichas": [
+      { "texto": "Adivinar cifras", "dibujo": "documento", "palabra": "adivinar" },
+      { "texto": "Mito o realidad", "dibujo": "balanza", "palabra": "mito" },
+      { "texto": "Encontrar la falla", "dibujo": "derrumbe", "palabra": "falla", "resalta": true } ] } },
+    "c0-pista": { "plantilla": "titular", "datos": { "lineas": ["La falla no estaba", "en la bolsa, sino", "en una oficina"], "resalta": 2, "insignia": "Una pista" } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-pregunta", "cortes": [{ "escena": "c0-233", "palabra": 14 }] },
+    { "id": "f2", "escena": "c0-1995", "cortes": [{ "escena": "c0-28", "palabra": 19 }] },
+    { "id": "f3", "escena": "c0-hoy", "cortes": [{ "escena": "c0-pista", "palabra": 18 }] }
+  ]
+}

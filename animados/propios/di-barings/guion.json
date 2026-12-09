@@ -367,90 +367,650 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Puede una persona",
+              "quebrar un banco",
+              "de 233 años?"
+            ],
+            "resalta": 2,
+            "dibujo": "balanza",
+            "palabra_dibujo": "banco"
+          }
+        },
+        "c0-233": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 233,
+            "unidad": "años",
+            "rotulo": "de historia. ¿Lo quiebra una persona?",
+            "dibujo": "reloj"
+          }
+        },
+        "c0-1995": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Pasó en",
+              "1995"
+            ],
+            "resalta": 1,
+            "insignia": "Barings, Londres",
+            "dibujo": "derrumbe"
+          }
+        },
+        "c0-28": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 28,
+            "unidad": "años",
+            "antes": "de",
+            "rotulo": "tenía el operador, en Singapur"
+          }
+        },
+        "c0-hoy": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que vas a hacer hoy",
+            "fichas": [
+              {
+                "texto": "Adivinar cifras",
+                "dibujo": "documento",
+                "palabra": "adivinar"
+              },
+              {
+                "texto": "Mito o realidad",
+                "dibujo": "balanza",
+                "palabra": "mito"
+              },
+              {
+                "texto": "Encontrar la falla",
+                "dibujo": "derrumbe",
+                "palabra": "falla",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-pista": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La falla no estaba",
+              "en la bolsa, sino",
+              "en una oficina"
+            ],
+            "resalta": 2,
+            "insignia": "Una pista"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
+          "escena": "c0-pregunta",
           "texto": "¿Puede una sola persona quebrar un banco con doscientos treinta y tres años de historia? Piénsalo y respóndelo en voz alta.",
+          "cortes": [
+            {
+              "escena": "c0-233",
+              "palabra": 14
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f2",
-          "texto": "Pasó en mil novecientos noventa y cinco. Barings, uno de los bancos más antiguos de Londres, se hundió por las pérdidas escondidas de un operador de veintiocho años, en Singapur."
+          "escena": "c0-1995",
+          "texto": "Pasó en mil novecientos noventa y cinco. Barings, uno de los bancos más antiguos de Londres, se hundió por las pérdidas escondidas de un operador de veintiocho años, en Singapur.",
+          "cortes": [
+            {
+              "escena": "c0-28",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "Hoy vas a adivinar cifras, votar entre mito y realidad y encontrar la falla que lo hizo posible. Una pista: no estaba en la bolsa, sino en una oficina."
+          "escena": "c0-hoy",
+          "texto": "Hoy vas a adivinar cifras, votar entre mito y realidad y encontrar la falla que lo hizo posible. Una pista: no estaba en la bolsa, sino en una oficina.",
+          "cortes": [
+            {
+              "escena": "c0-pista",
+              "palabra": 18
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "Un banco de 233 años",
-      "escenas": {},
+      "escenas": {
+        "c1-londres": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Londres,",
+              "1762"
+            ],
+            "resalta": 1,
+            "insignia": "Una casa de comercio",
+            "dibujo": "documento",
+            "palabra_dibujo": "mil"
+          }
+        },
+        "c1-hermanos": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "john_baring",
+              "rol": "Hermano y socio"
+            },
+            "derecha": {
+              "personaje": "francis_baring",
+              "rol": "Cofundador de Barings"
+            },
+            "firma": "derecha",
+            "palabra_firma": "fundaron",
+            "foto": "File:Sir Francis Baring, 1st Bt, John Baring; Charles Wall by Sir Thomas Lawrence.jpg",
+            "foto_pie": "Los Baring, óleo de T. Lawrence",
+            "palabra_foto": "hermanos"
+          }
+        },
+        "c1-luisiana": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Map of the Louisiana Purchase Territory - NARA - 594889.jpg",
+            "pie": "Territorio de la compra (mapa de 1903)",
+            "insignia": "1803",
+            "titulo": "La compra de Luisiana",
+            "texto": "Barings ayudó a financiarla",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "ochocientos",
+              "texto": "Barings"
+            }
+          }
+        },
+        "c1-bonos": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 11.25,
+            "decimales": 2,
+            "moneda": "US$",
+            "unidad": "millones",
+            "rotulo": "en bonos, con Hope & Co. (1803)",
+            "dibujo": "documento"
+          }
+        },
+        "c1-siglo": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Un banco con historia",
+            "actual": 2,
+            "palabra_actual": "noventa",
+            "hitos": [
+              {
+                "anio": "1762",
+                "texto": "Los hermanos Baring fundan la casa"
+              },
+              {
+                "anio": "1803",
+                "texto": "Ayuda a financiar la compra de Luisiana"
+              },
+              {
+                "anio": "1890",
+                "texto": "Casi cae por su deuda de Argentina"
+              }
+            ]
+          }
+        },
+        "c1-rescate": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Saturday in the City, 1983, Threadneedle Street and Bank of England - geograph.org.uk - 4645960.jpg",
+            "pie": "El Banco de Inglaterra, en una foto de 1983",
+            "insignia": "El rescate de 1890",
+            "titulo": "Sobrevivió",
+            "texto": "Un siglo después, no habría rescate",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "Sobrevivió",
+              "texto": "siglo"
+            }
+          }
+        },
+        "c1-singapur": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1992",
+            "rotulo": "Barings abre una oficina en Singapur",
+            "dibujo": "documento",
+            "contar": false
+          }
+        },
+        "c1-futuros-oficina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una oficina para",
+              "operar futuros"
+            ],
+            "resalta": 1,
+            "insignia": "Singapur, 1992"
+          }
+        },
+        "c1-leeson": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "leeson",
+            "pose": "neutral",
+            "anios": "Singapur",
+            "rol": "Gerente general"
+          }
+        },
+        "c1-futuro": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Un futuro",
+            "fichas": [
+              {
+                "texto": "Un contrato",
+                "dibujo": "documento",
+                "palabra": "contrato"
+              },
+              {
+                "texto": "Se cumple más adelante",
+                "dibujo": "calendario",
+                "palabra": "adelante"
+              },
+              {
+                "texto": "Precio fijado hoy",
+                "dibujo": "balanza",
+                "palabra": "precio",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-nikkei": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Futuros del Nikkei",
+              "la bolsa de Tokio"
+            ],
+            "resalta": 0,
+            "insignia": "El índice de la bolsa de Tokio"
+          }
+        },
+        "c1-autorizado": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "leeson",
+            "pose": "senalar",
+            "anios": "Autorizado",
+            "rol": "Arbitraje: operar con poco riesgo",
+            "palabra_anios": "autorizado",
+            "palabra_rol": "poco"
+          }
+        },
+        "c1-arbitraje": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El mismo contrato en dos bolsas",
+            "fichas": [
+              {
+                "texto": "Singapur",
+                "dibujo": "documento",
+                "palabra": "Singapur"
+              },
+              {
+                "texto": "Osaka",
+                "dibujo": "documento",
+                "palabra": "Osaka"
+              }
+            ]
+          }
+        },
+        "c1-barato": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Compra barato",
+                "palabra": "compraba"
+              },
+              {
+                "texto": "Vende caro",
+                "palabra": "vendía"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f4",
-          "texto": "Todo empieza en Londres, en mil setecientos sesenta y dos. Los hermanos John y Francis Baring fundaron una casa de comercio que se volvería un gran banco."
+          "escena": "c1-londres",
+          "texto": "Todo empieza en Londres, en mil setecientos sesenta y dos. Los hermanos John y Francis Baring fundaron una casa de comercio que se volvería un gran banco.",
+          "cortes": [
+            {
+              "escena": "c1-hermanos",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f5",
-          "texto": "En mil ochocientos tres, Barings ayudó a financiar la compra de Luisiana, el enorme territorio que Estados Unidos le compró a Francia."
+          "escena": "c1-luisiana",
+          "texto": "En mil ochocientos tres, Barings ayudó a financiar la compra de Luisiana, el enorme territorio que Estados Unidos le compró a Francia.",
+          "cortes": [
+            {
+              "escena": "c1-bonos",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f6",
-          "texto": "En mil ochocientos noventa casi cae por sus negocios con deuda de Argentina, y el Banco de Inglaterra organizó su rescate. Sobrevivió. Un siglo después, no habría rescate."
+          "escena": "c1-siglo",
+          "texto": "En mil ochocientos noventa casi cae por sus negocios con deuda de Argentina, y el Banco de Inglaterra organizó su rescate. Sobrevivió. Un siglo después, no habría rescate.",
+          "cortes": [
+            {
+              "escena": "c1-rescate",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f7",
-          "texto": "En mil novecientos noventa y dos, Barings abrió en Singapur una oficina para operar futuros, y como gerente general puso a un joven inglés: Nick Leeson."
+          "escena": "c1-singapur",
+          "texto": "En mil novecientos noventa y dos, Barings abrió en Singapur una oficina para operar futuros, y como gerente general puso a un joven inglés: Nick Leeson.",
+          "cortes": [
+            {
+              "escena": "c1-futuros-oficina",
+              "palabra": 12
+            },
+            {
+              "escena": "c1-leeson",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f8",
-          "texto": "Un futuro es un contrato para comprar o vender algo más adelante, a un precio fijado hoy. Leeson operaba futuros del Nikkei, el índice de la bolsa de Tokio."
+          "escena": "c1-futuro",
+          "texto": "Un futuro es un contrato para comprar o vender algo más adelante, a un precio fijado hoy. Leeson operaba futuros del Nikkei, el índice de la bolsa de Tokio.",
+          "cortes": [
+            {
+              "escena": "c1-nikkei",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f9",
-          "texto": "Su trabajo autorizado era de poco riesgo: el arbitraje. El mismo contrato se negociaba en Singapur y en Osaka, y él compraba donde estaba más barato y vendía donde estaba más caro."
+          "escena": "c1-autorizado",
+          "texto": "Su trabajo autorizado era de poco riesgo: el arbitraje. El mismo contrato se negociaba en Singapur y en Osaka, y él compraba donde estaba más barato y vendía donde estaba más caro.",
+          "cortes": [
+            {
+              "escena": "c1-arbitraje",
+              "palabra": 9
+            },
+            {
+              "escena": "c1-barato",
+              "palabra": 19
+            }
+          ]
         }
       ]
     },
     {
       "id": "c2",
       "titulo": "La cuenta 88888",
-      "escenas": {},
+      "escenas": {
+        "c2-julio": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Julio de 1992,",
+              "una cuenta",
+              "de errores"
+            ],
+            "resalta": 2,
+            "insignia": "Oficina de Singapur",
+            "dibujo": "documento",
+            "palabra_dibujo": "cuenta"
+          }
+        },
+        "c2-88888": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "88888",
+            "rotulo": "la cuenta, fácil de recordar",
+            "dibujo": "documento",
+            "contar": false
+          }
+        },
+        "c2-errores": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una cuenta de errores",
+              "anota equivocaciones",
+              "pequeñas"
+            ],
+            "resalta": 2,
+            "insignia": "Para corregir fallas del día"
+          }
+        },
+        "c2-londres": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "leeson",
+              "rol": "Oficina de Singapur",
+              "pose": "senalar"
+            },
+            "derecha": {
+              "personaje": "directivo",
+              "expresion": "sorprendido",
+              "pose": "neutral"
+            }
+          }
+        },
+        "c2-adivina": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "auditor",
+            "pose": "pensar",
+            "anios": "Revisión",
+            "rol": "Gente que revisa cada operación",
+            "palabra_anios": "gente",
+            "palabra_rol": "revisa"
+          }
+        },
+        "c2-como": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cómo la escondió",
+              "durante años?"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "años"
+          }
+        },
+        "c2-el-mismo": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "leeson",
+            "pose": "brazos-cruzados",
+            "anios": "Él mismo",
+            "rol": "Quien operaba y quien revisaba",
+            "palabra_anios": "mismo",
+            "palabra_rol": "Leeson"
+          }
+        },
+        "c2-dos-leeson": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "leeson",
+              "rol": "Hace las apuestas",
+              "pose": "senalar",
+              "expresion": "astuto"
+            },
+            "derecha": {
+              "personaje": "leeson",
+              "rol": "Registra y vigila",
+              "pose": "brazos-cruzados",
+              "expresion": "serio"
+            }
+          }
+        },
+        "c2-estrella": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "En Londres,",
+              "una estrella"
+            ],
+            "resalta": 1,
+            "insignia": "Año 1993"
+          }
+        },
+        "c2-decima": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 10,
+            "antes": "casi",
+            "unidad": "%",
+            "rotulo": "de las ganancias, según se creía en Londres",
+            "dibujo": "balanza"
+          }
+        },
+        "c2-dos-versiones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Dos versiones de 1993",
+            "fichas": [
+              {
+                "texto": "Londres veía una estrella",
+                "dibujo": "bandera"
+              },
+              {
+                "texto": "La cuenta decía otra cosa",
+                "dibujo": "documento",
+                "palabra": "decía",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-cuanto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuánto había perdido",
+              "a finales de 1993?"
+            ],
+            "resalta": 1,
+            "dibujo": "calendario"
+          }
+        },
+        "c2-veinte": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 20,
+            "antes": "más de",
+            "moneda": "£",
+            "unidad": "millones",
+            "rotulo": "perdidos a finales de 1993",
+            "dibujo": "documento"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f10",
-          "texto": "En julio de mil novecientos noventa y dos se abrió en la oficina de Singapur una cuenta de errores con un número fácil de recordar: ocho, ocho, ocho, ocho, ocho."
+          "escena": "c2-julio",
+          "texto": "En julio de mil novecientos noventa y dos se abrió en la oficina de Singapur una cuenta de errores con un número fácil de recordar: ocho, ocho, ocho, ocho, ocho.",
+          "cortes": [
+            {
+              "escena": "c2-88888",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f11",
-          "texto": "Una cuenta de errores sirve para anotar equivocaciones pequeñas. Según el informe oficial, Leeson la usó para esconder pérdidas, y la gerencia de Londres no la conocía."
+          "escena": "c2-errores",
+          "texto": "Una cuenta de errores sirve para anotar equivocaciones pequeñas. Según el informe oficial, Leeson la usó para esconder pérdidas, y la gerencia de Londres no la conocía.",
+          "cortes": [
+            {
+              "escena": "c2-londres",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f12",
+          "escena": "c2-adivina",
           "texto": "Adivina antes de que lo diga: si un banco tiene gente que revisa cada operación, ¿cómo la escondió durante años? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c2-como",
+              "palabra": 15
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f13",
-          "texto": "Porque quien revisaba era él mismo. Leeson operaba y, a la vez, dirigía la oficina que registraba las operaciones. Hacía las apuestas y vigilaba sus propias cuentas."
+          "escena": "c2-el-mismo",
+          "texto": "Porque quien revisaba era él mismo. Leeson operaba y, a la vez, dirigía la oficina que registraba las operaciones. Hacía las apuestas y vigilaba sus propias cuentas.",
+          "cortes": [
+            {
+              "escena": "c2-dos-leeson",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f14",
-          "texto": "En Londres lo veían como una estrella. En mil novecientos noventa y tres creían que sus operaciones daban casi una décima parte de las ganancias del banco."
+          "escena": "c2-estrella",
+          "texto": "En Londres lo veían como una estrella. En mil novecientos noventa y tres creían que sus operaciones daban casi una décima parte de las ganancias del banco.",
+          "cortes": [
+            {
+              "escena": "c2-decima",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f15",
+          "escena": "c2-dos-versiones",
           "texto": "Pero la cuenta escondida decía otra cosa. ¿Cuánto crees que había perdido a finales de ese año? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c2-cuanto",
+              "palabra": 7
+            }
+          ],
           "interaccion": "revela-cifra",
           "pausa_despues": 3
         },
         {
           "id": "f16",
+          "escena": "c2-veinte",
           "texto": "Más de veinte millones de libras. Y en Londres no lo sabían."
         }
       ]
@@ -458,125 +1018,854 @@
     {
       "id": "c3",
       "titulo": "La apuesta y el terremoto",
-      "escenas": {},
+      "escenas": {
+        "c3-apuestas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Más apuestas,",
+              "sin autorización"
+            ],
+            "resalta": 1,
+            "insignia": "Operaciones no autorizadas",
+            "dibujo": "balanza",
+            "palabra_dibujo": "fuerte"
+          }
+        },
+        "c3-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Vender opciones del Nikkei",
+            "fichas": [
+              {
+                "texto": "Vende opciones",
+                "dibujo": "documento",
+                "palabra": "opciones"
+              },
+              {
+                "texto": "Cobra por adelantado",
+                "dibujo": "calendario",
+                "palabra": "cobraba"
+              },
+              {
+                "texto": "Si se mueve mucho, paga",
+                "dibujo": "derrumbe",
+                "palabra": "pero",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-tranquila": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Apostaba a que",
+              "Tokio se quedaría",
+              "tranquila"
+            ],
+            "resalta": 2,
+            "insignia": "El fondo de la apuesta",
+            "dibujo": "reloj",
+            "palabra_dibujo": "bolsa"
+          }
+        },
+        "c3-madrugada": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1995",
+            "rotulo": "17 de enero, de madrugada",
+            "dibujo": "calendario",
+            "contar": false
+          }
+        },
+        "c3-kobe": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Hanshin-Awaji earthquake 1995 344.jpg",
+            "pie": "Casas dañadas en Kobe, 17 de enero de 1995",
+            "insignia": "Kobe, Japón, 1995",
+            "titulo": "Un terremoto sacude Kobe",
+            "texto": "Murieron más de seis mil personas",
+            "lado": "izquierda",
+            "palabras": {
+              "texto": "Murieron"
+            }
+          }
+        },
+        "c3-desplome": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La bolsa de Tokio",
+            "fichas": [
+              {
+                "texto": "Se desploma",
+                "dibujo": "derrumbe",
+                "palabra": "desplomó",
+                "resalta": true
+              },
+              {
+                "texto": "La apuesta se viene abajo",
+                "dibujo": "balanza",
+                "palabra": "apuesta"
+              }
+            ]
+          }
+        },
+        "c3-hizo": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "leeson",
+            "pose": "jarras",
+            "expresion": "serio",
+            "anios": "¿Y qué hizo?",
+            "rol": "Compró miles de contratos más",
+            "palabra_rol": "compró"
+          }
+        },
+        "c3-no-subio": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Apostó: sube",
+                "palabra": "apostando"
+              },
+              {
+                "texto": "No subió",
+                "palabra": "No"
+              }
+            ]
+          }
+        },
+        "c3-cobran": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "En los futuros, las pérdidas",
+            "fichas": [
+              {
+                "texto": "Se cobran cada día",
+                "dibujo": "calendario",
+                "palabra": "cobran"
+              },
+              {
+                "texto": "Más dinero de garantía",
+                "dibujo": "balanza",
+                "palabra": "poner",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-londres-paga": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "directivo",
+              "rol": "Envía, sin revisión independiente",
+              "pose": "neutral",
+              "expresion": "serio"
+            },
+            "derecha": {
+              "personaje": "leeson",
+              "rol": "Singapur: pide más garantía",
+              "pose": "senalar"
+            }
+          }
+        },
+        "c3-mito-real": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "«Un terremoto quebró a Barings»",
+            "fichas": [
+              {
+                "texto": "Mito",
+                "dibujo": "balanza",
+                "palabra": "Mito"
+              },
+              {
+                "texto": "Realidad",
+                "dibujo": "documento",
+                "palabra": "realidad"
+              }
+            ]
+          }
+        },
+        "c3-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Mito.",
+              "El hueco ya",
+              "existía antes"
+            ],
+            "resalta": 0,
+            "insignia": "Veredicto",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-linea-hueco": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Las pérdidas escondidas",
+            "actual": 1,
+            "palabra_actual": "doscientos",
+            "hitos": [
+              {
+                "anio": "1992",
+                "texto": "Se abre la cuenta de errores"
+              },
+              {
+                "anio": "Fin 1994",
+                "texto": "Más de 200 millones de libras escondidos"
+              },
+              {
+                "anio": "Ene 1995",
+                "texto": "El terremoto de Kobe"
+              }
+            ]
+          }
+        },
+        "c3-imposible": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No abrió el hueco:",
+              "lo hizo imposible",
+              "de esconder"
+            ],
+            "resalta": 1,
+            "insignia": "El terremoto",
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f17",
-          "texto": "Mientras tanto, Leeson apostaba cada vez más fuerte, sin autorización. Vendió opciones sobre el Nikkei: cobraba por adelantado, pero si el índice se movía mucho, tenía que pagar."
+          "escena": "c3-apuestas",
+          "texto": "Mientras tanto, Leeson apostaba cada vez más fuerte, sin autorización. Vendió opciones sobre el Nikkei: cobraba por adelantado, pero si el índice se movía mucho, tenía que pagar.",
+          "cortes": [
+            {
+              "escena": "c3-opciones",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f18",
+          "escena": "c3-tranquila",
           "texto": "En el fondo, apostaba a que la bolsa de Tokio se quedaría tranquila."
         },
         {
           "id": "f19",
-          "texto": "El diecisiete de enero de mil novecientos noventa y cinco, de madrugada, un terremoto sacudió Kobe, en Japón. Murieron más de seis mil personas."
+          "escena": "c3-madrugada",
+          "texto": "El diecisiete de enero de mil novecientos noventa y cinco, de madrugada, un terremoto sacudió Kobe, en Japón. Murieron más de seis mil personas.",
+          "cortes": [
+            {
+              "escena": "c3-kobe",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f20",
+          "escena": "c3-desplome",
           "texto": "La bolsa de Tokio se desplomó, y la apuesta de Leeson se vino abajo."
         },
         {
           "id": "f21",
-          "texto": "¿Y qué hizo? En vez de detenerse, compró miles de contratos más, apostando a que la bolsa volvería a subir. No subió."
+          "escena": "c3-hizo",
+          "texto": "¿Y qué hizo? En vez de detenerse, compró miles de contratos más, apostando a que la bolsa volvería a subir. No subió.",
+          "cortes": [
+            {
+              "escena": "c3-no-subio",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f22",
-          "texto": "En los futuros, las pérdidas se cobran cada día y hay que poner más dinero de garantía. Ese dinero salía de Londres, según el informe, sin revisión independiente."
+          "escena": "c3-cobran",
+          "texto": "En los futuros, las pérdidas se cobran cada día y hay que poner más dinero de garantía. Ese dinero salía de Londres, según el informe, sin revisión independiente.",
+          "cortes": [
+            {
+              "escena": "c3-londres-paga",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f23",
+          "escena": "c3-mito-real",
           "texto": "¿Mito o realidad? «Un terremoto quebró a Barings.» Piénsalo.",
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f24",
-          "texto": "Mito. A finales de mil novecientos noventa y cuatro, antes del terremoto, las pérdidas escondidas ya pasaban de doscientos millones de libras. El terremoto no abrió el hueco: lo hizo imposible de esconder."
+          "escena": "c3-veredicto",
+          "texto": "Mito. A finales de mil novecientos noventa y cuatro, antes del terremoto, las pérdidas escondidas ya pasaban de doscientos millones de libras. El terremoto no abrió el hueco: lo hizo imposible de esconder.",
+          "cortes": [
+            {
+              "escena": "c3-linea-hueco",
+              "palabra": 12
+            },
+            {
+              "escena": "c3-imposible",
+              "palabra": 22
+            }
+          ]
         }
       ]
     },
     {
       "id": "c4",
       "titulo": "Quiebra en un fin de semana",
-      "escenas": {},
+      "escenas": {
+        "c4-jueves": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Jueves 23 de febrero",
+            "fichas": [
+              {
+                "texto": "Leeson deja Singapur",
+                "dibujo": "reloj",
+                "palabra": "dejó"
+              },
+              {
+                "texto": "Pérdidas a la luz",
+                "dibujo": "derrumbe",
+                "palabra": "pérdidas",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-rescate": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "funcionario",
+            "pose": "pensar",
+            "anios": "Fin de semana",
+            "rol": "Busca un rescate y no lo logra",
+            "palabra_rol": "rescate"
+          }
+        },
+        "c4-semana": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Una semana que lo cambió todo",
+            "actual": 2,
+            "palabra_actual": "domingo",
+            "hitos": [
+              {
+                "anio": "23 feb",
+                "texto": "Leeson deja Singapur"
+              },
+              {
+                "anio": "Rescate",
+                "texto": "El Banco de Inglaterra lo busca y no lo logra"
+              },
+              {
+                "anio": "26 feb",
+                "texto": "Barings queda en manos de administradores"
+              }
+            ]
+          }
+        },
+        "c4-cuanto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuánto sumaban",
+              "las pérdidas?"
+            ],
+            "resalta": 1,
+            "insignia": "Adivina",
+            "dibujo": "balanza",
+            "palabra_dibujo": "pérdidas"
+          }
+        },
+        "c4-827": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 827,
+            "moneda": "£",
+            "unidad": "millones",
+            "rotulo": "de pérdidas: el doble del capital",
+            "dibujo": "documento",
+            "palabra_rotulo": "doble"
+          }
+        },
+        "c4-extrana": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La cifra más extraña",
+            "fichas": [
+              {
+                "texto": "Pérdidas: £827 millones",
+                "dibujo": "documento"
+              },
+              {
+                "texto": "Venta: ¿cuánto?",
+                "dibujo": "balanza",
+                "palabra": "cuánto",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-una-libra": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "£1",
+            "rotulo": "Comienzos de marzo: una libra simbólica",
+            "dibujo": "documento",
+            "contar": false
+          }
+        },
+        "c4-compra": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "nombre": "Banco holandés",
+              "rol": "Compra Barings por una libra",
+              "piel": "#e4bb98",
+              "pelo": "#5b4a3a",
+              "peinado": "corto",
+              "barba": "ninguna",
+              "ropa": "#2a3a5a",
+              "detalle": "#9aa3ad",
+              "corbata": "#3a5a8a",
+              "cuello": "corbata",
+              "expresion": "sonrisa",
+              "pose": "firmar"
+            },
+            "derecha": {
+              "personaje": "directivo",
+              "rol": "Barings, con todas sus deudas",
+              "pose": "neutral",
+              "expresion": "serio"
+            },
+            "firma": "izquierda",
+            "palabra_firma": "compró"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f25",
+          "escena": "c4-jueves",
           "texto": "El jueves veintitrés de febrero, Leeson dejó Singapur, y en esos días las pérdidas salieron a la luz."
         },
         {
           "id": "f26",
-          "texto": "El Banco de Inglaterra buscó un rescate ese fin de semana, y no lo logró. El domingo veintiséis de febrero, Barings quedó en manos de administradores."
+          "escena": "c4-rescate",
+          "texto": "El Banco de Inglaterra buscó un rescate ese fin de semana, y no lo logró. El domingo veintiséis de febrero, Barings quedó en manos de administradores.",
+          "cortes": [
+            {
+              "escena": "c4-semana",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f27",
+          "escena": "c4-cuanto",
           "texto": "Adivina: ¿cuánto sumaban las pérdidas? Piénsalo.",
           "interaccion": "revela-cifra",
           "pausa_despues": 3
         },
         {
           "id": "f28",
+          "escena": "c4-827",
           "texto": "Ochocientos veintisiete millones de libras. El doble del capital que el banco tenía para operar."
         },
         {
           "id": "f29",
+          "escena": "c4-extrana",
           "texto": "Y ahora, la cifra más extraña: ¿por cuánto se vendió el banco?",
           "interaccion": "adivina",
           "pausa_despues": 2.5
         },
         {
           "id": "f30",
-          "texto": "Por una libra. A comienzos de marzo, el banco holandés ING lo compró por esa libra simbólica y asumió sus deudas."
+          "escena": "c4-una-libra",
+          "texto": "Por una libra. A comienzos de marzo, el banco holandés ING lo compró por esa libra simbólica y asumió sus deudas.",
+          "cortes": [
+            {
+              "escena": "c4-compra",
+              "palabra": 10
+            }
+          ]
         }
       ]
     },
     {
       "id": "c5",
       "titulo": "La condena y la lección",
-      "escenas": {},
+      "escenas": {
+        "c5-detenido": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "De Alemania a Singapur",
+            "fichas": [
+              {
+                "texto": "Detenido en Fráncfort",
+                "dibujo": "documento",
+                "palabra": "detenido"
+              },
+              {
+                "texto": "Entregado a Singapur",
+                "dibujo": "reloj",
+                "palabra": "entregaron"
+              }
+            ]
+          }
+        },
+        "c5-juicio": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "leeson",
+              "rol": "Se declara culpable",
+              "pose": "neutral",
+              "expresion": "serio"
+            },
+            "derecha": {
+              "personaje": "juez",
+              "rol": "Singapur, diciembre de 1995",
+              "pose": "neutral"
+            }
+          }
+        },
+        "c5-cargos": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Dos cargos",
+            "fichas": [
+              {
+                "texto": "Engañar a los auditores",
+                "dibujo": "documento",
+                "palabra": "engañar"
+              },
+              {
+                "texto": "Con documentos falsos",
+                "dibujo": "pluma",
+                "palabra": "documentos"
+              },
+              {
+                "texto": "Estafar a la bolsa",
+                "dibujo": "balanza",
+                "palabra": "estafar",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-pena": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 6.5,
+            "decimales": 1,
+            "unidad": "años",
+            "rotulo": "de prisión",
+            "dibujo": "reloj"
+          }
+        },
+        "c5-salio": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "De la detención a la salida",
+            "actual": 2,
+            "palabra_actual": "nueve",
+            "hitos": [
+              {
+                "anio": "Mar 1995",
+                "texto": "Detenido en Fráncfort"
+              },
+              {
+                "anio": "Dic 1995",
+                "texto": "Condenado a seis años y medio"
+              },
+              {
+                "anio": "1999",
+                "texto": "Sale antes de cumplir toda la pena"
+              }
+            ]
+          }
+        },
+        "c5-informe": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "funcionario",
+            "pose": "senalar",
+            "anios": "Informe, 1995",
+            "rol": "No se quedó en una persona"
+          }
+        },
+        "c5-fallas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Fallas graves",
+              "en los controles",
+              "y confusión"
+            ],
+            "resalta": 0,
+            "insignia": "En la dirección del banco",
+            "dibujo": "derrumbe",
+            "palabra_dibujo": "confusión"
+          }
+        },
+        "c5-auditor": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "auditor",
+            "pose": "senalar",
+            "anios": "1994",
+            "rol": "Auditores internos: separar las dos funciones"
+          }
+        },
+        "c5-separar": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Dos funciones, separadas",
+            "fichas": [
+              {
+                "texto": "Operar",
+                "dibujo": "documento",
+                "palabra": "operar"
+              },
+              {
+                "texto": "Controlar",
+                "dibujo": "balanza",
+                "palabra": "controlar",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-repaso": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Repaso rápido:",
+              "¿en qué año nació",
+              "y en cuál cayó?"
+            ],
+            "resalta": 2,
+            "insignia": "Barings",
+            "dibujo": "reloj",
+            "palabra_dibujo": "año"
+          }
+        },
+        "c5-fechas": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Tres años para recordar",
+            "actual": 1,
+            "palabra_actual": "novecientos",
+            "hitos": [
+              {
+                "anio": "1762",
+                "texto": "La fundación",
+                "palabra": "setecientos"
+              },
+              {
+                "anio": "1992",
+                "texto": "La cuenta escondida",
+                "palabra": "novecientos"
+              },
+              {
+                "anio": "1995",
+                "texto": "El terremoto y la quiebra"
+              }
+            ]
+          }
+        },
+        "c5-1995": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1995",
+            "rotulo": "El terremoto y la quiebra",
+            "dibujo": "derrumbe",
+            "contar": false
+          }
+        },
+        "c5-leccion": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La lección",
+              "de Barings"
+            ],
+            "resalta": 1,
+            "insignia": "Se enseña hasta hoy"
+          }
+        },
+        "c5-regla": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "nombre": "Quien opera",
+              "rol": "Hace las operaciones",
+              "piel": "#e6bf9c",
+              "pelo": "#4a3a2e",
+              "peinado": "corto",
+              "barba": "ninguna",
+              "ropa": "#2a3a5a",
+              "detalle": "#e3b341",
+              "corbata": "#8a2f2f",
+              "cuello": "corbata",
+              "expresion": "neutral",
+              "pose": "senalar"
+            },
+            "derecha": {
+              "personaje": "auditor",
+              "nombre": "Quien revisa",
+              "rol": "No puede ser la misma persona",
+              "pose": "brazos-cruzados"
+            }
+          }
+        },
+        "c5-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Qué pesó",
+              "más?"
+            ],
+            "resalta": 1,
+            "insignia": "Ahora tú",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Cuéntanos en los comentarios",
+            "fichas": [
+              {
+                "texto": "Lo que hizo una persona",
+                "dibujo": "documento",
+                "palabra": "persona"
+              },
+              {
+                "texto": "Los controles que faltaron",
+                "dibujo": "balanza",
+                "palabra": "controles"
+              }
+            ]
+          }
+        },
+        "c5-aviso": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Contenido",
+              "educativo, no es",
+              "asesoría financiera"
+            ],
+            "resalta": 2,
+            "insignia": "Aviso",
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f31",
+          "escena": "c5-detenido",
           "texto": "Días después, Leeson fue detenido en el aeropuerto de Fráncfort, en Alemania. En noviembre lo entregaron a Singapur."
         },
         {
           "id": "f32",
-          "texto": "En diciembre de mil novecientos noventa y cinco se declaró culpable de dos cargos: engañar a los auditores del banco con documentos falsos y estafar a la bolsa de Singapur. Lo condenaron a seis años y medio de prisión."
+          "escena": "c5-juicio",
+          "texto": "En diciembre de mil novecientos noventa y cinco se declaró culpable de dos cargos: engañar a los auditores del banco con documentos falsos y estafar a la bolsa de Singapur. Lo condenaron a seis años y medio de prisión.",
+          "cortes": [
+            {
+              "escena": "c5-cargos",
+              "palabra": 14
+            },
+            {
+              "escena": "c5-pena",
+              "palabra": 30
+            }
+          ]
         },
         {
           "id": "f33",
+          "escena": "c5-salio",
           "texto": "Salió en mil novecientos noventa y nueve, antes de cumplir toda la pena."
         },
         {
           "id": "f34",
-          "texto": "Pero el informe del Banco de Inglaterra no se quedó en una persona. Habló de fallas graves en los controles y de confusión en la dirección del banco."
+          "escena": "c5-informe",
+          "texto": "Pero el informe del Banco de Inglaterra no se quedó en una persona. Habló de fallas graves en los controles y de confusión en la dirección del banco.",
+          "cortes": [
+            {
+              "escena": "c5-fallas",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f35",
-          "texto": "En mil novecientos noventa y cuatro, los auditores internos ya habían recomendado separar sus dos funciones: operar y controlar. Barings no lo hizo."
+          "escena": "c5-auditor",
+          "texto": "En mil novecientos noventa y cuatro, los auditores internos ya habían recomendado separar sus dos funciones: operar y controlar. Barings no lo hizo.",
+          "cortes": [
+            {
+              "escena": "c5-separar",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f36",
+          "escena": "c5-repaso",
           "texto": "Repaso rápido: ¿en qué año nació Barings, y en cuál cayó?",
           "interaccion": "repaso",
           "pausa_despues": 2.5
         },
         {
           "id": "f37",
-          "texto": "Mil setecientos sesenta y dos, la fundación. Mil novecientos noventa y dos, la cuenta escondida. Y mil novecientos noventa y cinco, el terremoto y la quiebra."
+          "escena": "c5-fechas",
+          "texto": "Mil setecientos sesenta y dos, la fundación. Mil novecientos noventa y dos, la cuenta escondida. Y mil novecientos noventa y cinco, el terremoto y la quiebra.",
+          "cortes": [
+            {
+              "escena": "c5-1995",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f38",
-          "texto": "La lección de Barings se enseña hasta hoy: quien hace las operaciones no puede ser quien las revisa."
+          "escena": "c5-leccion",
+          "texto": "La lección de Barings se enseña hasta hoy: quien hace las operaciones no puede ser quien las revisa.",
+          "cortes": [
+            {
+              "escena": "c5-regla",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f39",
+          "escena": "c5-pregunta",
           "texto": "Y ahora tú: ¿qué pesó más, lo que hizo una persona o los controles que el banco no puso? Cuéntanos en los comentarios.",
+          "cortes": [
+            {
+              "escena": "c5-opciones",
+              "palabra": 10
+            }
+          ],
           "interaccion": "comentar"
         },
         {
           "id": "f40",
+          "escena": "c5-aviso",
           "texto": "Contenido educativo, no es asesoría financiera."
         }
       ]

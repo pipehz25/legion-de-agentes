@@ -1,0 +1,53 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-detenido": { "plantilla": "fichas", "datos": { "titulo": "De Alemania a Singapur", "fichas": [
+      { "texto": "Detenido en Fráncfort", "dibujo": "documento", "palabra": "detenido" },
+      { "texto": "Entregado a Singapur", "dibujo": "reloj", "palabra": "entregaron" } ] } },
+    "c5-juicio": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "leeson", "rol": "Se declara culpable", "pose": "neutral", "expresion": "serio" },
+      "derecha": { "personaje": "juez", "rol": "Singapur, diciembre de 1995", "pose": "neutral" } } },
+    "c5-cargos": { "plantilla": "fichas", "datos": { "titulo": "Dos cargos", "fichas": [
+      { "texto": "Engañar a los auditores", "dibujo": "documento", "palabra": "engañar" },
+      { "texto": "Con documentos falsos", "dibujo": "pluma", "palabra": "documentos" },
+      { "texto": "Estafar a la bolsa", "dibujo": "balanza", "palabra": "estafar", "resalta": true } ] } },
+    "c5-pena": { "plantilla": "cifra", "datos": { "valor": 6.5, "decimales": 1, "unidad": "años", "rotulo": "de prisión", "dibujo": "reloj" } },
+    "c5-salio": { "plantilla": "linea-tiempo", "datos": { "titulo": "De la detención a la salida", "actual": 2, "palabra_actual": "nueve", "hitos": [
+      { "anio": "Mar 1995", "texto": "Detenido en Fráncfort" },
+      { "anio": "Dic 1995", "texto": "Condenado a seis años y medio" },
+      { "anio": "1999", "texto": "Sale antes de cumplir toda la pena" } ] } },
+    "c5-informe": { "plantilla": "personaje", "datos": { "personaje": "funcionario", "pose": "senalar", "anios": "Informe, 1995", "rol": "No se quedó en una persona" } },
+    "c5-fallas": { "plantilla": "titular", "datos": { "lineas": ["Fallas graves", "en los controles", "y confusión"], "resalta": 0, "insignia": "En la dirección del banco", "dibujo": "derrumbe", "palabra_dibujo": "confusión" } },
+    "c5-auditor": { "plantilla": "personaje", "datos": { "personaje": "auditor", "pose": "senalar", "anios": "1994", "rol": "Auditores internos: separar las dos funciones" } },
+    "c5-separar": { "plantilla": "fichas", "datos": { "titulo": "Dos funciones, separadas", "fichas": [
+      { "texto": "Operar", "dibujo": "documento", "palabra": "operar" },
+      { "texto": "Controlar", "dibujo": "balanza", "palabra": "controlar", "resalta": true } ] } },
+    "c5-repaso": { "plantilla": "titular", "datos": { "lineas": ["Repaso rápido:", "¿en qué año nació", "y en cuál cayó?"], "resalta": 2, "insignia": "Barings", "dibujo": "reloj", "palabra_dibujo": "año" } },
+    "c5-fechas": { "plantilla": "linea-tiempo", "datos": { "titulo": "Tres años para recordar", "actual": 1, "palabra_actual": "novecientos", "hitos": [
+      { "anio": "1762", "texto": "La fundación", "palabra": "setecientos" },
+      { "anio": "1992", "texto": "La cuenta escondida", "palabra": "novecientos" },
+      { "anio": "1995", "texto": "El terremoto y la quiebra" } ] } },
+    "c5-1995": { "plantilla": "cifra", "datos": { "cifra": "1995", "rotulo": "El terremoto y la quiebra", "dibujo": "derrumbe", "contar": false } },
+    "c5-leccion": { "plantilla": "titular", "datos": { "lineas": ["La lección", "de Barings"], "resalta": 1, "insignia": "Se enseña hasta hoy" } },
+    "c5-regla": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "nombre": "Quien opera", "rol": "Hace las operaciones", "piel": "#e6bf9c", "pelo": "#4a3a2e", "peinado": "corto", "barba": "ninguna", "ropa": "#2a3a5a", "detalle": "#e3b341", "corbata": "#8a2f2f", "cuello": "corbata", "expresion": "neutral", "pose": "senalar" },
+      "derecha": { "personaje": "auditor", "nombre": "Quien revisa", "rol": "No puede ser la misma persona", "pose": "brazos-cruzados" } } },
+    "c5-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Qué pesó", "más?"], "resalta": 1, "insignia": "Ahora tú", "todo_al_inicio": true } },
+    "c5-opciones": { "plantilla": "fichas", "datos": { "titulo": "Cuéntanos en los comentarios", "fichas": [
+      { "texto": "Lo que hizo una persona", "dibujo": "documento", "palabra": "persona" },
+      { "texto": "Los controles que faltaron", "dibujo": "balanza", "palabra": "controles" } ] } },
+    "c5-aviso": { "plantilla": "titular", "datos": { "lineas": ["Contenido", "educativo, no es", "asesoría financiera"], "resalta": 2, "insignia": "Aviso", "todo_al_inicio": true } }
+  },
+  "frases": [
+    { "id": "f31", "escena": "c5-detenido" },
+    { "id": "f32", "escena": "c5-juicio", "cortes": [{ "escena": "c5-cargos", "palabra": 14 }, { "escena": "c5-pena", "palabra": 30 }] },
+    { "id": "f33", "escena": "c5-salio" },
+    { "id": "f34", "escena": "c5-informe", "cortes": [{ "escena": "c5-fallas", "palabra": 13 }] },
+    { "id": "f35", "escena": "c5-auditor", "cortes": [{ "escena": "c5-separar", "palabra": 12 }] },
+    { "id": "f36", "escena": "c5-repaso" },
+    { "id": "f37", "escena": "c5-fechas", "cortes": [{ "escena": "c5-1995", "palabra": 15 }] },
+    { "id": "f38", "escena": "c5-leccion", "cortes": [{ "escena": "c5-regla", "palabra": 8 }] },
+    { "id": "f39", "escena": "c5-pregunta", "cortes": [{ "escena": "c5-opciones", "palabra": 10 }] },
+    { "id": "f40", "escena": "c5-aviso" }
+  ]
+}
