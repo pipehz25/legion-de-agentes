@@ -334,58 +334,401 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-cena": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una cena,",
+              "una billetera"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Año",
+              "numero": "49",
+              "abajo": "1949",
+              "lado": "derecha",
+              "palabra": "cuarenta"
+            }
+          }
+        },
+        "c0-hombre": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "mcnamara",
+            "nombre": "Un hombre de negocios",
+            "anios": "1949",
+            "rol": "Cena en Nueva York y no tiene billetera",
+            "pose": "pensar",
+            "expresion": "sorprendido",
+            "palabra_anios": "cuarenta",
+            "palabra_rol": "buscó"
+          }
+        },
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Tú te crees",
+              "esa historia?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "historia"
+          }
+        },
+        "c0-prueba": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Hoy, a prueba",
+            "fichas": [
+              {
+                "texto": "La billetera olvidada",
+                "dibujo": "documento",
+                "palabra": "ponemos"
+              },
+              {
+                "texto": "Algo más raro",
+                "dibujo": "calendario",
+                "palabra": "raro",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-sesenta": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 60000,
+            "antes": "unas",
+            "rotulo": "tarjetas que nadie había pedido",
+            "dibujo": "documento",
+            "palabra": "sesenta"
+          }
+        },
+        "c0-plan": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "En este video",
+            "fichas": [
+              {
+                "texto": "Una adivinanza",
+                "dibujo": "reloj",
+                "palabra": "adivinanza"
+              },
+              {
+                "texto": "Mito o realidad",
+                "dibujo": "balanza",
+                "palabra": "mito"
+              },
+              {
+                "texto": "Repaso de fechas",
+                "dibujo": "calendario",
+                "palabra": "repaso"
+              }
+            ]
+          }
+        },
+        "c0-aclaracion": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Sin consejos",
+              "financieros,",
+              "solo historia"
+            ],
+            "resalta": 2,
+            "dibujo": "pluma",
+            "palabra_dibujo": "historia"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "Seguro te lo han contado: en mil novecientos cuarenta y nueve, un hombre de negocios terminó de cenar en Nueva York, buscó la billetera y no la tenía. De ese apuro, dicen, nació la tarjeta de crédito."
+          "escena": "c0-cena",
+          "texto": "Seguro te lo han contado: en mil novecientos cuarenta y nueve, un hombre de negocios terminó de cenar en Nueva York, buscó la billetera y no la tenía. De ese apuro, dicen, nació la tarjeta de crédito.",
+          "cortes": [
+            {
+              "escena": "c0-hombre",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f2",
+          "escena": "c0-pregunta",
           "texto": "Antes de seguir, piénsalo: ¿tú te crees esa historia?",
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f3",
-          "texto": "Hoy la ponemos a prueba. Y de paso te cuento algo más raro: el día en que un banco mandó por correo unas sesenta mil tarjetas que nadie había pedido."
+          "escena": "c0-prueba",
+          "texto": "Hoy la ponemos a prueba. Y de paso te cuento algo más raro: el día en que un banco mandó por correo unas sesenta mil tarjetas que nadie había pedido.",
+          "cortes": [
+            {
+              "escena": "c0-sesenta",
+              "palabra": 22
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "Habrá una adivinanza, un mito o realidad y un repaso de fechas. Y una aclaración: aquí no hay consejos financieros, solo historia."
+          "escena": "c0-plan",
+          "texto": "Habrá una adivinanza, un mito o realidad y un repaso de fechas. Y una aclaración: aquí no hay consejos financieros, solo historia.",
+          "cortes": [
+            {
+              "escena": "c0-aclaracion",
+              "palabra": 12
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "Antes de la tarjeta",
-      "escenas": {},
+      "escenas": {
+        "c1-fiado": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Comprar fiado",
+              "no es nuevo"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "nuevo"
+          }
+        },
+        "c1-tiendas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Comienzos del siglo XX",
+            "fichas": [
+              {
+                "texto": "Compras fiadas",
+                "dibujo": "pluma",
+                "palabra": "tiendas"
+              },
+              {
+                "texto": "Pago a fin de mes",
+                "dibujo": "calendario",
+                "palabra": "cobraban",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-telegrafo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Hacia 1914,",
+              "Western Union"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Año",
+              "numero": "14",
+              "abajo": "1914",
+              "lado": "izquierda",
+              "palabra": "catorce"
+            }
+          }
+        },
+        "c1-placa": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Placa",
+            "rotulo": "de metal, para pagar después",
+            "dibujo": "documento",
+            "contar": false
+          }
+        },
+        "c1-petrolera": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "En los años veinte,",
+              "la gasolina"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Años",
+              "numero": "20",
+              "abajo": "siglo XX",
+              "lado": "derecha",
+              "palabra": "veinte"
+            }
+          }
+        },
+        "c1-un-negocio": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Cada placa, un solo negocio",
+            "fichas": [
+              {
+                "texto": "Tienda: solo en su tienda",
+                "dibujo": "documento",
+                "palabra": "placa"
+              },
+              {
+                "texto": "Petrolera: sus estaciones",
+                "dibujo": "draga",
+                "palabra": "petrolera",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Adivina antes",
+              "de que lo diga"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "adivina"
+          }
+        },
+        "c1-pregunta-ano": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "¿En qué año?",
+            "rotulo": "Ya se había escrito «tarjeta de crédito»",
+            "dibujo": "calendario",
+            "contar": false
+          }
+        },
+        "c1-1888": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "«Tarjeta de crédito», por escrito",
+            "actual": 0,
+            "palabra_actual": "ochocientos",
+            "hitos": [
+              {
+                "anio": "1888",
+                "texto": "Edward Bellamy escribe «tarjeta de crédito»",
+                "palabra": "ochocientos"
+              },
+              {
+                "anio": "1914",
+                "texto": "Western Union: una placa de metal"
+              },
+              {
+                "anio": "1924",
+                "texto": "Una petrolera: gasolina a cuenta"
+              }
+            ]
+          }
+        },
+        "c1-novela": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:In hetjaar 2000 (Bellamy 1890, cover).jpg",
+            "pie": "Edición neerlandesa de 1890",
+            "insignia": "Looking Backward",
+            "titulo": "La vida en el año 2000",
+            "texto": "Novela de Edward Bellamy, 1888",
+            "lado": "izquierda",
+            "palabras": {
+              "foto": "novela",
+              "texto": "Edward",
+              "titulo": "imaginaba"
+            }
+          }
+        },
+        "c1-debito": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La tarjeta de la novela",
+            "fichas": [
+              {
+                "texto": "Parecida a una de débito",
+                "dibujo": "documento",
+                "palabra": "tarjeta"
+              },
+              {
+                "texto": "Cada quien gasta su parte",
+                "dibujo": "pluma",
+                "palabra": "cada"
+              },
+              {
+                "texto": "Sin deber nada",
+                "dibujo": "balanza",
+                "palabra": "sin",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
-          "texto": "Comprar fiado no es nuevo. A comienzos del siglo veinte, muchas tiendas de Estados Unidos ya les cobraban a sus clientes a fin de mes."
+          "escena": "c1-fiado",
+          "texto": "Comprar fiado no es nuevo. A comienzos del siglo veinte, muchas tiendas de Estados Unidos ya les cobraban a sus clientes a fin de mes.",
+          "cortes": [
+            {
+              "escena": "c1-tiendas",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f6",
-          "texto": "Hacia mil novecientos catorce, la compañía de telégrafos Western Union les dio a algunos clientes una placa de metal para pagar después. Y en los años veinte, una petrolera de California hizo lo mismo con la gasolina."
+          "escena": "c1-telegrafo",
+          "texto": "Hacia mil novecientos catorce, la compañía de telégrafos Western Union les dio a algunos clientes una placa de metal para pagar después. Y en los años veinte, una petrolera de California hizo lo mismo con la gasolina.",
+          "cortes": [
+            {
+              "escena": "c1-placa",
+              "palabra": 10
+            },
+            {
+              "escena": "c1-petrolera",
+              "palabra": 22
+            }
+          ]
         },
         {
           "id": "f7",
+          "escena": "c1-un-negocio",
           "texto": "Pero cada placa servía en un solo negocio: la de la tienda, en la tienda; la de la petrolera, en sus estaciones."
         },
         {
           "id": "f8",
+          "escena": "c1-adivina",
           "texto": "Ahora, adivina antes de que lo diga: ¿en qué año crees que alguien ya había escrito la expresión «tarjeta de crédito»?",
+          "cortes": [
+            {
+              "escena": "c1-pregunta-ano",
+              "palabra": 18
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f9",
+          "escena": "c1-1888",
           "texto": "En mil ochocientos ochenta y ocho. Es el uso más antiguo que se suele citar: una novela de Edward Bellamy que imaginaba cómo sería la vida en el año dos mil.",
+          "cortes": [
+            {
+              "escena": "c1-novela",
+              "palabra": 15
+            }
+          ],
           "interaccion": "revela-cifra"
         },
         {
           "id": "f10",
+          "escena": "c1-debito",
           "texto": "Aunque esa tarjeta de novela se parecía más a una de débito: cada persona gastaba su parte, sin deber nada."
         }
       ]
@@ -393,94 +736,683 @@
     {
       "id": "c2",
       "titulo": "La primera cena",
-      "escenas": {},
+      "escenas": {
+        "c2-nueva-york": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Volvamos a",
+              "Nueva York"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Año",
+              "numero": "49",
+              "abajo": "1949",
+              "lado": "derecha",
+              "palabra": "cuarenta"
+            }
+          }
+        },
+        "c2-sin-billetera": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "mcnamara",
+              "rol": "Se queda sin billetera",
+              "expresion": "sorprendido"
+            },
+            "derecha": {
+              "personaje": "esposa",
+              "nombre": "Su esposa",
+              "rol": "Paga la cuenta"
+            },
+            "firma": "derecha",
+            "palabra_firma": "pagar"
+          }
+        },
+        "c2-febrero": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Febrero",
+              "de 1950"
+            ],
+            "resalta": 1,
+            "dibujo": "calendario",
+            "palabra_dibujo": "febrero"
+          }
+        },
+        "c2-socio": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "mcnamara",
+              "rol": "Paga con tarjeta de cartón",
+              "expresion": "sonrisa"
+            },
+            "derecha": {
+              "personaje": "schneider"
+            },
+            "firma": "izquierda",
+            "palabra_firma": "pagó"
+          }
+        },
+        "c2-cena": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "La primera cena",
+            "autor": "Diners Club",
+            "fuente": "Así la llama la empresa (The First Supper)",
+            "medallon": false
+          }
+        },
+        "c2-asi": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Así funcionaba",
+            "fichas": [
+              {
+                "texto": "El socio firma la cuenta",
+                "dibujo": "pluma",
+                "palabra": "firmaba"
+              },
+              {
+                "texto": "Diners Club cobra al mes",
+                "dibujo": "calendario",
+                "palabra": "cobraba",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-comision": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El negocio:",
+              "la comisión"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "comisión"
+          }
+        },
+        "c2-siete": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "El negocio de Diners Club",
+            "cifras": [
+              {
+                "valor": 7,
+                "unidad": "%",
+                "rotulo": "Comisión del restaurante",
+                "palabra": "siete",
+                "resalta": true
+              },
+              {
+                "valor": 0,
+                "unidad": "%",
+                "rotulo": "Intereses al socio",
+                "palabra": "intereses"
+              }
+            ]
+          }
+        },
+        "c2-socios": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Diners Club, primeros años",
+            "actual": 2,
+            "palabra_actual": "cuarenta",
+            "hitos": [
+              {
+                "anio": "Feb. 1950",
+                "texto": "Primera cena con la tarjeta de cartón"
+              },
+              {
+                "anio": "1950",
+                "texto": "Empieza con un puñado de socios",
+                "palabra": "puñado"
+              },
+              {
+                "anio": "1951",
+                "texto": "Ya son 42.000 socios",
+                "palabra": "uno"
+              }
+            ]
+          }
+        },
+        "c2-mito-o": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Mito o",
+              "realidad?"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "realidad"
+          }
+        },
+        "c2-votar": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Nació de una billetera olvidada",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "pluma",
+                "palabra": "billetera"
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "documento",
+                "palabra": "decides"
+              }
+            ]
+          }
+        },
+        "c2-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Lo más probable:",
+              "mito"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "mito"
+          }
+        },
+        "c2-simmons": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "simmons",
+            "anios": "Libro, 1995",
+            "rol": "Manejaba la prensa de Diners Club",
+            "pose": "brazos-cruzados"
+          }
+        },
+        "c2-inventada": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Se la inventó",
+              "para hacerla",
+              "más atractiva"
+            ],
+            "resalta": 2,
+            "dibujo": "pluma",
+            "palabra_dibujo": "inventó"
+          }
+        },
+        "c2-idea": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "mcnamara",
+            "anios": "Según él",
+            "rol": "Se le ocurrió en un tren, camino al trabajo",
+            "pose": "pensar",
+            "expresion": "pensativo"
+          }
+        },
+        "c2-versiones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Dos versiones",
+            "fichas": [
+              {
+                "texto": "Simmons: la idea en un tren",
+                "dibujo": "tren",
+                "palabra": "versión"
+              },
+              {
+                "texto": "La empresa: la billetera",
+                "dibujo": "documento",
+                "palabra": "empresa",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-cargo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Diners Club",
+              "no era crédito",
+              "como el de hoy"
+            ],
+            "resalta": 2,
+            "dibujo": "documento",
+            "palabra_dibujo": "tarjeta"
+          }
+        },
+        "c2-cuotas": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Sin cuotas",
+            "rotulo": "Eso llegaría con los bancos",
+            "dibujo": "calendario",
+            "contar": false
+          }
+        }
+      },
       "frases": [
         {
           "id": "f11",
-          "texto": "Volvamos a Nueva York. Según cuenta la propia empresa, en mil novecientos cuarenta y nueve Frank McNamara se quedó sin billetera en un restaurante, y su esposa tuvo que ir a pagar."
+          "escena": "c2-nueva-york",
+          "texto": "Volvamos a Nueva York. Según cuenta la propia empresa, en mil novecientos cuarenta y nueve Frank McNamara se quedó sin billetera en un restaurante, y su esposa tuvo que ir a pagar.",
+          "cortes": [
+            {
+              "escena": "c2-sin-billetera",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f12",
-          "texto": "En febrero de mil novecientos cincuenta volvió al mismo restaurante con su socio, el abogado Ralph Schneider, y pagó con una tarjetita de cartón."
+          "escena": "c2-febrero",
+          "texto": "En febrero de mil novecientos cincuenta volvió al mismo restaurante con su socio, el abogado Ralph Schneider, y pagó con una tarjetita de cartón.",
+          "cortes": [
+            {
+              "escena": "c2-socio",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f13",
+          "escena": "c2-cena",
           "texto": "La empresa todavía la llama «la primera cena». Así nació Diners Club."
         },
         {
           "id": "f14",
+          "escena": "c2-asi",
           "texto": "El socio firmaba la cuenta y Diners Club se la cobraba una vez al mes."
         },
         {
           "id": "f15",
-          "texto": "El negocio era la comisión: los restaurantes le dejaban un siete por ciento de cada cuenta. Y el socio pagaba todo lo del mes, sin intereses."
+          "escena": "c2-comision",
+          "texto": "El negocio era la comisión: los restaurantes le dejaban un siete por ciento de cada cuenta. Y el socio pagaba todo lo del mes, sin intereses.",
+          "cortes": [
+            {
+              "escena": "c2-siete",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f16",
+          "escena": "c2-socios",
           "texto": "Empezó con un puñado de socios. En mil novecientos cincuenta y uno ya eran cuarenta y dos mil."
         },
         {
           "id": "f17",
+          "escena": "c2-mito-o",
           "texto": "Ahora, ¿mito o realidad? La tarjeta de crédito nació porque a un hombre se le olvidó la billetera en una cena. Tú decides.",
+          "cortes": [
+            {
+              "escena": "c2-votar",
+              "palabra": 9
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f18",
-          "texto": "Lo más probable: mito. Matty Simmons, que manejaba la prensa de Diners Club, escribió años después que él se inventó esa historia para hacer más atractiva la tarjeta."
+          "escena": "c2-veredicto",
+          "texto": "Lo más probable: mito. Matty Simmons, que manejaba la prensa de Diners Club, escribió años después que él se inventó esa historia para hacer más atractiva la tarjeta.",
+          "cortes": [
+            {
+              "escena": "c2-simmons",
+              "palabra": 5
+            },
+            {
+              "escena": "c2-inventada",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f19",
-          "texto": "Según él, a McNamara la idea se le ocurrió en un tren, camino al trabajo. Es su versión: la empresa sigue contando la de la billetera."
+          "escena": "c2-idea",
+          "texto": "Según él, a McNamara la idea se le ocurrió en un tren, camino al trabajo. Es su versión: la empresa sigue contando la de la billetera.",
+          "cortes": [
+            {
+              "escena": "c2-versiones",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f20",
-          "texto": "Y otro detalle: Diners Club no era una tarjeta de crédito como las de hoy. No dejaba pagar a cuotas. Eso llegaría con los bancos."
+          "escena": "c2-cargo",
+          "texto": "Y otro detalle: Diners Club no era una tarjeta de crédito como las de hoy. No dejaba pagar a cuotas. Eso llegaría con los bancos.",
+          "cortes": [
+            {
+              "escena": "c2-cuotas",
+              "palabra": 15
+            }
+          ]
         }
       ]
     },
     {
       "id": "c3",
       "titulo": "Sesenta mil sin pedirlas",
-      "escenas": {},
+      "escenas": {
+        "c3-septiembre": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Septiembre",
+              "de 1958"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Sep",
+              "numero": "18",
+              "abajo": "1958",
+              "lado": "derecha",
+              "palabra": "dieciocho"
+            }
+          }
+        },
+        "c3-fresno": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Wayne Paper Box & Printing Corporation J277 - Post Office, Fresno, California front.jpg",
+            "pie": "Correo de Fresno, California (postal antigua)",
+            "insignia": "Fresno, 1958",
+            "titulo": "Miles de buzones",
+            "palabras": {
+              "foto": "Fresno,",
+              "titulo": "miles"
+            }
+          }
+        },
+        "c3-sesenta-mil": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 60000,
+            "antes": "unas",
+            "rotulo": "tarjetas que nadie pidió",
+            "dibujo": "documento"
+          }
+        },
+        "c3-williams": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "williams",
+            "anios": "Bank of America",
+            "rol": "Detrás del experimento del banco",
+            "pose": "brazos-cruzados",
+            "palabra_anios": "Williams,",
+            "palabra_rol": "banco,"
+          }
+        },
+        "c3-trescientos": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 300,
+            "antes": "unos",
+            "unidad": "comercios",
+            "rotulo": "convencidos de aceptarla",
+            "dibujo": "documento"
+          }
+        },
+        "c3-novedad": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La novedad:",
+              "pagar una parte"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "parte"
+          }
+        },
+        "c3-rotativo": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Crédito rotativo",
+            "fichas": [
+              {
+                "texto": "El resto: deuda",
+                "dibujo": "documento",
+                "palabra": "resto"
+              },
+              {
+                "texto": "Con intereses",
+                "dibujo": "reloj",
+                "palabra": "intereses",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-mas-lejos": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No fue la",
+              "primera, pero",
+              "llegó más lejos"
+            ],
+            "resalta": 2,
+            "dibujo": "tren",
+            "palabra_dibujo": "lejos"
+          }
+        },
+        "c3-trece-meses": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Una tarjeta que creció",
+            "actual": 2,
+            "palabra_actual": "circulaban",
+            "hitos": [
+              {
+                "anio": "1950",
+                "texto": "Diners Club, tarjeta de cargo"
+              },
+              {
+                "anio": "1958",
+                "texto": "Fresno: crédito rotativo"
+              },
+              {
+                "anio": "+13 meses",
+                "texto": "Unos 2 millones en California"
+              }
+            ]
+          }
+        },
+        "c3-esperado": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Lo que esperaba el banco",
+            "cifras": [
+              {
+                "valor": 4,
+                "unidad": "%",
+                "rotulo": "Atrasos, como mucho",
+                "palabra": "cuatro",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-cuantas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuántas cuentas",
+              "se atrasaron?"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "atrasaron"
+          }
+        },
+        "c3-veintidos": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Cuentas atrasadas",
+            "cifras": [
+              {
+                "valor": 4,
+                "unidad": "%",
+                "rotulo": "Lo esperado",
+                "en": 0.02
+              },
+              {
+                "valor": 22,
+                "unidad": "%",
+                "rotulo": "Lo que pasó",
+                "palabra": "veintidós",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-fraude": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El fraude",
+              "se disparó"
+            ],
+            "resalta": 1,
+            "dibujo": "derrumbe",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-perdida": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 8.8,
+            "decimales": 1,
+            "moneda": "US$",
+            "unidad": "millones",
+            "rotulo": "Pérdida oficial en 15 meses",
+            "dibujo": "documento"
+          }
+        },
+        "c3-renuncia": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "williams",
+            "anios": "Renunció",
+            "rol": "Terminó dejando el banco",
+            "expresion": "serio"
+          }
+        },
+        "c3-siguio": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Aun así,",
+              "el banco siguió",
+              "y ganó dinero"
+            ],
+            "resalta": 2,
+            "dibujo": "montana",
+            "palabra_dibujo": "ganancias"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f21",
-          "texto": "El dieciocho de septiembre de mil novecientos cincuenta y ocho, en Fresno, California, miles de familias abrieron el buzón y se encontraron una tarjeta de Bank of America."
+          "escena": "c3-septiembre",
+          "texto": "El dieciocho de septiembre de mil novecientos cincuenta y ocho, en Fresno, California, miles de familias abrieron el buzón y se encontraron una tarjeta de Bank of America.",
+          "cortes": [
+            {
+              "escena": "c3-fresno",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f22",
+          "escena": "c3-sesenta-mil",
           "texto": "Eran unas sesenta mil, y nadie las había pedido. Era un experimento del banco."
         },
         {
           "id": "f23",
-          "texto": "Detrás estaba Joseph Williams, del banco, que antes había convencido a unos trescientos comercios de la ciudad de aceptarla."
+          "escena": "c3-williams",
+          "texto": "Detrás estaba Joseph Williams, del banco, que antes había convencido a unos trescientos comercios de la ciudad de aceptarla.",
+          "cortes": [
+            {
+              "escena": "c3-trescientos",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f24",
-          "texto": "Y traía una novedad: podías pagar solo una parte del mes, y el resto quedaba como deuda, con intereses. Eso se llama crédito rotativo."
+          "escena": "c3-novedad",
+          "texto": "Y traía una novedad: podías pagar solo una parte del mes, y el resto quedaba como deuda, con intereses. Eso se llama crédito rotativo.",
+          "cortes": [
+            {
+              "escena": "c3-rotativo",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f25",
-          "texto": "No era la primera tarjeta de un banco, pero sería la que llegaría más lejos. En trece meses ya circulaban unos dos millones en California."
+          "escena": "c3-mas-lejos",
+          "texto": "No era la primera tarjeta de un banco, pero sería la que llegaría más lejos. En trece meses ya circulaban unos dos millones en California.",
+          "cortes": [
+            {
+              "escena": "c3-trece-meses",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f26",
+          "escena": "c3-esperado",
           "texto": "El banco esperaba que, como mucho, el cuatro por ciento de las cuentas se atrasara en los pagos. ¿Cuántas crees que se atrasaron de verdad?",
+          "cortes": [
+            {
+              "escena": "c3-cuantas",
+              "palabra": 18
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f27",
+          "escena": "c3-veintidos",
           "texto": "El veintidós por ciento: más de una de cada cinco. Y el fraude se disparó.",
+          "cortes": [
+            {
+              "escena": "c3-fraude",
+              "palabra": 10
+            }
+          ],
           "interaccion": "revela-cifra"
         },
         {
           "id": "f28",
-          "texto": "Oficialmente, el banco perdió ocho coma ocho millones de dólares en los primeros quince meses, y Williams terminó renunciando."
+          "escena": "c3-perdida",
+          "texto": "Oficialmente, el banco perdió ocho coma ocho millones de dólares en los primeros quince meses, y Williams terminó renunciando.",
+          "cortes": [
+            {
+              "escena": "c3-renuncia",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f29",
+          "escena": "c3-siguio",
           "texto": "Aun así, el banco siguió, y en pocos años la tarjeta empezó a dar ganancias."
         }
       ]
@@ -488,68 +1420,413 @@
     {
       "id": "c4",
       "titulo": "Una lluvia de plástico",
-      "escenas": {},
+      "escenas": {
+        "c4-copiaron": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Otros bancos",
+              "copiaron",
+              "la idea"
+            ],
+            "resalta": 2,
+            "dibujo": "documento",
+            "palabra_dibujo": "idea"
+          }
+        },
+        "c4-chicago": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Millones",
+            "rotulo": "de tarjetas sin pedir, Chicago 1966",
+            "dibujo": "calendario",
+            "contar": false
+          }
+        },
+        "c4-ladrones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Tarjetas robadas",
+            "fichas": [
+              {
+                "texto": "Sacadas del correo",
+                "dibujo": "documento",
+                "palabra": "ladrones"
+              },
+              {
+                "texto": "Para compras de Navidad",
+                "dibujo": "calendario",
+                "palabra": "compras",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-prohibio": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Estados Unidos",
+              "lo prohibió"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "prohibió"
+          }
+        },
+        "c4-solo-si": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Desde 1970, solo se envía",
+            "fichas": [
+              {
+                "texto": "A quien la pide",
+                "dibujo": "pluma",
+                "palabra": "desde"
+              },
+              {
+                "texto": "Para reemplazar una",
+                "dibujo": "documento",
+                "palabra": "reemplazar"
+              }
+            ]
+          }
+        },
+        "c4-red": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "De Fresno a una red",
+            "actual": 2,
+            "palabra_actual": "formaron",
+            "hitos": [
+              {
+                "anio": "1950",
+                "texto": "Diners Club: tarjeta de cargo"
+              },
+              {
+                "anio": "1958",
+                "texto": "Fresno: crédito rotativo",
+                "palabra": "Fresno"
+              },
+              {
+                "anio": "1970",
+                "texto": "Los bancos forman su propia empresa",
+                "palabra": "formaron"
+              }
+            ]
+          }
+        },
+        "c4-setenta-seis": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1976",
+            "rotulo": "Le ponen un nombre corto",
+            "dibujo": "calendario",
+            "contar": false
+          }
+        },
+        "c4-visa": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Suena igual",
+              "en cualquier",
+              "idioma: Visa"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f30",
-          "texto": "Otros bancos copiaron la idea. En mil novecientos sesenta y seis, en Chicago, varios repartieron millones de tarjetas sin pedir, justo antes de Navidad."
+          "escena": "c4-copiaron",
+          "texto": "Otros bancos copiaron la idea. En mil novecientos sesenta y seis, en Chicago, varios repartieron millones de tarjetas sin pedir, justo antes de Navidad.",
+          "cortes": [
+            {
+              "escena": "c4-chicago",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f31",
+          "escena": "c4-ladrones",
           "texto": "Y hubo ladrones que las sacaban del correo y de los buzones para irse de compras navideñas."
         },
         {
           "id": "f32",
-          "texto": "En mil novecientos setenta, Estados Unidos lo prohibió: desde entonces, una tarjeta de crédito solo se puede enviar a quien la pide, o para reemplazar una que ya tenía."
+          "escena": "c4-prohibio",
+          "texto": "En mil novecientos setenta, Estados Unidos lo prohibió: desde entonces, una tarjeta de crédito solo se puede enviar a quien la pide, o para reemplazar una que ya tenía.",
+          "cortes": [
+            {
+              "escena": "c4-solo-si",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f33",
+          "escena": "c4-red",
           "texto": "Mientras tanto, la tarjeta de Fresno se volvió una red de muchos bancos, que en mil novecientos setenta formaron su propia empresa."
         },
         {
           "id": "f34",
-          "texto": "Y en mil novecientos setenta y seis le pusieron un nombre corto, que sonara igual en cualquier idioma: Visa."
+          "escena": "c4-setenta-seis",
+          "texto": "Y en mil novecientos setenta y seis le pusieron un nombre corto, que sonara igual en cualquier idioma: Visa.",
+          "cortes": [
+            {
+              "escena": "c4-visa",
+              "palabra": 10
+            }
+          ]
         }
       ]
     },
     {
       "id": "c5",
       "titulo": "¿Quién la inventó?",
-      "escenas": {},
+      "escenas": {
+        "c5-quien": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Quién inventó",
+              "la tarjeta",
+              "de crédito?"
+            ],
+            "resalta": 2
+          }
+        },
+        "c5-cadena": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "La placa",
+                "palabra": "placa"
+              },
+              {
+                "texto": "Restaurantes",
+                "palabra": "tarjeta"
+              },
+              {
+                "texto": "El crédito",
+                "palabra": "y"
+              }
+            ],
+            "anios": [
+              "1914",
+              "1950",
+              "1958"
+            ],
+            "palabra_atras": "crédito",
+            "rotulo_atras": "Una cadena de ideas"
+          }
+        },
+        "c5-facil": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Más fácil de contar",
+            "fichas": [
+              {
+                "texto": "La billetera olvidada",
+                "dibujo": "documento",
+                "palabra": "billetera"
+              },
+              {
+                "texto": "Una idea en un tren",
+                "dibujo": "tren",
+                "palabra": "contar",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-leccion": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La lección:",
+              "plata que",
+              "te prestan"
+            ],
+            "resalta": 2
+          }
+        },
+        "c5-riesgo": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Gran idea",
+            "rotulo": "y también su gran riesgo",
+            "dibujo": "balanza",
+            "contar": false
+          }
+        },
+        "c5-repaso": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿En qué año",
+              "empezó",
+              "Diners Club?"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "Diners"
+          }
+        },
+        "c5-fechas": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Las fechas",
+            "actual": 2,
+            "palabra_actual": "ocho.",
+            "hitos": [
+              {
+                "anio": "1914",
+                "texto": "La placa de metal"
+              },
+              {
+                "anio": "1950",
+                "texto": "Diners Club",
+                "palabra": "cincuenta."
+              },
+              {
+                "anio": "1958",
+                "texto": "Las tarjetas de Fresno",
+                "palabra": "Fresno?"
+              }
+            ]
+          }
+        },
+        "c5-visa-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Y el nombre",
+              "Visa?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c5-visa-anio": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1976",
+            "rotulo": "El nombre Visa",
+            "dibujo": "calendario",
+            "contar": false
+          }
+        },
+        "c5-comentar": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Qué te sorprendió más?",
+            "fichas": [
+              {
+                "texto": "La cena que quizá no pasó",
+                "dibujo": "pluma",
+                "palabra": "cena"
+              },
+              {
+                "texto": "60.000 tarjetas sin pedir",
+                "dibujo": "documento",
+                "palabra": "sesenta"
+              }
+            ]
+          }
+        },
+        "c5-comentarios": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Cuéntanoslo",
+              "en los",
+              "comentarios"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true
+          }
+        },
+        "c5-aviso": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Educativo",
+            "rotulo": "No es asesoría financiera",
+            "dibujo": "documento",
+            "contar": false
+          }
+        }
+      },
       "frases": [
         {
           "id": "f35",
-          "texto": "Entonces, ¿quién inventó la tarjeta de crédito? Nadie, en un solo día. Fue una cadena: la placa de la tienda, la tarjeta de los restaurantes y el crédito del banco."
+          "escena": "c5-quien",
+          "texto": "Entonces, ¿quién inventó la tarjeta de crédito? Nadie, en un solo día. Fue una cadena: la placa de la tienda, la tarjeta de los restaurantes y el crédito del banco.",
+          "cortes": [
+            {
+              "escena": "c5-cadena",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f36",
+          "escena": "c5-facil",
           "texto": "Y la historia de la billetera sobrevivió porque era más fácil de contar que una idea en un tren."
         },
         {
           "id": "f37",
-          "texto": "La lección: una tarjeta de crédito no es plata que tienes, es plata que te prestan. Esa fue la gran idea de Fresno, y también su gran riesgo."
+          "escena": "c5-leccion",
+          "texto": "La lección: una tarjeta de crédito no es plata que tienes, es plata que te prestan. Esa fue la gran idea de Fresno, y también su gran riesgo.",
+          "cortes": [
+            {
+              "escena": "c5-riesgo",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f38",
+          "escena": "c5-repaso",
           "texto": "Repaso rápido: ¿en qué año empezó Diners Club?",
           "interaccion": "repaso",
           "pausa_despues": 2.5
         },
         {
           "id": "f39",
+          "escena": "c5-fechas",
           "texto": "En mil novecientos cincuenta. ¿Y las tarjetas de Fresno? Mil novecientos cincuenta y ocho."
         },
         {
           "id": "f40",
-          "texto": "¿Y el nombre Visa? Mil novecientos setenta y seis."
+          "escena": "c5-visa-pregunta",
+          "texto": "¿Y el nombre Visa? Mil novecientos setenta y seis.",
+          "cortes": [
+            {
+              "escena": "c5-visa-anio",
+              "palabra": 4
+            }
+          ]
         },
         {
           "id": "f41",
+          "escena": "c5-comentar",
           "texto": "¿Qué te sorprendió más: la cena que quizá nunca pasó o las sesenta mil tarjetas que nadie pidió? Cuéntanoslo en los comentarios.",
+          "cortes": [
+            {
+              "escena": "c5-comentarios",
+              "palabra": 18
+            }
+          ],
           "interaccion": "comentar"
         },
         {
           "id": "f42",
+          "escena": "c5-aviso",
           "texto": "Contenido educativo, no es asesoría financiera."
         }
       ]

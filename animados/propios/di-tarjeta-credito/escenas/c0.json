@@ -1,0 +1,23 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-cena": { "plantilla": "titular", "datos": { "lineas": ["Una cena,", "una billetera"], "resalta": 1, "todo_al_inicio": true, "calendario": { "arriba": "Año", "numero": "49", "abajo": "1949", "lado": "derecha", "palabra": "cuarenta" } } },
+    "c0-hombre": { "plantilla": "personaje", "datos": { "personaje": "mcnamara", "nombre": "Un hombre de negocios", "anios": "1949", "rol": "Cena en Nueva York y no tiene billetera", "pose": "pensar", "expresion": "sorprendido", "palabra_anios": "cuarenta", "palabra_rol": "buscó" } },
+    "c0-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Tú te crees", "esa historia?"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "historia" } },
+    "c0-prueba": { "plantilla": "fichas", "datos": { "titulo": "Hoy, a prueba", "fichas": [
+      { "texto": "La billetera olvidada", "dibujo": "documento", "palabra": "ponemos" },
+      { "texto": "Algo más raro", "dibujo": "calendario", "palabra": "raro", "resalta": true } ] } },
+    "c0-sesenta": { "plantilla": "cifra", "datos": { "valor": 60000, "antes": "unas", "rotulo": "tarjetas que nadie había pedido", "dibujo": "documento", "palabra": "sesenta" } },
+    "c0-plan": { "plantilla": "fichas", "datos": { "titulo": "En este video", "fichas": [
+      { "texto": "Una adivinanza", "dibujo": "reloj", "palabra": "adivinanza" },
+      { "texto": "Mito o realidad", "dibujo": "balanza", "palabra": "mito" },
+      { "texto": "Repaso de fechas", "dibujo": "calendario", "palabra": "repaso" } ] } },
+    "c0-aclaracion": { "plantilla": "titular", "datos": { "lineas": ["Sin consejos", "financieros,", "solo historia"], "resalta": 2, "dibujo": "pluma", "palabra_dibujo": "historia" } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-cena", "cortes": [{ "escena": "c0-hombre", "palabra": 15 }] },
+    { "id": "f2", "escena": "c0-pregunta" },
+    { "id": "f3", "escena": "c0-prueba", "cortes": [{ "escena": "c0-sesenta", "palabra": 22 }] },
+    { "id": "f4", "escena": "c0-plan", "cortes": [{ "escena": "c0-aclaracion", "palabra": 12 }] }
+  ]
+}

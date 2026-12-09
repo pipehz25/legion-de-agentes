@@ -1,0 +1,34 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-fiado": { "plantilla": "titular", "datos": { "lineas": ["Comprar fiado", "no es nuevo"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "nuevo" } },
+    "c1-tiendas": { "plantilla": "fichas", "datos": { "titulo": "Comienzos del siglo XX", "fichas": [
+      { "texto": "Compras fiadas", "dibujo": "pluma", "palabra": "tiendas" },
+      { "texto": "Pago a fin de mes", "dibujo": "calendario", "palabra": "cobraban", "resalta": true } ] } },
+    "c1-telegrafo": { "plantilla": "titular", "datos": { "lineas": ["Hacia 1914,", "Western Union"], "resalta": 1, "calendario": { "arriba": "Año", "numero": "14", "abajo": "1914", "lado": "izquierda", "palabra": "catorce" } } },
+    "c1-placa": { "plantilla": "cifra", "datos": { "cifra": "Placa", "rotulo": "de metal, para pagar después", "dibujo": "documento", "contar": false } },
+    "c1-petrolera": { "plantilla": "titular", "datos": { "lineas": ["En los años veinte,", "la gasolina"], "resalta": 1, "calendario": { "arriba": "Años", "numero": "20", "abajo": "siglo XX", "lado": "derecha", "palabra": "veinte" } } },
+    "c1-un-negocio": { "plantilla": "fichas", "datos": { "titulo": "Cada placa, un solo negocio", "fichas": [
+      { "texto": "Tienda: solo en su tienda", "dibujo": "documento", "palabra": "placa" },
+      { "texto": "Petrolera: sus estaciones", "dibujo": "draga", "palabra": "petrolera", "resalta": true } ] } },
+    "c1-adivina": { "plantilla": "titular", "datos": { "lineas": ["Adivina antes", "de que lo diga"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "adivina" } },
+    "c1-pregunta-ano": { "plantilla": "cifra", "datos": { "cifra": "¿En qué año?", "rotulo": "Ya se había escrito «tarjeta de crédito»", "dibujo": "calendario", "contar": false } },
+    "c1-1888": { "plantilla": "linea-tiempo", "datos": { "titulo": "«Tarjeta de crédito», por escrito", "actual": 0, "palabra_actual": "ochocientos", "hitos": [
+      { "anio": "1888", "texto": "Edward Bellamy escribe «tarjeta de crédito»", "palabra": "ochocientos" },
+      { "anio": "1914", "texto": "Western Union: una placa de metal" },
+      { "anio": "1924", "texto": "Una petrolera: gasolina a cuenta" } ] } },
+    "c1-novela": { "plantilla": "recorte", "datos": { "foto": "File:In hetjaar 2000 (Bellamy 1890, cover).jpg", "pie": "Edición neerlandesa de 1890", "insignia": "Looking Backward", "titulo": "La vida en el año 2000", "texto": "Novela de Edward Bellamy, 1888", "lado": "izquierda", "palabras": { "foto": "novela", "texto": "Edward", "titulo": "imaginaba" } } },
+    "c1-debito": { "plantilla": "fichas", "datos": { "titulo": "La tarjeta de la novela", "fichas": [
+      { "texto": "Parecida a una de débito", "dibujo": "documento", "palabra": "tarjeta" },
+      { "texto": "Cada quien gasta su parte", "dibujo": "pluma", "palabra": "cada" },
+      { "texto": "Sin deber nada", "dibujo": "balanza", "palabra": "sin", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-fiado", "cortes": [{ "escena": "c1-tiendas", "palabra": 10 }] },
+    { "id": "f6", "escena": "c1-telegrafo", "cortes": [{ "escena": "c1-placa", "palabra": 10 }, { "escena": "c1-petrolera", "palabra": 22 }] },
+    { "id": "f7", "escena": "c1-un-negocio" },
+    { "id": "f8", "escena": "c1-adivina", "cortes": [{ "escena": "c1-pregunta-ano", "palabra": 18 }] },
+    { "id": "f9", "escena": "c1-1888", "cortes": [{ "escena": "c1-novela", "palabra": 15 }] },
+    { "id": "f10", "escena": "c1-debito" }
+  ]
+}

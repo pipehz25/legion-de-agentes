@@ -1,0 +1,36 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-quien": { "plantilla": "titular", "datos": { "lineas": ["¿Quién inventó", "la tarjeta", "de crédito?"], "resalta": 2 } },
+    "c5-cadena": { "plantilla": "cadena", "datos": {
+      "eslabones": [ { "texto": "La placa", "palabra": "placa" }, { "texto": "Restaurantes", "palabra": "tarjeta" }, { "texto": "El crédito", "palabra": "y" } ],
+      "anios": ["1914", "1950", "1958"], "palabra_atras": "crédito", "rotulo_atras": "Una cadena de ideas" } },
+    "c5-facil": { "plantilla": "fichas", "datos": { "titulo": "Más fácil de contar", "fichas": [
+      { "texto": "La billetera olvidada", "dibujo": "documento", "palabra": "billetera" },
+      { "texto": "Una idea en un tren", "dibujo": "tren", "palabra": "contar", "resalta": true } ] } },
+    "c5-leccion": { "plantilla": "titular", "datos": { "lineas": ["La lección:", "plata que", "te prestan"], "resalta": 2 } },
+    "c5-riesgo": { "plantilla": "cifra", "datos": { "cifra": "Gran idea", "rotulo": "y también su gran riesgo", "dibujo": "balanza", "contar": false } },
+    "c5-repaso": { "plantilla": "titular", "datos": { "lineas": ["¿En qué año", "empezó", "Diners Club?"], "resalta": 2, "dibujo": "reloj", "palabra_dibujo": "Diners" } },
+    "c5-fechas": { "plantilla": "linea-tiempo", "datos": { "titulo": "Las fechas", "actual": 2, "palabra_actual": "ocho.", "hitos": [
+      { "anio": "1914", "texto": "La placa de metal" },
+      { "anio": "1950", "texto": "Diners Club", "palabra": "cincuenta." },
+      { "anio": "1958", "texto": "Las tarjetas de Fresno", "palabra": "Fresno?" } ] } },
+    "c5-visa-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Y el nombre", "Visa?"], "resalta": 1, "todo_al_inicio": true } },
+    "c5-visa-anio": { "plantilla": "cifra", "datos": { "cifra": "1976", "rotulo": "El nombre Visa", "dibujo": "calendario", "contar": false } },
+    "c5-comentar": { "plantilla": "fichas", "datos": { "titulo": "¿Qué te sorprendió más?", "fichas": [
+      { "texto": "La cena que quizá no pasó", "dibujo": "pluma", "palabra": "cena" },
+      { "texto": "60.000 tarjetas sin pedir", "dibujo": "documento", "palabra": "sesenta" } ] } },
+    "c5-comentarios": { "plantilla": "titular", "datos": { "lineas": ["Cuéntanoslo", "en los", "comentarios"], "resalta": 2, "todo_al_inicio": true } },
+    "c5-aviso": { "plantilla": "cifra", "datos": { "cifra": "Educativo", "rotulo": "No es asesoría financiera", "dibujo": "documento", "contar": false } }
+  },
+  "frases": [
+    { "id": "f35", "escena": "c5-quien", "cortes": [{ "escena": "c5-cadena", "palabra": 12 }] },
+    { "id": "f36", "escena": "c5-facil" },
+    { "id": "f37", "escena": "c5-leccion", "cortes": [{ "escena": "c5-riesgo", "palabra": 16 }] },
+    { "id": "f38", "escena": "c5-repaso" },
+    { "id": "f39", "escena": "c5-fechas" },
+    { "id": "f40", "escena": "c5-visa-pregunta", "cortes": [{ "escena": "c5-visa-anio", "palabra": 4 }] },
+    { "id": "f41", "escena": "c5-comentar", "cortes": [{ "escena": "c5-comentarios", "palabra": 18 }] },
+    { "id": "f42", "escena": "c5-aviso" }
+  ]
+}
