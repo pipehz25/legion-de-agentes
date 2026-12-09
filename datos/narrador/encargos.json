@@ -1,6 +1,6 @@
 {
   "_info": "Encargos de personas al Narrador con /encargo (D-29). Los escriben el orquestador de /encargo y el Narrador. Estados del encargo: analizando, esperando-ok, produciendo, pausado. Estados de un tema: propuesto, en-produccion (con pc), hecho (con fecha y ruta), descartado. Los temas de los encargos viven aqui, no en temas.json, para que /turno-narrador y /turno-shorts no se los lleven. El formato de cada encargo esta en animados/contenido/formatos/<formato>.md.",
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "encargos": [
     {
       "id": "enc-robos-famosos",
@@ -191,6 +191,166 @@
             }
           ],
           "nota": "Las cifras cambian entre fuentes (30 o 40 países; dólares o euros): el video dice «unos 100 bancos de unos 30 países» y «hasta 1.000 millones», y lo explica como mito o realidad. No se nombra al detenido (no hay sentencia en las fuentes). Sin mapa del mundo hasta que exista mapa-mundo.",
+          "estado": "propuesto"
+        }
+      ]
+    },
+    {
+      "id": "enc-getaway-kings",
+      "creado": "2026-12-09T00:00:00-05:00",
+      "pc": "santiago",
+      "canal": "Getaway Kings (UCR786Gejoa_mVOR23t2_UQw; cuenta gta-us del espacio gta, D-31)",
+      "formato": "real-life-heist",
+      "nicho": "robos",
+      "idioma": "en",
+      "tema_visual": "leonida (nuevo; especificación en el formato §5, aún no existe en temas.mjs)",
+      "voz": "por elegir con Santiago: verdict (elevenlabs_ZmqEPiBIr4itJeB29TyD), maven (elevenlabs_OtHu0lbpdNTqJVqaxDtR) o phil-o (elevenlabs_a6YaeYIc6oXYWy63PGIu); formato §6",
+      "estado": "esperando-ok",
+      "ficha": "salidas/narrador/encargos/enc-getaway-kings.md",
+      "paquete_canal": "docs/canales/getaway-kings.md",
+      "referencias": [],
+      "instrucciones": [
+        {
+          "fecha": "2026-12-09",
+          "de": "santiago",
+          "dicho": "podemos hacer estos canales como los de robos y atracos famosos de la historia y logrando como ponerlo similar a gta 6 / si por favor empieza y subámoslo con la estrategia que ya tenemos en github, paso a paso, creando títulos llamativos, creando banners llamativos también",
+          "texto": "El canal Getaway Kings pasa a ser un canal de robos y atracos reales famosos, en inglés para EE. UU., con estética inspirada en GTA 6 (D-31). Misma receta que enc-robos-famosos (robo-con-mecanismo: el lugar imposible, la fachada, cómo vencieron la barrera, el golpe, la huida y el detalle que los delató), adaptada al público de EE. UU. y a la estética: neón de atardecer de Miami, contador de estrellas de búsqueda que sube cuando la policía se acerca, ruta de escape en un minimapa, carteles de misión por capítulo y un final tipo BUSTED cuando los atrapan. Nada de logos, tipografías ni arte de Rockstar; no se dice que es GTA (la comparación solo como gancho honesto); se cuenta qué pasó y cómo los atraparon, nunca cómo repetirlo. Largos horizontales y 4 o 5 Shorts de cada uno. Títulos y miniaturas llamativos, y logo y banner del canal llamativos, dibujados con nuestro motor. Primer caso propuesto: Bonnie and Clyde; después Amberes 2003, Loomis Fargo 1997, Fortaleza 2005 y D. B. Cooper. La voz en inglés se elige con Santiago antes de gastar."
+        }
+      ],
+      "temas": [
+        {
+          "id": "en-gk-bonnie-clyde",
+          "titulo": "Bonnie and Clyde's REAL Getaway: Why Police Couldn't Catch Them for Two Years",
+          "pregunta": "¿Por qué una pareja que asaltaba tiendas, gasolineras y bancos pequeños, sin sacar mucho más de 1.500 dólares en ningún golpe, pasó dos años huyendo de la policía, y qué trato con la familia de uno de su banda le puso fin?",
+          "angulo": "Mito o realidad, contado como persecución. El cine los volvió glamurosos ladrones de bancos, pero en realidad robaban sobre todo tiendas de víveres, gasolineras y bancos pequeños, y probablemente ningún golpe les dejó más de 1.500 dólares. Mientras tanto, la banda dejó al menos una docena de muertos, la mayoría policías: va en una frase y sin detalles. El centro es la huida: carros robados y fronteras estatales que la policía local no podía cruzar (el minimapa recorre Texas, Oklahoma, Arkansas, Iowa y Luisiana). Las fotos halladas en 1933 los volvieron famosos en todo el país (3 o 4 estrellas). El FBI entró por un carro robado que había cruzado estados, con un frasco de receta médica adentro. Lo que los delató: los padres de Henry Methvin pactaron clemencia para su hijo y ayudaron a tender la trampa en un camino de Luisiana el 23 de mayo de 1934. Final: veredicto closed, porque terminó en muertes; sin sello BUSTED ni nada de juego.",
+          "fuentes": [
+            {
+              "dato": "Clyde salió en libertad condicional en febrero de 1932; las fotos halladas en una escena de 1933 los volvieron famosos en todo el país; Frank Hamer dirigió la búsqueda; los padres de Henry Methvin pactaron con Texas clemencia para su hijo y ayudaron a la emboscada del 23 de mayo de 1934 cerca de Gibsland, Luisiana",
+              "fuente": "PBS American Experience, «Bonnie & Clyde»",
+              "url": "https://www.pbs.org/wgbh/americanexperience/features/bonnieclyde"
+            },
+            {
+              "dato": "Robaban tiendas de víveres, gasolineras y bancos pequeños, y probablemente no sacaron más de 1.500 dólares de ningún robo; doce asesinatos, la mayoría de policías; en abril de 1933 cruzaron de Luisiana a Arkansas en un carro robado; la policía, con ayuda de Henry Methvin, les tendió una trampa cerca de Gibsland, Luisiana, la mañana del 23 de mayo de 1934",
+              "fuente": "Encyclopedia of Arkansas (Central Arkansas Library System), «Bonnie and Clyde»",
+              "url": "https://encyclopediaofarkansas.net/entries/bonnie-and-clyde-3207/"
+            },
+            {
+              "dato": "Un Ford robado en Pawhuska (Oklahoma) apareció abandonado con un frasco de receta médica que llevó al FBI a una farmacia de Nacogdoches (Texas) y a una tía de Clyde Barrow; emboscada cerca de Sailes, parroquia de Bienville (Luisiana), el 23 de mayo de 1934",
+              "fuente": "FBI, «Bonnie and Clyde» (Famous Cases & Criminals)",
+              "url": "https://www.fbi.gov/history/famous-cases/bonnie-and-clyde"
+            }
+          ],
+          "nota": "Límites: la violencia va en una frase y con respeto a los policías asesinados; nada del tiroteo final (ni cuántas balas, ni el carro, ni fotos de los cuerpos); ninguna foto de ellos posando con armas; la película de 1967 y The Highwaymen (2019) solo se nombran. El HUD se apaga al final (veredicto closed). La cifra de muertes varía entre fuentes (12 o 13): se dice «at least a dozen». La página del FBI no abrió (403): el dato del frasco y de Pawhuska sale de ella por el buscador; se busca una segunda fuente al escribir el guion o se deja fuera. Falta el mapa de EE. UU.: necesita minimapa (formato §5.3). Anuncios: el tema es violento; se revisa restriccion_edad y que el título y la miniatura no hablen de muertes. Es el primer caso que propuso Santiago; la ficha pregunta si va primero.",
+          "estado": "propuesto"
+        },
+        {
+          "id": "en-gk-antwerp-diamonds",
+          "titulo": "They Emptied 123 Boxes in a Diamond Vault — and a Half-Eaten Sandwich Got Them BUSTED",
+          "pregunta": "¿Cómo salieron limpios de la bóveda del centro de diamantes de Amberes después de vaciar 123 cajas, y por qué la parada para botar la basura en la huida los hundió?",
+          "angulo": "La huida, no la bóveda (la bóveda es el ángulo de El Plano del Golpe). La banda salió sin disparar una alarma, con un botín estimado en unos 100 millones de dólares, y todo se cayó en el camino de vuelta. Botaron bolsas con pruebas junto a la carretera (las grabaciones de seguridad que se habían llevado, papeles y un sándwich a medio comer), y el dueño del terreno llamó a la policía. Minimapa de Amberes hacia Bruselas; las estrellas van de 0 a 5 en pocos días. Mito o realidad: la versión que el jefe le contó a la revista Wired en 2009 (que todo fue un fraude al seguro y que el botín fue menor) es solo suya y no se probó. Veredicto BUSTED, con «LOOT · NEVER FOUND»: los diamantes nunca aparecieron.",
+          "fuentes": [
+            {
+              "dato": "15 y 16 de febrero de 2003; unos 100 millones de dólares en diamantes; 123 de 160 cajas vaciadas; la banda alquiló oficinas en el edificio haciéndose pasar por comerciantes; botaron junto a la carretera las grabaciones de seguridad robadas y un sándwich a medio comer con ADN; el jefe, condenado a 10 años; los diamantes no se recuperaron",
+              "fuente": "National Geographic (2013)",
+              "url": "https://www.nationalgeographic.com/culture/article/130509-diamond-heist-crime-jewel-thief"
+            },
+            {
+              "dato": "100 millones de dólares en diamantes, gemas y joyas del Antwerp World Diamond Centre en febrero de 2003; el jefe, condenado a 10 años",
+              "fuente": "Guinness World Records, «Largest diamond heist»",
+              "url": "https://www.guinnessworldrecords.com/world-records/112164-largest-diamond-heist"
+            },
+            {
+              "dato": "Los descubrieron por un sándwich de salami a medio comer y otras pistas de la basura; se llevaron las grabaciones de esa noche y el botín nunca apareció",
+              "fuente": "BBC News Mundo (2025, republicado por Acento)",
+              "url": "https://acento.com.do/bbc-news-mundo/los-diamantes-de-amberes-como-fueron-descubiertos-los-protagonistas-del-robo-del-siglo-gracias-a-un-palo-de-escoba-una-comadreja-y-un-sandwich-de-salami-9591358.html"
+            },
+            {
+              "dato": "Basura tirada en un campo y denunciada por su dueño; el sándwich con ADN; condenas de 10 y 5 años; la versión del jefe sobre un botín menor fue desmentida",
+              "fuente": "La Capital de Mar del Plata (2023)",
+              "url": "https://www.lacapitalmdp.com/a-dos-decadas-del-robo-mas-audaz-que-fue-resuelto-por-un-monton-de-basura/"
+            }
+          ],
+          "nota": "Ya está en enc-robos-famosos (en-diamantes-amberes, en español): aquí se escribe de cero, en inglés y con el ángulo de la huida. Nunca se traduce ese guion ni se copian sus escenas, y no se publican los dos la misma semana. El valor es una estimación, y el video lo dice. Las fuentes no coinciden en de quién era el ADN del sándwich: se dice «one of them». El total de cajas varía (160 o 189): solo «123 boxes». Que la basura quedó junto a la autopista E19 y que el jefe fue detenido al volver al edificio salen de fuentes secundarias: se confirman con dos fuentes al escribir. Necesita minimapa con Europa (formato §5.3).",
+          "estado": "propuesto"
+        },
+        {
+          "id": "en-gk-loomis-fargo",
+          "titulo": "He Drove $17 MILLION Out of the Vault in One Night — a $635,000 House Got Them BUSTED",
+          "pregunta": "¿Cómo sacó un supervisor de bóveda más de 17 millones de dólares en efectivo de Loomis Fargo, en Charlotte, en una sola noche, y por qué lo que hicieron sus cómplices con el dinero tumbó todo el plan?",
+          "angulo": "El hombre de adentro y una huida partida en dos. Un empleado de la bóveda carga el efectivo en una camioneta de la empresa (lo graban las cámaras) y huye a México, mientras sus cómplices se quedan con el dinero en Carolina del Norte. El minimapa sigue las dos rutas: la camioneta en Charlotte y el viaje a México. Las estrellas suben con el gasto: una pareja que vivía en una casa móvil se muda a una casa de 635.000 dólares, compra un BMW convertible y guarda dinero en cajas de seguridad, y el FBI la vigila. Unos cinco meses después lo detienen cerca de Cozumel, y a los demás en Carolina del Norte. Veredicto BUSTED: más de 20 acusados, Ghantt condenado a siete años y medio y la mayor parte del dinero recuperada. Mito o realidad: ¿un plan perfecto? No los hundió la policía, sino el gasto. Es el caso más cercano a «misión de huida» y no tiene muertos.",
+          "fuentes": [
+            {
+              "dato": "17 millones; David Scott Ghantt, de 28 años; las cámaras lo grabaron cargando bolsas de dinero en la bóveda de Charlotte y en una camioneta de la empresa; detenido en una isla cerca de Cozumel tras casi cinco meses de búsqueda; siete acusados; Steve y Michelle Chambers pasaron de una casa móvil a una casa de 635.000 dólares; incautaron carros y nueve cajas de seguridad; varios millones recuperados de una camioneta en el condado de Mecklenburg",
+              "fuente": "CBS News / AP, «Seven Charged In $17M Heist» (2 de marzo de 1998)",
+              "url": "https://cbsnews.com/news/seven-charged-in-17m-heist"
+            },
+            {
+              "dato": "17 millones de la bóveda de una empresa de camiones blindados en Charlotte, uno de los mayores robos de su tipo en EE. UU.; Ghantt, exconductor y supervisor de Loomis, condenado a 7 años y medio; Chambers, a 11 años y 3 meses; más de 20 acusados; más de 2 millones seguían perdidos",
+              "fuente": "Deseret News / AP, «Key players in vault heist sentenced to federal prison» (30 de abril de 1999)",
+              "url": "https://www.deseret.com/1999/4/30/19442930/key-players-in-vault-heist-sentenced-to-federal-prison"
+            },
+            {
+              "dato": "Más de 17 millones en un turno de noche de 1997 en el oeste de Charlotte; unas 2.800 libras de dinero cargadas en una camioneta; 20 condenados; el FBI lo resolvió en parte por el gasto de Steven Chambers (una casa de lujo y un BMW convertible); restitución ordenada de 18,9 millones, de la que se ha cobrado menos de 1 millón",
+              "fuente": "Claims Journal (con la AP y The Charlotte Observer), 13 de septiembre de 2022",
+              "url": "https://amp.claimsjournal.com/news/southeast/2022/09/13/312671.htm"
+            }
+          ],
+          "nota": "Personas reales: Ghantt ya cumplió su condena y hoy es una persona privada; de él, solo hechos con fuente y sin burla. El supuesto plan de un cómplice para hacerlo matar sale de una declaración jurada del FBI (CBS/AP, 1998): si se menciona, en una frase y como «according to an FBI affidavit». La película Masterminds (2016) solo se nombra. Las 2.800 libras tienen una sola fuente: se busca la segunda o se dice «more than a ton of cash» con fuente. La fecha exacta (la noche del 4 al 5 de octubre de 1997) se confirma al escribir; mientras tanto, «early October 1997». Necesita minimapa con EE. UU. y México. Recomendado como primer video (ficha, pregunta 2).",
+          "estado": "propuesto"
+        },
+        {
+          "id": "en-gk-fortaleza-tunnel",
+          "titulo": "They Tunneled Into Brazil's Central Bank for 3.5 TONS of Cash — a Truck Got Them BUSTED",
+          "pregunta": "¿Cómo sacaron 3,5 toneladas de billetes del Banco Central de Brasil por un túnel, y cómo un camión cargado de carros los delató en plena huida?",
+          "angulo": "La huida y la persecución, no la obra del túnel. El túnel (unos 78 a 80 m, a unos 4 m bajo la calle, desde una casa con fachada de empresa de grama sintética) va en un solo plano de corte y sin pasos; el centro es lo que pasó después. A los cuatro días, en Minas Gerais, detuvieron una carreta con 11 carros comprados en efectivo en una revendedora de Fortaleza, con millones escondidos en los carros. Minimapa: de Fortaleza a Minas Gerais por la BR-040. Las estrellas van de 1 (el lunes, la bóveda vacía) a 5 (cae la red). Para el público de EE. UU., las cifras en dólares de 2005, con su fuente. Veredicto BUSTED, con lo robado frente a lo recuperado (cerca de un tercio).",
+          "fuentes": [
+            {
+              "dato": "Túnel de 78 m a unos 4 m bajo tierra; la empresa de grama sintética, a unos 80 m del banco; la bóveda cerró el viernes y el robo se descubrió el lunes; 3,5 toneladas de billetes usados",
+              "fuente": "Agência Brasil (EBC), 8 de agosto de 2005",
+              "url": "https://memoria.ebc.com.br/agenciabrasil//noticia/2005-08-08/police-investigate-biggest-bank-robbery-brazilian-history"
+            },
+            {
+              "dato": "Carreta con 11 vehículos detenida cerca de Belo Horizonte; unos 2 millones de dólares escondidos en asientos, carrocería y llantas de repuesto; el concesionario recibió efectivo por varios vehículos; detenidos sus dos dueños",
+              "fuente": "NBC News / AP, «Brazil arrests 4 after huge bank heist» (agosto de 2005)",
+              "url": "https://www.nbcnews.com/id/wbna8885754"
+            },
+            {
+              "dato": "Madrugada del sábado 6 de agosto de 2005; unos 164 millones de reales en billetes usados de 50; 3,5 toneladas; cuatro días después, una carreta con 11 vehículos de una revendedora de Fortaleza, detenida en Minas Gerais; recuperado cerca del 36,5 %; 119 condenados",
+              "fuente": "Diário do Nordeste (2025)",
+              "url": "https://diariodonordeste.verdesmares.com.br/seguranca/furto-ao-banco-central-em-fortaleza-o-crime-que-entrou-para-a-historia-completa-20-anos-relembre-1.3677472"
+            },
+            {
+              "dato": "Los 11 vehículos salieron de la revendedora Brilhe Car (Fortaleza); la carreta fue detenida en la BR-040, en Sete Lagoas",
+              "fuente": "Diário do Nordeste, «Polícia encontra parte do dinheiro» (11 de agosto de 2005)",
+              "url": "https://diariodonordeste.verdesmares.com.br/seguranca/policia-encontra-parte-do-dinheiro-1.25344"
+            }
+          ],
+          "nota": "Ya está en enc-robos-famosos (en-tunel-fortaleza, en español y en producción): aquí se escribe de cero, en inglés, con el ángulo de la huida y escenas propias en leonida. Nunca se traduce ese guion ni se reusan sus escenas, y se publica semanas después del español. Lo de Montevideo 2026 queda fuera. Monto: unos 164 millones de reales (las cifras de 2005 van de 150 a 164,7); el equivalente en dólares de 2005 necesita su fuente al escribir. Necesita minimapa con Brasil (mapa solo pone una marca en Brasil, no lo resalta). Es el caso menos conocido en EE. UU. de los cinco: va de último.",
+          "estado": "propuesto"
+        },
+        {
+          "id": "en-gk-db-cooper",
+          "titulo": "He Jumped Out of a Jet With $200,000 — and the FBI Never Found Him",
+          "pregunta": "¿Cómo desapareció en 1971 un hombre que saltó de un Boeing 727 con 200.000 dólares, y qué pista apareció nueve años después a la orilla de un río?",
+          "angulo": "La huida que nadie vio, y uno de los pocos casos sin BUSTED. En noviembre de 1971, un pasajero con un boleto a nombre de «Dan Cooper» secuestra el vuelo 305 de Northwest Orient de Portland a Seattle. Deja ir a los 36 pasajeros a cambio de 200.000 dólares en billetes de 20 y cuatro paracaídas, y de noche salta por la escalera trasera del avión sobre el suroeste de Washington. Minimapa: Portland, Seattle y el vuelo hacia el sur, con la zona del salto en discontinua y con «?». Las estrellas suben a 5 con la búsqueda del FBI (NORJACK) y bajan durante décadas. La pista: en 1980, un niño de 8 años encuentra 5.800 dólares del rescate en Tena Bar, a la orilla del río Columbia. Mito o realidad: «D. B.» nunca fue su nombre; fue un error de una agencia de noticias. Qué cambió: los aviones con escalera trasera. Veredicto UNSOLVED: el FBI dejó de investigar activamente en julio de 2016.",
+          "fuentes": [
+            {
+              "dato": "24 de noviembre de 1971; vuelo 305 de Northwest Orient, un Boeing 727, de Portland a Seattle-Tacoma; 200.000 dólares en billetes de 20 y cuatro paracaídas; los 36 pasajeros, liberados en Seattle; saltó por la escalera trasera poco después de las 8 p. m. sobre el suroeste de Washington; el 10 de febrero de 1980, Brian Ingram, de 8 años, encontró billetes en Tena Bar (5.800 dólares en total); el boleto decía «DAN COOPER» y UPI lo publicó mal como «D. B.»; el 11 de julio de 2016, el FBI anunció que ya no investigaba activamente el caso (NORJACK)",
+              "fuente": "HistoryLink.org, ensayo 23059",
+              "url": "https://www.historylink.org/File/23059"
+            },
+            {
+              "dato": "24 de noviembre de 1971; Northwest Orient de Portland a Seattle con 36 pasajeros; 200.000 dólares en billetes de 20 y cuatro paracaídas; saltó por detrás del avión poco después de las 8 p. m.; en 1980, un niño encontró 5.800 dólares en billetes de 20 con las series del rescate; el FBI cerró la investigación para dedicar recursos a otras prioridades; a los cinco años había más de 800 sospechosos",
+              "fuente": "UPI, «FBI ends 45-year search for infamous plane hijacker D.B. Cooper» (13 de julio de 2016)",
+              "url": "https://www.upi.com/Top_News/US/2016/07/13/FBI-ends-45-year-search-for-infamous-DB-Cooper-plane-hijacker/5101468404616/"
+            },
+            {
+              "dato": "Caso del FBI sobre el secuestro de 1971 (página de casos famosos)",
+              "fuente": "FBI, «D.B. Cooper Hijacking» (Famous Cases & Criminals)",
+              "url": "https://www.fbi.gov/history/famous-cases/db-cooper-hijacking"
+            }
+          ],
+          "nota": "Línea roja: nada sobre cómo se secuestra un avión (la amenaza de bomba se dice como hecho, sin describir el artefacto) ni técnica de paracaidismo. No se nombra a nadie como Cooper; si hace falta, «more than 800 suspects» (UPI) y nada más. La «Cooper vane» (el seguro que impide bajar la escalera en vuelo) solo tiene fuentes secundarias en lo revisado: al escribir se busca la norma de la FAA o una segunda fuente seria, o se dice solo que cambiaron los aviones de escalera trasera, con fuente. Que el FBI cree que probablemente murió en el salto también se confirma. Veredicto unsolved, nunca ESCAPED (no se sabe si sobrevivió). La página del FBI no abrió (403). Necesita minimapa con EE. UU.",
           "estado": "propuesto"
         }
       ]
