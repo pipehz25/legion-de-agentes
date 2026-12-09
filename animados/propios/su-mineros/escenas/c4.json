@@ -1,0 +1,96 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-roca": {
+      "plantilla": "cifra",
+      "datos": { "valor": 700, "antes": "unos", "unidad": "metros", "rotulo": "de roca hasta los mineros", "dibujo": "montana" }
+    },
+    "c4-planes": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Tres perforadoras a la vez",
+        "fichas": [
+          { "texto": "Plan A", "dibujo": "montana", "en": 0.4 },
+          { "texto": "Plan B", "dibujo": "draga", "en": 1.6 },
+          { "texto": "Plan C", "dibujo": "reloj", "en": 2.8 }
+        ]
+      }
+    },
+    "c4-mito-titulo": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["¿Mito o", "realidad?"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "mito" }
+    },
+    "c4-mito-cita": {
+      "plantilla": "cita",
+      "datos": { "texto": "Los treinta y tres atrapados eran chilenos", "autor": "Afirmación a comprobar", "fuente": "¿Mito o realidad?", "medallon": false }
+    },
+    "c4-mito-cifra": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Mito: no todos eran chilenos",
+        "barras": true,
+        "cifras": [
+          { "valor": 32, "unidad": "chilenos", "rotulo": "La gran mayoría", "palabra": "Treinta" },
+          { "valor": 1, "unidad": "boliviano", "rotulo": "Carlos Mamani", "palabra": "uno,", "resalta": true }
+        ]
+      }
+    },
+    "c4-oct9": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Tras unos 33 días", "de perforación"],
+        "resalta": 1,
+        "calendario": { "arriba": "Oct", "numero": "9", "abajo": "de 2010", "lado": "derecha", "palabra": "octubre," }
+      }
+    },
+    "c4-planb": {
+      "plantilla": "vehiculo",
+      "datos": {
+        "tipo": "draga",
+        "anio": "9 oct",
+        "rotulo": "Plan B",
+        "detalle": "La perforadora llega a ellos",
+        "palabras": { "anio": "plan", "entra": "perforadora", "rotulo": "B", "detalle": "llegó" }
+      }
+    },
+    "c4-fenix": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Fénix-2 en exhibición en Santiago.jpg",
+        "pie": "La cápsula Fénix 2 en Santiago, octubre de 2010",
+        "insignia": "Armada de Chile y NASA",
+        "titulo": "La cápsula Fénix 2",
+        "texto": "Construida por la Armada de Chile con ayuda de la NASA",
+        "lado": "derecha",
+        "palabras": { "titulo": "cápsula", "texto": "construida" }
+      }
+    },
+    "c4-pregunta": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["¿Cuánto medía", "de ancho", "la cápsula?"], "resalta": 2, "dibujo": "reloj", "palabra_dibujo": "Piénsalo." }
+    },
+    "c4-cincuenta": {
+      "plantilla": "cifra",
+      "datos": { "valor": 50, "antes": "unos", "unidad": "cm", "rotulo": "de ancho, la cápsula Fénix 2" }
+    },
+    "c4-subir": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Capsula Fenix 2 museo regional Atacama Copiapo.png",
+        "pie": "La Fénix 2 hoy, en el museo de Copiapó (2022)",
+        "insignia": "Fénix 2",
+        "titulo": "Cada uno subía solo",
+        "texto": "De pie, por un túnel de más de 600 metros",
+        "palabras": { "titulo": "Cada", "texto": "túnel" }
+      }
+    }
+  },
+  "frases": [
+    { "id": "f24", "escena": "c4-roca", "cortes": [{ "escena": "c4-planes", "palabra": 13 }] },
+    { "id": "f25", "escena": "c4-mito-titulo", "cortes": [{ "escena": "c4-mito-cita", "palabra": 6 }] },
+    { "id": "f26", "escena": "c4-mito-cifra" },
+    { "id": "f27", "escena": "c4-oct9", "cortes": [{ "escena": "c4-planb", "palabra": 12 }, { "escena": "c4-fenix", "palabra": 22 }] },
+    { "id": "f28", "escena": "c4-pregunta" },
+    { "id": "f29", "escena": "c4-cincuenta", "cortes": [{ "escena": "c4-subir", "palabra": 4 }] }
+  ]
+}

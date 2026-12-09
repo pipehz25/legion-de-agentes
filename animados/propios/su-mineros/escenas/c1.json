@@ -1,0 +1,30 @@
+{ "capitulo": "c1",
+  "escenas": {
+    "c1-copiapo": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-70.0, -27.3], "ancho": 14 }, { "centro": [-70.3, -27.3], "ancho": 9, "palabra": "Copiapó.", "dur": 1.6 }],
+      "rotulos": [{ "texto": "Océano Pacífico", "lugar": [-75.5, -27.2], "estilo": "mar", "tam": 30, "en": 0 }],
+      "marcas": [{ "texto": "Mina San José", "lugar": [-70.31, -27.2], "lado": "derecha", "tam": 44, "palabra": "mina" }, { "texto": "Copiapó", "lugar": [-70.33, -27.37], "lado": "izquierda", "tam": 44, "palabra": "Copiapó." }],
+      "cartela": { "titulo": "La mina San José", "sub": "Cobre y oro, cerca de Copiapó", "palabra": "cobre" } } },
+    "c1-derrumbe": { "plantilla": "recorte", "datos": { "foto": "File:Mina San José de Copiapó en 2010.jpg", "pie": "La mina San José, agosto de 2010", "insignia": "Un jueves", "titulo": "El derrumbe", "texto": "Bloqueó el camino hacia la salida", "lado": "izquierda", "palabras": { "titulo": "derrumbe", "texto": "bloqueó" } } },
+    "c1-treinta-y-tres": { "plantilla": "cifra", "datos": { "valor": 33, "unidad": "mineros", "rotulo": "se juntaron en el refugio", "dibujo": "montana" } },
+    "c1-refugio": { "plantilla": "plano", "datos": { "modo": "corte", "titulo": "Dentro de la mina", "sub": "Un cuarto de emergencia en lo más hondo",
+      "origen": { "texto": "Entrada", "dibujo": "ninguno", "en": 0 },
+      "destino": { "texto": "El refugio", "dibujo": "ninguno", "boveda": "Refugio", "palabra": "emergencia" },
+      "tunel": { "estilo": "tunel", "nivel": 0.6, "texto": "Camino bloqueado", "en": 0.3 },
+      "profundidad": { "valor": 700, "unidad": "m", "antes": "unos", "palabra": "hondo" },
+      "calle": { "carros": 0, "personas": 0 } } },
+    "c1-urzua": { "plantilla": "personaje", "datos": { "personaje": "urzua", "anios": "54 años", "pose": "discurso", "rol": "Jefe de turno de la mina", "palabra_rol": "jefe" } },
+    "c1-bloqueado": { "plantilla": "titular", "datos": { "lineas": ["Otra salida:", "todo bloqueado"], "resalta": 1, "dibujo": "derrumbe" } },
+    "c1-arriba-espera": { "plantilla": "fichas", "datos": { "titulo": "Arriba, en la superficie", "fichas": [{ "texto": "Horas sin aviso", "dibujo": "reloj", "palabra": "horas" }, { "texto": "La espera más larga", "dibujo": "calendario", "palabra": "espera", "resalta": true }] } },
+    "c1-adivina": { "plantilla": "titular", "datos": { "lineas": ["¿Cuántos días", "hasta saber", "que vivían?"], "resalta": 2, "insignia": "Adivina antes de que lo diga" } },
+    "c1-opciones": { "plantilla": "fichas", "datos": { "titulo": "¿Cuántos días?", "fichas": [{ "texto": "Tres días", "dibujo": "calendario", "palabra": "Tres," }, { "texto": "Diecisiete días", "dibujo": "calendario", "palabra": "diecisiete" }, { "texto": "Cuarenta días", "dibujo": "calendario", "palabra": "cuarenta?" }] } },
+    "c1-diecisiete": { "plantilla": "cifra", "datos": { "valor": 17, "unidad": "días", "rotulo": "sin ninguna noticia de afuera", "dibujo": "calendario", "palabra": "Diecisiete", "palabra_rotulo": "sin" } }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-copiapo", "cortes": [{ "escena": "c1-derrumbe", "palabra": 16 }] },
+    { "id": "f6", "escena": "c1-treinta-y-tres", "cortes": [{ "escena": "c1-refugio", "palabra": 11 }] },
+    { "id": "f7", "escena": "c1-urzua", "cortes": [{ "escena": "c1-bloqueado", "palabra": 9 }] },
+    { "id": "f8", "escena": "c1-arriba-espera", "cortes": [] },
+    { "id": "f9", "escena": "c1-adivina", "cortes": [{ "escena": "c1-opciones", "palabra": 17 }] },
+    { "id": "f10", "escena": "c1-diecisiete", "cortes": [] }
+  ] }

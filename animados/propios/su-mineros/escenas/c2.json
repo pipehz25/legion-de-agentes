@@ -1,0 +1,21 @@
+{ "capitulo": "c2",
+  "escenas": {
+    "c2-dos-dias": { "plantilla": "titular", "datos": { "lineas": ["Comida para", "unos dos días"], "resalta": 1, "calendario": { "arriba": "Comida para", "numero": "2", "abajo": "días", "lado": "derecha", "palabra": "dos" } } },
+    "c2-latas": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Atún", "palabra": "atún," }, { "texto": "Leche", "palabra": "leche," }, { "texto": "Galletas", "palabra": "galletas" }] } },
+    "c2-cucharada": { "plantilla": "titular", "datos": { "lineas": ["Cada cucharada", "contaba"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "cucharada" } },
+    "c2-raciones": { "plantilla": "fichas", "datos": { "titulo": "Raciones mínimas", "fichas": [{ "texto": "2 cucharadas de atún", "dibujo": "reloj", "palabra": "raciones" }, { "texto": "Un poco de leche", "dibujo": "lluvia", "palabra": "leche" }, { "texto": "Un pedazo de galleta", "dibujo": "documento", "palabra": "galleta" }] } },
+    "c2-cada-dos": { "plantilla": "titular", "datos": { "lineas": ["Una ración", "cada dos días"], "resalta": 1, "calendario": { "arriba": "Cada", "numero": "2", "abajo": "días", "lado": "derecha", "palabra": "dos" } } },
+    "c2-duro": { "plantilla": "cifra", "datos": { "titulo": "Lo que alcanzó la comida", "cifras": [{ "valor": 2, "unidad": "días", "rotulo": "para lo que estaba pensada", "en": 0.05 }, { "valor": 2, "unidad": "semanas", "rotulo": "lo que les duró", "palabra": "semanas,", "resalta": true }] } },
+    "c2-juntos": { "plantilla": "titular", "datos": { "lineas": ["Siguieron juntos", "y organizados"], "resalta": 1 } },
+    "c2-urzua": { "plantilla": "personaje", "datos": { "personaje": "urzua", "anios": "54 años", "pose": "senalar", "expresion": "neutral", "rol": "Dijo que todo se votaba", "palabra_rol": "votaban" } },
+    "c2-mayoria": { "plantilla": "cifra", "datos": { "cifra": "16 + 1", "rotulo": "era mayoría entre los 33", "dibujo": "balanza", "palabra": "dieciséis", "palabra_rotulo": "mayoría" } },
+    "c2-agua-luz": { "plantilla": "fichas", "datos": { "titulo": "Dentro de la mina", "fichas": [{ "texto": "Agua de la propia mina", "dibujo": "lluvia", "palabra": "agua" }, { "texto": "Luz de los vehículos", "dibujo": "reloj", "palabra": "luces" }, { "texto": "Todo con cuidado", "dibujo": "balanza", "palabra": "usaban", "resalta": true }] } }
+  },
+  "frases": [
+    { "id": "f11", "escena": "c2-dos-dias", "cortes": [{ "escena": "c2-latas", "palabra": 10 }] },
+    { "id": "f12", "escena": "c2-cucharada", "cortes": [{ "escena": "c2-raciones", "palabra": 9 }, { "escena": "c2-cada-dos", "palabra": 27 }] },
+    { "id": "f13", "escena": "c2-duro", "cortes": [] },
+    { "id": "f14", "escena": "c2-juntos", "cortes": [] },
+    { "id": "f15", "escena": "c2-urzua", "cortes": [{ "escena": "c2-mayoria", "palabra": 9 }] },
+    { "id": "f16", "escena": "c2-agua-luz", "cortes": [] }
+  ] }

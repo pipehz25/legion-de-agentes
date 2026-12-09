@@ -1,0 +1,22 @@
+{ "capitulo": "c0",
+  "escenas": {
+    "c0-fecha": { "plantilla": "titular", "datos": { "lineas": ["5 de agosto", "de 2010"], "resalta": 0, "todo_al_inicio": true, "calendario": { "arriba": "Agosto", "numero": "5", "abajo": "2010", "lado": "derecha", "en": 0.1 } } },
+    "c0-chile": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-68, -27], "ancho": 44 }, { "centro": [-69.8, -27.4], "ancho": 17, "palabra": "Chile,", "dur": 1.6 }],
+      "rotulos": [{ "texto": "Océano Pacífico", "lugar": [-79, -27], "estilo": "mar", "tam": 34, "en": 0 }, { "texto": "Desierto de Atacama", "lugar": [-66.2, -23.6], "estilo": "titulo", "tam": 34, "palabra": "Atacama," }],
+      "marcas": [{ "texto": "Mina San José", "lugar": [-70.31, -27.2], "lado": "derecha", "tam": 34, "palabra": "Chile," }, { "texto": "Copiapó", "lugar": [-70.33, -27.37], "lado": "izquierda", "tam": 34, "palabra": "Chile," }],
+      "cartela": { "titulo": "Chile", "sub": "Desierto de Atacama", "palabra": "Chile," } } },
+    "c0-atrapados": { "plantilla": "cifra", "datos": { "titulo": "Atrapados bajo tierra", "cifras": [{ "valor": 33, "unidad": "mineros", "rotulo": "atrapados", "en": 0.05 }, { "valor": 700, "antes": "unos", "unidad": "metros", "rotulo": "bajo tierra", "palabra": "setecientos", "resalta": true }] } },
+    "c0-arriba": { "plantilla": "recorte", "datos": { "foto": "File:Desierto de Atacama.JPG", "pie": "Desierto de Atacama, 2012 (foto del paisaje)", "insignia": "Arriba", "titulo": "Sin noticias", "texto": "Nadie sabía si seguían vivos", "lado": "izquierda", "palabras": { "titulo": "nadie", "texto": "siguen" } } },
+    "c0-dos-dias": { "plantilla": "cifra", "datos": { "valor": 2, "unidad": "días", "rotulo": "de comida de emergencia", "dibujo": "calendario" } },
+    "c0-tu": { "plantilla": "personaje", "datos": { "nombre": "Tú", "anios": "Imagina", "piel": "#d9a77e", "pelo": "#3a3a3a", "peinado": "corto", "ropa": "#6b7a85", "detalle": "#ffd23a", "cuello": "ninguno", "expresion": "pensativo", "pose": "pensar", "rol": "Con comida para dos días y sin saber cuándo te encuentran", "palabra_rol": "comida" } },
+    "c0-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Cómo la", "repartirías?"], "resalta": 1, "dibujo": "balanza", "insignia": "Piensa antes de seguir" } },
+    "c0-historia": { "plantilla": "recorte", "datos": { "foto": "File:Sanjosemine ali 2010259 lrg (Annotated).jpg", "pie": "La mina y Copiapó, NASA (septiembre de 2010)", "insignia": "Chile, 2010", "titulo": "Los 33 de Atacama", "texto": "Contada por ellos y sus rescatistas", "lado": "derecha", "palabras": { "titulo": "33", "texto": "contada" } } },
+    "c0-no-manual": { "plantilla": "fichas", "datos": { "fichas": [{ "texto": "Lo que pasó", "dibujo": "documento", "en": 0.05 }, { "texto": "No cómo hacerlo", "dibujo": "bandera", "palabra": "no", "resalta": true }] } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-fecha", "cortes": [{ "escena": "c0-chile", "palabra": 11 }, { "escena": "c0-atrapados", "palabra": 24 }] },
+    { "id": "f2", "escena": "c0-arriba", "cortes": [{ "escena": "c0-dos-dias", "palabra": 7 }] },
+    { "id": "f3", "escena": "c0-tu", "cortes": [{ "escena": "c0-pregunta", "palabra": 17 }] },
+    { "id": "f4", "escena": "c0-historia", "cortes": [{ "escena": "c0-no-manual", "palabra": 17 }] }
+  ] }

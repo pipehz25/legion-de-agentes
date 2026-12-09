@@ -1,0 +1,91 @@
+{
+  "capitulo": "c6",
+  "escenas": {
+    "c6-salir": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["Salir no fue", "el final"], "resalta": 1 }
+    },
+    "c6-secuelas": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Lo que dejó el encierro",
+        "fichas": [
+          { "texto": "Pesadillas", "dibujo": "lluvia", "palabra": "pesadillas" },
+          { "texto": "Noches difíciles", "dibujo": "reloj", "palabra": "noches" }
+        ]
+      }
+    },
+    "c6-ayuda": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["Hablar de lo", "que se vivió", "y pedir ayuda"], "resalta": 2, "insignia": "También es parte de salir adelante" }
+    },
+    "c6-justicia": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Después, en los tribunales",
+        "fichas": [
+          { "texto": "Sin culpables penales", "dibujo": "balanza", "palabra": "culpables," },
+          { "texto": "31 indemnizados", "dibujo": "documento", "palabra": "indemnizar" }
+        ]
+      }
+    },
+    "c6-repaso": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Repaso rápido",
+        "actual": 3,
+        "palabra_actual": "13",
+        "hitos": [
+          { "anio": "5 ago", "texto": "El derrumbe", "palabra": "5" },
+          { "anio": "22 ago", "texto": "El papel en la sonda", "palabra": "22" },
+          { "anio": "9 oct", "texto": "El túnel llega hasta ellos", "palabra": "9" },
+          { "anio": "13 oct", "texto": "Los 33, afuera", "palabra": "13" }
+        ]
+      }
+    },
+    "c6-respuesta": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "La respuesta a la pregunta",
+        "fichas": [
+          { "texto": "Raciones mínimas", "dibujo": "documento", "palabra": "comieron" },
+          { "texto": "Cada dos días", "dibujo": "calendario", "palabra": "cada" },
+          { "texto": "Decidido entre todos", "dibujo": "balanza", "palabra": "decidieron" },
+          { "texto": "No es un manual", "dibujo": "pluma", "palabra": "manual:", "resalta": true }
+        ]
+      }
+    },
+    "c6-llama": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["Si estás en", "una emergencia"], "resalta": 1 }
+    },
+    "c6-123": {
+      "plantilla": "cifra",
+      "datos": { "valor": 123, "antes": "En Colombia", "rotulo": "Línea única de emergencias" }
+    },
+    "c6-comenta": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["¿Qué los", "mantuvo vivos?"], "resalta": 1 }
+    },
+    "c6-opciones": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Cuéntanos en los comentarios",
+        "fichas": [
+          { "texto": "La comida", "dibujo": "documento", "palabra": "comida," },
+          { "texto": "La organización", "dibujo": "balanza", "palabra": "organización" },
+          { "texto": "No rendirse nunca", "dibujo": "montana", "palabra": "rendirse" }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f36", "escena": "c6-salir", "cortes": [{ "escena": "c6-secuelas", "palabra": 11 }] },
+    { "id": "f37", "escena": "c6-ayuda" },
+    { "id": "f38", "escena": "c6-justicia" },
+    { "id": "f39", "escena": "c6-repaso" },
+    { "id": "f40", "escena": "c6-respuesta" },
+    { "id": "f41", "escena": "c6-llama", "cortes": [{ "escena": "c6-123", "palabra": 7 }] },
+    { "id": "f42", "escena": "c6-comenta", "cortes": [{ "escena": "c6-opciones", "palabra": 12 }] }
+  ]
+}

@@ -320,57 +320,526 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-fecha": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "5 de agosto",
+              "de 2010"
+            ],
+            "resalta": 0,
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Agosto",
+              "numero": "5",
+              "abajo": "2010",
+              "lado": "derecha",
+              "en": 0.1
+            }
+          }
+        },
+        "c0-chile": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -68,
+                  -27
+                ],
+                "ancho": 44
+              },
+              {
+                "centro": [
+                  -69.8,
+                  -27.4
+                ],
+                "ancho": 17,
+                "palabra": "Chile,",
+                "dur": 1.6
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Océano Pacífico",
+                "lugar": [
+                  -79,
+                  -27
+                ],
+                "estilo": "mar",
+                "tam": 34,
+                "en": 0
+              },
+              {
+                "texto": "Desierto de Atacama",
+                "lugar": [
+                  -66.2,
+                  -23.6
+                ],
+                "estilo": "titulo",
+                "tam": 34,
+                "palabra": "Atacama,"
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Mina San José",
+                "lugar": [
+                  -70.31,
+                  -27.2
+                ],
+                "lado": "derecha",
+                "tam": 34,
+                "palabra": "Chile,"
+              },
+              {
+                "texto": "Copiapó",
+                "lugar": [
+                  -70.33,
+                  -27.37
+                ],
+                "lado": "izquierda",
+                "tam": 34,
+                "palabra": "Chile,"
+              }
+            ],
+            "cartela": {
+              "titulo": "Chile",
+              "sub": "Desierto de Atacama",
+              "palabra": "Chile,"
+            }
+          }
+        },
+        "c0-atrapados": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Atrapados bajo tierra",
+            "cifras": [
+              {
+                "valor": 33,
+                "unidad": "mineros",
+                "rotulo": "atrapados",
+                "en": 0.05
+              },
+              {
+                "valor": 700,
+                "antes": "unos",
+                "unidad": "metros",
+                "rotulo": "bajo tierra",
+                "palabra": "setecientos",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-arriba": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Desierto de Atacama.JPG",
+            "pie": "Desierto de Atacama, 2012 (foto del paisaje)",
+            "insignia": "Arriba",
+            "titulo": "Sin noticias",
+            "texto": "Nadie sabía si seguían vivos",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "nadie",
+              "texto": "siguen"
+            }
+          }
+        },
+        "c0-dos-dias": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 2,
+            "unidad": "días",
+            "rotulo": "de comida de emergencia",
+            "dibujo": "calendario"
+          }
+        },
+        "c0-tu": {
+          "plantilla": "personaje",
+          "datos": {
+            "nombre": "Tú",
+            "anios": "Imagina",
+            "piel": "#d9a77e",
+            "pelo": "#3a3a3a",
+            "peinado": "corto",
+            "ropa": "#6b7a85",
+            "detalle": "#ffd23a",
+            "cuello": "ninguno",
+            "expresion": "pensativo",
+            "pose": "pensar",
+            "rol": "Con comida para dos días y sin saber cuándo te encuentran",
+            "palabra_rol": "comida"
+          }
+        },
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cómo la",
+              "repartirías?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "insignia": "Piensa antes de seguir"
+          }
+        },
+        "c0-historia": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Sanjosemine ali 2010259 lrg (Annotated).jpg",
+            "pie": "La mina y Copiapó, NASA (septiembre de 2010)",
+            "insignia": "Chile, 2010",
+            "titulo": "Los 33 de Atacama",
+            "texto": "Contada por ellos y sus rescatistas",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "33",
+              "texto": "contada"
+            }
+          }
+        },
+        "c0-no-manual": {
+          "plantilla": "fichas",
+          "datos": {
+            "fichas": [
+              {
+                "texto": "Lo que pasó",
+                "dibujo": "documento",
+                "en": 0.05
+              },
+              {
+                "texto": "No cómo hacerlo",
+                "dibujo": "bandera",
+                "palabra": "no",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "El 5 de agosto de 2010, en el desierto de Atacama, en Chile, la roca se derrumba dentro de la mina San José y deja a treinta y tres hombres atrapados a unos setecientos metros bajo tierra."
+          "escena": "c0-fecha",
+          "texto": "El 5 de agosto de 2010, en el desierto de Atacama, en Chile, la roca se derrumba dentro de la mina San José y deja a treinta y tres hombres atrapados a unos setecientos metros bajo tierra.",
+          "cortes": [
+            {
+              "escena": "c0-chile",
+              "palabra": 11
+            },
+            {
+              "escena": "c0-atrapados",
+              "palabra": 24
+            }
+          ]
         },
         {
           "id": "f2",
-          "texto": "Arriba, nadie sabe si siguen vivos. Abajo, tienen comida de emergencia para apenas un par de días."
+          "escena": "c0-arriba",
+          "texto": "Arriba, nadie sabe si siguen vivos. Abajo, tienen comida de emergencia para apenas un par de días.",
+          "cortes": [
+            {
+              "escena": "c0-dos-dias",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f3",
+          "escena": "c0-tu",
           "texto": "Piensa en esto: si tuvieras comida para dos días y no supieras cuándo te van a encontrar, ¿cómo la repartirías entre treinta y tres personas? Al final vemos qué hicieron ellos.",
+          "cortes": [
+            {
+              "escena": "c0-pregunta",
+              "palabra": 17
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 3
         },
         {
           "id": "f4",
-          "texto": "Esta es la historia de los 33 de Atacama, contada con lo que ellos y sus rescatistas han relatado. Aquí se cuenta lo que pasó, no cómo hacerlo."
+          "escena": "c0-historia",
+          "texto": "Esta es la historia de los 33 de Atacama, contada con lo que ellos y sus rescatistas han relatado. Aquí se cuenta lo que pasó, no cómo hacerlo.",
+          "cortes": [
+            {
+              "escena": "c0-no-manual",
+              "palabra": 17
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "El derrumbe",
-      "escenas": {},
+      "escenas": {
+        "c1-copiapo": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -70,
+                  -27.3
+                ],
+                "ancho": 14
+              },
+              {
+                "centro": [
+                  -70.3,
+                  -27.3
+                ],
+                "ancho": 9,
+                "palabra": "Copiapó.",
+                "dur": 1.6
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Océano Pacífico",
+                "lugar": [
+                  -75.5,
+                  -27.2
+                ],
+                "estilo": "mar",
+                "tam": 30,
+                "en": 0
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Mina San José",
+                "lugar": [
+                  -70.31,
+                  -27.2
+                ],
+                "lado": "derecha",
+                "tam": 44,
+                "palabra": "mina"
+              },
+              {
+                "texto": "Copiapó",
+                "lugar": [
+                  -70.33,
+                  -27.37
+                ],
+                "lado": "izquierda",
+                "tam": 44,
+                "palabra": "Copiapó."
+              }
+            ],
+            "cartela": {
+              "titulo": "La mina San José",
+              "sub": "Cobre y oro, cerca de Copiapó",
+              "palabra": "cobre"
+            }
+          }
+        },
+        "c1-derrumbe": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Mina San José de Copiapó en 2010.jpg",
+            "pie": "La mina San José, agosto de 2010",
+            "insignia": "Un jueves",
+            "titulo": "El derrumbe",
+            "texto": "Bloqueó el camino hacia la salida",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "derrumbe",
+              "texto": "bloqueó"
+            }
+          }
+        },
+        "c1-treinta-y-tres": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 33,
+            "unidad": "mineros",
+            "rotulo": "se juntaron en el refugio",
+            "dibujo": "montana"
+          }
+        },
+        "c1-refugio": {
+          "plantilla": "plano",
+          "datos": {
+            "modo": "corte",
+            "titulo": "Dentro de la mina",
+            "sub": "Un cuarto de emergencia en lo más hondo",
+            "origen": {
+              "texto": "Entrada",
+              "dibujo": "ninguno",
+              "en": 0
+            },
+            "destino": {
+              "texto": "El refugio",
+              "dibujo": "ninguno",
+              "boveda": "Refugio",
+              "palabra": "emergencia"
+            },
+            "tunel": {
+              "estilo": "tunel",
+              "nivel": 0.6,
+              "texto": "Camino bloqueado",
+              "en": 0.3
+            },
+            "profundidad": {
+              "valor": 700,
+              "unidad": "m",
+              "antes": "unos",
+              "palabra": "hondo"
+            },
+            "calle": {
+              "carros": 0,
+              "personas": 0
+            }
+          }
+        },
+        "c1-urzua": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "urzua",
+            "anios": "54 años",
+            "pose": "discurso",
+            "rol": "Jefe de turno de la mina",
+            "palabra_rol": "jefe"
+          }
+        },
+        "c1-bloqueado": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Otra salida:",
+              "todo bloqueado"
+            ],
+            "resalta": 1,
+            "dibujo": "derrumbe"
+          }
+        },
+        "c1-arriba-espera": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Arriba, en la superficie",
+            "fichas": [
+              {
+                "texto": "Horas sin aviso",
+                "dibujo": "reloj",
+                "palabra": "horas"
+              },
+              {
+                "texto": "La espera más larga",
+                "dibujo": "calendario",
+                "palabra": "espera",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuántos días",
+              "hasta saber",
+              "que vivían?"
+            ],
+            "resalta": 2,
+            "insignia": "Adivina antes de que lo diga"
+          }
+        },
+        "c1-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Cuántos días?",
+            "fichas": [
+              {
+                "texto": "Tres días",
+                "dibujo": "calendario",
+                "palabra": "Tres,"
+              },
+              {
+                "texto": "Diecisiete días",
+                "dibujo": "calendario",
+                "palabra": "diecisiete"
+              },
+              {
+                "texto": "Cuarenta días",
+                "dibujo": "calendario",
+                "palabra": "cuarenta?"
+              }
+            ]
+          }
+        },
+        "c1-diecisiete": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 17,
+            "unidad": "días",
+            "rotulo": "sin ninguna noticia de afuera",
+            "dibujo": "calendario",
+            "palabra": "Diecisiete",
+            "palabra_rotulo": "sin"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
-          "texto": "La San José era una mina de cobre y oro, cerca de la ciudad de Copiapó. Ese jueves, a primera hora de la tarde, un derrumbe bloqueó el camino hacia la salida."
+          "escena": "c1-copiapo",
+          "texto": "La San José era una mina de cobre y oro, cerca de la ciudad de Copiapó. Ese jueves, a primera hora de la tarde, un derrumbe bloqueó el camino hacia la salida.",
+          "cortes": [
+            {
+              "escena": "c1-derrumbe",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f6",
-          "texto": "Abajo quedaron treinta y tres mineros. Se juntaron en el refugio, un pequeño cuarto de emergencia en lo más hondo de la mina, con algo de comida guardada."
+          "escena": "c1-treinta-y-tres",
+          "texto": "Abajo quedaron treinta y tres mineros. Se juntaron en el refugio, un pequeño cuarto de emergencia en lo más hondo de la mina, con algo de comida guardada.",
+          "cortes": [
+            {
+              "escena": "c1-refugio",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f7",
-          "texto": "El jefe de turno, Luis Urzúa, organizó al grupo. Buscaron otra salida, pero todo estaba bloqueado."
+          "escena": "c1-urzua",
+          "texto": "El jefe de turno, Luis Urzúa, organizó al grupo. Buscaron otra salida, pero todo estaba bloqueado.",
+          "cortes": [
+            {
+              "escena": "c1-bloqueado",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f8",
+          "escena": "c1-arriba-espera",
           "texto": "Arriba, la empresa tardó varias horas en dar aviso, y para sus familias empezó la espera más larga de sus vidas."
         },
         {
           "id": "f9",
+          "escena": "c1-adivina",
           "texto": "Adivina antes de que lo diga: ¿cuántos días pasaron hasta que alguien, arriba, supo que estaban vivos? ¿Tres, diecisiete o cuarenta? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c1-opciones",
+              "palabra": 17
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f10",
+          "escena": "c1-diecisiete",
           "texto": "Diecisiete días. Diecisiete días sin ninguna noticia de afuera, sin saber si alguien llegaría a encontrarlos."
         }
       ]
@@ -378,30 +847,223 @@
     {
       "id": "c2",
       "titulo": "La comida de dos días",
-      "escenas": {},
+      "escenas": {
+        "c2-dos-dias": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Comida para",
+              "unos dos días"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Comida para",
+              "numero": "2",
+              "abajo": "días",
+              "lado": "derecha",
+              "palabra": "dos"
+            }
+          }
+        },
+        "c2-latas": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Atún",
+                "palabra": "atún,"
+              },
+              {
+                "texto": "Leche",
+                "palabra": "leche,"
+              },
+              {
+                "texto": "Galletas",
+                "palabra": "galletas"
+              }
+            ]
+          }
+        },
+        "c2-cucharada": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Cada cucharada",
+              "contaba"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "cucharada"
+          }
+        },
+        "c2-raciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Raciones mínimas",
+            "fichas": [
+              {
+                "texto": "2 cucharadas de atún",
+                "dibujo": "reloj",
+                "palabra": "raciones"
+              },
+              {
+                "texto": "Un poco de leche",
+                "dibujo": "lluvia",
+                "palabra": "leche"
+              },
+              {
+                "texto": "Un pedazo de galleta",
+                "dibujo": "documento",
+                "palabra": "galleta"
+              }
+            ]
+          }
+        },
+        "c2-cada-dos": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una ración",
+              "cada dos días"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Cada",
+              "numero": "2",
+              "abajo": "días",
+              "lado": "derecha",
+              "palabra": "dos"
+            }
+          }
+        },
+        "c2-duro": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Lo que alcanzó la comida",
+            "cifras": [
+              {
+                "valor": 2,
+                "unidad": "días",
+                "rotulo": "para lo que estaba pensada",
+                "en": 0.05
+              },
+              {
+                "valor": 2,
+                "unidad": "semanas",
+                "rotulo": "lo que les duró",
+                "palabra": "semanas,",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-juntos": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Siguieron juntos",
+              "y organizados"
+            ],
+            "resalta": 1
+          }
+        },
+        "c2-urzua": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "urzua",
+            "anios": "54 años",
+            "pose": "senalar",
+            "expresion": "neutral",
+            "rol": "Dijo que todo se votaba",
+            "palabra_rol": "votaban"
+          }
+        },
+        "c2-mayoria": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "16 + 1",
+            "rotulo": "era mayoría entre los 33",
+            "dibujo": "balanza",
+            "palabra": "dieciséis",
+            "palabra_rotulo": "mayoría"
+          }
+        },
+        "c2-agua-luz": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Dentro de la mina",
+            "fichas": [
+              {
+                "texto": "Agua de la propia mina",
+                "dibujo": "lluvia",
+                "palabra": "agua"
+              },
+              {
+                "texto": "Luz de los vehículos",
+                "dibujo": "reloj",
+                "palabra": "luces"
+              },
+              {
+                "texto": "Todo con cuidado",
+                "dibujo": "balanza",
+                "palabra": "usaban",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f11",
-          "texto": "En el refugio había comida pensada para unos dos días: latas de atún, leche, galletas y algo de durazno en conserva."
+          "escena": "c2-dos-dias",
+          "texto": "En el refugio había comida pensada para unos dos días: latas de atún, leche, galletas y algo de durazno en conserva.",
+          "cortes": [
+            {
+              "escena": "c2-latas",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f12",
-          "texto": "No se la comieron de golpe: cada cucharada contaba. La repartieron en raciones mínimas: dos cucharadas de atún, un poco de leche y un pedazo de galleta para cada uno, cada dos días."
+          "escena": "c2-cucharada",
+          "texto": "No se la comieron de golpe: cada cucharada contaba. La repartieron en raciones mínimas: dos cucharadas de atún, un poco de leche y un pedazo de galleta para cada uno, cada dos días.",
+          "cortes": [
+            {
+              "escena": "c2-raciones",
+              "palabra": 9
+            },
+            {
+              "escena": "c2-cada-dos",
+              "palabra": 27
+            }
+          ]
         },
         {
           "id": "f13",
+          "escena": "c2-duro",
           "texto": "Así, la comida de dos días les duró unas dos semanas, casi hasta el día en que los encontraron."
         },
         {
           "id": "f14",
+          "escena": "c2-juntos",
           "texto": "Pasaron hambre y bajaron mucho de peso, pero siguieron juntos y organizados, día tras día."
         },
         {
           "id": "f15",
-          "texto": "Las decisiones se votaban entre todos. Como contó Urzúa, eran treinta y tres, así que dieciséis más uno era mayoría."
+          "escena": "c2-urzua",
+          "texto": "Las decisiones se votaban entre todos. Como contó Urzúa, eran treinta y tres, así que dieciséis más uno era mayoría.",
+          "cortes": [
+            {
+              "escena": "c2-mayoria",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f16",
+          "escena": "c2-agua-luz",
           "texto": "El agua la sacaban de la propia mina, y las luces de los vehículos que quedaron abajo les daban algo de claridad, que usaban con cuidado."
         }
       ]
@@ -409,34 +1071,237 @@
     {
       "id": "c3",
       "titulo": "Siete palabras",
-      "escenas": {},
+      "escenas": {
+        "c3-nadie-se-rendia": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Arriba,",
+              "nadie se rendía"
+            ],
+            "resalta": 1,
+            "dibujo": "bandera"
+          }
+        },
+        "c3-campamento": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Sanjosemine ali 2010259 lrg (Annotated).jpg",
+            "pie": "La mina y Copiapó, NASA (septiembre de 2010)",
+            "insignia": "Agosto de 2010",
+            "titulo": "Campamento Esperanza",
+            "texto": "Las familias, junto a la mina",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "Campamento",
+              "texto": "familias"
+            }
+          }
+        },
+        "c3-688": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 688,
+            "antes": "unos",
+            "unidad": "metros",
+            "rotulo": "de profundidad llegó la sonda, 22 de agosto",
+            "dibujo": "montana"
+          }
+        },
+        "c3-papel": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Traía un",
+              "papel atado"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "papel"
+          }
+        },
+        "c3-nota": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "ojeda",
+            "texto": "Estamos bien en el refugio los 33",
+            "autor": "José Ojeda",
+            "fuente": "Nota atada a la sonda, 22 de agosto de 2010",
+            "rol": "Minero, autor del mensaje"
+          }
+        },
+        "c3-ojeda": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "ojeda",
+            "anios": "2010",
+            "pose": "neutral",
+            "rol": "Autor del mensaje",
+            "palabra_rol": "escrito"
+          }
+        },
+        "c3-pinera": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Mina San José -Piñera con mensaje de mineros atrapados.jpg",
+            "pie": "Piñera muestra el mensaje (Gobierno de Chile)",
+            "insignia": "22 de agosto de 2010",
+            "titulo": "El mensaje, ante las cámaras",
+            "texto": "El presidente lo mostró ese mismo día",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "presidente",
+              "texto": "mostró"
+            }
+          }
+        },
+        "c3-mundo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La noticia dio",
+              "la vuelta al mundo"
+            ],
+            "resalta": 1
+          }
+        },
+        "c3-palomas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Las «palomas»",
+            "foto": "File:480382main miners2.jpg",
+            "foto_pie": "Tubo con que se bajaban provisiones",
+            "fichas": [
+              {
+                "texto": "Comida",
+                "dibujo": "documento",
+                "palabra": "comida,"
+              },
+              {
+                "texto": "Agua",
+                "dibujo": "lluvia",
+                "palabra": "agua,"
+              },
+              {
+                "texto": "Medicinas",
+                "dibujo": "balanza",
+                "palabra": "medicinas"
+              },
+              {
+                "texto": "Cartas de sus familias",
+                "dibujo": "pluma",
+                "palabra": "cartas",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-poco-a-poco": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Primero:",
+              "líquidos y",
+              "comida suave"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "líquidos"
+          }
+        },
+        "c3-sin-comer": {
+          "plantilla": "fichas",
+          "datos": {
+            "fichas": [
+              {
+                "texto": "Días casi sin comer",
+                "dibujo": "calendario",
+                "palabra": "días"
+              },
+              {
+                "texto": "Poco a poco",
+                "dibujo": "reloj",
+                "palabra": "poco",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-sacarlos": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Ahora faltaba",
+              "lo más difícil"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "difícil:"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f17",
-          "texto": "Arriba, nadie se rendía. Las familias levantaron junto a la mina el Campamento Esperanza, y varias máquinas perforaban agujeros para intentar llegar hasta ellos."
+          "escena": "c3-nadie-se-rendia",
+          "texto": "Arriba, nadie se rendía. Las familias levantaron junto a la mina el Campamento Esperanza, y varias máquinas perforaban agujeros para intentar llegar hasta ellos.",
+          "cortes": [
+            {
+              "escena": "c3-campamento",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f18",
-          "texto": "El 22 de agosto, una sonda llegó a unos seiscientos ochenta y ocho metros de profundidad, y cuando la subieron, traía un papel atado."
+          "escena": "c3-688",
+          "texto": "El 22 de agosto, una sonda llegó a unos seiscientos ochenta y ocho metros de profundidad, y cuando la subieron, traía un papel atado.",
+          "cortes": [
+            {
+              "escena": "c3-papel",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f19",
+          "escena": "c3-nota",
           "texto": "Estaba escrito en rojo, con siete palabras: «Estamos bien en el refugio los 33»."
         },
         {
           "id": "f20",
-          "texto": "Lo había escrito el minero José Ojeda. Ese mismo día, el presidente Sebastián Piñera lo mostró ante las cámaras, y la noticia dio la vuelta al mundo."
+          "escena": "c3-ojeda",
+          "texto": "Lo había escrito el minero José Ojeda. Ese mismo día, el presidente Sebastián Piñera lo mostró ante las cámaras, y la noticia dio la vuelta al mundo.",
+          "cortes": [
+            {
+              "escena": "c3-pinera",
+              "palabra": 10
+            },
+            {
+              "escena": "c3-mundo",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f21",
+          "escena": "c3-palomas",
           "texto": "Desde entonces, por esos agujeros bajaron las «palomas»: tubos con comida, agua, medicinas y cartas de sus familias."
         },
         {
           "id": "f22",
-          "texto": "Al principio les mandaron sobre todo líquidos y comida suave, porque llevaban muchos días casi sin comer y había que ir poco a poco."
+          "escena": "c3-poco-a-poco",
+          "texto": "Al principio les mandaron sobre todo líquidos y comida suave, porque llevaban muchos días casi sin comer y había que ir poco a poco.",
+          "cortes": [
+            {
+              "escena": "c3-sin-comer",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f23",
+          "escena": "c3-sacarlos",
           "texto": "Por fin los habían encontrado. Ahora faltaba lo más difícil: sacarlos de ahí."
         }
       ]
@@ -444,102 +1309,672 @@
     {
       "id": "c4",
       "titulo": "La cápsula Fénix",
-      "escenas": {},
+      "escenas": {
+        "c4-roca": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 700,
+            "antes": "unos",
+            "unidad": "metros",
+            "rotulo": "de roca hasta los mineros",
+            "dibujo": "montana"
+          }
+        },
+        "c4-planes": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Tres perforadoras a la vez",
+            "fichas": [
+              {
+                "texto": "Plan A",
+                "dibujo": "montana",
+                "en": 0.4
+              },
+              {
+                "texto": "Plan B",
+                "dibujo": "draga",
+                "en": 1.6
+              },
+              {
+                "texto": "Plan C",
+                "dibujo": "reloj",
+                "en": 2.8
+              }
+            ]
+          }
+        },
+        "c4-mito-titulo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Mito o",
+              "realidad?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "mito"
+          }
+        },
+        "c4-mito-cita": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Los treinta y tres atrapados eran chilenos",
+            "autor": "Afirmación a comprobar",
+            "fuente": "¿Mito o realidad?",
+            "medallon": false
+          }
+        },
+        "c4-mito-cifra": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Mito: no todos eran chilenos",
+            "barras": true,
+            "cifras": [
+              {
+                "valor": 32,
+                "unidad": "chilenos",
+                "rotulo": "La gran mayoría",
+                "palabra": "Treinta"
+              },
+              {
+                "valor": 1,
+                "unidad": "boliviano",
+                "rotulo": "Carlos Mamani",
+                "palabra": "uno,",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-oct9": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Tras unos 33 días",
+              "de perforación"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Oct",
+              "numero": "9",
+              "abajo": "de 2010",
+              "lado": "derecha",
+              "palabra": "octubre,"
+            }
+          }
+        },
+        "c4-planb": {
+          "plantilla": "vehiculo",
+          "datos": {
+            "tipo": "draga",
+            "anio": "9 oct",
+            "rotulo": "Plan B",
+            "detalle": "La perforadora llega a ellos",
+            "palabras": {
+              "anio": "plan",
+              "entra": "perforadora",
+              "rotulo": "B",
+              "detalle": "llegó"
+            }
+          }
+        },
+        "c4-fenix": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Fénix-2 en exhibición en Santiago.jpg",
+            "pie": "La cápsula Fénix 2 en Santiago, octubre de 2010",
+            "insignia": "Armada de Chile y NASA",
+            "titulo": "La cápsula Fénix 2",
+            "texto": "Construida por la Armada de Chile con ayuda de la NASA",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "cápsula",
+              "texto": "construida"
+            }
+          }
+        },
+        "c4-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuánto medía",
+              "de ancho",
+              "la cápsula?"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "Piénsalo."
+          }
+        },
+        "c4-cincuenta": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 50,
+            "antes": "unos",
+            "unidad": "cm",
+            "rotulo": "de ancho, la cápsula Fénix 2"
+          }
+        },
+        "c4-subir": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Capsula Fenix 2 museo regional Atacama Copiapo.png",
+            "pie": "La Fénix 2 hoy, en el museo de Copiapó (2022)",
+            "insignia": "Fénix 2",
+            "titulo": "Cada uno subía solo",
+            "texto": "De pie, por un túnel de más de 600 metros",
+            "palabras": {
+              "titulo": "Cada",
+              "texto": "túnel"
+            }
+          }
+        }
+      },
       "frases": [
         {
           "id": "f24",
-          "texto": "Había unos setecientos metros de roca de por medio, así que se trabajó con tres perforadoras a la vez: el plan A, el plan B y el plan C."
+          "escena": "c4-roca",
+          "texto": "Había unos setecientos metros de roca de por medio, así que se trabajó con tres perforadoras a la vez: el plan A, el plan B y el plan C.",
+          "cortes": [
+            {
+              "escena": "c4-planes",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f25",
+          "escena": "c4-mito-titulo",
           "texto": "Y mientras tanto, ¿mito o realidad? «Los treinta y tres atrapados eran chilenos». Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c4-mito-cita",
+              "palabra": 6
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f26",
+          "escena": "c4-mito-cifra",
           "texto": "Mito. Treinta y dos eran chilenos, y uno, Carlos Mamani, era boliviano."
         },
         {
           "id": "f27",
-          "texto": "El 9 de octubre, tras unos treinta y tres días de trabajo, la perforadora del plan B llegó por fin hasta ellos. Por ese túnel subiría la cápsula Fénix 2, construida por la Armada de Chile con ayuda de la NASA."
+          "escena": "c4-oct9",
+          "texto": "El 9 de octubre, tras unos treinta y tres días de trabajo, la perforadora del plan B llegó por fin hasta ellos. Por ese túnel subiría la cápsula Fénix 2, construida por la Armada de Chile con ayuda de la NASA.",
+          "cortes": [
+            {
+              "escena": "c4-planb",
+              "palabra": 12
+            },
+            {
+              "escena": "c4-fenix",
+              "palabra": 22
+            }
+          ]
         },
         {
           "id": "f28",
+          "escena": "c4-pregunta",
           "texto": "Ahora, la cifra: ¿cuánto crees que medía de ancho esa cápsula? Piénsalo.",
           "interaccion": "revela-cifra",
           "pausa_despues": 2.5
         },
         {
           "id": "f29",
-          "texto": "Apenas unos cincuenta centímetros. Cada minero subiría solo, de pie, por un túnel de más de seiscientos metros."
+          "escena": "c4-cincuenta",
+          "texto": "Apenas unos cincuenta centímetros. Cada minero subiría solo, de pie, por un túnel de más de seiscientos metros.",
+          "cortes": [
+            {
+              "escena": "c4-subir",
+              "palabra": 4
+            }
+          ]
         }
       ]
     },
     {
       "id": "c5",
       "titulo": "La noche del rescate",
-      "escenas": {},
+      "escenas": {
+        "c5-medianoche": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Al filo de",
+              "la medianoche"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Oct",
+              "numero": "12",
+              "abajo": "de 2010",
+              "lado": "derecha",
+              "palabra": "12"
+            }
+          }
+        },
+        "c5-gonzalez": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "gonzalez",
+            "anios": "Octubre 2010",
+            "rol": "Rescatista: el primero en bajar",
+            "pose": "senalar",
+            "palabra_rol": "rescatista"
+          }
+        },
+        "c5-trece": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Pasada la",
+              "medianoche"
+            ],
+            "insignia": "El primero: Florencio Ávalos",
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Oct",
+              "numero": "13",
+              "abajo": "de 2010",
+              "lado": "derecha",
+              "palabra": "13"
+            }
+          }
+        },
+        "c5-uno-a-uno": {
+          "plantilla": "tablero",
+          "datos": {
+            "personajes": [
+              "avalos",
+              "mamani",
+              "ojeda"
+            ],
+            "titulo": "Uno a uno, los demás",
+            "palabras": {
+              "personajes": "Uno",
+              "titulo": "saliendo"
+            }
+          }
+        },
+        "c5-gafas": {
+          "plantilla": "personaje",
+          "datos": {
+            "nombre": "Uno de los 33",
+            "anios": "Octubre 2010",
+            "rol": "Para proteger los ojos",
+            "piel": "#c9956b",
+            "pelo": "#2b2520",
+            "peinado": "corto",
+            "barba": "ninguna",
+            "sombrero": "ninguno",
+            "ropa": "#e07a2a",
+            "detalle": "#ffd23a",
+            "cuello": "ninguno",
+            "gafas": true,
+            "expresion": "neutral",
+            "pose": "neutral",
+            "palabra_rol": "gafas"
+          }
+        },
+        "c5-quince": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "15 a 20",
+            "antes": "unos",
+            "unidad": "minutos",
+            "rotulo": "por cada subida",
+            "dibujo": "reloj",
+            "contar": false
+          }
+        },
+        "c5-vuelve": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Fénix-2 en exhibición en Santiago.jpg",
+            "pie": "La Fénix 2, expuesta en Santiago (2010)",
+            "insignia": "Fénix 2",
+            "titulo": "Y otra vez a bajar",
+            "lado": "izquierda"
+          }
+        },
+        "c5-22h": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 22,
+            "antes": "casi",
+            "unidad": "horas",
+            "rotulo": "entre el primero y el último"
+          }
+        },
+        "c5-ultimos": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "gonzalez",
+              "rol": "Rescatista: bajó primero",
+              "pose": "neutral"
+            },
+            "derecha": {
+              "personaje": "urzua",
+              "rol": "Último minero en salir",
+              "pose": "neutral"
+            }
+          }
+        },
+        "c5-69": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 69,
+            "unidad": "días",
+            "rotulo": "bajo tierra",
+            "dibujo": "calendario"
+          }
+        },
+        "c5-vivos": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Los 33",
+              "salieron vivos"
+            ],
+            "resalta": 1,
+            "insignia": "Millones lo siguieron en directo"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f30",
-          "texto": "El rescate empezó al filo de la medianoche del 12 de octubre. Primero bajó un rescatista, Manuel González, para preparar a los mineros para la subida."
+          "escena": "c5-medianoche",
+          "texto": "El rescate empezó al filo de la medianoche del 12 de octubre. Primero bajó un rescatista, Manuel González, para preparar a los mineros para la subida.",
+          "cortes": [
+            {
+              "escena": "c5-gonzalez",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f31",
+          "escena": "c5-trece",
           "texto": "Pasada la medianoche, ya el 13 de octubre, salió el primero: Florencio Ávalos."
         },
         {
           "id": "f32",
-          "texto": "Uno a uno fueron saliendo los demás, con gafas oscuras para proteger los ojos después de tantos días sin luz del sol."
+          "escena": "c5-uno-a-uno",
+          "texto": "Uno a uno fueron saliendo los demás, con gafas oscuras para proteger los ojos después de tantos días sin luz del sol.",
+          "cortes": [
+            {
+              "escena": "c5-gafas",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f33",
-          "texto": "Cada subida duraba unos quince o veinte minutos, y luego la cápsula volvía a bajar a buscar al siguiente."
+          "escena": "c5-quince",
+          "texto": "Cada subida duraba unos quince o veinte minutos, y luego la cápsula volvía a bajar a buscar al siguiente.",
+          "cortes": [
+            {
+              "escena": "c5-vuelve",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f34",
-          "texto": "El último fue el jefe de turno, Luis Urzúa, casi veintidós horas después del primero. Y Manuel González, el rescatista que había bajado primero, fue también el último en subir."
+          "escena": "c5-22h",
+          "texto": "El último fue el jefe de turno, Luis Urzúa, casi veintidós horas después del primero. Y Manuel González, el rescatista que había bajado primero, fue también el último en subir.",
+          "cortes": [
+            {
+              "escena": "c5-ultimos",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f35",
-          "texto": "Habían pasado sesenta y nueve días bajo tierra, y los treinta y tres salieron vivos. Millones de personas lo siguieron en directo."
+          "escena": "c5-69",
+          "texto": "Habían pasado sesenta y nueve días bajo tierra, y los treinta y tres salieron vivos. Millones de personas lo siguieron en directo.",
+          "cortes": [
+            {
+              "escena": "c5-vivos",
+              "palabra": 8
+            }
+          ]
         }
       ]
     },
     {
       "id": "c6",
       "titulo": "Después de la mina",
-      "escenas": {},
+      "escenas": {
+        "c6-salir": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Salir no fue",
+              "el final"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-secuelas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que dejó el encierro",
+            "fichas": [
+              {
+                "texto": "Pesadillas",
+                "dibujo": "lluvia",
+                "palabra": "pesadillas"
+              },
+              {
+                "texto": "Noches difíciles",
+                "dibujo": "reloj",
+                "palabra": "noches"
+              }
+            ]
+          }
+        },
+        "c6-ayuda": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Hablar de lo",
+              "que se vivió",
+              "y pedir ayuda"
+            ],
+            "resalta": 2,
+            "insignia": "También es parte de salir adelante"
+          }
+        },
+        "c6-justicia": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Después, en los tribunales",
+            "fichas": [
+              {
+                "texto": "Sin culpables penales",
+                "dibujo": "balanza",
+                "palabra": "culpables,"
+              },
+              {
+                "texto": "31 indemnizados",
+                "dibujo": "documento",
+                "palabra": "indemnizar"
+              }
+            ]
+          }
+        },
+        "c6-repaso": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Repaso rápido",
+            "actual": 3,
+            "palabra_actual": "13",
+            "hitos": [
+              {
+                "anio": "5 ago",
+                "texto": "El derrumbe",
+                "palabra": "5"
+              },
+              {
+                "anio": "22 ago",
+                "texto": "El papel en la sonda",
+                "palabra": "22"
+              },
+              {
+                "anio": "9 oct",
+                "texto": "El túnel llega hasta ellos",
+                "palabra": "9"
+              },
+              {
+                "anio": "13 oct",
+                "texto": "Los 33, afuera",
+                "palabra": "13"
+              }
+            ]
+          }
+        },
+        "c6-respuesta": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La respuesta a la pregunta",
+            "fichas": [
+              {
+                "texto": "Raciones mínimas",
+                "dibujo": "documento",
+                "palabra": "comieron"
+              },
+              {
+                "texto": "Cada dos días",
+                "dibujo": "calendario",
+                "palabra": "cada"
+              },
+              {
+                "texto": "Decidido entre todos",
+                "dibujo": "balanza",
+                "palabra": "decidieron"
+              },
+              {
+                "texto": "No es un manual",
+                "dibujo": "pluma",
+                "palabra": "manual:",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-llama": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Si estás en",
+              "una emergencia"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-123": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 123,
+            "antes": "En Colombia",
+            "rotulo": "Línea única de emergencias"
+          }
+        },
+        "c6-comenta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Qué los",
+              "mantuvo vivos?"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Cuéntanos en los comentarios",
+            "fichas": [
+              {
+                "texto": "La comida",
+                "dibujo": "documento",
+                "palabra": "comida,"
+              },
+              {
+                "texto": "La organización",
+                "dibujo": "balanza",
+                "palabra": "organización"
+              },
+              {
+                "texto": "No rendirse nunca",
+                "dibujo": "montana",
+                "palabra": "rendirse"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f36",
-          "texto": "Salir no fue el final de la historia. Varios de ellos han contado que el encierro los acompañó durante años, con pesadillas y noches difíciles."
+          "escena": "c6-salir",
+          "texto": "Salir no fue el final de la historia. Varios de ellos han contado que el encierro los acompañó durante años, con pesadillas y noches difíciles.",
+          "cortes": [
+            {
+              "escena": "c6-secuelas",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f37",
+          "escena": "c6-ayuda",
           "texto": "Hablar de lo que uno vivió y pedir ayuda también es parte de salir adelante."
         },
         {
           "id": "f38",
+          "escena": "c6-justicia",
           "texto": "La justicia penal no encontró culpables, y años después un tribunal ordenó al Estado chileno indemnizar a treinta y uno de ellos."
         },
         {
           "id": "f39",
+          "escena": "c6-repaso",
           "texto": "Repaso rápido: 5 de agosto, el derrumbe; 22 de agosto, el papel en la sonda; 9 de octubre, el túnel llega hasta ellos; y 13 de octubre, los treinta y tres afuera.",
           "interaccion": "repaso"
         },
         {
           "id": "f40",
+          "escena": "c6-respuesta",
           "texto": "¿Y la pregunta del principio? Ellos no se comieron todo: repartieron casi nada, cada dos días, y lo decidieron entre todos. Su historia no es un manual: es la de un grupo que aguantó unido."
         },
         {
           "id": "f41",
-          "texto": "Si alguna vez estás en una emergencia, llama al número de emergencias de tu país. En Colombia, el 123."
+          "escena": "c6-llama",
+          "texto": "Si alguna vez estás en una emergencia, llama al número de emergencias de tu país. En Colombia, el 123.",
+          "cortes": [
+            {
+              "escena": "c6-123",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f42",
+          "escena": "c6-comenta",
           "texto": "Y ahora te toca a ti: ¿qué crees que los mantuvo vivos: la comida, la organización o no rendirse nunca? Te leo en los comentarios.",
+          "cortes": [
+            {
+              "escena": "c6-opciones",
+              "palabra": 12
+            }
+          ],
           "interaccion": "comentar"
         }
       ]
