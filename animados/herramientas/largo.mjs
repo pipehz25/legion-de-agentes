@@ -32,6 +32,7 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { TEMAS } from "./temas.mjs";
+import { idiomaDe, textos } from "./idioma.mjs";
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const ANIMADOS = path.resolve(AQUI, "..");
@@ -222,6 +223,10 @@ export function planEscenas(guion) {
   if (!caps.length) errores.push('el guion largo necesita "capitulos", cada uno con sus "frases"');
   const vistas = new Set();
   const dueno = new Map(); // id de escena -> capitulo
+  const tx = textos(idiomaDe(guion));
+  // Con un tema de juego (leonida, "hud"), la tarjeta automatica es el cartel de mision.
+  const temaPlan = TEMAS[(guion.estilo && guion.estilo.tema) || ""];
+  const conMision = !!(temaPlan && temaPlan.hud);
   const frases = [];
   const capitulos = [];
   let n = 0;
@@ -246,7 +251,7 @@ export function planEscenas(guion) {
       tarjeta = c.tarjeta;
     } else if (c.tarjeta !== false && titulo) {
       tarjeta = `tarjeta-${id}`;
-      if (!escenas[tarjeta]) suma(tarjeta, { plantilla: "capitulo", datos: { numero: `Capítulo ${romano(numero)}`, titulo } });
+      if (!escenas[tarjeta]) suma(tarjeta, conMision ? { plantilla: "mision", datos: { numero, titulo, ...(c.sub ? { sub: String(c.sub) } : {}) } } : { plantilla: "capitulo", datos: { numero: `${tx.capitulo} ${romano(numero)}`, titulo } });
     }
     const cap = { id, titulo, numero, etiqueta: c.etiqueta, tarjeta, escenas, frases: [], respaldos: [] };
     const usadas = new Set(tarjeta ? [tarjeta] : []);
@@ -263,7 +268,7 @@ export function planEscenas(guion) {
         // Respaldo mientras el capitulo no tenga escenas: se ve que falta.
         escena = `respaldo-${f.id}`;
         const palabras = (titulo || guion.titulo || "").split(/\s+/).filter(Boolean);
-        suma(escena, { plantilla: "titular", datos: { insignia: `Escena pendiente · ${f.id}`, lineas: equilibra(palabras, Math.min(2, palabras.length || 1)), resalta: 1, todo_al_inicio: true } });
+        suma(escena, { plantilla: "titular", datos: { insignia: `${tx.escenaPendiente} · ${f.id}`, lineas: equilibra(palabras, Math.min(2, palabras.length || 1)), resalta: 1, todo_al_inicio: true } });
         cap.respaldos.push(f.id);
       } else if (!escenas[escena]) errores.push(`la frase ${f.id} pide la escena "${escena}", que no esta en las escenas de ${id}`);
       if (escena === tarjeta) errores.push(`la frase ${f.id} usa la tarjeta "${tarjeta}" como escena: la tarjeta se ve sola, antes de la primera frase`);
@@ -809,10 +814,10 @@ function hazSrt(tv, frasesGuion) {
 }
 
 // ---------- Textos de la entrega ----------
-function capitulosYoutube(plan, plano, total, avisos) {
+function capitulosYoutube(plan, plano, total, avisos, idioma = "es") {
   const lista = [];
   const primero = plano.capitulos[0];
-  if (primero && !primero.tarjeta) lista.push({ etiqueta: primero.etiqueta || "Introducción", inicio: 0 });
+  if (primero && !primero.tarjeta) lista.push({ etiqueta: primero.etiqueta || textos(idioma).introduccion, inicio: 0 });
   for (const el of plan.els) {
     if (el.tipo !== "tarjeta") continue;
     const c = el.capitulo;
@@ -888,24 +893,25 @@ function escribeDescripcion(dir, guion, capitulos, creditos, avisos) {
   const fuentesCompletas = hayFuentes ? [...new Set(guion.fuentes.map((f) => `- ${f.fuente || ""}${f.url ? `: ${f.url}` : ""}`))] : [];
   // Solo el nombre de la obra o institucion ("Encyclopaedia Britannica, «...»" -> "Encyclopaedia Britannica").
   const fuentesNombres = hayFuentes ? [...new Set(guion.fuentes.map((f) => String(f.fuente || "").split(/[,«"(]/)[0].trim()).filter(Boolean))] : [];
-  const AVISO_COMENTARIO = "La lista completa de fuentes, con sus enlaces, está en el comentario fijado.";
+  const tx = textos(idiomaDe(guion));
+  const AVISO_COMENTARIO = tx.avisoComentario;
   // Niveles: 0-2 recortan los creditos de dominio publico; 3-4 dejan en la descripcion solo los
   // nombres de las fuentes y mandan la lista con enlaces a comentario-fuentes.txt (para fijarlo).
   const arma = (nivel) => {
     const partes = [pub.titulo_youtube || guion.titulo || "", ""];
     if (pub.descripcion) partes.push(String(pub.descripcion).trim(), "");
-    if (capitulos.length) partes.push("CAPÍTULOS", ...capitulos.map((c) => `${minutos(c.inicio)} ${c.etiqueta}`), "");
+    if (capitulos.length) partes.push(tx.capitulos, ...capitulos.map((c) => `${minutos(c.inicio)} ${c.etiqueta}`), "");
     if (hayFuentes) {
-      if (nivel <= 2) partes.push("FUENTES", ...fuentesCompletas, "");
-      else if (nivel === 3) partes.push("FUENTES", ...fuentesNombres.map((n) => `- ${n}`), AVISO_COMENTARIO, "");
-      else partes.push("FUENTES: " + fuentesNombres.join(" · "), AVISO_COMENTARIO, "");
+      if (nivel <= 2) partes.push(tx.fuentes, ...fuentesCompletas, "");
+      else if (nivel === 3) partes.push(tx.fuentes, ...fuentesNombres.map((n) => `- ${n}`), AVISO_COMENTARIO, "");
+      else partes.push(tx.fuentes + ": " + fuentesNombres.join(" · "), AVISO_COMENTARIO, "");
     }
     if (conAtribucion.length || libres.length) {
-      partes.push("IMÁGENES (Wikimedia Commons)");
+      partes.push(tx.imagenes);
       for (const c of conAtribucion) partes.push(`- ${c.que_muestra || c.titulo}: ${c.autor}, ${c.licencia}${c.licencia_url ? ` (${c.licencia_url})` : ""}. ${c.pagina}`);
       if (nivel === 0) for (const c of libres) partes.push(`- ${c.que_muestra || c.titulo}: ${c.autor} (${corta(c)}). ${c.pagina}`);
       else if (nivel === 1) for (const c of libres) partes.push(`- ${c.que_muestra || c.titulo}: ${c.autor} (${corta(c)})`);
-      else if (libres.length) partes.push(`- Además, ${libres.length} imagen(es) de dominio público o CC0.`);
+      else if (libres.length) partes.push(tx.imagenesLibres(libres.length));
       partes.push("");
     }
     if (pub.hashtags && pub.hashtags.length) partes.push(etiquetas(pub.hashtags), "");
@@ -918,7 +924,7 @@ function escribeDescripcion(dir, guion, capitulos, creditos, avisos) {
   fs.writeFileSync(path.join(dir, "descripcion.txt"), texto, "utf8");
   const archivoComentario = path.join(dir, "comentario-fuentes.txt");
   if (nivel >= 3) {
-    const comentario = ["Fuentes de este video:", ...fuentesCompletas].join("\n") + "\n";
+    const comentario = [tx.fuentesDelVideo, ...fuentesCompletas].join("\n") + "\n";
     fs.writeFileSync(archivoComentario, comentario, "utf8");
     // Un comentario de YouTube admite 10 000 caracteres.
     if (comentario.length > 10000) avisos.push(`comentario-fuentes.txt tiene ${comentario.length} caracteres; un comentario de YouTube admite 10000`);
@@ -940,11 +946,11 @@ function temaDe(guion) {
 }
 
 // Colores del texto de la miniatura (sobre la imagen oscurecida), por tema.
-const MINI = { archivo: ["#fff3d6", "#ffc93c"], laboratorio: ["#ffffff", "#5ff0e6"], pizarra: ["#ffffff", "#b8ff3c"], cosmos: ["#ffffff", "#3fe0ff"], expedicion: ["#fff6e0", "#ffd23f"], mercado: ["#ffffff", "#e3b341"], expediente: ["#ffffff", "#ffc400"] };
+const MINI = { archivo: ["#fff3d6", "#ffc93c"], laboratorio: ["#ffffff", "#5ff0e6"], pizarra: ["#ffffff", "#b8ff3c"], cosmos: ["#ffffff", "#3fe0ff"], expedicion: ["#fff6e0", "#ffd23f"], mercado: ["#ffffff", "#e3b341"], expediente: ["#ffffff", "#ffc400"], leonida: ["#ffffff", "#ffd166"] };
 
 // Reparte palabras en n lineas minimizando la mas larga; una linea que termina en una palabra de
 // enlace ("a", "de", "la", "y"...) cuenta como si fuera 6 letras mas larga, para no dejarla colgando.
-const ENLACES = new Set(["a", "al", "de", "del", "el", "la", "las", "los", "lo", "y", "e", "o", "u", "en", "con", "por", "para", "que", "un", "una", "su", "sus", "the", "of", "and", "to", "in"]);
+const ENLACES = new Set(["a", "al", "de", "del", "el", "la", "las", "los", "lo", "y", "e", "o", "u", "en", "con", "por", "para", "que", "un", "una", "su", "sus", "the", "of", "and", "to", "in", "an", "on", "for", "with", "at", "by"]);
 function equilibra(palabras, n) {
   const m = palabras.length;
   const largo = (i, j) => palabras.slice(i, j).join(" ").length + (j < m && ENLACES.has(String(palabras[j - 1]).toLowerCase()) ? 6 : 0);
@@ -1025,7 +1031,7 @@ function paginaHF({ ancho, alto, duracion, t, estilos, cuerpo, guion }) {
   const enlace = t.tema.google ? `\n    <link rel="stylesheet" href="${t.tema.google}" />` : "";
   return `<!doctype html>
 <!-- Generado por animados/herramientas/largo.mjs. No editar a mano. -->
-<html lang="es" data-resolution="landscape" data-tema="${t.nombre}">
+<html lang="${idiomaDe(guion)}" data-resolution="landscape" data-tema="${t.nombre}">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=${ancho}, height=${alto}" />
@@ -1095,7 +1101,8 @@ function tarjetas(trabajo, guion, plan) {
       : reparte(c.titulo, { maxLineas: 2, ancho: 1500, alto: 320, tamMax: 140, tamMin: 64, anchoLetra: anchoTit });
     return { K0: el.K0, V: el.V, hEntra: el.h, apertura, numero: c.numero, capTitulo: c.titulo, titulo };
   });
-  const firma = hash({ v: VERSION.tarjetas, tema: t.nombre, vars: t.vars, paleta: t.paleta, datos, titulo: guion.titulo });
+  const idiomaTj = idiomaDe(guion);
+  const firma = hash({ v: VERSION.tarjetas, tema: t.nombre, vars: t.vars, paleta: t.paleta, datos, titulo: guion.titulo, ...(idiomaTj !== "es" ? { idioma: idiomaTj } : {}) });
   const dir = path.join(trabajo, "tarjetas");
   const video = path.join(dir, `tarjetas-${firma.slice(0, 12)}.mp4`);
   for (const el of lista) el.video = video;
@@ -1116,7 +1123,7 @@ function tarjetas(trabajo, guion, plan) {
         <div class="tj-cont" id="${id}-cont">
           <div class="tj-titulo" id="${id}-tit" style="font-size: ${d.titulo.tam}px">${lineas}</div>
           <div class="tj-orn" id="${id}-orn">${ORNAMENTO}</div>
-          <div class="tj-sub" id="${id}-sub"><span class="tj-sub-rot">Capítulo ${romano(d.numero)}</span><span class="tj-sub-sep">·</span><span>${escapa(d.capTitulo)}</span></div>
+          <div class="tj-sub" id="${id}-sub"><span class="tj-sub-rot">${textos(idiomaTj).capitulo} ${romano(d.numero)}</span><span class="tj-sub-sep">·</span><span>${escapa(d.capTitulo)}</span></div>
         </div>
       </div>`);
       js.push(`      tl.fromTo("#${id}-cont", { scale: 1 }, { scale: 1.035, duration: ${dur}, ease: "none" }, ${ini});`);
@@ -1126,7 +1133,7 @@ function tarjetas(trabajo, guion, plan) {
     } else {
       html.push(`      <div class="clip tj" id="${id}" data-start="${ini}" data-duration="${dur}">
         <div class="tj-cont" id="${id}-cont">
-          <div class="tj-rot" id="${id}-rot">Capítulo ${romano(d.numero)}</div>
+          <div class="tj-rot" id="${id}-rot">${textos(idiomaTj).capitulo} ${romano(d.numero)}</div>
           <div class="tj-orn" id="${id}-orn">${ORNAMENTO}</div>
           <div class="tj-titulo" id="${id}-tit" style="font-size: ${d.titulo.tam}px">${lineas}</div>
         </div>
@@ -1475,7 +1482,7 @@ export async function produceLargo(carpeta, opciones = {}) {
 
   console.log("3/8 plan");
   const plan = planVisual(guion, plano, tv, imagenes, avisos);
-  const capitulos = capitulosYoutube(plan, plano, tv.duracion, avisos);
+  const capitulos = capitulosYoutube(plan, plano, tv.duracion, avisos, idiomaDe(guion));
   console.log(`   ${minutos(tv.duracion)} (${tv.duracion} s), ${plan.els.filter((e) => e.tipo === "imagen").length} tramos de imagen, ${plan.els.filter((e) => e.tipo === "tarjeta").length} tarjeta(s)`);
 
   console.log("4/8 textos");

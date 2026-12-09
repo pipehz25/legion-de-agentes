@@ -9,10 +9,10 @@ caracteres_max: 11800    # total de `texto` del guion (inglés: unos 5,9 caracte
 voz_velocidad: 1.0
 pausa: 0.35              # y pausa_capitulo: 3
 voz: ai33 · alternan verdict (elevenlabs_ZmqEPiBIr4itJeB29TyD), maven (elevenlabs_OtHu0lbpdNTqJVqaxDtR) y phil-o (elevenlabs_a6YaeYIc6oXYWy63PGIu), un video cada una y en ese orden, empezando por verdict; cada tema anota la suya en encargos.json (§6)
-idioma: en               # inglés de EE. UU. en voz, pantalla, títulos y textos; el motor aún no lo soporta (§5, bloque 0)
+idioma: en               # inglés de EE. UU. en voz, pantalla, títulos y textos; el motor ya lo soporta desde el 2026-12-09 (§5.0)
 musica: robo-suspenso    # provisional; propuesta getaway-synth en §6
 nicho: robos
-tema_visual: leonida     # NUEVO, no existe todavía: especificación en §5. Sin él no se produce
+tema_visual: leonida     # en el motor desde el 2026-12-09 (temas.mjs), con HUD, mision, veredicto y minimapa (§5). Sin él no se produce
 hereda: robo-con-mecanismo
 canal: Getaway Kings (UCR786Gejoa_mVOR23t2_UQw · cuenta gta-us del espacio gta · D-31; paquete en docs/canales/getaway-kings.md)
 referencias:
@@ -116,20 +116,20 @@ Para 12 min (con 10 o 14 min, todo se escala). Los títulos de cada misión son 
 
 ## 5. Imagen: cómo se traduce a nuestro motor
 
-### 5.0 Bloque 0: inglés en el motor (antes del primer video)
+### 5.0 Bloque 0: inglés en el motor (hecho el 2026-12-09)
 
-Hoy todo sale en español. Hace falta `"idioma": "en"` en el guion (por defecto `es`) y que lo respeten:
+El motor ya respeta el inglés: lo pide la cabecera de esta receta (`idioma: en`, si el guion dice `"formato": "real-life-heist"`) o `"idioma": "en"` en el guion; sin ninguno, todo sale en español, como siempre. Los textos fijos de cada idioma están en `animados/herramientas/idioma.mjs`. Qué cambia con `en`:
 
 | Dónde | Qué cambia con `en` |
 |---|---|
-| `voz.mjs` (líneas 442 y 540) | whisper con `-l en` (hoy está fijo en `-l es`: los tiempos de las palabras y los subtítulos saldrían mal) |
-| `_escena-h-js.html` (líneas 29-30) | números a la inglesa: `1,234.5` (hoy `1.234,5`) |
+| `voz.mjs` (líneas 442 y 540) | whisper con `-l en` (en español sigue `-l es`) |
+| `_escena-h-js.html` (líneas 29-30) | números a la inglesa: `1,234.5` (en español sigue `1.234,5`) |
 | `largo.mjs` (249, 1119, 1129) | tarjeta de capítulo: con `leonida` es la plantilla `mision`; si no, «Chapter III» |
 | `largo.mjs` (897-921) | descripción: CHAPTERS, SOURCES, «IMAGES (Wikimedia Commons)», «Plus N public-domain or CC0 image(s).», «Full list of sources in the pinned comment.» y «Sources for this video:» |
 | `plano.html` (334) | nota «Diagram, not to scale» |
 | `shorts.mjs` (65) | «Full video on the channel» |
 | `largo.mjs` (1028) y `montaje.mjs` (393) | `<html lang="en">` |
-| `equilibra` en `largo.mjs` | ya trae `the`, `of`, `and`, `to` e `in`; agregar `a`, `an`, `on`, `for`, `with`, `at` y `by` |
+| `equilibra` en `largo.mjs` | trae `the`, `of`, `and`, `to`, `in`, `a`, `an`, `on`, `for`, `with`, `at` y `by` |
 
 ### 5.1 Tema `leonida` (para `animados/herramientas/temas.mjs`)
 
@@ -290,7 +290,7 @@ leonida: {
   - `policia` (hasta 4): [{ `lugar`, `texto` (18), `palabra` }];
   - `panel`: { `titulo` (20), `filas`: [{ `etiqueta` (14), `valor` (16), `palabra` }] };
   - `nota` (por defecto «Schematic map»).
-- **Mapa base:** Natural Earth, de dominio público: países y lagos en 1:50m, y estados y provincias de la capa admin-1 (la de 1:50m trae EE. UU.; si un país no viene, se usa la de 1:10m). Las carreteras salen de la capa 1:10m, recortada por región para que pese poco. Va en `animados/plantillas/_geo-mundo.html`, aparte de `_geo-americas.html`. Con esto quedan resueltos EE. UU., Europa y Brasil, y no hace falta el `mapa-mundo` de `robo-con-mecanismo` §5.
+- **Mapa base:** Natural Earth, de dominio público: países y lagos en 1:50m, y estados y provincias de la capa admin-1 (la de 1:50m trae EE. UU.; si un país no viene, se usa la de 1:10m). Va en `animados/plantillas/geo/mundo.json` (tierra, lagos, países, estados de EE. UU. y otros países grandes, y 1.251 ciudades), aparte de `_geo-americas.html`; `animados/herramientas/prepara-minimapa.mjs` lo recorta y lo proyecta para cada escena. Las carreteras (capa 1:10m) todavía no están. Con esto quedan resueltos EE. UU., Europa y Brasil, y no hace falta el `mapa-mundo` de `robo-con-mecanismo` §5.
 - **Proyección:** equirectangular, con x multiplicada por cos(latitud del centro).
 - **Línea roja:** escala de ciudad o región como mucho (§3).
 
@@ -328,10 +328,12 @@ leonida: {
 
 **No sirven:** `tratado` (siempre dibuja Panamá), `vehiculo` tal como está (tren, barco y draga) y `comparacion` (vertical).
 
-**Faltan.** Van en orden; sin los puntos 0 a 3 no se produce el primer video:
+**Hechos el 2026-12-09** (con capturas revisadas en `Descargas\Getaway-Kings-canal\muestras\` y su uso en `animados/contenido/escenas-horizontales.md`):
 0. Inglés en el motor (§5.0).
 1. El tema `leonida`, el HUD de estrellas, `mision` y `veredicto`.
 2. `minimapa`, con el mapa base mundial de Natural Earth.
+
+**Faltan.** Van en orden; sin el punto 3 no se produce el primer video:
 3. `vehiculo`, con los tipos `carro-1930` (sedán de los años treinta, de perfil), `furgon` (blindado o de carga), `jet-727` (con la escalera trasera abierta) y `camion-cegonha` (camión de carros). Paisaje: autopista de noche con palmeras y paralaje.
 4. Ropa de época para los personajes: `sombrero: boina` y `fedora`, gafas oscuras y traje de los años setenta. Sin caras reales.
 5. `cartel-buscado` (cartel de «WANTED» dibujado, con el personaje de la ficha). Es opcional.
@@ -443,7 +445,7 @@ Razones:
 
 ## 9. Antes de darlo por bueno
 
-- [ ] Existen el bloque 0 (inglés), el tema `leonida`, el HUD, `mision`, `veredicto` y `minimapa` (§5.3, puntos 0 a 2), y hay una captura de cada uno revisada.
+- [x] Existen el bloque 0 (inglés), el tema `leonida`, el HUD, `mision`, `veredicto` y `minimapa` (§5.3, puntos 0 a 2), y hay una captura de cada uno revisada (2026-12-09, `Descargas\Getaway-Kings-canal\muestras\`).
 - [ ] El caso tiene demanda en EE. UU. y un ángulo propio. El título no es el de otro canal, y «GTA» no está en la miniatura, las etiquetas ni los hashtags (§7).
 - [ ] Cada cifra, fecha y nombre tiene dos fuentes. Lo no probado va como «alleged» o «charged», y los absueltos, como inocentes.
 - [ ] Cada cambio del medidor tiene su `motivo` en `fuentes`, y la ruta del minimapa es la documentada.

@@ -1,6 +1,6 @@
 # Escenas horizontales: catálogo para escribir un video largo
 
-Referencia para diseñar las escenas de un video largo de YouTube (1920×1080, tema `archivo`, `cosmos`, `expedicion`, `mercado` o `expediente`; ver «Temas») sin leer el código. El estilo es el de la muestra aprobada (`animados/propios/hi-panama-muestra`) y de los capítulos c0 y c1 de `animados/propios/hi-panama/guion.json`: míralos como ejemplo completo.
+Referencia para diseñar las escenas de un video largo de YouTube (1920×1080, tema `archivo`, `cosmos`, `expedicion`, `mercado`, `expediente` o `leonida`; ver «Temas») sin leer el código. El estilo es el de la muestra aprobada (`animados/propios/hi-panama-muestra`) y de los capítulos c0 y c1 de `animados/propios/hi-panama/guion.json`: míralos como ejemplo completo.
 
 ## 1. Cómo va en el guion
 
@@ -56,7 +56,7 @@ Un dato `foto` (o `foto_<algo>`) con el nombre exacto del archivo de Commons: `"
 - **Banderas:** `colombia`, `panama`, `eeuu`, `francia`, `espana`.
 - **Dibujos** (`dibujo` en `mapa` > `fichas`, `fichas`, `cifra` y `titular`): `calendario`, `canon`, `pluma`, `sello`, `ancla`, `tren`, `mosquito`, `lluvia`, `derrumbe`, `cruz`, `moneda`, `esclusa`, `barco`, `volcan`, `documento`, `draga`, `montana`, `bandera`, `balanza`, `reloj`.
 
-### Temas: `archivo`, `cosmos`, `expedicion`, `mercado` y `expediente`
+### Temas: `archivo`, `cosmos`, `expedicion`, `mercado`, `expediente` y `leonida`
 
 Las plantillas horizontales toman todos sus colores y letras del tema (`estilo.tema` del guion; `herramientas/temas.mjs`):
 
@@ -65,10 +65,28 @@ Las plantillas horizontales toman todos sus colores y letras del tema (`estilo.t
 - **`expedicion`** (supervivencia, canal de Juliana): cuaderno de campo sobre un mapa topográfico. Verde oliva oscuro con curvas de nivel y retícula fijas, tarjetas de lona con borde claro y cinta amarilla, tinta clara, `acento` naranja de rescate (`#ff6a1a`), `acento2` amarillo de señal (`#ffd23f`), `alerta` rojo y `bien` verde musgo; sombras duras en vez de resplandor. Títulos en Oswald, texto en Barlow y cifras de estarcido (Big Shoulders Stencil Display), que en `cifra`, `fichas` y el calendario del `titular` dan el tono urgente. El mapa sale topográfico (tierra oliva con curvas de nivel, agua verde petróleo, costa clara). Pide `"estilo": { "tema": "expedicion" }`.
 - **`mercado`** (dinero, canal de Felipe: historia económica, empresas, finanzas y crisis): terminal financiera e informe económico. Azul petróleo casi negro con cuadrícula de gráfico y tres líneas de cotización tenues fijas (una dorada con su área, una verde y una roja), paneles de terminal con borde fino, tinta clara, `acento` dorado (`#e3b341`), `acento2` y `bien` verde alza (`#22c55e`), `alerta` rojo baja (`#ef4444`). Títulos en Fraunces, texto en IBM Plex Sans y **cifras en IBM Plex Mono** (tabulares, como precios: `cifra`, años de `linea-tiempo`, calendario del `titular`). La roseta de `cifra` sale verde, como un billete; el mapa, como un gráfico (tierra petróleo, costa dorada, cuadrícula). Para una caída usa `alerta` en los colores de las escenas (rojo) y para una subida `bien` (verde). Pide `"estilo": { "tema": "mercado" }`.
 - **`expediente`** (robos famosos, canal El Plano del Golpe): plano técnico y expediente policial. Azul de plano (`#0d2238`/`#16314f`) con retícula fina, cotas de adorno sin números, marcas de registro y una rosa de orientación fijas (sin estrellas), paneles azules de borde claro, tinta blanca, `acento` y `alerta` rojo alarma (`#ff3b30`), `acento2` amarillo de cinta policial (`#ffc400`), `bien` verde (lo recuperado) y rutas cian suave (`#5fd4ff`, solo en `plano`). Títulos en mayúscula condensada (Bebas Neue), texto en Archivo y **cifras en Share Tech Mono** (números de cámara de seguridad: `cifra`, contadores de `plano`, calendario del `titular`). Las hojas de `recorte`, `tablero` y `cita` salen en papel crema de carpeta con tinta oscura (y la de `cita`, con sello rojo de «Expediente»). Es el tema de la plantilla `plano`. Pide `"estilo": { "tema": "expediente" }`; si cambias `fondo`/`brillo`, que sean azules oscuros.
+- **`leonida`** (robos reales en inglés, canal Getaway Kings, D-31; el nombre es interno y nunca sale en pantalla ni en textos): Miami al anochecer con estética de juego de mundo abierto, sin nada de Rockstar ni de GTA. Morado noche (`#0d0a24`) con una franja de atardecer abajo, ciudad art déco y palmeras en silueta fijas, paneles de vidrio oscuro con borde turquesa, tinta clara, `acento` rosa neón (`#ff2e88`), `acento2` turquesa (`#2de2e6`), `alerta` rojo sirena (`#ff3b5c`), `bien` verde (`#46f29a`) y rutas naranja (`#ff8a3d`). Títulos en Anton, texto en Outfit y **cifras en Chakra Petch**. Trae el **medidor de búsqueda** (HUD, «MANHUNT» con 0 a 5 estrellas; ver abajo) y cambia la tarjeta del capítulo por `mision`. Sus plantillas propias: `minimapa`, `mision` y `veredicto` (también funcionan con otros temas, pero están pensadas para este). En `plano`, la nota va abajo a la izquierda. Pide `"estilo": { "tema": "leonida" }` y, para el inglés, `"idioma": "en"` (ver «Idioma»).
 
 Los colores por nombre (`acento`, `acento2`, `alerta`, `bien`, `tinta`) cambian solos con el tema: escribe nombres y no `#rrggbb`, o el color quedará fijo en los dos. Las banderas, las fotos y el paisaje de `vehiculo` conservan sus colores reales en cualquier tema (el paisaje de `vehiculo` se pasa por un filtro del tema: noche azul en `cosmos`, campo oliva en `expedicion`; la máquina lleva un contorno para despegarse).
 
 Para un color nuevo en una plantilla horizontal: agrégalo como variable en `HORIZONTAL_PAPEL` de `temas.mjs` (con el valor de `archivo`) y su versión en `cosmos`; en CSS se usa `var(--x)` y en un atributo de SVG escrito en JS, `colorTema("--x", "#respaldo")` (de `_escena-h-js.html`), porque `fill="var(--x)"` no siempre se resuelve.
+
+### Idioma: videos en inglés
+
+`"idioma": "en"` en la raíz del guion (o, si el guion nombra su receta con `"formato": "real-life-heist"`, la línea `idioma: en` de la cabecera de esa receta) hace todo en inglés: whisper transcribe en inglés, las cifras salen con formato inglés (`$17.3 million`, `3.5 tons`, `1,120 mi`) y los textos fijos del motor cambian («Chapter», «Mission 02», «Schematic map», «Introduction» en los capítulos de YouTube, la descripción y los Shorts). Sin `idioma`, todo sigue igual que siempre, en español. Lo que escribes en los datos de las escenas se ve tal cual: escríbelo en inglés.
+
+### Medidor de búsqueda (HUD): solo con `leonida`
+
+No es una escena: es una capa encima de todas (debajo de los subtítulos), arriba a la derecha. Se declara una vez, en la raíz del guion, y cada cambio va atado a una palabra de una frase; el nivel se mantiene entre escenas y capítulos hasta el siguiente cambio. Al subir, la estrella entra con un destello y el borde parpadea en rojo y azul de sirena (y suena un golpe corto); al bajar, late y la estrella de arriba se apaga.
+- `estrellas`: [{ `frase`, `palabra` (texto o número desde 0; sin ella, al empezar la frase), `nivel` (0 a 5), `motivo` (obligatorio: el hecho con fuente que lo mueve) }].
+- `avance` (opcional): { `nivel` }: esas estrellas parpadean durante el gancho (c0) y en c1 el medidor vuelve a lo que digan los cambios.
+- `"hud": false` en la raíz lo quita del video; `"hud": false` en los datos de una escena lo oculta en esa escena. En `mision` y `veredicto` no sale (lo dibujan por dentro) y después de un veredicto `closed` no vuelve.
+```json
+"hud": { "avance": { "nivel": 5 }, "estrellas": [
+  { "frase": "f12", "palabra": "alarm", "nivel": 1, "motivo": "The vault alarm goes off" },
+  { "frase": "f20", "palabra": "FBI", "nivel": 3, "motivo": "The FBI takes the case" },
+  { "frase": "f31", "palabra": "trail", "nivel": 2, "motivo": "The trail goes cold for weeks" } ] }
+```
 
 ### Probar un capítulo
 
@@ -229,8 +247,48 @@ Algo entra o se mueve cada 2 o 3 s (los lugares con su palabra, la ruta o el tú
 { "plantilla": "plano", "datos": { "modo": "corte", "titulo": "La huida por el desagüe", "origen": { "texto": "El banco", "dibujo": "banco", "boveda": true }, "destino": { "texto": "La salida", "dibujo": "alcantarilla" }, "tunel": { "estilo": "tubo", "nivel": 0.5, "palabra": "desagüe" }, "calle": { "carros": 1, "personas": 0 } } }
 ```
 
+### `minimapa` — 4 a 8 s
+La ruta de escape en una pantalla de GPS (1400×760, borde turquesa), sobre el mapa mundial real (Natural Earth 1:50m, dominio público: tierra, lagos, fronteras de países y de estados), recortado y proyectado solo para la zona. La ruta se dibuja mientras un móvil visto desde arriba la recorre, los puntos de policía laten en rojo y azul, un panel a la izquierda cuenta sus cifras y la cámara viaja entre vistas como en `mapa`. Las marcas, los rótulos y el móvil quedan del mismo tamaño en pantalla aunque la cámara se acerque o se aleje; el último móvil se desvanece al llegar a un lugar marcado. Pensada para `leonida`.
+**Línea roja** (`formatos/real-life-heist.md`): escala de ciudad o región como mucho y solo rutas documentadas; nunca las calles alrededor de un edificio que sigue en uso. Lo que no se sabe va `discontinua` (lleva un «?»).
+Datos:
+- `vistas`: [{ `centro`: [lon, lat], `ancho` (grados de longitud que se ven, de 0,5 a 30), `palabra`|`en` (la primera está desde el cuadro 0), `dur` }].
+- `ruta`: { `puntos`: [[lon, lat], …], `estilo`: `solida` | `discontinua` | `aerea` (un arco), `movil`: `carro` | `furgon` | `camion` | `avion` | `ninguno`, `color`, `palabra`|`en` (arranca), `hasta` (palabra en que llega) o `dur` }, o una lista de hasta 3 tramos así (cada uno arranca cuando acaba el anterior).
+- `lugares` (hasta 5): [{ `texto` (22 letras), `lugar`: [lon, lat] (lo recomendado) o el nombre de una ciudad grande (`"Miami"`, `"Portland, Oregon"`), `tipo`: `origen` | `destino` | `punto` | `x`, `lado` (del rótulo; sin él, a la derecha, o a la izquierda si queda pegado al borde), `palabra`|`en`, `hasta` }].
+- `policia` (hasta 4): [{ `lugar`, `texto` (18 letras), `palabra`|`en`, `hasta` }].
+- `panel` (opcional): { `titulo` (20), `filas`: [{ `etiqueta` (14), `valor` (16: `"245 mi"`, `"4 h"`, `"$17.3M"`; su número cuenta), `palabra`|`en` }] } (hasta 3 filas).
+- `nota`: por defecto «Schematic map» (en inglés) o «Mapa esquemático»; `""` la quita.
+```json
+{ "plantilla": "minimapa", "datos": {
+  "vistas": [{ "centro": [-80.85, 35.22], "ancho": 2.4 }, { "centro": [-83.2, 33.6], "ancho": 9, "palabra": "south" }],
+  "ruta": { "puntos": [[-80.84, 35.23], [-81.2, 34.9], [-82.0, 34.5], [-83.4, 33.9], [-84.39, 33.75]], "movil": "furgon", "palabra": "van", "hasta": "Atlanta" },
+  "lugares": [{ "texto": "Charlotte", "lugar": [-80.84, 35.23], "tipo": "origen" }, { "texto": "Atlanta", "lugar": [-84.39, 33.75], "tipo": "destino", "palabra": "Atlanta" }],
+  "policia": [{ "lugar": [-81.6, 34.75], "texto": "Roadblock", "palabra": "police" }],
+  "panel": { "titulo": "Getaway", "filas": [{ "etiqueta": "Distance", "valor": "245 mi" }, { "etiqueta": "Time", "valor": "4 h" }, { "etiqueta": "Loot", "valor": "$17.3M" }] } } }
+```
+
+### `mision` — la pausa antes del capítulo, con `leonida`
+Cartel de misión: franja de atardecer con un barrido de luz, «MISSION 03» en turquesa, el título en Anton blanco con resplandor rosa, la línea de lugar y fecha, un subrayado de neón y la píldora chica con las estrellas de ese momento. Con `leonida` **es automática** en lugar de `capitulo` (el gancho no lleva); para darle su línea de lugar y fecha, pon `"sub"` en el capítulo. También se puede pedir como escena. Nombra el capítulo, nunca una tarea del ladrón (nada de «OBJECTIVE: crack the vault»).
+Datos: `numero` (el capítulo), `titulo` (26 letras, de 2 a 5 palabras), `sub` (44), `kicker` (otro texto arriba: «FINAL MISSION»).
+```json
+{ "id": "c2", "titulo": "The Inside Man", "sub": "Charlotte, North Carolina · October 1997", "escenas": { "...": "..." }, "frases": [ "..." ] }
+{ "plantilla": "mision", "datos": { "numero": 6, "titulo": "The Last Run", "kicker": "FINAL MISSION" } }
+```
+
+### `veredicto` — 5 a 7 s
+El sello final del caso, la última escena de c6. `tipo`:
+- `busted` (por defecto): «BUSTED» blanco con doble contorno rojo y azul, sirena detrás, las 5 estrellas parpadean y se quedan.
+- `escaped`: «ESCAPED» turquesa, sin sirena; las estrellas se apagan despacio. Solo si las fuentes dicen que nunca los atraparon.
+- `unsolved`: «UNSOLVED» con un «?» que titila; las estrellas se apagan una a una.
+- `closed`: el caso terminó con muertes. Sin sello ni nada de juego: los colores bajan y queda una tarjeta sobria con `fecha` (20 letras) y `linea` (36); el medidor no vuelve.
+
+Datos: `lineas` (hasta 3, de 36 letras, o { `texto`, `palabra` }), `botin` { `robado`, `recuperado` (0 o null: «LOOT · NEVER FOUND»), `moneda` ("$"), `etiqueta_robado`, `etiqueta_recuperado`, `palabra` } (dos barras con cifras cortas: $17.3M, $200K), `sello` (otro texto, 12 letras), `palabra` (en que cae el sello), `personajes` (hasta 3 ids de la ficha, atenuados detrás). En español, los sellos dicen CAPTURADOS, PRÓFUGOS y SIN RESOLVER.
+```json
+{ "plantilla": "veredicto", "datos": { "tipo": "busted", "lineas": ["ARRESTED · MARCH 1998 · MEXICO", "SENTENCE · 7½ YEARS"], "botin": { "robado": 17300000, "recuperado": 15300000 } } }
+{ "plantilla": "veredicto", "datos": { "tipo": "closed", "fecha": "MAY 23, 1934", "linea": "END OF THE ROAD", "lineas": ["Bienville Parish, Louisiana"] } }
+```
+
 ### `capitulo` — la pausa antes del capítulo
-Tarjeta de capítulo (marco doble, «Capítulo II» y el título). Normalmente no se escribe: es automática. Datos: `numero` ("Capítulo II", 20 letras), `titulo` (26).
+Tarjeta de capítulo (marco doble, «Capítulo II» y el título; «Chapter II» en inglés). Normalmente no se escribe: es automática (con `leonida`, en su lugar va `mision`). Datos: `numero` ("Capítulo II", 20 letras), `titulo` (26).
 
 ### Plantillas verticales en horizontal
 Las de los Shorts (`dato-grande`, `lupa`, `comparacion`, `lista-pasos`…) también funcionan, pero dibujadas en vertical en el centro, con los lados vacíos. En un video largo, usa las de esta lista.

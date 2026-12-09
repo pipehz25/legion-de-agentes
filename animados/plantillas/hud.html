@@ -1,0 +1,224 @@
+<!--
+  HUD: medidor de busqueda («MANHUNT», de 0 a 5 estrellas) de los videos con un tema que lo trae
+  (leonida). No es una escena: montaje.mjs lo arma solo como una capa encima de todas las escenas
+  (debajo de los subtitulos), con los datos que calcula hud.mjs a partir de "hud" en la raiz del guion:
+    "hud": { "estrellas": [{ "frase": "f41", "palabra": "FBI", "nivel": 3, "motivo": "El FBI entra al caso" }],
+             "avance": { "nivel": 5 } }
+  Arriba a la derecha (la pildora termina en x 1890, de y 28 a 84). Sube con un destello y el borde en
+  rojo y azul de sirena; baja con un latido de 3,6 s y la estrella de arriba se apaga. Se oculta en las
+  escenas "mision" y "veredicto" (lo dibujan por dentro), en las que digan "hud": false y despues de
+  un veredicto "closed". Las estrellas son nuestras: cinco puntas con las esquinas redondeadas.
+  Solo horizontal. Necesita "estilo.tema".
+  Datos (de hud.mjs): inicial (0-5); eventos [{ t, nivel }]; avance { nivel, fin } o null;
+  ocultas [[desde, hasta]]; total
+-->
+<template>
+  <style>
+    #hud-capa {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    #hud-pildora {
+      position: absolute;
+      right: 30px;
+      top: 28px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 0 16px 0 20px;
+      border-radius: 28px;
+      background: var(--hud-vidrio, rgba(13, 8, 32, 0.72));
+      border: 2px solid rgba(200, 182, 226, 0.35);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+      opacity: 0;
+    }
+    .hud-sirena {
+      position: absolute;
+      inset: -2px;
+      border-radius: 28px;
+      border: 2px solid;
+      opacity: 0;
+    }
+    #hud-rojo {
+      border-color: var(--sirena-roja, #ff3b5c);
+      box-shadow: 0 0 18px var(--sirena-roja, #ff3b5c), inset 0 0 10px rgba(255, 59, 92, 0.35);
+    }
+    #hud-azul {
+      border-color: var(--sirena-azul, #3d7bff);
+      box-shadow: 0 0 18px var(--sirena-azul, #3d7bff), inset 0 0 10px rgba(61, 123, 255, 0.35);
+    }
+    #hud-etq {
+      position: relative;
+      font-family: "Chakra Petch", var(--fuente-cifra, monospace);
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 0.18em;
+      color: var(--acento2);
+      white-space: nowrap;
+      line-height: 56px;
+    }
+    #hud-estrellas {
+      position: relative;
+      display: flex;
+      gap: 8px;
+      height: 34px;
+    }
+    .hud-estrella {
+      position: relative;
+      width: 34px;
+      height: 34px;
+    }
+    .hud-estrella svg {
+      position: absolute;
+      inset: 0;
+      width: 34px;
+      height: 34px;
+      overflow: visible;
+    }
+    .hud-llena {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+    }
+    .hud-destello {
+      position: absolute;
+      left: -15px;
+      top: -15px;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 244, 194, 0.95) 0%, rgba(255, 209, 102, 0.45) 35%, rgba(255, 209, 102, 0) 70%);
+      opacity: 0;
+    }
+  </style>
+
+  <div id="root" data-composition-id="hud" data-width="{{ancho}}" data-height="{{alto}}">
+    <div id="hud-capa">
+      <div id="hud-pildora">
+        <div class="hud-sirena" id="hud-rojo"></div>
+        <div class="hud-sirena" id="hud-azul"></div>
+        <div id="hud-etq">MANHUNT</div>
+        <div id="hud-estrellas"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const D = {{datos}};
+    const r3 = (n) => Math.round(n * 1000) / 1000;
+    const TOTAL = Number(D.total) || 1;
+    const nivelDe = (v) => Math.max(0, Math.min(5, Math.round(Number(v) || 0)));
+
+    // Estrella de cinco puntas con las esquinas redondeadas (radio interior 0,5), en un lienzo de 34.
+    const puntas = (cx, cy, R, k = 0.5) => {
+      let d = "";
+      for (let i = 0; i < 10; i++) {
+        const a = -Math.PI / 2 + (i * Math.PI) / 5;
+        const rr = i % 2 ? R * k : R;
+        d += (i ? "L" : "M") + (cx + rr * Math.cos(a)).toFixed(2) + " " + (cy + rr * Math.sin(a)).toFixed(2);
+      }
+      return d + "Z";
+    };
+    const FORMA = puntas(17, 18, 15);
+    const caja = document.getElementById("hud-estrellas");
+    let html = "";
+    for (let k = 0; k < 5; k++) {
+      html +=
+        `<div class="hud-estrella">` +
+        `<div class="hud-destello" id="hud-d${k}"></div>` +
+        `<svg viewBox="0 0 34 34"><path d="${FORMA}" fill="none" style="stroke: var(--hud-vacia, rgba(200, 182, 226, 0.35))" stroke-width="2" stroke-linejoin="round" /></svg>` +
+        `<div class="hud-llena" id="hud-l${k}"><svg viewBox="0 0 34 34" style="filter: drop-shadow(0 0 5px var(--hud-estrella-brillo, rgba(255, 209, 102, 0.85)))"><path d="${FORMA}" style="fill: var(--hud-estrella, #fff4c2); stroke: var(--hud-estrella, #fff4c2)" stroke-width="3" stroke-linejoin="round" /></svg></div>` +
+        `</div>`;
+    }
+    caja.innerHTML = html;
+    const L = (k) => "#hud-l" + k;
+    const DS = (k) => "#hud-d" + k;
+
+    // Ventanas ocultas (mision, veredicto, "hud": false; despues de un "closed", hasta el final).
+    const ocultas = (D.ocultas || []).map(([a, b]) => [Number(a), Number(b)]);
+    const oculta = (t) => ocultas.some(([a, b]) => t >= a - 0.01 && t < b);
+    // Pildora: entra al empezar (salvo que el proyecto empiece oculto) y sale/entra en cada ventana.
+    if (oculta(0)) tl.set("#hud-pildora", { opacity: 0 }, 0);
+    else tl.fromTo("#hud-pildora", { opacity: 0, x: 24 }, { opacity: 1, x: 0, duration: 0.35, ease: "power2.out" }, 0.05);
+    for (const [a, b] of ocultas) {
+      if (a > 0.05) tl.to("#hud-pildora", { opacity: 0, duration: 0.2, ease: "power1.in" }, r3(Math.max(0.06, a - 0.1)));
+      if (b < TOTAL - 0.3) tl.to("#hud-pildora", { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, r3(b + 0.05));
+    }
+
+    // Estado inicial de las estrellas.
+    const inicial = nivelDe(D.inicial);
+    const avance = D.avance && Number.isFinite(Number(D.avance.nivel)) ? { nivel: nivelDe(D.avance.nivel), fin: Math.min(TOTAL, Number(D.avance.fin) || TOTAL) } : null;
+    let encendidas = avance ? Math.max(inicial, avance.nivel) : inicial;
+    for (let k = 0; k < 5; k++) tl.set(L(k), { opacity: k < encendidas ? 1 : 0, scale: 1 }, 0);
+    for (let k = 0; k < 5; k++) tl.set(DS(k), { opacity: 0, scale: 0.4 }, 0);
+    tl.set(["#hud-rojo", "#hud-azul"], { opacity: 0 }, 0);
+
+    // Sirena: el borde alterna rojo y azul 4 veces en 1,2 s.
+    const sirena = (t) => {
+      for (let i = 0; i < 4; i++) {
+        const c = i % 2 ? "#hud-azul" : "#hud-rojo";
+        tl.to(c, { opacity: 1, duration: 0.06 }, r3(t + i * 0.3));
+        tl.to(c, { opacity: 0, duration: 0.1 }, r3(t + i * 0.3 + 0.24));
+      }
+    };
+
+    // Avance del gancho: las estrellas que llego a tener el caso parpadean; al final vuelven al nivel real.
+    let libreDesde = 0;
+    if (avance && avance.nivel > inicial) {
+      const lista = [];
+      for (let k = inicial; k < avance.nivel; k++) lista.push(L(k));
+      const periodo = 0.45;
+      const dur = Math.max(0, avance.fin - 0.5 - 0.6);
+      let veces = Math.floor(dur / periodo);
+      if (veces % 2 === 0) veces -= 1; // impar: termina encendida
+      if (veces > 0) tl.to(lista, { opacity: 0.22, duration: periodo, ease: "sine.inOut", repeat: veces, yoyo: true }, 0.5);
+      if (avance.fin < TOTAL - 0.05) {
+        tl.to(lista.slice().reverse(), { opacity: 0, scale: 0.6, duration: 0.3, ease: "power2.in", stagger: 0.06 }, r3(avance.fin));
+        tl.set(lista, { scale: 1 }, r3(avance.fin + 0.3 + 0.06 * lista.length));
+        encendidas = inicial;
+        libreDesde = avance.fin + 0.4 + 0.06 * lista.length;
+      }
+    }
+
+    // Cambios del medidor.
+    const eventos = (D.eventos || []).map((e) => ({ t: Math.max(libreDesde, Number(e.t) || 0), nivel: nivelDe(e.nivel) })).sort((a, b) => a.t - b.t);
+    eventos.forEach((e, i) => {
+      const t = r3(e.t);
+      const siguiente = i + 1 < eventos.length ? eventos[i + 1].t : TOTAL;
+      if (e.nivel > encendidas) {
+        for (let k = encendidas; k < e.nivel; k++) {
+          const tk = r3(t + (k - encendidas) * 0.14);
+          tl.to(L(k), { opacity: 1, duration: 0.05 }, tk);
+          tl.fromTo(L(k), { scale: 0 }, { scale: 1.25, duration: 0.27, ease: "back.out(2.4)", immediateRender: false }, tk);
+          tl.to(L(k), { scale: 1, duration: 0.18, ease: "power2.out" }, r3(tk + 0.27));
+          tl.to(DS(k), { opacity: 1, scale: 1.2, duration: 0.14, ease: "power2.out" }, tk);
+          tl.to(DS(k), { opacity: 0, scale: 1.6, duration: 0.35, ease: "power1.in" }, r3(tk + 0.14));
+        }
+        sirena(t);
+      } else if (e.nivel < encendidas) {
+        // El rastro se enfria: las encendidas laten (1 -> 0,35, ciclo de 1,2 s) y despues se apagan las de arriba.
+        const lista = [];
+        for (let k = 0; k < encendidas; k++) lista.push(L(k));
+        const hueco = Math.max(0, siguiente - t - 0.9);
+        let mitades = Math.min(6, Math.floor(hueco / 0.6));
+        if (mitades % 2) mitades -= 1; // par: termina encendida
+        if (mitades >= 2) tl.to(lista, { opacity: 0.35, duration: 0.6, ease: "sine.inOut", repeat: mitades - 1, yoyo: true }, t);
+        const apaga = r3(t + mitades * 0.6);
+        for (let k = encendidas - 1; k >= e.nivel; k--) {
+          const tk = r3(apaga + (encendidas - 1 - k) * 0.2);
+          tl.to(L(k), { opacity: 0, scale: 0.55, duration: 0.6, ease: "power2.in" }, tk);
+          tl.set(L(k), { scale: 1 }, r3(tk + 0.62));
+        }
+      }
+      encendidas = e.nivel;
+    });
+
+    // Que la linea de tiempo dure todo el proyecto.
+    tl.set("#hud-capa", { opacity: 1 }, r3(Math.max(0, TOTAL - 0.01)));
+
+    window.__timelines["hud"] = tl;
+  </script>
+</template>

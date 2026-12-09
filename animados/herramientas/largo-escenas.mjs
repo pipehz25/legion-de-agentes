@@ -27,6 +27,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { aplicaCortes, fotosDe } from "./escenas.mjs";
+import { cambiosHud, hudDelCapitulo } from "./hud.mjs";
+import { idiomaDe } from "./idioma.mjs";
+import { TEMAS } from "./temas.mjs";
 import { cuesDe, mezclaSonido, musicaPara, sonidoActivo } from "./sonido.mjs";
 import {
   aplanarLargo,
@@ -147,6 +150,19 @@ function momentosLargo(caps) {
   return lista;
 }
 
+// Con un tema con HUD (leonida): un "pop" cada vez que sube el medidor de busqueda (en el tiempo de la
+// narracion completa). Sin HUD, nada.
+function conHud(guion) {
+  const tema = TEMAS[(guion.estilo && guion.estilo.tema) || ""];
+  return !!(tema && tema.hud && guion.hud !== false);
+}
+function momentosHud(guion, tv) {
+  if (!conHud(guion)) return [];
+  return cambiosHud(guion, tv)
+    .filter((c) => c.nivel > c.antes)
+    .map((c) => ({ t: c.t, efecto: "pop" }));
+}
+
 // Mezcla musica y efectos en el MP4 de un largo. `elegidos` son los capitulos que tiene ese MP4, en
 // orden, con su largo real (c.real); los tiempos de la narracion se pasan a los del MP4 capitulo por
 // capitulo (en un video completo son casi los mismos).
@@ -162,7 +178,7 @@ function mezclaLargo({ guion, tv, caps, elegidos, mp4, voz, nombre, trabajo, avi
     const tr = tramos.find((x) => t >= x.B - 0.1 && t < x.B + x.D);
     return tr ? tr.desde + Math.max(0, t - tr.B) : null;
   };
-  const cues = cuesDe({ guion, tv, momentos: momentosLargo(caps), avisos })
+  const cues = cuesDe({ guion, tv, momentos: [...momentosLargo(caps), ...momentosHud(guion, tv)], avisos })
     .map((c) => ({ ...c, t: aMp4(c.t) }))
     .filter((c) => c.t !== null);
   const nivel = Number.isFinite(Number(s.musica_db)) && s.musica_db !== null ? Number(s.musica_db) : -16;
@@ -184,13 +200,25 @@ export function sonidoDeLargo({ carpeta, guion, mp4, avisos = [] }) {
 }
 
 // ---------- Proyecto de HyperFrames de un capitulo ----------
-function guionDelCapitulo(guion, c, nombre) {
+// `caps` son todos los capitulos del video (para el HUD: con cuantas estrellas empieza este). En
+// espanol y sin HUD sale exactamente como siempre (asi las firmas de los capitulos no cambian).
+function guionDelCapitulo(guion, c, nombre, caps = [c]) {
   const quita = (f) => Object.fromEntries(Object.entries(f).filter(([k]) => ["id", "escena", "texto", "cortes", "subtitulos", "clave"].includes(k)));
+  const idioma = idiomaDe(guion);
+  let hud;
+  const tema = TEMAS[(guion.estilo && guion.estilo.tema) || ""];
+  if (tema && tema.hud) {
+    const k = Math.max(0, caps.findIndex((x) => x.id === c.id));
+    const previas = caps.slice(0, k).flatMap((x) => x.frases.map((f) => f.id));
+    hud = guion.hud === false ? false : hudDelCapitulo(guion, c.frases.map((f) => f.id), previas, k === 0);
+  }
   return {
     titulo: `${guion.titulo || nombre} (${c.id}${c.titulo ? ": " + c.titulo : ""})`,
     nota: "Generado por largo-escenas.mjs a partir del guion del video largo. No editar a mano.",
     orientacion: "horizontal",
     estilo: guion.estilo,
+    ...(idioma !== "es" ? { idioma } : {}),
+    ...(hud !== undefined ? { hud } : {}),
     ...(guion.subtitulos === false ? { subtitulos: false } : {}),
     ...(guion.datos ? { datos: guion.datos } : {}),
     ...(guion.personajes ? { personajes: guion.personajes } : {}),
@@ -211,7 +239,7 @@ async function miniaturaDeEscena(trabajo, dir, guion, caps, nombre, avisos) {
   const dirCuadro = path.join(trabajo, "cuadro-miniatura");
   fs.mkdirSync(dirCuadro, { recursive: true });
   escribeProyectoHF(dirCuadro, `${nombre}-miniatura`);
-  escribeJson(path.join(dirCuadro, "guion.json"), { ...guionDelCapitulo(guion, c, nombre), subtitulos: false });
+  escribeJson(path.join(dirCuadro, "guion.json"), { ...guionDelCapitulo(guion, c, nombre, caps), subtitulos: false });
   escribeJson(path.join(dirCuadro, "tiempos.json"), c.tiempos);
   const dirComp = path.join(dirCuadro, "compositions");
   if (fs.existsSync(dirComp)) for (const n of fs.readdirSync(dirComp)) fs.rmSync(path.join(dirComp, n), { force: true, recursive: true });
@@ -232,9 +260,22 @@ async function miniaturaDeEscena(trabajo, dir, guion, caps, nombre, avisos) {
 // Lo que decide como se ve un capitulo: si nada cambio, su MP4 se reusa.
 function firmaCapitulo(guionCap, tiemposCap) {
   const usadas = new Set(Object.values(guionCap.escenas).map((e) => e.plantilla + ".html"));
+  // Lo que solo usan algunos capitulos (HUD, idioma, preparadores de plantilla y sus datos) entra en la
+  // firma solo de esos: las firmas de los demas siguen iguales.
+  const extras = [];
+  if (guionCap.hud !== undefined) {
+    usadas.add("hud.html");
+    extras.push("hud.mjs");
+  }
+  if (guionCap.idioma) extras.push("idioma.mjs");
+  for (const p of [...usadas].sort()) {
+    const prepara = "prepara-" + p.replace(/\.html$/, ".mjs");
+    if (fs.existsSync(path.join(AQUI, prepara))) extras.push(prepara);
+  }
+  if (usadas.has("minimapa.html")) extras.push("../plantillas/geo/mundo.json");
   const comunes = fs.readdirSync(PLANTILLAS).filter((n) => n.startsWith("_") || n.endsWith(".json"));
   const plantillas = [...new Set([...usadas, ...comunes])].sort().map((n) => [n, hash(leeTexto(path.join(PLANTILLAS, n)))]);
-  const herramientas = HERRAMIENTAS.map((n) => [n, hash(leeTexto(path.join(AQUI, n)))]);
+  const herramientas = [...HERRAMIENTAS, ...extras].map((n) => [n, hash(leeTexto(path.join(AQUI, n)))]);
   const fotos = fotosDe(guionCap.escenas).map((f) => f.titulo);
   return hash({ v: VERSION_CAPITULO, guion: guionCap, tiempos: tiemposCap, plantillas, herramientas, fotos }).slice(0, 16);
 }
@@ -350,6 +391,7 @@ export async function produceLargoEscenas(carpeta, opciones = {}) {
     { capitulos: [{ tarjeta: caps[0].titulo ? "capitulo" : null, etiqueta: caps[0].etiqueta }] },
     tv.duracion,
     avisos,
+    idiomaDe(guion),
   );
   // Creditos: cada foto con los minutos en que aparece su escena.
   const aparece = {};
@@ -388,7 +430,7 @@ export async function produceLargoEscenas(carpeta, opciones = {}) {
   const tCapitulos = Date.now();
   for (const c of elegidos) {
     const dirCap = path.join(dirCaps, c.id);
-    const guionCap = guionDelCapitulo(guion, c, nombre);
+    const guionCap = guionDelCapitulo(guion, c, nombre, caps);
     const firma = firmaCapitulo(guionCap, c.tiempos);
     c.video = path.join(dirCaps, `${c.id}.mp4`);
     const sello = path.join(dirCaps, `${c.id}.firma`);
@@ -486,6 +528,7 @@ export async function produceLargoEscenas(carpeta, opciones = {}) {
       volumen: lufs,
       voz: `${guion.motor || "kokoro"}${guion.voz ? " / " + guion.voz : ""}`,
       formato: "1920x1080",
+      ...(idiomaDe(guion) !== "es" ? { idioma: idiomaDe(guion) } : {}),
       capitulos: capsYt.map((c) => ({ inicio: minutos(c.inicio), titulo: c.etiqueta })),
       escenas: caps.reduce((s, c) => s + c.ventanas.length, 0),
       imagenes: Object.keys(imagenes).length,

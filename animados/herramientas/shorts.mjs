@@ -12,6 +12,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
+import { textos } from "./idioma.mjs";
 
 const raiz = path.resolve(import.meta.dirname, "..", "..");
 const args = process.argv.slice(2);
@@ -31,6 +32,8 @@ const metaArchivo = fs.existsSync(path.join(dir, "meta.json")) ? path.join(dir, 
 for (const f of [mp4, srtArchivo, metaArchivo]) if (!fs.existsSync(f)) { console.error("Falta " + f); process.exit(1); }
 
 const meta = JSON.parse(fs.readFileSync(metaArchivo, "utf8"));
+// Idioma del video (meta.json lo trae si no es espanol): textos del Short en ese idioma.
+const tx = textos(meta.idioma || "es");
 const aSeg = (t) => { const [h, m, r] = t.replace(",", ".").split(":"); return Number(h) * 3600 + Number(m) * 60 + Number(r); };
 const aSrt = (s) => { const ms = Math.round(s * 1000); const p = (n, l = 2) => String(n).padStart(l, "0"); return `${p(Math.floor(ms / 3600000))}:${p(Math.floor(ms / 60000) % 60)}:${p(Math.floor(ms / 1000) % 60)},${p(ms % 1000, 3)}`; };
 const cues = fs.readFileSync(srtArchivo, "utf8").replace(/^﻿/, "").split(/\r?\n\r?\n/).map((b) => b.trim().split(/\r?\n/)).filter((l) => l.length >= 3)
@@ -60,9 +63,9 @@ ventanas.forEach((v, n) => {
   const k = n + 1;
   const srt = v.cues.map((c, j) => `${j + 1}\n${aSrt(c.ini - v.ini)} --> ${aSrt(Math.min(c.fin, v.fin) - v.ini)}\n${c.texto}\n`).join("\n");
   fs.writeFileSync(path.join(tmp, `s${k}.srt`), srt, "utf8");
-  const titulo = v.titulo === "Introducción" ? (meta.titulo || id).split("?")[0] + (String(meta.titulo).includes("?") ? "?" : "") : v.titulo;
+  const titulo = (v.titulo === "Introducción" || v.titulo === tx.introduccion) ? (meta.titulo || id).split("?")[0] + (String(meta.titulo).includes("?") ? "?" : "") : v.titulo;
   fs.writeFileSync(path.join(tmp, `t${k}.txt`), envolver(titulo, 24), "utf8");
-  fs.writeFileSync(path.join(tmp, `c${k}.txt`), "Video completo en el canal", "utf8");
+  fs.writeFileSync(path.join(tmp, `c${k}.txt`), tx.videoCompleto, "utf8");
   // Subtitulos con drawtext (libass no dibuja en esta PC): un texto por frase, con su tiempo.
   const cuesFiltro = v.cues.map((c, j) => {
     fs.writeFileSync(path.join(tmp, `q${k}_${j}.txt`), envolver(c.texto, 26), "utf8");
@@ -87,7 +90,7 @@ ventanas.forEach((v, n) => {
   if (r.status !== 0) { console.error(`short-${k} fallo${r.error ? " (" + r.error.code + ")" : ""}:\n` + (r.stderr || "").split("\n").slice(-8).join("\n")); process.exit(1); }
   const dur = (v.fin - v.ini).toFixed(0);
   console.log(`short-${k}: ${dur} s, ${titulo}`);
-  informe.push(`## short-${k}.mp4 (${dur} s)`, "", `- **Titulo (60 letras o menos):** ${titulo.slice(0, 60)}`, `- **Descripcion:** ${v.cues.slice(0, 2).map((c) => c.texto).join(" ")} Video completo en el canal.`, `- **Hashtags:** #Shorts #Historia #Educativo`, `- **Empieza en el minuto:** ${Math.floor(v.ini / 60)}:${String(Math.floor(v.ini % 60)).padStart(2, "0")} del video largo`, "");
+  informe.push(`## short-${k}.mp4 (${dur} s)`, "", `- **Titulo (60 letras o menos):** ${titulo.slice(0, 60)}`, `- **Descripcion:** ${v.cues.slice(0, 2).map((c) => c.texto).join(" ")} ${tx.videoCompleto}.`, `- **Hashtags:** ${tx.hashtagsShorts}`, `- **Empieza en el minuto:** ${Math.floor(v.ini / 60)}:${String(Math.floor(v.ini % 60)).padStart(2, "0")} del video largo`, "");
 });
 fs.writeFileSync(path.join(salida, "shorts.md"), informe.join("\n"), "utf8");
 if (!process.env.SHORTS_KEEP) fs.rmSync(tmp, { recursive: true, force: true }); else console.log("tmp: " + tmp);

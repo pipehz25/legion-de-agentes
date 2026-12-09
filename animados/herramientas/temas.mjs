@@ -1,4 +1,4 @@
-// temas.mjs - Temas visuales de los videos propios (Narrador): archivo, laboratorio, pizarra, cosmos, expedicion, mercado y expediente.
+// temas.mjs - Temas visuales de los videos propios (Narrador): archivo, laboratorio, pizarra, cosmos, expedicion, mercado, expediente y leonida.
 //
 // Los usan montaje.mjs (Shorts verticales) y largo.mjs (videos largos de YouTube: tarjetas de
 // titulo y de capitulo y miniatura). Cada tema define variables CSS que usan las plantillas del
@@ -177,6 +177,98 @@ export function selloExpediente() {
     `<rect x='14' y='24' width='232' height='72' rx='6' fill='none' stroke='${r}' stroke-opacity='0.55' stroke-width='5'/>` +
     `<rect x='23' y='33' width='214' height='54' rx='3' fill='none' stroke='${r}' stroke-opacity='0.5' stroke-width='2'/>` +
     `<text x='130' y='71' text-anchor='middle' font-family='Arial Black, Arial, sans-serif' font-weight='900' font-size='27' textLength='186' lengthAdjust='spacingAndGlyphs' fill='${r}' fill-opacity='0.55'>EXPEDIENTE</text></g></svg>`;
+  return `url("data:image/svg+xml;utf8,${s}")`;
+}
+
+// Miami al anochecer para el tema leonida (canal Getaway Kings): una franja de atardecer abajo, un
+// skyline art deco generico con ventanas encendidas, dos palmeras en silueta y una reticula de neon en
+// perspectiva junto al borde de abajo. Siempre lo mismo (formula fija, sin azar). Lienzo de 1920x1080
+// sin repetir; nada de sol a franjas, logos ni texto.
+export function texturaLeonida() {
+  const h = (i) => {
+    const x = Math.sin(i * 12.9898 + 78.233) * 43758.5453;
+    return x - Math.floor(x);
+  };
+  const W = 1920;
+  const H = 1080;
+  const f = (n) => n.toFixed(1);
+  const partes = [];
+  // 1. Franja de atardecer (y 700 a 1080): de transparente a rosa y a naranja.
+  partes.push(
+    `<defs><linearGradient id='at' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='%23ff4f6d' stop-opacity='0'/><stop offset='0.55' stop-color='%23ff4f6d' stop-opacity='0.1'/><stop offset='1' stop-color='%23ff8a3d' stop-opacity='0.14'/></linearGradient></defs>`,
+    `<rect x='0' y='700' width='${W}' height='380' fill='url(%23at)'/>`,
+  );
+  // 2. Skyline art deco: 16 torres con remates escalonados (y algunas con aguja), en una sola capa.
+  const torres = [];
+  let cuerpo = "";
+  for (let i = 0; i < 16; i++) {
+    const ancho = 60 + h(i + 100) * 120;
+    const alto = 120 + h(i + 200) * 210;
+    const x = -40 + (i * 2000) / 16 + (h(i + 300) - 0.5) * 60;
+    const y = H - alto;
+    torres.push({ x, ancho, alto, y });
+    let d = `M${f(x)} ${H}V${f(y)}H${f(x + ancho)}V${H}Z`;
+    const t1 = ancho * 0.7;
+    const a1 = alto * (0.08 + h(i + 400) * 0.06);
+    d += `M${f(x + (ancho - t1) / 2)} ${f(y + 1)}V${f(y - a1)}H${f(x + (ancho + t1) / 2)}V${f(y + 1)}Z`;
+    if (h(i + 500) > 0.35) {
+      const t2 = ancho * 0.42;
+      const a2 = alto * 0.07;
+      d += `M${f(x + (ancho - t2) / 2)} ${f(y - a1 + 1)}V${f(y - a1 - a2)}H${f(x + (ancho + t2) / 2)}V${f(y - a1 + 1)}Z`;
+      if (h(i + 600) > 0.55) d += `M${f(x + ancho / 2 - 2.5)} ${f(y - a1 - a2 + 1)}V${f(y - a1 - a2 - alto * 0.16)}H${f(x + ancho / 2 + 2.5)}V${f(y - a1 - a2 + 1)}Z`;
+    }
+    cuerpo += d;
+  }
+  partes.push(`<g opacity='0.55'><path d='${cuerpo}' fill='%23120a2a'/></g>`);
+  // Unas 60 ventanas encendidas de 4x6, en sitios fijos dentro de las torres.
+  let ventanas = "";
+  for (let k = 0; k < 60; k++) {
+    const t = torres[Math.floor(h(k + 700) * torres.length)];
+    const wx = t.x + 8 + Math.floor((h(k + 800) * (t.ancho - 20)) / 10) * 10;
+    const wy = t.y + 14 + Math.floor((h(k + 900) * Math.max(10, t.alto - 40)) / 14) * 14;
+    ventanas += `M${f(wx)} ${f(wy)}h4v6h-4Z`;
+  }
+  partes.push(`<path d='${ventanas}' fill='%23ffd166' fill-opacity='0.12'/>`);
+  // 3. Dos palmeras en silueta: tronco curvo que se afina y 8 hojas en arco.
+  const palmera = (bx, alto, inclina) => {
+    const tx = bx + inclina;
+    const ty = H - alto;
+    const c = inclina * 0.9;
+    let d = `M${f(bx - 13)} ${H}Q${f(bx - 13 + c)} ${f(H - alto * 0.55)} ${f(tx - 5)} ${f(ty)}L${f(tx + 5)} ${f(ty)}Q${f(bx + 13 + c)} ${f(H - alto * 0.55)} ${f(bx + 13)} ${H}Z`;
+    const L = alto * 0.34;
+    [-172, -146, -122, -98, -72, -48, -22, 4].forEach((g, j) => {
+      const a = (g * Math.PI) / 180;
+      const largo = L * (0.82 + h(j + bx) * 0.3);
+      const px = tx + largo * Math.cos(a);
+      const py = ty + largo * Math.sin(a) + largo * 0.42 * Math.abs(Math.cos(a));
+      const mx = (tx + px) / 2;
+      const my = (ty + py) / 2 - largo * 0.22;
+      const nx = -(py - ty) / largo;
+      const ny = (px - tx) / largo;
+      const w = largo * 0.17;
+      d += `M${f(tx)} ${f(ty)}Q${f(mx + nx * w)} ${f(my + ny * w)} ${f(px)} ${f(py)}Q${f(mx - nx * w * 0.35)} ${f(my - ny * w * 0.35)} ${f(tx)} ${f(ty)}Z`;
+    });
+    d += `M${f(tx - 9)} ${f(ty + 6)}a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z`;
+    return d;
+  };
+  partes.push(`<path d='${palmera(70, 520, 38)}${palmera(1850, 440, -34)}' fill='%230a0618' fill-opacity='0.6'/>`);
+  // 4. Reticula de neon en perspectiva, solo de y 1000 a 1080 (fuga al centro).
+  let red = "";
+  for (let k = -12; k <= 12; k++) red += `M${f(960 + k * 70)} 1000L${f(960 + k * 165)} ${H}`;
+  for (const y of [1000, 1007, 1017, 1031, 1050, 1074]) red += `M0 ${y}H${W}`;
+  partes.push(`<path d='${red}' stroke='%232de2e6' stroke-opacity='0.06' stroke-width='1.5' fill='none'/>`);
+  return `url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='${W}' height='${H}'>${partes.join("")}</svg>") center / cover no-repeat`;
+}
+
+// Sello de goma de las hojas de carpeta («case file» lavanda) del tema leonida: como el de expediente,
+// con el texto «CASE FILE» en magenta.
+export function selloLeonida() {
+  const r = "%23d81b72";
+  const s =
+    `<svg xmlns='http://www.w3.org/2000/svg' width='260' height='120' viewBox='0 0 260 120'><g transform='rotate(-8 130 60)'>` +
+    `<rect x='14' y='24' width='232' height='72' rx='6' fill='none' stroke='${r}' stroke-opacity='0.55' stroke-width='5'/>` +
+    `<rect x='23' y='33' width='214' height='54' rx='3' fill='none' stroke='${r}' stroke-opacity='0.5' stroke-width='2'/>` +
+    `<text x='130' y='71' text-anchor='middle' font-family='Arial Black, Arial, sans-serif' font-weight='900' font-size='27' textLength='186' lengthAdjust='spacingAndGlyphs' fill='${r}' fill-opacity='0.55'>CASE FILE</text></g></svg>`;
   return `url("data:image/svg+xml;utf8,${s}")`;
 }
 
@@ -877,6 +969,145 @@ export const TEMAS = {
           radial-gradient(ellipse 125% 95% at 50% 45%, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, 0.5) 100%),
           ${texturaPlano()},
           radial-gradient(ellipse 45% 35% at 88% 12%, rgba(95, 212, 255, 0.06) 0%, rgba(95, 212, 255, 0) 100%),
+          radial-gradient(ellipse 72% 50% at 50% 40%, ${p.brillo} 0%, ${p.brilloFin} 100%),
+          ${p.fondo}`,
+  },
+  // Robos reales en ingles (canal «Getaway Kings», D-31): Miami al anochecer con luz de neon. Noche indigo
+  // con franja de atardecer, skyline art deco y palmeras fijos; paneles de vidrio oscuro con borde de neon
+  // rosa; acentos rosa, turquesa, naranja de atardecer (rutas) y amarillo sol, con resplandor. Titulos en
+  // Anton (mayuscula condensada), texto en Outfit y cifras en Chakra Petch (pantalla de juego). Trae el
+  // medidor de busqueda (hud: true; hud.mjs y plantillas/hud.html) y la tarjeta de capitulo es "mision".
+  // "leonida" es solo el nombre interno: nunca va en pantalla, titulos, descripciones ni etiquetas.
+  leonida: {
+    fondo: "#0d0a24",
+    brillo: "#2b1555",
+    google: "https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@500;600;700;800&family=Chakra+Petch:wght@600;700&display=swap",
+    anchos: { anchoTitulo: 0.48, anchoTexto: 0.54, anchoCifra: 0.6 },
+    hud: true,
+    vars: {
+      "--tinta": "#fff4fb",
+      "--tinta-suave": "#c8b6e2",
+      "--acento": "#ff2e88",
+      "--acento2": "#2de2e6",
+      "--alerta": "#ff3b5c",
+      "--bien": "#46f29a",
+      "--sobre-acento": "#12051f",
+      "--tarjeta": "rgba(28, 16, 58, 0.9)",
+      "--borde-tarjeta": "2px solid rgba(255, 46, 136, 0.55)",
+      "--sombra": "0 0 26px rgba(255, 46, 136, 0.22), 0 14px 30px rgba(0, 0, 0, 0.45)",
+      "--radio": "14px",
+      "--linea": "#ff2e88",
+      "--riel": "rgba(200, 182, 226, 0.24)",
+      "--resplandor": "0 0 18px rgba(255, 46, 136, 0.6), 0 0 4px rgba(255, 46, 136, 0.85)",
+      "--resplandor-tinta": "0 0 20px rgba(255, 150, 210, 0.3)",
+      "--il-filtro": "drop-shadow(0 0 16px rgba(255, 46, 136, 0.35))",
+      "--marco": "#2de2e6",
+      "--marco-sombra": "0 0 0 5px #160c33, 0 0 0 8px rgba(45, 226, 230, 0.6), 0 0 30px rgba(45, 226, 230, 0.35)",
+      "--ins-fondo": "#ff2e88",
+      "--ins-tinta": "#12051f",
+      "--ins-borde": "0 solid transparent",
+      "--ins-sombra": "0 0 18px rgba(255, 46, 136, 0.55)",
+      "--lupa-aro": "#2de2e6",
+      "--lupa-mango": "#ff8a3d",
+      "--fuente-titulo": '"Anton", "Oswald", sans-serif',
+      "--peso-titulo": "400",
+      "--espaciado-titulo": "0.01em",
+      "--fuente-texto": '"Outfit", sans-serif',
+      "--peso-texto": "600",
+      "--fuente-cifra": '"Chakra Petch", "Share Tech Mono", monospace',
+      "--fuente-sub": '"Outfit", sans-serif',
+      "--peso-sub": "800",
+      "--sub-tinta": "#ffffff",
+      "--sub-clave": "#ffd166",
+      "--sub-fondo": "rgba(13, 8, 32, 0.8)",
+      "--sub-borde": "2px solid rgba(45, 226, 230, 0.5)",
+      "--sub-caja": "0 0 22px rgba(255, 46, 136, 0.2)",
+      "--sub-sombra": "0 0 12px rgba(255, 120, 200, 0.35)",
+      ...HORIZONTAL_PAPEL,
+      // Plantillas horizontales: vidrio indigo con borde de neon, mapa nocturno con costas turquesa.
+      "--hoja": "#1f1245",
+      "--hoja-fin": "#150c33",
+      "--hoja-alta": "#26175a",
+      "--hoja-baja": "#180e3a",
+      "--hoja-baja2": "#180e3a",
+      "--hoja-media": "#1a0f3d",
+      "--hoja-tablero": "#1f1245",
+      "--hoja-foto": "#120a2a",
+      "--hoja-tinta": "#ffffff",
+      "--cinta": "rgba(45, 226, 230, 0.8)",
+      "--sombra-rgb": "0, 0, 0",
+      "--sombra2-rgb": "0, 0, 0",
+      "--borde-rgb": "255, 46, 136",
+      "--mancha-rgb": "0, 0, 0",
+      "--hoja-rgb": "21, 12, 51",
+      "--halo": "#150c33",
+      "--halo-rgb": "21, 12, 51",
+      "--icono-papel": "#1f1245",
+      "--trazo": "#fff4fb",
+      "--trazo-suave": "#c8b6e2",
+      "--varilla": "#3b2a6e",
+      "--varilla-luz": "#c8b6e2",
+      "--perilla": "#ff8a3d",
+      "--roseta": "#2de2e6",
+      "--mar": "#0a1838",
+      "--mar-fin": "#070f26",
+      "--mar-raya-rgb": "45, 226, 230",
+      "--tierra": "#22164a",
+      "--mar-chico": "#0a1838",
+      "--costa": "#2de2e6",
+      "--mar-halo": "rgba(45, 226, 230, 0.14)",
+      "--txt-mar": "#7fd8e6",
+      "--txt-mar2": "#7fd8e6",
+      "--txt-rio": "#9ff0f2",
+      "--lago": "#0d1d44",
+      "--canal-agua": "#2aa6c9",
+      "--rio": "#3fd0e0",
+      "--luz-ventana": "#ffd166",
+      "--cabina": "#2a1a5c",
+      "--acero-1": "#e6dcff",
+      "--acero-2": "#8a7ab8",
+      "--acero-3": "#33275e",
+      "--acero-brillo": "#ffffff",
+      "--hilo": "#ff2e88",
+      "--pin": "#ff3b5c",
+      "--pin-luz": "#ffc2d6",
+      "--mesa": "#2a1a52",
+      "--mesa-luz": "#3d2a72",
+      "--mesa-frente": "#1c1240",
+      "--mesa-oscura": "#140c30",
+      "--firma": "#2de2e6",
+      "--pais-k": "0.55",
+      "--mapa-textura": "linear-gradient(rgba(45, 226, 230, 0.06) 1px, rgba(45, 226, 230, 0) 1px) 0 0 / 48px 48px, linear-gradient(90deg, rgba(45, 226, 230, 0.06) 1px, rgba(45, 226, 230, 0) 1px) 0 0 / 48px 48px",
+      "--figura-filtro": "drop-shadow(0 0 1.5px rgba(255, 244, 251, 0.75)) drop-shadow(0 0 14px rgba(255, 46, 136, 0.3))",
+      "--paisaje-filtro": "hue-rotate(250deg) saturate(1.1) brightness(0.5)",
+      "--vehiculo-filtro": "drop-shadow(0 0 2px rgba(255, 244, 251, 0.7)) drop-shadow(0 0 18px rgba(45, 226, 230, 0.3))",
+      // Como en expediente: rutas (plano y minimapa) y hojas de recorte, tablero y cita («case file» lavanda).
+      "--ruta": "#ff8a3d",
+      "--carpeta": "#f6f0ff",
+      "--carpeta-fin": "#e6dcf5",
+      "--carpeta-tinta": "#1a1033",
+      "--carpeta-suave": "#5b4f78",
+      "--carpeta-acento": "#d81b72",
+      "--carpeta-resplandor": "none",
+      "--carpeta-sello": selloLeonida(),
+      // Solo de este tema (las plantillas las leen con respaldo): medidor de busqueda, sirena, neon y la
+      // nota de plano abajo a la izquierda (arriba a la derecha va el medidor).
+      "--hud-estrella": "#fff4c2",
+      "--hud-estrella-brillo": "rgba(255, 209, 102, 0.85)",
+      "--hud-vacia": "rgba(200, 182, 226, 0.35)",
+      "--hud-vidrio": "rgba(13, 8, 32, 0.72)",
+      "--sirena-roja": "#ff3b5c",
+      "--sirena-azul": "#3d7bff",
+      "--neon-sol": "#ffd166",
+      "--neon-naranja": "#ff8a3d",
+      "--atardecer": "linear-gradient(180deg, #2b1555 0%, #7a1f6b 45%, #ff4f6d 75%, #ff8a3d 100%)",
+      "--nota-lugar": "abajo-izquierda",
+    },
+    fondoCss: (p) => `
+          radial-gradient(ellipse 125% 95% at 50% 45%, rgba(0, 0, 0, 0) 55%, rgba(0, 0, 0, 0.5) 100%),
+          ${texturaLeonida()},
+          radial-gradient(ellipse 45% 35% at 12% 88%, rgba(255, 46, 136, 0.10) 0%, rgba(255, 46, 136, 0) 100%),
+          radial-gradient(ellipse 40% 30% at 88% 12%, rgba(45, 226, 230, 0.07) 0%, rgba(45, 226, 230, 0) 100%),
           radial-gradient(ellipse 72% 50% at 50% 40%, ${p.brillo} 0%, ${p.brilloFin} 100%),
           ${p.fondo}`,
   },

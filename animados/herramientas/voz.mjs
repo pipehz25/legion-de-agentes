@@ -22,6 +22,7 @@ import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { aplanarLargo, esLargo } from "./largo.mjs";
+import { idiomaDe, textos } from "./idioma.mjs";
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const ANIMADOS = path.resolve(AQUI, "..");
@@ -362,6 +363,9 @@ const guionLeido = JSON.parse(fs.readFileSync(path.join(carpeta, "guion.json"), 
 // lista de frases; la "escena" de cada frase es su tramo de imagen y cada tarjeta de capitulo
 // pone una pausa en la frase anterior. Cache y tope de ElevenLabs funcionan igual.
 const guion = esLargo(guionLeido) ? aplanarLargo(guionLeido) : guionLeido;
+// Idioma del video ("idioma" del guion o de su formato; por defecto "es"): whisper y la voz local lo usan.
+const IDIOMA = idiomaDe(guionLeido);
+const TX_IDIOMA = textos(IDIOMA);
 // "grabada": una persona lee todo el guion de una vez; se corta en frases (ver mas abajo).
 // "kokoro": la voz local y gratis. "higgsfield": voz de Higgsfield (gasta creditos de la
 // cuenta con la que se inicio sesion en su CLI). "externo": la voz viene ya grabada o
@@ -439,7 +443,7 @@ function difiere(audio, texto) {
   if (!WHISPER || !MODELO) return null;
   const wav16 = audio + ".oir.wav";
   correr("ffmpeg", ["-v", "error", "-y", "-i", audio, "-af", "adelay=300:all=1,apad=pad_dur=0.6", "-ar", "16000", "-ac", "1", "-c:a", "pcm_s16le", wav16]);
-  const r = whisper(["-m", paraWhisper(MODELO), "-l", "es", "-f", paraWhisper(wav16), "-np", "-nt"]);
+  const r = whisper(["-m", paraWhisper(MODELO), "-l", TX_IDIOMA.whisper, "-f", paraWhisper(wav16), "-np", "-nt"]);
   fs.rmSync(wav16, { force: true });
   if (r.status !== 0) return null;
   const a = sonido(texto);
@@ -455,9 +459,11 @@ function difiere(audio, texto) {
 // Pronunciacion: como se le escribe cada palabra a la voz de pago (animados/pronunciacion.json).
 const archivoPronunciacion = path.join(ANIMADOS, "pronunciacion.json");
 const reglasDeVoz = fs.existsSync(archivoPronunciacion) ? JSON.parse(fs.readFileSync(archivoPronunciacion, "utf8")).reglas || [] : [];
+// Cada regla es de un idioma ("idioma", por defecto "es"): las de espanol no tocan un video en ingles.
 function paraLaVoz(texto) {
   let salida = texto;
   for (const regla of reglasDeVoz) {
+    if ((regla.idioma || "es") !== IDIOMA) continue;
     salida = salida.replace(new RegExp(regla.busca, "gi"), (hallado) => {
       const mayuscula = hallado[0] !== hallado[0].toLowerCase();
       return mayuscula ? regla.pon[0].toUpperCase() + regla.pon.slice(1) : regla.pon;
@@ -537,7 +543,7 @@ function silenciosGrabacion(v) {
 // Lo que oye whisper, palabra por palabra, con su tiempo.
 function palabrasOidas(wav16, pista) {
   const base = wav16.replace(/\.wav$/, "");
-  const args = ["-m", paraWhisper(MODELO), "-l", "es", "-f", paraWhisper(wav16), "-ml", "1", "-sow", "-oj", "-of", paraWhisper(base), "-np"];
+  const args = ["-m", paraWhisper(MODELO), "-l", TX_IDIOMA.whisper, "-f", paraWhisper(wav16), "-ml", "1", "-sow", "-oj", "-of", paraWhisper(base), "-np"];
   if (pista) args.push("--prompt", pista);
   const r = whisper(args, { maxBuffer: 64 * 1024 * 1024 });
   if (r.status !== 0 || !fs.existsSync(base + ".json")) throw new Error("whisper no pudo transcribir la grabacion:\n" + (r.stderr || r.stdout));
@@ -955,11 +961,11 @@ async function hablar(frase) {
   const voz = frase.voz || guion.voz || "ef_dora";
   const vel = frase.velocidad || guion.velocidad || 1;
   // Si la frase no cambio, se reutiliza su audio (la voz tarda unos segundos por frase).
-  const firma = JSON.stringify({ texto: frase.texto, voz, vel });
+  const firma = JSON.stringify({ texto: frase.texto, voz, vel, ...(IDIOMA !== "es" ? { idioma: IDIOMA } : {}) });
   if (yaEsta(firma)) return wav;
   fs.writeFileSync(txt, frase.texto, "utf8");
   // npx es un .cmd en Windows: hay que pasar por el shell.
-  const orden = `npx --yes ${HF} tts "${txt}" -v ${voz} -l es -s ${vel} -o "${crudo}" --json`;
+  const orden = `npx --yes ${HF} tts "${txt}" -v ${voz} -l ${TX_IDIOMA.vozLocal} -s ${vel} -o "${crudo}" --json`;
   const r = spawnSync(orden, { shell: true, encoding: "utf8", env, cwd: carpeta });
   if (r.status !== 0 || !fs.existsSync(crudo)) {
     throw new Error("No salio la voz de " + frase.id + ":\n" + (r.stdout || "") + (r.stderr || ""));

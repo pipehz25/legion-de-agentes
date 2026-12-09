@@ -129,16 +129,18 @@
     tl.fromTo(el("barra"), { opacity: 0, scaleX: 0 }, { opacity: 1, scaleX: 1, duration: 0.4, ease: "power3.out" }, tCifra + 0.25);
     fx.entra(tl, el("rotulo"), tRotulo, { y: 40 }, 0.36);
 
-    // Cifra que cuenta desde 0 (con "contar": true): mismos separadores que el dato.
+    // Cifra que cuenta desde 0 (con "contar": true): mismos separadores que el dato (en un video en
+    // ingles, window.__idioma "en", la coma es de miles y el punto decimal: "17,000,000", "3.5").
     const partes = String(D.cifra).match(/^(\D*?)(\d[\d.,]*)(.*)$/);
     if (D.contar && partes) {
       const [, pre, num, post] = partes;
-      const decimales = /,\d{1,2}$/.test(num) ? num.split(",")[1].length : 0;
-      const conMiles = (decimales ? num.split(",")[0] : num).includes(".");
-      const valor = parseFloat(num.replace(/\./g, "").replace(",", "."));
+      const [MIL, DEC] = window.__idioma === "en" ? [",", "."] : [".", ","];
+      const decimales = new RegExp("\\" + DEC + "\\d{1,2}$").test(num) ? num.split(DEC)[1].length : 0;
+      const conMiles = (decimales ? num.split(DEC)[0] : num).includes(MIL);
+      const valor = parseFloat(num.split(MIL).join("").replace(DEC, "."));
       const formato = (v) => {
         const [ent, fr] = v.toFixed(decimales).split(".");
-        return pre + (conMiles ? ent.replace(/\B(?=(\d{3})+(?!\d))/g, ".") : ent) + (fr ? "," + fr : "") + post;
+        return pre + (conMiles ? ent.replace(/\B(?=(\d{3})+(?!\d))/g, MIL) : ent) + (fr ? DEC + fr : "") + post;
       };
       $("cifra").style.fontVariantNumeric = "lining-nums tabular-nums";
       const cuenta = { v: 0 };

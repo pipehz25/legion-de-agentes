@@ -17,7 +17,9 @@
     titulo (30 letras) y sub (44): cartela (arriba a la izquierda en vista; arriba al centro en corte)
     cifra: { valor (numero), unidad ("m"), antes ("unos", 14 letras), rotulo (24 letras), decimales }
       cuenta de 0 al valor mientras se dibuja la ruta o avanza el tunel
-    nota: rotulo chico arriba a la derecha (por defecto "Esquema, no a escala"; false lo quita)
+    nota: rotulo chico arriba a la derecha (por defecto "Esquema, no a escala", o "Diagram, not to scale" en
+      un video en ingles; false lo quita). Con el tema leonida va abajo a la izquierda (arriba a la
+      derecha esta el medidor de busqueda)
   Datos de vista:
     lugares: [{ texto (22 letras), dibujo: casa|banco|edificio|boveda|alcantarilla|carro|punto,
                 x, y (de 0 a 1: x de izquierda a derecha, y de arriba abajo; la avenida ancha cruza en
@@ -331,8 +333,17 @@
       else Object.assign($("cartela").style, { left: x + "px", top: "60px" });
       ocupa([x, 60, x + w, 60 + hh]);
     } else $("cartela").style.display = "none";
-    const nota = D.nota === false ? "" : String(D.nota || "Esquema, no a escala");
-    if (nota) {
+    // En ingles (window.__idioma "en") la nota por defecto es "Diagram, not to scale". Con un tema que pone
+    // el medidor de busqueda arriba a la derecha (--nota-lugar: abajo-izquierda, leonida), la nota va abajo
+    // a la izquierda y esa esquina queda ocupada.
+    const nota = D.nota === false ? "" : String(D.nota || (window.__idioma === "en" ? "Diagram, not to scale" : "Esquema, no a escala"));
+    const notaAbajo = colorTema("--nota-lugar", "") === "abajo-izquierda";
+    if (notaAbajo) ocupa([1500, 20, 1900, 100]);
+    if (nota && notaAbajo) {
+      $("nota").textContent = nota;
+      Object.assign($("nota").style, { left: "72px", right: "auto", top: "900px" });
+      ocupa([72, 892, 72 + nota.length * 28 * 0.8, 942]);
+    } else if (nota) {
       $("nota").textContent = nota;
       ocupa([1848 - nota.length * 28 * 0.8, 50, 1848, 90]);
     } else $("nota").style.display = "none";

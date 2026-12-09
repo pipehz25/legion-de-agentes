@@ -178,6 +178,7 @@ En el guion:
 | `expedicion` | Supervivencia (videos largos horizontales) | Verde oliva (`#262b1d`/`#3d4630`) con curvas de nivel y retícula fijas | Crema `#f2ead0` / naranja de rescate `#ff6a1a` / rojo `#ff3b2f`; amarillo de señal `#ffd23f`, musgo `#9cc063` | Oswald 700 / Barlow 600 (cifras: Big Shoulders Stencil Display) |
 | `mercado` | Dinero: historia económica, empresas, crisis (videos largos horizontales) | Azul petróleo casi negro (`#081216`/`#14272e`) con cuadrícula de gráfico y líneas de cotización fijas | Gris claro `#e8eef0` / dorado `#e3b341` / rojo baja `#ef4444`; verde alza `#22c55e` | Fraunces 700 / IBM Plex Sans 500 (cifras: IBM Plex Mono) |
 | `expediente` | Robos famosos, canal El Plano del Golpe (videos largos horizontales) | Azul de plano (`#0d2238`/`#16314f`) con retícula fina, cotas sin números, marcas de registro y rosa de orientación fijas; hojas de `recorte`, `tablero` y `cita` en papel crema de carpeta | Blanco `#f2f6fb` / rojo alarma `#ff3b30` / rojo alarma; amarillo de cinta policial `#ffc400`, verde `#3ddc84` (lo recuperado), rutas cian `#5fd4ff` | Bebas Neue / Archivo 600 (cifras: Share Tech Mono) |
+| `leonida` | Robos reales en inglés, canal Getaway Kings (videos largos horizontales; D-31). El nombre es interno: nunca sale en pantalla | Morado noche (`#0d0a24`) con franja de atardecer, ciudad art déco y palmeras en silueta fijas; paneles de vidrio oscuro con borde turquesa. Trae el medidor de búsqueda (HUD «MANHUNT») y el cartel `mision` en lugar de la tarjeta del capítulo | Blanco rosado `#fff4fb` / rosa neón `#ff2e88` / rojo sirena `#ff3b5c`; turquesa `#2de2e6`, verde `#46f29a`, rutas naranja `#ff8a3d` | Anton / Outfit 600 (cifras: Chakra Petch) |
 
 **Qué pone el tema** (`montaje.mjs`, objeto `TEMAS`): el fondo de `index.html`, el atributo `data-tema` en `<html>`, `window.__tema` (nombre y ancho medio de letra, para ajustar textos) y estas variables CSS, que son las que usan las plantillas del Narrador: `--papel`, `--tinta`, `--tinta-suave`, `--acento`, `--acento2`, `--alerta`, `--bien`, `--sobre-acento` (texto sobre un fondo de acento), `--tarjeta`, `--borde-tarjeta`, `--sombra`, `--radio`, `--linea`, `--riel`, `--resplandor`, `--il-filtro` (cómo se asientan las ilustraciones: en `archivo` se entintan en sepia; en `pizarra`, brillan), `--marco`, `--lupa-aro`, `--lupa-mango`, `--ins-*` (insignias), `--fuente-titulo`, `--fuente-texto`, `--fuente-cifra`, `--peso-titulo`, `--peso-texto` y `--sub-*` (subtítulos).
 
@@ -265,7 +266,9 @@ Piezas:
 - **Ficha de personajes.** `"personajes": { "roosevelt": { "nombre": "...", "rol": "...", "barba": "morsa", "gafas": "quevedos" } }` en el guion. En los datos de una escena, `{ "personaje": "roosevelt", "pose": "senalar" }` recibe la ficha (lo que se escribe manda encima) y en la lista del `tablero` basta el id. Así cada persona se ve igual en todo el video. Sirve en cualquier guion (también en los Shorts).
 - **Subtítulos.** En horizontal salen abajo (952 a 1040 px), más chicos y de hasta 4 palabras, sobre la misma píldora del tema; las plantillas horizontales dejan esa franja libre. `"subtitulos": false` en el guion los quita todos (para YouTube se pueden subir aparte: el video largo deja su `.srt`).
 
-**Temas horizontales disponibles:** `archivo` (historia, papel), `cosmos` (ciencia y misterios: noche estrellada, vidrio oscuro, cian y ámbar), `expedicion` (supervivencia: mapa topográfico oliva, lona, naranja de rescate y amarillo de señal) , `mercado` (dinero: terminal financiera, cuadrícula de gráfico, dorado, verde alza y rojo baja, cifras monoespaciadas) y `expediente` (robos: plano azul con retícula, rojo alarma, amarillo de cinta policial, rutas cian, hojas de carpeta crema y cifras de cámara de seguridad; detalles en [contenido/escenas-horizontales.md](contenido/escenas-horizontales.md), «Temas»).
+**Temas horizontales disponibles:** `archivo` (historia, papel), `cosmos` (ciencia y misterios: noche estrellada, vidrio oscuro, cian y ámbar), `expedicion` (supervivencia: mapa topográfico oliva, lona, naranja de rescate y amarillo de señal) , `mercado` (dinero: terminal financiera, cuadrícula de gráfico, dorado, verde alza y rojo baja, cifras monoespaciadas) `expediente` (robos: plano azul con retícula, rojo alarma, amarillo de cinta policial, rutas cian, hojas de carpeta crema y cifras de cámara de seguridad) y `leonida` (robos reales en inglés, Getaway Kings: Miami al anochecer, neón rosa y turquesa, medidor de búsqueda con estrellas y cartel de misión por capítulo); detalles en [contenido/escenas-horizontales.md](contenido/escenas-horizontales.md), «Temas».
+
+**Videos en inglés:** `"idioma": "en"` en la raíz del guion (o `idioma: en` en la cabecera de la receta que nombra su `"formato"`). Whisper transcribe en inglés, las cifras salen como `$17.3 million` y los textos fijos del motor (capítulos, cartel de misión, notas de los mapas, descripción, capítulos de YouTube, Shorts) salen en inglés. Sin `idioma`, todo sigue en español, como siempre ([contenido/escenas-horizontales.md](contenido/escenas-horizontales.md), «Idioma»).
 
 **Plantillas horizontales** (todas con `estilo.tema`; cada archivo explica sus datos en la cabecera). Los momentos se dan con una palabra dicha, con `{ "en": 0.5 }` (una parte de lo hablado en la escena) o en segundos desde que empieza la escena; en una escena que empieza a mitad de frase, solo cuentan las palabras dichas desde que empieza.
 
@@ -283,7 +286,10 @@ Piezas:
 | `fichas` | De 2 a 4 tarjetas con dibujo y rótulo (causas, peligros, órdenes); la resaltada se mueve (el mosquito zumba). Con foto opcional |
 | `cadena` | Una cadena de hierro con placas que entran con cada palabra y, al final, la cámara se corre hacia atrás hasta los años de donde viene |
 | `tablero` | Tablero de investigación: retratos dibujados de los protagonistas, recortes reales con su pie e hilo rojo entre ellos |
-| `capitulo` | Tarjeta de capítulo con marco doble (en un video largo es automática) |
+| `capitulo` | Tarjeta de capítulo con marco doble (en un video largo es automática; con `leonida`, en su lugar va `mision`) |
+| `mision` | Cartel de misión de cada capítulo (tema `leonida`): «MISSION 03», el título en neón sobre una franja de atardecer, lugar y fecha (`sub` del capítulo) y las estrellas de ese momento |
+| `minimapa` | La ruta de escape en una pantalla de GPS sobre el mapa mundial real (Natural Earth, dominio público), con cámara entre vistas, un carro, furgón, camión o avión que recorre la ruta (sólida, discontinua con «?» o aérea), lugares, puntos de policía que laten y un panel con cifras que cuentan. Lugares en [lon, lat] o con el nombre de una ciudad grande. Datos del mapa: [plantillas/geo/mundo.json](plantillas/geo/mundo.json) (lo prepara `herramientas/prepara-minimapa.mjs`) |
+| `veredicto` | El sello final del caso: `busted`, `escaped`, `unsolved` o `closed` (sobrio, sin juego, si hubo muertes), con líneas y barras de botín robado y recuperado |
 | `vehiculo` | Un tren de vapor, un barco (de vapor o de guerra) o una draga (la pala de vapor de las obras, trabajando o abandonada) que entra a la escena; con sello del año, título, dato y foto opcional |
 | `plano` | El mecanismo de un golpe como esquema (pensada para `expediente`): `vista` desde arriba (manzanas, lugares, una ruta que se dibuja con un contador de metros y marcas) o `corte` del suelo (la calle con carros y personas, las capas, el túnel o el tubo que avanza hasta la bóveda o la salida, la cota de profundidad). Solo de dónde a dónde, cuántos metros y a qué profundidad: nunca medidas de obra ni el plano real de un edificio |
 
@@ -610,7 +616,7 @@ Los genera `subtitulos.mjs` (lo llama `montaje.mjs`): grupos de hasta 3 palabras
 - **Volumen:** los videos del Narrador quedan en −14 LUFS (lo que usa YouTube) después de la mezcla de sonido; los del Animador, cerca de −16. Se comprueba con `ffmpeg -i <mp4> -af ebur128 -f null -`.
 - **Música y efectos (videos del Narrador, D-24):** salen solos. Después del render, `producir.mjs` (Shorts y verticales) y `largo-escenas.mjs` (largos) llaman a [herramientas/sonido.mjs](herramientas/sonido.mjs), que reemplaza el audio del MP4 por voz + música + efectos, sin recodificar el video:
   - **Biblioteca propia** en [sonidos/](sonidos/): `catalogo.json` (qué hay y para qué), `efectos/*.mp3`, `musica/*.mp3` y `medidas.json` (generado). Cada pieza se genera **una sola vez** con ElevenLabs (efectos: 40 créditos por segundo; música instrumental: unos 350 por 76 s) y se versiona, así que todas las PCs la usan sin gastar. Generada con plan de pago: no pide atribución. Se genera o completa con `node animados/herramientas/sonido.mjs --biblioteca [ids] [--tope 4000]` (dice el costo y el saldo antes; lo corre una persona, nunca un loop). `--catalogo` lista los ids y `--saldo` muestra el mes, sin gastar.
-  - **Música:** una sola pieza, por debajo de la voz (−12 dB en Shorts, −16 dB en largos), con fundido al entrar y al salir. Sin `sonido.musica`, la elige por formato y tema visual (`musica_por_defecto` del catálogo: `archivo` → `historia-intriga`, `mercado` → `mercado-pulso`, `expedicion` → `expedicion-tension`, `expediente` → `misterio` mientras no haya una pista propia de robos, «historia con mecanismo» → `curiosidad-ligera`). En un Short arranca en un punto distinto según el video; en un largo se encadena consigo misma con fundidos de 3 s.
+  - **Música:** una sola pieza, por debajo de la voz (−12 dB en Shorts, −16 dB en largos), con fundido al entrar y al salir. Sin `sonido.musica`, la elige por formato y tema visual (`musica_por_defecto` del catálogo: `archivo` → `historia-intriga`, `mercado` → `mercado-pulso`, `expedicion` → `expedicion-tension`, `expediente` y `leonida` → `robo-suspenso`, «historia con mecanismo» → `curiosidad-ligera`). En un Short arranca en un punto distinto según el video; en un largo se encadena consigo misma con fundidos de 3 s.
   - **Efectos automáticos:** un golpe en el cuadro 0, un barrido en cada cambio de escena (no en los cortes) y, en los largos, un golpe en cada tarjeta de capítulo. Ceden ante los del guion y no se amontonan.
   - **Efectos del guion:** `"sonido": { "efectos": [{ "palabra": "cañonazo", "efecto": "explosion" }] }` pone el efecto en esa palabra de la narración (con `"frase"` o `"vez"` si se repite, o `"en": <segundo>`). Los que no se encuentran se avisan y se omiten. Opciones: `musica` (id o `false`), `musica_db`, `transiciones`, `golpe_inicial`, `efectos_db` (cabecera de `sonido.mjs`). `"sonido": false` deja el video solo con voz.
   - La mezcla parte siempre de la voz limpia (`assets/narracion.wav` o `largo/voz-union.wav`): volver a correrla da lo mismo. Para remezclar un video ya hecho: `node animados/herramientas/sonido.mjs animados/propios/<id>` (o `--mp4 <ruta>` para otra copia). Tarda segundos (unos 30 s un largo de 8 min).
@@ -626,6 +632,14 @@ La foto de perfil y las portadas de las historias destacadas de Instagram salen 
 ```
 
 Las portadas van a 1080×1920. Todo lo de la cuenta (biografía, orden de publicación, guiones de respuesta) está en [salidas/animador/instagram/KIT.md](../salidas/animador/instagram/KIT.md).
+
+Las piezas de un canal (logo 800×800 y banner 2560×1440, con todo lo importante en los 1546×423 del centro) salen de [marca/canal.html](marca/canal.html) (`?canal=getaway-kings&pieza=logo`, `banner` o `zona`, que marca la zona segura para revisar):
+
+```powershell
+& "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --hide-scrollbars --window-size=2560,1440 --virtual-time-budget=8000 --screenshot="<carpeta>\banner.png" "file:///<ruta del proyecto>/animados/marca/canal.html?canal=getaway-kings&pieza=banner"
+```
+
+Las de Getaway Kings están en [docs/canales/getaway-kings/](../docs/canales/getaway-kings/).
 
 ## Reglas técnicas que más se rompen
 
@@ -656,7 +670,10 @@ animados/
   herramientas/producir.mjs  todo de una vez: voz, montaje, revisión, render y entrega
   herramientas/voz.mjs       narración y tiempos por palabra
   herramientas/montaje.mjs   index.html, escenas de plantilla y subtítulos
-  herramientas/temas.mjs     temas visuales del Narrador (archivo, laboratorio, pizarra, cosmos, expedicion, mercado, expediente)
+  herramientas/temas.mjs     temas visuales del Narrador (archivo, laboratorio, pizarra, cosmos, expedicion, mercado, expediente, leonida)
+  herramientas/idioma.mjs    idioma del video (es por defecto, en) y textos fijos del motor en ese idioma
+  herramientas/hud.mjs       medidor de búsqueda (estrellas) de los temas que lo traen (leonida)
+  herramientas/prepara-<plantilla>.mjs  preparación de los datos de una plantilla antes de montar (minimapa)
   herramientas/largo.mjs     videos largos de YouTube con fotos (imágenes, tramos, tarjetas, miniatura, textos)
   herramientas/largo-escenas.mjs  videos largos de YouTube por escenas (capítulos, render por capítulo, unión)
   herramientas/escenas.mjs   cortes dentro de una frase y ficha de personajes (los usan montaje y largo-escenas)
@@ -670,6 +687,7 @@ animados/
   plantillas/ilustraciones.json  dibujos de los videos propios (Narrador)
   plantillas/_figura-js.html     personajes dibujados (busto y medio cuerpo con poses)
   plantillas/_geo-americas.html  geografia de la plantilla mapa
+  plantillas/geo/mundo.json      mapa mundial de la plantilla minimapa (Natural Earth 1:50m, dominio público)
   plantillas/_escena-h-js.html   ayudas de las plantillas horizontales (momentos, banderas, dibujos)
   contenido/NARRADOR.md      método de los videos propios
   contenido/escenas-horizontales.md  catálogo de las plantillas horizontales para escribir escenas

@@ -50,11 +50,23 @@
 // Ficha de personajes: "personajes": { "<id>": { nombre, rol, ...rasgos de _figura-js.html } } en el
 // guion. En los datos de una escena, un objeto con "personaje": "<id>" recibe la ficha (lo que traiga
 // el objeto manda encima: pose, expresion...), y en una lista "personajes" basta el id (escenas.mjs).
+//
+// Idioma: "idioma": "en" en el guion (o en la cabecera de su formato) pone <html lang="en"> y
+// window.__idioma, que las plantillas leen para escribir los numeros a la inglesa (idioma.mjs). Sin
+// idioma (espanol), el index.html sale exactamente como antes.
+//
+// Medidor de busqueda: con un tema que lo trae (leonida) y en horizontal, una capa "hud" encima de
+// las escenas (plantillas/hud.html, datos de hud.mjs); "hud": false en el guion la quita.
+//
+// Datos preparados en Node: si existe herramientas/prepara-<plantilla>.mjs, su prepara(datos) completa
+// los datos de esa plantilla antes de armarla (minimapa recorta ahi su mapa base).
 
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { aplicaCortes, conPersonajes } from "./escenas.mjs";
+import { CON_HUD_PROPIO, planHud } from "./hud.mjs";
+import { idiomaDe } from "./idioma.mjs";
 import { TEMAS } from "./temas.mjs";
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
@@ -141,6 +153,10 @@ if (temaPedido && !TEMAS[temaPedido]) {
   throw new Error(`estilo.tema "${temaPedido}" no existe. Los que hay: ${Object.keys(TEMAS).join(", ")}`);
 }
 const tema = temaPedido ? TEMAS[temaPedido] : null;
+
+// Idioma del video ("idioma": "en" en el guion o en su formato; idioma.mjs). En espanol (por defecto)
+// el index.html sale como siempre; en otro idioma lleva window.__idioma, que leen las plantillas.
+const IDIOMA = idiomaDe(guion);
 
 // Paleta del video: "estilo": { "fondo": "#0d2029", "brillo": "#1f4a58" } en el guion.
 // De esos dos colores salen los tonos de paneles y tarjetas, para que todo combine.
@@ -254,6 +270,28 @@ function expande(nombre, id, datos) {
 }
 
 const pedidas = guion.escenas || {};
+
+// Plantillas que preparan sus datos en Node antes de armarse: si existe herramientas/prepara-<plantilla>.mjs,
+// su funcion prepara(datos, contexto) devuelve los datos completos (p. ej. el mapa base de minimapa).
+const preparadores = {};
+async function prepara(plantilla, datos) {
+  const archivo = path.join(AQUI, `prepara-${plantilla}.mjs`);
+  if (!fs.existsSync(archivo)) return datos;
+  preparadores[plantilla] ||= await import(pathToFileURL(archivo).href);
+  return preparadores[plantilla].prepara(datos, { guion, tema: temaPedido, idioma: IDIOMA, horizontal: HORIZONTAL });
+}
+
+// Medidor de busqueda (HUD de estrellas): solo con un tema que lo trae (leonida), en horizontal y si el
+// guion no dice "hud": false. Es una capa encima de las escenas, como los subtitulos (hud.mjs).
+const hud =
+  tema && tema.hud && HORIZONTAL && guion.hud !== false
+    ? planHud({ guion, tiempos, ventanas: escenasFinales.map((e, i) => ({ id: e.id, inicio: e.inicio, fin: i === escenasFinales.length - 1 ? total : e.fin })), pedidas, total })
+    : null;
+if (hud) {
+  if (pedidas.hud) throw new Error('"hud" es el nombre de la capa del medidor de busqueda: usa otro id para esa escena.');
+  hud.avisos.forEach((a) => console.warn("Aviso: " + a));
+}
+
 for (const e of escenasFinales) {
   const pedida = pedidas[e.id];
   const destino = path.join(dirEscenas, e.id + ".html");
@@ -262,6 +300,9 @@ for (const e of escenasFinales) {
     try {
       // Los personajes de la ficha del guion ("personajes") entran antes que los iconos y las fotos.
       datos = conIconos(conPersonajes({ ...(guion.datos || {}), ...(pedida.datos || {}) }, guion.personajes));
+      // Las tarjetas que dibujan el medidor por dentro (mision, veredicto) reciben el nivel de ese momento.
+      if (hud && CON_HUD_PROPIO.includes(pedida.plantilla) && datos.hud_nivel === undefined) datos.hud_nivel = hud.nivelEn(e.inicio + 0.05);
+      datos = await prepara(pedida.plantilla, datos);
     } catch (error) {
       throw new Error(`Escena "${e.id}": ${error.message}`);
     }
@@ -270,6 +311,7 @@ for (const e of escenasFinales) {
     console.warn(`Aviso: falta compositions/${e.id}.html y el guion no le da plantilla (la escena "${e.id}" saldra vacia).`);
   }
 }
+if (hud) fs.writeFileSync(path.join(dirEscenas, "hud.html"), expande("hud", "hud", hud.datos), "utf8");
 
 // ---------- index.html ----------
 // Lo minimo que las escenas necesitan saber de la voz.
@@ -337,7 +379,9 @@ const enlaceFuentes = tema && tema.google ? `\n    <link rel="stylesheet" href="
 const jsTema =
   (tema
     ? `\n\n      // Tema visual (videos propios): nombre y ancho medio de una letra (en em) para ajustar textos.\n      window.__tema = ${JSON.stringify({ nombre: temaPedido, ...tema.anchos })};`
-    : "") + (HORIZONTAL ? `\n\n      // Lienzo horizontal (1920x1080).\n      window.__lienzo = ${JSON.stringify({ ancho: W, alto: H, horizontal: true })};` : "");
+    : "") +
+  (HORIZONTAL ? `\n\n      // Lienzo horizontal (1920x1080).\n      window.__lienzo = ${JSON.stringify({ ancho: W, alto: H, horizontal: true })};` : "") +
+  (IDIOMA !== "es" ? `\n\n      // Idioma del video (idioma.mjs): numeros y textos fijos de las plantillas.\n      window.__idioma = ${JSON.stringify(IDIOMA)};` : "");
 // Con cortes, el principio y el fin de una frase se cuentan dentro de la escena (una frase puede
 // empezar antes que la escena o terminar despues).
 const iniFin = conCortes
@@ -361,6 +405,22 @@ const ranuraSubtitulos =
         data-height="${H}"
         style="z-index: 5"
       ></div>`;
+// Capa del medidor de busqueda: encima de las escenas y debajo de los subtitulos. Sin HUD, nada.
+const ranuraHud = hud
+  ? `
+      <div
+        id="hud"
+        data-composition-id="hud"
+        data-composition-src="compositions/hud.html"
+        data-start="0"
+        data-duration="${total}"
+        data-track-index="4"
+        data-track-kind="graphics"
+        data-width="${W}"
+        data-height="${H}"
+        style="z-index: 4"
+      ></div>`
+  : "";
 const varsTema = tema
   ? "\n" + Object.entries({ "--papel": paleta.fondo, ...tema.vars }).map(([k, v]) => `        ${k}: ${v};`).join("\n")
   : "";
@@ -390,7 +450,7 @@ const reglasTema = tema
 
 const html = `<!doctype html>
 <!-- Generado por animados/herramientas/montaje.mjs a partir de tiempos.json. No editar a mano. -->
-<html lang="es" data-resolution="${HORIZONTAL ? "landscape" : "portrait"}"${attrTema}>
+<html lang="${IDIOMA}" data-resolution="${HORIZONTAL ? "landscape" : "portrait"}"${attrTema}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=${W}, height=${H}" />
@@ -519,7 +579,7 @@ const html = `<!doctype html>
     >
       <div id="fondo"></div>
 
-${ranuras}
+${ranuras}${ranuraHud}
 ${ranuraSubtitulos}
 ${audio}
     </div>
@@ -535,7 +595,7 @@ ${audio}
 
 fs.writeFileSync(path.join(carpeta, "index.html"), html, "utf8");
 const dePlantilla = escenasFinales.filter((e) => pedidas[e.id] && pedidas[e.id].plantilla).length;
-console.log(`Listo: index.html (${escenasFinales.length} escenas, ${dePlantilla} de plantilla, ${total} s${sinVoz ? ", sin voz" : ""}${tema ? ", tema " + temaPedido : ""}${HORIZONTAL ? ", horizontal" : ""})`);
+console.log(`Listo: index.html (${escenasFinales.length} escenas, ${dePlantilla} de plantilla, ${total} s${sinVoz ? ", sin voz" : ""}${tema ? ", tema " + temaPedido : ""}${HORIZONTAL ? ", horizontal" : ""}${IDIOMA !== "es" ? ", idioma " + IDIOMA : ""}${hud ? ", con medidor de busqueda" : ""})`);
 escenasFinales.forEach((e) =>
   console.log(`  ${String(e.inicio).padStart(6)} - ${String(datosReloj.escenas[e.id].fin).padEnd(6)} ${e.id}${pedidas[e.id]?.plantilla ? "  <- " + pedidas[e.id].plantilla : ""}`),
 );

@@ -1,0 +1,310 @@
+<!doctype html>
+<!--
+  Logo y banner de los canales de YouTube, dibujados con codigo (sin creditos de IA). Se abre con
+  ?canal=<canal>&pieza=<pieza> y se captura con Chrome sin ventana:
+    canal=getaway-kings  (tema leonida, D-31)
+      pieza=logo     800x800 PNG; se lee a 98 px: el disco de atardecer, «GK» y la corona de estrellas
+      pieza=banner   2560x1440 PNG; lo importante va dentro de los 1546x423 del centro
+      pieza=zona     el banner con la zona segura marcada (solo para revisar)
+  Tipografias libres (SIL OFL, Google Fonts): Anton, Outfit, Chakra Petch. Nada de logos, letras ni arte
+  de Rockstar ni del juego: las letras van blancas (nunca con el degradado rosa y naranja).
+  Captura:
+    chrome --headless=new --hide-scrollbars --window-size=800,800
+      --virtual-time-budget=8000 --screenshot=logo.png "file:///<proyecto>/animados/marca/canal.html?canal=getaway-kings&pieza=logo"
+  Ver animados/GUIA.md, «Piezas de la marca».
+-->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@600;700;800&family=Chakra+Petch:wght@700&display=block" rel="stylesheet" />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        overflow: hidden;
+        background: #0d0a24;
+      }
+      #lienzo {
+        position: absolute;
+        left: 0;
+        top: 0;
+      }
+      #lienzo svg {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="lienzo"></div>
+    <script type="module">
+      const q = new URLSearchParams(location.search);
+      const canal = q.get("canal") || "getaway-kings";
+      const pieza = q.get("pieza") || "logo";
+      const h = (i) => {
+        const x = Math.sin(i * 12.9898 + 78.233) * 43758.5453;
+        return x - Math.floor(x);
+      };
+      const f = (n) => Number(n).toFixed(1);
+
+      // Estrella de cinco puntas con las esquinas redondeadas (la del medidor del canal).
+      const estrella = (cx, cy, R, k = 0.5) => {
+        let d = "";
+        for (let i = 0; i < 10; i++) {
+          const a = -Math.PI / 2 + (i * Math.PI) / 5;
+          const rr = i % 2 ? R * k : R;
+          d += (i ? "L" : "M") + f(cx + rr * Math.cos(a)) + " " + f(cy + rr * Math.sin(a));
+        }
+        return d + "Z";
+      };
+
+      // ---------- Getaway Kings ----------
+      function logoGK() {
+        const W = 800;
+        const c = 400;
+        // Disco de atardecer con 3 cortes horizontales en su mitad de abajo.
+        const R = 292;
+        const cy = 418;
+        const cortes = [0.36, 0.56, 0.74].map((p, i) => ({ y: cy + R * p, alto: 9 + i * 6 }));
+        let cortesD = "";
+        for (const k of cortes) cortesD += `<rect x="${c - R - 10}" y="${f(k.y)}" width="${2 * R + 20}" height="${k.alto}" fill="#0d0a24" />`;
+        const corona = [
+          { x: 400, y: 118, R: 54 },
+          { x: 290, y: 146, R: 40 },
+          { x: 510, y: 146, R: 40 },
+        ];
+        const estrellas = corona
+          .map((s) => `<path d="${estrella(s.x, s.y, s.R)}" fill="#fff4c2" stroke="#fff4c2" stroke-width="${f(s.R * 0.16)}" stroke-linejoin="round" filter="url(#brillo)" />`)
+          .join("");
+        return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${W}" viewBox="0 0 ${W} ${W}">
+          <defs>
+            <linearGradient id="sol" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2b1555" />
+              <stop offset="0.38" stop-color="#7a1f6b" />
+              <stop offset="0.68" stop-color="#ff4f6d" />
+              <stop offset="1" stop-color="#ff8a3d" />
+            </linearGradient>
+            <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+              <stop offset="0.55" stop-color="#ff2e88" stop-opacity="0.32" />
+              <stop offset="1" stop-color="#ff2e88" stop-opacity="0" />
+            </radialGradient>
+            <filter id="brillo" x="-60%" y="-60%" width="220%" height="220%">
+              <feGaussianBlur stdDeviation="9" result="b" />
+              <feFlood flood-color="#ffd166" flood-opacity="0.95" />
+              <feComposite in2="b" operator="in" result="g" />
+              <feMerge><feMergeNode in="g" /><feMergeNode in="g" /><feMergeNode in="SourceGraphic" /></feMerge>
+            </filter>
+            <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur in="SourceAlpha" stdDeviation="12" result="b" />
+              <feFlood flood-color="#ff2e88" flood-opacity="0.95" />
+              <feComposite in2="b" operator="in" result="g" />
+              <feMerge><feMergeNode in="g" /><feMergeNode in="g" /><feMergeNode in="SourceGraphic" /></feMerge>
+            </filter>
+          </defs>
+          <rect width="${W}" height="${W}" fill="#0d0a24" />
+          <circle cx="${c}" cy="${cy}" r="${R + 70}" fill="url(#halo)" />
+          <circle cx="${c}" cy="${cy}" r="${R}" fill="url(#sol)" />
+          ${cortesD}
+          <g filter="url(#neon)">
+            <text x="${c}" y="${cy + 150}" text-anchor="middle" font-family="Anton" font-size="400" letter-spacing="-4" fill="#ffffff" stroke="#ff2e88" stroke-width="14" paint-order="stroke" stroke-linejoin="round">GK</text>
+          </g>
+          ${estrellas}
+          <circle cx="${c}" cy="${c}" r="388" fill="none" stroke="#2de2e6" stroke-width="5" />
+        </svg>`;
+      }
+
+      function bannerGK(conZona) {
+        const W = 2560;
+        const H = 1440;
+        const HOR = 1010; // horizonte
+        const VP = [1280, HOR];
+        // Cielo y sol detras de la ciudad.
+        let s = `<defs>
+          <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0d0a24" />
+            <stop offset="0.3" stop-color="#1c0f3f" />
+            <stop offset="0.5" stop-color="#2b1555" />
+            <stop offset="0.62" stop-color="#5a1a63" />
+            <stop offset="0.68" stop-color="#a8236e" />
+            <stop offset="0.702" stop-color="#ff4f6d" />
+            <stop offset="0.71" stop-color="#ff8a3d" />
+          </linearGradient>
+          <linearGradient id="sol" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#ffd166" />
+            <stop offset="0.55" stop-color="#ff8a3d" />
+            <stop offset="1" stop-color="#ff4f6d" />
+          </linearGradient>
+          <linearGradient id="suelo" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1a0b30" />
+            <stop offset="1" stop-color="#07051a" />
+          </linearGradient>
+          <radialGradient id="resplandor" cx="0.5" cy="1" r="0.75">
+            <stop offset="0" stop-color="#ff4f6d" stop-opacity="0.55" />
+            <stop offset="1" stop-color="#ff4f6d" stop-opacity="0" />
+          </radialGradient>
+          <filter id="neon" x="-20%" y="-40%" width="140%" height="180%">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="b" />
+            <feFlood flood-color="#ff2e88" flood-opacity="0.9" />
+            <feComposite in2="b" operator="in" result="g" />
+            <feMerge><feMergeNode in="g" /><feMergeNode in="g" /><feMergeNode in="SourceGraphic" /></feMerge>
+          </filter>
+          <filter id="brillo" x="-60%" y="-60%" width="220%" height="220%">
+            <feGaussianBlur stdDeviation="6" result="b" />
+            <feFlood flood-color="#ffd166" flood-opacity="0.95" />
+            <feComposite in2="b" operator="in" result="g" />
+            <feMerge><feMergeNode in="g" /><feMergeNode in="SourceGraphic" /></feMerge>
+          </filter>
+          <filter id="suave"><feGaussianBlur stdDeviation="5" /></filter>
+        </defs>
+        <rect width="${W}" height="${H}" fill="url(#cielo)" />
+        <ellipse cx="1280" cy="${HOR}" rx="1500" ry="420" fill="url(#resplandor)" />
+        <circle cx="1280" cy="${HOR + 40}" r="250" fill="url(#sol)" opacity="0.95" />`;
+        // Ciudad art deco a lo largo del horizonte (dos capas).
+        const capa = (n, base, altoMin, altoMax, color, opac, sem) => {
+          let d = "";
+          let ventanas = "";
+          for (let i = 0; i < n; i++) {
+            const ancho = 70 + h(i + sem) * 150;
+            const alto = altoMin + h(i + sem + 50) * (altoMax - altoMin);
+            const x = -60 + (i * (W + 120)) / n + (h(i + sem + 90) - 0.5) * 70;
+            const y = base - alto;
+            d += `M${f(x)} ${base}V${f(y)}H${f(x + ancho)}V${base}Z`;
+            const t1 = ancho * 0.7;
+            const a1 = alto * (0.07 + h(i + sem + 130) * 0.06);
+            d += `M${f(x + (ancho - t1) / 2)} ${f(y + 1)}V${f(y - a1)}H${f(x + (ancho + t1) / 2)}V${f(y + 1)}Z`;
+            if (h(i + sem + 170) > 0.4) {
+              const t2 = ancho * 0.4;
+              const a2 = alto * 0.06;
+              d += `M${f(x + (ancho - t2) / 2)} ${f(y - a1 + 1)}V${f(y - a1 - a2)}H${f(x + (ancho + t2) / 2)}V${f(y - a1 + 1)}Z`;
+              if (h(i + sem + 210) > 0.5) d += `M${f(x + ancho / 2 - 3)} ${f(y - a1 - a2 + 1)}V${f(y - a1 - a2 - alto * 0.15)}H${f(x + ancho / 2 + 3)}V${f(y - a1 - a2 + 1)}Z`;
+            }
+            for (let k = 0; k < 7; k++) {
+              if (h(i * 7 + k + sem + 300) < 0.45) continue;
+              const wx = x + 10 + Math.floor((h(i * 7 + k + sem + 400) * (ancho - 24)) / 12) * 12;
+              const wy = y + 16 + Math.floor((h(i * 7 + k + sem + 500) * Math.max(12, alto - 40)) / 16) * 16;
+              ventanas += `M${f(wx)} ${f(wy)}h5v7h-5Z`;
+            }
+          }
+          return `<path d="${d}" fill="${color}" opacity="${opac}" /><path d="${ventanas}" fill="#ffd166" opacity="${opac * 0.35}" />`;
+        };
+        s += capa(22, HOR, 90, 260, "#3a1650", 0.75, 11);
+        s += capa(18, HOR, 50, 190, "#160a2c", 1, 777);
+        // Palmeras en silueta a los lados.
+        const palmera = (bx, base, alto, inclina) => {
+          const tx = bx + inclina;
+          const ty = base - alto;
+          const c = inclina * 0.9;
+          let d = `M${f(bx - 18)} ${base}Q${f(bx - 18 + c)} ${f(base - alto * 0.55)} ${f(tx - 7)} ${f(ty)}L${f(tx + 7)} ${f(ty)}Q${f(bx + 18 + c)} ${f(base - alto * 0.55)} ${f(bx + 18)} ${base}Z`;
+          const L = alto * 0.36;
+          [-174, -150, -126, -100, -76, -50, -26, 0].forEach((g, j) => {
+            const a = (g * Math.PI) / 180;
+            const largo = L * (0.82 + h(j + bx) * 0.3);
+            const px = tx + largo * Math.cos(a);
+            const py = ty + largo * Math.sin(a) + largo * 0.45 * Math.abs(Math.cos(a));
+            const mx = (tx + px) / 2;
+            const my = (ty + py) / 2 - largo * 0.22;
+            const nx = -(py - ty) / largo;
+            const ny = (px - tx) / largo;
+            const w = largo * 0.17;
+            d += `M${f(tx)} ${f(ty)}Q${f(mx + nx * w)} ${f(my + ny * w)} ${f(px)} ${f(py)}Q${f(mx - nx * w * 0.35)} ${f(my - ny * w * 0.35)} ${f(tx)} ${f(ty)}Z`;
+          });
+          return d;
+        };
+        // Suelo, autopista de neon que se pierde en el horizonte y reticula.
+        s += `<rect x="0" y="${HOR}" width="${W}" height="${H - HOR}" fill="url(#suelo)" />`;
+        let red = "";
+        for (let k = -16; k <= 16; k++) red += `M${f(VP[0] + k * 60)} ${HOR}L${f(VP[0] + k * 260)} ${H}`;
+        for (let j = 1; j <= 8; j++) {
+          const y = HOR + (H - HOR) * Math.pow(j / 8, 2.1);
+          red += `M0 ${f(y)}H${W}`;
+        }
+        s += `<path d="${red}" stroke="#2de2e6" stroke-opacity="0.16" stroke-width="2" fill="none" />`;
+        // Calzada: de 40 px en el horizonte a 1500 px abajo.
+        const via = (u) => [VP[0] - 20 - u * 730, VP[0] + 20 + u * 730];
+        s += `<path d="M${VP[0] - 20} ${HOR}L${VP[0] + 20} ${HOR}L${VP[0] + 750} ${H}L${VP[0] - 750} ${H}Z" fill="#120826" />`;
+        s += `<path d="M${VP[0] - 20} ${HOR}L${VP[0] - 750} ${H}M${VP[0] + 20} ${HOR}L${VP[0] + 750} ${H}" stroke="#ff2e88" stroke-width="6" filter="url(#neon)" />`;
+        // Raya del centro, discontinua y cada vez mas larga.
+        let raya = "";
+        for (let j = 0; j < 9; j++) {
+          const a = Math.pow(j / 9, 1.8);
+          const b = Math.pow((j + 0.45) / 9, 1.8);
+          const ya = HOR + (H - HOR) * a;
+          const yb = HOR + (H - HOR) * b;
+          raya += `M${VP[0] - 1 - a * 9} ${f(ya)}L${VP[0] + 1 + a * 9} ${f(ya)}L${VP[0] + 1 + b * 9} ${f(yb)}L${VP[0] - 1 - b * 9} ${f(yb)}Z`;
+        }
+        s += `<path d="${raya}" fill="#ffd166" opacity="0.8" />`;
+        // La ruta de escape: una linea naranja que sale del carro y se pierde en el horizonte.
+        const ruta = `M${VP[0] + 340} ${H}C${VP[0] + 260} ${HOR + 260} ${VP[0] + 40} ${HOR + 120} ${VP[0] + 6} ${HOR + 6}`;
+        s += `<path d="${ruta}" stroke="#ff8a3d" stroke-opacity="0.35" stroke-width="30" fill="none" stroke-linecap="round" filter="url(#suave)" />`;
+        s += `<path d="${ruta}" stroke="#ff8a3d" stroke-width="9" fill="none" stroke-linecap="round" />`;
+        // Carro en silueta, visto de atras, sobre la ruta.
+        const cx = VP[0] + 300;
+        const cyc = HOR + 330;
+        s += `<g transform="translate(${cx} ${cyc})">
+          <ellipse cx="0" cy="62" rx="150" ry="16" fill="#000" opacity="0.5" />
+          <path d="M-128 52 L-128 6 C-128 -6 -120 -14 -104 -18 L-80 -24 L-58 -62 C-52 -72 -42 -76 -30 -76 L30 -76 C42 -76 52 -72 58 -62 L80 -24 L104 -18 C120 -14 128 -6 128 6 L128 52 Z" fill="#0b0618" />
+          <path d="M-52 -60 L-70 -26 L70 -26 L52 -60 Z" fill="#2b1555" opacity="0.9" />
+          <rect x="-120" y="2" width="48" height="13" rx="4" fill="#ff3b5c" />
+          <rect x="72" y="2" width="48" height="13" rx="4" fill="#ff3b5c" />
+          <rect x="-120" y="2" width="48" height="13" rx="4" fill="#ff3b5c" filter="url(#suave)" />
+          <rect x="72" y="2" width="48" height="13" rx="4" fill="#ff3b5c" filter="url(#suave)" />
+          <rect x="-26" y="22" width="52" height="16" rx="2" fill="#ffd166" opacity="0.55" />
+          <rect x="-118" y="50" width="30" height="22" rx="5" fill="#05030d" />
+          <rect x="88" y="50" width="30" height="22" rx="5" fill="#05030d" />
+        </g>`;
+        s += `<path d="${palmera(150, H, 980, 70)}${palmera(330, H, 700, 40)}${palmera(2420, H, 920, -70)}${palmera(2240, H, 640, -36)}" fill="#07040f" />`;
+        // Adorno: un minimapa completo arriba a la izquierda, con margen y fuera de la zona segura (solo se ve en TV).
+        s += `<g opacity="0.9" transform="translate(90 170) scale(0.9) translate(60 -250)">
+          <rect x="-60" y="250" width="420" height="300" rx="34" fill="#0a1838" fill-opacity="0.72" stroke="#2de2e6" stroke-width="4" />
+          <path d="M-60 330 C40 360 80 300 160 330 S280 420 360 400" stroke="#2de2e6" stroke-opacity="0.45" stroke-width="3" fill="none" />
+          <path d="M20 500 L110 440 L190 455 L300 330" stroke="#ff8a3d" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="20" cy="500" r="11" fill="#2de2e6" />
+          <circle cx="300" cy="330" r="13" fill="#ff2e88" stroke="#fff4fb" stroke-width="4" />
+          <circle cx="190" cy="455" r="10" fill="#ff3b5c" />
+          <circle cx="190" cy="455" r="22" fill="none" stroke="#3d7bff" stroke-width="4" />
+        </g>`;
+        // Zona segura: 1546x423 en el centro (x 507-2053, y 508.5-931.5).
+        const Z = { x: 507, y: 508.5, w: 1546, h: 423 };
+        // Todo centrado en la zona segura: medidor arriba, titulo y lema (sobre una placa oscura, para que se lea encima del sol).
+        const CX = W / 2;
+        // Pildora MANHUNT con 5 estrellas encendidas.
+        const PW = 500;
+        const px = CX - PW / 2;
+        const py = Z.y + 18;
+        let est = "";
+        for (let k = 0; k < 5; k++) est += `<path d="${estrella(px + 236 + k * 54, py + 38, 21)}" fill="#fff4c2" stroke="#fff4c2" stroke-width="4" stroke-linejoin="round" />`;
+        s += `<g>
+          <rect x="${px}" y="${py}" width="${PW}" height="76" rx="38" fill="#0d0820" fill-opacity="0.85" stroke="#ff3b5c" stroke-width="4" />
+          <rect x="${px - 6}" y="${py - 6}" width="${PW + 12}" height="88" rx="44" fill="none" stroke="#3d7bff" stroke-width="3" stroke-opacity="0.8" />
+          <text x="${px + 34}" y="${py + 48}" font-family="Chakra Petch" font-weight="700" font-size="28" letter-spacing="4" fill="#2de2e6">MANHUNT</text>
+          <g filter="url(#brillo)">${est}</g>
+        </g>`;
+        s += `<g filter="url(#neon)"><text x="${CX}" y="${Z.y + 290}" text-anchor="middle" font-family="Anton" font-size="196" letter-spacing="2" fill="#ffffff" stroke="#ff2e88" stroke-width="6" paint-order="stroke">GETAWAY KINGS</text></g>`;
+        s += `<rect x="${CX - 150}" y="${Z.y + 312}" width="300" height="6" rx="3" fill="#2de2e6" />`;
+        s += `<rect x="${CX - 590}" y="${Z.y + 340}" width="1180" height="72" rx="36" fill="#0d0820" fill-opacity="0.78" />`;
+        s += `<text x="${CX}" y="${Z.y + 392}" text-anchor="middle" font-family="Outfit" font-weight="700" font-size="48" fill="#fff4fb" letter-spacing="0.5">Real heists. Real getaways. How they got caught.</text>`;
+        if (conZona) s += `<rect x="${Z.x}" y="${Z.y}" width="${Z.w}" height="${Z.h}" fill="none" stroke="#00ff66" stroke-width="3" stroke-dasharray="16 10" /><rect x="${(W - 2560) / 2}" y="${(H - 423) / 2}" width="2560" height="423" fill="none" stroke="#ffee00" stroke-width="2" stroke-dasharray="6 8" />`;
+        return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${s}</svg>`;
+      }
+
+      const PIEZAS = {
+        "getaway-kings": { logo: [800, 800, logoGK], banner: [2560, 1440, () => bannerGK(false)], zona: [2560, 1440, () => bannerGK(true)] },
+      };
+      const p = (PIEZAS[canal] || {})[pieza];
+      const lienzo = document.getElementById("lienzo");
+      if (!p) lienzo.textContent = `No hay pieza "${pieza}" para el canal "${canal}".`;
+      else {
+        await document.fonts.load('196px "Anton"');
+        await document.fonts.load('700 48px "Outfit"');
+        await document.fonts.load('700 28px "Chakra Petch"');
+        lienzo.style.width = p[0] + "px";
+        lienzo.style.height = p[1] + "px";
+        lienzo.innerHTML = p[2]();
+      }
+    </script>
+  </body>
+</html>

@@ -25,9 +25,11 @@
     };
     const esc = (t) => String(t ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
     // Numero con punto de miles y coma decimal, como se escribe en Colombia: 250000 -> "250.000".
+    // En un video en ingles (window.__idioma "en", de montaje.mjs), a la inglesa: "250,000" y "3.5".
     const numeroEs = (n, dec = 0) => {
       const [e, d] = Math.abs(Number(n) || 0).toFixed(dec).split(".");
-      return (n < 0 ? "-" : "") + e.replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (d ? "," + d : "");
+      const en = window.__idioma === "en";
+      return (n < 0 ? "-" : "") + e.replace(/\B(?=(\d{3})+(?!\d))/g, en ? "," : ".") + (d ? (en ? "." : ",") + d : "");
     };
     // Colores del tema por nombre ("acento", "acento2", "alerta", "bien", "tinta") o un color directo.
     // Valor de una variable del tema ya resuelto ("#3b2415"), para los atributos de SVG escritos en
