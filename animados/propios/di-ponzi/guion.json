@@ -323,102 +323,612 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-boston": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Boston,",
+              "1920"
+            ],
+            "resalta": 1,
+            "insignia": "Estados Unidos",
+            "dibujo": "moneda",
+            "palabra_dibujo": "ahorros"
+          }
+        },
+        "c0-promesa": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "Promete",
+            "valor": 50,
+            "unidad": "%",
+            "rotulo": "de ganancia en 45 días",
+            "dibujo": "reloj",
+            "en": 0.5
+          }
+        },
+        "c0-ponzi": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "ponzi",
+            "anios": "1882-1949",
+            "rol": "Inmigrante italiano en Boston",
+            "palabra_anios": "Charles",
+            "palabra_rol": "Ponzi"
+          }
+        },
+        "c0-truco": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El truco",
+            "fichas": [
+              {
+                "texto": "Pagar a los primeros",
+                "dibujo": "documento",
+                "palabra": "pagarles"
+              },
+              {
+                "texto": "Con el dinero de los nuevos",
+                "dibujo": "reloj",
+                "palabra": "plata",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Inventó él",
+              "ese truco?"
+            ],
+            "resalta": 1,
+            "insignia": "¿Tú qué crees?",
+            "dibujo": "balanza"
+          }
+        },
+        "c0-rondas": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 2,
+            "unidad": "rondas",
+            "rotulo": "de ¿mito o realidad?",
+            "dibujo": "balanza",
+            "en": 0.6
+          }
+        },
+        "c0-historia": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Sin consejos",
+              "de inversión"
+            ],
+            "resalta": 0,
+            "insignia": "Aquí solo hay historia",
+            "dibujo": "pluma",
+            "palabra_dibujo": "historia"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "Boston, mil novecientos veinte. Miles de personas le entregan sus ahorros a un hombre que promete un cincuenta por ciento de ganancia en cuarenta y cinco días."
+          "escena": "c0-boston",
+          "texto": "Boston, mil novecientos veinte. Miles de personas le entregan sus ahorros a un hombre que promete un cincuenta por ciento de ganancia en cuarenta y cinco días.",
+          "cortes": [
+            {
+              "escena": "c0-promesa",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f2",
-          "texto": "Se llama Charles Ponzi, y hoy su apellido nombra una estafa: pagarles a los primeros con la plata de los que llegan después."
+          "escena": "c0-ponzi",
+          "texto": "Se llama Charles Ponzi, y hoy su apellido nombra una estafa: pagarles a los primeros con la plata de los que llegan después.",
+          "cortes": [
+            {
+              "escena": "c0-truco",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f3",
+          "escena": "c0-pregunta",
           "texto": "¿Pero fue él quien inventó ese truco? ¿Tú qué crees?",
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f4",
-          "texto": "Hoy lo ponemos a prueba en dos rondas. Y una aclaración: aquí no hay consejos de inversión, solo historia."
+          "escena": "c0-rondas",
+          "texto": "Hoy lo ponemos a prueba en dos rondas. Y una aclaración: aquí no hay consejos de inversión, solo historia.",
+          "cortes": [
+            {
+              "escena": "c0-historia",
+              "palabra": 11
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "Lo que vio en Montreal",
-      "escenas": {},
+      "escenas": {
+        "c1-llegada": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "De Italia a",
+              "Estados Unidos"
+            ],
+            "resalta": 1,
+            "insignia": "1903",
+            "dibujo": "barco",
+            "palabra_dibujo": "llegó"
+          }
+        },
+        "c1-bolsillo": {
+          "plantilla": "cifra",
+          "datos": {
+            "moneda": "US$",
+            "valor": 2.5,
+            "decimales": 2,
+            "rotulo": "era todo lo que traía",
+            "en": 0.2
+          }
+        },
+        "c1-montreal": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "ponzi",
+              "expresion": "neutral",
+              "rol": "Empleado de banco en Montreal"
+            },
+            "derecha": {
+              "personaje": "zarossi",
+              "expresion": "astuto",
+              "pose": "senalar"
+            }
+          }
+        },
+        "c1-secreto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿El secreto?",
+              "El dinero de los",
+              "clientes nuevos"
+            ],
+            "resalta": 2,
+            "insignia": "Guarda este detalle",
+            "dibujo": "documento",
+            "palabra_dibujo": "Guarda"
+          }
+        },
+        "c1-quiebra": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Montreal, 1908",
+            "fichas": [
+              {
+                "texto": "El banco quiebra",
+                "dibujo": "derrumbe",
+                "palabra": "quebró"
+              },
+              {
+                "texto": "Preso: falsificó un cheque",
+                "dibujo": "pluma",
+                "palabra": "preso",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-atlanta": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 2,
+            "unidad": "años",
+            "rotulo": "en Atlanta, por contrabando de inmigrantes",
+            "dibujo": "reloj",
+            "en": 0.4
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
-          "texto": "Ponzi llegó a Estados Unidos desde Italia en mil novecientos tres, con dos dólares y cincuenta centavos en el bolsillo."
+          "escena": "c1-llegada",
+          "texto": "Ponzi llegó a Estados Unidos desde Italia en mil novecientos tres, con dos dólares y cincuenta centavos en el bolsillo.",
+          "cortes": [
+            {
+              "escena": "c1-bolsillo",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f6",
+          "escena": "c1-montreal",
           "texto": "Años después trabajó en Montreal, en un banco italiano que pagaba intereses muy altos."
         },
         {
           "id": "f7",
+          "escena": "c1-secreto",
           "texto": "¿El secreto? Salían del dinero de los clientes nuevos. Guarda este detalle."
         },
         {
           "id": "f8",
-          "texto": "El banco quebró, y Ponzi terminó preso en Canadá por falsificar un cheque. Luego pasó dos años en una cárcel de Atlanta por meter inmigrantes de contrabando."
+          "escena": "c1-quiebra",
+          "texto": "El banco quebró, y Ponzi terminó preso en Canadá por falsificar un cheque. Luego pasó dos años en una cárcel de Atlanta por meter inmigrantes de contrabando.",
+          "cortes": [
+            {
+              "escena": "c1-atlanta",
+              "palabra": 13
+            }
+          ]
         }
       ]
     },
     {
       "id": "c2",
       "titulo": "Un cupón de un centavo",
-      "escenas": {},
+      "escenas": {
+        "c2-carta": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:IRC-Image009.jpg",
+            "pie": "Cupón de respuesta internacional (modelo Roma)",
+            "insignia": "Boston, 1919",
+            "titulo": "Una carta de España",
+            "texto": "Traía un cupón de respuesta internacional",
+            "lado": "izquierda",
+            "marca": {
+              "x": 0.5,
+              "y": 0.45,
+              "r": 0.28,
+              "palabra": "internacional"
+            },
+            "palabras": {
+              "foto": 0,
+              "titulo": "España",
+              "texto": "cupón"
+            }
+          }
+        },
+        "c2-correo": {
+          "plantilla": "vehiculo",
+          "datos": {
+            "tipo": "barco",
+            "anio": "1919",
+            "rotulo": "La respuesta, pagada",
+            "detalle": "El cupón cubría la estampilla de vuelta",
+            "palabras": {
+              "anio": "real",
+              "entra": 0,
+              "rotulo": "pagarle",
+              "detalle": "estampilla"
+            }
+          }
+        },
+        "c2-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Adivina antes",
+              "de que lo diga"
+            ],
+            "resalta": 1,
+            "insignia": "Piénsalo un momento",
+            "dibujo": "reloj",
+            "palabra_dibujo": "Adivina"
+          }
+        },
+        "c2-espana": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "En España, más o menos",
+            "valor": 1,
+            "unidad": "centavo",
+            "rotulo": "¿Y en Estados Unidos?",
+            "palabra_rotulo": "Estados",
+            "en": 0.3
+          }
+        },
+        "c2-seis": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una estampilla",
+              "de seis centavos"
+            ],
+            "resalta": 1,
+            "insignia": "En España: un centavo",
+            "calendario": {
+              "arriba": "Valor",
+              "numero": "6",
+              "abajo": "centavos",
+              "lado": "derecha",
+              "palabra": "seis"
+            }
+          }
+        },
+        "c2-negocio": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El negocio que vio",
+            "fichas": [
+              {
+                "texto": "Comprar barato en Europa",
+                "dibujo": "barco",
+                "palabra": "baratos"
+              },
+              {
+                "texto": "Cambiar en Estados Unidos",
+                "dibujo": "documento",
+                "palabra": "cambiarlos",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-promesa": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "La promesa de Ponzi",
+            "cifras": [
+              {
+                "valor": 50,
+                "unidad": "%",
+                "rotulo": "en 45 días",
+                "en": 1.3
+              },
+              {
+                "valor": 100,
+                "unidad": "%",
+                "rotulo": "en 90 días",
+                "palabra": "doble",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-ronda1": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Primera ronda",
+              "Los cupones",
+              "eran puro cuento"
+            ],
+            "resalta": 2,
+            "insignia": "Mito o realidad",
+            "dibujo": "documento"
+          }
+        },
+        "c2-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Los cupones eran puro cuento",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "balanza",
+                "palabra": "Mito"
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "documento",
+                "palabra": "realidad"
+              }
+            ]
+          }
+        },
+        "c2-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Mito,",
+              "pero con trampa"
+            ],
+            "resalta": 1,
+            "insignia": "Cupones y precios: reales",
+            "dibujo": "balanza",
+            "palabra_dibujo": "reales"
+          }
+        },
+        "c2-pantalla": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "ponzi",
+            "expresion": "astuto",
+            "pose": "pensar",
+            "anios": "1882-1949",
+            "rol": "Admitió que los cupones eran una pantalla",
+            "palabra_rol": "admitió"
+          }
+        },
+        "c2-eco-montreal": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "zarossi",
+              "expresion": "astuto"
+            },
+            "derecha": {
+              "personaje": "ponzi",
+              "expresion": "pensativo",
+              "pose": "jarras",
+              "rol": "Ya había visto el truco"
+            }
+          }
+        },
+        "c2-funciono": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Y funcionó",
+              "Febrero de 1920"
+            ],
+            "resalta": 1,
+            "dibujo": "calendario",
+            "palabra_dibujo": "febrero"
+          }
+        },
+        "c2-pregunta-junio": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que le entró en 1920",
+            "fichas": [
+              {
+                "texto": "Febrero: 5.000 dólares",
+                "dibujo": "calendario",
+                "palabra": "cinco"
+              },
+              {
+                "texto": "Junio: ¿cuánto?",
+                "dibujo": "reloj",
+                "palabra": "junio",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-salto": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Lo que le entró en 1920",
+            "cifras": [
+              {
+                "valor": 5000,
+                "unidad": "dólares",
+                "rotulo": "Febrero",
+                "en": 0.1
+              },
+              {
+                "valor": 2500000,
+                "unidad": "dólares",
+                "rotulo": "Junio",
+                "en": 0.5,
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-al-dia": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "250.000 dólares",
+              "al día"
+            ],
+            "resalta": 0,
+            "insignia": "Julio, según el Boston Post",
+            "dibujo": "documento",
+            "palabra_dibujo": "recibía"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f9",
+          "escena": "c2-carta",
           "texto": "En mil novecientos diecinueve, ya en Boston, le llegó una carta de España con un cupón de respuesta internacional."
         },
         {
           "id": "f10",
+          "escena": "c2-correo",
           "texto": "Ese cupón era real: servía para pagarle a alguien en otro país la estampilla de la respuesta."
         },
         {
           "id": "f11",
+          "escena": "c2-adivina",
           "texto": "Adivina antes de que lo diga: si en España costaba más o menos un centavo de dólar, ¿por cuánto se cambiaba en Estados Unidos?",
+          "cortes": [
+            {
+              "escena": "c2-espana",
+              "palabra": 13
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f12",
+          "escena": "c2-seis",
           "texto": "Por una estampilla de seis centavos. Ahí vio Ponzi su negocio: comprar cupones baratos en Europa y cambiarlos en Estados Unidos.",
+          "cortes": [
+            {
+              "escena": "c2-negocio",
+              "palabra": 11
+            }
+          ],
           "interaccion": "revela-cifra"
         },
         {
           "id": "f13",
+          "escena": "c2-promesa",
           "texto": "Fundó una empresa y prometió un cincuenta por ciento en cuarenta y cinco días, o el doble en noventa."
         },
         {
           "id": "f14",
+          "escena": "c2-ronda1",
           "texto": "Primera ronda: los cupones de Ponzi eran puro cuento. ¿Mito o realidad?",
+          "cortes": [
+            {
+              "escena": "c2-opciones",
+              "palabra": 9
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f15",
-          "texto": "Mito, pero con trampa. Los cupones y la diferencia de precio eran reales. Lo falso era el negocio: Ponzi admitió después que los cupones eran una pantalla."
+          "escena": "c2-veredicto",
+          "texto": "Mito, pero con trampa. Los cupones y la diferencia de precio eran reales. Lo falso era el negocio: Ponzi admitió después que los cupones eran una pantalla.",
+          "cortes": [
+            {
+              "escena": "c2-pantalla",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f16",
+          "escena": "c2-eco-montreal",
           "texto": "En realidad hacía lo que vio en Montreal: pagarles a los primeros con el dinero de los que llegaban después."
         },
         {
           "id": "f17",
+          "escena": "c2-funciono",
           "texto": "Y funcionó. En febrero de mil novecientos veinte le entraron unos cinco mil dólares. ¿Cuánto crees que le entró en junio?",
+          "cortes": [
+            {
+              "escena": "c2-pregunta-junio",
+              "palabra": 10
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f18",
+          "escena": "c2-salto",
           "texto": "Unos dos millones y medio. Y en julio, según el Boston Post, recibía doscientos cincuenta mil dólares al día.",
+          "cortes": [
+            {
+              "escena": "c2-al-dia",
+              "palabra": 12
+            }
+          ],
           "interaccion": "revela-cifra"
         }
       ]
@@ -426,136 +936,906 @@
     {
       "id": "c3",
       "titulo": "La cuenta que no daba",
-      "escenas": {},
+      "escenas": {
+        "c3-barron": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:C.W. Barron, Editor, Wall St. Journal LOC npcc.05462.jpg",
+            "pie": "Clarence W. Barron (1921)",
+            "insignia": "Julio de 1920",
+            "titulo": "Clarence Barron",
+            "texto": "Periodista experto en finanzas",
+            "lado": "izquierda",
+            "palabras": {
+              "foto": "Clarence",
+              "titulo": "Barron",
+              "texto": "experto"
+            }
+          }
+        },
+        "c3-cuenta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La cuenta",
+              "de Barron"
+            ],
+            "resalta": 1,
+            "insignia": "Cupones necesarios y cupones que había",
+            "dibujo": "balanza",
+            "palabra_dibujo": "cuenta"
+          }
+        },
+        "c3-muchisimos": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "Habría necesitado",
+            "cifra": "Muchísimos más",
+            "rotulo": "cupones de los que había en el mundo",
+            "dibujo": "documento"
+          }
+        },
+        "c3-debia": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El principio del fin",
+            "fichas": [
+              {
+                "texto": "Todos pedían su dinero",
+                "dibujo": "derrumbe",
+                "palabra": "corrió"
+              },
+              {
+                "texto": "Debía más de 7 millones",
+                "dibujo": "documento",
+                "palabra": "siete",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-preso": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Charles Ponzi mug shot.jpg",
+            "pie": "Ficha policial de Ponzi (años veinte)",
+            "insignia": "Agosto de 1920",
+            "titulo": "Lo que escondía",
+            "texto": "Ya había estado preso en Canadá",
+            "lado": "derecha",
+            "palabras": {
+              "foto": "Post",
+              "titulo": "escondía",
+              "texto": "preso"
+            }
+          }
+        },
+        "c3-entrega": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Ponzi se entregó",
+              "a las autoridades",
+              "federales"
+            ],
+            "resalta": 2,
+            "insignia": "Ese mismo mes",
+            "dibujo": "documento"
+          }
+        },
+        "c3-quince": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "En unos ocho meses",
+            "moneda": "US$",
+            "valor": 15,
+            "unidad": "millones",
+            "rotulo": "de miles de personas",
+            "dibujo": "reloj",
+            "en": 0.9
+          }
+        },
+        "c3-pulitzer": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Pulitzer",
+              "de 1921"
+            ],
+            "resalta": 0,
+            "insignia": "Servicio Público: The Boston Post",
+            "dibujo": "pluma",
+            "palabra_dibujo": "Pulitzer"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f19",
+          "escena": "c3-barron",
           "texto": "Pero en julio de mil novecientos veinte, el Boston Post consultó a Clarence Barron, un periodista experto en finanzas."
         },
         {
           "id": "f20",
-          "texto": "Barron hizo la cuenta: para mover tanto dinero, Ponzi habría necesitado muchísimos más cupones de los que había en el mundo."
+          "escena": "c3-cuenta",
+          "texto": "Barron hizo la cuenta: para mover tanto dinero, Ponzi habría necesitado muchísimos más cupones de los que había en el mundo.",
+          "cortes": [
+            {
+              "escena": "c3-muchisimos",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f21",
+          "escena": "c3-debia",
           "texto": "La gente corrió a pedir su dinero. Y una auditoría encontró que debía más de siete millones de dólares."
         },
         {
           "id": "f22",
-          "texto": "En agosto, el Post publicó lo que él escondía: ya había estado preso en Canadá. Ese mismo mes, Ponzi se entregó a las autoridades federales."
+          "escena": "c3-preso",
+          "texto": "En agosto, el Post publicó lo que él escondía: ya había estado preso en Canadá. Ese mismo mes, Ponzi se entregó a las autoridades federales.",
+          "cortes": [
+            {
+              "escena": "c3-entrega",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f23",
-          "texto": "En unos ocho meses recibió unos quince millones de dólares de miles de personas. Y el Boston Post ganó el Pulitzer de mil novecientos veintiuno por destaparlo."
+          "escena": "c3-quince",
+          "texto": "En unos ocho meses recibió unos quince millones de dólares de miles de personas. Y el Boston Post ganó el Pulitzer de mil novecientos veintiuno por destaparlo.",
+          "cortes": [
+            {
+              "escena": "c3-pulitzer",
+              "palabra": 14
+            }
+          ]
         }
       ]
     },
     {
       "id": "c4",
       "titulo": "Lo que dijeron los jueces",
-      "escenas": {},
+      "escenas": {
+        "c4-condenas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Las condenas,",
+              "según los jueces"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "tribunales"
+          }
+        },
+        "c4-federal": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Tribunal federal, noviembre de 1920",
+            "fichas": [
+              {
+                "texto": "Culpable: fraude postal",
+                "dibujo": "documento",
+                "palabra": "culpable"
+              },
+              {
+                "texto": "Condena: cinco años",
+                "dibujo": "calendario",
+                "palabra": "dieron",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-hurto": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "ponzi",
+            "anios": "Massachusetts",
+            "rol": "Acusado de hurto; alegó no poder ser juzgado",
+            "pose": "senalar",
+            "expresion": "astuto",
+            "palabra_anios": "Massachusetts",
+            "palabra_rol": "hurto,"
+          }
+        },
+        "c4-corte": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "ponzi",
+              "rol": "Alegó que no podían juzgarlo",
+              "expresion": "astuto"
+            },
+            "derecha": {
+              "personaje": "taft",
+              "rol": "Presidente de la Corte Suprema",
+              "bandera": "eeuu",
+              "palabra_bandera": "Unidos"
+            }
+          }
+        },
+        "c4-santuario": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "La penitenciaría no es un santuario",
+            "autor": "Corte Suprema de EE. UU.",
+            "fuente": "Ponzi v. Fessenden, 1922 (cita; traducción)"
+          }
+        },
+        "c4-siete-nueve": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "7 a 9",
+            "unidad": "años",
+            "rotulo": "Condena de Massachusetts",
+            "dibujo": "documento",
+            "contar": false
+          }
+        },
+        "c4-florida": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Florida: terrenos",
+              "que eran pantanos"
+            ],
+            "resalta": 1,
+            "dibujo": "lluvia",
+            "palabra_dibujo": "pantanos"
+          }
+        },
+        "c4-linea": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Del tribunal a la deportación",
+            "actual": 2,
+            "palabra_actual": "deportaron",
+            "hitos": [
+              {
+                "anio": "1920",
+                "texto": "Culpable de fraude postal: cinco años"
+              },
+              {
+                "anio": "1922",
+                "texto": "La Corte Suprema falla en su contra"
+              },
+              {
+                "anio": "1934",
+                "texto": "Lo deportan a Italia"
+              }
+            ]
+          }
+        },
+        "c4-murio": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Murió en 1949,",
+              "en Río de Janeiro"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Ene",
+              "numero": "18",
+              "abajo": "1949",
+              "lado": "derecha",
+              "palabra": "Murió"
+            }
+          }
+        },
+        "c4-setenta-cinco": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 75,
+            "moneda": "US$",
+            "rotulo": "Lo que dejó al morir",
+            "dibujo": "documento"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f24",
-          "texto": "Ahora, las condenas, como las fijaron los tribunales. En noviembre de mil novecientos veinte, Ponzi se declaró culpable de un cargo de fraude postal y le dieron cinco años."
+          "escena": "c4-condenas",
+          "texto": "Ahora, las condenas, como las fijaron los tribunales. En noviembre de mil novecientos veinte, Ponzi se declaró culpable de un cargo de fraude postal y le dieron cinco años.",
+          "cortes": [
+            {
+              "escena": "c4-federal",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f25",
+          "escena": "c4-hurto",
           "texto": "Massachusetts también lo acusaba, de hurto, y él alegó que no podían juzgarlo mientras pagaba esa pena."
         },
         {
           "id": "f26",
-          "texto": "La Corte Suprema de Estados Unidos falló contra él en mil novecientos veintidós, citando a otro tribunal: la penitenciaría no es un santuario."
+          "escena": "c4-corte",
+          "texto": "La Corte Suprema de Estados Unidos falló contra él en mil novecientos veintidós, citando a otro tribunal: la penitenciaría no es un santuario.",
+          "cortes": [
+            {
+              "escena": "c4-santuario",
+              "palabra": 16
+            }
+          ],
+          "pausa_despues": 1.3
         },
         {
           "id": "f27",
-          "texto": "Massachusetts lo condenó a entre siete y nueve años. Libre bajo fianza, se fue a Florida a vender terrenos que eran pantanos, y también allí lo condenaron."
+          "escena": "c4-siete-nueve",
+          "texto": "Massachusetts lo condenó a entre siete y nueve años. Libre bajo fianza, se fue a Florida a vender terrenos que eran pantanos, y también allí lo condenaron.",
+          "cortes": [
+            {
+              "escena": "c4-florida",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f28",
+          "escena": "c4-linea",
           "texto": "En mil novecientos treinta y cuatro, al salir de la cárcel, lo deportaron a Italia."
         },
         {
           "id": "f29",
-          "texto": "Murió en mil novecientos cuarenta y nueve, en un hospital de caridad de Río de Janeiro. Dejó setenta y cinco dólares."
+          "escena": "c4-murio",
+          "texto": "Murió en mil novecientos cuarenta y nueve, en un hospital de caridad de Río de Janeiro. Dejó setenta y cinco dólares.",
+          "cortes": [
+            {
+              "escena": "c4-setenta-cinco",
+              "palabra": 15
+            }
+          ]
         }
       ]
     },
     {
       "id": "c5",
       "titulo": "Antes de Ponzi",
-      "escenas": {},
+      "escenas": {
+        "c5-segunda": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Segunda ronda,",
+              "la grande"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "grande"
+          }
+        },
+        "c5-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Ponzi inventó la estafa",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "balanza",
+                "palabra": "¿Mito"
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "documento",
+                "palabra": "realidad"
+              }
+            ]
+          }
+        },
+        "c5-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La respuesta:",
+              "mito"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "Mito"
+          }
+        },
+        "c5-mil-ochocientos": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1879",
+            "rotulo": "Ponzi nacería tres años después",
+            "dibujo": "calendario",
+            "contar": false
+          }
+        },
+        "c5-howe": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "howe",
+            "anios": "Hacia 1879",
+            "rol": "Abrió el Ladies' Deposit",
+            "expresion": "astuto"
+          }
+        },
+        "c5-deposit": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Ladies' Deposit, Boston",
+            "fichas": [
+              {
+                "texto": "Solo para mujeres",
+                "dibujo": "documento",
+                "palabra": "mujeres"
+              },
+              {
+                "texto": "8 % de interés al mes",
+                "dibujo": "reloj",
+                "palabra": "ocho",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-clientas": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "howe",
+              "rol": "Pagaba los intereses",
+              "expresion": "astuto"
+            },
+            "derecha": {
+              "personaje": "inversionista",
+              "nombre": "Una clienta nueva",
+              "rol": "Su depósito paga a las otras"
+            }
+          }
+        },
+        "c5-reunio": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Lo que reunió Sarah Howe",
+            "cifras": [
+              {
+                "valor": 500000,
+                "moneda": "US$",
+                "antes": "unos",
+                "rotulo": "depositados",
+                "palabra": "quinientos",
+                "resalta": true
+              },
+              {
+                "valor": 1200,
+                "antes": "unas",
+                "unidad": "mujeres",
+                "rotulo": "depositantes",
+                "palabra": "doscientas"
+              }
+            ]
+          }
+        },
+        "c5-prensa": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "La caída del Ladies' Deposit",
+            "actual": 1,
+            "palabra_actual": "desenmascaró",
+            "hitos": [
+              {
+                "anio": "1879",
+                "texto": "Abre el Ladies' Deposit"
+              },
+              {
+                "anio": "1880",
+                "texto": "El Boston Daily Advertiser la desenmascara",
+                "palabra": "ochenta,"
+              },
+              {
+                "anio": "1884",
+                "texto": "Abre otro banco con el mismo modelo"
+              }
+            ]
+          }
+        },
+        "c5-condena": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Después de 1880",
+            "fichas": [
+              {
+                "texto": "Condenada por fraude",
+                "dibujo": "documento",
+                "palabra": "fraude"
+              },
+              {
+                "texto": "Tres años presa",
+                "dibujo": "calendario",
+                "palabra": "tres"
+              },
+              {
+                "texto": "Vuelve a lo mismo",
+                "dibujo": "reloj",
+                "palabra": "volvió",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-montreal": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Montreal",
+                "palabra": "Montreal:"
+              },
+              {
+                "texto": "Ponzi mira",
+                "palabra": "vio"
+              },
+              {
+                "texto": "El truco",
+                "palabra": "truco"
+              }
+            ]
+          }
+        },
+        "c5-por-que": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Por qué el",
+              "nombre se lo",
+              "llevó él?"
+            ],
+            "resalta": 2,
+            "dibujo": "balanza",
+            "palabra_dibujo": "llevó"
+          }
+        },
+        "c5-quince": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "La pista: el tamaño del caso",
+            "cifras": [
+              {
+                "valor": 15000000,
+                "moneda": "US$",
+                "antes": "unos",
+                "rotulo": "Ponzi, 1920",
+                "en": 0.02,
+                "resalta": true
+              },
+              {
+                "valor": 500000,
+                "moneda": "US$",
+                "antes": "unos",
+                "rotulo": "Howe, 1879",
+                "palabra": "medio"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f30",
+          "escena": "c5-segunda",
           "texto": "Segunda ronda, la grande: Ponzi inventó la estafa que lleva su nombre. ¿Mito o realidad?",
+          "cortes": [
+            {
+              "escena": "c5-opciones",
+              "palabra": 12
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f31",
-          "texto": "Mito. Volvamos a Boston, pero a mil ochocientos setenta y nueve, cuando Ponzi ni siquiera había nacido."
+          "escena": "c5-veredicto",
+          "texto": "Mito. Volvamos a Boston, pero a mil ochocientos setenta y nueve, cuando Ponzi ni siquiera había nacido.",
+          "cortes": [
+            {
+              "escena": "c5-mil-ochocientos",
+              "palabra": 6
+            }
+          ]
         },
         {
           "id": "f32",
-          "texto": "Ese año, Sarah Howe ya tenía abierto el Ladies' Deposit, una especie de banco solo para mujeres que prometía un ocho por ciento de interés al mes."
+          "escena": "c5-howe",
+          "texto": "Ese año, Sarah Howe ya tenía abierto el Ladies' Deposit, una especie de banco solo para mujeres que prometía un ocho por ciento de interés al mes.",
+          "cortes": [
+            {
+              "escena": "c5-deposit",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f33",
-          "texto": "Los intereses salían del dinero de las clientas nuevas. Reunió unos quinientos mil dólares de unas mil doscientas mujeres."
+          "escena": "c5-clientas",
+          "texto": "Los intereses salían del dinero de las clientas nuevas. Reunió unos quinientos mil dólares de unas mil doscientas mujeres.",
+          "cortes": [
+            {
+              "escena": "c5-reunio",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f34",
-          "texto": "En mil ochocientos ochenta, el diario Boston Daily Advertiser la desenmascaró. La condenaron por fraude, pasó tres años presa y, al salir, volvió a lo mismo."
+          "escena": "c5-prensa",
+          "texto": "En mil ochocientos ochenta, el diario Boston Daily Advertiser la desenmascaró. La condenaron por fraude, pasó tres años presa y, al salir, volvió a lo mismo.",
+          "cortes": [
+            {
+              "escena": "c5-condena",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f35",
+          "escena": "c5-montreal",
           "texto": "Y recuerda el banco de Montreal: Ponzi también vio el truco funcionar antes de usarlo."
         },
         {
           "id": "f36",
-          "texto": "¿Por qué el nombre se lo llevó él? Hay una pista clara: su caso fue mucho más grande. Quince millones contra medio millón."
+          "escena": "c5-por-que",
+          "texto": "¿Por qué el nombre se lo llevó él? Hay una pista clara: su caso fue mucho más grande. Quince millones contra medio millón.",
+          "cortes": [
+            {
+              "escena": "c5-quince",
+              "palabra": 12
+            }
+          ]
         }
       ]
     },
     {
       "id": "c6",
       "titulo": "Cómo se reconoce",
-      "escenas": {},
+      "escenas": {
+        "c6-reguladores": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Cómo lo definen",
+              "los reguladores"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "reguladores"
+          }
+        },
+        "c6-nuevos-antiguos": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "inversionista",
+              "nombre": "Inversionista nuevo",
+              "rol": "Aporta dinero"
+            },
+            "derecha": {
+              "personaje": "inversionista",
+              "nombre": "Inversionista antiguo",
+              "rol": "Recibe el pago",
+              "peinado": "corto",
+              "pelo": "#2a211c",
+              "ropa": "#6a5a3a",
+              "expresion": "neutral"
+            }
+          }
+        },
+        "c6-senales": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Señales de alerta",
+            "fichas": [
+              {
+                "texto": "Ganancia alta garantizada",
+                "dibujo": "montana",
+                "palabra": "ganancia"
+              },
+              {
+                "texto": "Prisa para entrar ya",
+                "dibujo": "reloj",
+                "palabra": "prisa"
+              },
+              {
+                "texto": "Método que nadie revisa",
+                "dibujo": "documento",
+                "palabra": "método",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-repaso": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿En qué año",
+              "abrió Sarah Howe",
+              "su banco?"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "banco"
+          }
+        },
+        "c6-cadena": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "1879 Howe",
+                "palabra": "Hacia"
+              },
+              {
+                "texto": "1919 Cupón",
+                "palabra": "cupón,"
+              },
+              {
+                "texto": "1920 Caída",
+                "palabra": "caída"
+              }
+            ]
+          }
+        },
+        "c6-1934": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1934",
+            "rotulo": "Deportan a Ponzi a Italia",
+            "dibujo": "calendario",
+            "contar": false
+          }
+        },
+        "c6-comentar": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Cuéntanos en los comentarios",
+            "fichas": [
+              {
+                "texto": "Charles Ponzi",
+                "dibujo": "montana",
+                "palabra": "Ponzi"
+              },
+              {
+                "texto": "Sarah Howe",
+                "dibujo": "calendario",
+                "palabra": "Sarah"
+              }
+            ]
+          }
+        },
+        "c6-aviso": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Educativo",
+            "rotulo": "No es asesoría financiera",
+            "dibujo": "documento",
+            "contar": false
+          }
+        },
+        "c6-promesa-titulo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La promesa",
+              "de Ponzi"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "promesa"
+          }
+        },
+        "c6-promesa": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "En la promesa de Ponzi",
+            "fichas": [
+              {
+                "texto": "50 % en 45 días",
+                "dibujo": "reloj",
+                "palabra": "cincuenta"
+              },
+              {
+                "texto": "Negocio sin explicar",
+                "dibujo": "documento",
+                "palabra": "negocio",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-viejo": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "El truco, más viejo que su nombre",
+            "actual": 2,
+            "palabra_actual": "nombre",
+            "hitos": [
+              {
+                "anio": "1879",
+                "texto": "Sarah Howe y su Ladies' Deposit"
+              },
+              {
+                "anio": "1882",
+                "texto": "Nace Charles Ponzi"
+              },
+              {
+                "anio": "1920",
+                "texto": "Cae el esquema de Ponzi"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f37",
-          "texto": "Hoy, los reguladores de Estados Unidos lo describen así: un fraude que les paga a los inversionistas antiguos con el dinero de los nuevos."
+          "escena": "c6-reguladores",
+          "texto": "Hoy, los reguladores de Estados Unidos lo describen así: un fraude que les paga a los inversionistas antiguos con el dinero de los nuevos.",
+          "cortes": [
+            {
+              "escena": "c6-nuevos-antiguos",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f38",
+          "escena": "c6-senales",
           "texto": "Y repiten las señales de alerta: ganancia alta y garantizada, prisa para entrar ya y un método que nadie puede revisar."
         },
         {
           "id": "f39",
-          "texto": "La promesa de Ponzi tenía al menos dos: el cincuenta por ciento en cuarenta y cinco días y un negocio que se negaba a explicar."
+          "escena": "c6-promesa-titulo",
+          "texto": "La promesa de Ponzi tenía al menos dos: el cincuenta por ciento en cuarenta y cinco días y un negocio que se negaba a explicar.",
+          "cortes": [
+            {
+              "escena": "c6-promesa",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f40",
+          "escena": "c6-viejo",
           "texto": "La lección no es de inversiones, sino de historia: el truco es más viejo que su nombre."
         },
         {
           "id": "f41",
+          "escena": "c6-repaso",
           "texto": "Repaso en cadena: ¿en qué año abrió Sarah Howe su banco?",
           "interaccion": "repaso",
           "pausa_despues": 2.5
         },
         {
           "id": "f42",
-          "texto": "Hacia mil ochocientos setenta y nueve. El cupón, en mil novecientos diecinueve; la caída de Ponzi, en mil novecientos veinte, y su deportación, en mil novecientos treinta y cuatro."
+          "escena": "c6-cadena",
+          "texto": "Hacia mil ochocientos setenta y nueve. El cupón, en mil novecientos diecinueve; la caída de Ponzi, en mil novecientos veinte, y su deportación, en mil novecientos treinta y cuatro.",
+          "cortes": [
+            {
+              "escena": "c6-1934",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f43",
+          "escena": "c6-comentar",
           "texto": "Y ahora tú: ¿por qué la historia recuerda a Ponzi y no a Sarah Howe? Te leo en los comentarios.",
           "interaccion": "comentar"
         },
         {
           "id": "f44",
+          "escena": "c6-aviso",
           "texto": "Contenido educativo, no es asesoría financiera."
         }
       ]

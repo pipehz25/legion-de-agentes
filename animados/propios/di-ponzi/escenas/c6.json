@@ -1,119 +1,233 @@
 {
-  "capitulo": "c6",
-  "escenas": {
-    "c6-reguladores": {
-      "plantilla": "titular",
-      "datos": {
-        "lineas": ["Cómo lo definen", "los reguladores"],
-        "resalta": 1,
-        "dibujo": "documento",
-        "palabra_dibujo": "reguladores"
-      }
-    },
-    "c6-nuevos-antiguos": {
-      "plantilla": "dos-personajes",
-      "datos": {
-        "izquierda": { "personaje": "inversionista", "nombre": "Inversionista nuevo", "rol": "Aporta dinero" },
-        "derecha": { "personaje": "inversionista", "nombre": "Inversionista antiguo", "rol": "Recibe el pago", "peinado": "corto", "pelo": "#2a211c", "ropa": "#6a5a3a", "expresion": "neutral" }
-      }
-    },
-    "c6-senales": {
-      "plantilla": "fichas",
-      "datos": {
-        "titulo": "Señales de alerta",
-        "fichas": [
-          { "texto": "Ganancia alta garantizada", "dibujo": "montana", "palabra": "ganancia" },
-          { "texto": "Prisa para entrar ya", "dibujo": "reloj", "palabra": "prisa" },
-          { "texto": "Método que nadie revisa", "dibujo": "documento", "palabra": "método", "resalta": true }
-        ]
-      }
-    },
-    "c6-promesa": {
-      "plantilla": "cifra",
-      "datos": {
-        "titulo": "La promesa de Ponzi",
-        "cifras": [
-          { "valor": 50, "unidad": "%", "rotulo": "de ganancia", "palabra": "cincuenta", "resalta": true },
-          { "valor": 45, "unidad": "días", "rotulo": "para cobrarla", "palabra": "cuarenta" }
-        ]
-      }
-    },
-    "c6-secreto": {
-      "plantilla": "titular",
-      "datos": {
-        "lineas": ["Un negocio que", "no explicaba"],
-        "resalta": 1,
-        "dibujo": "documento",
-        "palabra_dibujo": "negaba"
-      }
-    },
-    "c6-viejo": {
-      "plantilla": "recorte",
-      "datos": {
-        "foto": "File:Ladies' Deposit Company arraigned.jpg",
-        "pie": "Titular de prensa sobre Sarah Howe, 1880",
-        "insignia": "Boston, 1880",
-        "titulo": "Más viejo que su nombre",
-        "texto": "El Ladies' Deposit llegó a los tribunales cuando Ponzi aún no había nacido",
-        "palabras": { "foto": "lección", "titulo": "viejo", "texto": "nombre" }
-      }
-    },
-    "c6-repaso": {
-      "plantilla": "titular",
-      "datos": {
-        "lineas": ["¿En qué año", "abrió Sarah Howe", "su banco?"],
-        "resalta": 2,
-        "dibujo": "reloj",
-        "palabra_dibujo": "banco"
-      }
-    },
-    "c6-cadena": {
-      "plantilla": "cadena",
-      "datos": {
-        "eslabones": [
-          { "texto": "1879 Howe", "palabra": "Hacia" },
-          { "texto": "1919 Cupón", "palabra": "cupón," },
-          { "texto": "1920 Caída", "palabra": "caída" }
-        ]
-      }
-    },
-    "c6-1934": {
-      "plantilla": "cifra",
-      "datos": {
-        "cifra": "1934",
-        "rotulo": "Deportan a Ponzi a Italia",
-        "dibujo": "calendario",
-        "contar": false
-      }
-    },
-    "c6-comentar": {
-      "plantilla": "fichas",
-      "datos": {
-        "titulo": "Cuéntanos en los comentarios",
-        "fichas": [
-          { "texto": "Charles Ponzi", "dibujo": "pluma", "palabra": "Ponzi" },
-          { "texto": "Sarah Howe", "dibujo": "documento", "palabra": "Sarah" }
-        ]
-      }
-    },
-    "c6-aviso": {
-      "plantilla": "cifra",
-      "datos": {
-        "cifra": "Educativo",
-        "rotulo": "No es asesoría financiera",
-        "dibujo": "documento",
-        "contar": false
-      }
-    }
-  },
-  "frases": [
-    { "id": "f37", "escena": "c6-reguladores", "cortes": [{ "escena": "c6-nuevos-antiguos", "palabra": 9 }] },
-    { "id": "f38", "escena": "c6-senales" },
-    { "id": "f39", "escena": "c6-promesa", "cortes": [{ "escena": "c6-secreto", "palabra": 17 }] },
-    { "id": "f40", "escena": "c6-viejo" },
-    { "id": "f41", "escena": "c6-repaso" },
-    { "id": "f42", "escena": "c6-cadena", "cortes": [{ "escena": "c6-1934", "palabra": 21 }] },
-    { "id": "f43", "escena": "c6-comentar" },
-    { "id": "f44", "escena": "c6-aviso" }
-  ]
+    "capitulo":  "c6",
+    "escenas":  {
+                    "c6-reguladores":  {
+                                           "plantilla":  "titular",
+                                           "datos":  {
+                                                         "lineas":  [
+                                                                        "Cómo lo definen",
+                                                                        "los reguladores"
+                                                                    ],
+                                                         "resalta":  1,
+                                                         "dibujo":  "documento",
+                                                         "palabra_dibujo":  "reguladores"
+                                                     }
+                                       },
+                    "c6-nuevos-antiguos":  {
+                                               "plantilla":  "dos-personajes",
+                                               "datos":  {
+                                                             "izquierda":  {
+                                                                               "personaje":  "inversionista",
+                                                                               "nombre":  "Inversionista nuevo",
+                                                                               "rol":  "Aporta dinero"
+                                                                           },
+                                                             "derecha":  {
+                                                                             "personaje":  "inversionista",
+                                                                             "nombre":  "Inversionista antiguo",
+                                                                             "rol":  "Recibe el pago",
+                                                                             "peinado":  "corto",
+                                                                             "pelo":  "#2a211c",
+                                                                             "ropa":  "#6a5a3a",
+                                                                             "expresion":  "neutral"
+                                                                         }
+                                                         }
+                                           },
+                    "c6-senales":  {
+                                       "plantilla":  "fichas",
+                                       "datos":  {
+                                                     "titulo":  "Señales de alerta",
+                                                     "fichas":  [
+                                                                    {
+                                                                        "texto":  "Ganancia alta garantizada",
+                                                                        "dibujo":  "montana",
+                                                                        "palabra":  "ganancia"
+                                                                    },
+                                                                    {
+                                                                        "texto":  "Prisa para entrar ya",
+                                                                        "dibujo":  "reloj",
+                                                                        "palabra":  "prisa"
+                                                                    },
+                                                                    {
+                                                                        "texto":  "Método que nadie revisa",
+                                                                        "dibujo":  "documento",
+                                                                        "palabra":  "método",
+                                                                        "resalta":  true
+                                                                    }
+                                                                ]
+                                                 }
+                                   },
+                    "c6-repaso":  {
+                                      "plantilla":  "titular",
+                                      "datos":  {
+                                                    "lineas":  [
+                                                                   "¿En qué año",
+                                                                   "abrió Sarah Howe",
+                                                                   "su banco?"
+                                                               ],
+                                                    "resalta":  2,
+                                                    "dibujo":  "reloj",
+                                                    "palabra_dibujo":  "banco"
+                                                }
+                                  },
+                    "c6-cadena":  {
+                                      "plantilla":  "cadena",
+                                      "datos":  {
+                                                    "eslabones":  [
+                                                                      {
+                                                                          "texto":  "1879 Howe",
+                                                                          "palabra":  "Hacia"
+                                                                      },
+                                                                      {
+                                                                          "texto":  "1919 Cupón",
+                                                                          "palabra":  "cupón,"
+                                                                      },
+                                                                      {
+                                                                          "texto":  "1920 Caída",
+                                                                          "palabra":  "caída"
+                                                                      }
+                                                                  ]
+                                                }
+                                  },
+                    "c6-1934":  {
+                                    "plantilla":  "cifra",
+                                    "datos":  {
+                                                  "cifra":  "1934",
+                                                  "rotulo":  "Deportan a Ponzi a Italia",
+                                                  "dibujo":  "calendario",
+                                                  "contar":  false
+                                              }
+                                },
+                    "c6-comentar":  {
+                                        "plantilla":  "fichas",
+                                        "datos":  {
+                                                      "titulo":  "Cuéntanos en los comentarios",
+                                                      "fichas":  [
+                                                                     {
+                                                                         "texto":  "Charles Ponzi",
+                                                                         "dibujo":  "montana",
+                                                                         "palabra":  "Ponzi"
+                                                                     },
+                                                                     {
+                                                                         "texto":  "Sarah Howe",
+                                                                         "dibujo":  "calendario",
+                                                                         "palabra":  "Sarah"
+                                                                     }
+                                                                 ]
+                                                  }
+                                    },
+                    "c6-aviso":  {
+                                     "plantilla":  "cifra",
+                                     "datos":  {
+                                                   "cifra":  "Educativo",
+                                                   "rotulo":  "No es asesoría financiera",
+                                                   "dibujo":  "documento",
+                                                   "contar":  false
+                                               }
+                                 },
+                    "c6-promesa-titulo":  {
+                                              "plantilla":  "titular",
+                                              "datos":  {
+                                                            "lineas":  [
+                                                                           "La promesa",
+                                                                           "de Ponzi"
+                                                                       ],
+                                                            "resalta":  1,
+                                                            "dibujo":  "documento",
+                                                            "palabra_dibujo":  "promesa"
+                                                        }
+                                          },
+                    "c6-promesa":  {
+                                       "plantilla":  "fichas",
+                                       "datos":  {
+                                                     "titulo":  "En la promesa de Ponzi",
+                                                     "fichas":  [
+                                                                    {
+                                                                        "texto":  "50 % en 45 días",
+                                                                        "dibujo":  "reloj",
+                                                                        "palabra":  "cincuenta"
+                                                                    },
+                                                                    {
+                                                                        "texto":  "Negocio sin explicar",
+                                                                        "dibujo":  "documento",
+                                                                        "palabra":  "negocio",
+                                                                        "resalta":  true
+                                                                    }
+                                                                ]
+                                                 }
+                                   },
+                    "c6-viejo":  {
+                                     "plantilla":  "linea-tiempo",
+                                     "datos":  {
+                                                   "titulo":  "El truco, más viejo que su nombre",
+                                                   "actual":  2,
+                                                   "palabra_actual":  "nombre",
+                                                   "hitos":  [
+                                                                 {
+                                                                     "anio":  "1879",
+                                                                     "texto":  "Sarah Howe y su Ladies\u0027 Deposit"
+                                                                 },
+                                                                 {
+                                                                     "anio":  "1882",
+                                                                     "texto":  "Nace Charles Ponzi"
+                                                                 },
+                                                                 {
+                                                                     "anio":  "1920",
+                                                                     "texto":  "Cae el esquema de Ponzi"
+                                                                 }
+                                                             ]
+                                               }
+                                 }
+                },
+    "frases":  [
+                   {
+                       "id":  "f37",
+                       "escena":  "c6-reguladores",
+                       "cortes":  [
+                                      {
+                                          "escena":  "c6-nuevos-antiguos",
+                                          "palabra":  9
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "f38",
+                       "escena":  "c6-senales"
+                   },
+                   {
+                       "id":  "f39",
+                       "escena":  "c6-promesa-titulo",
+                       "cortes":  [
+                                      {
+                                          "escena":  "c6-promesa",
+                                          "palabra":  8
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "f40",
+                       "escena":  "c6-viejo"
+                   },
+                   {
+                       "id":  "f41",
+                       "escena":  "c6-repaso"
+                   },
+                   {
+                       "id":  "f42",
+                       "escena":  "c6-cadena",
+                       "cortes":  [
+                                      {
+                                          "escena":  "c6-1934",
+                                          "palabra":  21
+                                      }
+                                  ]
+                   },
+                   {
+                       "id":  "f43",
+                       "escena":  "c6-comentar"
+                   },
+                   {
+                       "id":  "f44",
+                       "escena":  "c6-aviso"
+                   }
+               ]
 }
