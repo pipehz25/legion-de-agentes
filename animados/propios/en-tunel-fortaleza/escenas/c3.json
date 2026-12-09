@@ -1,0 +1,206 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-lados": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "La bóveda",
+        "lineas": ["Protegida por", "todos lados,", "menos uno"],
+        "resalta": 2,
+        "dibujo": "balanza",
+        "palabra_dibujo": "bóveda"
+      }
+    },
+    "c3-ruta": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "De la casa al banco",
+        "sub": "Un túnel por debajo de la avenida",
+        "lugares": [
+          { "texto": "La casa alquilada", "dibujo": "casa", "x": 0.24, "y": 0.74, "palabra": "casa" },
+          { "texto": "El banco", "dibujo": "banco", "x": 0.68, "y": 0.27, "palabra": "unos" }
+        ],
+        "ruta": { "de": 0, "a": 1, "estilo": "subterranea", "palabra": "túnel", "hasta": "avenida" },
+        "cifra": { "valor": 80, "unidad": "m", "antes": "unos", "rotulo": "de túnel" },
+        "marcas": [
+          { "tipo": "rotulo", "texto": "Avenida", "x": 0.3, "y": 0.5, "en": 0.5 }
+        ]
+      }
+    },
+    "c3-profundo": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 4,
+        "antes": "unos",
+        "unidad": "m",
+        "rotulo": "de profundidad",
+        "contar": true
+      }
+    },
+    "c3-corte": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "corte",
+        "titulo": "Bajo la avenida",
+        
+        "origen": { "texto": "La casa", "dibujo": "casa", "en": 0 },
+        "destino": { "texto": "El banco", "dibujo": "banco", "boveda": "La bóveda", "palabra": "bóveda" },
+        "tunel": { "estilo": "tunel", "texto": "El túnel", "palabra": "recta" },
+        "profundidad": { "valor": 4, "unidad": "m", "antes": "unos", "en": 0.1 },
+        "calle": { "texto": "La avenida", "carros": 2, "personas": 2 },
+        "cifra": { "valor": 80, "unidad": "m", "antes": "unos", "rotulo": "en línea casi recta" }
+      }
+    },
+    "c3-nomanual": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Nuestra regla",
+        "lineas": ["Se cuenta", "lo que pasó,", "no cómo repetirlo"],
+        "resalta": 2,
+        "dibujo": "documento",
+        "palabra_dibujo": "canal"
+      }
+    },
+    "c3-empleado": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "empleado",
+        "anios": "Banco Central",
+        "rol": "El banco miraba hacia adelante; ellos llegaron desde abajo",
+        "palabra_anios": "banco",
+        "palabra_rol": "adelante"
+      }
+    },
+    "c3-paciencia": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Lo más difícil del plan",
+        "fichas": [
+          { "texto": "No fue la fuerza", "dibujo": "balanza", "palabra": "fuerza" },
+          { "texto": "Fue la paciencia", "dibujo": "reloj", "palabra": "paciencia", "resalta": true }
+        ]
+      }
+    },
+    "c3-meses": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 3,
+        "antes": "unos",
+        "unidad": "meses",
+        "rotulo": "de trabajo sin que nada se notara",
+        "dibujo": "calendario"
+      }
+    },
+    "c3-rutina": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "corte",
+        "titulo": "Arriba, todo normal",
+        "sub": "El banco siguió funcionando",
+        "origen": { "texto": "La casa", "dibujo": "casa", "en": 0 },
+        "destino": { "texto": "El banco", "dibujo": "banco", "boveda": "La bóveda", "en": 0 },
+        "tunel": { "estilo": "discontinua", "palabra": "debajo" },
+        "calle": { "texto": "La avenida", "carros": 2, "personas": 3 }
+      }
+    },
+    "c3-adivina": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Adivina",
+        "lineas": ["¿Cuántas toneladas", "salieron por", "el túnel?"],
+        "resalta": 0,
+        "dibujo": "balanza",
+        "palabra_dibujo": "toneladas"
+      }
+    },
+    "c3-toneladas": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 3.5,
+        "decimales": 1,
+        "unidad": "toneladas",
+        "rotulo": "en billetes usados de R$ 50",
+        "dibujo": "balanza"
+      }
+    },
+    "c3-dicho": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Dicho de otro modo",
+        "fichas": [
+          { "texto": "Más de 3 millones", "dibujo": "documento", "palabra": "millones" },
+          { "texto": "De billetes de R$ 50", "dibujo": "moneda", "palabra": "cincuenta", "resalta": true }
+        ]
+      }
+    },
+    "c3-silencio": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Meses de preparación",
+        "lineas": ["Nadie lo saca", "en silencio", "sin prepararlo"],
+        "resalta": 2,
+        "dibujo": "calendario",
+        "palabra_dibujo": "meses"
+      }
+    },
+    "c3-vuelta": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "El camino de vuelta",
+        "sub": "De la bóveda a la casa",
+        "lugares": [
+          { "texto": "La bóveda", "dibujo": "boveda", "x": 0.7, "y": 0.27, "palabra": "peso" },
+          { "texto": "La casa", "dibujo": "casa", "x": 0.25, "y": 0.74, "palabra": "casa" }
+        ],
+        "ruta": { "de": 0, "a": 1, "estilo": "subterranea", "palabra": "recorrer" },
+        "cifra": { "valor": 3.5, "decimales": 1, "unidad": "t", "rotulo": "de billetes de regreso" }
+      }
+    },
+    "c3-esconder": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Esconderlo", "palabra": "esconderlo" },
+          { "texto": "Moverlo", "palabra": "moverlo" },
+          { "texto": "Gastarlo", "palabra": "gastarlo" }
+        ]
+      }
+    },
+    "c3-serie": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Por qué billetes usados",
+        "fichas": [
+          { "texto": "Los eligieron usados", "dibujo": "moneda", "palabra": "eligieron" },
+          { "texto": "Nuevo: serie rastreable", "dibujo": "documento", "palabra": "nuevo" },
+          { "texto": "Usado: difícil de rastrear", "dibujo": "balanza", "palabra": "circuló", "resalta": true }
+        ]
+      }
+    },
+    "c3-dias": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "El dinero se mueve",
+        "lineas": ["Unos días de calma", "y luego el dinero", "aparece"],
+        "resalta": 2,
+        "dibujo": "reloj",
+        "palabra_dibujo": "días"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f28", "escena": "c3-lados" },
+    { "id": "f29", "escena": "c3-ruta", "cortes": [{ "escena": "c3-profundo", "palabra": 16 }] },
+    { "id": "f30", "escena": "c3-corte", "cortes": [{ "escena": "c3-nomanual", "palabra": 20 }] },
+    { "id": "f31", "escena": "c3-empleado" },
+    { "id": "f32", "escena": "c3-paciencia", "cortes": [{ "escena": "c3-meses", "palabra": 14 }, { "escena": "c3-rutina", "palabra": 27 }] },
+    { "id": "f33", "escena": "c3-adivina" },
+    { "id": "f34", "escena": "c3-toneladas" },
+    { "id": "f35", "escena": "c3-dicho", "cortes": [{ "escena": "c3-silencio", "palabra": 13 }] },
+    { "id": "f36", "escena": "c3-vuelta", "cortes": [{ "escena": "c3-esconder", "palabra": 13 }] },
+    { "id": "f37", "escena": "c3-serie" },
+    { "id": "f38", "escena": "c3-dias" }
+  ]
+}
