@@ -1,0 +1,35 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-gancho": { "plantilla": "titular", "datos": { "lineas": ["UNA BÓVEDA", "VIGILADA", "DÍA Y NOCHE"], "resalta": 1, "insignia": "Expediente · Amberes", "todo_al_inicio": true, "dibujo": "reloj" } },
+    "c0-cajas": { "plantilla": "cifra", "datos": { "valor": 100, "antes": "más de", "unidad": "cajas", "rotulo": "de seguridad, todas vacías" } },
+    "c0-sandwich": { "plantilla": "titular", "datos": { "lineas": ["UN SÁNDWICH A", "MEDIO COMER QUE", "LO DELATÓ TODO"], "resalta": 2, "insignia": "El detalle" } },
+    "c0-febrero": { "plantilla": "fichas", "datos": { "titulo": "El golpe", "fichas": [{ "texto": "Febrero de 2003", "dibujo": "calendario", "palabra": "febrero" }, { "texto": "Un fin de semana", "dibujo": "reloj", "palabra": "durante" }] } },
+    "c0-entro": { "plantilla": "titular", "datos": { "lineas": ["ALGUIEN ENTRÓ", "A LA BÓVEDA", "DEL SÓTANO"], "resalta": 2, "dibujo": "montana" } },
+    "c0-mapa": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [4.4, 50.6], "ancho": 12 }],
+      "rotulos": [{ "texto": "BÉLGICA", "lugar": [4.2, 50.35], "estilo": "pais", "tam": 56, "palabra": "Bélgica" }],
+      "marcas": [{ "texto": "Amberes", "lugar": [4.4, 51.22], "lado": "derecha", "tam": 40, "palabra": "Amberes" }],
+      "cartela": { "titulo": "Amberes", "sub": "Centro de diamantes, febrero de 2003", "palabra": "Amberes" } } },
+    "c0-botin": { "plantilla": "cifra", "datos": { "valor": 100, "moneda": "US$", "unidad": "millones", "antes": "unos", "rotulo": "el botín, en diamantes y joyas" } },
+    "c0-estimacion": { "plantilla": "fichas", "datos": { "fichas": [{ "texto": "Es una estimación", "dibujo": "balanza", "palabra": "estimación" }, { "texto": "La cifra se discute", "dibujo": "documento", "palabra": "discute", "resalta": true }] } },
+    "c0-sensores": { "plantilla": "titular", "datos": { "lineas": ["CALOR, LUZ", "Y MOVIMIENTO"], "resalta": 1, "insignia": "Capas de seguridad" } },
+    "c0-vibraciones": { "plantilla": "fichas", "datos": { "fichas": [{ "texto": "Detector de vibraciones", "dibujo": "montana", "palabra": "detector" }, { "texto": "Puerta con combinación", "dibujo": "documento", "palabra": "puerta" }] } },
+    "c0-manos": { "plantilla": "titular", "datos": { "lineas": ["Y AUN ASÍ, LA", "BANDA SALIÓ CON", "LAS MANOS LLENAS"], "resalta": 2 } },
+    "c0-diamantes": { "plantilla": "fichas", "datos": { "titulo": "Los diamantes", "fichas": [{ "texto": "Nunca aparecieron", "dibujo": "documento", "palabra": "nunca" }, { "texto": "No cayó por las capas", "dibujo": "balanza", "palabra": "capas" }] } },
+    "c0-basura": { "plantilla": "titular", "datos": { "lineas": ["CAYÓ POR ALGO QUE", "TIRÓ A LA BASURA"], "resalta": 1, "todo_al_inicio": true } },
+    "c0-alarma": { "plantilla": "fichas", "datos": { "titulo": "No fue…", "fichas": [{ "texto": "Una alarma", "dibujo": "reloj", "palabra": "alarma" }, { "texto": "Lo que dejaron atrás", "dibujo": "documento", "palabra": "Los", "resalta": true }] } },
+    "c0-bolsa": { "plantilla": "titular", "datos": { "lineas": ["¿QUÉ HABÍA DENTRO", "DE UNA BOLSA", "DE BASURA?"], "resalta": 2 } },
+    "c0-planes": { "plantilla": "fichas", "datos": { "titulo": "Junto a una autopista", "fichas": [{ "texto": "Ladrones hundidos", "dibujo": "balanza", "palabra": "hundió" }, { "texto": "Años de planes", "dibujo": "calendario", "palabra": "habían" }] } },
+    "c0-adelante": { "plantilla": "titular", "datos": { "lineas": ["LO VAMOS A", "RESPONDER MÁS", "ADELANTE"], "resalta": 2, "todo_al_inicio": true } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-gancho", "cortes": [{ "escena": "c0-cajas", "palabra": 6 }, { "escena": "c0-sandwich", "palabra": 13 }] },
+    { "id": "f2", "escena": "c0-febrero", "cortes": [{ "escena": "c0-entro", "palabra": 11 }, { "escena": "c0-mapa", "palabra": 23 }] },
+    { "id": "f3", "escena": "c0-botin", "cortes": [{ "escena": "c0-estimacion", "palabra": 14 }] },
+    { "id": "f4", "escena": "c0-sensores", "cortes": [{ "escena": "c0-vibraciones", "palabra": 11 }, { "escena": "c0-manos", "palabra": 20 }] },
+    { "id": "f5", "escena": "c0-diamantes", "cortes": [{ "escena": "c0-basura", "palabra": 16 }] },
+    { "id": "f6", "escena": "c0-alarma" },
+    { "id": "f7", "escena": "c0-bolsa", "cortes": [{ "escena": "c0-planes", "palabra": 12 }, { "escena": "c0-adelante", "palabra": 26 }] }
+  ]
+}

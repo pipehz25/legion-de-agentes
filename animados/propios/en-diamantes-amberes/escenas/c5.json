@@ -1,0 +1,64 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-basura": { "plantilla": "plano", "datos": { "modo": "vista", "titulo": "La bolsa de basura", "sub": "Un terreno junto a la autopista",
+      "ruta": { "de": 0, "a": 0 },
+      "lugares": [
+        { "texto": "Terreno del dueño", "dibujo": "punto", "x": 0.3, "y": 0.74, "lado": "abajo", "tam": 1.6, "color": "acento2", "palabra": "terreno" },
+        { "texto": "Centro de diamantes", "dibujo": "edificio", "x": 0.72, "y": 0.27, "palabra": "banda" }
+      ],
+      "marcas": [
+        { "tipo": "alarma", "lugar": 0, "texto": "Bolsa de basura", "palabra": "bolsa" },
+        { "tipo": "rotulo", "texto": "Autopista", "x": 0.5, "y": 0.5, "palabra": "autopista" },
+        { "tipo": "rotulo", "texto": "Sándwich a medio comer", "x": 0.66, "y": 0.72, "giro": -4, "color": "acento2", "en": 0.5 }
+      ] } },
+    "c5-dueno": { "plantilla": "personaje", "datos": { "personaje": "dueno", "anios": "Dueño del terreno", "rol": "Halló basura en su campo", "palabra_anios": "dueño", "palabra_rol": "encontró" } },
+    "c5-abuso": { "plantilla": "titular", "datos": { "lineas": ["LLAMÓ A LA POLICÍA", "PARA ÉL, UN ABUSO", "NO UNA PISTA"], "resalta": 2 } },
+    "c5-policias": { "plantilla": "personaje", "datos": { "personaje": "investigador", "anios": "Policía belga", "rol": "Revisó las bolsas de basura", "palabra_anios": "revisar", "palabra_rol": "esas" } },
+    "c5-papeles": { "plantilla": "titular", "datos": { "lineas": ["PAPELES ROTOS", "DEL PROPIO CENTRO", "NO ERA BASURA"], "resalta": 2 } },
+    "c5-bolsa": { "plantilla": "fichas", "datos": { "titulo": "Lo que había en la bolsa", "fichas": [{ "texto": "Papeles del centro", "dibujo": "documento", "en": 0.05 }, { "texto": "Restos de las cintas", "dibujo": "reloj", "palabra": "restos" }] } },
+    "c5-llevadas": { "plantilla": "titular", "datos": { "lineas": ["SE HABÍA LLEVADO", "PARA QUE NADIE", "VIERA SUS CARAS"], "resalta": 2 } },
+    "c5-sandwich": { "plantilla": "cifra", "datos": { "cifra": "1", "unidad": "sándwich", "rotulo": "de salami, a medio comer" } },
+    "c5-archivo": { "plantilla": "titular", "datos": { "lineas": ["LA BASURA", "ES UN ARCHIVO"], "resalta": 1, "dibujo": "documento", "palabra_dibujo": "archivo" } },
+    "c5-quien": { "plantilla": "fichas", "datos": { "titulo": "Cada papel dice", "fichas": [{ "texto": "Quién estuvo", "dibujo": "pluma", "palabra": "quién" }, { "texto": "Dónde", "dibujo": "bandera", "palabra": "dónde" }, { "texto": "Qué hacía", "dibujo": "reloj", "palabra": "qué" }] } },
+    "c5-entero": { "plantilla": "cifra", "datos": { "cifra": "1", "unidad": "archivo entero", "rotulo": "en una sola bolsa", "dibujo": "documento" } },
+    "c5-nombre": { "plantilla": "titular", "datos": { "lineas": ["ENTRE LOS PAPELES", "APARECÍA UN NOMBRE"], "resalta": 1 } },
+    "c5-notarbartolo": { "plantilla": "personaje", "datos": { "personaje": "jefe", "nombre": "Leonardo Notarbartolo", "anios": "Italiano", "rol": "Condenado como jefe", "palabra_anios": "Notarbartolo", "palabra_rol": "comerciante" } },
+    "c5-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿QUÉ PESA MÁS", "COMO PRUEBA?"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "pesa" } },
+    "c5-opciones": { "plantilla": "fichas", "datos": { "fichas": [{ "texto": "Una cámara de seguridad", "dibujo": "reloj", "palabra": "cámara" }, { "texto": "Un sándwich", "dibujo": "balanza", "palabra": "sándwich" }] } },
+    "c5-aqui": { "plantilla": "titular", "datos": { "lineas": ["AQUÍ,", "EL SÁNDWICH", "CON EL ADN"], "resalta": 1 } },
+    "c5-adn": { "plantilla": "fichas", "datos": { "fichas": [{ "texto": "El ADN del sándwich", "dibujo": "documento", "en": 0.05 }, { "texto": "Un integrante de la banda", "dibujo": "bandera", "palabra": "integrantes", "resalta": true }] } },
+    "c5-cinco-dias": { "plantilla": "cifra", "datos": { "valor": 5, "unidad": "días", "rotulo": "después del robo", "dibujo": "calendario", "palabra": "Cinco", "palabra_rotulo": "después" } },
+    "c5-pistas": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Un detenido", "palabra": "detenido" }, { "texto": "Pista a pista", "palabra": "pista" }, { "texto": "Otros tres", "palabra": "tres" }] } },
+    "c5-sensores": { "plantilla": "titular", "datos": { "lineas": ["NINGÚN SENSOR", "SIRVIÓ CONTRA", "ESTE ERROR"], "resalta": 2 } },
+    "c5-afuera": { "plantilla": "plano", "datos": { "modo": "vista", "titulo": "El error, afuera", "sub": "En una carretera, sin vigilancia",
+      "ruta": { "de": 0, "a": 0 },
+      "lugares": [
+        { "texto": "Centro con sensores", "dibujo": "edificio", "x": 0.3, "y": 0.27, "en": 0.02 },
+        { "texto": "Carretera", "dibujo": "punto", "x": 0.68, "y": 0.74, "lado": "arriba", "palabra": "carretera" }
+      ],
+      "marcas": [{ "tipo": "alarma", "lugar": 1, "texto": "Sin vigilancia", "palabra": "nadie" }] } },
+    "c5-ironia": { "plantilla": "titular", "datos": { "lineas": ["UNA IRONÍA", "DIFÍCIL DE SUPERAR"], "resalta": 1 } },
+    "c5-hundio": { "plantilla": "fichas", "datos": { "fichas": [{ "texto": "Planearon durante años", "dibujo": "calendario", "en": 0.05 }, { "texto": "Llegaron al fondo", "dibujo": "balanza", "palabra": "fondo" }, { "texto": "Los hundió tirar basura", "dibujo": "documento", "palabra": "hundió", "resalta": true }] } },
+    "c5-segunda": { "plantilla": "titular", "datos": { "lineas": ["UNA SEGUNDA IRONÍA", "SE LLEVARON", "LAS GRABACIONES"], "resalta": 0 } },
+    "c5-cintas-prueba": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Sin imágenes", "palabra": "imágenes" }, { "texto": "Tiradas", "palabra": "tiradas" }, { "texto": "Una prueba", "palabra": "prueba" }] } },
+    "c5-puerta": { "plantilla": "titular", "datos": { "lineas": ["CASI NUNCA CAEN", "POR LA PUERTA", "MAL CERRADA"], "resalta": 2 } },
+    "c5-creen": { "plantilla": "fichas", "datos": { "fichas": [{ "texto": "Caen por lo que hacen", "dibujo": "reloj", "palabra": "Caen" }, { "texto": "Cuando creen que acabó", "dibujo": "calendario", "palabra": "creen", "resalta": true }] } }
+  },
+  "frases": [
+    { "id": "f52", "escena": "c5-basura" },
+    { "id": "f53", "escena": "c5-dueno", "cortes": [{ "escena": "c5-abuso", "palabra": 11 }] },
+    { "id": "f54", "escena": "c5-policias", "cortes": [{ "escena": "c5-papeles", "palabra": 8 }] },
+    { "id": "f55", "escena": "c5-bolsa", "cortes": [{ "escena": "c5-llevadas", "palabra": 10 }, { "escena": "c5-sandwich", "palabra": 24 }] },
+    { "id": "f56", "escena": "c5-archivo", "cortes": [{ "escena": "c5-quien", "palabra": 8 }, { "escena": "c5-entero", "palabra": 17 }] },
+    { "id": "f57", "escena": "c5-nombre", "cortes": [{ "escena": "c5-notarbartolo", "palabra": 6 }] },
+    { "id": "f58", "escena": "c5-pregunta", "cortes": [{ "escena": "c5-opciones", "palabra": 8 }], "pausa_despues": 2.5 },
+    { "id": "f59", "escena": "c5-aqui", "cortes": [{ "escena": "c5-adn", "palabra": 7 }] },
+    { "id": "f60", "escena": "c5-cinco-dias" },
+    { "id": "f61", "escena": "c5-pistas" },
+    { "id": "f62", "escena": "c5-sensores", "cortes": [{ "escena": "c5-afuera", "palabra": 8 }] },
+    { "id": "f63", "escena": "c5-ironia", "cortes": [{ "escena": "c5-hundio", "palabra": 6 }] },
+    { "id": "f64", "escena": "c5-segunda", "cortes": [{ "escena": "c5-cintas-prueba", "palabra": 9 }] },
+    { "id": "f65", "escena": "c5-puerta", "cortes": [{ "escena": "c5-creen", "palabra": 14 }] }
+  ]
+}
