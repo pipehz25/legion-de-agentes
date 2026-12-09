@@ -1,0 +1,108 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-condenas": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Las condenas,", "según los jueces"],
+        "resalta": 1,
+        "dibujo": "balanza",
+        "palabra_dibujo": "tribunales"
+      }
+    },
+    "c4-federal": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Tribunal federal, noviembre de 1920",
+        "fichas": [
+          { "texto": "Culpable: fraude postal", "dibujo": "documento", "palabra": "culpable" },
+          { "texto": "Condena: cinco años", "dibujo": "calendario", "palabra": "dieron", "resalta": true }
+        ]
+      }
+    },
+    "c4-hurto": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "ponzi",
+        "anios": "Massachusetts",
+        "rol": "Acusado de hurto; alegó no poder ser juzgado",
+        "pose": "senalar",
+        "expresion": "astuto",
+        "palabra_anios": "Massachusetts",
+        "palabra_rol": "hurto,"
+      }
+    },
+    "c4-corte": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "ponzi", "rol": "Alegó que no podían juzgarlo", "expresion": "astuto" },
+        "derecha": { "personaje": "taft", "rol": "Presidente de la Corte Suprema", "bandera": "eeuu", "palabra_bandera": "Unidos" }
+      }
+    },
+    "c4-santuario": {
+      "plantilla": "cita",
+      "datos": {
+        "texto": "La penitenciaría no es un santuario",
+        "autor": "Corte Suprema de EE. UU.",
+        "fuente": "Ponzi v. Fessenden, 1922 (cita; traducción)"
+      }
+    },
+    "c4-siete-nueve": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "7 a 9",
+        "unidad": "años",
+        "rotulo": "Condena de Massachusetts",
+        "dibujo": "documento",
+        "contar": false
+      }
+    },
+    "c4-florida": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Florida: terrenos", "que eran pantanos"],
+        "resalta": 1,
+        "dibujo": "lluvia",
+        "palabra_dibujo": "pantanos"
+      }
+    },
+    "c4-linea": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Del tribunal a la deportación",
+        "actual": 2,
+        "palabra_actual": "deportaron",
+        "hitos": [
+          { "anio": "1920", "texto": "Culpable de fraude postal: cinco años" },
+          { "anio": "1922", "texto": "La Corte Suprema falla en su contra" },
+          { "anio": "1934", "texto": "Lo deportan a Italia" }
+        ]
+      }
+    },
+    "c4-murio": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Murió en 1949,", "en Río de Janeiro"],
+        "resalta": 1,
+        "calendario": { "arriba": "Ene", "numero": "18", "abajo": "1949", "lado": "derecha", "palabra": "Murió" }
+      }
+    },
+    "c4-setenta-cinco": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 75,
+        "moneda": "US$",
+        "rotulo": "Lo que dejó al morir",
+        "dibujo": "documento"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f24", "escena": "c4-condenas", "cortes": [{ "escena": "c4-federal", "palabra": 14 }] },
+    { "id": "f25", "escena": "c4-hurto" },
+    { "id": "f26", "escena": "c4-corte", "pausa_despues": 1.3, "cortes": [{ "escena": "c4-santuario", "palabra": 16 }] },
+    { "id": "f27", "escena": "c4-siete-nueve", "cortes": [{ "escena": "c4-florida", "palabra": 12 }] },
+    { "id": "f28", "escena": "c4-linea" },
+    { "id": "f29", "escena": "c4-murio", "cortes": [{ "escena": "c4-setenta-cinco", "palabra": 15 }] }
+  ]
+}

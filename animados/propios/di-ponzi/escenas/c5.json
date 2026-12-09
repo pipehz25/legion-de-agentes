@@ -1,0 +1,140 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-segunda": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Segunda ronda,", "la grande"],
+        "resalta": 1,
+        "dibujo": "balanza",
+        "palabra_dibujo": "grande"
+      }
+    },
+    "c5-opciones": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Ponzi inventó la estafa",
+        "fichas": [
+          { "texto": "¿Mito?", "dibujo": "balanza", "palabra": "¿Mito" },
+          { "texto": "¿Realidad?", "dibujo": "documento", "palabra": "realidad" }
+        ]
+      }
+    },
+    "c5-veredicto": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["La respuesta:", "mito"],
+        "resalta": 1,
+        "dibujo": "balanza",
+        "palabra_dibujo": "Mito"
+      }
+    },
+    "c5-mil-ochocientos": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "1879",
+        "rotulo": "Ponzi nacería tres años después",
+        "dibujo": "calendario",
+        "contar": false
+      }
+    },
+    "c5-howe": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "howe",
+        "anios": "Hacia 1879",
+        "rol": "Abrió el Ladies' Deposit",
+        "expresion": "astuto"
+      }
+    },
+    "c5-deposit": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Ladies' Deposit, Boston",
+        "fichas": [
+          { "texto": "Solo para mujeres", "dibujo": "documento", "palabra": "mujeres" },
+          { "texto": "8 % de interés al mes", "dibujo": "reloj", "palabra": "ocho", "resalta": true }
+        ]
+      }
+    },
+    "c5-clientas": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "howe", "rol": "Pagaba los intereses", "expresion": "astuto" },
+        "derecha": { "personaje": "inversionista", "nombre": "Una clienta nueva", "rol": "Su depósito paga a las otras" }
+      }
+    },
+    "c5-reunio": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Lo que reunió Sarah Howe",
+        "cifras": [
+          { "valor": 500000, "moneda": "US$", "antes": "unos", "rotulo": "depositados", "palabra": "quinientos", "resalta": true },
+          { "valor": 1200, "antes": "unas", "unidad": "mujeres", "rotulo": "depositantes", "palabra": "doscientas" }
+        ]
+      }
+    },
+    "c5-prensa": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "La caída del Ladies' Deposit",
+        "actual": 1,
+        "palabra_actual": "desenmascaró",
+        "hitos": [
+          { "anio": "1879", "texto": "Abre el Ladies' Deposit" },
+          { "anio": "1880", "texto": "El Boston Daily Advertiser la desenmascara", "palabra": "ochenta," },
+          { "anio": "1884", "texto": "Abre otro banco con el mismo modelo" }
+        ]
+      }
+    },
+    "c5-condena": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Después de 1880",
+        "fichas": [
+          { "texto": "Condenada por fraude", "dibujo": "documento", "palabra": "fraude" },
+          { "texto": "Tres años presa", "dibujo": "calendario", "palabra": "tres" },
+          { "texto": "Vuelve a lo mismo", "dibujo": "reloj", "palabra": "volvió", "resalta": true }
+        ]
+      }
+    },
+    "c5-montreal": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Montreal", "palabra": "Montreal:" },
+          { "texto": "Ponzi mira", "palabra": "vio" },
+          { "texto": "El truco", "palabra": "truco" }
+        ]
+      }
+    },
+    "c5-por-que": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Por qué el", "nombre se lo", "llevó él?"],
+        "resalta": 2,
+        "dibujo": "balanza",
+        "palabra_dibujo": "llevó"
+      }
+    },
+    "c5-quince": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "La pista: el tamaño del caso",
+        "cifras": [
+          { "valor": 15000000, "moneda": "US$", "antes": "unos", "rotulo": "Ponzi, 1920", "en": 0.02, "resalta": true },
+          { "valor": 500000, "moneda": "US$", "antes": "unos", "rotulo": "Howe, 1879", "palabra": "medio" }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f30", "escena": "c5-segunda", "cortes": [{ "escena": "c5-opciones", "palabra": 12 }] },
+    { "id": "f31", "escena": "c5-veredicto", "cortes": [{ "escena": "c5-mil-ochocientos", "palabra": 6 }] },
+    { "id": "f32", "escena": "c5-howe", "cortes": [{ "escena": "c5-deposit", "palabra": 14 }] },
+    { "id": "f33", "escena": "c5-clientas", "cortes": [{ "escena": "c5-reunio", "palabra": 9 }] },
+    { "id": "f34", "escena": "c5-prensa", "cortes": [{ "escena": "c5-condena", "palabra": 11 }] },
+    { "id": "f35", "escena": "c5-montreal" },
+    { "id": "f36", "escena": "c5-por-que", "cortes": [{ "escena": "c5-quince", "palabra": 12 }] }
+  ]
+}

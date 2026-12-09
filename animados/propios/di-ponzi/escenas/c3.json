@@ -1,0 +1,96 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-barron": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:C.W. Barron, Editor, Wall St. Journal LOC npcc.05462.jpg",
+        "pie": "Clarence W. Barron (1921)",
+        "insignia": "Julio de 1920",
+        "titulo": "Clarence Barron",
+        "texto": "Periodista experto en finanzas",
+        "lado": "izquierda",
+        "palabras": { "foto": "Clarence", "titulo": "Barron", "texto": "experto" }
+      }
+    },
+    "c3-cuenta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["La cuenta", "de Barron"],
+        "resalta": 1,
+        "insignia": "Cupones necesarios y cupones que había",
+        "dibujo": "balanza",
+        "palabra_dibujo": "cuenta"
+      }
+    },
+    "c3-muchisimos": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "Habría necesitado",
+        "cifra": "Muchísimos más",
+        "rotulo": "cupones de los que había en el mundo",
+        "dibujo": "documento"
+      }
+    },
+    "c3-debia": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "El principio del fin",
+        "fichas": [
+          { "texto": "Todos pedían su dinero", "dibujo": "derrumbe", "palabra": "corrió" },
+          { "texto": "Debía más de 7 millones", "dibujo": "documento", "palabra": "siete", "resalta": true }
+        ]
+      }
+    },
+    "c3-preso": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Charles Ponzi mug shot.jpg",
+        "pie": "Ficha policial de Charles Ponzi",
+        "insignia": "Agosto de 1920",
+        "titulo": "Lo que escondía",
+        "texto": "Ya había estado preso en Canadá",
+        "lado": "derecha",
+        "palabras": { "foto": "Post", "titulo": "escondía", "texto": "preso" }
+      }
+    },
+    "c3-entrega": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Ponzi se entregó", "a las autoridades", "federales"],
+        "resalta": 2,
+        "insignia": "Ese mismo mes",
+        "dibujo": "documento"
+      }
+    },
+    "c3-quince": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "En unos ocho meses",
+        "moneda": "US$",
+        "valor": 15,
+        "unidad": "millones",
+        "rotulo": "de miles de personas",
+        "dibujo": "reloj",
+        "en": 0.9
+      }
+    },
+    "c3-pulitzer": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Pulitzer", "de 1921"],
+        "resalta": 0,
+        "insignia": "Servicio Público: The Boston Post",
+        "dibujo": "pluma",
+        "palabra_dibujo": "Pulitzer"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f19", "escena": "c3-barron" },
+    { "id": "f20", "escena": "c3-cuenta", "cortes": [{ "escena": "c3-muchisimos", "palabra": 9 }] },
+    { "id": "f21", "escena": "c3-debia" },
+    { "id": "f22", "escena": "c3-preso", "cortes": [{ "escena": "c3-entrega", "palabra": 15 }] },
+    { "id": "f23", "escena": "c3-quince", "cortes": [{ "escena": "c3-pulitzer", "palabra": 14 }] }
+  ]
+}

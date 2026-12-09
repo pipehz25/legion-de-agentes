@@ -1,0 +1,68 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-llegada": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["De Italia a", "Estados Unidos"],
+        "resalta": 1,
+        "insignia": "1903",
+        "dibujo": "barco",
+        "palabra_dibujo": "llegó"
+      }
+    },
+    "c1-bolsillo": {
+      "plantilla": "cifra",
+      "datos": {
+        "moneda": "US$",
+        "valor": 2.5,
+        "decimales": 2,
+        "rotulo": "era todo lo que traía",
+        "en": 0.2
+      }
+    },
+    "c1-montreal": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "ponzi", "expresion": "neutral", "rol": "Empleado de banco en Montreal" },
+        "derecha": { "personaje": "zarossi", "expresion": "astuto", "pose": "senalar" }
+      }
+    },
+    "c1-secreto": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿El secreto?", "El dinero de los", "clientes nuevos"],
+        "resalta": 2,
+        "insignia": "Guarda este detalle",
+        "dibujo": "documento",
+        "palabra_dibujo": "Guarda"
+      }
+    },
+    "c1-quiebra": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Montreal, 1908",
+        "fichas": [
+          { "texto": "El banco quiebra", "dibujo": "derrumbe", "palabra": "quebró" },
+          { "texto": "Preso: falsificó un cheque", "dibujo": "pluma", "palabra": "preso", "resalta": true }
+        ]
+      }
+    },
+    "c1-atlanta": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 2,
+        "unidad": "años",
+        "rotulo": "en Atlanta, por contrabando de inmigrantes",
+        "dibujo": "reloj",
+        "en": 0.4
+      }
+    }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-llegada", "cortes": [{ "escena": "c1-bolsillo", "palabra": 11 }] },
+    { "id": "f6", "escena": "c1-montreal" },
+    { "id": "f7", "escena": "c1-secreto" },
+    { "id": "f8", "escena": "c1-quiebra", "cortes": [{ "escena": "c1-atlanta", "palabra": 13 }] }
+  ]
+}

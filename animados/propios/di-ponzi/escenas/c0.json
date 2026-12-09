@@ -1,0 +1,81 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-boston": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Boston,", "1920"],
+        "resalta": 1,
+        "insignia": "Estados Unidos",
+        "dibujo": "moneda",
+        "palabra_dibujo": "ahorros"
+      }
+    },
+    "c0-promesa": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "Promete",
+        "valor": 50,
+        "unidad": "%",
+        "rotulo": "de ganancia en 45 días",
+        "dibujo": "reloj",
+        "en": 0.5
+      }
+    },
+    "c0-ponzi": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "ponzi",
+        "anios": "1882-1949",
+        "rol": "Inmigrante italiano en Boston",
+        "palabra_anios": "Charles",
+        "palabra_rol": "Ponzi"
+      }
+    },
+    "c0-truco": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "El truco",
+        "fichas": [
+          { "texto": "Pagar a los primeros", "dibujo": "documento", "palabra": "pagarles" },
+          { "texto": "Con el dinero de los nuevos", "dibujo": "reloj", "palabra": "plata", "resalta": true }
+        ]
+      }
+    },
+    "c0-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Inventó él", "ese truco?"],
+        "resalta": 1,
+        "insignia": "¿Tú qué crees?",
+        "dibujo": "balanza"
+      }
+    },
+    "c0-rondas": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 2,
+        "unidad": "rondas",
+        "rotulo": "de ¿mito o realidad?",
+        "dibujo": "balanza",
+        "en": 0.6
+      }
+    },
+    "c0-historia": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Sin consejos", "de inversión"],
+        "resalta": 0,
+        "insignia": "Aquí solo hay historia",
+        "dibujo": "pluma",
+        "palabra_dibujo": "historia"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-boston", "cortes": [{ "escena": "c0-promesa", "palabra": 14 }] },
+    { "id": "f2", "escena": "c0-ponzi", "cortes": [{ "escena": "c0-truco", "palabra": 10 }] },
+    { "id": "f3", "escena": "c0-pregunta" },
+    { "id": "f4", "escena": "c0-rondas", "cortes": [{ "escena": "c0-historia", "palabra": 11 }] }
+  ]
+}
