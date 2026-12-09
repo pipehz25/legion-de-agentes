@@ -1,0 +1,36 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-medico": { "plantilla": "personaje", "datos": { "personaje": "medico", "anios": "Disfraz", "rol": "Guardapolvo blanco y peluca marrón", "palabra_anios": "guardapolvo", "palabra_rol": "peluca" } },
+    "c2-dos": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "medico", "rol": "Guardapolvo blanco", "expresion": "neutral" }, "derecha": { "personaje": "traje", "rol": "Traje gris, como un cliente", "expresion": "neutral" }, "palabra_firma": "cliente" } },
+    "c2-desconfiar": { "plantilla": "titular", "datos": { "lineas": ["QUE NADIE", "DESCONFIARA"], "resalta": 1, "insignia": "Los primeros segundos" } },
+    "c2-plan": { "plantilla": "linea-tiempo", "datos": { "titulo": "Un plan que no fue improvisado", "actual": 0, "hitos": [{ "anio": "Meses", "texto": "Se prepara el plan, según las crónicas" }, { "anio": "13 ene", "texto": "Entran al banco a las 12:38" }, { "anio": "19:00", "texto": "Entra la policía y el banco está vacío" }] } },
+    "c2-meses": { "plantilla": "titular", "datos": { "lineas": ["LA SALIDA SE", "CONSTRUYÓ", "DURANTE MESES"], "resalta": 2, "dibujo": "calendario", "palabra_dibujo": "meses." } },
+    "c2-fachada": { "plantilla": "fichas", "datos": { "titulo": "Una fachada doble", "fichas": [{ "texto": "Arriba: oficina y hospital", "dibujo": "documento", "palabra": "arriba," }, { "texto": "Abajo: un camino oculto", "dibujo": "montana", "palabra": "abajo,", "resalta": true }] } },
+    "c2-doble": { "plantilla": "cifra", "datos": { "cifra": "x2", "rotulo": "pesa cada decisión de la policía", "dibujo": "balanza", "contar": false, "palabra_rotulo": "decisión" } },
+    "c2-prudencia": { "plantilla": "fichas", "datos": { "titulo": "Con rehenes dentro", "fichas": [{ "texto": "La policía: cada paso pesa", "dibujo": "balanza", "palabra": "error" }, { "texto": "La banda: cuenta con esa prudencia", "dibujo": "reloj", "palabra": "banda" }] } },
+    "c2-suelo": { "plantilla": "titular", "datos": { "lineas": ["¡TODOS", "AL SUELO!"], "resalta": 1, "insignia": "La orden de la banda" } },
+    "c2-real": { "plantilla": "cifra", "datos": { "cifra": "?", "rotulo": "real o no: nadie podía saberlo", "dibujo": "balanza", "contar": false, "palabra_rotulo": "instante," } },
+    "c2-cifra": { "plantilla": "titular", "datos": { "lineas": ["NO SON", "UNA CIFRA"], "resalta": 1, "insignia": "Con respeto" } },
+    "c2-veintitres": { "plantilla": "cifra", "datos": { "valor": 23, "unidad": "personas", "rotulo": "horas sin saber cómo terminaría el día", "palabra_rotulo": "horas" } },
+    "c2-quienes": { "plantilla": "fichas", "datos": { "titulo": "Quiénes estaban", "fichas": [{ "texto": "Empleados en su turno", "dibujo": "reloj", "palabra": "empleados" }, { "texto": "Clientes en un trámite", "dibujo": "documento", "palabra": "clientes" }, { "texto": "Quien acompañaba a un familiar", "dibujo": "bandera", "palabra": "acompañaban" }] } },
+    "c2-famosa": { "plantilla": "titular", "datos": { "lineas": ["NADIE FUE A", "PARTICIPAR DE", "UNA HISTORIA"], "resalta": 2, "insignia": "Un día cualquiera" } },
+    "c2-simulacion": { "plantilla": "fichas", "datos": { "titulo": "Según la investigación", "fichas": [{ "texto": "Toma en parte simulada", "dibujo": "documento", "palabra": "toma" }, { "texto": "Pensada para negociar", "dibujo": "balanza", "palabra": "pensada" }] } },
+    "c2-afuera": { "plantilla": "titular", "datos": { "lineas": ["LA POLICÍA", "SE QUEDA AFUERA,", "ESPERANDO"], "resalta": 2, "dibujo": "reloj", "palabra_dibujo": "esperando," } },
+    "c2-halcon": { "plantilla": "personaje", "datos": { "personaje": "negociador", "anios": "Policía", "rol": "Grupo Halcón, policía bonaerense", "palabra_anios": "táctico", "palabra_rol": "Halcón," } },
+    "c2-bajo": { "plantilla": "titular", "datos": { "lineas": ["MIENTRAS TANTO,", "BAJO EL PISO"], "resalta": 1, "insignia": "El trabajo que nadie ve", "dibujo": "reloj", "palabra_dibujo": "verdadero" } }
+  },
+  "frases": [
+    { "id": "f20", "escena": "c2-medico" },
+    { "id": "f21", "escena": "c2-dos", "cortes": [{ "escena": "c2-desconfiar", "palabra": 14 }] },
+    { "id": "f22", "escena": "c2-plan", "cortes": [{ "escena": "c2-meses", "palabra": 16 }] },
+    { "id": "f23", "escena": "c2-fachada" },
+    { "id": "f24", "escena": "c2-doble", "cortes": [{ "escena": "c2-prudencia", "palabra": 21 }] },
+    { "id": "f25", "escena": "c2-suelo", "cortes": [{ "escena": "c2-real", "palabra": 13 }] },
+    { "id": "f26", "escena": "c2-cifra", "cortes": [{ "escena": "c2-veintitres", "palabra": 14 }] },
+    { "id": "f27", "escena": "c2-quienes", "cortes": [{ "escena": "c2-famosa", "palabra": 18 }] },
+    { "id": "f28", "escena": "c2-simulacion", "cortes": [{ "escena": "c2-afuera", "palabra": 15 }] },
+    { "id": "f29", "escena": "c2-halcon" },
+    { "id": "f30", "escena": "c2-bajo" }
+  ]
+}

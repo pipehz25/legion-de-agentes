@@ -1,0 +1,35 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-gancho": { "plantilla": "titular", "datos": { "lineas": ["23 REHENES", "CIENTOS DE", "POLICÍAS"], "resalta": 0, "insignia": "Expediente · Acassuso", "todo_al_inicio": true, "dibujo": "documento" } },
+    "c0-piso": { "plantilla": "fichas", "datos": { "titulo": "¿Por dónde salir?", "fichas": [{ "texto": "Por la puerta: vigilada", "dibujo": "bandera", "en": 0.05 }, { "texto": "Por el piso: nadie mira", "dibujo": "montana", "palabra": "nadie", "resalta": true }] } },
+    "c0-fecha": { "plantilla": "titular", "datos": { "lineas": ["VIERNES", "13 DE ENERO", "DE 2006"], "resalta": 1, "calendario": { "arriba": "Ene", "numero": "13", "abajo": "2006", "lado": "derecha", "palabra": "trece" } } },
+    "c0-mapa": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-60, -36], "ancho": 24 }, { "centro": [-58.8, -34.8], "ancho": 9, "palabra": "norte" }],
+      "rotulos": [{ "texto": "ARGENTINA", "lugar": [-64, -37.5], "estilo": "pais", "tam": 44, "en": 0 }],
+      "marcas": [{ "texto": "Buenos Aires", "lugar": [-58.4, -34.62], "lado": "abajo", "palabra": "Buenos" }, { "texto": "Acassuso", "lugar": [-58.5, -34.47], "lado": "arriba", "tam": 28, "palabra": "Acassuso" }],
+      "cartela": { "titulo": "Acassuso", "sub": "Norte del Gran Buenos Aires" } } },
+    "c0-hora": { "plantilla": "titular", "datos": { "lineas": ["BANCO RÍO,", "12:38", "DE LA TARDE"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "treinta" } },
+    "c0-23": { "plantilla": "cifra", "datos": { "valor": 23, "rotulo": "personas dentro: empleados y clientes", "unidad": "personas" } },
+    "c0-cerco": { "plantilla": "plano", "datos": { "modo": "vista", "ruta": { "de": 0, "a": 0 }, "titulo": "Afuera, el cerco", "sub": "Esquema de la zona", "lugares": [{ "texto": "Banco Río", "dibujo": "banco", "x": 0.55, "y": 0.3, "en": 0.02 }, { "texto": "Cientos de policías", "dibujo": "carro", "x": 0.28, "y": 0.72, "palabra": "rodean" }], "marcas": [{ "tipo": "punto", "lugar": 1, "palabra": "policías" }] } },
+    "c0-siete": { "plantilla": "titular", "datos": { "lineas": ["PASADAS LAS", "7 DE LA NOCHE"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "siete" } },
+    "c0-vacio": { "plantilla": "fichas", "datos": { "titulo": "Lo que encuentran", "fichas": [{ "texto": "Se fueron por debajo", "dibujo": "montana", "palabra": "debajo" }, { "texto": "Cajas abiertas", "dibujo": "documento", "palabra": "cajas", "resalta": true }] } },
+    "c0-botin": { "plantilla": "cifra", "datos": { "valor": 19, "moneda": "US$", "unidad": "millones", "antes": "unos", "rotulo": "el botín calculado", "dibujo": "moneda" } },
+    "c0-siglo": { "plantilla": "titular", "datos": { "lineas": ["«EL ROBO", "DEL SIGLO»"], "resalta": 1, "insignia": "Argentina, 2006" } },
+    "c0-rodeado": { "plantilla": "plano", "datos": { "modo": "vista", "ruta": { "de": 0, "a": 0 }, "titulo": "Un banco rodeado", "sub": "Esquema, sin medidas", "lugares": [{ "texto": "Banco Río", "dibujo": "banco", "x": 0.55, "y": 0.3, "en": 0.02 }, { "texto": "Policía", "dibujo": "carro", "x": 0.25, "y": 0.72, "palabra": "banco" }, { "texto": "Policía", "dibujo": "carro", "x": 0.82, "y": 0.72, "palabra": "estaba" }], "marcas": [{ "tipo": "rotulo", "texto": "Parecía imposible", "x": 0.5, "y": 0.5, "giro": -4, "palabra": "imposible" }] } },
+    "c0-tiempo": { "plantilla": "titular", "datos": { "lineas": ["NO NECESITABA", "LA PUERTA,", "NECESITABA TIEMPO"], "resalta": 2, "dibujo": "reloj", "palabra_dibujo": "tiempo." } },
+    "c0-camara": { "plantilla": "fichas", "datos": { "titulo": "No la delató…", "fichas": [{ "texto": "Una cámara", "dibujo": "documento", "palabra": "cámara" }, { "texto": "Un policía brillante", "dibujo": "balanza", "palabra": "policía" }] } },
+    "c0-llamada": { "plantilla": "personaje", "datos": { "personaje": "esposa", "anios": "La llamada", "rol": "De la esposa de uno de ellos", "palabra_anios": "La", "palabra_rol": "telefónica" } },
+    "c0-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿QUÉ LA LLEVÓ", "A MARCAR?"], "resalta": 1, "insignia": "Al final del expediente" } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-gancho", "cortes": [{ "escena": "c0-piso", "palabra": 7 }] },
+    { "id": "f2", "escena": "c0-fecha", "cortes": [{ "escena": "c0-mapa", "palabra": 9 }, { "escena": "c0-hora", "palabra": 24 }] },
+    { "id": "f3", "escena": "c0-23", "cortes": [{ "escena": "c0-cerco", "palabra": 8 }] },
+    { "id": "f4", "escena": "c0-siete", "cortes": [{ "escena": "c0-vacio", "palabra": 17 }] },
+    { "id": "f5", "escena": "c0-botin", "cortes": [{ "escena": "c0-siglo", "palabra": 10 }] },
+    { "id": "f6", "escena": "c0-rodeado", "cortes": [{ "escena": "c0-tiempo", "palabra": 7 }] },
+    { "id": "f7", "escena": "c0-camara", "cortes": [{ "escena": "c0-llamada", "palabra": 12 }] },
+    { "id": "f8", "escena": "c0-pregunta" }
+  ]
+}

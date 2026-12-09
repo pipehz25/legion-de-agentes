@@ -1,0 +1,230 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-hora": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "12:38",
+        "rotulo": "Viernes 13 de enero de 2006: entran",
+        "dibujo": "reloj"
+      }
+    },
+    "c4-halcon": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "negociador",
+        "anios": "Grupo Halcón",
+        "rol": "Cientos de policías rodean el banco"
+      }
+    },
+    "c4-negocia": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "negociador", "pose": "senalar" },
+        "derecha": { "personaje": "traje", "nombre": "La banda", "rol": "Pide tiempo", "expresion": "astuto" }
+      }
+    },
+    "c4-pizzas": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Pasan las horas",
+        "lineas": ["Llegan pizzas", "para los rehenes,", "ellos piden tiempo"],
+        "resalta": 2
+      }
+    },
+    "c4-duracion": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "¿Cuánto duró? Las crónicas no coinciden",
+        "cifras": [
+          { "valor": 5, "unidad": "horas", "rotulo": "Según unas crónicas", "palabra": "Unas" },
+          { "valor": 7, "unidad": "horas", "rotulo": "Según otras", "palabra": "otras" }
+        ]
+      }
+    },
+    "c4-horas": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Las horas del golpe",
+        "actual": 2,
+        "palabra_actual": "noche",
+        "hitos": [
+          { "anio": "12:38", "texto": "Entran al banco" },
+          { "anio": "5 a 7 h", "texto": "De negociación, según la crónica" },
+          { "anio": "Noche", "texto": "La policía entra, pasadas las siete" }
+        ]
+      }
+    },
+    "c4-vacio": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Cuando la policía entra",
+        "lineas": ["Los agentes", "abren paso,", "banco casi vacío"],
+        "resalta": 2
+      }
+    },
+    "c4-huida": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "corte",
+        "titulo": "Horas antes, por abajo",
+        "origen": { "texto": "El banco", "dibujo": "banco", "boveda": true, "en": 0 },
+        "destino": { "texto": "La salida", "dibujo": "alcantarilla", "en": 0 },
+        "tunel": { "estilo": "tubo", "nivel": 0.5, "palabra": "salido", "hasta": "abajo" },
+        "calle": { "carros": 1, "personas": 0 }
+      }
+    },
+    "c4-arriba-abajo": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Arriba y abajo",
+        "fichas": [
+          { "texto": "Arriba: cientos de agentes", "dibujo": "bandera", "palabra": "cientos" },
+          { "texto": "Abajo: la salida", "dibujo": "esclusa", "palabra": "salida", "resalta": true }
+        ]
+      }
+    },
+    "c4-nota": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "En el lugar del boquete",
+        "lineas": ["Dejaron", "una nota"],
+        "resalta": 1,
+        "dibujo": "pluma",
+        "palabra_dibujo": "nota"
+      }
+    },
+    "c4-cita": {
+      "plantilla": "cita",
+      "datos": {
+        "texto": "En barrio de ricachones, sin armas ni rencores. Es solo plata, no amores",
+        "autor": "La nota",
+        "fuente": "Según varias crónicas"
+      }
+    },
+    "c4-mito": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "¿Fue un robo sin armas?",
+        "fichas": [
+          { "texto": "Mito", "dibujo": "derrumbe", "palabra": "Mito" },
+          { "texto": "Realidad", "dibujo": "documento", "palabra": "realidad" }
+        ]
+      }
+    },
+    "c4-medias": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Veredicto",
+        "lineas": ["Una verdad", "a medias"],
+        "resalta": 1,
+        "dibujo": "balanza",
+        "palabra_dibujo": "medias"
+      }
+    },
+    "c4-dijo-hizo": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Lo que dijo y lo que hizo",
+        "fichas": [
+          { "texto": "La nota: «sin armas»", "dibujo": "documento", "en": 0.05 },
+          { "texto": "La banda: entró armada", "dibujo": "volcan", "palabra": "armada", "resalta": true }
+        ]
+      }
+    },
+    "c4-no-coinciden": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Las armas",
+        "lineas": ["¿Eran de verdad?", "Las crónicas", "no coinciden"],
+        "resalta": 0
+      }
+    },
+    "c4-versiones": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Según las crónicas",
+        "fichas": [
+          { "texto": "Unas: de juguete", "dibujo": "documento", "palabra": "juguete" },
+          { "texto": "Otras: de fuego", "dibujo": "balanza", "palabra": "otras" }
+        ]
+      }
+    },
+    "c4-ellos-sabian": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "traje", "nombre": "La banda", "rol": "Sí lo sabía", "expresion": "astuto" },
+        "derecha": { "nombre": "Los rehenes", "rol": "No podían saberlo", "expresion": "serio" }
+      }
+    },
+    "c4-dentro": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Dentro del banco",
+        "lineas": ["Para quienes", "estaban dentro,", "cambia muy poco"],
+        "resalta": 2
+      }
+    },
+    "c4-cual": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "No podían saberlo",
+        "fichas": [
+          { "texto": "No sabían cuál era cuál", "dibujo": "balanza", "palabra": "saber" },
+          { "texto": "La amenaza fue real", "dibujo": "volcan", "palabra": "amenaza", "resalta": true }
+        ]
+      }
+    },
+    "c4-juego": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Lo que quiso la nota",
+        "lineas": ["Un juego de", "ladrones", "simpáticos"],
+        "resalta": 2
+      }
+    },
+    "c4-veintitres": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 23,
+        "unidad": "personas",
+        "rotulo": "No fue un juego",
+        "contar": true
+      }
+    },
+    "c4-promesa": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Lo que prometía la nota",
+        "fichas": [
+          { "texto": "Un golpe limpio", "dibujo": "documento", "en": 0.12 },
+          { "texto": "Sin rencores", "dibujo": "pluma", "palabra": "rencores" }
+        ]
+      }
+    },
+    "c4-grieta": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "La nota prometía un golpe limpio",
+        "lineas": ["El golpe tenía", "una grieta: no", "estaba en el túnel"],
+        "resalta": 2,
+        "dibujo": "derrumbe",
+        "palabra_dibujo": "grieta"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f45", "escena": "c4-hora", "cortes": [{ "escena": "c4-halcon", "palabra": 9 }] },
+    { "id": "f46", "escena": "c4-negocia", "cortes": [{ "escena": "c4-pizzas", "palabra": 10 }] },
+    { "id": "f47", "escena": "c4-duracion", "cortes": [{ "escena": "c4-horas", "palabra": 18 }] },
+    { "id": "f48", "escena": "c4-vacio", "cortes": [{ "escena": "c4-huida", "palabra": 10 }] },
+    { "id": "f49", "escena": "c4-arriba-abajo" },
+    { "id": "f50", "escena": "c4-nota", "cortes": [{ "escena": "c4-cita", "palabra": 11 }] },
+    { "id": "f51", "escena": "c4-mito" },
+    { "id": "f52", "escena": "c4-medias", "cortes": [{ "escena": "c4-dijo-hizo", "palabra": 10 }] },
+    { "id": "f53", "escena": "c4-no-coinciden", "cortes": [{ "escena": "c4-versiones", "palabra": 11 }, { "escena": "c4-ellos-sabian", "palabra": 26 }] },
+    { "id": "f54", "escena": "c4-dentro", "cortes": [{ "escena": "c4-cual", "palabra": 10 }] },
+    { "id": "f55", "escena": "c4-juego", "cortes": [{ "escena": "c4-veintitres", "palabra": 11 }] },
+    { "id": "f56", "escena": "c4-promesa", "cortes": [{ "escena": "c4-grieta", "palabra": 15 }] }
+  ]
+}
