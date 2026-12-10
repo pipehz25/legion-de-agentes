@@ -1,0 +1,136 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-titular": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["14 MEN · 21 HOURS", "ABOUT $30 MILLION"],
+        "resalta": 1,
+        "insignia": "A real case",
+        "todo_al_inicio": true,
+        "dibujo": "moneda"
+      }
+    },
+    "c0-date": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Sunday", "palabra": "Sunday," },
+          { "texto": "October 16", "palabra": "sixteenth," },
+          { "texto": "1994", "palabra": "ninety-four," }
+        ]
+      }
+    },
+    "c0-valle": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          { "centro": [-74.2, 8.8], "ancho": 12 },
+          { "centro": [-73.25, 10.2], "ancho": 5, "palabra": "People" }
+        ],
+        "lugares": [
+          { "texto": "Valledupar", "lugar": [-73.2532, 10.4631], "tipo": "destino", "palabra": "Valledupar.", "lado": "derecha" }
+        ]
+      }
+    },
+    "c0-rollout": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE TRUCK ROLLS", "OUT, LOADED", "WITH MONEY"],
+        "resalta": 2,
+        "insignia": "Early the next morning",
+        "dibujo": "moneda",
+        "palabra_dibujo": "money."
+      }
+    },
+    "c0-mission": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Getaway", "palabra": "getaway" },
+          { "texto": "Real", "palabra": "real," },
+          { "texto": "Goes wrong", "palabra": "wrong." }
+        ]
+      }
+    },
+    "c0-problem": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["MOST OF THAT CASH", "BECOMES A PROBLEM"],
+        "resalta": 1,
+        "insignia": "About to become a problem"
+      }
+    },
+    "c0-serials": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Within days",
+        "fichas": [
+          { "texto": "Serial numbers published", "dibujo": "documento", "palabra": "serial" },
+          { "texto": "Bills checked one by one", "dibujo": "cajero", "palabra": "checking", "resalta": true }
+        ]
+      }
+    },
+    "c0-trail": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Vault", "palabra": "vault" },
+          { "texto": "Mattress", "palabra": "mattress" },
+          { "texto": "Farm", "palabra": "farm" }
+        ]
+      }
+    },
+    "c0-checks": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Then",
+        "fichas": [
+          { "texto": "A traffic checkpoint", "dibujo": "bandera", "palabra": "checkpoint," },
+          { "texto": "Bank counters", "dibujo": "cajero", "palabra": "counters", "resalta": true }
+        ]
+      }
+    },
+    "c0-aftermath": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "How it ended",
+        "actual": 2,
+        "palabra_actual": "sentenced,",
+        "hitos": [
+          { "anio": "Oct 1994", "texto": "The robbery" },
+          { "anio": "Week 1", "texto": "First arrests begin", "palabra": "arrests" },
+          { "anio": "Years", "texto": "Dozens of people sentenced", "palabra": "dozens" }
+        ]
+      }
+    },
+    "c0-nothing": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "jefe",
+        "nombre": "Behind the plan",
+        "anios": "One account",
+        "rol": "Ends up with nothing",
+        "palabra_anios": "account,",
+        "palabra_rol": "ends"
+      }
+    },
+    "c0-question": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["WHY A CLEAN", "GETAWAY FALLS", "APART IN A WEEK?"],
+        "resalta": 2,
+        "insignia": "The question"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-titular" },
+    { "id": "f2", "escena": "c0-date", "cortes": [{ "escena": "c0-valle", "palabra": 14 }] },
+    { "id": "f3", "escena": "c0-rollout", "cortes": [{ "escena": "c0-mission", "palabra": 15 }] },
+    { "id": "f4", "escena": "c0-problem", "cortes": [{ "escena": "c0-serials", "palabra": 13 }] },
+    { "id": "f5", "escena": "c0-trail", "cortes": [{ "escena": "c0-checks", "palabra": 17 }] },
+    { "id": "f6", "escena": "c0-aftermath", "cortes": [{ "escena": "c0-nothing", "palabra": 19 }] },
+    { "id": "f7", "escena": "c0-question" }
+  ]
+}

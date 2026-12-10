@@ -1,0 +1,178 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-door": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 1,
+        "unidad": "meter",
+        "rotulo": "The thickness of the vault door",
+        "dibujo": "documento"
+      }
+    },
+    "c3-help": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "No one trick", "palabra": "trick." },
+          { "texto": "Inside help", "palabra": "inside" },
+          { "texto": "Time", "palabra": "time." }
+        ]
+      }
+    },
+    "c3-insiders": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Inside help keeps it quiet",
+        "fichas": [
+          { "texto": "A bank security employee", "dibujo": "documento", "palabra": "bank" },
+          { "texto": "An electronics specialist", "dibujo": "cajero", "palabra": "electronics", "resalta": true }
+        ]
+      }
+    },
+    "c3-guard": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "guardia",
+        "nombre": "The guard on duty",
+        "anios": "Tied up",
+        "palabra_anios": "guard"
+      }
+    },
+    "c3-nosteps": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["WE WON'T EXPLAIN", "HOW THE VAULT", "IS OPENED"],
+        "resalta": 2,
+        "insignia": "What matters is what it tells us",
+        "dibujo": "documento",
+        "palabra_dibujo": "explain"
+      }
+    },
+    "c3-built": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Patience", "palabra": "patience," },
+          { "texto": "Insiders", "palabra": "people" },
+          { "texto": "The building", "palabra": "building." }
+        ]
+      }
+    },
+    "c3-record": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE ONLY RECORD", "TWO TIMESTAMPS"],
+        "resalta": 1,
+        "insignia": "In the alarm computer",
+        "dibujo": "documento",
+        "palabra_dibujo": "timestamps"
+      }
+    },
+    "c3-stamps": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "The alarm computer log",
+        "hitos": [
+          { "anio": "6:15 A.M.", "texto": "In · Sunday, Oct. 16", "palabra": "six" },
+          { "anio": "2:51 A.M.", "texto": "Out · Monday, Oct. 17", "palabra": "two" }
+        ],
+        "actual": 1,
+        "palabra_actual": "two"
+      }
+    },
+    "c3-guess": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["HOW MANY HOURS", "INSIDE THE BANK?"],
+        "resalta": 1,
+        "insignia": "Guess before I tell you",
+        "todo_al_inicio": true,
+        "dibujo": "reloj"
+      }
+    },
+    "c3-21": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 21,
+        "antes": "about",
+        "unidad": "hours",
+        "rotulo": "Some accounts say 18",
+        "dibujo": "documento"
+      }
+    },
+    "c3-basement": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "Four stories",
+        "sub": "The vault is in the basement",
+        "lugares": [
+          { "texto": "The building", "dibujo": "edificio", "x": 0.3, "y": 0.3, "palabra": "vault" },
+          { "texto": "The vault, below", "dibujo": "boveda", "x": 0.7, "y": 0.72, "exacto": true, "palabra": "basement" }
+        ]
+      }
+    },
+    "c3-night": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["DOWN THERE", "THE WHOLE SUNDAY", "AND INTO THE NIGHT"],
+        "resalta": 2,
+        "insignia": "The city outside is on holiday",
+        "dibujo": "reloj",
+        "palabra_dibujo": "night"
+      }
+    },
+    "c3-silent": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "0",
+        "unidad": "alarms",
+        "rotulo": "reached the monitoring center or police",
+        "dibujo": "documento",
+        "contar": false
+      }
+    },
+    "c3-officials": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "agente",
+        "nombre": "The officials",
+        "anios": "Later said",
+        "rol": "The hardest part to explain",
+        "palabra_anios": "officials",
+        "palabra_rol": "hardest"
+      }
+    },
+    "c3-wrong": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["ONE THING GOES", "WRONG FOR THE CREW"],
+        "resalta": 1,
+        "insignia": "According to one account"
+      }
+    },
+    "c3-misjudged": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "jefe",
+        "nombre": "The crew",
+        "anios": "Misjudged",
+        "rol": "The vault: thicker and better protected",
+        "palabra_anios": "misjudged",
+        "palabra_rol": "thick"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f25", "escena": "c3-door", "cortes": [{ "escena": "c3-help", "palabra": 12 }] },
+    { "id": "f26", "escena": "c3-insiders", "cortes": [{ "escena": "c3-guard", "palabra": 19 }] },
+    { "id": "f27", "escena": "c3-nosteps", "cortes": [{ "escena": "c3-built", "palabra": 18 }] },
+    { "id": "f28", "escena": "c3-record", "cortes": [{ "escena": "c3-stamps", "palabra": 16 }] },
+    { "id": "f29", "escena": "c3-guess" },
+    { "id": "f30", "escena": "c3-21" },
+    { "id": "f31", "escena": "c3-basement", "cortes": [{ "escena": "c3-night", "palabra": 13 }] },
+    { "id": "f32", "escena": "c3-silent", "cortes": [{ "escena": "c3-officials", "palabra": 12 }] },
+    { "id": "f33", "escena": "c3-wrong", "cortes": [{ "escena": "c3-misjudged", "palabra": 12 }] }
+  ]
+}

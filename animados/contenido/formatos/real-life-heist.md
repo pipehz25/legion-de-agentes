@@ -390,6 +390,16 @@ leonida: {
 | Amberes, 2003 | They Emptied 100+ Boxes in a Diamond Vault — and a Half-Eaten Sandwich Got Them BUSTED |
 | Fortaleza, 2005 | They Tunneled Into Brazil's Central Bank for 3.5 TONS of Cash — a Truck Got Them BUSTED |
 | D. B. Cooper | The FBI Hunted Him for 45 YEARS — How D. B. Cooper Vanished From a Jet With $200,000 (el 2026-12-10; el primero, «He Jumped Out of a Jet With $200,000 — and the FBI Never Found Him», era casi igual a un video de otro canal: «He Jumped Out of a Plane With $200,000 and Was Never Found (D.B. Cooper)») |
+| Carbanak | Carbanak Hackers Took Up to $1 BILLION From Banks — Then Spain Arrested Their Alleged Leader (sin condena en las fuentes: «alleged» y sello ARRESTED, no BUSTED) |
+| Banco Río, 2006 | Surrounded by 200+ Cops, They Vanished Through a SEWER — One Phone Call Got Them BUSTED |
+| Valledupar, 1994 | They Drove Off With $30 MILLION From Colombia's Central Bank — But Most of the Cash Was Marked (el propuesto, «…Then the Cash Became WORTHLESS», exageraba: los billetes marcados se siguieron vendiendo) |
+
+**Aprendido en la tanda del 2026-12-10 (Carbanak, Banco Río, Valledupar):**
+- **No se vuelve a renderizar después del paquete de YouTube:** `producir.mjs` reescribe `descripcion.txt` y `fuentes.md` y borra `creditos-imagenes.md`. Si hay que corregir una escena, se corrige y se renderiza antes de lanzar el paquete. Si ya pasó, `descripcion.txt` se rehace con el `titulo` y el `texto` de `youtube.json`, que no se toca.
+- **Mito-realidad:** la afirmación que se pone a prueba va en pantalla como pregunta («Investigators proved $1 billion?»), nunca como titular afirmativo.
+- **JSON con `$`:** las escenas se escriben con node o con la herramienta de edición; un «$100» dentro de comillas dobles de PowerShell se pierde («Over  million»).
+- **Paneles del minimapa:** un año suelto en una fila lo cuenta el motor como número («Since 2013» salió «1,827»).
+- **Efectos de sonido:** la `palabra` tiene que coincidir con la narración («Spain's», «twenty-one», «Twenty-four» no casaron y el motor los omitió sin avisar).
 
 **«GTA» y la marca del juego:**
 - Por defecto, la palabra no va en el título.

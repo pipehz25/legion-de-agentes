@@ -1,0 +1,182 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-exit": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "Monday, nearly 3 a.m.",
+        "sub": "The truck leaves by the front door",
+        "lugares": [
+          { "texto": "The bank", "dibujo": "banco", "x": 0.3, "y": 0.3, "palabra": "morning" },
+          { "texto": "The truck", "dibujo": "carro", "x": 0.72, "y": 0.72, "palabra": "truck" }
+        ],
+        "ruta": { "de": 0, "a": 1, "estilo": "solida", "forma": "curva", "palabra": "pulls" },
+        "marcas": [
+          { "tipo": "rotulo", "texto": "Sealed packages of cash", "x": 0.55, "y": 0.6, "palabra": "sealed" }
+        ]
+      }
+    },
+    "c4-count": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 24072,
+        "unidad": "million pesos",
+        "rotulo": "About $30 million in cash",
+        "dibujo": "moneda"
+      }
+    },
+    "c4-largest": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-74, 7.9], "ancho": 14.5 }],
+        "lugares": [
+          { "texto": "Largest cash theft", "lugar": [-73.2532, 10.4631], "tipo": "destino", "lado": "derecha", "palabra": "largest" }
+        ]
+      }
+    },
+    "c4-decade": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["EVERY CASH ROBBERY", "OF THE PREVIOUS", "TEN YEARS COMBINED"],
+        "resalta": 2,
+        "insignia": "One magazine says it was bigger than",
+        "dibujo": "documento",
+        "palabra_dibujo": "combined."
+      }
+    },
+    "c4-mito": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "They took everything in the vault",
+        "fichas": [
+          { "texto": "Myth", "dibujo": "moneda", "palabra": "Myth" },
+          { "texto": "Reality", "dibujo": "balanza", "palabra": "reality?" }
+        ]
+      }
+    },
+    "c4-left": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 6,
+        "antes": "MYTH · about",
+        "unidad": "billion pesos",
+        "rotulo": "Left behind: the truck is full",
+        "dibujo": "moneda"
+      }
+    },
+    "c4-denoms": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "What they did take",
+        "fichas": [
+          { "texto": "10,000-peso bills", "dibujo": "moneda", "palabra": "ten" },
+          { "texto": "5,000-peso bills", "dibujo": "moneda", "palabra": "five" },
+          { "texto": "2,000-peso bills", "dibujo": "moneda", "palabra": "two" }
+        ]
+      }
+    },
+    "c4-serials": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["ROUGHLY 4 MILLION", "BILLS, EACH WITH", "A SERIAL NUMBER"],
+        "resalta": 2,
+        "insignia": "And the bank has the list",
+        "dibujo": "documento",
+        "palabra_dibujo": "list."
+      }
+    },
+    "c4-18": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 18,
+        "antes": "more than",
+        "unidad": "billion pesos",
+        "rotulo": "Unissued bills",
+        "dibujo": "documento"
+      }
+    },
+    "c4-notes": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["NEW NOTES NOT YET", "IN CIRCULATION"],
+        "resalta": 1,
+        "insignia": "Unissued: never released by the bank"
+      }
+    },
+    "c4-ordinary": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 5.5,
+        "decimales": 1,
+        "antes": "only about",
+        "unidad": "billion pesos",
+        "rotulo": "Ordinary money deposited the week before",
+        "dibujo": "moneda"
+      }
+    },
+    "c4-official": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "agente",
+        "nombre": "An official",
+        "anios": "At the time",
+        "rol": "Compared the unissued bills to Monopoly money",
+        "palabra_anios": "official",
+        "palabra_rol": "Monopoly"
+      }
+    },
+    "c4-decision": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE CENTRAL BANK", "MAKES ITS DECISION"],
+        "resalta": 1,
+        "insignia": "As soon as the robbery is discovered",
+        "dibujo": "balanza",
+        "palabra_dibujo": "decision:"
+      }
+    },
+    "c4-nopay": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "0",
+        "unidad": "unissued notes",
+        "rotulo": "The bank will not pay for a single one",
+        "dibujo": "documento",
+        "contar": false
+      }
+    },
+    "c4-problem": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "jefe",
+        "nombre": "The crew",
+        "anios": "A problem",
+        "rol": "Nobody planned for it",
+        "palabra_anios": "crew,",
+        "palabra_rol": "problem"
+      }
+    },
+    "c4-paper": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["CASH YOU CANNOT", "SPEND IS JUST PAPER"],
+        "resalta": 1,
+        "insignia": "And the clock is already running",
+        "dibujo": "reloj",
+        "palabra_dibujo": "clock"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f34", "escena": "c4-exit" },
+    { "id": "f35", "escena": "c4-count", "cortes": [{ "escena": "c4-largest", "palabra": 16 }, { "escena": "c4-decade", "palabra": 28 }] },
+    { "id": "f36", "escena": "c4-mito" },
+    { "id": "f37", "escena": "c4-left" },
+    { "id": "f38", "escena": "c4-denoms", "cortes": [{ "escena": "c4-serials", "palabra": 17 }] },
+    { "id": "f39", "escena": "c4-18", "cortes": [{ "escena": "c4-notes", "palabra": 14 }, { "escena": "c4-ordinary", "palabra": 25 }] },
+    { "id": "f40", "escena": "c4-official" },
+    { "id": "f41", "escena": "c4-decision", "cortes": [{ "escena": "c4-nopay", "palabra": 13 }] },
+    { "id": "f42", "escena": "c4-problem", "cortes": [{ "escena": "c4-paper", "palabra": 10 }] }
+  ]
+}
