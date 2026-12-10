@@ -336,7 +336,7 @@
     // En ingles (window.__idioma "en") la nota por defecto es "Diagram, not to scale". Con un tema que pone
     // el medidor de busqueda arriba a la derecha (--nota-lugar: abajo-izquierda, leonida), la nota va abajo
     // a la izquierda y esa esquina queda ocupada.
-    const nota = D.nota === false ? "" : String(D.nota || (window.__idioma === "en" ? "Diagram, not to scale" : "Esquema, no a escala"));
+    const nota = D.nota === false ? "" : String(D.nota || (window.__idioma === "en" ? "Diagram, not to scale" : window.__idioma === "pt" ? "Esquema, sem escala" : "Esquema, no a escala"));
     const notaAbajo = colorTema("--nota-lugar", "") === "abajo-izquierda";
     if (notaAbajo) ocupa([1500, 20, 1900, 100]);
     if (nota && notaAbajo) {

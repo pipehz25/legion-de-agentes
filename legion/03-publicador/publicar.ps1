@@ -257,7 +257,13 @@ function AlcanceCompletoYoutube { $null = TokenYoutube; @(($cacheAlc[(ClaveCred 
 function CanalYoutube { @((Api Get 'https://www.googleapis.com/youtube/v3/channels?part=snippet,status&mine=true' $null @{ Authorization = "Bearer $(TokenYoutube)" }).items)[0] }
 function UrlYoutube([string]$id, [string]$formato) { if ($formato -eq 'largo') { "https://www.youtube.com/watch?v=$id" } else { "https://www.youtube.com/shorts/$id" } }
 # Lo que manda el manual de YouTube (legion/03-publicador/manual-youtube.md, D-22) y se configura en config.json
-function AvisoYoutube { ([string](Campo $config.plataformas.youtube 'aviso')).Trim() }
+# Una cuenta que publica en otro idioma lleva su propio 'aviso' (traduccion fiel y revisada); si no, va el de youtube.aviso
+function AvisoYoutube([string]$alias) {
+    if (-not $alias) { $alias = $script:cuentaAct }
+    $propio = [string](Campo (CfgCuenta 'youtube' $alias) 'aviso')
+    if ($propio.Trim()) { return $propio.Trim() }
+    ([string](Campo $config.plataformas.youtube 'aviso')).Trim()
+}
 function Veces([string]$texto, [string]$buscar) {
     if (-not $buscar) { return 0 }
     $n = 0; $i = 0
@@ -833,7 +839,7 @@ function Validar($envio, [string]$p, [string]$archivo) {
                 if ($titulo.Contains($m) -or $texto.Contains($m)) { $err.Add("Queda un marcador sin reemplazar en el titulo o la descripcion: $m (manual sec. 18.3)") }
             }
             # sec. 10.1: el aviso educativo, exactamente una vez, en su propio parrafo y antes de los hashtags
-            $aviso = AvisoYoutube
+            $aviso = AvisoYoutube (AliasDe $envio)
             if (-not $aviso) { $err.Add('Falta youtube.aviso en config.json: sin el aviso educativo no se sube nada (manual sec. 10.1)') }
             else {
                 $n = Veces $texto $aviso

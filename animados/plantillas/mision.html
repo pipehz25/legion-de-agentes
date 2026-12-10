@@ -144,7 +144,7 @@
 
     const EN = window.__idioma === "en";
     const num = Math.max(0, Math.round(Number(D.numero) || 0));
-    $("kicker").textContent = D.kicker ? String(D.kicker) : `${EN ? "MISSION" : "MISIÓN"} ${String(num).padStart(2, "0")}`;
+    $("kicker").textContent = D.kicker ? String(D.kicker) : `${EN ? "MISSION" : window.__idioma === "pt" ? "MISSÃO" : "MISIÓN"} ${String(num).padStart(2, "0")}`;
     $("titulo").style.fontSize = tamPara(String(D.titulo).toUpperCase(), 1680, 132, 72, T.anchoTitulo) + "px";
     const haySub = String(D.sub || "").trim() !== "";
     const conHud = D.hud_nivel !== undefined && D.hud_nivel !== null && D.hud_nivel !== "";

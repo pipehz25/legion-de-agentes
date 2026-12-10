@@ -1,6 +1,6 @@
 {
   "_info": "Encargos de personas al Narrador con /encargo (D-29). Los escriben el orquestador de /encargo y el Narrador. Estados del encargo: analizando, esperando-ok, produciendo, pausado. Estados de un tema: propuesto, en-produccion (con pc), hecho (con fecha y ruta), descartado. Los temas de los encargos viven aqui, no en temas.json, para que /turno-narrador y /turno-shorts no se los lleven. El formato de cada encargo esta en animados/contenido/formatos/<formato>.md.",
-  "actualizado": "2026-12-10T11:48:06-05:00",
+  "actualizado": "2026-12-10T12:37:21-05:00",
   "encargos": [
     {
       "id": "enc-robos-famosos",
@@ -33,7 +33,7 @@
           "fecha": "2026-12-10",
           "de": "santiago",
           "dicho": "necesito que lo que suban en un canal lo vayan subiendo en los otros de forma intercalada, si en un canal subiste el 1 en el otro subes el 2 y en el otro el 3; conviene subir en diferente orden en cada canal para saber cuál contenido nos funciona",
-          "texto": "Rotación D-35 con Getaway Kings (enc-getaway-kings): cada caso se hace en los dos canales, con guion, ángulo, título y miniatura propios, y en distinto orden. Antes de pedir temas nuevos se hacen los gemelos que faltan, del más antiguo al más nuevo. El tema lleva el campo gemelo."
+          "texto": "Rotación D-35 con Getaway Kings (enc-getaway-kings): cada caso se hace en los dos canales, con guion, ángulo, título y miniatura propios, y en distinto orden. Antes de pedir temas nuevos se hacen los gemelos que faltan, del más antiguo al más nuevo. Cada tema lleva el campo caso, que une los temas del mismo caso en enc-robos-famosos, enc-getaway-kings y enc-golpe-pt (portugués)."
         }
       ],
       "temas": [
@@ -71,7 +71,7 @@
           "hecho": "2026-12-09",
           "mp4": "Descargas/Narrador-encargos/enc-robos-famosos/en-banrep-valledupar/en-banrep-valledupar.mp4 (12:45, 5 Shorts en shorts/)",
           "titulo_final": "Así ROBARON el BANCO de la REPÚBLICA de Colombia: 24.000 MILLONES de pesos",
-          "gemelo": "en-gk-banrep-valledupar"
+          "caso": "valledupar-1994"
         },
         {
           "id": "en-tunel-fortaleza",
@@ -118,7 +118,7 @@
           "mp4": "Descargas/Narrador-encargos/enc-robos-famosos/en-tunel-fortaleza/en-tunel-fortaleza.mp4 (10:50, 5 Shorts en shorts/)",
           "titulo_final": "Así ROBARON R$ 164 MILLONES al Banco Central de Brasil (y un CAMIÓN los delató)",
           "voz_creditos": 11049,
-          "gemelo": "en-gk-fortaleza-tunnel"
+          "caso": "fortaleza-2005"
         },
         {
           "id": "en-banco-rio-acassuso",
@@ -155,7 +155,7 @@
           "mp4": "Descargas/Narrador-encargos/enc-robos-famosos/en-banco-rio-acassuso/en-banco-rio-acassuso.mp4 (12:09, 5 Shorts en shorts/)",
           "titulo_final": "Así ROBARON el BANCO RÍO de Argentina: 145 CAJAS y una LLAMADA que los delató",
           "voz_creditos": 12151,
-          "gemelo": "en-gk-banco-rio-acassuso"
+          "caso": "banco-rio-2006"
         },
         {
           "id": "en-diamantes-amberes",
@@ -192,7 +192,7 @@
           "mp4": "Descargas/Narrador-encargos/enc-robos-famosos/en-diamantes-amberes/en-diamantes-amberes.mp4 (12:54, 5 Shorts en shorts/)",
           "titulo_final": "Así ROBARON unos 100 MILLONES de DÓLARES en DIAMANTES… y los delató un SÁNDWICH",
           "voz_creditos": 11815,
-          "gemelo": "en-gk-antwerp-diamonds"
+          "caso": "amberes-2003"
         },
         {
           "id": "en-carbanak",
@@ -229,40 +229,40 @@
           "mp4": "Descargas/Narrador-encargos/enc-robos-famosos/en-carbanak/en-carbanak.mp4 (12:06, 5 Shorts en shorts/)",
           "titulo_final": "Así ROBARON 100 BANCOS sin entrar a ninguno: hasta 1.000 MILLONES de dólares",
           "voz_creditos": 12095,
-          "gemelo": "en-gk-carbanak"
+          "caso": "carbanak"
         },
         {
           "id": "en-loomis-fargo",
-          "gemelo": "en-gk-loomis-fargo",
           "titulo": "Así ROBARON 17 MILLONES de dólares de una BÓVEDA en EE. UU.… y el que los sacó huyó a MÉXICO",
           "pregunta": "¿Cómo sacó un supervisor de bóveda más de 17 millones de dólares en efectivo de Loomis Fargo, en Charlotte, en una sola noche, y por qué lo que gastaron sus cómplices tumbó el plan?",
           "angulo": "Contado desde Latinoamérica: el hombre de adentro huye a México (lo detienen cerca de Cozumel) mientras sus cómplices se quedan con el dinero en Carolina del Norte. El mecanismo se cuenta sin receta: la bóveda, la camioneta de la empresa y las cámaras que lo grabaron. El detalle que los delató es el gasto: de una casa móvil a una casa de 635.000 dólares y un BMW. Getaway Kings contó la huida en dos rutas; aquí el centro es el plan y cómo el dinero los delató.",
-          "nota": "Rotación D-35: gemelo de en-gk-loomis-fargo (Getaway Kings). Reusa su investigación (salidas/narrador/en-gk-loomis-fargo/fuentes.md; su guion solo como referencia de hechos, nunca para traducirlo). Guion, ángulo, título y miniatura propios de este formato. Vuelve a confirmar cada cifra con su fuente.",
+          "nota": "Rotación D-35: el mismo caso ya lo hizo en-gk-loomis-fargo (Getaway Kings). Reusa su investigación (salidas/narrador/en-gk-loomis-fargo/fuentes.md; su guion solo como referencia de hechos, nunca para traducirlo). Guion, ángulo, título y miniatura propios de este formato. Vuelve a confirmar cada cifra con su fuente.",
           "estado": "propuesto",
           "de": "santiago",
-          "propuesto": "2026-12-10"
+          "propuesto": "2026-12-10",
+          "caso": "loomis-fargo-1997"
         },
         {
           "id": "en-bonnie-clyde",
-          "gemelo": "en-gk-bonnie-clyde",
           "titulo": "Así HUÍAN Bonnie y Clyde: 2 AÑOS burlando a la policía de EE. UU. por menos de 1.500 dólares por golpe",
           "pregunta": "¿Por qué una pareja que nunca sacó mucho más de 1.500 dólares en un golpe pasó dos años huyendo de la policía, y qué trato con la familia de uno de su banda le puso fin?",
           "angulo": "Mito o realidad: el cine los volvió ladrones de bancos glamurosos, pero robaban sobre todo tiendas, gasolineras y bancos pequeños. El mecanismo es la huida: carros robados y fronteras estatales que la policía local no podía cruzar. Las muertes, en una frase y sin detalles (límites del nicho). El final: el trato con la familia de un miembro de la banda.",
-          "nota": "Rotación D-35: gemelo de en-gk-bonnie-clyde (Getaway Kings). Reusa su investigación (salidas/narrador/en-gk-bonnie-clyde/fuentes.md; su guion solo como referencia de hechos, nunca para traducirlo). Guion, ángulo, título y miniatura propios de este formato. Vuelve a confirmar cada cifra con su fuente.",
+          "nota": "Rotación D-35: el mismo caso ya lo hizo en-gk-bonnie-clyde (Getaway Kings). Reusa su investigación (salidas/narrador/en-gk-bonnie-clyde/fuentes.md; su guion solo como referencia de hechos, nunca para traducirlo). Guion, ángulo, título y miniatura propios de este formato. Vuelve a confirmar cada cifra con su fuente.",
           "estado": "propuesto",
           "de": "santiago",
-          "propuesto": "2026-12-10"
+          "propuesto": "2026-12-10",
+          "caso": "bonnie-clyde"
         },
         {
           "id": "en-db-cooper",
-          "gemelo": "en-gk-db-cooper",
           "titulo": "Así SECUESTRÓ un AVIÓN en EE. UU. por 200.000 dólares… y SALTÓ: el FBI lo buscó 45 AÑOS",
           "pregunta": "¿Cómo desapareció en 1971 un hombre que saltó de un Boeing 727 con 200.000 dólares, y qué pista apareció nueve años después a la orilla de un río?",
           "angulo": "El caso sin resolver: qué pasó, nunca cómo hacerlo (límites del nicho). El rastro del dinero: los billetes de 20 con números de serie anotados y los 5.800 dólares que encontró un niño en 1980. Mito o realidad con los sospechosos, y por qué el FBI cerró el caso activo en 2016.",
-          "nota": "Rotación D-35: gemelo de en-gk-db-cooper (Getaway Kings). Reusa su investigación (salidas/narrador/en-gk-db-cooper/fuentes.md; su guion solo como referencia de hechos, nunca para traducirlo). Guion, ángulo, título y miniatura propios de este formato. Vuelve a confirmar cada cifra con su fuente.",
+          "nota": "Rotación D-35: el mismo caso ya lo hizo en-gk-db-cooper (Getaway Kings). Reusa su investigación (salidas/narrador/en-gk-db-cooper/fuentes.md; su guion solo como referencia de hechos, nunca para traducirlo). Guion, ángulo, título y miniatura propios de este formato. Vuelve a confirmar cada cifra con su fuente.",
           "estado": "propuesto",
           "de": "santiago",
-          "propuesto": "2026-12-10"
+          "propuesto": "2026-12-10",
+          "caso": "db-cooper-1971"
         }
       ]
     },
@@ -303,7 +303,7 @@
           "fecha": "2026-12-10",
           "de": "santiago",
           "dicho": "necesito que lo que suban en un canal lo vayan subiendo en los otros de forma intercalada, si en un canal subiste el 1 en el otro subes el 2 y en el otro el 3; conviene subir en diferente orden en cada canal para saber cuál contenido nos funciona",
-          "texto": "Rotación D-35 con El Plano del Golpe (enc-robos-famosos): cada caso se hace en los dos canales, con guion, ángulo, título y miniatura propios, y en distinto orden. Antes de pedir temas nuevos se hacen los gemelos que faltan, del más antiguo al más nuevo. El tema lleva el campo gemelo."
+          "texto": "Rotación D-35 con El Plano del Golpe (enc-robos-famosos): cada caso se hace en los dos canales, con guion, ángulo, título y miniatura propios, y en distinto orden. Antes de pedir temas nuevos se hacen los gemelos que faltan, del más antiguo al más nuevo. Cada tema lleva el campo caso, que une los temas del mismo caso en enc-robos-famosos, enc-getaway-kings y enc-golpe-pt (portugués)."
         }
       ],
       "temas": [
@@ -344,7 +344,7 @@
           },
           "duracion": "10:19",
           "voz_creditos": 10192,
-          "gemelo": "en-loomis-fargo"
+          "caso": "loomis-fargo-1997"
         },
         {
           "id": "en-gk-bonnie-clyde",
@@ -382,7 +382,7 @@
           },
           "duracion": "10:44",
           "voz_creditos": 10536,
-          "gemelo": "en-bonnie-clyde"
+          "caso": "bonnie-clyde"
         },
         {
           "id": "en-gk-antwerp-diamonds",
@@ -424,7 +424,7 @@
             "shorts": "5 cortados; se suben privados el 2026-12-11 por el limite diario",
             "shorts_estado": "aprobados por Santiago (2026-12-10): del 18 al 22 de dic a las 12 pm ET; se suben con el turno diario de Shorts"
           },
-          "gemelo": "en-diamantes-amberes"
+          "caso": "amberes-2003"
         },
         {
           "id": "en-gk-fortaleza-tunnel",
@@ -472,7 +472,7 @@
             "shorts_estado": "programados del 2026-12-13 al 2026-12-17 a las 12:00 (hora del Este), uno por dia; falta poner el video relacionado a mano en Studio cuando el largo sea publico"
           },
           "fecha": "2026-12-10",
-          "gemelo": "en-tunel-fortaleza"
+          "caso": "fortaleza-2005"
         },
         {
           "id": "en-gk-db-cooper",
@@ -509,37 +509,141 @@
             "shorts": "5 cortados; se suben privados desde el 2026-12-11 por el limite diario",
             "shorts_estado": "5 cortados con envio; se suben privados con el turno diario; sin fecha hasta que Santiago revise el largo"
           },
-          "gemelo": "en-db-cooper"
+          "caso": "db-cooper-1971"
         },
         {
           "id": "en-gk-banrep-valledupar",
-          "gemelo": "en-banrep-valledupar",
           "titulo": "They Robbed Colombia's Central Bank Over a Holiday Weekend — Then the Cash Became WORTHLESS",
           "pregunta": "¿Cómo se llevaron unos 24.000 millones de pesos de la bóveda del Banco de la República en Valledupar en un puente festivo de 1994, y por qué la mayor parte de esos billetes dejó de valer?",
           "angulo": "La cacería por el dinero: el banco publicó los números de serie de los billetes sin emitir y el botín se volvió difícil de gastar; las estrellas suben cada vez que alguien intenta usarlos. La bóveda va en un solo plano y sin pasos. El gerente acusado y después indemnizado se cuenta como inocente. Para el público de EE. UU., las cifras en dólares de 1994, con su fuente.",
-          "nota": "Rotación D-35: gemelo de en-banrep-valledupar (El Plano del Golpe). Reusa su investigación (salidas/narrador/en-banrep-valledupar/fuentes.md; su guion solo como referencia de hechos, nunca para traducirlo). Guion, ángulo, título y miniatura propios de este formato. Vuelve a confirmar cada cifra con su fuente.",
+          "nota": "Rotación D-35: el mismo caso ya lo hizo en-banrep-valledupar (El Plano del Golpe). Reusa su investigación (salidas/narrador/en-banrep-valledupar/fuentes.md; su guion solo como referencia de hechos, nunca para traducirlo). Guion, ángulo, título y miniatura propios de este formato. Vuelve a confirmar cada cifra con su fuente.",
           "estado": "propuesto",
           "de": "santiago",
-          "propuesto": "2026-12-10"
+          "propuesto": "2026-12-10",
+          "caso": "valledupar-1994"
         },
         {
           "id": "en-gk-banco-rio-acassuso",
-          "gemelo": "en-banco-rio-acassuso",
           "titulo": "The \"Heist of the Century\": 200 Cops Outside, 145 Boxes Emptied — and They Escaped Through the SEWER",
           "pregunta": "¿Cómo salió una banda de un banco de Buenos Aires rodeado por unos 200 policías, con el contenido de 145 cajas de seguridad, y qué llamada los hizo caer?",
           "angulo": "La huida: mientras negociaban con la policía afuera, la salida estaba bajo el piso (desagüe pluvial y botes inflables), contada sin pasos. Mito o realidad: la nota «sin armas ni rencores» y las armas de juguete. BUSTED: la denuncia de la esposa de uno de ellos (sin nombrarla) y el cruce de unas 300.000 líneas celulares. Unos 17,8 millones de dólares nunca aparecieron.",
-          "nota": "Rotación D-35: gemelo de en-banco-rio-acassuso (El Plano del Golpe). Reusa su investigación (salidas/narrador/en-banco-rio-acassuso/fuentes.md; su guion solo como referencia de hechos, nunca para traducirlo). Guion, ángulo, título y miniatura propios de este formato. Vuelve a confirmar cada cifra con su fuente.",
+          "nota": "Rotación D-35: el mismo caso ya lo hizo en-banco-rio-acassuso (El Plano del Golpe). Reusa su investigación (salidas/narrador/en-banco-rio-acassuso/fuentes.md; su guion solo como referencia de hechos, nunca para traducirlo). Guion, ángulo, título y miniatura propios de este formato. Vuelve a confirmar cada cifra con su fuente.",
+          "estado": "propuesto",
+          "de": "santiago",
+          "propuesto": "2026-12-10",
+          "caso": "banco-rio-2006"
+        },
+        {
+          "id": "en-gk-carbanak",
+          "titulo": "Hackers Made ATMs Spit Out Cash — How the Carbanak Gang Took Up to $1 BILLION",
+          "pregunta": "¿Cómo se llevó una banda hasta 1.000 millones de dólares de unos 100 bancos sin pisar una sucursal, y cómo cayó su presunto líder en España?",
+          "angulo": "Una cacería digital: el minimapa recorre los países atacados y las estrellas suben con Kaspersky (2015), Europol y el FBI hasta la detención en Alicante en 2018. Prevención sin receta: todo empezó con un correo a un empleado. Mito o realidad con la cifra (300 millones probados en 2015 frente a más de 1.000 millones según Europol en 2018).",
+          "nota": "Rotación D-35: el mismo caso ya lo hizo en-carbanak (El Plano del Golpe). Reusa su investigación (salidas/narrador/en-carbanak/fuentes.md; su guion solo como referencia de hechos, nunca para traducirlo). Guion, ángulo, título y miniatura propios de este formato. Vuelve a confirmar cada cifra con su fuente.",
+          "estado": "propuesto",
+          "de": "santiago",
+          "propuesto": "2026-12-10",
+          "caso": "carbanak"
+        }
+      ]
+    },
+    {
+      "id": "enc-golpe-pt",
+      "creado": "2026-12-10T12:37:21-05:00",
+      "pc": "santiago",
+      "canal": "O Plano do Golpe (nombre propuesto; canal por crear; cuenta golpe-pt del Publicador en la raíz, D-35)",
+      "formato": "robo-con-mecanismo",
+      "idioma": "pt",
+      "nicho": "robos",
+      "tema_visual": "expediente",
+      "voz": "por elegir con Santiago antes de gastar (muestras gratis en docs/canales/o-plano-do-golpe.md §7)",
+      "estado": "esperando-ok",
+      "paquete_canal": "docs/canales/o-plano-do-golpe.md",
+      "referencias": [],
+      "instrucciones": [
+        {
+          "fecha": "2026-12-10",
+          "de": "santiago",
+          "dicho": "Canal nuevo en portugués (respuesta a: ¿cuál es el tercer canal?)",
+          "texto": "Tercer canal de robos, en portugués de Brasil, hermano de El Plano del Golpe (D-35). Mismo formato robo-con-mecanismo y tema expediente, con guion propio escrito en portugués de Brasil (nunca traducido palabra por palabra), \"idioma\": \"pt\" en cada guion.json, título con la fórmula del canal en portugués («Assim ROUBARAM…»), miniatura propia y el aviso educativo de la cuenta golpe-pt. Cifras en reais o dólares, con su fuente. Cada caso de los otros dos canales sale aquí en otro orden. No se produce hasta que exista el canal y Santiago elija la voz."
+        }
+      ],
+      "temas": [
+        {
+          "id": "en-pt-diamantes-antuerpia",
+          "caso": "amberes-2003",
+          "titulo": "Assim ROUBARAM 100 MILHÕES em DIAMANTES na Bélgica… e um SANDUÍCHE os entregou",
+          "angulo": "O cofre «impossível» do centro de diamantes de Antuérpia e o lixo jogado na beira da estrada que derrubou a quadrilha.",
+          "nota": "Rotación D-35: el mismo caso ya lo hicieron en-diamantes-amberes y en-gk-antwerp-diamonds. Reusa su investigación (salidas/narrador/<id>/fuentes.md; sus guiones solo como referencia de hechos). Guion en portugués de Brasil, ángulo, título y miniatura propios. Vuelve a confirmar cada cifra con su fuente.",
           "estado": "propuesto",
           "de": "santiago",
           "propuesto": "2026-12-10"
         },
         {
-          "id": "en-gk-carbanak",
-          "gemelo": "en-carbanak",
-          "titulo": "Hackers Made ATMs Spit Out Cash — How the Carbanak Gang Took Up to $1 BILLION",
-          "pregunta": "¿Cómo se llevó una banda hasta 1.000 millones de dólares de unos 100 bancos sin pisar una sucursal, y cómo cayó su presunto líder en España?",
-          "angulo": "Una cacería digital: el minimapa recorre los países atacados y las estrellas suben con Kaspersky (2015), Europol y el FBI hasta la detención en Alicante en 2018. Prevención sin receta: todo empezó con un correo a un empleado. Mito o realidad con la cifra (300 millones probados en 2015 frente a más de 1.000 millones según Europol en 2018).",
-          "nota": "Rotación D-35: gemelo de en-carbanak (El Plano del Golpe). Reusa su investigación (salidas/narrador/en-carbanak/fuentes.md; su guion solo como referencia de hechos, nunca para traducirlo). Guion, ángulo, título y miniatura propios de este formato. Vuelve a confirmar cada cifra con su fuente.",
+          "id": "en-pt-tunel-fortaleza",
+          "caso": "fortaleza-2005",
+          "titulo": "Assim ROUBARAM 164 MILHÕES do BANCO CENTRAL em Fortaleza",
+          "angulo": "O maior furto da história do Brasil contado para o público brasileiro: o túnel em corte e sem receita, e o rastro do dinheiro (a carreta com 11 carros parada em Minas Gerais).",
+          "nota": "Rotación D-35: el mismo caso ya lo hicieron en-tunel-fortaleza y en-gk-fortaleza-tunnel. Reusa su investigación (salidas/narrador/<id>/fuentes.md; sus guiones solo como referencia de hechos). Guion en portugués de Brasil, ángulo, título y miniatura propios. Vuelve a confirmar cada cifra con su fuente.",
+          "estado": "propuesto",
+          "de": "santiago",
+          "propuesto": "2026-12-10"
+        },
+        {
+          "id": "en-pt-carbanak",
+          "caso": "carbanak",
+          "titulo": "Assim ROUBARAM 100 BANCOS sem entrar em nenhum: até 1 BILHÃO de dólares",
+          "angulo": "Prevenção sem receita: tudo começou com um e-mail a um funcionário; o Brasil estava entre os países atacados; a prisão em Alicante em 2018.",
+          "nota": "Rotación D-35: el mismo caso ya lo hicieron en-carbanak. Reusa su investigación (salidas/narrador/<id>/fuentes.md; sus guiones solo como referencia de hechos). Guion en portugués de Brasil, ángulo, título y miniatura propios. Vuelve a confirmar cada cifra con su fuente.",
+          "estado": "propuesto",
+          "de": "santiago",
+          "propuesto": "2026-12-10"
+        },
+        {
+          "id": "en-pt-banco-rio",
+          "caso": "banco-rio-2006",
+          "titulo": "Assim ROUBARAM o BANCO RÍO na Argentina: 145 COFRES e uma fuga pelo ESGOTO",
+          "angulo": "O «roubo do século» argentino: a negociação com reféns enquanto a saída estava sob o piso, as armas de brinquedo e a denúncia que os derrubou.",
+          "nota": "Rotación D-35: el mismo caso ya lo hicieron en-banco-rio-acassuso. Reusa su investigación (salidas/narrador/<id>/fuentes.md; sus guiones solo como referencia de hechos). Guion en portugués de Brasil, ángulo, título y miniatura propios. Vuelve a confirmar cada cifra con su fuente.",
+          "estado": "propuesto",
+          "de": "santiago",
+          "propuesto": "2026-12-10"
+        },
+        {
+          "id": "en-pt-bonnie-clyde",
+          "caso": "bonnie-clyde",
+          "titulo": "Assim FUGIAM Bonnie e Clyde: 2 ANOS driblando a polícia dos EUA",
+          "angulo": "Mito ou verdade: o cinema os fez glamourosos, mas roubavam pouco; o mecanismo é a fuga pelas fronteiras estaduais. Mortes em uma frase, sem detalhes.",
+          "nota": "Rotación D-35: el mismo caso ya lo hicieron en-gk-bonnie-clyde. Reusa su investigación (salidas/narrador/<id>/fuentes.md; sus guiones solo como referencia de hechos). Guion en portugués de Brasil, ángulo, título y miniatura propios. Vuelve a confirmar cada cifra con su fuente.",
+          "estado": "propuesto",
+          "de": "santiago",
+          "propuesto": "2026-12-10"
+        },
+        {
+          "id": "en-pt-db-cooper",
+          "caso": "db-cooper-1971",
+          "titulo": "Assim SEQUESTROU um AVIÃO nos EUA por 200 MIL dólares… e SALTOU: o FBI o procurou por 45 ANOS",
+          "angulo": "O caso sem solução: o que aconteceu, nunca como fazer; as notas com número de série e o dinheiro achado por um menino em 1980.",
+          "nota": "Rotación D-35: el mismo caso ya lo hicieron en-gk-db-cooper. Reusa su investigación (salidas/narrador/<id>/fuentes.md; sus guiones solo como referencia de hechos). Guion en portugués de Brasil, ángulo, título y miniatura propios. Vuelve a confirmar cada cifra con su fuente.",
+          "estado": "propuesto",
+          "de": "santiago",
+          "propuesto": "2026-12-10"
+        },
+        {
+          "id": "en-pt-valledupar",
+          "caso": "valledupar-1994",
+          "titulo": "Assim ROUBARAM o BANCO CENTRAL da COLÔMBIA num feriado… e o dinheiro PERDEU o VALOR",
+          "angulo": "O cofre do Banco de la República em Valledupar e o contragolpe: o banco publicou as séries e o dinheiro virou «notas vallenatas» que ninguém aceitava. O gerente acusado foi indenizado: se conta como inocente.",
+          "nota": "Rotación D-35: el mismo caso ya lo hicieron en-banrep-valledupar. Reusa su investigación (salidas/narrador/<id>/fuentes.md; sus guiones solo como referencia de hechos). Guion en portugués de Brasil, ángulo, título y miniatura propios. Vuelve a confirmar cada cifra con su fuente.",
+          "estado": "propuesto",
+          "de": "santiago",
+          "propuesto": "2026-12-10"
+        },
+        {
+          "id": "en-pt-loomis-fargo",
+          "caso": "loomis-fargo-1997",
+          "titulo": "Assim ROUBARAM 17 MILHÕES de dólares de um COFRE nos EUA… e a MANSÃO os entregou",
+          "angulo": "O homem de dentro foge para o México enquanto os cúmplices gastam: de um trailer para uma casa de 635 mil dólares e um BMW.",
+          "nota": "Rotación D-35: el mismo caso ya lo hicieron en-gk-loomis-fargo. Reusa su investigación (salidas/narrador/<id>/fuentes.md; sus guiones solo como referencia de hechos). Guion en portugués de Brasil, ángulo, título y miniatura propios. Vuelve a confirmar cada cifra con su fuente.",
           "estado": "propuesto",
           "de": "santiago",
           "propuesto": "2026-12-10"

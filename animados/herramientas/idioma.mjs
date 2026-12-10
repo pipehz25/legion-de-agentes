@@ -3,7 +3,7 @@
 // El idioma sale del guion ("idioma": "en") o, si el guion no lo dice, del formato que nombra
 // ("formato": "real-life-heist" -> animados/contenido/formatos/real-life-heist.md, linea "idioma: en"
 // de su cabecera). Sin ninguno de los dos, es espanol ("es"), y todo sale exactamente como siempre.
-// Idiomas: "es" (por defecto) y "en" (ingles de EE. UU.). "en-US" o "en_us" cuentan como "en".
+// Idiomas: "es" (por defecto), "en" (ingles de EE. UU.) y "pt" (portugues de Brasil). "en-US" o "en_us" cuentan como "en".
 //
 // Lo usan voz.mjs (whisper y la voz local), montaje.mjs (lang del html y window.__idioma, que leen
 // las plantillas para los numeros: 1.234,5 en espanol y 1,234.5 en ingles), largo.mjs (tarjetas,
@@ -16,7 +16,7 @@ import { fileURLToPath } from "node:url";
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const FORMATOS = path.resolve(AQUI, "..", "contenido", "formatos");
 
-export const IDIOMAS = ["es", "en"];
+export const IDIOMAS = ["es", "en", "pt"];
 
 // "en", "EN", "en-US", "en_us" -> "en"; cualquier otra cosa que no se conozca -> null.
 function normaIdioma(valor) {
@@ -41,7 +41,7 @@ function idiomaDelFormato(formato) {
 export function idiomaDe(guion) {
   if (guion && guion.idioma !== undefined && guion.idioma !== null && guion.idioma !== "") {
     const propio = normaIdioma(guion.idioma);
-    if (!propio) throw new Error(`"idioma": "${guion.idioma}" no se conoce; usa "es" (por defecto) o "en".`);
+    if (!propio) throw new Error(`"idioma": "${guion.idioma}" no se conoce; usa "es" (por defecto), "en" o "pt".`);
     return propio;
   }
   return (guion && idiomaDelFormato(guion.formato)) || "es";
@@ -84,6 +84,25 @@ const TEXTOS = {
     hashtagsShorts: "#Shorts #TrueCrime #History",
     vozLocal: "en-us",
     whisper: "en",
+  },
+  // Portugues de Brasil (D-35, canal en portugues de robos). Numeros como en espanol: 1.234,5.
+  pt: {
+    capitulo: "Capítulo",
+    introduccion: "Introdução",
+    escenaPendiente: "Cena pendente",
+    capitulos: "CAPÍTULOS",
+    fuentes: "FONTES",
+    imagenes: "IMAGENS (Wikimedia Commons)",
+    imagenesLibres: (n) => `- Além disso, ${n} imagem(ns) de domínio público ou CC0.`,
+    avisoComentario: "A lista completa de fontes, com os links, está no comentário fixado.",
+    fuentesDelVideo: "Fontes deste vídeo:",
+    videoCompleto: "Vídeo completo no canal",
+    notaPlano: "Esquema, sem escala",
+    notaMinimapa: "Mapa esquemático",
+    mision: "MISSÃO",
+    hashtagsShorts: "#Shorts #História #CasosReais",
+    vozLocal: "pt-br",
+    whisper: "pt",
   },
 };
 

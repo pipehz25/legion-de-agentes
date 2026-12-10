@@ -340,9 +340,12 @@
     const r3 = (n) => Math.round(n * 1000) / 1000;
     const TIPOS = ["busted", "escaped", "unsolved", "closed"];
     const tipo = TIPOS.includes(String(D.tipo || "").toLowerCase()) ? String(D.tipo).toLowerCase() : "busted";
+    const PT = window.__idioma === "pt";
     const SELLOS = EN
       ? { busted: "BUSTED", escaped: "ESCAPED", unsolved: "UNSOLVED" }
-      : { busted: "CAPTURADOS", escaped: "PRÓFUGOS", unsolved: "SIN RESOLVER" };
+      : PT
+        ? { busted: "CAPTURADOS", escaped: "FORAGIDOS", unsolved: "SEM SOLUÇÃO" }
+        : { busted: "CAPTURADOS", escaped: "PRÓFUGOS", unsolved: "SIN RESOLVER" };
     const cerrado = tipo === "closed";
     const t0 = tope(D.palabra ? momento(D.palabra, 0.02) : 0.15, 2.2);
 
@@ -461,12 +464,12 @@
       // $17.3M / $635K: corto, en el idioma del video.
       const corto = (n) => {
         const d = (v) => numeroEs(v, v < 100 && Math.round(v * 10) % 10 ? 1 : 0);
-        if (n >= 1e9) return mon + d(n / 1e9) + (EN ? "B" : " mil M");
-        if (n >= 1e6) return mon + d(n / 1e6) + (EN ? "M" : " M");
+        if (n >= 1e9) return mon + d(n / 1e9) + (EN ? "B" : PT ? " bi" : " mil M");
+        if (n >= 1e6) return mon + d(n / 1e6) + (EN ? "M" : PT ? " mi" : " M");
         if (n >= 1e4) return mon + d(n / 1e3) + (EN ? "K" : " mil");
         return mon + numeroEs(n);
       };
-      $("etq-r").textContent = String(B.etiqueta_robado || (EN ? "STOLEN" : "ROBADO"));
+      $("etq-r").textContent = String(B.etiqueta_robado || (EN ? "STOLEN" : PT ? "ROUBADO" : "ROBADO"));
       $("etq-v").textContent = String(B.etiqueta_recuperado || (EN ? "RECOVERED" : "RECUPERADO"));
       $("monto-r").textContent = corto(robado) + uni;
       $("monto-v").textContent = corto(recuperado) + uni;
@@ -478,7 +481,7 @@
       if (!nunca) tl.fromTo(el("barra-v"), { width: 0 }, { width: Math.max(8, Math.round(640 * k)), duration: 0.8, ease: "power2.out" }, r3(tb + 0.5));
       if (nunca) {
         $("fila-v").style.display = "none";
-        $("nunca").textContent = EN ? "LOOT · NEVER FOUND" : "BOTÍN · NUNCA APARECIÓ";
+        $("nunca").textContent = EN ? "LOOT · NEVER FOUND" : PT ? "BUTIM · NUNCA APARECEU" : "BOTÍN · NUNCA APARECIÓ";
         $("nunca").style.top = y + 96 + "px";
         tl.fromTo(el("nunca"), { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, r3(tb + 0.9));
       }

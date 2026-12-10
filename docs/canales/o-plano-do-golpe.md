@@ -1,0 +1,100 @@
+# Canal en portugués de robos («O Plano do Golpe»): paquete para crearlo
+
+Decisión D-35 (2026-12-10). Es el tercer canal de robos, hermano de El Plano del Golpe (español) y de Getaway Kings (inglés). Cada caso sale en los tres canales, en distinto orden, para saber qué casos funcionan y cuáles no.
+- **Producción:** en la PC de Santiago, con el encargo `enc-golpe-pt`, el formato `robo-con-mecanismo` y el tema `expediente`. El guion se escribe en portugués de Brasil y lleva `"idioma": "pt"`.
+- **Publicación:** con la cuenta `golpe-pt` de `legion/03-publicador/config.json` (en la raíz y apagada hasta que exista el canal). Lleva su propio aviso educativo en portugués.
+
+**Estado (2026-12-10):** falta crear el canal, elegir la voz (§7) y autorizar la cuenta (§6). Sin eso no se produce ni se gasta nada.
+
+## 1. Datos del canal
+
+| Campo | Valor |
+|---|---|
+| Nombre | O Plano do Golpe (propuesto: es la misma marca, así sirven el logo y la máscara) |
+| Identificador | `@oplanodogolpe` (si está ocupado, avisa antes de escoger otro) |
+| Idioma | Portugués (Brasil) |
+| País en la configuración | El país real de quien lleva el canal (lo pide el Programa de socios; no se cambia para aparentar Brasil) |
+| Categoría de los videos | Educación (27) |
+| Público | **No** es contenido creado para niños |
+
+## 2. Descripción (copiar tal cual)
+
+```
+Roubos reais que pareciam impossíveis, explicados com o seu mecanismo.
+
+No O Plano do Golpe desenhamos cada golpe famoso (o túnel, o cofre, a rota de fuga) e contamos o detalhe que acabou entregando os ladrões. Casos do Brasil, da América Latina e do mundo, com fontes verificadas em cada vídeo.
+
+Contamos o que aconteceu e como foram pegos, nunca como repetir. As cenas são recriações desenhadas; os dados vêm de sentenças, imprensa e investigações que citamos na descrição de cada vídeo.
+
+Vídeos novos toda semana. Inscreva-se e ative o sininho.
+```
+
+## 3. Palabras clave del canal
+
+```
+roubos famosos, roubos reais, o roubo do século, assaltos famosos, assalto a banco, furto ao Banco Central, golpes famosos, casos reais, crime real, true crime em português, documentário em português, túnel Banco Central Fortaleza, hackers bancos, histórias reais, mistérios reais
+```
+
+## 4. Logo y banner
+
+- **Logo:** el mismo de El Plano del Golpe (el ojo con el disco de caja fuerte y la ruta roja), que no lleva texto: `Descargas\El-Plano-del-Golpe-canal\perfil-800x800.png`.
+- **Banner:** el mismo de El Plano del Golpe, con el texto en portugués. En ChatGPT, sube `banner-2560x1440.jpg` y pide:
+
+  > Edita esta imagen sin cambiar nada más que el texto: reemplaza «EL PLANO DEL GOLPE» por «O PLANO DO GOLPE» y el subtítulo por «Roubos reais, explicados com o seu mecanismo». Misma tipografía, tamaño, color, posición y efectos. Formato 2560 × 1440.
+
+  Revisa que la zona segura del centro (1546 × 423) muestre el título completo en la vista previa de Studio.
+
+## 5. Lo que se hace al crearlo
+
+1. Crea el canal de marca con el nombre y el identificador de §1, en la misma cuenta de Google de El Plano del Golpe.
+2. Pega la descripción (§2) y las palabras clave (§3).
+3. **Verifica el canal con un teléfono.** Sin eso, YouTube no deja subir videos de más de 15 minutos ni poner miniaturas propias.
+4. En *Configuración > Valores predeterminados de subida*:
+   - privado;
+   - categoría Educación;
+   - idioma del video y del título: portugués;
+   - no es para niños.
+5. Pásale a Claude el `canal_id`, que empieza por `UC` (*Configuración > Canal > Configuración avanzada*), o el enlace del canal.
+
+## 6. Lo que se hace después (Santiago, en su PC)
+
+1. Claude pone el `canal_id` en la cuenta `golpe-pt` y la enciende.
+2. Santiago la autoriza en su PowerShell. La primera línea hace que solo esa ventana trabaje en la raíz:
+   ```
+   $env:LEGION_ESPACIO = 'raiz'
+   powershell -NoProfile -ExecutionPolicy Bypass -File legion/03-publicador/publicar.ps1 autorizar -Plataforma youtube -Cuenta golpe-pt
+   ```
+   En el navegador, elige el canal **O Plano do Golpe**, no la cuenta personal.
+3. Cada video sube **privado** y sigue el manual de YouTube (D-22).
+
+## 7. Voz (se elige antes de gastar)
+
+Voces de Brasil de la biblioteca de ElevenLabs que se usan por AI33, como Bruno y Ángel en El Plano del Golpe. Las muestras se oyen gratis en el navegador. Como en el canal en español, se alternan dos voces, un video cada una.
+
+| Voz | Cómo suena | Muestra |
+|---|---|---|
+| «Felipe» (`elevenlabs_O1fV5oaTW3cWjIyK8Kxa`) | Grave y rasposa, adulto | [oír](https://storage.googleapis.com/eleven-public-prod/database/workspace/f9acb29f1ecb46a590394b00c91ea114/voices/O1fV5oaTW3cWjIyK8Kxa/5515ae07-26d5-45a3-9b57-568d640c2ff1.mp3) |
+| Welliton (`elevenlabs_VtMklhKDP2Y2mBvBbLwL`) | Cálida y grave, adulto | [oír](https://storage.googleapis.com/eleven-public-prod/database/workspace/f3d8a4577a1f4d6f8a45d89c1ad37af8/voices/VtMklhKDP2Y2mBvBbLwL/7a4f3f89-5fc6-4a8d-b6e2-9dfd7bfe9684.mp3) |
+| James (`elevenlabs_WrT2M515LQuE5m5EYh0W`) | Grave, adulto | [oír](https://storage.googleapis.com/eleven-public-prod/database/workspace/b2a9f1bbf7fb4a4d9a91669976e11a3f/voices/WrT2M515LQuE5m5EYh0W/89IUQBQ9QuGB9xJVfRIL.mp3) |
+| Lucas Farias (`elevenlabs_cbaZLMqOjXT0XcuvXw4T`) | Grave y tranquila, joven | [oír](https://storage.googleapis.com/eleven-public-prod/database/workspace/c76e00810bfc4c179b76f15f49edff38/voices/cbaZLMqOjXT0XcuvXw4T/22787fe7-1cb6-4862-b68c-cccd9b8fba0b.mp3) |
+| Marcio (`elevenlabs_plASsyS7JE6GCAvx9uIc`) | De gancho viral, adulto | [oír](https://storage.googleapis.com/eleven-public-prod/database/workspace/bfbe899cc4464016ac74a27cc6133fe3/voices/plASsyS7JE6GCAvx9uIc/yPhTbZYkxFu3UALRxOZv.mp3) |
+| Alex Pinhol (`elevenlabs_xSg25W5Mu4ofKLjuHVJj`) | Narrador de São Paulo, adulto | [oír](https://storage.googleapis.com/eleven-public-prod/database/workspace/b901d59bfd9d42d9b5de74c09d77a826/voices/xSg25W5Mu4ofKLjuHVJj/4440d841-6e0b-4dc9-b4fb-0df7461fc3a1.mp3) |
+
+Hay más: `node animados/herramientas/voz.mjs --voces-ai33 --idioma=Portuguese narrator`. Cada largo de 15 min cuesta unos 14.500 créditos de AI33, igual que en español.
+
+## 8. Orden de los casos (D-35)
+
+Ningún caso queda en la misma posición en dos canales:
+
+| # | El Plano del Golpe | Getaway Kings | O Plano do Golpe |
+|---|---|---|---|
+| 1 | Fortaleza | Loomis Fargo | Amberes |
+| 2 | Valledupar | Bonnie y Clyde | Fortaleza |
+| 3 | Banco Río | Fortaleza | Carbanak |
+| 4 | Carbanak | Amberes | Banco Río |
+| 5 | Amberes | D. B. Cooper | Bonnie y Clyde |
+| 6 | Loomis Fargo | Valledupar | D. B. Cooper |
+| 7 | Bonnie y Clyde | Banco Río | Valledupar |
+| 8 | D. B. Cooper | Carbanak | Loomis Fargo |
+
+Los casos nuevos se estrenan en un canal y después entran en los otros dos (skill `encargo`, paso B.2).

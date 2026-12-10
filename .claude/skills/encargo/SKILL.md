@@ -46,9 +46,13 @@ No se gasta voz ni se produce en A: se espera el visto bueno.
 ## B. Producir
 1. Lee el encargo y su formato. Si el encargo está `analizando`, dilo y para. Si está `esperando-ok`, pasa a `produciendo` (producir es el visto bueno). Lee la cabecera del formato: `tipo`, `orientacion`, `caracteres_max`, `voz`, `voz_velocidad`, `pausa`, `musica` y `tema_visual`. Si el formato trae `voz`, manda sobre la de `narrador.local.json` (si trae varias que se alternan, cada tema usa la que dice su campo `voz`).
 2. **Cuántos:** el número de `$ARGUMENTS` (por defecto 1; como máximo 5 si es `short`, 2 si es `largo` y 1 si el largo pasa de 10 min). **Cuáles:** los ids que traiga o los siguientes `propuesto`. Si no quedan, lanza Agent `subagent_type: narrador`, `model: "sonnet"` con `Encargo: temas encargo <id> 5.` y sigue con los nuevos.
-   - **Encargos gemelos (D-35):** `enc-robos-famosos` (El Plano del Golpe, español) y `enc-getaway-kings` (Getaway Kings, inglés) comparten casos. Cada caso se hace en los dos canales, cada uno con su formato, guion, ángulo, título y miniatura, y en distinto orden. El tema lleva `gemelo`: el id del mismo caso en el otro encargo.
-   - **Antes de pedir temas nuevos,** agrega como `propuesto` los casos `hecho` del otro encargo que este todavía no tiene (los que no tienen `gemelo`), del más antiguo al más nuevo. Sigue la regla de ids de cada encargo: `en-<caso>` en el español y `en-gk-<case>` en el inglés. Pon `gemelo` en los dos y una `nota` que diga reusar `salidas/narrador/<gemelo>/fuentes.md`.
-   - **Al pedir temas nuevos,** añade al prompt: `Sin casos que ya estén en enc-robos-famosos ni en enc-getaway-kings.`
+   - **Grupo de robos (D-35):** `enc-robos-famosos` (El Plano del Golpe, español), `enc-getaway-kings` (Getaway Kings, inglés) y `enc-golpe-pt` (canal en portugués) comparten casos.
+     - Cada caso se hace en los tres canales, cada uno con su formato, guion, ángulo, título y miniatura, y en distinto orden.
+     - Cada tema lleva `caso` (p. ej. `fortaleza-2005`), igual en los tres encargos.
+   - **Antes de pedir temas nuevos,** agrega como `propuesto` los casos `hecho` en los otros dos encargos que este todavía no tiene, del más antiguo al más nuevo.
+     - Ids: `en-<caso>` en el español, `en-gk-<case>` en el inglés y `en-pt-<caso>` en el portugués.
+     - Cada uno lleva su `caso` y una `nota` que diga reusar `salidas/narrador/<id del que ya lo hizo>/fuentes.md`.
+   - **Al pedir temas nuevos,** añade al prompt: `Sin casos que ya estén en enc-robos-famosos, enc-getaway-kings ni enc-golpe-pt.` y ponle `caso` a cada tema nuevo.
 3. **Retomar:** primero los temas del encargo `en-produccion` con el `pc` de esta PC; continúa cada uno desde el paso que le falte. Cuentan dentro del número.
 4. **Apartar:** pon los temas en `en-produccion` con `"pc"` y, si el formato alterna voces, con `"voz"` (la contraria de la del último tema apartado o hecho del encargo; la primera, la que diga el formato). Haz commit y push de `encargos.json` y solo entonces sigue. Si el push choca: pull, vuelve a mirar y toma otros.
 5. **Guiones:** un Agent `subagent_type: narrador`, `model: "sonnet"`. Prompt:
@@ -72,7 +76,7 @@ No se gasta voz ni se produce en A: se espera el visto bueno.
 8. **Entregar:**
    - Copia a `%USERPROFILE%\Downloads\Narrador-encargos\<encargo-id>\<tema-id>\` lo que copia el turno equivalente (MP4, portada o miniatura, textos, fuentes, `youtube.json` y `ficha-maestra.md`).
    - En `encargos.json`, marca cada tema `hecho` con la fecha y la ruta.
-   - Si es de un encargo gemelo (D-35) y no tiene `gemelo`, agrega su gemelo como `propuesto` al final del otro encargo, como dice el paso 2.
+   - Si es del grupo de robos (D-35) y su `caso` falta en los otros encargos del grupo, agrégalo como `propuesto` al final de cada uno, como dice el paso 2.
    - Borra las copias `-tmp-*`.
 9. **GitHub:** `git add animados/propios/<tema-ids> datos/narrador/encargos.json salidas/narrador/<tema-ids>`. Commit `Encargo <id>: <n> video(s) (<formato>)` con el pie de coautoría y push (si choca: pull --rebase --autostash y push). Si `salidas/animador/videos.json` solo cambió de fecha, no lo subas: `git checkout --`.
 10. **Informe** (8 líneas como máximo), por video:

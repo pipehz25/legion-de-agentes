@@ -191,6 +191,7 @@ function textoCuentaDeepgram(c) {
 // como de ElevenLabs. Es asincrono: se crea la tarea y se consulta hasta que trae el audio.
 //   node animados/herramientas/voz.mjs --saldo-ai33                   (creditos y gasto del mes)
 //   node animados/herramientas/voz.mjs --voces-ai33 <busqueda>         (voces de ElevenLabs en espanol)
+//   node animados/herramientas/voz.mjs --voces-ai33 --idioma=Portuguese <busqueda>   (en otro idioma)
 //   node animados/herramientas/voz.mjs --muestra-ai33 <voice_id> <salida.mp3> <texto>
 const AI33_API = "https://api.ai33.pro";
 const AI33_ARCHIVO_CLAVE = path.join(os.homedir(), ".legion", "ai33", "clave.txt");
@@ -278,10 +279,15 @@ if (modo === "--saldo-ai33") {
   process.exit(0);
 }
 if (modo === "--voces-ai33") {
-  const q = new URLSearchParams({ provider: "elevenlabs", language: "Spanish", page_size: "30" });
-  if (process.argv[3]) q.set("search", process.argv.slice(3).join(" "));
+  // --idioma=Portuguese (u otro nombre en ingles) cambia el idioma de la busqueda; por defecto, Spanish.
+  let args = process.argv.slice(3);
+  const idiomaArg = args.find((a) => a.startsWith("--idioma="));
+  args = args.filter((a) => a !== idiomaArg);
+  const q = new URLSearchParams({ provider: "elevenlabs", language: idiomaArg ? idiomaArg.slice(9) : "Spanish", page_size: "30" });
+  if (args.length) q.set("search", args.join(" "));
   for (const v of (await (await ai33("/v3/voices?" + q)).json()).data || []) {
-    console.log(`${v.voice_id}  ${v.name}  [${[v.locale, v.gender, v.age, v.accent].filter(Boolean).join(", ")}]`);
+    const muestra = v.preview_url || v.sample_url || "";
+    console.log(`${v.voice_id}  ${v.name}  [${[v.locale, v.gender, v.age, v.accent].filter(Boolean).join(", ")}]${muestra ? "  " + muestra : ""}`);
   }
   process.exit(0);
 }
