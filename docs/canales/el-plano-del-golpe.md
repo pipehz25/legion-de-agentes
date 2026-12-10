@@ -2,6 +2,8 @@
 
 Decisión D-30 (2026-12-08). Felipe crea el canal (D-09); Santiago lo conecta. Los videos los produce la PC de Santiago con `/encargo producir enc-robos-famosos`.
 
+**Estado (2026-12-09):** canal creado como `@elplanodelgolpe`, con su logo y su banner. Falta su `canal_id` en la cuenta `robos` y autorizarla (§6).
+
 ## 1. Datos del canal
 
 | Campo | Valor |
@@ -33,9 +35,10 @@ robos famosos, robos reales, el robo del siglo, atracos famosos, robos a bancos,
 
 ## 4. Logo y banner
 
-Los dibujamos con el mismo motor de los videos (tema `expediente`), así que no gastan créditos de Higgsfield. Santiago los entrega cuando el tema esté listo. La idea:
-- **Logo** (800 x 800, que se lea a 98 px): fondo azul de plano `#0d2238` y la puerta de una bóveda dibujada en blanco, como plano. Una línea roja discontinua `#ff3b30` entra por abajo y termina en una X.
-- **Banner** (2560 x 1440, con lo importante dentro de los 1546 x 423 del centro): cuadrícula técnica azul y una ruta roja discontinua que va de una casa a una bóveda. Encima, «EL PLANO DEL GOLPE» y, debajo, «Robos reales, explicados con su mecanismo».
+Los hizo Santiago con ChatGPT el 2026-12-09, en estilo cinematográfico oscuro, con el azul de plano `#0d2238` y el rojo `#ff3b30` de los videos. Están en la PC de Santiago, en `Descargas\El-Plano-del-Golpe-canal\` (las imágenes no viajan por GitHub):
+- **Logo** (`perfil-800x800.png`): un ojo cuyo iris es el disco de una caja fuerte, con una ruta roja discontinua que termina en una X. Se recortó por dentro del aro blanco del original para que llene el círculo de YouTube.
+- **Banner** (`banner-2560x1440.jpg`): cinco encapuchados con la máscara del canal (blanca, con líneas de plano y la ruta roja con su X) frente a la puerta de una bóveda. Arriba van «EL PLANO DEL GOLPE» y «Robos reales, explicados con su mecanismo». El título y el subtítulo se bajaron a la franja de 1546 x 423 del centro, que es lo único que se ve en computador y celular; los bordes son la misma imagen, desenfocada.
+- **La máscara** es el símbolo del canal: si se usa en miniaturas o en videos, va siempre igual, y nunca se parece a la de Dalí ni a otra de una serie.
 
 ## 5. Lo que hace Felipe al crearlo
 
