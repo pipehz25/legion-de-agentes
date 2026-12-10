@@ -1,0 +1,160 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-quiet": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["THE PHONE", "GOES QUIET"], "resalta": 1 }
+    },
+    "c5-contact": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Contact lost", "palabra": "contact" },
+          { "texto": "After food", "palabra": "food" }
+        ]
+      }
+    },
+    "c5-guard": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "rehen",
+        "nombre": "A guard",
+        "anios": "Inside",
+        "rol": "Tells police that no thieves are left",
+        "palabra_anios": "inside",
+        "palabra_rol": "tells"
+      }
+    },
+    "c5-seven": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["SHORTLY AFTER", "SEVEN P.M."], "resalta": 1 }
+    },
+    "c5-three": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Main hall", "palabra": "hall," },
+          { "texto": "Upper floor", "palabra": "floor" },
+          { "texto": "Basement", "palabra": "basement." }
+        ]
+      }
+    },
+    "c5-hole": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["BEHIND A CABINET", "A HOLE IN THE WALL"], "resalta": 1, "todo_al_inicio": true }
+    },
+    "c5-route": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "corte",
+        "titulo": "Hole, tunnel, drain",
+        "origen": { "texto": "The basement", "dibujo": "edificio", "en": 0 },
+        "destino": { "texto": "Storm drain", "dibujo": "alcantarilla", "palabra": "storm" },
+        "tunel": { "estilo": "tubo", "nivel": 0.45, "texto": "Tunnel", "palabra": "tunnel," },
+        "calle": { "texto": "Perú street", "carros": 1, "personas": 0 }
+      }
+    },
+    "c5-months": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["MONTHS OF WORK", "THE HOW STAYS OUT"], "resalta": 1 }
+    },
+    "c5-trick": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "The route", "palabra": "route," },
+          { "texto": "The trick", "palabra": "trick." }
+        ]
+      }
+    },
+    "c5-boats": {
+      "plantilla": "cifra",
+      "datos": { "valor": 2, "unidad": "inflatable boats", "rotulo": "Waiting in the drain" }
+    },
+    "c5-water": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["THE WATER", "HELD BACK"], "resalta": 1, "dibujo": "esclusa", "palabra_dibujo": "water" }
+    },
+    "c5-manhole": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-58.488, -34.47], "ancho": 0.5 }],
+        "ruta": {
+          "puntos": [[-58.505, -34.478], [-58.493, -34.47], [-58.481, -34.462]],
+          "estilo": "discontinua",
+          "movil": "ninguno",
+          "palabra": "float",
+          "hasta": "manhole"
+        },
+        "lugares": [
+          { "texto": "Acassuso", "lugar": [-58.505, -34.478], "tipo": "origen", "lado": "izquierda" },
+          { "texto": "Manhole", "lugar": [-58.481, -34.462], "tipo": "punto", "lado": "izquierda", "palabra": "manhole" },
+          { "texto": "Van", "lugar": [-58.4775, -34.4565], "tipo": "destino", "lado": "derecha", "palabra": "van" }
+        ],
+        "nota": "Schematic route, not to scale"
+      }
+    },
+    "c5-disappears": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["THE TRAIL", "DISAPPEARS"], "resalta": 1 }
+    },
+    "c5-never": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Seven hours", "palabra": "seven" },
+          { "texto": "Front door", "palabra": "front" },
+          { "texto": "Never saw", "palabra": "never" }
+        ]
+      }
+    },
+    "c5-note": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["TOY GUNS", "AND A NOTE"], "resalta": 1, "insignia": "Written to mock them", "dibujo": "documento", "palabra_dibujo": "note," }
+    },
+    "c5-poem": {
+      "plantilla": "cita",
+      "datos": {
+        "texto": "In a rich neighborhood, no guns and no grudges. It is only money, not love.",
+        "fuente": "The note left in the bank (translation)",
+        "medallon": false
+      }
+    },
+    "c5-free": {
+      "plantilla": "cifra",
+      "datos": { "valor": 23, "unidad": "people", "rotulo": "Walk free, none hurt" }
+    },
+    "c5-somewhere": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-58.45, -34.55], "ancho": 1.8 }],
+        "lugares": [
+          { "texto": "Buenos Aires", "lugar": [-58.38, -34.6], "tipo": "x", "lado": "derecha", "palabra": "Buenos" }
+        ],
+        "panel": {
+          "titulo": "The crew",
+          "filas": [{ "etiqueta": "Loot (about)", "valor": "$19M", "palabra": "nineteen" }]
+        }
+      }
+    },
+    "c5-find": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["HOW DO YOU FIND", "PEOPLE WHO LEFT", "THROUGH A SEWER?"], "resalta": 2, "todo_al_inicio": true }
+    }
+  },
+  "frases": [
+    { "id": "f57", "escena": "c5-quiet", "cortes": [{ "escena": "c5-contact", "palabra": 11 }] },
+    { "id": "f58", "escena": "c5-guard" },
+    { "id": "f59", "escena": "c5-seven", "cortes": [{ "escena": "c5-three", "palabra": 10 }] },
+    { "id": "f60", "escena": "c5-hole" },
+    { "id": "f61", "escena": "c5-route" },
+    { "id": "f62", "escena": "c5-months", "cortes": [{ "escena": "c5-trick", "palabra": 14 }] },
+    { "id": "f63", "escena": "c5-boats", "cortes": [{ "escena": "c5-water", "palabra": 12 }] },
+    { "id": "f64", "escena": "c5-manhole" },
+    { "id": "f65", "escena": "c5-disappears", "cortes": [{ "escena": "c5-never", "palabra": 8 }] },
+    { "id": "f66", "escena": "c5-note" },
+    { "id": "f67", "escena": "c5-poem" },
+    { "id": "f68", "escena": "c5-free", "cortes": [{ "escena": "c5-somewhere", "palabra": 10 }] },
+    { "id": "f69", "escena": "c5-find" }
+  ]
+}

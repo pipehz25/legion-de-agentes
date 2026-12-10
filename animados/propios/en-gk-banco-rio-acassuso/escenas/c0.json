@@ -1,0 +1,191 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-titular": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["200+ POLICE", "23 INSIDE", "140+ BOXES"],
+        "resalta": 2,
+        "todo_al_inicio": true,
+        "dibujo": "cajero",
+        "insignia": "Acassuso, Buenos Aires"
+      }
+    },
+    "c0-boxes": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 140,
+        "antes": "over",
+        "unidad": "boxes",
+        "rotulo": "safe deposit boxes, emptied",
+        "dibujo": "cajero"
+      }
+    },
+    "c0-phone": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "negociador",
+        "anios": "On the phone",
+        "rol": "A negotiator waits for the call",
+        "palabra_anios": "negotiator",
+        "palabra_rol": "waits"
+      }
+    },
+    "c0-friday": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["FRIDAY,", "JANUARY 13"],
+        "resalta": 1,
+        "calendario": {
+          "arriba": "Friday",
+          "numero": "13",
+          "abajo": "January 2006",
+          "lado": "derecha",
+          "palabra": "Friday,"
+        }
+      }
+    },
+    "c0-where": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-58.3, -34.6], "ancho": 3.2 }],
+        "lugares": [
+          { "texto": "Acassuso", "lugar": [-58.5, -34.47], "tipo": "punto", "lado": "izquierda", "palabra": "Acassuso," },
+          { "texto": "Buenos Aires", "lugar": [-58.38, -34.6], "tipo": "punto", "lado": "derecha", "palabra": "Buenos" }
+        ]
+      }
+    },
+    "c0-century": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE HEIST", "OF THE CENTURY"],
+        "resalta": 1,
+        "insignia": "What Argentina's press called it"
+      }
+    },
+    "c0-safe": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "rehen",
+        "anios": "Safe",
+        "rol": "Police storm in; the hostages are safe",
+        "palabra_anios": "hostages",
+        "palabra_rol": "safe."
+      }
+    },
+    "c0-gone": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Thieves", "palabra": "thieves" },
+          { "texto": "Gone", "palabra": "gone," }
+        ]
+      }
+    },
+    "c0-nineteen": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 19,
+        "moneda": "$",
+        "unidad": "million",
+        "antes": "about",
+        "rotulo": "by most estimates"
+      }
+    },
+    "c0-nobody": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["NOBODY SAW", "THEM LEAVE"],
+        "resalta": 1
+      }
+    },
+    "c0-nocar": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "No getaway", "palabra": "getaway" },
+          { "texto": "No chase", "palabra": "chase," },
+          { "texto": "No shots", "palabra": "shots" }
+        ]
+      }
+    },
+    "c0-floor": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE WAY OUT", "WAS UNDER", "THE FLOOR"],
+        "resalta": 2
+      }
+    },
+    "c0-mission": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-58.45, -34.49], "ancho": 1.6 }],
+        "ruta": {
+          "puntos": [[-58.497, -34.474], [-58.46, -34.458], [-58.41, -34.445]],
+          "estilo": "discontinua",
+          "movil": "ninguno",
+          "palabra": "getaway",
+          "dur": 2
+        },
+        "lugares": [
+          { "texto": "Acassuso", "lugar": [-58.497, -34.474], "tipo": "origen", "lado": "izquierda" },
+          { "texto": "?", "lugar": [-58.41, -34.445], "tipo": "x", "palabra": "mission." }
+        ]
+      }
+    },
+    "c0-coming": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "The getaway", "palabra": "getaway" },
+          { "texto": "Nobody saw", "palabra": "saw" },
+          { "texto": "Coming", "palabra": "coming." }
+        ]
+      }
+    },
+    "c0-question": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE QUESTION:", "HOW DO YOU WALK", "OUT OF A BANK?"],
+        "resalta": 2
+      }
+    },
+    "c0-crew": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "A phone call", "palabra": "phone" },
+          { "texto": "The crew", "palabra": "crew" },
+          { "texto": "Brought down", "palabra": "down?" }
+        ]
+      }
+    },
+    "c0-channel": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Never how to repeat it",
+        "fichas": [
+          { "texto": "What happened", "dibujo": "documento", "palabra": "happened" },
+          { "texto": "How they were caught", "dibujo": "balanza", "palabra": "caught," }
+        ]
+      }
+    },
+    "c0-sank": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["WHAT SANK THEM", "DID NOT HAPPEN", "IN THE BANK"],
+        "resalta": 2
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-titular", "cortes": [{ "escena": "c0-boxes", "palabra": 10 }, { "escena": "c0-phone", "palabra": 19 }] },
+    { "id": "f2", "escena": "c0-friday", "cortes": [{ "escena": "c0-where", "palabra": 8 }, { "escena": "c0-century", "palabra": 16 }] },
+    { "id": "f3", "escena": "c0-safe", "cortes": [{ "escena": "c0-gone", "palabra": 10 }, { "escena": "c0-nineteen", "palabra": 17 }] },
+    { "id": "f4", "escena": "c0-nobody", "cortes": [{ "escena": "c0-nocar", "palabra": 4 }, { "escena": "c0-floor", "palabra": 18 }] },
+    { "id": "f5", "escena": "c0-mission", "cortes": [{ "escena": "c0-coming", "palabra": 10 }] },
+    { "id": "f6", "escena": "c0-question", "cortes": [{ "escena": "c0-crew", "palabra": 16 }] },
+    { "id": "f7", "escena": "c0-channel" },
+    { "id": "f8", "escena": "c0-sank" }
+  ]
+}
