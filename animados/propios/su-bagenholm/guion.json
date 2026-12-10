@@ -266,88 +266,583 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-noruega": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Noruega,",
+              "mayo de 1999"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "bandera",
+            "palabra_dibujo": "Noruega,"
+          }
+        },
+        "c0-llega": {
+          "plantilla": "fichas",
+          "datos": {
+            "foto": "File:Universitetssykehuset Nord-Norge Universitetet i Tromsø 2022-09-06 01.jpg",
+            "foto_pie": "Hospital de Tromsø (foto de 2022)",
+            "fichas": [
+              {
+                "texto": "Sin pulso",
+                "dibujo": "reloj",
+                "palabra": "pulso,"
+              },
+              {
+                "texto": "Sin respirar",
+                "dibujo": "lluvia",
+                "palabra": "respirar"
+              },
+              {
+                "texto": "Cuerpo helado",
+                "dibujo": "montana",
+                "palabra": "temperatura",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Antes de seguir, piénsalo",
+            "lineas": [
+              "¿Volver a la vida",
+              "a 13 grados?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "piénsalo:"
+          }
+        },
+        "c0-guarda": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Tu respuesta",
+                "palabra": "respuesta;"
+              },
+              {
+                "texto": "Al final",
+                "palabra": "final"
+              },
+              {
+                "texto": "La comparamos",
+                "palabra": "comparamos."
+              }
+            ]
+          }
+        },
+        "c0-anna": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "anna",
+            "pose": "neutral",
+            "anios": "29 años",
+            "rol": "Médica sueca; en 1999 se formaba como cirujana",
+            "palabra_anios": 0.3,
+            "palabra_rol": 1
+          }
+        },
+        "c0-lancet": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "2000",
+            "rotulo": "en la revista médica The Lancet",
+            "dibujo": "documento",
+            "palabra_rotulo": "revista"
+          }
+        },
+        "c0-hoy": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Qué pasó y",
+              "por qué"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "pasó"
+          }
+        },
+        "c0-frio": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Un caso, una explicación",
+            "fichas": [
+              {
+                "texto": "El frío la protegió",
+                "dibujo": "lluvia",
+                "palabra": "protegió.",
+                "resalta": true
+              },
+              {
+                "texto": "Explicación general",
+                "dibujo": "documento",
+                "palabra": "explicación"
+              },
+              {
+                "texto": "No es guía médica",
+                "dibujo": "balanza",
+                "palabra": "guía"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "Noruega, mayo de 1999. Una médica joven llega a un hospital sin pulso, sin respirar y con el cuerpo a una temperatura que parece imposible."
+          "escena": "c0-noruega",
+          "texto": "Noruega, mayo de 1999. Una médica joven llega a un hospital sin pulso, sin respirar y con el cuerpo a una temperatura que parece imposible.",
+          "cortes": [
+            {
+              "escena": "c0-llega",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f2",
+          "escena": "c0-pregunta",
           "texto": "Antes de seguir, piénsalo: ¿se puede volver a la vida con el cuerpo a trece grados? Guarda tu respuesta; al final la comparamos.",
+          "cortes": [
+            {
+              "escena": "c0-guarda",
+              "palabra": 16
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 3
         },
         {
           "id": "f3",
-          "texto": "Ella volvió. Se llama Anna Bågenholm, y sus médicos contaron su caso en la revista médica The Lancet."
+          "escena": "c0-anna",
+          "texto": "Ella volvió. Se llama Anna Bågenholm, y sus médicos contaron su caso en la revista médica The Lancet.",
+          "cortes": [
+            {
+              "escena": "c0-lancet",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "Hoy vas a ver qué pasó y por qué el frío, que casi la mata, también la protegió. Es una historia con una explicación general, no una guía médica."
+          "escena": "c0-hoy",
+          "texto": "Hoy vas a ver qué pasó y por qué el frío, que casi la mata, también la protegió. Es una historia con una explicación general, no una guía médica.",
+          "cortes": [
+            {
+              "escena": "c0-frio",
+              "palabra": 15
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "El arroyo helado",
-      "escenas": {},
+      "escenas": {
+        "c1-anna": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "anna",
+            "pose": "neutral",
+            "expresion": "sonrisa",
+            "anios": "29 años",
+            "rol": "Sueca; se formaba como cirujana ortopédica",
+            "palabra_anios": 0.3,
+            "palabra_rol": 1
+          }
+        },
+        "c1-narvik": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Sildviktind Narvik (winter).jpg",
+            "pie": "Monte cerca de Narvik (foto ilustrativa)",
+            "insignia": "Noruega",
+            "titulo": "Narvik",
+            "texto": "Norte de Noruega",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "Narvik,",
+              "texto": "norte"
+            }
+          }
+        },
+        "c1-fecha": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Salió a esquiar",
+              "por las montañas"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Mayo",
+              "numero": "20",
+              "abajo": "1999",
+              "lado": "derecha",
+              "palabra": "20"
+            }
+          }
+        },
+        "c1-colegas": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "anna",
+              "rol": "Médica, 29 años",
+              "expresion": "sonrisa"
+            },
+            "derecha": {
+              "personaje": "colega",
+              "rol": "Dos colegas médicos",
+              "expresion": "neutral"
+            }
+          }
+        },
+        "c1-control": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Perdió el control",
+              "cuesta abajo"
+            ],
+            "resalta": 1,
+            "dibujo": "montana",
+            "palabra_dibujo": "control"
+          }
+        },
+        "c1-hielo": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Frozen Solid (8380839062).jpg",
+            "pie": "Cascada helada en Rogaland (foto ilustrativa)",
+            "insignia": "Ilustrativa",
+            "titulo": "El hielo se rompió",
+            "texto": "Un arroyo congelado",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "hielo",
+              "texto": "arroyo"
+            }
+          }
+        },
+        "c1-veinte": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 20,
+            "antes": "unos",
+            "unidad": "cm",
+            "rotulo": "de hielo sobre ella",
+            "dibujo": "montana"
+          }
+        },
+        "c1-ayuda": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "colega",
+            "pose": "senalar",
+            "expresion": "serio",
+            "anios": "Pidió ayuda",
+            "rol": "Un colega médico, sin poder sacarla",
+            "palabra_anios": 0.3,
+            "palabra_rol": 1
+          }
+        },
+        "c1-bolsa": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Bajo el hielo,",
+              "una bolsa de aire"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "bolsa"
+          }
+        },
+        "c1-sabes": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "anna",
+            "pose": "neutral",
+            "expresion": "sonrisa",
+            "anios": "Sobrevivió",
+            "rol": "Ahora verás cómo",
+            "palabra_anios": 0.3,
+            "palabra_rol": 1
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
-          "texto": "Anna era sueca, tenía veintinueve años y se estaba formando como cirujana ortopédica en Narvik, en el norte de Noruega."
+          "escena": "c1-anna",
+          "texto": "Anna era sueca, tenía veintinueve años y se estaba formando como cirujana ortopédica en Narvik, en el norte de Noruega.",
+          "cortes": [
+            {
+              "escena": "c1-narvik",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f6",
-          "texto": "El 20 de mayo de 1999 salió a esquiar por las montañas cercanas con dos colegas, médicos como ella."
+          "escena": "c1-fecha",
+          "texto": "El 20 de mayo de 1999 salió a esquiar por las montañas cercanas con dos colegas, médicos como ella.",
+          "cortes": [
+            {
+              "escena": "c1-colegas",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f7",
+          "escena": "c1-control",
           "texto": "Esquiando cuesta abajo, perdió el control y cayó de cabeza sobre un arroyo congelado."
         },
         {
           "id": "f8",
-          "texto": "El hielo se rompió. La cabeza y el torso quedaron atrapados bajo una capa de hielo de unos veinte centímetros, en agua helada."
+          "escena": "c1-hielo",
+          "texto": "El hielo se rompió. La cabeza y el torso quedaron atrapados bajo una capa de hielo de unos veinte centímetros, en agua helada.",
+          "cortes": [
+            {
+              "escena": "c1-veinte",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f9",
+          "escena": "c1-ayuda",
           "texto": "Sus compañeros intentaron sacarla tirando de ella, pero no pudieron, y pidieron ayuda."
         },
         {
           "id": "f10",
-          "texto": "Bajo el hielo, Anna encontró una bolsa de aire y pudo seguir respirando un tiempo. Ya sabes que sobrevivió: ahora verás cómo."
+          "escena": "c1-bolsa",
+          "texto": "Bajo el hielo, Anna encontró una bolsa de aire y pudo seguir respirando un tiempo. Ya sabes que sobrevivió: ahora verás cómo.",
+          "cortes": [
+            {
+              "escena": "c1-sabes",
+              "palabra": 15
+            }
+          ]
         }
       ]
     },
     {
       "id": "c2",
       "titulo": "13,7 grados",
-      "escenas": {},
+      "escenas": {
+        "c2-cuarenta": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 40,
+            "antes": "unos",
+            "unidad": "min",
+            "rotulo": "consciente bajo el hielo",
+            "dibujo": "reloj"
+          }
+        },
+        "c2-ochenta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Ochenta minutos",
+              "bajo el hielo"
+            ],
+            "resalta": 1,
+            "dibujo": "calendario",
+            "palabra_dibujo": "minutos"
+          }
+        },
+        "c2-rescate": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El rescate",
+            "fichas": [
+              {
+                "texto": "Rompieron el hielo",
+                "dibujo": "montana",
+                "palabra": "rompieron"
+              },
+              {
+                "texto": "La sacaron",
+                "dibujo": "bandera",
+                "palabra": "sacaron.",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-helicoptero": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Westland Sea King Mk.43B ‘073’ (49517915823).jpg",
+            "pie": "Sea King noruego (foto ilustrativa, 2019)",
+            "insignia": "Ilustrativa",
+            "titulo": "Camino a Tromsø",
+            "texto": "Hospital universitario",
+            "lado": "derecha",
+            "palabras": {
+              "titulo": "helicóptero",
+              "texto": "hospital"
+            }
+          }
+        },
+        "c2-midieron": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Le midieron la",
+              "temperatura"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "temperatura"
+          }
+        },
+        "c2-normal": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 37,
+            "unidad": "°C",
+            "rotulo": "temperatura normal del cuerpo",
+            "dibujo": "balanza"
+          }
+        },
+        "c2-cuanto": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Piensa tu respuesta",
+            "lineas": [
+              "¿Cuánto",
+              "marcaba?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "¿Cuánto"
+          }
+        },
+        "c2-trece": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 13.7,
+            "decimales": 1,
+            "unidad": "°C",
+            "rotulo": "la temperatura del cuerpo de Anna",
+            "dibujo": "montana"
+          }
+        },
+        "c2-record": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Un caso extremo",
+            "fichas": [
+              {
+                "texto": "Un adulto, en su momento",
+                "dibujo": "documento",
+                "palabra": "momento,"
+              },
+              {
+                "texto": "La más baja registrada",
+                "dibujo": "balanza",
+                "palabra": "más",
+                "resalta": true
+              },
+              {
+                "texto": "Hipotermia accidental",
+                "dibujo": "lluvia",
+                "palabra": "hipotermia"
+              }
+            ]
+          }
+        },
+        "c2-latir": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "22:15",
+            "rotulo": "esa misma noche, volvió a latir",
+            "dibujo": "reloj"
+          }
+        },
+        "c2-posible": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cómo es",
+              "posible?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "cómo"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f11",
+          "escena": "c2-cuarenta",
           "texto": "Aguantó consciente unos cuarenta minutos. Después perdió el conocimiento, y su corazón se detuvo."
         },
         {
           "id": "f12",
-          "texto": "En total pasó ochenta minutos bajo el hielo, hasta que los rescatistas lo rompieron y la sacaron. Un helicóptero la llevó al hospital universitario de Tromsø."
+          "escena": "c2-ochenta",
+          "texto": "En total pasó ochenta minutos bajo el hielo, hasta que los rescatistas lo rompieron y la sacaron. Un helicóptero la llevó al hospital universitario de Tromsø.",
+          "cortes": [
+            {
+              "escena": "c2-rescate",
+              "palabra": 8
+            },
+            {
+              "escena": "c2-helicoptero",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f13",
+          "escena": "c2-midieron",
           "texto": "Allí le midieron la temperatura del cuerpo. Lo normal son unos treinta y siete grados. ¿Cuánto crees que marcaba?",
+          "cortes": [
+            {
+              "escena": "c2-normal",
+              "palabra": 7
+            },
+            {
+              "escena": "c2-cuanto",
+              "palabra": 15
+            }
+          ],
           "interaccion": "revela-cifra",
           "pausa_despues": 2.5
         },
         {
           "id": "f14",
-          "texto": "Trece coma siete grados. En su momento, la temperatura más baja con la que un adulto había sobrevivido a una hipotermia accidental."
+          "escena": "c2-trece",
+          "texto": "Trece coma siete grados. En su momento, la temperatura más baja con la que un adulto había sobrevivido a una hipotermia accidental.",
+          "cortes": [
+            {
+              "escena": "c2-record",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f15",
+          "escena": "c2-latir",
           "texto": "No tenía pulso ni respiraba. Y aun así, esa misma noche, su corazón volvió a latir."
         },
         {
           "id": "f16",
+          "escena": "c2-posible",
           "texto": "Para entender cómo es posible, hay que ver qué le hace el frío al cuerpo por dentro."
         }
       ]
@@ -355,34 +850,254 @@
     {
       "id": "c3",
       "titulo": "Por qué el frío protege",
-      "escenas": {},
+      "escenas": {
+        "c3-treinta-y-cinco": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 35,
+            "antes": "menos de",
+            "unidad": "°C",
+            "rotulo": "hipotermia: temperatura del cuerpo",
+            "dibujo": "montana"
+          }
+        },
+        "c3-emergencia": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una emergencia",
+              "médica"
+            ],
+            "resalta": 1,
+            "dibujo": "bandera",
+            "palabra_dibujo": "emergencia"
+          }
+        },
+        "c3-senales": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Señales que describe la salud pública",
+            "fichas": [
+              {
+                "texto": "Temblor sin control",
+                "dibujo": "lluvia",
+                "palabra": "señales"
+              },
+              {
+                "texto": "Piel pálida",
+                "dibujo": "montana",
+                "palabra": "piel"
+              },
+              {
+                "texto": "Confusión",
+                "dibujo": "balanza",
+                "palabra": "confusión"
+              },
+              {
+                "texto": "Sueño o cansancio",
+                "dibujo": "reloj",
+                "palabra": "sueño"
+              }
+            ]
+          }
+        },
+        "c3-despacio": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Todo va",
+              "más despacio"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "reloj",
+            "palabra_dibujo": "despacio:"
+          }
+        },
+        "c3-menos": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Con el cuerpo frío",
+            "fichas": [
+              {
+                "texto": "La sangre circula menos",
+                "dibujo": "lluvia",
+                "palabra": "sangre"
+              },
+              {
+                "texto": "Las células trabajan menos",
+                "dibujo": "calendario",
+                "palabra": "células"
+              },
+              {
+                "texto": "Menos oxígeno",
+                "dibujo": "balanza",
+                "palabra": "necesitan",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-carro": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Una comparación: el carro",
+            "cifras": [
+              {
+                "valor": 30,
+                "unidad": "km/h",
+                "rotulo": "despacio, gasta menos",
+                "palabra": "treinta",
+                "resalta": true
+              },
+              {
+                "valor": 90,
+                "unidad": "km/h",
+                "rotulo": "a toda marcha, gasta más",
+                "palabra": "noventa:"
+              }
+            ],
+            "barras": true
+          }
+        },
+        "c3-cerebro": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El cerebro:",
+              "algo parecido"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "cerebro"
+          }
+        },
+        "c3-cadena": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Más frío",
+                "palabra": "grado"
+              },
+              {
+                "texto": "Menos oxígeno",
+                "palabra": "oxígeno."
+              },
+              {
+                "texto": "Más tiempo",
+                "palabra": "tiempo."
+              }
+            ]
+          }
+        },
+        "c3-medicos": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "gilbert",
+            "pose": "neutral",
+            "anios": "Tromsø",
+            "rol": "Médico del equipo del hospital",
+            "palabra_anios": 0.3,
+            "palabra_rol": 1
+          }
+        },
+        "c3-orden": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Según sus médicos",
+            "actual": 2,
+            "palabra_actual": "cerebro",
+            "hitos": [
+              {
+                "anio": "Primero",
+                "texto": "El cuerpo se enfría por completo",
+                "palabra": "antes"
+              },
+              {
+                "anio": "Después",
+                "texto": "Se detiene el corazón",
+                "palabra": "corazón."
+              },
+              {
+                "anio": "Resultado",
+                "texto": "El cerebro no sufre daño",
+                "palabra": "Ese"
+              }
+            ]
+          }
+        },
+        "c3-tiempo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El agua helada",
+              "le dio tiempo"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "helada"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f17",
-          "texto": "Empecemos por lo básico. Hay hipotermia cuando la temperatura del cuerpo baja de treinta y cinco grados. Es una emergencia médica y puede ser mortal."
+          "escena": "c3-treinta-y-cinco",
+          "texto": "Empecemos por lo básico. Hay hipotermia cuando la temperatura del cuerpo baja de treinta y cinco grados. Es una emergencia médica y puede ser mortal.",
+          "cortes": [
+            {
+              "escena": "c3-emergencia",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f18",
+          "escena": "c3-senales",
           "texto": "Los servicios de salud describen señales como un temblor que no se controla, la piel pálida, la confusión y el sueño o el cansancio."
         },
         {
           "id": "f19",
-          "texto": "Cuando el cuerpo se enfría, todo va más despacio: la sangre circula menos y las células trabajan menos, así que necesitan mucho menos oxígeno."
+          "escena": "c3-despacio",
+          "texto": "Cuando el cuerpo se enfría, todo va más despacio: la sangre circula menos y las células trabajan menos, así que necesitan mucho menos oxígeno.",
+          "cortes": [
+            {
+              "escena": "c3-menos",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f20",
+          "escena": "c3-carro",
           "texto": "Es como un carro que va a treinta kilómetros por hora en vez de a noventa: gasta mucho menos combustible."
         },
         {
           "id": "f21",
-          "texto": "Con el cerebro pasa algo parecido: cada grado menos, necesita menos oxígeno. Por eso el frío puede darle más tiempo."
+          "escena": "c3-cerebro",
+          "texto": "Con el cerebro pasa algo parecido: cada grado menos, necesita menos oxígeno. Por eso el frío puede darle más tiempo.",
+          "cortes": [
+            {
+              "escena": "c3-cadena",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f22",
-          "texto": "Sus médicos han explicado que el cuerpo de Anna alcanzó a enfriarse por completo antes de que se le parara el corazón. Ese orden ayudó a que su cerebro no sufriera daño."
+          "escena": "c3-medicos",
+          "texto": "Sus médicos han explicado que el cuerpo de Anna alcanzó a enfriarse por completo antes de que se le parara el corazón. Ese orden ayudó a que su cerebro no sufriera daño.",
+          "cortes": [
+            {
+              "escena": "c3-orden",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f23",
+          "escena": "c3-tiempo",
           "texto": "Así, el agua helada que casi la mata fue también lo que le dio tiempo."
         }
       ]
@@ -390,36 +1105,196 @@
     {
       "id": "c4",
       "titulo": "Nueve horas",
-      "escenas": {},
+      "escenas": {
+        "c4-hospital": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Universitetssykehuset Nord-Norge Universitetet i Tromsø 2022-09-06 01.jpg",
+            "pie": "Hospital Universitario del Norte, Tromsø (2022)",
+            "insignia": "Tromsø, Noruega",
+            "titulo": "Un gran equipo médico",
+            "texto": "Dirigido por el médico Mads Gilbert",
+            "lado": "izquierda",
+            "palabras": {
+              "foto": "Tromsø",
+              "titulo": "gran",
+              "texto": "dirigido"
+            }
+          }
+        },
+        "c4-maquina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una máquina hace",
+              "el trabajo del",
+              "corazón y pulmones"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "palabra_dibujo": "temperatura"
+          }
+        },
+        "c4-latido": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Del agua al primer latido",
+            "actual": 2,
+            "palabra_actual": "volvió",
+            "hitos": [
+              {
+                "anio": "0 h",
+                "texto": "Anna cae al agua"
+              },
+              {
+                "anio": "80 min",
+                "texto": "Es sacada del agua"
+              },
+              {
+                "anio": "22:15",
+                "texto": "Unas cuatro horas después, su corazón late de nuevo"
+              }
+            ]
+          }
+        },
+        "c4-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Adivina antes de que lo diga",
+            "lineas": [
+              "¿Cuánto duró",
+              "todo el trabajo",
+              "para salvarla?"
+            ],
+            "resalta": 2
+          }
+        },
+        "c4-opciones": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "¿Cuántas horas?",
+            "barras": true,
+            "cifras": [
+              {
+                "valor": 1,
+                "unidad": "h",
+                "rotulo": "Una hora",
+                "palabra": "hora"
+              },
+              {
+                "valor": 3,
+                "unidad": "h",
+                "rotulo": "Tres horas",
+                "palabra": "tres"
+              },
+              {
+                "valor": 9,
+                "unidad": "h",
+                "rotulo": "Nueve horas",
+                "palabra": "nueve"
+              }
+            ]
+          }
+        },
+        "c4-nueve": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "The Lancet, 2000",
+            "lineas": [
+              "Unas nueve horas",
+              "de trabajo médico"
+            ],
+            "resalta": 0,
+            "calendario": {
+              "arriba": "Unas",
+              "numero": "9",
+              "abajo": "horas",
+              "lado": "derecha",
+              "palabra": "nueve"
+            }
+          }
+        },
+        "c4-anna": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "anna",
+            "anios": "29 años",
+            "rol": "Se formaba como cirujana ortopédica",
+            "palabra_anios": "Anna",
+            "palabra_rol": "frío"
+          }
+        },
+        "c4-rehab": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 1,
+            "antes": "más de",
+            "unidad": "año",
+            "rotulo": "de rehabilitación",
+            "dibujo": "calendario",
+            "contar": false
+          }
+        },
+        "c4-recupera": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Según el artículo de The Lancet",
+            "lineas": [
+              "Buena recuperación",
+              "física y mental"
+            ],
+            "resalta": 1
+          }
+        }
+      },
       "frases": [
         {
           "id": "f24",
+          "escena": "c4-hospital",
           "texto": "En Tromsø la esperaba un gran equipo de médicos y enfermeras, dirigido por el médico Mads Gilbert."
         },
         {
           "id": "f25",
+          "escena": "c4-maquina",
           "texto": "La conectaron a una máquina que hace el trabajo del corazón y los pulmones, y su temperatura subió muy despacio."
         },
         {
           "id": "f26",
+          "escena": "c4-latido",
           "texto": "A las diez y cuarto de la noche, unas cuatro horas después de caer al agua, su corazón volvió a latir por sí solo."
         },
         {
           "id": "f27",
+          "escena": "c4-adivina",
           "texto": "Adivina antes de que lo diga: ¿cuánto duró todo el trabajo para salvarla? ¿Una hora, tres o nueve?",
+          "cortes": [
+            {
+              "escena": "c4-opciones",
+              "palabra": 13
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f28",
+          "escena": "c4-nueve",
           "texto": "Unas nueve horas, según el artículo de sus médicos en The Lancet."
         },
         {
           "id": "f29",
-          "texto": "Días después, Anna despertó. El frío le había dañado los nervios: necesitó más de un año de rehabilitación, pero se recuperó casi por completo."
+          "escena": "c4-anna",
+          "texto": "Días después, Anna despertó. El frío le había dañado los nervios: necesitó más de un año de rehabilitación, pero se recuperó casi por completo.",
+          "cortes": [
+            {
+              "escena": "c4-rehab",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f30",
+          "escena": "c4-recupera",
           "texto": "El artículo médico habla de una buena recuperación física y mental: su cerebro estaba bien."
         }
       ]
@@ -427,32 +1302,192 @@
     {
       "id": "c5",
       "titulo": "Caliente y muerto",
-      "escenas": {},
+      "escenas": {
+        "c5-titulo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Mito o",
+              "realidad?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c5-creencia": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Si una persona está helada y no tiene pulso, ya no hay nada que hacer",
+            "autor": "Una creencia muy repetida",
+            "fuente": "¿Mito o realidad?"
+          }
+        },
+        "c5-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Dicho de la medicina de emergencias",
+            "lineas": [
+              "La creencia",
+              "es un mito"
+            ],
+            "resalta": 1
+          }
+        },
+        "c5-dicho": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Nadie está muerto hasta que está caliente y muerto",
+            "autor": "Paal y otros, 2016",
+            "fuente": "Revisión médica"
+          }
+        },
+        "c5-hospital": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Universitetssykehuset tromso.jpg",
+            "pie": "Hospital Universitario del Norte, Tromsø (2010)",
+            "insignia": "Tromsø, Noruega",
+            "titulo": "En un hospital",
+            "texto": "No se da por muerta hasta calentarse",
+            "lado": "derecha",
+            "palabras": {
+              "foto": "Quiere",
+              "titulo": "decir",
+              "texto": "fría"
+            }
+          }
+        },
+        "c5-magia": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Hipotermia grave",
+            "lineas": [
+              "No es magia:",
+              "es muy",
+              "peligrosa"
+            ],
+            "resalta": 2
+          }
+        },
+        "c5-extremo": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Uno de los casos más extremos",
+            "cifras": [
+              {
+                "valor": 37,
+                "unidad": "°C",
+                "rotulo": "Temperatura normal",
+                "en": 0.02
+              },
+              {
+                "valor": 13.7,
+                "unidad": "°C",
+                "decimales": 1,
+                "rotulo": "Anna, al llegar",
+                "resalta": true,
+                "en": 0.8
+              }
+            ]
+          }
+        },
+        "c5-llama": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Hipotermia?",
+              "Llama al número",
+              "de emergencias"
+            ],
+            "resalta": 2
+          }
+        },
+        "c5-123": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "123",
+            "rotulo": "Emergencias en Colombia",
+            "contar": false
+          }
+        },
+        "c5-polonia": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Casos extremos",
+            "actual": 2,
+            "palabra_actual": "2014",
+            "hitos": [
+              {
+                "anio": "1999",
+                "texto": "Anna: 13,7 °C, el mínimo en un adulto (entonces)"
+              },
+              {
+                "anio": "2000",
+                "texto": "The Lancet publica su caso"
+              },
+              {
+                "anio": "2014",
+                "texto": "Un niño en Polonia, con una temperatura aún más baja"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f31",
+          "escena": "c5-titulo",
           "texto": "¿Mito o realidad? Si una persona está helada y no tiene pulso, ya no hay nada que hacer.",
+          "cortes": [
+            {
+              "escena": "c5-creencia",
+              "palabra": 3
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f32",
-          "texto": "Mito. Entre los médicos de emergencias se repite una frase: nadie está muerto hasta que está caliente y muerto."
+          "escena": "c5-veredicto",
+          "texto": "Mito. Entre los médicos de emergencias se repite una frase: nadie está muerto hasta que está caliente y muerto.",
+          "cortes": [
+            {
+              "escena": "c5-dicho",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f33",
+          "escena": "c5-hospital",
           "texto": "Quiere decir que a una persona muy fría no se la da por muerta hasta que, en un hospital, su cuerpo se ha calentado."
         },
         {
           "id": "f34",
-          "texto": "Pero no es magia. La hipotermia grave es muy peligrosa, y el caso de Anna es uno de los más extremos que se conocen."
+          "escena": "c5-magia",
+          "texto": "Pero no es magia. La hipotermia grave es muy peligrosa, y el caso de Anna es uno de los más extremos que se conocen.",
+          "cortes": [
+            {
+              "escena": "c5-extremo",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f35",
-          "texto": "Por eso, si crees que alguien puede tener hipotermia, llama de inmediato al número de emergencias de tu país. En Colombia, el 123. La hipotermia se trata en un hospital."
+          "escena": "c5-llama",
+          "texto": "Por eso, si crees que alguien puede tener hipotermia, llama de inmediato al número de emergencias de tu país. En Colombia, el 123. La hipotermia se trata en un hospital.",
+          "cortes": [
+            {
+              "escena": "c5-123",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f36",
+          "escena": "c5-polonia",
           "texto": "Y un dato más: en 2014, un niño pequeño sobrevivió en Polonia con una temperatura todavía más baja que la de Anna."
         }
       ]
@@ -460,35 +1495,279 @@
     {
       "id": "c6",
       "titulo": "La vuelta",
-      "escenas": {},
+      "escenas": {
+        "c6-meses": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 5,
+            "antes": "unos",
+            "unidad": "meses",
+            "rotulo": "después, Anna volvió a trabajar",
+            "dibujo": "calendario",
+            "palabra_rotulo": "Anna"
+          }
+        },
+        "c6-radiologa": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "anna",
+            "expresion": "sonrisa",
+            "anios": "Radióloga",
+            "rol": "Ha trabajado en el hospital de Tromsø",
+            "palabra_anios": "radi",
+            "palabra_rol": "especialidad"
+          }
+        },
+        "c6-mismo": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Universitetssykehuset Nord-Norge Universitetet i Tromsø 2022-09-06 01.jpg",
+            "pie": "Hospital Universitario del Norte, Tromsø (2022)",
+            "insignia": "Tromsø",
+            "titulo": "El mismo hospital",
+            "texto": "El que le salvó la vida",
+            "lado": "derecha",
+            "palabras": {
+              "foto": "y",
+              "titulo": "trabajado",
+              "texto": "mismo"
+            }
+          }
+        },
+        "c6-citan": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Sobre la hipotermia",
+            "lineas": [
+              "Su caso lo citan",
+              "investigadores",
+              "y revisiones"
+            ],
+            "resalta": 2
+          }
+        },
+        "c6-contada": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "En televisión, reportajes y más",
+            "fichas": [
+              {
+                "texto": "Reportajes",
+                "dibujo": "documento",
+                "palabra": "reportajes"
+              },
+              {
+                "texto": "Artículos",
+                "dibujo": "pluma",
+                "palabra": "artículos"
+              },
+              {
+                "texto": "Varios países",
+                "dibujo": "bandera",
+                "palabra": "países"
+              }
+            ]
+          }
+        },
+        "c6-repaso-a": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Repaso rápido",
+            "actual": 2,
+            "palabra_actual": "grados",
+            "hitos": [
+              {
+                "anio": "20 mayo",
+                "texto": "La caída al agua",
+                "palabra": "20"
+              },
+              {
+                "anio": "80 min",
+                "texto": "Bajo el hielo",
+                "palabra": "ochenta"
+              },
+              {
+                "anio": "13,7 °C",
+                "texto": "Su temperatura",
+                "palabra": "trece"
+              }
+            ]
+          }
+        },
+        "c6-repaso-b": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "22:15",
+                "palabra": "diez"
+              },
+              {
+                "texto": "Octubre",
+                "palabra": "octubre"
+              },
+              {
+                "texto": "The Lancet",
+                "palabra": "2000"
+              }
+            ],
+            "anios": [
+              "1999",
+              "2000"
+            ],
+            "palabra_atras": "artículo",
+            "rotulo_atras": "De 1999 a 2000"
+          }
+        },
+        "c6-respuesta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La pregunta",
+              "del principio:",
+              "sí, volvió"
+            ],
+            "resalta": 2
+          }
+        },
+        "c6-suma": {
+          "plantilla": "tablero",
+          "datos": {
+            "personajes": [
+              {
+                "personaje": "anna",
+                "rol": "Médica"
+              },
+              {
+                "personaje": "colega",
+                "rol": "Colega de esquí"
+              },
+              {
+                "personaje": "gilbert",
+                "rol": "Médico"
+              }
+            ],
+            "papeles": [
+              {
+                "foto": "File:Westland Sea King Mk.43B ‘073’ (49517915823).jpg",
+                "pie": "Helicóptero noruego (foto ilustrativa)"
+              },
+              {
+                "foto": "File:Frozen Solid (8380839062).jpg",
+                "pie": "Cascada helada, Noruega (ilustrativa)"
+              }
+            ],
+            "titulo": "Una suma poco común",
+            "palabras": {
+              "personajes": "suma",
+              "papeles": "frío",
+              "hilos": "ayuda",
+              "titulo": "suma"
+            }
+          }
+        },
+        "c6-manual": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No es un manual",
+              "de primeros",
+              "auxilios"
+            ],
+            "resalta": 2
+          }
+        },
+        "c6-quienes": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "anna",
+              "rol": "Médica sueca"
+            },
+            "derecha": {
+              "personaje": "gilbert",
+              "rol": "Médico en Tromsø"
+            }
+          }
+        },
+        "c6-comenta": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "¿Qué te sorprendió más?",
+            "lineas": [
+              "¿La bolsa de aire,",
+              "los trece grados",
+              "o las nueve horas?"
+            ],
+            "resalta": 2
+          }
+        }
+      },
       "frases": [
         {
           "id": "f37",
+          "escena": "c6-meses",
           "texto": "En octubre de 1999, unos cinco meses después del accidente, Anna volvió a trabajar."
         },
         {
           "id": "f38",
-          "texto": "Con los años cambió de especialidad: se hizo radióloga, y ha trabajado en el mismo hospital de Tromsø que le salvó la vida."
+          "escena": "c6-radiologa",
+          "texto": "Con los años cambió de especialidad: se hizo radióloga, y ha trabajado en el mismo hospital de Tromsø que le salvó la vida.",
+          "cortes": [
+            {
+              "escena": "c6-mismo",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f39",
-          "texto": "Su caso lo siguen citando investigadores y revisiones médicas sobre la hipotermia. Y su historia se ha contado en televisión, en reportajes y en artículos de divulgación de varios países."
+          "escena": "c6-citan",
+          "texto": "Su caso lo siguen citando investigadores y revisiones médicas sobre la hipotermia. Y su historia se ha contado en televisión, en reportajes y en artículos de divulgación de varios países.",
+          "cortes": [
+            {
+              "escena": "c6-contada",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f40",
+          "escena": "c6-repaso-a",
           "texto": "Repaso rápido: 20 de mayo de 1999, la caída; ochenta minutos bajo el hielo; trece coma siete grados; a las diez y cuarto, el primer latido; en octubre, de vuelta al trabajo; y en 2000, el artículo en The Lancet.",
+          "cortes": [
+            {
+              "escena": "c6-repaso-b",
+              "palabra": 18
+            }
+          ],
           "interaccion": "repaso"
         },
         {
           "id": "f41",
-          "texto": "¿Y la pregunta del principio? Sí: con el cuerpo a trece grados, Anna volvió. Pero fue una suma poco común: el frío llegó antes de que se parara el corazón, sus compañeros pidieron ayuda y un equipo de hospital no se rindió."
+          "escena": "c6-respuesta",
+          "texto": "¿Y la pregunta del principio? Sí: con el cuerpo a trece grados, Anna volvió. Pero fue una suma poco común: el frío llegó antes de que se parara el corazón, sus compañeros pidieron ayuda y un equipo de hospital no se rindió.",
+          "cortes": [
+            {
+              "escena": "c6-suma",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f42",
-          "texto": "Esta historia no es un manual de primeros auxilios: es la de una persona que sobrevivió a lo que parecía imposible, y la de quienes trabajaron para lograrlo."
+          "escena": "c6-manual",
+          "texto": "Esta historia no es un manual de primeros auxilios: es la de una persona que sobrevivió a lo que parecía imposible, y la de quienes trabajaron para lograrlo.",
+          "cortes": [
+            {
+              "escena": "c6-quienes",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f43",
+          "escena": "c6-comenta",
           "texto": "Y ahora te toca a ti: ¿qué te sorprendió más: la bolsa de aire, los trece grados o las nueve horas? Te leo en los comentarios.",
           "interaccion": "comentar"
         }

@@ -1,0 +1,29 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-hospital": { "plantilla": "recorte", "datos": { "foto": "File:Universitetssykehuset Nord-Norge Universitetet i Tromsø 2022-09-06 01.jpg", "pie": "Hospital Universitario del Norte, Tromsø (2022)", "insignia": "Tromsø, Noruega", "titulo": "Un gran equipo médico", "texto": "Dirigido por el médico Mads Gilbert", "lado": "izquierda", "palabras": { "foto": "Tromsø", "titulo": "gran", "texto": "dirigido" } } },
+    "c4-maquina": { "plantilla": "titular", "datos": { "lineas": ["Una máquina hace", "el trabajo del", "corazón y pulmones"], "resalta": 2, "dibujo": "reloj", "palabra_dibujo": "temperatura" } },
+    "c4-latido": { "plantilla": "linea-tiempo", "datos": { "titulo": "Del agua al primer latido", "actual": 2, "palabra_actual": "volvió", "hitos": [
+      { "anio": "0 h", "texto": "Anna cae al agua" },
+      { "anio": "80 min", "texto": "Es sacada del agua" },
+      { "anio": "22:15", "texto": "Unas cuatro horas después, su corazón late de nuevo" } ] } },
+    "c4-adivina": { "plantilla": "titular", "datos": { "insignia": "Adivina antes de que lo diga", "lineas": ["¿Cuánto duró", "todo el trabajo", "para salvarla?"], "resalta": 2 } },
+    "c4-opciones": { "plantilla": "cifra", "datos": { "titulo": "¿Cuántas horas?", "barras": true, "cifras": [
+      { "valor": 1, "unidad": "h", "rotulo": "Una hora", "palabra": "hora" },
+      { "valor": 3, "unidad": "h", "rotulo": "Tres horas", "palabra": "tres" },
+      { "valor": 9, "unidad": "h", "rotulo": "Nueve horas", "palabra": "nueve" } ] } },
+    "c4-nueve": { "plantilla": "titular", "datos": { "insignia": "The Lancet, 2000", "lineas": ["Unas nueve horas", "de trabajo médico"], "resalta": 0, "calendario": { "arriba": "Unas", "numero": "9", "abajo": "horas", "lado": "derecha", "palabra": "nueve" } } },
+    "c4-anna": { "plantilla": "personaje", "datos": { "personaje": "anna", "anios": "29 años", "rol": "Se formaba como cirujana ortopédica", "palabra_anios": "Anna", "palabra_rol": "frío" } },
+    "c4-rehab": { "plantilla": "cifra", "datos": { "valor": 1, "antes": "más de", "unidad": "año", "rotulo": "de rehabilitación", "dibujo": "calendario", "contar": false } },
+    "c4-recupera": { "plantilla": "titular", "datos": { "insignia": "Según el artículo de The Lancet", "lineas": ["Buena recuperación", "física y mental"], "resalta": 1 } }
+  },
+  "frases": [
+    { "id": "f24", "escena": "c4-hospital" },
+    { "id": "f25", "escena": "c4-maquina" },
+    { "id": "f26", "escena": "c4-latido" },
+    { "id": "f27", "escena": "c4-adivina", "cortes": [{ "escena": "c4-opciones", "palabra": 13 }] },
+    { "id": "f28", "escena": "c4-nueve" },
+    { "id": "f29", "escena": "c4-anna", "cortes": [{ "escena": "c4-rehab", "palabra": 11 }] },
+    { "id": "f30", "escena": "c4-recupera" }
+  ]
+}

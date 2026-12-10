@@ -1,0 +1,28 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-noruega": { "plantilla": "titular", "datos": { "lineas": ["Noruega,", "mayo de 1999"], "resalta": 1, "todo_al_inicio": true, "dibujo": "bandera", "palabra_dibujo": "Noruega," } },
+    "c0-llega": { "plantilla": "fichas", "datos": {
+      "foto": "File:Universitetssykehuset Nord-Norge Universitetet i Tromsø 2022-09-06 01.jpg",
+      "foto_pie": "Hospital de Tromsø (foto de 2022)",
+      "fichas": [
+        { "texto": "Sin pulso", "dibujo": "reloj", "palabra": "pulso," },
+        { "texto": "Sin respirar", "dibujo": "lluvia", "palabra": "respirar" },
+        { "texto": "Cuerpo helado", "dibujo": "montana", "palabra": "temperatura", "resalta": true } ] } },
+    "c0-pregunta": { "plantilla": "titular", "datos": { "insignia": "Antes de seguir, piénsalo", "lineas": ["¿Volver a la vida", "a 13 grados?"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "piénsalo:" } },
+    "c0-guarda": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Tu respuesta", "palabra": "respuesta;" }, { "texto": "Al final", "palabra": "final" }, { "texto": "La comparamos", "palabra": "comparamos." }] } },
+    "c0-anna": { "plantilla": "personaje", "datos": { "personaje": "anna", "pose": "neutral", "anios": "29 años", "rol": "Médica sueca; en 1999 se formaba como cirujana", "palabra_anios": 0.3, "palabra_rol": 1.0 } },
+    "c0-lancet": { "plantilla": "cifra", "datos": { "cifra": "2000", "rotulo": "en la revista médica The Lancet", "dibujo": "documento", "palabra_rotulo": "revista" } },
+    "c0-hoy": { "plantilla": "titular", "datos": { "lineas": ["Qué pasó y", "por qué"], "resalta": 1, "dibujo": "montana", "palabra_dibujo": "pasó" } },
+    "c0-frio": { "plantilla": "fichas", "datos": { "titulo": "Un caso, una explicación", "fichas": [
+      { "texto": "El frío la protegió", "dibujo": "lluvia", "palabra": "protegió.", "resalta": true },
+      { "texto": "Explicación general", "dibujo": "documento", "palabra": "explicación" },
+      { "texto": "No es guía médica", "dibujo": "balanza", "palabra": "guía" } ] } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-noruega", "cortes": [{ "escena": "c0-llega", "palabra": 10 }] },
+    { "id": "f2", "escena": "c0-pregunta", "cortes": [{ "escena": "c0-guarda", "palabra": 16 }] },
+    { "id": "f3", "escena": "c0-anna", "cortes": [{ "escena": "c0-lancet", "palabra": 9 }] },
+    { "id": "f4", "escena": "c0-hoy", "cortes": [{ "escena": "c0-frio", "palabra": 15 }] }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-treinta-y-cinco": { "plantilla": "cifra", "datos": { "valor": 35, "antes": "menos de", "unidad": "°C", "rotulo": "hipotermia: temperatura del cuerpo", "dibujo": "montana" } },
+    "c3-emergencia": { "plantilla": "titular", "datos": { "lineas": ["Una emergencia", "médica"], "resalta": 1, "dibujo": "bandera", "palabra_dibujo": "emergencia" } },
+    "c3-senales": { "plantilla": "fichas", "datos": { "titulo": "Señales que describe la salud pública", "fichas": [
+      { "texto": "Temblor sin control", "dibujo": "lluvia", "palabra": "señales" },
+      { "texto": "Piel pálida", "dibujo": "montana", "palabra": "piel" },
+      { "texto": "Confusión", "dibujo": "balanza", "palabra": "confusión" },
+      { "texto": "Sueño o cansancio", "dibujo": "reloj", "palabra": "sueño" } ] } },
+    "c3-despacio": { "plantilla": "titular", "datos": { "lineas": ["Todo va", "más despacio"], "resalta": 1, "todo_al_inicio": true, "dibujo": "reloj", "palabra_dibujo": "despacio:" } },
+    "c3-menos": { "plantilla": "fichas", "datos": { "titulo": "Con el cuerpo frío", "fichas": [
+      { "texto": "La sangre circula menos", "dibujo": "lluvia", "palabra": "sangre" },
+      { "texto": "Las células trabajan menos", "dibujo": "calendario", "palabra": "células" },
+      { "texto": "Menos oxígeno", "dibujo": "balanza", "palabra": "necesitan", "resalta": true } ] } },
+    "c3-carro": { "plantilla": "cifra", "datos": { "titulo": "Una comparación: el carro", "cifras": [
+      { "valor": 30, "unidad": "km/h", "rotulo": "despacio, gasta menos", "palabra": "treinta", "resalta": true },
+      { "valor": 90, "unidad": "km/h", "rotulo": "a toda marcha, gasta más", "palabra": "noventa:" } ], "barras": true } },
+    "c3-cerebro": { "plantilla": "titular", "datos": { "lineas": ["El cerebro:", "algo parecido"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "cerebro" } },
+    "c3-cadena": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Más frío", "palabra": "grado" },
+      { "texto": "Menos oxígeno", "palabra": "oxígeno." },
+      { "texto": "Más tiempo", "palabra": "tiempo." } ] } },
+    "c3-medicos": { "plantilla": "personaje", "datos": { "personaje": "gilbert", "pose": "neutral", "anios": "Tromsø", "rol": "Médico del equipo del hospital", "palabra_anios": 0.3, "palabra_rol": 1.0 } },
+    "c3-orden": { "plantilla": "linea-tiempo", "datos": { "titulo": "Según sus médicos", "actual": 2, "palabra_actual": "cerebro", "hitos": [
+      { "anio": "Primero", "texto": "El cuerpo se enfría por completo", "palabra": "antes" },
+      { "anio": "Después", "texto": "Se detiene el corazón", "palabra": "corazón." },
+      { "anio": "Resultado", "texto": "El cerebro no sufre daño", "palabra": "Ese" } ] } },
+    "c3-tiempo": { "plantilla": "titular", "datos": { "lineas": ["El agua helada", "le dio tiempo"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "helada" } }
+  },
+  "frases": [
+    { "id": "f17", "escena": "c3-treinta-y-cinco", "cortes": [{ "escena": "c3-emergencia", "palabra": 16 }] },
+    { "id": "f18", "escena": "c3-senales" },
+    { "id": "f19", "escena": "c3-despacio", "cortes": [{ "escena": "c3-menos", "palabra": 9 }] },
+    { "id": "f20", "escena": "c3-carro" },
+    { "id": "f21", "escena": "c3-cerebro", "cortes": [{ "escena": "c3-cadena", "palabra": 9 }] },
+    { "id": "f22", "escena": "c3-medicos", "cortes": [{ "escena": "c3-orden", "palabra": 14 }] },
+    { "id": "f23", "escena": "c3-tiempo" }
+  ]
+}

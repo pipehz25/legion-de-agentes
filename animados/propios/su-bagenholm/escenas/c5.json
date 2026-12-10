@@ -1,0 +1,28 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-titulo": { "plantilla": "titular", "datos": { "lineas": ["¿Mito o", "realidad?"], "resalta": 1, "todo_al_inicio": true } },
+    "c5-creencia": { "plantilla": "cita", "datos": { "texto": "Si una persona está helada y no tiene pulso, ya no hay nada que hacer", "autor": "Una creencia muy repetida", "fuente": "¿Mito o realidad?" } },
+    "c5-veredicto": { "plantilla": "titular", "datos": { "insignia": "Dicho de la medicina de emergencias", "lineas": ["La creencia", "es un mito"], "resalta": 1 } },
+    "c5-dicho": { "plantilla": "cita", "datos": { "texto": "Nadie está muerto hasta que está caliente y muerto", "autor": "Paal y otros, 2016", "fuente": "Revisión médica" } },
+    "c5-hospital": { "plantilla": "recorte", "datos": { "foto": "File:Universitetssykehuset tromso.jpg", "pie": "Hospital Universitario del Norte, Tromsø (2010)", "insignia": "Tromsø, Noruega", "titulo": "En un hospital", "texto": "No se da por muerta hasta calentarse", "lado": "derecha", "palabras": { "foto": "Quiere", "titulo": "decir", "texto": "fría" } } },
+    "c5-magia": { "plantilla": "titular", "datos": { "insignia": "Hipotermia grave", "lineas": ["No es magia:", "es muy", "peligrosa"], "resalta": 2 } },
+    "c5-extremo": { "plantilla": "cifra", "datos": { "titulo": "Uno de los casos más extremos", "cifras": [
+      { "valor": 37, "unidad": "°C", "rotulo": "Temperatura normal", "en": 0.02 },
+      { "valor": 13.7, "unidad": "°C", "decimales": 1, "rotulo": "Anna, al llegar", "resalta": true, "en": 0.8 } ] } },
+    "c5-llama": { "plantilla": "titular", "datos": { "lineas": ["¿Hipotermia?", "Llama al número", "de emergencias"], "resalta": 2 } },
+    "c5-123": { "plantilla": "cifra", "datos": { "cifra": "123", "rotulo": "Emergencias en Colombia", "contar": false } },
+    "c5-polonia": { "plantilla": "linea-tiempo", "datos": { "titulo": "Casos extremos", "actual": 2, "palabra_actual": "2014", "hitos": [
+      { "anio": "1999", "texto": "Anna: 13,7 °C, el mínimo en un adulto (entonces)" },
+      { "anio": "2000", "texto": "The Lancet publica su caso" },
+      { "anio": "2014", "texto": "Un niño en Polonia, con una temperatura aún más baja" } ] } }
+  },
+  "frases": [
+    { "id": "f31", "escena": "c5-titulo", "cortes": [{ "escena": "c5-creencia", "palabra": 3 }] },
+    { "id": "f32", "escena": "c5-veredicto", "cortes": [{ "escena": "c5-dicho", "palabra": 10 }] },
+    { "id": "f33", "escena": "c5-hospital" },
+    { "id": "f34", "escena": "c5-magia", "cortes": [{ "escena": "c5-extremo", "palabra": 10 }] },
+    { "id": "f35", "escena": "c5-llama", "cortes": [{ "escena": "c5-123", "palabra": 19 }] },
+    { "id": "f36", "escena": "c5-polonia" }
+  ]
+}

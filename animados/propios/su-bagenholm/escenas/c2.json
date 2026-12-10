@@ -1,0 +1,29 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-cuarenta": { "plantilla": "cifra", "datos": { "valor": 40, "antes": "unos", "unidad": "min", "rotulo": "consciente bajo el hielo", "dibujo": "reloj" } },
+    "c2-ochenta": { "plantilla": "titular", "datos": { "lineas": ["Ochenta minutos", "bajo el hielo"], "resalta": 1, "dibujo": "calendario", "palabra_dibujo": "minutos" } },
+    "c2-rescate": { "plantilla": "fichas", "datos": { "titulo": "El rescate", "fichas": [
+      { "texto": "Rompieron el hielo", "dibujo": "montana", "palabra": "rompieron" },
+      { "texto": "La sacaron", "dibujo": "bandera", "palabra": "sacaron.", "resalta": true } ] } },
+    "c2-helicoptero": { "plantilla": "recorte", "datos": { "foto": "File:Westland Sea King Mk.43B ‘073’ (49517915823).jpg", "pie": "Sea King noruego (foto ilustrativa, 2019)", "insignia": "Ilustrativa", "titulo": "Camino a Tromsø", "texto": "Hospital universitario", "lado": "derecha", "palabras": { "titulo": "helicóptero", "texto": "hospital" } } },
+    "c2-midieron": { "plantilla": "titular", "datos": { "lineas": ["Le midieron la", "temperatura"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "temperatura" } },
+    "c2-normal": { "plantilla": "cifra", "datos": { "valor": 37, "unidad": "°C", "rotulo": "temperatura normal del cuerpo", "dibujo": "balanza" } },
+    "c2-cuanto": { "plantilla": "titular", "datos": { "insignia": "Piensa tu respuesta", "lineas": ["¿Cuánto", "marcaba?"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "¿Cuánto" } },
+    "c2-trece": { "plantilla": "cifra", "datos": { "valor": 13.7, "decimales": 1, "unidad": "°C", "rotulo": "la temperatura del cuerpo de Anna", "dibujo": "montana" } },
+    "c2-record": { "plantilla": "fichas", "datos": { "titulo": "Un caso extremo", "fichas": [
+      { "texto": "Un adulto, en su momento", "dibujo": "documento", "palabra": "momento," },
+      { "texto": "La más baja registrada", "dibujo": "balanza", "palabra": "más", "resalta": true },
+      { "texto": "Hipotermia accidental", "dibujo": "lluvia", "palabra": "hipotermia" } ] } },
+    "c2-latir": { "plantilla": "cifra", "datos": { "cifra": "22:15", "rotulo": "esa misma noche, volvió a latir", "dibujo": "reloj" } },
+    "c2-posible": { "plantilla": "titular", "datos": { "lineas": ["¿Cómo es", "posible?"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "cómo" } }
+  },
+  "frases": [
+    { "id": "f11", "escena": "c2-cuarenta" },
+    { "id": "f12", "escena": "c2-ochenta", "cortes": [{ "escena": "c2-rescate", "palabra": 8 }, { "escena": "c2-helicoptero", "palabra": 17 }] },
+    { "id": "f13", "escena": "c2-midieron", "cortes": [{ "escena": "c2-normal", "palabra": 7 }, { "escena": "c2-cuanto", "palabra": 15 }] },
+    { "id": "f14", "escena": "c2-trece", "cortes": [{ "escena": "c2-record", "palabra": 9 }] },
+    { "id": "f15", "escena": "c2-latir" },
+    { "id": "f16", "escena": "c2-posible" }
+  ]
+}
