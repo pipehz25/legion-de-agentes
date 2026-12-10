@@ -199,6 +199,14 @@ function Aleatorio([int]$n) {
 function Sha256([string]$s) { [Security.Cryptography.SHA256]::Create().ComputeHash([Text.Encoding]::ASCII.GetBytes($s)) }
 function Base64Url([byte[]]$b) { [Convert]::ToBase64String($b).TrimEnd('=').Replace('+', '-').Replace('/', '_') }
 function Hex([byte[]]$b) { -join ($b | ForEach-Object { $_.ToString('x2') }) }
+# Si el puerto esta ocupado (p. ej. otra ventana de autorizar que sigue abierta), toma uno libre: los clientes OAuth de
+# escritorio de Google aceptan cualquier puerto de 127.0.0.1. TikTok no: exige el de su redirect_uri.
+function PuertoLibre([int]$puerto) {
+    foreach ($n in $puerto, 0) {
+        try { $l = New-Object Net.Sockets.TcpListener([Net.IPAddress]::Loopback, $n); $l.Start(); $libre = $l.LocalEndpoint.Port; $l.Stop(); return $libre } catch { }
+    }
+    $puerto
+}
 function PedirCodigo([string]$url, [string]$redir, [string]$estado) {
     $puerto = ([Uri]$redir).Port
     $escuchas = @()
@@ -1625,7 +1633,7 @@ switch ($Accion) {
                     $secreto = Dato 'client_secret' 'LEGION_CLIENT_SECRET' -Secreto
                 }
                 if (-not $id -or -not $secreto) { throw 'Falta el client_id o el client_secret (se pego vacio). Vuelve a ejecutar el comando.' }
-                $redir = "http://127.0.0.1:$($config.puerto_oauth)"
+                $redir = "http://127.0.0.1:$(PuertoLibre $config.puerto_oauth)"
                 $verif = Aleatorio 64
                 $estadoOauth = Aleatorio 24
                 $url = 'https://accounts.google.com/o/oauth2/v2/auth?' + (Formulario ([ordered]@{
