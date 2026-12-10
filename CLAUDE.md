@@ -31,7 +31,7 @@ Una legión de agentes autónomos, cada uno controlado por un loop. Esta sesión
 Se replica la forma, nunca el contenido (`formatos/README.md` §1). Los temas van en `datos/narrador/encargos.json`, no en `temas.json`, y los videos se entregan en `Descargas\Narrador-encargos\`.
 
 **El Plano del Golpe (D-30, desde el 2026-12-08):** es el canal de robos y estafas reales. Lo alimenta el encargo `enc-robos-famosos` (formato `robo-con-mecanismo`) desde la PC de Santiago, con las voces Bruno y Ángel alternadas, el tema `expediente` y la plantilla `plano`. Paquete del canal: `docs/canales/el-plano-del-golpe.md`. **Desde el 2026-12-09 (D-32) va solo:**
-- al prender la PC de Santiago corre `/turno-plano`, que programa en YouTube según `datos/plano-del-golpe/calendario.json` (largos martes, jueves y sábado a las 6 pm y 2 Shorts al día) y produce un largo nuevo cuando quedan menos de 3 listos;
+- al prender la PC de Santiago corre `/turno-plano`, que programa en YouTube según `datos/plano-del-golpe/calendario.json` (desde D-36: un largo cada día a las 6 pm y 4 Shorts al día) y produce un largo nuevo en cada turno mientras queden menos de 7 listos, sin preguntar; con las vistas de cada video aprende qué casos funcionan y los pone primero;
 - se apaga borrando el acceso directo «Legion - El Plano del Golpe» de `shell:startup`.
 
 **Rotación de los canales de robos (D-35, desde el 2026-12-10):** cada caso sale en El Plano del Golpe (español), Getaway Kings (inglés) y el canal en portugués (`enc-golpe-pt`, cuenta `golpe-pt`, por crear: `docs/canales/o-plano-do-golpe.md`), con guion y ángulo propios y en distinto orden. Antes de pedir temas nuevos, cada encargo hace los casos de los otros que le faltan (campo `caso`).

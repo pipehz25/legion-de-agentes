@@ -1,20 +1,22 @@
 ---
 name: turno-plano
-description: Turno diario del canal El Plano del Golpe (D-32), en la PC de Santiago. Baja lo último de GitHub y termina en YouTube lo que quedó a medias. Sube y programa lo que toca según el calendario (largos martes, jueves y sábado a las 6 pm; 2 Shorts al día). Produce un video nuevo del encargo enc-robos-famosos solo si quedan menos de 3 largos listos y hay disco. Lo lanza solo `herramientas/turno-plano.ps1` al prender la PC, una vez al día. Acepta `/turno-plano` o `/turno-plano solo-publicar`.
+description: Turno diario del canal El Plano del Golpe (D-32), en la PC de Santiago. Baja lo último de GitHub y termina en YouTube lo que quedó a medias. Sube y programa lo que toca según el calendario (un largo cada día a las 6 pm desde el 20 de diciembre; 4 Shorts al día). Produce un video nuevo del encargo enc-robos-famosos en cada turno mientras queden menos de 7 largos listos, haya disco y créditos (D-36), y aprende de las vistas qué casos funcionan. Lo lanza solo `herramientas/turno-plano.ps1` al prender la PC, una vez al día. Acepta `/turno-plano` o `/turno-plano solo-publicar`.
 ---
 
 # Turno de El Plano del Golpe
 
 Actúas como orquestador: el trabajo pesado lo hacen subagentes y la skill `encargo`. Anota la hora de inicio.
 
-## Reglas fijas (D-32)
+## Reglas fijas (D-32 y D-36)
+
+- **Sin preguntar (D-36, pedido de Santiago el 2026-12-10):** «no me preguntes, sube lo que quede bien con su portada buena y sigue subiendo videos nuevos». El turno sube, programa y produce solo. Lo único que lo frena es el manual de YouTube (D-22) y los límites del nicho; eso queda privado y va en el informe.
 
 - **Calendario:** `datos/plano-del-golpe/calendario.json`. Solo lo escribe este turno, con node, en UTF-8 sin BOM.
   - Cada publicación tiene `clip`, `formato`, `envio`, `programado` y `estado`; los Shorts llevan además `largo`.
   - Los estados posibles están en `_estados`.
 - **Huecos:**
-  - largos: martes, jueves y sábado a las 18:00 (-05:00) (desde el 2026-12-10; antes lunes, miércoles y viernes);
-  - Shorts: 2 al día, a las 12:00 y a las 15:00, en el orden de su largo y nunca antes de que salga su largo.
+  - largos: todos los días a las 18:00 (-05:00) para lo que entre al calendario desde el 2026-12-10 (D-36; lo que ya estaba programado los martes, jueves y sábado se queda así);
+  - Shorts: 4 al día, a las 9:00, 12:00, 15:00 y 21:00 (D-36; antes 2, a las 12:00 y 15:00), en el orden de su largo y nunca antes de que salga su largo.
 - **Publicar con `LEGION_ESPACIO`:** toda llamada a `publicar.ps1` lleva `$env:LEGION_ESPACIO = 'raiz';` delante, en la misma línea de PowerShell. Esta PC trabaja en el espacio `lalo` y la cuenta `robos` es de la raíz; sin eso, `publicar.ps1` busca la cuenta en el espacio equivocado.
 - **Se programa solo** (decisión de Santiago, D-32):
   - `subir` deja el video privado;
@@ -52,9 +54,11 @@ Actúas como orquestador: el trabajo pesado lo hacen subagentes y la skill `enca
    3. `subir`: queda `subido`;
    4. `completar`: si ya está procesado, queda `programado`. Puede responder `en_espera` con «YouTube no muestra la hora programada» justo después de programar, porque YouTube tarda unos segundos en reflejarla. Eso no es un error: repite `completar` una vez y suele confirmar (pasó el 2026-12-10 con 5 de 8).
 5. **Producir** (no en `solo-publicar`). Cuenta los largos del calendario cuya fecha no ha pasado, más los temas del encargo `en-produccion`.
-   - **Cuándo se produce:** solo si son menos de 3 y hay al menos 8 GB libres. Si falta disco, no se produce y el informe lo dice primero: «Libera espacio en C:».
+   - **Cuándo se produce (D-36):** en cada turno, mientras sean menos de 7, haya al menos 8 GB libres y AI33 tenga al menos 16.000 créditos (`node animados/herramientas/voz.mjs --saldo-ai33`).
+     - Si falta disco, no se produce y el informe lo dice primero: «Libera espacio en C:».
+     - Si faltan créditos, tampoco, y el informe lo dice primero: «Recarga AI33».
    - **Cómo se produce:** invoca la skill `encargo` con `producir enc-robos-famosos 1` y sigue todos sus pasos, incluidos voz, escenas, render, revisión de cuadros, paquete de YouTube, Shorts, Descargas y GitHub.
-     - Si no quedan temas propuestos, la skill pide 5 nuevos al Narrador y sigue con el primero.
+     - Si no quedan temas propuestos, la skill primero suma los casos de los otros canales de robos (D-35) y, si tampoco hay, pide 5 nuevos al Narrador con lo que dice el paso 8 «Aprender», y sigue con el primero.
      - Voces: Bruno y Ángel se alternan (D-30).
    - **Después:**
      - borra la caché de render `animados/propios/<id>/largo` y las copias `-tmp-*` para ahorrar disco;
@@ -67,8 +71,13 @@ Actúas como orquestador: el trabajo pesado lo hacen subagentes y la skill `enca
    Nunca se borran `assets/` (la voz pagada), el guion, las escenas, los textos, las miniaturas ni los envíos: si hubiera que volver a subir, se renderiza otra vez sin pagar voz.
 8. **Cerrar.**
    - **Monetización (D-34):** `powershell -NoProfile -ExecutionPolicy Bypass -File legion/03-publicador/publicar.ps1 metricas`. Mide cada canal de YouTube autorizado en esta PC (El Plano del Golpe, Getaway Kings y Getaway Kings Chases) y lo escribe en la pestaña «Monetizar» de Mission Control. Si falla, sigue y dilo en el informe.
+   - **Aprender (D-36):** la salida de `metricas` trae, por canal, `ultimos`: los últimos 50 videos con `formato`, `estado`, `publicado` y `vistas`.
+     - En los videos públicos con más de 48 horas, calcula las vistas por día desde que salieron, aparte largos y Shorts, en los tres canales de robos.
+     - Escribe en `datos/plano-del-golpe/aprendizaje.md` (lo reemplazas cada turno) los 3 mejores y los 3 peores de cada canal, con su caso, y en una línea qué tienen en común los mejores (tipo de caso, país, gancho del título, miniatura).
+     - Si un caso o un tipo de caso le gana claramente al resto (el doble de vistas por día que la mediana, con al menos 3 videos publicados), muévelo al frente: en `encargos.json`, sube al principio de la cola de `enc-robos-famosos` los temas `propuesto` de ese tipo. Al pedir temas nuevos, añade al prompt «Funcionan mejor: <los 3 mejores con sus vistas por día>. Propón casos y ángulos de ese tipo».
+     - Con menos de 3 videos públicos con 48 horas, no hay nada que aprender todavía: el archivo lo dice y la cola sigue igual.
    - Pon `ultimo_turno` con la fecha y hora ISO **local, con su zona** (`2026-12-10T08:15:00-05:00`). Nunca en UTC: el lanzador compara la fecha local y, con UTC, de noche creería que el turno de mañana ya corrió.
-   - `git add datos/plano-del-golpe salidas/narrador/<ids tocados>`. No subas archivos de otras sesiones (`en-gk-*`, `hud`, `minimapa`, etc.).
+   - `git add datos/plano-del-golpe salidas/narrador/<ids tocados>` (y `datos/narrador/encargos.json` si «Aprender» movió la cola). No subas archivos de otras sesiones (`en-gk-*`, `hud`, `minimapa`, etc.).
    - Commit `Turno Plano: <n> programados, <n> producidos` con el pie de coautoría, y push. Si el push choca: `pull --rebase --autostash` y push otra vez.
 9. **Informe** (8 líneas como máximo):
    - lo programado en este turno, con su fecha;
@@ -76,5 +85,6 @@ Actúas como orquestador: el trabajo pesado lo hacen subagentes y la skill `enca
    - el video producido (título y duración) o por qué no se produjo;
    - el disco libre;
    - cuántos largos quedan listos;
+   - lo aprendido (el mejor video y qué cambió en la cola), si hubo algo;
    - el próximo largo y su fecha;
    - tokens y tiempo.

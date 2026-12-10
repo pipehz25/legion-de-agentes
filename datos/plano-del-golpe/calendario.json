@@ -2,30 +2,37 @@
   "canal": "El Plano del Golpe",
   "handle": "@elplanodelgolpe",
   "cuenta": "robos",
-  "decision": "D-32",
+  "decision": "D-32, D-35 y D-36",
   "reglas": {
     "largos": {
       "dias": [
+        "lunes",
         "martes",
+        "miercoles",
         "jueves",
-        "sabado"
+        "viernes",
+        "sabado",
+        "domingo"
       ],
       "hora": "18:00"
     },
     "shorts": {
-      "por_dia": 2,
+      "por_dia": 4,
       "horas": [
+        "09:00",
         "12:00",
-        "15:00"
+        "15:00",
+        "21:00"
       ],
       "nunca_antes_de_su_largo": true
     },
     "zona": "-05:00",
     "subir_hasta_dias_antes": 7,
     "max_subidas_por_dia": 8,
-    "producir_si_largos_listos_menos_de": 3,
+    "producir_si_largos_listos_menos_de": 7,
     "disco_minimo_gb": 8,
-    "se_programa_solo": true
+    "se_programa_solo": true,
+    "creditos_ai33_minimos": 16000
   },
   "_estados": "pendiente (sin subir) | subido (privado, falta completar) | programado (con miniatura y hora en YouTube) | en_espera (completar lo freno: ver detalle) | error",
   "ultimo_turno": "2026-12-10T07:39:06-05:00",

@@ -499,15 +499,35 @@ function AnalyticsYoutube([int]$dias) {
     foreach ($fila in @($r.rows)) { if ($fila) { $out[[string]$fila[0]] = @{ vistas = [long]$fila[1]; minutos = [long]$fila[2] } } }
     $out
 }
+# Ultimos 50 videos de la lista de subidas del canal (con el token de la cuenta, tambien privados y programados)
+function SegundosIso([string]$d) {
+    if ($d -notmatch '^P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$') { return $null }
+    [int]$Matches[1] * 86400 + [int]$Matches[2] * 3600 + [int]$Matches[3] * 60 + [int]$Matches[4]
+}
+function UltimosVideosYoutube([string]$lista) {
+    if (-not $lista) { return @() }
+    $hdr = @{ Authorization = "Bearer $(TokenYoutube)" }
+    $items = @((Api Get "https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults=50&playlistId=$lista" $null $hdr).items)
+    $ids = @($items | ForEach-Object { [string]$_.contentDetails.videoId } | Where-Object { $_ })
+    if (-not $ids.Count) { return @() }
+    $vs = @((Api Get "https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics,contentDetails,status&id=$($ids -join ',')" $null $hdr).items)
+    foreach ($v in $vs) {
+        $seg = SegundosIso ([string]$v.contentDetails.duration)
+        [ordered]@{ id = [string]$v.id; titulo = [string]$v.snippet.title
+            formato = if ($null -ne $seg -and $seg -le 180) { 'short' } else { 'largo' }; duracion_s = $seg
+            estado = [string]$v.status.privacyStatus; programado = [string](Campo $v.status 'publishAt'); publicado = [string]$v.snippet.publishedAt
+            vistas = Entero (Campo $v.statistics 'viewCount'); likes = Entero (Campo $v.statistics 'likeCount'); comentarios = Entero (Campo $v.statistics 'commentCount') }
+    }
+}
 function MedirCanalYoutube($cta, [string]$esp, [string]$pc) {
     # Responsable en Mission Control: la persona de la PC que mide (santiago o felipe); las demas PCs no tienen ficha
     $resp = if (@('santiago', 'felipe') -contains $pc) { $pc } else { $null }
     $f = [ordered]@{ plataforma = 'YouTube'; cuenta = [string]$cta.alias; espacio = $esp; pc = $pc; responsable = $resp; canal_id = $null; nombre = $null; handle = $null
         suscriptores = $null; suscriptores_ocultos = $false; vistas_total = $null; videos = $null
         horas_largos_12m = $null; horas_shorts_12m = $null; vistas_largos_12m = $null; vistas_shorts_12m = $null; vistas_shorts_90d = $null
-        fuente = 'oauth'; analytics = 'sin_datos'; error = $null; actualizado = (Ahora) }
+        fuente = 'oauth'; analytics = 'sin_datos'; error = $null; actualizado = (Ahora); ultimos = @() }
     try {
-        $c = @((Api Get 'https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true' $null @{ Authorization = "Bearer $(TokenYoutube)" }).items)[0]
+        $c = @((Api Get 'https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics,contentDetails&mine=true' $null @{ Authorization = "Bearer $(TokenYoutube)" }).items)[0]
         if (-not $c) { throw 'El token no tiene canal de YouTube' }
         $f.canal_id = [string]$c.id
         $f.nombre = [string]$c.snippet.title
@@ -517,6 +537,8 @@ function MedirCanalYoutube($cta, [string]$esp, [string]$pc) {
         $f.vistas_total = Entero $c.statistics.viewCount
         $f.videos = Entero $c.statistics.videoCount
     } catch { $f.error = "$_"; return $f }
+    # D-35: los ultimos 50 videos con sus vistas, para saber que casos y formatos funcionan (lo lee /turno-plano)
+    try { $f.ultimos = @(UltimosVideosYoutube ([string]$c.contentDetails.relatedPlaylists.uploads)) } catch { $f.ultimos = @() }
     try {
         $a = AnalyticsYoutube 365
         $minL = 0; $minS = 0; $vL = 0; $vS = 0

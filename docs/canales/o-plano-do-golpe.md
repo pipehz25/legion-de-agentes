@@ -4,7 +4,7 @@ Decisión D-35 (2026-12-10). Es el tercer canal de robos, hermano de El Plano de
 - **Producción:** en la PC de Santiago, con el encargo `enc-golpe-pt`, el formato `robo-con-mecanismo` y el tema `expediente`. El guion se escribe en portugués de Brasil y lleva `"idioma": "pt"`.
 - **Publicación:** con la cuenta `golpe-pt` de `legion/03-publicador/config.json` (en la raíz y apagada hasta que exista el canal). Lleva su propio aviso educativo en portugués.
 
-**Estado (2026-12-10):** falta crear el canal, elegir la voz (§7) y autorizar la cuenta (§6). Sin eso no se produce ni se gasta nada.
+**Estado (2026-12-10):** falta crear el canal (§5) y autorizar la cuenta (§6). La voz ya está elegida (§7). Sin el canal no se produce ni se gasta nada.
 
 ## 1. Datos del canal
 
@@ -67,7 +67,9 @@ roubos famosos, roubos reais, o roubo do século, assaltos famosos, assalto a ba
    En el navegador, elige el canal **O Plano do Golpe**, no la cuenta personal.
 3. Cada video sube **privado** y sigue el manual de YouTube (D-22).
 
-## 7. Voz (se elige antes de gastar)
+## 7. Voz
+
+**Elegidas (D-36, sin preguntar):** «Felipe» y Welliton, alternadas, un video cada una, empezando por «Felipe». Se cambian si Santiago lo pide.
 
 Voces de Brasil de la biblioteca de ElevenLabs que se usan por AI33, como Bruno y Ángel en El Plano del Golpe. Las muestras se oyen gratis en el navegador. Como en el canal en español, se alternan dos voces, un video cada una.
 
