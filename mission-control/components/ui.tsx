@@ -30,6 +30,7 @@ export const IconUsers = svg(<><circle cx="7.5" cy="7.5" r="2.7" /><path d="M2.8
 export const IconPulse = svg(<path d="M2.5 10.5h3.2l2-5 3.3 9 2.2-6 1.3 2h3" />);
 export const IconScale = svg(<><path d="M10 3.5v13M6 16.5h8M4.5 6.5h11" /><path d="M4.5 6.5L2.5 11a2.2 2.2 0 0 0 4 0zM15.5 6.5l-2 4.5a2.2 2.2 0 0 0 4 0z" /></>);
 export const IconChevron = svg(<path d="M7.5 5l5 5-5 5" />);
+export const IconCoin = svg(<><circle cx="10" cy="10" r="6.5" /><path d="M12 7.8c-.4-.6-1.1-.9-2-.9-1.2 0-2 .6-2 1.5 0 2 4 1.1 4 3.2 0 .9-.9 1.5-2 1.5-.9 0-1.7-.4-2.1-1M10 5.6v1.3M10 13.1v1.3" /></>);
 export const IconFlag = svg(<><path d="M5 17V3.5" /><path d="M5 4h9l-2 3.2 2 3.3H5" /></>);
 
 // ---------- Avatar ----------

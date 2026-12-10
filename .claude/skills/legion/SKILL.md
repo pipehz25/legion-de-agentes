@@ -20,6 +20,8 @@ Actúas como orquestador. Ejecuta los agentes **en orden, uno detrás de otro**,
 | 3 | `clipero` | `Ejecuta un ciclo completo según tu procedimiento. Los dos cazadores acaban de terminar: sus fuentes están en salidas/cazador-viral/oportunidades.json (línea urbano) y salidas/cazador-risas/oportunidades.json (línea risas).` |
 | 4 | `publicador` | `Ejecuta un ciclo completo según tu procedimiento. El Clipero acaba de terminar su ciclo: sus clips están en salidas/clipero/clips.json. Instrucción del usuario: ninguna.` |
 
+**4b. Monetización (D-34)**, con PowerShell: `powershell -NoProfile -ExecutionPolicy Bypass -File legion/03-publicador/publicar.ps1 metricas`. Mide los canales de YouTube autorizados en esta PC (History Legion) y los escribe en la pestaña «Monetizar» de Mission Control; necesita `mission-control/.env.local` con `MC_URL` y `MC_AGENT_TOKEN`. Si falla, sigue y dilo en el resumen.
+
 **5. Subir a GitHub**, con Bash:
 - `git add datos/cazador-viral salidas/cazador-viral datos/cazador-risas salidas/cazador-risas datos/clipero salidas/clipero datos/publicador salidas/publicador`
 - Commit con el mensaje `Legion: <lo más destacado del turno, en pocas palabras>` y el pie de coautoría de la sesión. Si no hay cambios, no hagas commit.

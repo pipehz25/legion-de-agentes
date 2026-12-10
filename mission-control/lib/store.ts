@@ -2,7 +2,7 @@ import { neon } from "@neondatabase/serverless";
 import { promises as fs } from "node:fs";
 import path from "node:path";
 
-export const COLLECTIONS = ["tareas", "cuentas", "decisiones", "pipeline"] as const;
+export const COLLECTIONS = ["tareas", "cuentas", "decisiones", "pipeline", "metricas"] as const;
 export type Col = (typeof COLLECTIONS)[number];
 export type Doc = Record<string, unknown> & { _id: string };
 export type AllData = Record<Col, Doc[]>;
@@ -34,7 +34,7 @@ interface Store {
 }
 
 function empty(): AllData {
-  return { tareas: [], cuentas: [], decisiones: [], pipeline: [] };
+  return { tareas: [], cuentas: [], decisiones: [], pipeline: [], metricas: [] };
 }
 
 // ---------- Postgres (Neon) ----------

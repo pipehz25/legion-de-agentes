@@ -26,6 +26,10 @@
 #       -> lee las vistas de lo publicado (salvo con -SinRed), las guarda en datos/publicador/metricas.json y escribe
 #          salidas/publicador/panel.html: por cada pieza, cuantas versiones tiene, donde se publico y cuanto trajo;
 #          y el uso de cada cuenta.
+#   metricas [-SinEnviar]
+#       -> avance hacia la monetizacion de cada canal de YouTube autorizado en esta PC (raiz y todos los espacios):
+#          suscriptores, vistas, horas de videos largos en 12 meses y vistas de Shorts en 90 dias (YouTube Analytics).
+#          Lo escribe en Mission Control (coleccion metricas, pestana Monetizacion) salvo con -SinEnviar.
 #   autorizar -Plataforma <p> [-Cuenta <alias>]
 #       -> SOLO LA EJECUTA EL USUARIO, en su propia ventana de PowerShell: pide los datos de la app,
 #          abre el navegador si hace falta y guarda las credenciales fuera del proyecto.
@@ -36,13 +40,14 @@
 # Uso: powershell -NoProfile -ExecutionPolicy Bypass -File legion/03-publicador/publicar.ps1 <accion> ...
 
 param(
-    [Parameter(Mandatory = $true, Position = 0)][ValidateSet('estado', 'subir', 'revisar', 'completar', 'videos', 'comprobar', 'panel', 'autorizar')][string]$Accion,
+    [Parameter(Mandatory = $true, Position = 0)][ValidateSet('estado', 'subir', 'revisar', 'completar', 'videos', 'comprobar', 'panel', 'metricas', 'autorizar')][string]$Accion,
     [ValidateSet('youtube', 'tiktok', 'instagram', 'facebook')][string]$Plataforma,
     [string]$Datos,
     [string]$IdPublicacion,
     [string]$Cuenta,
     [switch]$Simular,
-    [switch]$SinRed
+    [switch]$SinRed,
+    [switch]$SinEnviar
 )
 
 $ErrorActionPreference = 'Stop'
@@ -473,6 +478,104 @@ function ComprobarYoutube([string]$id) {
         default { 'error' }
     }
     [ordered]@{ estado = $estado; url = "https://www.youtube.com/shorts/$id"; privacidad = $v.status.privacyStatus; programado = (Campo $v.status 'publishAt'); detalle = "$($v.status.uploadStatus) $($v.status.rejectionReason) $($v.status.failureReason)".Trim() }
+}
+
+# --- Monetizacion (accion metricas): avance de cada canal hacia el Programa de socios de YouTube ---
+# Requisitos: 1.000 suscriptores y 4.000 horas publicas de videos largos en 12 meses, o 1.000 suscriptores y
+# 10 millones de vistas de Shorts en 90 dias. Las horas y las vistas salen de YouTube Analytics (llegan con 2 o 3 dias
+# de retraso y son aproximadas: Analytics no separa lo publico de lo privado ni las vistas del feed de Shorts).
+function AnalyticsYoutube([int]$dias) {
+    $fin = (Get-Date).Date
+    $ini = $fin.AddDays(1 - $dias)
+    $q = "ids=channel%3D%3DMINE&startDate=$($ini.ToString('yyyy-MM-dd', $cultura))&endDate=$($fin.ToString('yyyy-MM-dd', $cultura))&metrics=views%2CestimatedMinutesWatched&dimensions=creatorContentType"
+    $r = Api Get "https://youtubeanalytics.googleapis.com/v2/reports?$q" $null @{ Authorization = "Bearer $(TokenYoutube)" }
+    $out = @{}
+    foreach ($fila in @($r.rows)) { if ($fila) { $out[[string]$fila[0]] = @{ vistas = [long]$fila[1]; minutos = [long]$fila[2] } } }
+    $out
+}
+function MedirCanalYoutube($cta, [string]$esp, [string]$pc) {
+    # Responsable en Mission Control: la persona de la PC que mide (santiago o felipe); las demas PCs no tienen ficha
+    $resp = if (@('santiago', 'felipe') -contains $pc) { $pc } else { $null }
+    $f = [ordered]@{ plataforma = 'YouTube'; cuenta = [string]$cta.alias; espacio = $esp; pc = $pc; responsable = $resp; canal_id = $null; nombre = $null; handle = $null
+        suscriptores = $null; suscriptores_ocultos = $false; vistas_total = $null; videos = $null
+        horas_largos_12m = $null; horas_shorts_12m = $null; vistas_largos_12m = $null; vistas_shorts_12m = $null; vistas_shorts_90d = $null
+        fuente = 'oauth'; analytics = 'sin_datos'; error = $null; actualizado = (Ahora) }
+    try {
+        $c = @((Api Get 'https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true' $null @{ Authorization = "Bearer $(TokenYoutube)" }).items)[0]
+        if (-not $c) { throw 'El token no tiene canal de YouTube' }
+        $f.canal_id = [string]$c.id
+        $f.nombre = [string]$c.snippet.title
+        $f.handle = [string](Campo $c.snippet 'customUrl')
+        $f.suscriptores = Entero $c.statistics.subscriberCount
+        $f.suscriptores_ocultos = [bool](Campo $c.statistics 'hiddenSubscriberCount')
+        $f.vistas_total = Entero $c.statistics.viewCount
+        $f.videos = Entero $c.statistics.videoCount
+    } catch { $f.error = "$_"; return $f }
+    try {
+        $a = AnalyticsYoutube 365
+        $minL = 0; $minS = 0; $vL = 0; $vS = 0
+        foreach ($k in $a.Keys) { if ($k -eq 'SHORTS') { $minS += $a[$k].minutos; $vS += $a[$k].vistas } else { $minL += $a[$k].minutos; $vL += $a[$k].vistas } }
+        $f.horas_largos_12m = [math]::Round($minL / 60, 1)
+        $f.horas_shorts_12m = [math]::Round($minS / 60, 1)
+        $f.vistas_largos_12m = $vL
+        $f.vistas_shorts_12m = $vS
+        $a90 = AnalyticsYoutube 90
+        $f.vistas_shorts_90d = if ($a90['SHORTS']) { $a90['SHORTS'].vistas } else { 0 }
+        $f.analytics = 'ok'
+    } catch {
+        # Lo normal es que falte activar la YouTube Analytics API en el proyecto de Google Cloud del cliente OAuth
+        $f.analytics = 'error'
+        $m = "$_"
+        $f.error = if ($m -match 'SERVICE_DISABLED|accessNotConfigured') {
+            $act = if ($m -match '(https://console\.developers\.google\.com/apis/api/youtubeanalytics\.googleapis\.com/overview\?project=\d+)') { $Matches[1] } else { 'Google Cloud > APIs > YouTube Analytics API' }
+            "Falta activar la YouTube Analytics API en el proyecto de Google Cloud del cliente OAuth: $act"
+        } else { "Analytics: $($m.Substring(0, [math]::Min(300, $m.Length)))" }
+    }
+    $f
+}
+# Mission Control: escribe un documento por canal en la coleccion "metricas" (yt-<canal_id>) con el token de agente.
+# MC_URL y MC_AGENT_TOKEN salen de mission-control/.env.local de esta PC; el token nunca se imprime.
+function EnviarMetricasMC($canales) {
+    $envLocal = Join-Path $raiz 'mission-control\.env.local'
+    if (-not (Test-Path -LiteralPath $envLocal)) { return 'sin mission-control/.env.local: no se envio' }
+    $v = @{}
+    foreach ($l in [IO.File]::ReadAllLines($envLocal)) { if ($l.Trim() -match '^([A-Z0-9_]+)=(.*)$') { $v[$Matches[1]] = $Matches[2].Trim().Trim('"') } }
+    if (-not $v['MC_URL'] -or ([string]$v['MC_AGENT_TOKEN']).Length -lt 32) { return 'faltan MC_URL o MC_AGENT_TOKEN en mission-control/.env.local: no se envio' }
+    $base = ([string]$v['MC_URL']).TrimEnd('/')
+    $h = @{ Authorization = "Bearer $($v['MC_AGENT_TOKEN'])" }
+    $hoy = (Get-Date).ToString('yyyy-MM-dd', $cultura)
+    $ok = 0; $errores = @()
+    foreach ($f in @($canales)) {
+        if (-not $f.canal_id) { continue }
+        $id = "yt-$($f.canal_id)"
+        $url = "$base/api/agent/metricas/$id"
+        try {
+            $previo = $null
+            try { $previo = (Api Get $url $null $h).doc } catch { if ("$_" -notmatch '^HTTP 404') { throw } }
+            # Los datos publicos no pisan la medicion completa que otra PC hizo en las ultimas 36 h
+            if ($f.fuente -eq 'publico' -and $previo -and [string](Campo $previo 'fuente') -eq 'oauth') {
+                $t = [string](Campo $previo 'actualizado')
+                if ($t -and ([DateTimeOffset]::Now - [DateTimeOffset]::Parse($t, $cultura)).TotalHours -lt 36) { continue }
+            }
+            # Un punto por dia: el ultimo dato del dia reemplaza al anterior
+            $hist = @(@(Campo $previo 'historial') | Where-Object { $_ -and [string]$_.fecha -ne $hoy })
+            $punto = [ordered]@{ fecha = $hoy; suscriptores = $f.suscriptores; vistas_total = $f.vistas_total; videos = $f.videos }
+            # Si Analytics fallo hoy, el punto no borra las horas: solo se guardan cuando las hay
+            if ($f.analytics -eq 'ok') { $punto.horas_largos_12m = $f.horas_largos_12m; $punto.vistas_shorts_90d = $f.vistas_shorts_90d }
+            $hist = @($hist + [pscustomobject]$punto | Select-Object -Last 400)
+            $doc = [ordered]@{}
+            foreach ($k in $f.Keys) {
+                # Sin Analytics se conservan las horas y vistas del ultimo dia que si las hubo
+                if ($f.analytics -ne 'ok' -and $k -match '^(horas_|vistas_largos|vistas_shorts)') { continue }
+                if ($f.fuente -eq 'publico' -and $null -eq $f[$k]) { continue }
+                $doc[$k] = $f[$k]
+            }
+            $doc.historial = $hist
+            if ($previo) { $null = Api Patch $url @{ data = $doc } $h } else { $null = Api Put $url @{ data = $doc } $h }
+            $ok++
+        } catch { $errores += "$($f.cuenta): $_" }
+    }
+    if ($errores.Count) { "enviados $ok; errores: $($errores -join ' | ')" } else { "enviados $ok canales a $base" }
 }
 
 # --- TikTok (Content Posting API) ---
@@ -1105,6 +1208,62 @@ switch ($Accion) {
             $o
         } }
         Salir ([ordered]@{ fecha = (Ahora); espacio = $(if ($espacio) { $espacio } else { $null }); base = $prefijo; modo = $config.modo; simulacion = [bool]$config.simulacion; plataformas = @($lista) }) $true
+    }
+
+    'metricas' {
+        # Recorre la raiz y todos los espacios: cada canal se mide en la PC que tiene sus credenciales
+        $cred = LeerCred
+        $rutas = @(Join-Path $raiz 'legion\03-publicador\config.json')
+        $dirEsp = Join-Path $raiz 'espacios'
+        if (Test-Path -LiteralPath $dirEsp) {
+            $rutas += @(Get-ChildItem -LiteralPath $dirEsp -Directory | ForEach-Object { Join-Path $_.FullName 'legion\03-publicador\config.json' } | Where-Object { Test-Path -LiteralPath $_ })
+        }
+        $pc = $env:COMPUTERNAME
+        $rutaNarr = Join-Path $raiz 'narrador.local.json'
+        if (Test-Path -LiteralPath $rutaNarr) { $pcN = [string](Campo (LeerJson $rutaNarr) 'pc'); if ($pcN) { $pc = $pcN } }
+        $vistos = @{}
+        $canales = @()
+        $ajenos = @()
+        $aliasTok = $null
+        foreach ($ruta in $rutas) {
+            $cfg = LeerJson $ruta
+            $esp = if (Dentro $ruta $dirEsp) { Split-Path (Split-Path (Split-Path (Split-Path $ruta))) -Leaf } else { 'raiz' }
+            foreach ($cta in @(Campo $cfg.plataformas.youtube 'cuentas' | Where-Object { $_ })) {
+                $script:cuentaAct = [string]$cta.alias
+                if (-not (Campo $cred (ClaveCred 'youtube'))) {
+                    if ([string](Campo $cta 'canal_id')) { $ajenos += [pscustomobject]@{ cta = $cta; esp = $esp } }
+                    continue
+                }
+                $f = MedirCanalYoutube $cta $esp $pc
+                if ($f.canal_id) { if ($vistos[$f.canal_id]) { continue } ; $vistos[$f.canal_id] = $true }
+                if (-not $f.error -or $f.analytics -eq 'error') { if (-not $aliasTok) { $aliasTok = [string]$cta.alias } }
+                $canales += $f
+            }
+        }
+        # Canales con canal_id que esta PC no tiene autorizados (p. ej. History Legion, en la PC de Felipe): solo los
+        # datos publicos (suscriptores, vistas, videos), leidos con el token de un canal que si esta autorizado aqui.
+        # Las horas y los Shorts los mide la PC que tiene el canal; EnviarMetricasMC no pisa una medicion completa reciente.
+        $ajenos = @($ajenos | Where-Object { -not $vistos[[string]$_.cta.canal_id] })
+        if ($aliasTok -and $ajenos.Count) {
+            $script:cuentaAct = $aliasTok
+            try {
+                $ids = (@($ajenos | ForEach-Object { [string]$_.cta.canal_id } | Select-Object -Unique) -join ',')
+                $r = Api Get "https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&id=$([Uri]::EscapeDataString($ids))" $null @{ Authorization = "Bearer $(TokenYoutube)" }
+                foreach ($c in @($r.items)) {
+                    if (-not $c -or $vistos[[string]$c.id]) { continue }
+                    $vistos[[string]$c.id] = $true
+                    $a = @($ajenos | Where-Object { [string]$_.cta.canal_id -eq [string]$c.id })[0]
+                    $canales += [ordered]@{ plataforma = 'YouTube'; cuenta = [string]$a.cta.alias; espacio = $a.esp; pc = $pc; responsable = $null
+                        canal_id = [string]$c.id; nombre = [string]$c.snippet.title; handle = [string](Campo $c.snippet 'customUrl')
+                        suscriptores = Entero $c.statistics.subscriberCount; suscriptores_ocultos = [bool](Campo $c.statistics 'hiddenSubscriberCount')
+                        vistas_total = Entero $c.statistics.viewCount; videos = Entero $c.statistics.videoCount
+                        fuente = 'publico'; analytics = 'no_aplica'; error = $null; actualizado = (Ahora) }
+                }
+            } catch { $canales += [ordered]@{ cuenta = 'publicos'; error = "Datos publicos: $_" } }
+        }
+        $mc = $null
+        if (-not $SinEnviar) { $mc = EnviarMetricasMC $canales }
+        Salir ([ordered]@{ fecha = (Ahora); pc = $pc; mission_control = $mc; canales = @($canales) }) $true
     }
 
     'subir' {

@@ -4,10 +4,11 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 import useSWR from "swr";
 import type { Doc, Person, Task } from "@/lib/model";
 import { PEOPLE, isClosed, normTask } from "@/lib/model";
-import { Avatar, IconBoard, IconHome, IconLogout, IconPulse, IconScale, IconUsers, ToastHost, useToast } from "./ui";
+import { Avatar, IconBoard, IconCoin, IconHome, IconLogout, IconPulse, IconScale, IconUsers, ToastHost, useToast } from "./ui";
 import Today from "./views/Today";
 import Board from "./views/Board";
 import Accounts from "./views/Accounts";
+import Money from "./views/Money";
 import Pipeline from "./views/Pipeline";
 import Decisions from "./views/Decisions";
 import TaskSheet from "./sheets/TaskSheet";
@@ -17,8 +18,8 @@ import PasswordSheet from "./sheets/PasswordSheet";
 import { IconLock } from "./ui";
 
 export type Me = "santiago" | "felipe";
-type Col = "tareas" | "cuentas" | "decisiones" | "pipeline";
-type State = { me: Me; tareas: Doc[]; cuentas: Doc[]; decisiones: Doc[]; pipeline: Doc[]; now: string };
+type Col = "tareas" | "cuentas" | "decisiones" | "pipeline" | "metricas";
+type State = { me: Me; tareas: Doc[]; cuentas: Doc[]; decisiones: Doc[]; pipeline: Doc[]; metricas: Doc[]; now: string };
 type Modal = { kind: "task" | "account" | "decision"; id: string | null } | null;
 
 interface MC {
@@ -29,6 +30,7 @@ interface MC {
   cuentas: Doc[];
   decisiones: Doc[];
   pipeline: Doc[];
+  metricas: Doc[];
   patch: (col: Col, id: string, data: Record<string, unknown>, quiet?: boolean) => Promise<boolean>;
   create: (col: Col, data: Record<string, unknown>, id?: string) => Promise<string | null>;
   remove: (col: Col, id: string) => Promise<boolean>;
@@ -50,6 +52,7 @@ const TABS = [
   { key: "hoy", label: "Hoy", icon: IconHome },
   { key: "tareas", label: "Tareas", icon: IconBoard },
   { key: "cuentas", label: "Cuentas", icon: IconUsers },
+  { key: "monetizacion", label: "Monetizar", icon: IconCoin },
   { key: "pipeline", label: "Pipeline", icon: IconPulse },
   { key: "decisiones", label: "Decisiones", icon: IconScale },
 ] as const;
@@ -187,6 +190,7 @@ function Shell({ me }: { me: Me }) {
     cuentas: data?.cuentas ?? [],
     decisiones: data?.decisiones ?? [],
     pipeline: data?.pipeline ?? [],
+    metricas: data?.metricas ?? [],
     patch,
     create,
     remove,
@@ -279,6 +283,8 @@ function Shell({ me }: { me: Me }) {
             <Board />
           ) : tab === "cuentas" ? (
             <Accounts />
+          ) : tab === "monetizacion" ? (
+            <Money />
           ) : tab === "pipeline" ? (
             <Pipeline />
           ) : tab === "decisiones" ? (
@@ -291,7 +297,7 @@ function Shell({ me }: { me: Me }) {
 
       {/* Barra inferior en el celular */}
       <nav
-        className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-line bg-surface/95 backdrop-blur sm:hidden"
+        className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-6 border-t border-line bg-surface/95 backdrop-blur sm:hidden"
         style={{ paddingBottom: "env(safe-area-inset-bottom, 0px)", paddingLeft: "env(safe-area-inset-left, 0px)", paddingRight: "env(safe-area-inset-right, 0px)" }}
         aria-label="Secciones"
       >

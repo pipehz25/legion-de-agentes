@@ -66,6 +66,7 @@ Actúas como orquestador: el trabajo pesado lo hacen subagentes y la skill `enca
 
    Nunca se borran `assets/` (la voz pagada), el guion, las escenas, los textos, las miniaturas ni los envíos: si hubiera que volver a subir, se renderiza otra vez sin pagar voz.
 8. **Cerrar.**
+   - **Monetización (D-34):** `powershell -NoProfile -ExecutionPolicy Bypass -File legion/03-publicador/publicar.ps1 metricas`. Mide cada canal de YouTube autorizado en esta PC (El Plano del Golpe, Getaway Kings y Getaway Kings Chases) y lo escribe en la pestaña «Monetizar» de Mission Control. Si falla, sigue y dilo en el informe.
    - Pon `ultimo_turno` con la fecha y hora ISO **local, con su zona** (`2026-12-10T08:15:00-05:00`). Nunca en UTC: el lanzador compara la fecha local y, con UTC, de noche creería que el turno de mañana ya corrió.
    - `git add datos/plano-del-golpe salidas/narrador/<ids tocados>`. No subas archivos de otras sesiones (`en-gk-*`, `hud`, `minimapa`, etc.).
    - Commit `Turno Plano: <n> programados, <n> producidos` con el pie de coautoría, y push. Si el push choca: `pull --rebase --autostash` y push otra vez.
