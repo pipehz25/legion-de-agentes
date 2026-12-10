@@ -39,12 +39,9 @@ assim roubaram, roubos famosos, roubos reais, o roubo do século, assaltos famos
 
 ## 4. Logo y banner
 
-- **Logo:** el mismo de El Plano del Golpe (el ojo con el disco de caja fuerte y la ruta roja), que no lleva texto: `Descargas\El-Plano-del-Golpe-canal\perfil-800x800.png`.
-- **Banner:** el mismo de El Plano del Golpe, con el texto en portugués. En ChatGPT, sube `banner-2560x1440.jpg` y pide:
-
-  > Edita esta imagen sin cambiar nada más que el texto: reemplaza «EL PLANO DEL GOLPE» por «ASSIM ROUBARAM» y el subtítulo por «Roubos reais, explicados com o seu mecanismo». Misma tipografía, tamaño, color, posición y efectos. Formato 2560 × 1440.
-
-  Revisa que la zona segura del centro (1546 × 423) muestre el título completo en la vista previa de Studio.
+Listos desde el 2026-12-10 en `Descargas\Assim-Roubaram-canal\` (PC de Santiago). Son propios y del mismo estilo que El Plano del Golpe: dibujados con Canva, sin costo. El título del banner se escribió con código (Anton plateado con brillo rojo).
+- **Logo:** `perfil-800x800.png`. Es la máscara blanca con el plano y la ruta roja que termina en una X, bajo una capucha negra de borde rojo. Se lee bien a 98 px. Hay otra opción, la bóveda con la ruta roja: `otra-opcion-perfil-boveda.png`.
+- **Banner:** `banner-2560x1440.jpg`. Lleva la bóveda abierta, los planos y la banda de encapuchados; encima, «ASSIM ROUBARAM» y «Roubos reais, explicados com o seu mecanismo». El título y el subtítulo caben completos en la zona segura del centro (1546 × 423), así que se ven también en el celular y en la TV.
 
 ## 5. Lo que se hace al crearlo
 
