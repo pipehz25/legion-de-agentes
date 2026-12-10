@@ -1,0 +1,103 @@
+{
+  "capitulo": "c6",
+  "escenas": {
+    "c6-londres": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Londres,", "también en 1720"],
+        "resalta": 1,
+        "insignia": "Las acciones de otra compañía"
+      }
+    },
+    "c6-mares": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Mares del Sur, en libras esterlinas",
+        "barras": true,
+        "cifras": [
+          { "valor": 1050, "unidad": "libras", "rotulo": "Su máximo, en 1720", "en": 0.05 },
+          { "valor": 124, "unidad": "libras", "rotulo": "En diciembre de 1720", "palabra": "acciones", "resalta": true }
+        ]
+      }
+    },
+    "c6-decadas": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Décadas de", "desconfianza"],
+        "resalta": 1,
+        "insignia": "En Francia, hacia los bancos y el papel",
+        "dibujo": "reloj",
+        "palabra_dibujo": "décadas"
+      }
+    },
+    "c6-locura": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "¿Locura colectiva?",
+        "contar": false,
+        "rotulo": "Los economistas aún lo discuten",
+        "en": 0.1
+      }
+    },
+    "c6-dos": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Dos explicaciones",
+        "fichas": [
+          { "texto": "Una burbuja de euforia", "dibujo": "volcan", "palabra": "unos" },
+          { "texto": "Un plan mal llevado", "dibujo": "balanza", "palabra": "plan" }
+        ]
+      }
+    },
+    "c6-repaso": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿En qué año", "abrió su banco?"],
+        "resalta": 1,
+        "insignia": "Repaso rápido",
+        "todo_al_inicio": true
+      }
+    },
+    "c6-pasos": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Los tres pasos",
+        "actual": 2,
+        "palabra_actual": "pánico",
+        "hitos": [
+          { "anio": "1716", "texto": "El papel: abre el Banco General", "palabra": "dieciséis" },
+          { "anio": "1717", "texto": "La compañía: nace la Compañía de Occidente", "palabra": "compañía" },
+          { "anio": "1720", "texto": "El pánico: el sistema se derrumba", "palabra": "pánico" }
+        ]
+      }
+    },
+    "c6-comentar": {
+      "plantilla": "cita",
+      "datos": {
+        "personaje": "law",
+        "expresion": "astuto",
+        "texto": "¿Estafador o economista adelantado a su época?",
+        "autor": "Tú decides",
+        "fuente": "Cuéntanoslo en los comentarios",
+        "rol": "John Law"
+      }
+    },
+    "c6-aviso": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Contenido", "educativo"],
+        "resalta": 1,
+        "insignia": "No es asesoría financiera",
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    { "id": "f41", "escena": "c6-londres", "cortes": [{ "escena": "c6-mares", "palabra": 8 }, { "escena": "c6-decadas", "palabra": 19 }] },
+    { "id": "f42", "escena": "c6-locura", "cortes": [{ "escena": "c6-dos", "palabra": 9 }] },
+    { "id": "f43", "escena": "c6-repaso" },
+    { "id": "f44", "escena": "c6-pasos" },
+    { "id": "f45", "escena": "c6-comentar" },
+    { "id": "f46", "escena": "c6-aviso" }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-muere": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["1715: muere", "Luis XIV"],
+        "resalta": 1,
+        "insignia": "Reino de Francia",
+        "dibujo": "reloj",
+        "palabra_dibujo": "Muere"
+      }
+    },
+    "c2-deudas": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "Deudas",
+        "contar": false,
+        "rotulo": "por las guerras del rey",
+        "dibujo": "documento",
+        "en": 0.1
+      }
+    },
+    "c2-rey-nino": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Un rey", "de cinco años"],
+        "resalta": 1,
+        "insignia": "Luis XV, desde 1715",
+        "todo_al_inicio": true
+      }
+    },
+    "c2-regente": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "regente",
+        "nombre": "Regente Felipe",
+        "pose": "neutral",
+        "anios": "Regencia 1715-1723",
+        "rol": "Duque de Orleans"
+      }
+    },
+    "c2-confianza": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "regente", "expresion": "pensativo", "pose": "neutral" },
+        "derecha": { "personaje": "law", "expresion": "astuto", "pose": "firmar" },
+        "firma": "derecha",
+        "palabra_firma": "mayo"
+      }
+    },
+    "c2-banco": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["El Banco", "General"],
+        "resalta": 1,
+        "insignia": "Banque Générale · mayo de 1716",
+        "dibujo": "documento",
+        "palabra_dibujo": "General"
+      }
+    },
+    "c2-billete": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Billet de 1000 livres tournois n° 271398, 1er janvier 1720, GB284.jpg",
+        "pie": "Billete de mil libras del Banco Real (1720)",
+        "insignia": "Los billetes",
+        "titulo": "Papel por plata",
+        "texto": "Pagaderos a la vista en monedas",
+        "palabras": { "foto": "billetes", "titulo": "papeles", "texto": "monedas" }
+      }
+    },
+    "c2-papel-plata": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Papel", "o plata?"],
+        "resalta": 1,
+        "insignia": "Ahora piénsalo",
+        "dibujo": "balanza",
+        "palabra_dibujo": "papel",
+        "todo_al_inicio": true
+      }
+    },
+    "c2-impuestos": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "Impuestos",
+        "contar": false,
+        "rotulo": "la respuesta: pagarlos con esos billetes",
+        "dibujo": "documento",
+        "en": 0.1
+      }
+    },
+    "c2-cambio": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Billetes", "palabra": "billetes" },
+          { "texto": "Monedas", "palabra": "monedas" },
+          { "texto": "Impuestos", "palabra": "pagar" }
+        ]
+      }
+    },
+    "c2-funciono": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "El papel funcionó",
+        "actual": 2,
+        "palabra_actual": "compró",
+        "hitos": [
+          { "anio": "1716", "texto": "Law abre el Banco General" },
+          { "anio": "1717", "texto": "Los billetes sirven para pagar impuestos" },
+          { "anio": "1718", "texto": "El rey compra el banco: nace el Banco Real", "palabra": "compró" }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f12", "escena": "c2-muere", "cortes": [{ "escena": "c2-deudas", "palabra": 7 }] },
+    { "id": "f13", "escena": "c2-rey-nino", "cortes": [{ "escena": "c2-regente", "palabra": 9 }] },
+    { "id": "f14", "escena": "c2-confianza", "cortes": [{ "escena": "c2-banco", "palabra": 12 }] },
+    { "id": "f15", "escena": "c2-billete" },
+    { "id": "f16", "escena": "c2-papel-plata" },
+    { "id": "f17", "escena": "c2-impuestos", "cortes": [{ "escena": "c2-cambio", "palabra": 9 }] },
+    { "id": "f18", "escena": "c2-funciono" }
+  ]
+}

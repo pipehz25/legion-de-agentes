@@ -1,0 +1,47 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-ventas": { "plantilla": "titular", "datos": { "lineas": ["Enero de 1720:", "empiezan a vender"], "resalta": 1, "insignia": "Primeras ventas" } },
+    "c5-cambio": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Acciones", "palabra": "acciones" }, { "texto": "Billetes", "palabra": "billetes," }, { "texto": "Oro y plata", "palabra": "monedas" }] } },
+
+    "c5-piensalo": { "plantilla": "titular", "datos": { "lineas": ["¿Qué pasa con un", "billete si todos", "lo cambian?"], "resalta": 2, "insignia": "Piénsalo", "dibujo": "reloj", "palabra_dibujo": "Piénsalo:" } },
+
+    "c5-confianza": { "plantilla": "cifra", "datos": { "cifra": "Confianza", "contar": false, "rotulo": "Se pierde", "dibujo": "balanza" } },
+    "c5-decreto": { "plantilla": "recorte", "datos": { "foto": "File:Billet de 1000 livres tournois n° 271398, 1er janvier 1720, GB284.jpg", "pie": "Billete de mil libras (1 de enero de 1720)", "insignia": "Mayo de 1720", "titulo": "El decreto", "texto": "Billetes y acciones perderían valor", "palabras": { "titulo": "decreto", "texto": "irían" } } },
+    "c5-mitad": { "plantilla": "cifra", "datos": { "titulo": "El billete, según el decreto", "cifras": [
+      { "valor": 100, "unidad": "%", "rotulo": "Valor antes", "en": 0.02 },
+      { "valor": 50, "unidad": "%", "rotulo": "Valor final", "palabra": "mitad", "resalta": true } ] } },
+
+    "c5-anulado": { "plantilla": "linea-tiempo", "datos": { "titulo": "Mayo de 1720", "actual": 1, "palabra_actual": "anularon", "hitos": [
+      { "anio": "21 mayo", "texto": "Decreto: billetes y acciones bajarían" },
+      { "anio": "27 mayo", "texto": "Se anula por la indignación" },
+      { "anio": "Dic. 1720", "texto": "El sistema se derrumba" } ] } },
+    "c5-rota": { "plantilla": "titular", "datos": { "lineas": ["La confianza", "ya estaba rota"], "resalta": 1, "dibujo": "derrumbe", "palabra_dibujo": "rota." } },
+
+    "c5-caida": { "plantilla": "cifra", "datos": { "titulo": "Precio de una acción en el mercado", "cifras": [
+      { "valor": 10000, "unidad": "libras", "rotulo": "Principios de 1720", "en": 0.02 },
+      { "valor": 1000, "unidad": "libras", "rotulo": "Diciembre de 1720", "palabra": "diciembre", "resalta": true } ] } },
+    "c5-satira": { "plantilla": "recorte", "datos": { "foto": "File:Estampe satirique sur le fonctionement du systeme de Law et sa banqueroute 1720.jpg", "pie": "Estampa satírica sobre la quiebra (Picart, 1720)", "insignia": "París, 1720", "titulo": "Billetes sin valor", "texto": "Miles quedaron arruinados", "palabras": { "titulo": "billetes", "texto": "nada." } } },
+
+    "c5-huye": { "plantilla": "personaje", "datos": { "personaje": "law", "pose": "senalar", "expresion": "serio", "anios": "Diciembre de 1720", "rol": "Huye de Francia", "palabra_anios": "mes,", "palabra_rol": "huir" } },
+
+    "c5-votar-t": { "plantilla": "titular", "datos": { "lineas": ["¿Mito o", "realidad?"], "resalta": 1, "insignia": "Ahora toca votar" } },
+    "c5-afirma": { "plantilla": "cita", "datos": { "texto": "Law se escapó con una fortuna", "fuente": "Tú juzgas" } },
+    "c5-urna": { "plantilla": "cifra", "datos": { "titulo": "Tú decides", "barras": false, "cifras": [
+      { "cifra": "Mito", "rotulo": "Opción 1", "en": 0.1 },
+      { "cifra": "Realidad", "rotulo": "Opción 2", "en": 0.4 } ] } },
+
+    "c5-mito": { "plantilla": "titular", "datos": { "lineas": ["Mito: salió", "casi sin nada"], "resalta": 0, "insignia": "Veredicto" } },
+    "c5-venecia": { "plantilla": "cifra", "datos": { "cifra": "1729", "contar": false, "rotulo": "Muere pobre en Venecia", "dibujo": "reloj" } }
+  },
+  "frases": [
+    { "id": "f33", "escena": "c5-ventas", "cortes": [{ "escena": "c5-cambio", "palabra": 7 }] },
+    { "id": "f34", "escena": "c5-piensalo" },
+    { "id": "f35", "escena": "c5-confianza", "cortes": [{ "escena": "c5-decreto", "palabra": 6 }, { "escena": "c5-mitad", "palabra": 22 }] },
+    { "id": "f36", "escena": "c5-anulado", "cortes": [{ "escena": "c5-rota", "palabra": 11 }] },
+    { "id": "f37", "escena": "c5-caida", "cortes": [{ "escena": "c5-satira", "palabra": 15 }] },
+    { "id": "f38", "escena": "c5-huye" },
+    { "id": "f39", "escena": "c5-votar-t", "cortes": [{ "escena": "c5-afirma", "palabra": 3 }, { "escena": "c5-urna", "palabra": "fin" }] },
+    { "id": "f40", "escena": "c5-mito", "cortes": [{ "escena": "c5-venecia", "palabra": 7 }] }
+  ]
+}

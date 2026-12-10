@@ -1,0 +1,48 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-compania": { "plantilla": "titular", "datos": { "lineas": ["Compañía", "de Occidente"], "resalta": 1, "insignia": "Agosto de 1717" } },
+    "c3-monopolio": { "plantilla": "cifra", "datos": { "valor": 25, "unidad": "años", "rotulo": "de comercio exclusivo con Luisiana", "dibujo": "documento" } },
+
+    "c3-mapa": { "plantilla": "recorte", "datos": { "foto": "File:1718 Carte de la Louisiane et du Cours du Mississipi by Guillaume Delisle.jpg", "pie": "Luisiana y el curso del Misisipi (Delisle, 1718)", "insignia": "Norteamérica", "titulo": "Luisiana", "texto": "La colonia francesa del Misisipi", "palabras": { "titulo": "Luisiana", "texto": "alrededor" } } },
+    "c3-nombre": { "plantilla": "titular", "datos": { "lineas": ["La Compañía", "del Misisipi"], "resalta": 1, "insignia": "Como la llamaba la gente" } },
+
+    "c3-regente": { "plantilla": "personaje", "datos": { "personaje": "regente", "pose": "pensar", "anios": "1715-1723", "rol": "Regente", "palabra_anios": "dieciocho", "palabra_rol": "regente:" } },
+    "c3-orleans": { "plantilla": "recorte", "datos": { "foto": "File:Plan de la Nouvelle Orleans. LOC 2003623130.jpg", "pie": "Plano de Nueva Orleans (1722)", "insignia": "Nueva Orleans, 1718", "titulo": "La ciudad del regente", "palabras": { "titulo": "nombre" } } },
+
+    "c3-votar-t": { "plantilla": "titular", "datos": { "lineas": ["¿Mito o", "realidad?"], "resalta": 1, "insignia": "Ahora toca votar" } },
+    "c3-afirma": { "plantilla": "cita", "datos": { "texto": "Luisiana estaba llena de minas de oro y plata", "fuente": "Tú juzgas" } },
+    "c3-urna": { "plantilla": "cifra", "datos": { "titulo": "Tú decides", "barras": false, "cifras": [
+      { "cifra": "Mito", "rotulo": "Opción 1", "en": 0.1 },
+      { "cifra": "Realidad", "rotulo": "Opción 2", "en": 0.4 } ] } },
+
+    "c3-veredicto": { "plantilla": "titular", "datos": { "lineas": ["Veredicto:", "Mito"], "resalta": 1, "insignia": "Luisiana no era un El Dorado" } },
+    "c3-salvaje": { "plantilla": "fichas", "datos": { "titulo": "Lo que había en realidad", "fichas": [
+      { "texto": "Un territorio salvaje", "dibujo": "montana", "palabra": "territorio" },
+      { "texto": "Casi sin colonos europeos", "dibujo": "bandera", "palabra": "colonos" } ] } },
+    "c3-nada": { "plantilla": "cifra", "datos": { "cifra": "Nadie", "contar": false, "rotulo": "encontró el oro ni la plata soñados", "dibujo": "montana" } },
+
+    "c3-nadie": { "plantilla": "titular", "datos": { "lineas": ["Casi nadie", "quería ir"], "resalta": 1, "insignia": "La colonia" } },
+    "c3-primeros": { "plantilla": "fichas", "datos": { "titulo": "Los primeros pobladores", "fichas": [
+      { "texto": "Presos enviados de Europa", "dibujo": "documento", "palabra": "presos" },
+      { "texto": "Africanos esclavizados", "dibujo": "barco", "palabra": "africanos", "resalta": true } ] } },
+
+    "c3-absorbe": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Occidente", "palabra": "compañía" }, { "texto": "India", "palabra": "India" }, { "texto": "China", "palabra": "China," }] } },
+    "c3-indias": { "plantilla": "titular", "datos": { "lineas": ["Compañía", "de las Indias"], "resalta": 1, "insignia": "1719" } },
+
+    "c3-deuda": { "plantilla": "titular", "datos": { "lineas": ["Pagar toda", "la deuda del rey"], "resalta": 1, "insignia": "Su siguiente paso" } },
+    "c3-canje": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "law", "pose": "senalar", "expresion": "astuto", "rol": "Ofrece acciones" }, "derecha": { "personaje": "comprador", "nombre": "Un acreedor del rey", "rol": "Tenía títulos de deuda", "pose": "neutral", "expresion": "pensativo" }, "firma": "derecha", "palabra_firma": "acciones." } },
+    "c3-impuestos": { "plantilla": "fichas", "datos": { "titulo": "Además", "fichas": [
+      { "texto": "Cobra los impuestos del reino", "dibujo": "documento", "palabra": "cobrar", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f19", "escena": "c3-compania", "cortes": [{ "escena": "c3-monopolio", "palabra": 14 }] },
+    { "id": "f20", "escena": "c3-mapa", "cortes": [{ "escena": "c3-nombre", "palabra": 11 }] },
+    { "id": "f21", "escena": "c3-regente", "cortes": [{ "escena": "c3-orleans", "palabra": 10 }] },
+    { "id": "f22", "escena": "c3-votar-t", "cortes": [{ "escena": "c3-afirma", "palabra": 3 }, { "escena": "c3-urna", "palabra": "fin" }] },
+    { "id": "f23", "escena": "c3-veredicto", "cortes": [{ "escena": "c3-salvaje", "palabra": 5 }, { "escena": "c3-nada", "palabra": 14 }] },
+    { "id": "f24", "escena": "c3-nadie", "cortes": [{ "escena": "c3-primeros", "palabra": 9 }] },
+    { "id": "f25", "escena": "c3-absorbe", "cortes": [{ "escena": "c3-indias", "palabra": 17 }] },
+    { "id": "f26", "escena": "c3-deuda", "cortes": [{ "escena": "c3-canje", "palabra": 10 }, { "escena": "c3-impuestos", "palabra": 19 }] }
+  ]
+}

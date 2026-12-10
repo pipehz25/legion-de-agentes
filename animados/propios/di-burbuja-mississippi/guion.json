@@ -294,98 +294,618 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-pais": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El dinero",
+              "de un país entero"
+            ],
+            "resalta": 1,
+            "insignia": "Imagina que queda en manos de..."
+          }
+        },
+        "c0-jugador": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "law",
+            "pose": "neutral",
+            "expresion": "serio",
+            "anios": "Un jugador",
+            "rol": "Condenado a muerte tras un duelo",
+            "palabra_anios": "jugador",
+            "palabra_rol": "condenado"
+          }
+        },
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Se lo",
+              "confiarías?"
+            ],
+            "resalta": 1,
+            "insignia": "Piénsalo un segundo",
+            "todo_al_inicio": true
+          }
+        },
+        "c0-cinco": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 5,
+            "antes": "menos de",
+            "unidad": "años",
+            "rotulo": "Francia le confió su dinero",
+            "dibujo": "reloj"
+          }
+        },
+        "c0-obra": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Un banco",
+                "palabra": "banco"
+              },
+              {
+                "texto": "Una compañía",
+                "palabra": "compañía"
+              },
+              {
+                "texto": "Una fiebre",
+                "palabra": "fiebre"
+              }
+            ]
+          }
+        },
+        "c0-pasos": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La historia, en tres pasos",
+            "fichas": [
+              {
+                "texto": "El papel",
+                "dibujo": "documento",
+                "palabra": "papel"
+              },
+              {
+                "texto": "La compañía",
+                "dibujo": "barco",
+                "palabra": "compañía"
+              },
+              {
+                "texto": "El pánico",
+                "dibujo": "derrumbe",
+                "palabra": "pánico",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-historia": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Solo",
+              "historia"
+            ],
+            "resalta": 1,
+            "insignia": "Sin consejos de inversión",
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "Imagina que el dinero de un país entero queda en manos de un jugador condenado a muerte por matar a un hombre en un duelo."
+          "escena": "c0-pais",
+          "texto": "Imagina que el dinero de un país entero queda en manos de un jugador condenado a muerte por matar a un hombre en un duelo.",
+          "cortes": [
+            {
+              "escena": "c0-jugador",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f2",
+          "escena": "c0-pregunta",
           "texto": "¿Tú se lo confiarías? Piénsalo un segundo.",
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f3",
-          "texto": "Francia lo hizo. Y en menos de cinco años, ese hombre creó un banco de billetes, una compañía del Misisipi y una fiebre de acciones que enloqueció a París."
+          "escena": "c0-cinco",
+          "texto": "Francia lo hizo. Y en menos de cinco años, ese hombre creó un banco de billetes, una compañía del Misisipi y una fiebre de acciones que enloqueció a París.",
+          "cortes": [
+            {
+              "escena": "c0-obra",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "Te lo cuento en tres pasos: el papel, la compañía y el pánico. Y aquí no hay consejos de inversión: solo historia."
+          "escena": "c0-pasos",
+          "texto": "Te lo cuento en tres pasos: el papel, la compañía y el pánico. Y aquí no hay consejos de inversión: solo historia.",
+          "cortes": [
+            {
+              "escena": "c0-historia",
+              "palabra": 13
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "El jugador escocés",
-      "escenas": {},
+      "escenas": {
+        "c1-law": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "law",
+            "pose": "neutral",
+            "anios": "Edimburgo, 1671",
+            "rol": "Hijo de un orfebre escocés",
+            "palabra_anios": "setenta",
+            "palabra_rol": "orfebre"
+          }
+        },
+        "c1-mesa": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "law",
+              "pose": "senalar",
+              "expresion": "astuto",
+              "rol": "Jugador y buen matemático"
+            },
+            "derecha": {
+              "personaje": "comprador",
+              "nombre": "Un rival de juego",
+              "rol": "Perdiendo en la mesa",
+              "pose": "neutral",
+              "expresion": "serio"
+            }
+          }
+        },
+        "c1-europa": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Las mesas de juego",
+              "de media Europa"
+            ],
+            "resalta": 1,
+            "insignia": "Ámsterdam, Génova, París, Venecia"
+          }
+        },
+        "c1-1694": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1694",
+            "contar": false,
+            "rotulo": "Londres: un duelo y un tribunal",
+            "dibujo": "balanza"
+          }
+        },
+        "c1-condena": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Londres, 1694",
+            "fichas": [
+              {
+                "texto": "Un duelo",
+                "dibujo": "documento",
+                "palabra": "duelo"
+              },
+              {
+                "texto": "Condena a muerte",
+                "dibujo": "balanza",
+                "palabra": "condenó",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-adivina": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "?",
+            "contar": false,
+            "antes": "Adivina:",
+            "rotulo": "¿Cómo se salvó de la condena?",
+            "dibujo": "reloj",
+            "palabra_rotulo": "cómo"
+          }
+        },
+        "c1-fuga": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Fuga de la cárcel,",
+              "rumbo a Holanda"
+            ],
+            "resalta": 1,
+            "insignia": "King's Bench, Londres"
+          }
+        },
+        "c1-retrato": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:John Law by Alexis Simon Belle.jpg",
+            "pie": "John Law, hacia 1715 (Belle)",
+            "insignia": "Una idea fija",
+            "titulo": "Recorre Europa",
+            "texto": "Una sola idea sobre el dinero"
+          }
+        },
+        "c1-idea": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La idea de Law",
+            "fichas": [
+              {
+                "texto": "Falta dinero",
+                "dibujo": "balanza",
+                "palabra": "falta"
+              },
+              {
+                "texto": "El comercio se frena",
+                "dibujo": "barco",
+                "palabra": "comercio"
+              },
+              {
+                "texto": "Más negocios y trabajo",
+                "dibujo": "tren",
+                "palabra": "negocios",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-papel": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "law",
+            "expresion": "astuto",
+            "texto": "Ese dinero podía ser de papel",
+            "autor": "John Law",
+            "fuente": "Idea de Law, resumida"
+          }
+        },
+        "c1-1705": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Los planes de Law",
+            "actual": 2,
+            "palabra_actual": "cinco",
+            "hitos": [
+              {
+                "anio": "1671",
+                "texto": "Nace en Edimburgo"
+              },
+              {
+                "anio": "1694",
+                "texto": "Condenado tras un duelo en Londres"
+              },
+              {
+                "anio": "1705",
+                "texto": "Propone su plan a Escocia: dicen que no"
+              },
+              {
+                "anio": "1714",
+                "texto": "Llega a París"
+              }
+            ]
+          }
+        },
+        "c1-francia": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Su oportunidad:",
+              "Francia"
+            ],
+            "resalta": 1,
+            "insignia": "París, 1714"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
+          "escena": "c1-law",
           "texto": "Se llamaba John Law. Nació en Escocia en mil seiscientos setenta y uno, hijo de un orfebre de Edimburgo."
         },
         {
           "id": "f6",
-          "texto": "Le apasionaba el juego y era muy bueno con los números: así se ganaba la vida en las mesas de juego de media Europa."
+          "escena": "c1-mesa",
+          "texto": "Le apasionaba el juego y era muy bueno con los números: así se ganaba la vida en las mesas de juego de media Europa.",
+          "cortes": [
+            {
+              "escena": "c1-europa",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f7",
-          "texto": "En mil seiscientos noventa y cuatro, en Londres, mató a un hombre en un duelo, y un tribunal lo condenó a muerte."
+          "escena": "c1-1694",
+          "texto": "En mil seiscientos noventa y cuatro, en Londres, mató a un hombre en un duelo, y un tribunal lo condenó a muerte.",
+          "cortes": [
+            {
+              "escena": "c1-condena",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f8",
+          "escena": "c1-adivina",
           "texto": "Adivina antes de que lo diga: ¿cómo se salvó?",
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f9",
-          "texto": "Escapó de la cárcel y huyó a Holanda. Desde ahí recorrió Europa con una idea fija."
+          "escena": "c1-fuga",
+          "texto": "Escapó de la cárcel y huyó a Holanda. Desde ahí recorrió Europa con una idea fija.",
+          "cortes": [
+            {
+              "escena": "c1-retrato",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f10",
-          "texto": "Cuando falta dinero, el comercio se frena. Con más dinero circulando, habría más negocios y más trabajo. Y ese dinero, según él, podía ser de papel."
+          "escena": "c1-idea",
+          "texto": "Cuando falta dinero, el comercio se frena. Con más dinero circulando, habría más negocios y más trabajo. Y ese dinero, según él, podía ser de papel.",
+          "cortes": [
+            {
+              "escena": "c1-papel",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f11",
-          "texto": "En mil setecientos cinco se lo propuso a Escocia, y le dijeron que no. Su oportunidad llegaría en Francia."
+          "escena": "c1-1705",
+          "texto": "En mil setecientos cinco se lo propuso a Escocia, y le dijeron que no. Su oportunidad llegaría en Francia.",
+          "cortes": [
+            {
+              "escena": "c1-francia",
+              "palabra": 14
+            }
+          ]
         }
       ]
     },
     {
       "id": "c2",
       "titulo": "Paso uno: el papel",
-      "escenas": {},
+      "escenas": {
+        "c2-muere": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "1715: muere",
+              "Luis XIV"
+            ],
+            "resalta": 1,
+            "insignia": "Reino de Francia",
+            "dibujo": "reloj",
+            "palabra_dibujo": "Muere"
+          }
+        },
+        "c2-deudas": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Deudas",
+            "contar": false,
+            "rotulo": "por las guerras del rey",
+            "dibujo": "documento",
+            "en": 0.1
+          }
+        },
+        "c2-rey-nino": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Un rey",
+              "de cinco años"
+            ],
+            "resalta": 1,
+            "insignia": "Luis XV, desde 1715",
+            "todo_al_inicio": true
+          }
+        },
+        "c2-regente": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "regente",
+            "nombre": "Regente Felipe",
+            "pose": "neutral",
+            "anios": "Regencia 1715-1723",
+            "rol": "Duque de Orleans"
+          }
+        },
+        "c2-confianza": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "regente",
+              "expresion": "pensativo",
+              "pose": "neutral"
+            },
+            "derecha": {
+              "personaje": "law",
+              "expresion": "astuto",
+              "pose": "firmar"
+            },
+            "firma": "derecha",
+            "palabra_firma": "mayo"
+          }
+        },
+        "c2-banco": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El Banco",
+              "General"
+            ],
+            "resalta": 1,
+            "insignia": "Banque Générale · mayo de 1716",
+            "dibujo": "documento",
+            "palabra_dibujo": "General"
+          }
+        },
+        "c2-billete": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Billet de 1000 livres tournois n° 271398, 1er janvier 1720, GB284.jpg",
+            "pie": "Billete de mil libras del Banco Real (1720)",
+            "insignia": "Los billetes",
+            "titulo": "Papel por plata",
+            "texto": "Pagaderos a la vista en monedas",
+            "palabras": {
+              "foto": "billetes",
+              "titulo": "papeles",
+              "texto": "monedas"
+            }
+          }
+        },
+        "c2-papel-plata": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Papel",
+              "o plata?"
+            ],
+            "resalta": 1,
+            "insignia": "Ahora piénsalo",
+            "dibujo": "balanza",
+            "palabra_dibujo": "papel",
+            "todo_al_inicio": true
+          }
+        },
+        "c2-impuestos": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Impuestos",
+            "contar": false,
+            "rotulo": "la respuesta: pagarlos con esos billetes",
+            "dibujo": "documento",
+            "en": 0.1
+          }
+        },
+        "c2-cambio": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Billetes",
+                "palabra": "billetes"
+              },
+              {
+                "texto": "Monedas",
+                "palabra": "monedas"
+              },
+              {
+                "texto": "Impuestos",
+                "palabra": "pagar"
+              }
+            ]
+          }
+        },
+        "c2-funciono": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "El papel funcionó",
+            "actual": 2,
+            "palabra_actual": "compró",
+            "hitos": [
+              {
+                "anio": "1716",
+                "texto": "Law abre el Banco General"
+              },
+              {
+                "anio": "1717",
+                "texto": "Los billetes sirven para pagar impuestos"
+              },
+              {
+                "anio": "1718",
+                "texto": "El rey compra el banco: nace el Banco Real",
+                "palabra": "compró"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f12",
-          "texto": "Mil setecientos quince. Muere Luis catorce y deja a Francia ahogada en deudas por sus guerras."
+          "escena": "c2-muere",
+          "texto": "Mil setecientos quince. Muere Luis catorce y deja a Francia ahogada en deudas por sus guerras.",
+          "cortes": [
+            {
+              "escena": "c2-deudas",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f13",
-          "texto": "El nuevo rey, Luis quince, tenía cinco años, y gobernaba en su nombre un regente: Felipe de Orleans."
+          "escena": "c2-rey-nino",
+          "texto": "El nuevo rey, Luis quince, tenía cinco años, y gobernaba en su nombre un regente: Felipe de Orleans.",
+          "cortes": [
+            {
+              "escena": "c2-regente",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f14",
-          "texto": "Law se ganó su confianza, y en mayo de mil setecientos dieciséis abrió en París un banco privado: el Banco General."
+          "escena": "c2-confianza",
+          "texto": "Law se ganó su confianza, y en mayo de mil setecientos dieciséis abrió en París un banco privado: el Banco General.",
+          "cortes": [
+            {
+              "escena": "c2-banco",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f15",
+          "escena": "c2-billete",
           "texto": "Su novedad eran los billetes: papeles que se podían cambiar por monedas de plata en cualquier momento."
         },
         {
           "id": "f16",
+          "escena": "c2-papel-plata",
           "texto": "Ahora piénsalo: ¿cómo convences a todo un país de aceptar papel en lugar de plata?",
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f17",
-          "texto": "Con los impuestos. El gobierno ordenó a sus recaudadores cambiar esos billetes por monedas, y desde mil setecientos diecisiete sirvieron para pagar impuestos."
+          "escena": "c2-impuestos",
+          "texto": "Con los impuestos. El gobierno ordenó a sus recaudadores cambiar esos billetes por monedas, y desde mil setecientos diecisiete sirvieron para pagar impuestos.",
+          "cortes": [
+            {
+              "escena": "c2-cambio",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f18",
+          "escena": "c2-funciono",
           "texto": "Funcionó. A finales de mil setecientos dieciocho, el rey compró el banco y lo convirtió en el Banco Real."
         }
       ]
@@ -393,74 +913,519 @@
     {
       "id": "c3",
       "titulo": "Paso dos: la compañía",
-      "escenas": {},
+      "escenas": {
+        "c3-compania": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Compañía",
+              "de Occidente"
+            ],
+            "resalta": 1,
+            "insignia": "Agosto de 1717"
+          }
+        },
+        "c3-monopolio": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 25,
+            "unidad": "años",
+            "rotulo": "de comercio exclusivo con Luisiana",
+            "dibujo": "documento"
+          }
+        },
+        "c3-mapa": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:1718 Carte de la Louisiane et du Cours du Mississipi by Guillaume Delisle.jpg",
+            "pie": "Luisiana y el curso del Misisipi (Delisle, 1718)",
+            "insignia": "Norteamérica",
+            "titulo": "Luisiana",
+            "texto": "La colonia francesa del Misisipi",
+            "palabras": {
+              "titulo": "Luisiana",
+              "texto": "alrededor"
+            }
+          }
+        },
+        "c3-nombre": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La Compañía",
+              "del Misisipi"
+            ],
+            "resalta": 1,
+            "insignia": "Como la llamaba la gente"
+          }
+        },
+        "c3-regente": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "regente",
+            "pose": "pensar",
+            "anios": "1715-1723",
+            "rol": "Regente",
+            "palabra_anios": "dieciocho",
+            "palabra_rol": "regente:"
+          }
+        },
+        "c3-orleans": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Plan de la Nouvelle Orleans. LOC 2003623130.jpg",
+            "pie": "Plano de Nueva Orleans (1722)",
+            "insignia": "Nueva Orleans, 1718",
+            "titulo": "La ciudad del regente",
+            "palabras": {
+              "titulo": "nombre"
+            }
+          }
+        },
+        "c3-votar-t": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Mito o",
+              "realidad?"
+            ],
+            "resalta": 1,
+            "insignia": "Ahora toca votar"
+          }
+        },
+        "c3-afirma": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Luisiana estaba llena de minas de oro y plata",
+            "fuente": "Tú juzgas"
+          }
+        },
+        "c3-urna": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Tú decides",
+            "barras": false,
+            "cifras": [
+              {
+                "cifra": "Mito",
+                "rotulo": "Opción 1",
+                "en": 0.1
+              },
+              {
+                "cifra": "Realidad",
+                "rotulo": "Opción 2",
+                "en": 0.4
+              }
+            ]
+          }
+        },
+        "c3-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Veredicto:",
+              "Mito"
+            ],
+            "resalta": 1,
+            "insignia": "Luisiana no era un El Dorado"
+          }
+        },
+        "c3-salvaje": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que había en realidad",
+            "fichas": [
+              {
+                "texto": "Un territorio salvaje",
+                "dibujo": "montana",
+                "palabra": "territorio"
+              },
+              {
+                "texto": "Casi sin colonos europeos",
+                "dibujo": "bandera",
+                "palabra": "colonos"
+              }
+            ]
+          }
+        },
+        "c3-nada": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Nadie",
+            "contar": false,
+            "rotulo": "encontró el oro ni la plata soñados",
+            "dibujo": "montana"
+          }
+        },
+        "c3-nadie": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Casi nadie",
+              "quería ir"
+            ],
+            "resalta": 1,
+            "insignia": "La colonia"
+          }
+        },
+        "c3-primeros": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Los primeros pobladores",
+            "fichas": [
+              {
+                "texto": "Presos enviados de Europa",
+                "dibujo": "documento",
+                "palabra": "presos"
+              },
+              {
+                "texto": "Africanos esclavizados",
+                "dibujo": "barco",
+                "palabra": "africanos",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-absorbe": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Occidente",
+                "palabra": "compañía"
+              },
+              {
+                "texto": "India",
+                "palabra": "India"
+              },
+              {
+                "texto": "China",
+                "palabra": "China,"
+              }
+            ]
+          }
+        },
+        "c3-indias": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Compañía",
+              "de las Indias"
+            ],
+            "resalta": 1,
+            "insignia": "1719"
+          }
+        },
+        "c3-deuda": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Pagar toda",
+              "la deuda del rey"
+            ],
+            "resalta": 1,
+            "insignia": "Su siguiente paso"
+          }
+        },
+        "c3-canje": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "law",
+              "pose": "senalar",
+              "expresion": "astuto",
+              "rol": "Ofrece acciones"
+            },
+            "derecha": {
+              "personaje": "comprador",
+              "nombre": "Un acreedor del rey",
+              "rol": "Tenía títulos de deuda",
+              "pose": "neutral",
+              "expresion": "pensativo"
+            },
+            "firma": "derecha",
+            "palabra_firma": "acciones."
+          }
+        },
+        "c3-impuestos": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Además",
+            "fichas": [
+              {
+                "texto": "Cobra los impuestos del reino",
+                "dibujo": "documento",
+                "palabra": "cobrar",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f19",
-          "texto": "Mientras tanto, en agosto de mil setecientos diecisiete, Law creó la Compañía de Occidente, con el monopolio del comercio con Luisiana."
+          "escena": "c3-compania",
+          "texto": "Mientras tanto, en agosto de mil setecientos diecisiete, Law creó la Compañía de Occidente, con el monopolio del comercio con Luisiana.",
+          "cortes": [
+            {
+              "escena": "c3-monopolio",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f20",
-          "texto": "Luisiana era la colonia francesa alrededor del río Misisipi, en Norteamérica. Por eso, para todos, fue la Compañía del Misisipi."
+          "escena": "c3-mapa",
+          "texto": "Luisiana era la colonia francesa alrededor del río Misisipi, en Norteamérica. Por eso, para todos, fue la Compañía del Misisipi.",
+          "cortes": [
+            {
+              "escena": "c3-nombre",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f21",
-          "texto": "En mil setecientos dieciocho se fundó allí una ciudad con el nombre del regente: Nueva Orleans."
+          "escena": "c3-regente",
+          "texto": "En mil setecientos dieciocho se fundó allí una ciudad con el nombre del regente: Nueva Orleans.",
+          "cortes": [
+            {
+              "escena": "c3-orleans",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f22",
+          "escena": "c3-votar-t",
           "texto": "¿Mito o realidad? «Luisiana estaba llena de minas de oro y plata.»",
+          "cortes": [
+            {
+              "escena": "c3-afirma",
+              "palabra": 3
+            },
+            {
+              "escena": "c3-urna",
+              "palabra": "fin"
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f23",
-          "texto": "Mito. Muchos la imaginaban así, pero era un territorio salvaje, casi sin colonos europeos, y nadie encontró el oro ni la plata soñados."
+          "escena": "c3-veredicto",
+          "texto": "Mito. Muchos la imaginaban así, pero era un territorio salvaje, casi sin colonos europeos, y nadie encontró el oro ni la plata soñados.",
+          "cortes": [
+            {
+              "escena": "c3-salvaje",
+              "palabra": 5
+            },
+            {
+              "escena": "c3-nada",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f24",
-          "texto": "Como casi nadie quería ir, entre los primeros pobladores hubo presos enviados desde Europa y africanos esclavizados, llevados a la fuerza."
+          "escena": "c3-nadie",
+          "texto": "Como casi nadie quería ir, entre los primeros pobladores hubo presos enviados desde Europa y africanos esclavizados, llevados a la fuerza.",
+          "cortes": [
+            {
+              "escena": "c3-primeros",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f25",
-          "texto": "En mil setecientos diecinueve, la compañía absorbió a las de comercio con la India y la China, y pasó a llamarse Compañía de las Indias."
+          "escena": "c3-absorbe",
+          "texto": "En mil setecientos diecinueve, la compañía absorbió a las de comercio con la India y la China, y pasó a llamarse Compañía de las Indias.",
+          "cortes": [
+            {
+              "escena": "c3-indias",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f26",
-          "texto": "Luego se ofreció a pagar toda la deuda del rey: a los acreedores les cambiaba sus títulos por acciones. Además, empezó a cobrar los impuestos del reino."
+          "escena": "c3-deuda",
+          "texto": "Luego se ofreció a pagar toda la deuda del rey: a los acreedores les cambiaba sus títulos por acciones. Además, empezó a cobrar los impuestos del reino.",
+          "cortes": [
+            {
+              "escena": "c3-canje",
+              "palabra": 10
+            },
+            {
+              "escena": "c3-impuestos",
+              "palabra": 19
+            }
+          ]
         }
       ]
     },
     {
       "id": "c4",
       "titulo": "La fiebre de las acciones",
-      "escenas": {},
+      "escenas": {
+        "c4-calle": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "comprador",
+              "expresion": "sonrisa",
+              "pose": "senalar"
+            },
+            "derecha": {
+              "personaje": "compradora",
+              "expresion": "sorprendido",
+              "pose": "saludar"
+            }
+          }
+        },
+        "c4-quincampoix": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Rue Quincampoix En l'année 1720, G.13190.jpg",
+            "pie": "La calle Quincampoix en 1720 (grabado)",
+            "insignia": "París, 1719-1720",
+            "titulo": "Una bolsa al aire libre",
+            "texto": "Acciones en plena calle",
+            "palabras": {
+              "foto": "Quincampoix"
+            }
+          }
+        },
+        "c4-quinientas": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 500,
+            "antes": "unas",
+            "unidad": "libras",
+            "rotulo": "una acción, en mayo de 1719",
+            "dibujo": "documento"
+          }
+        },
+        "c4-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuánto",
+              "pagaban?"
+            ],
+            "resalta": 1,
+            "insignia": "Adivina antes de que lo diga",
+            "dibujo": "reloj",
+            "palabra_dibujo": "finales",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-diezmil": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "×20 en menos de un año",
+            "cifras": [
+              {
+                "valor": 500,
+                "unidad": "libras",
+                "rotulo": "Mayo de 1719",
+                "en": 0.02
+              },
+              {
+                "valor": 10000,
+                "unidad": "libras",
+                "rotulo": "Fines de 1719",
+                "palabra": "diez",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-billetes": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Más y más",
+              "billetes"
+            ],
+            "resalta": 1,
+            "insignia": "Para que siguieran comprando",
+            "dibujo": "documento",
+            "palabra_dibujo": "billetes"
+          }
+        },
+        "c4-ministro": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "law",
+            "pose": "senalar",
+            "anios": "Enero de 1720",
+            "rol": "Ministro de Finanzas de Francia",
+            "palabra_anios": "enero",
+            "palabra_rol": "nombrado"
+          }
+        },
+        "c4-reino": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "De condenado",
+              "a ministro"
+            ],
+            "resalta": 1,
+            "insignia": "Enero de 1720",
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f27",
-          "texto": "Ahí empezó la fiebre. Las acciones se compraban y vendían en plena calle, en la calle Quincampoix de París, que se volvió una bolsa al aire libre."
+          "escena": "c4-calle",
+          "texto": "Ahí empezó la fiebre. Las acciones se compraban y vendían en plena calle, en la calle Quincampoix de París, que se volvió una bolsa al aire libre.",
+          "cortes": [
+            {
+              "escena": "c4-quincampoix",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f28",
+          "escena": "c4-quinientas",
           "texto": "En mayo de mil setecientos diecinueve, una acción se pagaba a unas quinientas libras, la moneda de Francia."
         },
         {
           "id": "f29",
+          "escena": "c4-adivina",
           "texto": "Adivina antes de que lo diga: ¿cuánto pagaban por esa misma acción a finales de ese año?",
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f30",
+          "escena": "c4-diezmil",
           "texto": "Unas diez mil libras. Veinte veces más, en menos de un año.",
           "interaccion": "revela-cifra"
         },
         {
           "id": "f31",
-          "texto": "Para que la gente siguiera comprando, el banco imprimía más y más billetes. Y en enero de mil setecientos veinte, Law fue nombrado ministro de Finanzas de Francia."
+          "escena": "c4-billetes",
+          "texto": "Para que la gente siguiera comprando, el banco imprimía más y más billetes. Y en enero de mil setecientos veinte, Law fue nombrado ministro de Finanzas de Francia.",
+          "cortes": [
+            {
+              "escena": "c4-ministro",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f32",
+          "escena": "c4-reino",
           "texto": "El jugador condenado a muerte manejaba ahora las finanzas del reino."
         }
       ]
@@ -468,76 +1433,511 @@
     {
       "id": "c5",
       "titulo": "Paso tres: el pánico",
-      "escenas": {},
+      "escenas": {
+        "c5-ventas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Enero de 1720:",
+              "empiezan a vender"
+            ],
+            "resalta": 1,
+            "insignia": "Primeras ventas"
+          }
+        },
+        "c5-cambio": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Acciones",
+                "palabra": "acciones"
+              },
+              {
+                "texto": "Billetes",
+                "palabra": "billetes,"
+              },
+              {
+                "texto": "Oro y plata",
+                "palabra": "monedas"
+              }
+            ]
+          }
+        },
+        "c5-piensalo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Qué pasa con un",
+              "billete si todos",
+              "lo cambian?"
+            ],
+            "resalta": 2,
+            "insignia": "Piénsalo",
+            "dibujo": "reloj",
+            "palabra_dibujo": "Piénsalo:"
+          }
+        },
+        "c5-confianza": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Confianza",
+            "contar": false,
+            "rotulo": "Se pierde",
+            "dibujo": "balanza"
+          }
+        },
+        "c5-decreto": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Billet de 1000 livres tournois n° 271398, 1er janvier 1720, GB284.jpg",
+            "pie": "Billete de mil libras (1 de enero de 1720)",
+            "insignia": "Mayo de 1720",
+            "titulo": "El decreto",
+            "texto": "Billetes y acciones perderían valor",
+            "palabras": {
+              "titulo": "decreto",
+              "texto": "irían"
+            }
+          }
+        },
+        "c5-mitad": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "El billete, según el decreto",
+            "cifras": [
+              {
+                "valor": 100,
+                "unidad": "%",
+                "rotulo": "Valor antes",
+                "en": 0.02
+              },
+              {
+                "valor": 50,
+                "unidad": "%",
+                "rotulo": "Valor final",
+                "palabra": "mitad",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-anulado": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Mayo de 1720",
+            "actual": 1,
+            "palabra_actual": "anularon",
+            "hitos": [
+              {
+                "anio": "21 mayo",
+                "texto": "Decreto: billetes y acciones bajarían"
+              },
+              {
+                "anio": "27 mayo",
+                "texto": "Se anula por la indignación"
+              },
+              {
+                "anio": "Dic. 1720",
+                "texto": "El sistema se derrumba"
+              }
+            ]
+          }
+        },
+        "c5-rota": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La confianza",
+              "ya estaba rota"
+            ],
+            "resalta": 1,
+            "dibujo": "derrumbe",
+            "palabra_dibujo": "rota."
+          }
+        },
+        "c5-caida": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Precio de una acción en el mercado",
+            "cifras": [
+              {
+                "valor": 10000,
+                "unidad": "libras",
+                "rotulo": "Principios de 1720",
+                "en": 0.02
+              },
+              {
+                "valor": 1000,
+                "unidad": "libras",
+                "rotulo": "Diciembre de 1720",
+                "palabra": "diciembre",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-satira": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Estampe satirique sur le fonctionement du systeme de Law et sa banqueroute 1720.jpg",
+            "pie": "Estampa satírica sobre la quiebra (Picart, 1720)",
+            "insignia": "París, 1720",
+            "titulo": "Billetes sin valor",
+            "texto": "Miles quedaron arruinados",
+            "palabras": {
+              "titulo": "billetes",
+              "texto": "nada."
+            }
+          }
+        },
+        "c5-huye": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "law",
+            "pose": "senalar",
+            "expresion": "serio",
+            "anios": "Diciembre de 1720",
+            "rol": "Huye de Francia",
+            "palabra_anios": "mes,",
+            "palabra_rol": "huir"
+          }
+        },
+        "c5-votar-t": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Mito o",
+              "realidad?"
+            ],
+            "resalta": 1,
+            "insignia": "Ahora toca votar"
+          }
+        },
+        "c5-afirma": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Law se escapó con una fortuna",
+            "fuente": "Tú juzgas"
+          }
+        },
+        "c5-urna": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Tú decides",
+            "barras": false,
+            "cifras": [
+              {
+                "cifra": "Mito",
+                "rotulo": "Opción 1",
+                "en": 0.1
+              },
+              {
+                "cifra": "Realidad",
+                "rotulo": "Opción 2",
+                "en": 0.4
+              }
+            ]
+          }
+        },
+        "c5-mito": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Mito: salió",
+              "casi sin nada"
+            ],
+            "resalta": 0,
+            "insignia": "Veredicto"
+          }
+        },
+        "c5-venecia": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1729",
+            "contar": false,
+            "rotulo": "Muere pobre en Venecia",
+            "dibujo": "reloj"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f33",
-          "texto": "Pero ese mismo enero empezaron las ventas. Los grandes inversionistas cambiaban sus acciones por billetes, y los billetes por monedas de oro y plata."
+          "escena": "c5-ventas",
+          "texto": "Pero ese mismo enero empezaron las ventas. Los grandes inversionistas cambiaban sus acciones por billetes, y los billetes por monedas de oro y plata.",
+          "cortes": [
+            {
+              "escena": "c5-cambio",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f34",
+          "escena": "c5-piensalo",
           "texto": "Piénsalo: ¿qué pasa con un billete cuando todos quieren cambiarlo al mismo tiempo?",
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f35",
-          "texto": "Pierde la confianza de la gente. En mayo de mil setecientos veinte, un decreto anunció que billetes y acciones irían perdiendo valor, y los billetes quedarían en la mitad."
+          "escena": "c5-confianza",
+          "texto": "Pierde la confianza de la gente. En mayo de mil setecientos veinte, un decreto anunció que billetes y acciones irían perdiendo valor, y los billetes quedarían en la mitad.",
+          "cortes": [
+            {
+              "escena": "c5-decreto",
+              "palabra": 6
+            },
+            {
+              "escena": "c5-mitad",
+              "palabra": 22
+            }
+          ]
         },
         {
           "id": "f36",
-          "texto": "La indignación fue tal que seis días después anularon el decreto. Pero la confianza ya estaba rota."
+          "escena": "c5-anulado",
+          "texto": "La indignación fue tal que seis días después anularon el decreto. Pero la confianza ya estaba rota.",
+          "cortes": [
+            {
+              "escena": "c5-rota",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f37",
-          "texto": "Las acciones siguieron cayendo, y en diciembre de mil setecientos veinte el sistema se había derrumbado. Miles de personas quedaron con billetes que casi no valían nada."
+          "escena": "c5-caida",
+          "texto": "Las acciones siguieron cayendo, y en diciembre de mil setecientos veinte el sistema se había derrumbado. Miles de personas quedaron con billetes que casi no valían nada.",
+          "cortes": [
+            {
+              "escena": "c5-satira",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f38",
+          "escena": "c5-huye",
           "texto": "Ese mismo mes, Law tuvo que huir de Francia."
         },
         {
           "id": "f39",
+          "escena": "c5-votar-t",
           "texto": "¿Mito o realidad? «Law se escapó con una fortuna.»",
+          "cortes": [
+            {
+              "escena": "c5-afirma",
+              "palabra": 3
+            },
+            {
+              "escena": "c5-urna",
+              "palabra": "fin"
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f40",
-          "texto": "Mito. Salió de Francia casi sin nada y murió pobre en Venecia, en mil setecientos veintinueve."
+          "escena": "c5-mito",
+          "texto": "Mito. Salió de Francia casi sin nada y murió pobre en Venecia, en mil setecientos veintinueve.",
+          "cortes": [
+            {
+              "escena": "c5-venecia",
+              "palabra": 7
+            }
+          ]
         }
       ]
     },
     {
       "id": "c6",
       "titulo": "Lo que dejó la burbuja",
-      "escenas": {},
+      "escenas": {
+        "c6-londres": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Londres,",
+              "también en 1720"
+            ],
+            "resalta": 1,
+            "insignia": "Las acciones de otra compañía"
+          }
+        },
+        "c6-mares": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Mares del Sur, en libras esterlinas",
+            "barras": true,
+            "cifras": [
+              {
+                "valor": 1050,
+                "unidad": "libras",
+                "rotulo": "Su máximo, en 1720",
+                "en": 0.05
+              },
+              {
+                "valor": 124,
+                "unidad": "libras",
+                "rotulo": "En diciembre de 1720",
+                "palabra": "acciones",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-decadas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Décadas de",
+              "desconfianza"
+            ],
+            "resalta": 1,
+            "insignia": "En Francia, hacia los bancos y el papel",
+            "dibujo": "reloj",
+            "palabra_dibujo": "décadas"
+          }
+        },
+        "c6-locura": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "¿Locura colectiva?",
+            "contar": false,
+            "rotulo": "Los economistas aún lo discuten",
+            "en": 0.1
+          }
+        },
+        "c6-dos": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Dos explicaciones",
+            "fichas": [
+              {
+                "texto": "Una burbuja de euforia",
+                "dibujo": "volcan",
+                "palabra": "unos"
+              },
+              {
+                "texto": "Un plan mal llevado",
+                "dibujo": "balanza",
+                "palabra": "plan"
+              }
+            ]
+          }
+        },
+        "c6-repaso": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿En qué año",
+              "abrió su banco?"
+            ],
+            "resalta": 1,
+            "insignia": "Repaso rápido",
+            "todo_al_inicio": true
+          }
+        },
+        "c6-pasos": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Los tres pasos",
+            "actual": 2,
+            "palabra_actual": "pánico",
+            "hitos": [
+              {
+                "anio": "1716",
+                "texto": "El papel: abre el Banco General",
+                "palabra": "dieciséis"
+              },
+              {
+                "anio": "1717",
+                "texto": "La compañía: nace la Compañía de Occidente",
+                "palabra": "compañía"
+              },
+              {
+                "anio": "1720",
+                "texto": "El pánico: el sistema se derrumba",
+                "palabra": "pánico"
+              }
+            ]
+          }
+        },
+        "c6-comentar": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "law",
+            "expresion": "astuto",
+            "texto": "¿Estafador o economista adelantado a su época?",
+            "autor": "Tú decides",
+            "fuente": "Cuéntanoslo en los comentarios",
+            "rol": "John Law"
+          }
+        },
+        "c6-aviso": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Contenido",
+              "educativo"
+            ],
+            "resalta": 1,
+            "insignia": "No es asesoría financiera",
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f41",
-          "texto": "En mil setecientos veinte, en Londres, también se desplomaron las acciones de la Compañía de los Mares del Sur. Y en Francia, la desconfianza en los bancos y en el papel moneda duró décadas."
+          "escena": "c6-londres",
+          "texto": "En mil setecientos veinte, en Londres, también se desplomaron las acciones de la Compañía de los Mares del Sur. Y en Francia, la desconfianza en los bancos y en el papel moneda duró décadas.",
+          "cortes": [
+            {
+              "escena": "c6-mares",
+              "palabra": 8
+            },
+            {
+              "escena": "c6-decadas",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f42",
-          "texto": "¿Fue pura locura colectiva? Los economistas aún lo discuten: unos ven una burbuja de euforia; otros, un plan mal llevado que imprimió demasiados billetes para sostener las acciones."
+          "escena": "c6-locura",
+          "texto": "¿Fue pura locura colectiva? Los economistas aún lo discuten: unos ven una burbuja de euforia; otros, un plan mal llevado que imprimió demasiados billetes para sostener las acciones.",
+          "cortes": [
+            {
+              "escena": "c6-dos",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f43",
+          "escena": "c6-repaso",
           "texto": "Repaso rápido: ¿en qué año abrió Law su banco en París?",
           "interaccion": "repaso",
           "pausa_despues": 2.5
         },
         {
           "id": "f44",
+          "escena": "c6-pasos",
           "texto": "En mil setecientos dieciséis. La compañía, en mil setecientos diecisiete. Y el pánico, en mil setecientos veinte."
         },
         {
           "id": "f45",
+          "escena": "c6-comentar",
           "texto": "Y tú, ¿qué crees que fue John Law: un estafador o un economista adelantado a su época? Cuéntanoslo en los comentarios.",
           "interaccion": "comentar"
         },
         {
           "id": "f46",
+          "escena": "c6-aviso",
           "texto": "Contenido educativo, no es asesoría financiera."
         }
       ]

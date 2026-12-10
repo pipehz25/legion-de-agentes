@@ -1,0 +1,41 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-law": { "plantilla": "personaje", "datos": { "personaje": "law", "pose": "neutral", "anios": "Edimburgo, 1671", "rol": "Hijo de un orfebre escocés", "palabra_anios": "setenta", "palabra_rol": "orfebre" } },
+
+    "c1-mesa": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "law", "pose": "senalar", "expresion": "astuto", "rol": "Jugador y buen matemático" }, "derecha": { "personaje": "comprador", "nombre": "Un rival de juego", "rol": "Perdiendo en la mesa", "pose": "neutral", "expresion": "serio" } } },
+    "c1-europa": { "plantilla": "titular", "datos": { "lineas": ["Las mesas de juego", "de media Europa"], "resalta": 1, "insignia": "Ámsterdam, Génova, París, Venecia" } },
+
+    "c1-1694": { "plantilla": "cifra", "datos": { "cifra": "1694", "contar": false, "rotulo": "Londres: un duelo y un tribunal", "dibujo": "balanza" } },
+    "c1-condena": { "plantilla": "fichas", "datos": { "titulo": "Londres, 1694", "fichas": [
+      { "texto": "Un duelo", "dibujo": "documento", "palabra": "duelo" },
+      { "texto": "Condena a muerte", "dibujo": "balanza", "palabra": "condenó", "resalta": true } ] } },
+
+    "c1-adivina": { "plantilla": "cifra", "datos": { "cifra": "?", "contar": false, "antes": "Adivina:", "rotulo": "¿Cómo se salvó de la condena?", "dibujo": "reloj", "palabra_rotulo": "cómo" } },
+
+    "c1-fuga": { "plantilla": "titular", "datos": { "lineas": ["Fuga de la cárcel,", "rumbo a Holanda"], "resalta": 1, "insignia": "King's Bench, Londres" } },
+    "c1-retrato": { "plantilla": "recorte", "datos": { "foto": "File:John Law by Alexis Simon Belle.jpg", "pie": "John Law, hacia 1715 (Belle)", "insignia": "Una idea fija", "titulo": "Recorre Europa", "texto": "Una sola idea sobre el dinero" } },
+
+    "c1-idea": { "plantilla": "fichas", "datos": { "titulo": "La idea de Law", "fichas": [
+      { "texto": "Falta dinero", "dibujo": "balanza", "palabra": "falta" },
+      { "texto": "El comercio se frena", "dibujo": "barco", "palabra": "comercio" },
+      { "texto": "Más negocios y trabajo", "dibujo": "tren", "palabra": "negocios", "resalta": true } ] } },
+    "c1-papel": { "plantilla": "cita", "datos": { "personaje": "law", "expresion": "astuto", "texto": "Ese dinero podía ser de papel", "autor": "John Law", "fuente": "Idea de Law, resumida" } },
+
+    "c1-1705": { "plantilla": "linea-tiempo", "datos": { "titulo": "Los planes de Law", "actual": 2, "palabra_actual": "cinco", "hitos": [
+      { "anio": "1671", "texto": "Nace en Edimburgo" },
+      { "anio": "1694", "texto": "Condenado tras un duelo en Londres" },
+      { "anio": "1705", "texto": "Propone su plan a Escocia: dicen que no" },
+      { "anio": "1714", "texto": "Llega a París" } ] } },
+    "c1-francia": { "plantilla": "titular", "datos": { "lineas": ["Su oportunidad:", "Francia"], "resalta": 1, "insignia": "París, 1714" } }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-law" },
+    { "id": "f6", "escena": "c1-mesa", "cortes": [{ "escena": "c1-europa", "palabra": 11 }] },
+    { "id": "f7", "escena": "c1-1694", "cortes": [{ "escena": "c1-condena", "palabra": 12 }] },
+    { "id": "f8", "escena": "c1-adivina" },
+    { "id": "f9", "escena": "c1-fuga", "cortes": [{ "escena": "c1-retrato", "palabra": 8 }] },
+    { "id": "f10", "escena": "c1-idea", "cortes": [{ "escena": "c1-papel", "palabra": 17 }] },
+    { "id": "f11", "escena": "c1-1705", "cortes": [{ "escena": "c1-francia", "palabra": 14 }] }
+  ]
+}

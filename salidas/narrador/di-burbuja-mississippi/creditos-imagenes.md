@@ -1,0 +1,12 @@
+# Créditos de las imágenes: La burbuja del Misisipi: cómo un jugador escocés condenado a muerte llegó a manejar el dinero de Francia
+
+Imágenes de Wikimedia Commons con licencia libre (dominio público, CC0, CC BY o CC BY-SA), comprobada al producir el video. Las CC BY y CC BY-SA exigen citar al autor y la licencia: van en la descripción de YouTube.
+
+| Imagen | Qué muestra | Autor | Licencia | Fuente | Aparece en |
+|---|---|---|---|---|---|
+| law_retrato | Retrato de John Law atribuido a Alexis Simon Belle, hacia 1715 (pintura, dominio público) | Attributed to Alexis Simon Belle | Dominio público | [File:John Law by Alexis Simon Belle.jpg](https://commons.wikimedia.org/wiki/File:John_Law_by_Alexis_Simon_Belle.jpg) | 01:07 |
+| billete_1000 | Billete de mil libras del Banco Real de Law, 1 de enero de 1720 (Paris Musées, CC0) | Banque de Law, autorité émettrice | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [File:Billet de 1000 livres tournois n° 271398, 1er janvier 1720, GB284.jpg](https://commons.wikimedia.org/wiki/File:Billet_de_1000_livres_tournois_n%C2%B0_271398,_1er_janvier_1720,_GB284.jpg) | 01:55, 04:56 |
+| mapa_luisiana | Mapa de Luisiana y del curso del Misisipi, de Guillaume Delisle, 1718 (dominio público) | Guillaume de L'Isle | Dominio público | [File:1718 Carte de la Louisiane et du Cours du Mississipi by Guillaume Delisle.jpg](https://commons.wikimedia.org/wiki/File:1718_Carte_de_la_Louisiane_et_du_Cours_du_Mississipi_by_Guillaume_Delisle.jpg) | 02:40 |
+| plan_nueva_orleans | Plano de Nueva Orleans de 1722 (Biblioteca del Congreso de EE. UU., dominio público) | Unknown author | Dominio público | [File:Plan de la Nouvelle Orleans. LOC 2003623130.jpg](https://commons.wikimedia.org/wiki/File:Plan_de_la_Nouvelle_Orleans._LOC_2003623130.jpg) | 02:53 |
+| quincampoix | La calle Quincampoix en 1720, grabado de Antoine Humblot (Paris Musées, CC0) | Humblot, Antoine (en 1758), graveur | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | [File:Rue Quincampoix En l'année 1720, G.13190.jpg](https://commons.wikimedia.org/wiki/File:Rue_Quincampoix_En_l%27ann%C3%A9e_1720,_G.13190.jpg) | 03:52 |
+| satira_picart | Estampa satírica de Bernard Picart sobre la quiebra del sistema de Law, 1720 (dominio público) | Bernard Picart | Dominio público | [File:Estampe satirique sur le fonctionement du systeme de Law et sa banqueroute 1720.jpg](https://commons.wikimedia.org/wiki/File:Estampe_satirique_sur_le_fonctionement_du_systeme_de_Law_et_sa_banqueroute_1720.jpg) | 05:19 |

@@ -1,0 +1,92 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-calle": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "comprador", "expresion": "sonrisa", "pose": "senalar" },
+        "derecha": { "personaje": "compradora", "expresion": "sorprendido", "pose": "saludar" }
+      }
+    },
+    "c4-quincampoix": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Rue Quincampoix En l'année 1720, G.13190.jpg",
+        "pie": "La calle Quincampoix en 1720 (grabado)",
+        "insignia": "París, 1719-1720",
+        "titulo": "Una bolsa al aire libre",
+        "texto": "Acciones en plena calle",
+        "palabras": { "foto": "Quincampoix" }
+      }
+    },
+    "c4-quinientas": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 500,
+        "antes": "unas",
+        "unidad": "libras",
+        "rotulo": "una acción, en mayo de 1719",
+        "dibujo": "documento"
+      }
+    },
+    "c4-adivina": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Cuánto", "pagaban?"],
+        "resalta": 1,
+        "insignia": "Adivina antes de que lo diga",
+        "dibujo": "reloj",
+        "palabra_dibujo": "finales",
+        "todo_al_inicio": true
+      }
+    },
+    "c4-diezmil": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "×20 en menos de un año",
+        "cifras": [
+          { "valor": 500, "unidad": "libras", "rotulo": "Mayo de 1719", "en": 0.02 },
+          { "valor": 10000, "unidad": "libras", "rotulo": "Fines de 1719", "palabra": "diez", "resalta": true }
+        ]
+      }
+    },
+    "c4-billetes": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Más y más", "billetes"],
+        "resalta": 1,
+        "insignia": "Para que siguieran comprando",
+        "dibujo": "documento",
+        "palabra_dibujo": "billetes"
+      }
+    },
+    "c4-ministro": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "law",
+        "pose": "senalar",
+        "anios": "Enero de 1720",
+        "rol": "Ministro de Finanzas de Francia",
+        "palabra_anios": "enero",
+        "palabra_rol": "nombrado"
+      }
+    },
+    "c4-reino": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["De condenado", "a ministro"],
+        "resalta": 1,
+        "insignia": "Enero de 1720",
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    { "id": "f27", "escena": "c4-calle", "cortes": [{ "escena": "c4-quincampoix", "palabra": 13 }] },
+    { "id": "f28", "escena": "c4-quinientas" },
+    { "id": "f29", "escena": "c4-adivina" },
+    { "id": "f30", "escena": "c4-diezmil" },
+    { "id": "f31", "escena": "c4-billetes", "cortes": [{ "escena": "c4-ministro", "palabra": 13 }] },
+    { "id": "f32", "escena": "c4-reino" }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-pais": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["El dinero", "de un país entero"],
+        "resalta": 1,
+        "insignia": "Imagina que queda en manos de..."
+      }
+    },
+    "c0-jugador": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "law",
+        "pose": "neutral",
+        "expresion": "serio",
+        "anios": "Un jugador",
+        "rol": "Condenado a muerte tras un duelo",
+        "palabra_anios": "jugador",
+        "palabra_rol": "condenado"
+      }
+    },
+    "c0-pregunta": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["¿Se lo", "confiarías?"],
+        "resalta": 1,
+        "insignia": "Piénsalo un segundo",
+        "todo_al_inicio": true
+      }
+    },
+    "c0-cinco": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 5,
+        "antes": "menos de",
+        "unidad": "años",
+        "rotulo": "Francia le confió su dinero",
+        "dibujo": "reloj"
+      }
+    },
+    "c0-obra": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Un banco", "palabra": "banco" },
+          { "texto": "Una compañía", "palabra": "compañía" },
+          { "texto": "Una fiebre", "palabra": "fiebre" }
+        ]
+      }
+    },
+    "c0-pasos": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "La historia, en tres pasos",
+        "fichas": [
+          { "texto": "El papel", "dibujo": "documento", "palabra": "papel" },
+          { "texto": "La compañía", "dibujo": "barco", "palabra": "compañía" },
+          { "texto": "El pánico", "dibujo": "derrumbe", "palabra": "pánico", "resalta": true }
+        ]
+      }
+    },
+    "c0-historia": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Solo", "historia"],
+        "resalta": 1,
+        "insignia": "Sin consejos de inversión",
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-pais", "cortes": [{ "escena": "c0-jugador", "palabra": 13 }] },
+    { "id": "f2", "escena": "c0-pregunta" },
+    { "id": "f3", "escena": "c0-cinco", "cortes": [{ "escena": "c0-obra", "palabra": 9 }] },
+    { "id": "f4", "escena": "c0-pasos", "cortes": [{ "escena": "c0-historia", "palabra": 13 }] }
+  ]
+}
