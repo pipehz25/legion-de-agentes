@@ -415,6 +415,7 @@ Razones:
     3. `export-design` en jpg de 1440x1440, y se baja con curl.
     4. Se guarda como `salidas/narrador/<id>/arte-miniatura.jpg`, que no va a GitHub.
     - La primera vez (Fortaleza, Antwerp y Cooper) salió bien al primer intento.
+    - **Mira siempre la miniatura armada antes de subirla:** en Carbanak (2026-12-10), `create-design` le metió encima al dibujo una frase de plantilla («DISCIPLINE BUILDS FREEDOM»). Se rehace el `create-design` con un brief más tajante: «a single full-bleed image… absolutely no text of any kind: no quotes, no words, no slogans… the page must contain nothing except that one image».
     - Antes se usaba `GEMINI_GENERATE_IMAGE` de Composio (unos US$0,035 por imagen), que queda de repuesto cuando la billetera tiene saldo.
   - **Molde del pedido** (en inglés): «Graphic-novel crime thriller cover illustration, not a photo. <quién: época, ropa, pelo, gesto> <dónde: el objeto del golpe y el lugar>, hot pink and orange sunset rim light, deep purple sky. Bold clean ink outlines, cel shading, saturated colors, slightly exaggerated caricature features, three-quarter view facing left, faces large in frame. No weapons, no text, no letters, no logos, no watermark.»
   - **Nunca:** foto real, estilo fotorrealista, el nombre ni el arte del juego en el pedido, armas en la mano, ni texto dentro del dibujo (una placa con «FORD V8» descartó una versión de Bonnie and Clyde).
