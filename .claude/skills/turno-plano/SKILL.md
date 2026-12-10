@@ -1,6 +1,6 @@
 ---
 name: turno-plano
-description: Turno diario del canal El Plano del Golpe (D-32), en la PC de Santiago. Baja lo último de GitHub y termina en YouTube lo que quedó a medias. Sube y programa lo que toca según el calendario (un largo cada día a las 6 pm desde el 20 de diciembre; 4 Shorts al día). Produce un video nuevo del encargo enc-robos-famosos en cada turno mientras queden menos de 7 largos listos, haya disco y créditos (D-36), y aprende de las vistas qué casos funcionan. Lo lanza solo `herramientas/turno-plano.ps1` al prender la PC, una vez al día. Acepta `/turno-plano` o `/turno-plano solo-publicar`.
+description: Turno diario del canal El Plano del Golpe (D-32), en la PC de Santiago. Baja lo último de GitHub y termina en YouTube lo que quedó a medias. Sube y programa lo que toca según el calendario (un largo cada día a las 6 pm desde el 20 de diciembre; 4 Shorts al día). Produce un video nuevo del encargo enc-robos-famosos en cada turno mientras queden menos de 7 largos listos, haya disco y créditos (D-36), y aprende de las vistas qué casos funcionan. Lleva igual el canal hermano en portugués, Assim Roubaram (encargo enc-golpe-pt), apenas su cuenta está conectada. Lo lanza solo `herramientas/turno-plano.ps1` al prender la PC, una vez al día. Acepta `/turno-plano` o `/turno-plano solo-publicar`.
 ---
 
 # Turno de El Plano del Golpe
@@ -26,6 +26,29 @@ Actúas como orquestador: el trabajo pesado lo hacen subagentes y la skill `enca
   - como mucho 8 subidas al día en el canal (un canal nuevo choca hacia las 10);
   - solo se sube lo que sale en los próximos 7 días, lo más próximo primero.
 - **Manual de YouTube (D-22):** si `completar` frena algo (`en_espera`), no se fuerza. Queda privado y va en el informe.
+
+## Segundo canal: Assim Roubaram (portugués, D-35)
+
+El mismo turno lleva el canal hermano. Terminados los pasos 1 a 7 de El Plano del Golpe, se repiten los pasos 1 a 7 con esto:
+
+| | El Plano del Golpe | Assim Roubaram (@AssimRoubaram) |
+|---|---|---|
+| Calendario | `datos/plano-del-golpe/calendario.json` | `datos/assim-roubaram/calendario.json` |
+| Cuenta de `publicar.ps1` | `robos` | `golpe-pt` (también con `LEGION_ESPACIO = 'raiz'`) |
+| Encargo | `enc-robos-famosos` | `enc-golpe-pt` |
+| Largos (hora de Colombia) | 18:00 | 16:00, que son las 18:00 en Brasilia |
+| Shorts (hora de Colombia) | 9:00, 12:00, 15:00 y 21:00 | 7:00, 10:00, 13:00 y 19:00 (9, 12, 15 y 21 en Brasilia) |
+| Voces, alternadas | Bruno y Ángel | «Felipe» y Welliton, empezando por «Felipe» (`voz` del encargo) |
+| Idioma | español | portugués de Brasil: `"idioma": "pt"`, y el aviso educativo de la cuenta `golpe-pt` |
+| Descargas | `Narrador-encargos\enc-robos-famosos\` | `Narrador-encargos\enc-golpe-pt\` |
+| Portada (paso 4.0) | `robo-con-mecanismo.md` §7 | igual, con un dibujo nuevo y los textos en portugués (`docs/canales/o-plano-do-golpe.md`, «Miniaturas») |
+
+- **Primero, ¿está conectado?** En `publicar.ps1 estado`, la fila `golpe-pt` tiene que decir `credenciales: true`, `token: valido` y el `canal_id` `UCCSh5GFiDnO5eS2_sty7UoA`.
+  - Si no, en este canal no se produce, no se sube ni se gasta nada, y el informe dice: «Falta conectar Assim Roubaram: doble clic en herramientas\conectar-assim-roubaram.cmd».
+  - Si sí y el encargo sigue `esperando-ok`, pásalo a `produciendo`: Santiago ya lo aprobó (D-36).
+  - Si `verificado_telefono` es `false`, se produce pero no se sube (YouTube no acepta la miniatura propia), y el informe lo pide.
+- **Producir:** un video por canal en cada turno, cada uno con su propia cuenta de menos de 7 largos listos. Si el disco o los créditos alcanzan para uno solo, va primero el canal con menos largos listos.
+- **Topes:** las 8 subidas al día son por canal.
 
 ## Pasos
 
@@ -78,10 +101,10 @@ Actúas como orquestador: el trabajo pesado lo hacen subagentes y la skill `enca
      - Escribe en `datos/plano-del-golpe/aprendizaje.md` (lo reemplazas cada turno) los 3 mejores y los 3 peores de cada canal, con su caso, y en una línea qué tienen en común los mejores (tipo de caso, país, gancho del título, miniatura).
      - Si un caso o un tipo de caso le gana claramente al resto (el doble de vistas por día que la mediana, con al menos 3 videos publicados), muévelo al frente: en `encargos.json`, sube al principio de la cola de `enc-robos-famosos` los temas `propuesto` de ese tipo. Al pedir temas nuevos, añade al prompt «Funcionan mejor: <los 3 mejores con sus vistas por día>. Propón casos y ángulos de ese tipo».
      - Con menos de 3 videos públicos con 48 horas, no hay nada que aprender todavía: el archivo lo dice y la cola sigue igual.
-   - Pon `ultimo_turno` con la fecha y hora ISO **local, con su zona** (`2026-12-10T08:15:00-05:00`). Nunca en UTC: el lanzador compara la fecha local y, con UTC, de noche creería que el turno de mañana ya corrió.
-   - `git add datos/plano-del-golpe salidas/narrador/<ids tocados>` (y `datos/narrador/encargos.json` si «Aprender» movió la cola). No subas archivos de otras sesiones (`en-gk-*`, `hud`, `minimapa`, etc.).
+   - En los dos calendarios (el de Assim Roubaram, solo si está conectado), pon `ultimo_turno` con la fecha y hora ISO **local, con su zona** (`2026-12-10T08:15:00-05:00`). Nunca en UTC: el lanzador compara la fecha local y, con UTC, de noche creería que el turno de mañana ya corrió.
+   - `git add datos/plano-del-golpe datos/assim-roubaram salidas/narrador/<ids tocados>` (y `datos/narrador/encargos.json` si «Aprender» movió la cola). No subas archivos de otras sesiones (`en-gk-*`, `hud`, `minimapa`, etc.).
    - Commit `Turno Plano: <n> programados, <n> producidos` con el pie de coautoría, y push. Si el push choca: `pull --rebase --autostash` y push otra vez.
-9. **Informe** (8 líneas como máximo):
+9. **Informe** (8 líneas como máximo por canal):
    - lo programado en este turno, con su fecha;
    - lo que quedó en espera y por qué;
    - el video producido (título y duración) o por qué no se produjo;

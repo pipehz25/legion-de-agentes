@@ -4,9 +4,9 @@ El nombre lo eligió Santiago el 2026-12-10 entre cuatro opciones; antes se hab�
 
 Decisión D-35 (2026-12-10). Es el tercer canal de robos, hermano de El Plano del Golpe (español) y de Getaway Kings (inglés). Cada caso sale en los tres canales, en distinto orden, para saber qué casos funcionan y cuáles no.
 - **Producción:** en la PC de Santiago, con el encargo `enc-golpe-pt`, el formato `robo-con-mecanismo` y el tema `expediente`. El guion se escribe en portugués de Brasil y lleva `"idioma": "pt"`.
-- **Publicación:** con la cuenta `golpe-pt` de `legion/03-publicador/config.json` (en la raíz y apagada hasta que exista el canal). Lleva su propio aviso educativo en portugués.
+- **Publicación:** con la cuenta `golpe-pt` de `legion/03-publicador/config.json` (en la raíz). Lleva su propio aviso educativo en portugués.
 
-**Estado (2026-12-10):** falta crear el canal (§5) y autorizar la cuenta (§6). La voz ya está elegida (§7). Sin el canal no se produce ni se gasta nada.
+**Estado (2026-12-10):** el canal ya existe (@AssimRoubaram, `UCCSh5GFiDnO5eS2_sty7UoA`) y la cuenta `golpe-pt` está encendida. Falta que Santiago la conecte (§6); desde ahí `/turno-plano` produce, sube y programa solo. Sin conectar no se produce ni se gasta nada.
 
 ## 1. Datos del canal
 
@@ -58,13 +58,8 @@ Listos desde el 2026-12-10 en `Descargas\Assim-Roubaram-canal\` (PC de Santiago)
 
 ## 6. Lo que se hace después (Santiago, en su PC)
 
-1. Claude pone el `canal_id` en la cuenta `golpe-pt` y la enciende.
-2. Santiago la autoriza en su PowerShell. La primera línea hace que solo esa ventana trabaje en la raíz:
-   ```
-   $env:LEGION_ESPACIO = 'raiz'
-   powershell -NoProfile -ExecutionPolicy Bypass -File legion/03-publicador/publicar.ps1 autorizar -Plataforma youtube -Cuenta golpe-pt
-   ```
-   En el navegador, elige el canal **Assim Roubaram**, no la cuenta personal.
+1. Claude puso el `canal_id` en la cuenta `golpe-pt` y la encendió (hecho el 2026-12-10).
+2. Santiago la conecta con doble clic en `herramientas\conectar-assim-roubaram.cmd`. Usa la misma app de Google de El Plano del Golpe (`-ClienteDe robos`), así que no hay que pegar el client secret. En el navegador, elige el canal **Assim Roubaram**, no la cuenta personal; si se elige otro, no se guarda nada.
 3. Cada video sube **privado** y sigue el manual de YouTube (D-22).
 
 ## 7. Voz

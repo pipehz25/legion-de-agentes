@@ -32,9 +32,11 @@
 #       -> avance hacia la monetizacion de cada canal de YouTube autorizado en esta PC (raiz y todos los espacios):
 #          suscriptores, vistas, horas de videos largos en 12 meses y vistas de Shorts en 90 dias (YouTube Analytics).
 #          Lo escribe en Mission Control (coleccion metricas, pestana Monetizacion) salvo con -SinEnviar.
-#   autorizar -Plataforma <p> [-Cuenta <alias>]
+#   autorizar -Plataforma <p> [-Cuenta <alias>] [-ClienteDe <alias>]
 #       -> SOLO LA EJECUTA EL USUARIO, en su propia ventana de PowerShell: pide los datos de la app,
 #          abre el navegador si hace falta y guarda las credenciales fuera del proyecto.
+#          YouTube: con -ClienteDe usa la app de Google de otra cuenta ya autorizada en esta PC (sin pegar sus datos),
+#          y si en el navegador se elige un canal distinto del canal_id de config.json, no guarda nada.
 # Plataformas: youtube, tiktok, instagram, facebook. Requisitos de cada una: legion/03-publicador/plataformas.md
 # Cuentas: cada plataforma admite varias, declaradas en config.json -> plataformas.<p>.cuentas. "principal" es la de siempre.
 # Espacios: si la PC tiene espacio.local.json en la raiz ({ "espacio": "lalo" }), todo se lee y se escribe en
@@ -47,6 +49,7 @@ param(
     [string]$Datos,
     [string]$IdPublicacion,
     [string]$Cuenta,
+    [string]$ClienteDe,
     [switch]$Simular,
     [switch]$SinRed,
     [switch]$SinEnviar,
@@ -1609,8 +1612,18 @@ switch ($Accion) {
         switch ($Plataforma) {
             'youtube' {
                 # Sin preguntas (por ejemplo desde Claude): client_id en LEGION_CLIENT_KEY y client_secret en LEGION_CLIENT_SECRET
-                $id = Dato 'client_id del cliente OAuth (tipo Aplicacion de escritorio)' 'LEGION_CLIENT_KEY'
-                $secreto = Dato 'client_secret' 'LEGION_CLIENT_SECRET' -Secreto
+                if ($ClienteDe) {
+                    # La misma app de Google de otra cuenta de esta PC: no hay que volver a pegar el client_id ni el client_secret
+                    $nueva = $cuentaAct
+                    UsarCuenta 'youtube' $ClienteDe
+                    $app = CredDe 'youtube'
+                    UsarCuenta 'youtube' $nueva
+                    $id = [string]$app.client_id
+                    $secreto = [string]$app.client_secret
+                } else {
+                    $id = Dato 'client_id del cliente OAuth (tipo Aplicacion de escritorio)' 'LEGION_CLIENT_KEY'
+                    $secreto = Dato 'client_secret' 'LEGION_CLIENT_SECRET' -Secreto
+                }
                 if (-not $id -or -not $secreto) { throw 'Falta el client_id o el client_secret (se pego vacio). Vuelve a ejecutar el comando.' }
                 $redir = "http://127.0.0.1:$($config.puerto_oauth)"
                 $verif = Aleatorio 64
@@ -1624,6 +1637,15 @@ switch ($Accion) {
                 $codigo = PedirCodigo $url $redir $estadoOauth
                 $t = Api Post 'https://oauth2.googleapis.com/token' (Formulario @{ code = $codigo; client_id = $id; client_secret = $secreto; redirect_uri = $redir; grant_type = 'authorization_code'; code_verifier = $verif }) @{} $tipoForm
                 if (-not $t.refresh_token) { throw 'Google no entrego refresh_token. Quita el acceso de la app en tu cuenta de Google y vuelve a autorizar.' }
+                # El canal elegido en el navegador tiene que ser el de config.json (manual sec. 13.1); si no, no se guarda nada
+                $esperado = [string](Campo (CfgCuenta 'youtube' $cuentaAct) 'canal_id')
+                $mio = $null
+                try { $mio = @((Api Get 'https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true' $null @{ Authorization = "Bearer $($t.access_token)" }).items)[0] }
+                catch { Write-Host "No se pudo comprobar el canal ahora ($_). Compruebalo con: publicar.ps1 estado" }
+                if ($mio) {
+                    if ($esperado -and [string]$mio.id -ne $esperado) { throw "Elegiste el canal '$($mio.snippet.title)', que no es el de la cuenta $cuentaAct. No se guardo nada: vuelve a ejecutarlo y, en el navegador, elige el canal correcto." }
+                    Write-Host "Canal conectado: $($mio.snippet.title)"
+                }
                 GuardarPlataforma 'youtube' ([ordered]@{ client_id = $id; client_secret = $secreto; refresh_token = $t.refresh_token; autorizado = (Ahora) })
             }
             'tiktok' {
