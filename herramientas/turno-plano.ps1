@@ -26,6 +26,9 @@ $log = Join-Path $env:TEMP 'legion-turno-plano.log'
 Write-Host "Turno corriendo (puede tardar de 30 minutos a 2 horas si produce un video). No cierres esta ventana."
 Write-Host "Registro: $log"
 "=== $(Get-Date -Format s) ===" | Out-File -FilePath $log -Append -Encoding utf8
+# Con -p, Claude Code detiene los subagentes que siguen corriendo 10 minutos despues de su ultima respuesta
+# (el 2026-12-10 corto las escenas de en-loomis-fargo a la mitad). 0 = esperarlos siempre.
+$env:CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS = '0'
 # Los avisos de reglas de permisos (pueden traer claves de otros proyectos) no se muestran ni se guardan
 & $claude -p 'Invoca la skill turno-plano y sigue todos sus pasos, de principio a fin.' --permission-mode auto 2>&1 |
     ForEach-Object { [string]$_ } | Where-Object { $_ -notmatch 'Permission allow rule' } | Tee-Object -FilePath $log -Append
