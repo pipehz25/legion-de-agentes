@@ -1,0 +1,162 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-route": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-121.2, 43.5], "ancho": 26 }],
+        "ruta": { "puntos": [[-122.31, 47.45], [-119.77, 39.53]], "estilo": "aerea", "movil": "avion", "palabra": "leaves", "hasta": "south." },
+        "lugares": [
+          { "texto": "Seattle", "lugar": [-122.31, 47.45], "tipo": "origen", "lado": "derecha" },
+          { "texto": "Reno, Nevada", "lugar": [-119.77, 39.53], "tipo": "destino", "palabra": "south." }
+        ]
+      }
+    },
+    "c4-eight": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["A little after 8", "he leaves the jet"],
+        "resalta": 1,
+        "dibujo": "reloj",
+        "palabra_dibujo": "eight",
+        "insignia": "According to the FBI"
+      }
+    },
+    "c4-evidence": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Flight path", "palabra": "flight" },
+          { "texto": "Timing", "palabra": "timing," },
+          { "texto": "Weather", "palabra": "weather" }
+        ]
+      }
+    },
+    "c4-search": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "pasajero",
+        "gafas": "oscuras",
+        "corbata": "#0a0a0a",
+        "expresion": "serio",
+        "anios": "Dan Cooper",
+        "rol": "Search area: uncertain for decades"
+      }
+    },
+    "c4-unseen": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["No one on board", "sees what happens"],
+        "resalta": 1,
+        "insignia": "Dark, cloudy night · SW Washington"
+      }
+    },
+    "c4-ring": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-122.3, 46.3], "ancho": 5.5 }],
+        "ruta": {
+          "puntos": [[-121.55, 46.3], [-121.65, 46.65], [-122.0, 46.78], [-122.45, 46.75], [-122.8, 46.55], [-122.95, 46.25], [-122.85, 45.95], [-122.5, 45.82], [-122.1, 45.85], [-121.75, 46.0], [-121.55, 46.3]],
+          "estilo": "discontinua", "movil": "ninguno", "palabra": "southwest", "hasta": "River."
+        },
+        "lugares": [
+          { "texto": "Columbia River", "lugar": [-122.75, 45.62], "tipo": "punto", "palabra": "Columbia" }
+        ],
+        "panel": { "titulo": "Search area", "filas": [{ "etiqueta": "Where", "valor": "SW Washington", "palabra": "southwest" }, { "etiqueta": "Exact spot", "valor": "Unknown", "palabra": "Columbia" }] }
+      }
+    },
+    "c4-landed": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Flight 305 · Nov. 24, 1971, evening",
+        "actual": 2,
+        "palabra_actual": "Reno,",
+        "hitos": [
+          { "anio": "Before 8", "texto": "The jet leaves Seattle" },
+          { "anio": "After 8", "texto": "The man leaves the plane" },
+          { "anio": "Hrs later", "texto": "The 727 lands in Reno" }
+        ]
+      }
+    },
+    "c4-cabin": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "agente",
+        "sombrero": "ninguno",
+        "anios": "Reno, Nevada",
+        "rol": "He is not there"
+      }
+    },
+    "c4-wire": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The morning after",
+        "fichas": [
+          { "texto": "Man and money gone", "dibujo": "moneda", "palabra": "gone," },
+          { "texto": "Wire reports", "dibujo": "documento", "palabra": "Wire" },
+          { "texto": "Across the country", "dibujo": "bandera", "palabra": "country" },
+          { "texto": "A manhunt begins", "dibujo": "reloj", "palabra": "manhunt", "resalta": true }
+        ]
+      }
+    },
+    "c4-legend": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["The part the", "legend skips"],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c4-quote": {
+      "plantilla": "cita",
+      "datos": {
+        "personaje": "agente",
+        "sombrero": "ninguno",
+        "expresion": "serio",
+        "texto": "A dangerous proposition for a seasoned pro, which evidence suggests Cooper was not",
+        "autor": "The FBI",
+        "fuente": "UPI, July 2016 (FBI statement)",
+        "rol": "FBI statement, 2016"
+      }
+    },
+    "c4-norjak": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Case file:", "NORJAK"],
+        "resalta": 1,
+        "insignia": "Short for Northwest hijacking",
+        "calendario": { "arriba": "Open for", "numero": "45", "abajo": "years", "lado": "derecha", "palabra": "forty-five" }
+      }
+    },
+    "c4-survive": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "pasajero",
+        "gafas": "oscuras",
+        "corbata": "#0a0a0a",
+        "expresion": "serio",
+        "anios": "The first theory",
+        "rol": "He did not survive the jump",
+        "palabra_rol": "survive"
+      }
+    },
+    "c4-never": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["No body.", "No parachute.", "No clothing."],
+        "resalta": 2,
+        "insignia": "Where the case turns strange"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f27", "escena": "c4-route", "cortes": [{ "escena": "c4-eight", "palabra": 11 }] },
+    { "id": "f27b", "escena": "c4-evidence", "cortes": [{ "escena": "c4-search", "palabra": 19 }] },
+    { "id": "f28", "escena": "c4-unseen", "cortes": [{ "escena": "c4-ring", "palabra": 18 }] },
+    { "id": "f29", "escena": "c4-landed", "cortes": [{ "escena": "c4-cabin", "palabra": 10 }] },
+    { "id": "f30", "escena": "c4-wire" },
+    { "id": "f31", "escena": "c4-legend", "cortes": [{ "escena": "c4-quote", "palabra": 7 }] },
+    { "id": "f31b", "escena": "c4-norjak" },
+    { "id": "f32", "escena": "c4-survive", "cortes": [{ "escena": "c4-never", "palabra": 17 }] }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-zone": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-122.4, 46.45], "ancho": 5.5 }],
+        "ruta": {
+          "puntos": [[-121.7, 46.4], [-121.85, 46.7], [-122.3, 46.85], [-122.8, 46.7], [-122.95, 46.3], [-122.75, 45.95], [-122.3, 45.9], [-121.9, 46.05], [-121.7, 46.4]],
+          "estilo": "discontinua", "movil": "ninguno", "palabra": "search", "hasta": "path."
+        },
+        "panel": {
+          "titulo": "Search area",
+          "filas": [
+            { "etiqueta": "Where", "valor": "SW Washington", "palabra": "forests" },
+            { "etiqueta": "Terrain", "valor": "Forests, lakes", "palabra": "lakes" }
+          ]
+        }
+      }
+    },
+    "c5-ground": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "agente", "nombre": "FBI agents", "rol": "Spring 1972", "sombrero": "ninguno" },
+        "derecha": {
+          "nombre": "Army soldiers", "rol": "From Fort Lewis",
+          "piel": "#d1a27a", "pelo": "#2a1d16", "ropa": "#4b5320", "detalle": "#c9c9a0",
+          "peinado": "corto", "expresion": "serio", "cuello": "ninguno"
+        }
+      }
+    },
+    "c5-merwin": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-122.4, 46.0], "ancho": 4.6 }],
+        "lugares": [{ "texto": "Lake Merwin", "lugar": [-122.55, 45.96], "tipo": "punto", "palabra": "Merwin," }, { "texto": "Lewis River", "lugar": [-122.68, 45.89], "tipo": "punto", "palabra": "Lewis", "lado": "abajo" }],
+        "panel": {
+          "titulo": "Early theory",
+          "filas": [
+            { "etiqueta": "Where", "valor": "Lake Merwin", "palabra": "Merwin," },
+            { "etiqueta": "Searched by", "valor": "Divers, sub", "palabra": "Divers," }
+          ]
+        }
+      }
+    },
+    "c5-nothing": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["NO PARACHUTE.", "NO BODY.", "NO TRACE OF MONEY."],
+        "resalta": 2,
+        "insignia": "THEY FIND NOTHING"
+      }
+    },
+    "c5-tips": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Tips", "palabra": "tips," },
+          { "texto": "Confessions", "palabra": "confessions," },
+          { "texto": "Theories", "palabra": "theories" }
+        ]
+      }
+    },
+    "c5-howmany": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["HOW MANY", "SUSPECTS?"],
+        "resalta": 1,
+        "insignia": "THE FBI'S FIRST FIVE YEARS",
+        "calendario": { "arriba": "FIRST", "numero": "5", "abajo": "YEARS", "lado": "derecha", "palabra": "five" }
+      }
+    },
+    "c5-guess": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "50? 200?", "rotulo": "Take a guess" }
+    },
+    "c5-eight": {
+      "plantilla": "cifra",
+      "datos": { "valor": 800, "antes": "more than", "rotulo": "suspects · two dozen under consideration", "palabra": "eight", "palabra_rotulo": "dozen" }
+    },
+    "c5-noname": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "We will not name a single one",
+        "fichas": [
+          { "texto": "Some were ruled out", "dibujo": "documento", "palabra": "ruled" },
+          { "texto": "None ever proven", "dibujo": "balanza", "palabra": "none", "resalta": true }
+        ]
+      }
+    },
+    "c5-evidence": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["A NAME IN THE NEWS", "IS NOT EVIDENCE"],
+        "resalta": 1
+      }
+    },
+    "c5-cold": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "The trail goes cold",
+        "actual": 2,
+        "palabra_actual": "nineteen",
+        "hitos": [
+          { "anio": "1971", "texto": "The hijacking", "palabra": "As" },
+          { "anio": "1972", "texto": "Soldiers and divers search", "palabra": "years" },
+          { "anio": "1976", "texto": "A grand jury indicts John Doe", "palabra": "seventy-six," }
+        ]
+      }
+    },
+    "c5-indict": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["INDICTED:", "JOHN DOE,", "A.K.A. DAN COOPER"],
+        "resalta": 2,
+        "dibujo": "documento",
+        "lado_dibujo": "derecha",
+        "palabra_dibujo": "indicts",
+        "insignia": "FEDERAL GRAND JURY · PORTLAND"
+      }
+    },
+    "c5-noname-man": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "pasajero",
+        "gafas": "oscuras",
+        "corbata": "#0c0c10",
+        "nombre": "John Doe",
+        "anios": "1976",
+        "rol": "An indictment with no real name",
+        "palabra_rol": "indictment"
+      }
+    },
+    "c5-five": {
+      "plantilla": "cifra",
+      "datos": { "valor": 5, "unidad": "years", "rotulo": "The biggest manhunt of its time" }
+    }
+  },
+  "frases": [
+    { "id": "f33", "escena": "c5-zone", "cortes": [{ "escena": "c5-ground", "palabra": 20 }] },
+    { "id": "f33b", "escena": "c5-merwin" },
+    { "id": "f34", "escena": "c5-nothing", "cortes": [{ "escena": "c5-tips", "palabra": 12 }] },
+    { "id": "f35", "escena": "c5-howmany", "cortes": [{ "escena": "c5-guess", "palabra": 18 }] },
+    { "id": "f36", "escena": "c5-eight" },
+    { "id": "f37", "escena": "c5-noname", "cortes": [{ "escena": "c5-evidence", "palabra": 15 }] },
+    { "id": "f38", "escena": "c5-cold", "cortes": [{ "escena": "c5-indict", "palabra": 20 }] },
+    { "id": "f39", "escena": "c5-noname-man", "cortes": [{ "escena": "c5-five", "palabra": 13 }] }
+  ]
+}

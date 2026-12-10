@@ -1,0 +1,129 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-seattle": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-122.4, 46.5], "ancho": 6 }],
+        "ruta": { "puntos": [[-122.6, 45.59], [-122.31, 47.45]], "estilo": "aerea", "movil": "avion", "palabra": "lands", "hasta": "waits." },
+        "lugares": [
+          { "texto": "Portland", "lugar": [-122.6, 45.59], "tipo": "origen" },
+          { "texto": "Seattle-Tacoma", "lugar": [-122.31, 47.45], "tipo": "destino", "palabra": "Seattle," }
+        ],
+        "panel": { "titulo": "Seattle-Tacoma", "filas": [
+          { "etiqueta": "The jet", "valor": "Waiting", "palabra": "waits." },
+          { "etiqueta": "On the ground", "valor": "FBI, airline", "palabra": "FBI" }
+        ] }
+      }
+    },
+    "c3-money": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "The money", "palabra": "money" },
+          { "texto": "Serial No.", "palabra": "numbers" },
+          { "texto": "Microfilm", "palabra": "recorded" }
+        ]
+      }
+    },
+    "c3-nine": {
+      "plantilla": "cifra",
+      "datos": { "valor": 9, "unidad": "years", "rotulo": "from now, on a riverbank", "dibujo": "calendario" }
+    },
+    "c3-pass": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["The passengers", "walk off"],
+        "resalta": 1,
+        "calendario": { "arriba": "Passengers", "numero": "36", "abajo": "released", "lado": "derecha", "palabra": "thirty-six" }
+      }
+    },
+    "c3-chutes": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "The parachutes",
+        "cifras": [
+          { "valor": 4, "unidad": "delivered", "rotulo": "Parachutes arrive", "palabra": "Four" },
+          { "valor": 1, "unidad": "unusable", "rotulo": "Could not be used", "palabra": "one", "resalta": true }
+        ],
+        "barras": false
+      }
+    },
+    "c3-unknown": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Real or not?", "No way to know"],
+        "todo_al_inicio": true,
+        "resalta": 1,
+        "dibujo": "balanza",
+        "palabra_dibujo": "know"
+      }
+    },
+    "c3-captain": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "piloto",
+        "anios": "Flight 305",
+        "rol": "Treated the threat as real"
+      }
+    },
+    "c3-unseen": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["The one part", "nobody saw"],
+        "resalta": 1,
+        "insignia": "Seattle-Tacoma Airport"
+      }
+    },
+    "c3-handful": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "azafata", "rol": "Crew still aboard" },
+        "derecha": { "personaje": "piloto", "rol": "Crew still aboard" }
+      }
+    },
+    "c3-takeoff": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          { "centro": [-119.5, 43.5], "ancho": 22 },
+          { "centro": [-111, 33.5], "ancho": 70, "palabra": "Mexico." }
+        ],
+        "ruta": { "puntos": [[-122.31, 47.45], [-99.13, 19.43]], "estilo": "discontinua", "movil": "ninguno", "palabra": "orders", "hasta": "Mexico." },
+        "lugares": [
+          { "texto": "Seattle-Tacoma", "lugar": [-122.31, 47.45], "tipo": "origen" },
+          { "texto": "Mexico City (ordered)", "lugar": [-99.13, 19.43], "tipo": "destino", "palabra": "Mexico." }
+        ],
+        "panel": { "titulo": "His demand", "filas": [{ "etiqueta": "Head for", "valor": "Mexico City", "palabra": "Mexico." }] }
+      }
+    },
+    "c3-tail": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Northwest Orient Airlines Boeing 727-251 N274US at Fort Lauderdale Int'l Airport, 31 January 1970.jpg",
+        "pie": "Northwest Orient 727, 1970 (not the hijacked jet)",
+        "insignia": "Boeing 727",
+        "titulo": "A stairway in its tail",
+        "texto": "In 1971, a feature, not a flaw",
+        "marca": { "x": 0.2, "y": 0.43, "r": 0.12, "palabra": "tail" },
+        "palabras": { "foto": "Boeing", "titulo": "stairway", "texto": "stairway" }
+      }
+    },
+    "c3-door": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["The most famous", "back door in", "aviation history"],
+        "resalta": 2
+      }
+    }
+  },
+  "frases": [
+    { "id": "f21", "escena": "c3-seattle", "cortes": [{ "escena": "c3-money", "palabra": 18 }] },
+    { "id": "f22", "escena": "c3-nine" },
+    { "id": "f23", "escena": "c3-pass", "cortes": [{ "escena": "c3-chutes", "palabra": 15 }] },
+    { "id": "f23b", "escena": "c3-unknown", "cortes": [{ "escena": "c3-captain", "palabra": 17 }] },
+    { "id": "f24", "escena": "c3-unseen", "cortes": [{ "escena": "c3-handful", "palabra": 19 }] },
+    { "id": "f25", "escena": "c3-takeoff" },
+    { "id": "f26", "escena": "c3-tail", "cortes": [{ "escena": "c3-door", "palabra": 19 }] }
+  ]
+}

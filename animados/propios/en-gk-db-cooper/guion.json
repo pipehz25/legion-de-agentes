@@ -322,42 +322,332 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-titular": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "10,000 BILLS",
+              "4 PARACHUTES",
+              "1 MAN"
+            ],
+            "resalta": 2,
+            "insignia": "UNSOLVED SINCE 1971",
+            "todo_al_inicio": true,
+            "dibujo": "moneda",
+            "lado_dibujo": "derecha"
+          }
+        },
+        "c0-hombre": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "pasajero",
+            "gafas": "oscuras",
+            "corbata": "#0c0c10",
+            "nombre": "The passenger",
+            "anios": "1971",
+            "rol": "Never identified",
+            "palabra_rol": "identified"
+          }
+        },
+        "c0-noche": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE NIGHT BEFORE",
+              "THANKSGIVING"
+            ],
+            "resalta": 1,
+            "insignia": "1971"
+          }
+        },
+        "c0-oregon": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -122.2,
+                  45.2
+                ],
+                "ancho": 10
+              },
+              {
+                "centro": [
+                  -120.7,
+                  42.5
+                ],
+                "ancho": 18,
+                "palabra": "Hours",
+                "dur": 1.6
+              }
+            ],
+            "lugares": [
+              {
+                "texto": "Portland, OR",
+                "lugar": [
+                  -122.597,
+                  45.589
+                ],
+                "tipo": "origen",
+                "palabra": "Portland,"
+              },
+              {
+                "texto": "Reno, NV",
+                "lugar": [
+                  -119.81,
+                  39.53
+                ],
+                "tipo": "destino",
+                "palabra": "Reno,"
+              }
+            ]
+          }
+        },
+        "c0-nada": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "GONE",
+            "rotulo": "The ransom, too."
+          }
+        },
+        "c0-mision": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "IT PLAYS LIKE",
+              "A GETAWAY MISSION"
+            ],
+            "resalta": 1
+          }
+        },
+        "c0-real": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "agente",
+            "nombre": "The FBI agent",
+            "anios": "1971-2016",
+            "rol": "Never found"
+          }
+        },
+        "c0-800": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 800,
+            "antes": "more than",
+            "rotulo": "suspects in the first five years"
+          }
+        },
+        "c0-tiempo": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "From 1971 to 2016",
+            "actual": 2,
+            "palabra_actual": "stops",
+            "hitos": [
+              {
+                "anio": "1971",
+                "texto": "The hijacking"
+              },
+              {
+                "anio": "YEAR 5",
+                "texto": "More than 800 suspects"
+              },
+              {
+                "anio": "2016",
+                "texto": "The FBI stops actively investigating"
+              }
+            ]
+          }
+        },
+        "c0-unsolved": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "UNSOLVED",
+            "rotulo": "Still, after all these years"
+          }
+        },
+        "c0-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "HOW DOES A MAN",
+              "VANISH FROM A JET?"
+            ],
+            "resalta": 1
+          }
+        },
+        "c0-pais": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -100,
+                  40
+                ],
+                "ancho": 52
+              }
+            ],
+            "lugares": [
+              {
+                "texto": "Portland, OR",
+                "lugar": [
+                  -122.597,
+                  45.589
+                ],
+                "tipo": "origen"
+              }
+            ]
+          }
+        },
+        "c0-prensa": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "PRESS RELEASE",
+            "rotulo": "Not an arrest",
+            "dibujo": "documento"
+          }
+        },
+        "c0-giro": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE TWIST:",
+              "9 YEARS LATER"
+            ],
+            "resalta": 1
+          }
+        },
+        "c0-nino": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "nino",
+            "nombre": "The boy",
+            "anios": "1980",
+            "rol": "Finds the first real clue",
+            "palabra_rol": "finds"
+          }
+        },
+        "c0-poco": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "VERY LITTLE",
+            "rotulo": "What that clue answers"
+          }
+        },
+        "c0-nombre": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE NAME ON",
+              "THAT TICKET"
+            ],
+            "resalta": 1,
+            "insignia": "NOT THE ONE YOU KNOW"
+          }
+        },
+        "c0-miercoles": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "WEDNESDAY",
+            "rotulo": "Back at the airport",
+            "dibujo": "calendario"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "Ten thousand twenty-dollar bills. Four parachutes. And one man nobody ever identified."
+          "escena": "c0-titular",
+          "texto": "Ten thousand twenty-dollar bills. Four parachutes. And one man nobody ever identified.",
+          "cortes": [
+            {
+              "escena": "c0-hombre",
+              "palabra": 6
+            }
+          ]
         },
         {
           "id": "f2",
-          "texto": "On the night before Thanksgiving, nineteen seventy-one, a passenger boards a Northwest Orient jet in Portland, Oregon. Hours later, the plane lands in Reno, Nevada, without him. The ransom is gone, too."
+          "escena": "c0-noche",
+          "texto": "On the night before Thanksgiving, nineteen seventy-one, a passenger boards a Northwest Orient jet in Portland, Oregon. Hours later, the plane lands in Reno, Nevada, without him. The ransom is gone, too.",
+          "cortes": [
+            {
+              "escena": "c0-oregon",
+              "palabra": 9
+            },
+            {
+              "escena": "c0-nada",
+              "palabra": 24
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "It plays like a getaway mission. Except it was real, and the FBI never found him."
+          "escena": "c0-mision",
+          "texto": "It plays like a getaway mission. Except it was real, and the FBI never found him.",
+          "cortes": [
+            {
+              "escena": "c0-real",
+              "palabra": 6
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "Five years in, agents have looked at more than eight hundred suspects. Forty-five years after the hijacking, in July twenty sixteen, the FBI stops actively investigating, and the case is still unsolved."
+          "escena": "c0-800",
+          "texto": "Five years in, agents have looked at more than eight hundred suspects. Forty-five years after the hijacking, in July twenty sixteen, the FBI stops actively investigating, and the case is still unsolved.",
+          "cortes": [
+            {
+              "escena": "c0-tiempo",
+              "palabra": 12
+            },
+            {
+              "escena": "c0-unsolved",
+              "palabra": 25
+            }
+          ]
         },
         {
           "id": "f5",
-          "texto": "So here is the question. How does a man vanish from a jet, in the dark, with an entire country looking for him?"
+          "escena": "c0-pregunta",
+          "texto": "So here is the question. How does a man vanish from a jet, in the dark, with an entire country looking for him?",
+          "cortes": [
+            {
+              "escena": "c0-pais",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f5b",
+          "escena": "c0-prensa",
           "texto": "And when the search finally ends, it ends not with an arrest, but with a press release."
         },
         {
           "id": "f6",
-          "texto": "And here is the twist. Nine years later, a boy on a riverbank finds the first real clue since the jump. Stay to the end, because that clue answers very little."
+          "escena": "c0-giro",
+          "texto": "And here is the twist. Nine years later, a boy on a riverbank finds the first real clue since the jump. Stay to the end, because that clue answers very little.",
+          "cortes": [
+            {
+              "escena": "c0-nino",
+              "palabra": 8
+            },
+            {
+              "escena": "c0-poco",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f6b",
+          "escena": "c0-nombre",
           "texto": "Remember the name on that ticket, because it is not the one you know."
         },
         {
           "id": "f7",
+          "escena": "c0-miercoles",
           "texto": "Let's go back to that Wednesday at the airport."
         }
       ]
@@ -366,45 +656,425 @@
       "id": "c1",
       "titulo": "The Flight",
       "sub": "Portland, Oregon · November 24, 1971",
-      "escenas": {},
+      "escenas": {
+        "c1-fecha": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "WEDNESDAY,",
+              "NOVEMBER 24"
+            ],
+            "resalta": 1,
+            "insignia": "THE DAY BEFORE THANKSGIVING",
+            "calendario": {
+              "arriba": "NOV",
+              "numero": "24",
+              "abajo": "1971",
+              "lado": "derecha",
+              "palabra": "twenty-fourth,"
+            }
+          }
+        },
+        "c1-viajeros": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "nombre": "Holiday traveler",
+              "rol": "Heading home",
+              "piel": "#d9a77e",
+              "pelo": "#3a2a20",
+              "ropa": "#7a4a3a",
+              "detalle": "#d9a032",
+              "peinado": "corto",
+              "expresion": "sonrisa"
+            },
+            "derecha": {
+              "nombre": "Holiday traveler",
+              "rol": "Heading home",
+              "piel": "#e0b48f",
+              "pelo": "#5a3a22",
+              "ropa": "#3d6a5a",
+              "detalle": "#d9a032",
+              "peinado": "recogido",
+              "expresion": "sonrisa"
+            }
+          }
+        },
+        "c1-vuelo": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -122.4,
+                  46.5
+                ],
+                "ancho": 6
+              }
+            ],
+            "ruta": {
+              "puntos": [
+                [
+                  -122.597,
+                  45.589
+                ],
+                [
+                  -122.309,
+                  47.449
+                ]
+              ],
+              "estilo": "aerea",
+              "movil": "avion",
+              "palabra": "short",
+              "hasta": "Seattle"
+            },
+            "lugares": [
+              {
+                "texto": "Portland, OR",
+                "lugar": [
+                  -122.597,
+                  45.589
+                ],
+                "tipo": "origen",
+                "palabra": "Portland,"
+              },
+              {
+                "texto": "Seattle, WA",
+                "lugar": [
+                  -122.309,
+                  47.449
+                ],
+                "tipo": "destino",
+                "palabra": "Seattle"
+              }
+            ],
+            "panel": {
+              "titulo": "Northwest Orient",
+              "filas": [
+                {
+                  "etiqueta": "Flight",
+                  "valor": "305",
+                  "palabra": "305"
+                }
+              ]
+            }
+          }
+        },
+        "c1-rutina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "A ROUTINE FLIGHT:",
+              "A SHORT TRIP"
+            ],
+            "resalta": 1,
+            "insignia": "NORTHWEST ORIENT"
+          }
+        },
+        "c1-tripulacion": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "piloto",
+              "rol": "Northwest Orient crew"
+            },
+            "derecha": {
+              "personaje": "azafata",
+              "rol": "Northwest Orient crew"
+            }
+          }
+        },
+        "c1-boeing": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 727,
+            "antes": "Boeing",
+            "rotulo": "Three engines. A stairway in the tail."
+          }
+        },
+        "c1-detalle": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "REMEMBER",
+              "THAT DETAIL"
+            ],
+            "resalta": 1,
+            "insignia": "THE STAIRWAY IN THE TAIL"
+          }
+        },
+        "c1-treinta": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 36,
+            "unidad": "passengers",
+            "rotulo": "Aboard Flight 305"
+          }
+        },
+        "c1-reglas": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "EVERY PASSENGER,",
+              "EVERY BAG,",
+              "SCREENED?"
+            ],
+            "resalta": 2,
+            "calendario": {
+              "arriba": "MORE THAN",
+              "numero": "1",
+              "abajo": "YEAR AWAY",
+              "lado": "derecha",
+              "palabra": "year"
+            }
+          }
+        },
+        "c1-pregunta": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "?",
+            "rotulo": "What was the FBI's first problem?"
+          }
+        },
+        "c1-problemas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "The FBI's first problem",
+            "fichas": [
+              {
+                "texto": "CATCHING HIM",
+                "dibujo": "balanza",
+                "palabra": "catching"
+              },
+              {
+                "texto": "WHO HE WAS",
+                "dibujo": "documento",
+                "palabra": "figuring"
+              }
+            ]
+          }
+        },
+        "c1-ultima-fila": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "pasajero",
+            "gafas": "oscuras",
+            "corbata": "#0c0c10",
+            "nombre": "The passenger",
+            "anios": "1971",
+            "rol": "Leaves no trace"
+          }
+        },
+        "c1-efectivo": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "CASH",
+            "rotulo": "A one-way ticket to Seattle",
+            "dibujo": "moneda"
+          }
+        },
+        "c1-boleto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE NAME ON",
+              "THAT TICKET:",
+              "DAN COOPER"
+            ],
+            "resalta": 2,
+            "dibujo": "documento",
+            "lado_dibujo": "derecha",
+            "palabra_dibujo": "ticket"
+          }
+        },
+        "c1-firma": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "pasajero",
+            "gafas": "oscuras",
+            "corbata": "#0c0c10",
+            "nombre": "The passenger",
+            "pose": "firmar",
+            "anios": "1971",
+            "rol": "Signs the ticket, then waits",
+            "palabra_rol": "signs"
+          }
+        },
+        "c1-lista": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "ONE MORE NAME",
+            "rotulo": "on the passenger list",
+            "dibujo": "documento"
+          }
+        },
+        "c1-testigos": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "WITNESSES SAW",
+              "A MAN IN HIS",
+              "MID-FORTIES"
+            ],
+            "resalta": 2
+          }
+        },
+        "c1-ropa": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "pasajero",
+            "gafas": "oscuras",
+            "corbata": "#0c0c10",
+            "nombre": "The passenger",
+            "pose": "neutral",
+            "anios": "mid-40s",
+            "rol": "Dark suit, white shirt, thin black tie"
+          }
+        },
+        "c1-objetivo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE TARGET",
+              "NOT A BANK.",
+              "NOT A VAULT."
+            ],
+            "resalta": 2
+          }
+        },
+        "c1-ordinario": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "ORDINARY",
+            "rotulo": "A flight in a holiday week",
+            "dibujo": "calendario"
+          }
+        },
+        "c1-callado": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "pasajero",
+            "gafas": "oscuras",
+            "corbata": "#0c0c10",
+            "nombre": "The passenger",
+            "anios": "1971",
+            "rol": "A quiet man in the last row"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f8",
-          "texto": "It is Wednesday, November twenty-fourth, nineteen seventy-one, the day before Thanksgiving. Airports are full of people heading home, and Northwest Orient Flight 305 is a short hop from Portland, Oregon, to Seattle."
+          "escena": "c1-fecha",
+          "texto": "It is Wednesday, November twenty-fourth, nineteen seventy-one, the day before Thanksgiving. Airports are full of people heading home, and Northwest Orient Flight 305 is a short hop from Portland, Oregon, to Seattle.",
+          "cortes": [
+            {
+              "escena": "c1-viajeros",
+              "palabra": 11
+            },
+            {
+              "escena": "c1-vuelo",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f8b",
-          "texto": "The airline is Northwest Orient, and the flight is routine: a short trip, a crew of six, and a holiday waiting at the other end."
+          "escena": "c1-rutina",
+          "texto": "The airline is Northwest Orient, and the flight is routine: a short trip, a crew of six, and a holiday waiting at the other end.",
+          "cortes": [
+            {
+              "escena": "c1-tripulacion",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f9",
-          "texto": "The plane is a Boeing 727, a three-engine jet with a stairway built into its tail. Remember that detail, because the whole story turns on it."
+          "escena": "c1-boeing",
+          "texto": "The plane is a Boeing 727, a three-engine jet with a stairway built into its tail. Remember that detail, because the whole story turns on it.",
+          "cortes": [
+            {
+              "escena": "c1-detalle",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f10",
-          "texto": "Aboard are thirty-six passengers. This is nineteen seventy-one, and the rule that every passenger and every carry-on bag must be screened is still more than a year away."
+          "escena": "c1-treinta",
+          "texto": "Aboard are thirty-six passengers. This is nineteen seventy-one, and the rule that every passenger and every carry-on bag must be screened is still more than a year away.",
+          "cortes": [
+            {
+              "escena": "c1-reglas",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f11",
+          "escena": "c1-pregunta",
           "texto": "Quick question before we go on: what do you think was the FBI's first problem, catching him, or figuring out who he even was? Hold that thought.",
+          "cortes": [
+            {
+              "escena": "c1-problemas",
+              "palabra": 15
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f12",
-          "texto": "Because the man in the last row leaves almost no trace. He pays cash for a one-way ticket to Seattle, a twenty-dollar fare, and the name on that ticket reads Dan Cooper."
+          "escena": "c1-ultima-fila",
+          "texto": "Because the man in the last row leaves almost no trace. He pays cash for a one-way ticket to Seattle, a twenty-dollar fare, and the name on that ticket reads Dan Cooper.",
+          "cortes": [
+            {
+              "escena": "c1-efectivo",
+              "palabra": 11
+            },
+            {
+              "escena": "c1-boleto",
+              "palabra": 23
+            }
+          ]
         },
         {
           "id": "f12b",
-          "texto": "He signs the ticket, takes a seat in the last row, and waits. For the airline, he is just one more name on the passenger list."
+          "escena": "c1-firma",
+          "texto": "He signs the ticket, takes a seat in the last row, and waits. For the airline, he is just one more name on the passenger list.",
+          "cortes": [
+            {
+              "escena": "c1-lista",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f13",
-          "texto": "Witnesses will later describe a man in his mid-forties, in a dark business suit, a white shirt, and a thin black tie. Nothing about him stands out."
+          "escena": "c1-testigos",
+          "texto": "Witnesses will later describe a man in his mid-forties, in a dark business suit, a white shirt, and a thin black tie. Nothing about him stands out.",
+          "cortes": [
+            {
+              "escena": "c1-ropa",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f14",
-          "texto": "So this is the target: not a bank, not a vault, but an ordinary flight in an ordinary holiday week, with a quiet man in the last row, and nothing to suggest it will be remembered for fifty years."
+          "escena": "c1-objetivo",
+          "texto": "So this is the target: not a bank, not a vault, but an ordinary flight in an ordinary holiday week, with a quiet man in the last row, and nothing to suggest it will be remembered for fifty years.",
+          "cortes": [
+            {
+              "escena": "c1-ordinario",
+              "palabra": 11
+            },
+            {
+              "escena": "c1-callado",
+              "palabra": 20
+            }
+          ]
         }
       ]
     },
@@ -412,37 +1082,388 @@
       "id": "c2",
       "titulo": "The Name",
       "sub": "Portland to Seattle · November 24, 1971",
-      "escenas": {},
+      "escenas": {
+        "c2-nota-entra": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "pasajero",
+              "gafas": "oscuras",
+              "corbata": "#0c0c10",
+              "nombre": "The passenger",
+              "rol": "Hands over a note"
+            },
+            "derecha": {
+              "personaje": "azafata",
+              "nombre": "The flight attendant",
+              "rol": "Flight 305 crew"
+            }
+          }
+        },
+        "c2-nota": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE NOTE SAYS",
+              "HE HAS A BOMB"
+            ],
+            "resalta": 1,
+            "insignia": "ACCORDING TO THE FBI",
+            "dibujo": "documento",
+            "lado_dibujo": "derecha"
+          }
+        },
+        "c2-tripulacion": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "azafata",
+            "nombre": "The flight attendant",
+            "anios": "1971",
+            "rol": "The crew treats it as real",
+            "palabra_rol": "treats"
+          }
+        },
+        "c2-sienta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "SHE SITS",
+              "BESIDE HIM"
+            ],
+            "resalta": 1
+          }
+        },
+        "c2-aun": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -122.4,
+                  46.5
+                ],
+                "ancho": 7
+              }
+            ],
+            "ruta": {
+              "puntos": [
+                [
+                  -122.597,
+                  45.589
+                ],
+                [
+                  -122.309,
+                  47.449
+                ]
+              ],
+              "estilo": "aerea",
+              "movil": "avion",
+              "palabra": "most",
+              "dur": 3
+            },
+            "lugares": [
+              {
+                "texto": "Portland, OR",
+                "lugar": [
+                  -122.597,
+                  45.589
+                ],
+                "tipo": "origen"
+              },
+              {
+                "texto": "Seattle, WA",
+                "lugar": [
+                  -122.309,
+                  47.449
+                ],
+                "tipo": "destino",
+                "palabra": "Seattle"
+              }
+            ]
+          }
+        },
+        "c2-registro": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "ONLY WHAT IS",
+              "ON THE RECORD"
+            ],
+            "resalta": 1
+          }
+        },
+        "c2-exigencias": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "The demands",
+            "barras": false,
+            "cifras": [
+              {
+                "valor": 200000,
+                "moneda": "$",
+                "rotulo": "in twenty-dollar bills",
+                "palabra": "two"
+              },
+              {
+                "valor": 4,
+                "unidad": "parachutes",
+                "rotulo": "delivered in Seattle",
+                "palabra": "four"
+              }
+            ]
+          }
+        },
+        "c2-trato": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "IN RETURN:",
+              "THE PASSENGERS GO"
+            ],
+            "resalta": 1
+          }
+        },
+        "c2-mito": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "His name was D. B. Cooper",
+            "fichas": [
+              {
+                "texto": "MYTH",
+                "dibujo": "derrumbe",
+                "palabra": "Myth"
+              },
+              {
+                "texto": "REALITY",
+                "dibujo": "documento",
+                "palabra": "reality?"
+              }
+            ]
+          }
+        },
+        "c2-veredicto": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "MYTH.",
+              "THE TICKET SAID",
+              "DAN COOPER"
+            ],
+            "resalta": 2
+          }
+        },
+        "c2-error": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "DAN COOPER",
+                "palabra": "wire"
+              },
+              {
+                "texto": "D. B. COOPER",
+                "palabra": "D."
+              },
+              {
+                "texto": "FBI FIXES IT",
+                "palabra": "corrected"
+              }
+            ]
+          }
+        },
+        "c2-quedo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE WRONG NAME",
+              "STUCK"
+            ],
+            "resalta": 1,
+            "insignia": "STILL USED TODAY"
+          }
+        },
+        "c2-sin-nombre": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "pasajero",
+            "gafas": "oscuras",
+            "corbata": "#0c0c10",
+            "nombre": "Dan Cooper",
+            "anios": "NAME UNKNOWN",
+            "rol": "Probably not his real name",
+            "palabra_rol": "probably"
+          }
+        },
+        "c2-tiene": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "ALL THE FBI HAS:",
+              "A DESCRIPTION",
+              "AND A SKETCH"
+            ],
+            "resalta": 2
+          }
+        },
+        "c2-llega": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -122.4,
+                  46.5
+                ],
+                "ancho": 7
+              }
+            ],
+            "ruta": {
+              "puntos": [
+                [
+                  -122.597,
+                  45.589
+                ],
+                [
+                  -122.309,
+                  47.449
+                ]
+              ],
+              "estilo": "aerea",
+              "movil": "avion",
+              "palabra": "plane",
+              "hasta": "Seattle,"
+            },
+            "lugares": [
+              {
+                "texto": "Portland, OR",
+                "lugar": [
+                  -122.597,
+                  45.589
+                ],
+                "tipo": "origen"
+              },
+              {
+                "texto": "Seattle, WA",
+                "lugar": [
+                  -122.309,
+                  47.449
+                ],
+                "tipo": "destino",
+                "palabra": "Seattle,"
+              }
+            ],
+            "panel": {
+              "titulo": "Flight 305",
+              "filas": [
+                {
+                  "etiqueta": "Identity",
+                  "valor": "Unknown",
+                  "palabra": "identity"
+                }
+              ]
+            }
+          }
+        },
+        "c2-reloj": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE WHOLE FLIGHT",
+              "IN HIS HANDS,",
+              "CLOCK RUNNING"
+            ],
+            "resalta": 2,
+            "dibujo": "reloj",
+            "lado_dibujo": "derecha",
+            "palabra_dibujo": "clock"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f15",
-          "texto": "Shortly after takeoff, the man in the last row hands a note to a flight attendant. According to the FBI, it says he has a bomb. The crew treats it as real, and so do the people on the ground."
+          "escena": "c2-nota-entra",
+          "texto": "Shortly after takeoff, the man in the last row hands a note to a flight attendant. According to the FBI, it says he has a bomb. The crew treats it as real, and so do the people on the ground.",
+          "cortes": [
+            {
+              "escena": "c2-nota",
+              "palabra": 16
+            },
+            {
+              "escena": "c2-tripulacion",
+              "palabra": 26
+            }
+          ]
         },
         {
           "id": "f15b",
-          "texto": "He also asks that a flight attendant sit beside him, and she does. For most of the people aboard, this is still an ordinary flight to Seattle."
+          "escena": "c2-sienta",
+          "texto": "He also asks that a flight attendant sit beside him, and she does. For most of the people aboard, this is still an ordinary flight to Seattle.",
+          "cortes": [
+            {
+              "escena": "c2-aun",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f16",
-          "texto": "We will say only what is on the record. He wants two hundred thousand dollars in twenty-dollar bills and four parachutes, delivered when the plane lands in Seattle. In return, he will let the passengers go."
+          "escena": "c2-registro",
+          "texto": "We will say only what is on the record. He wants two hundred thousand dollars in twenty-dollar bills and four parachutes, delivered when the plane lands in Seattle. In return, he will let the passengers go.",
+          "cortes": [
+            {
+              "escena": "c2-exigencias",
+              "palabra": 9
+            },
+            {
+              "escena": "c2-trato",
+              "palabra": 28
+            }
+          ]
         },
         {
           "id": "f17",
+          "escena": "c2-mito",
           "texto": "Myth or reality? His name was D. B. Cooper.",
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f18",
-          "texto": "Myth. The name on the ticket said Dan Cooper. A wire report listed him as D. B. Cooper by mistake, and the FBI corrected it the very next day. But the wrong name stuck, and it is the one the world still uses."
+          "escena": "c2-veredicto",
+          "texto": "Myth. The name on the ticket said Dan Cooper. A wire report listed him as D. B. Cooper by mistake, and the FBI corrected it the very next day. But the wrong name stuck, and it is the one the world still uses.",
+          "cortes": [
+            {
+              "escena": "c2-error",
+              "palabra": 9
+            },
+            {
+              "escena": "c2-quedo",
+              "palabra": 29
+            }
+          ]
         },
         {
           "id": "f19",
-          "texto": "And even Dan Cooper was probably not his real name. Nobody ever proves who he was. All the FBI has is a description and a sketch."
+          "escena": "c2-sin-nombre",
+          "texto": "And even Dan Cooper was probably not his real name. Nobody ever proves who he was. All the FBI has is a description and a sketch.",
+          "cortes": [
+            {
+              "escena": "c2-tiene",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f20",
-          "texto": "So by the time the plane reaches Seattle, a man with no identity has the whole flight in his hands, and the clock is running."
+          "escena": "c2-llega",
+          "texto": "So by the time the plane reaches Seattle, a man with no identity has the whole flight in his hands, and the clock is running.",
+          "cortes": [
+            {
+              "escena": "c2-reloj",
+              "palabra": 13
+            }
+          ]
         }
       ]
     },
@@ -450,35 +1471,348 @@
       "id": "c3",
       "titulo": "The Back Door",
       "sub": "Seattle-Tacoma Airport · November 24, 1971",
-      "escenas": {},
+      "escenas": {
+        "c3-seattle": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -122.4,
+                  46.5
+                ],
+                "ancho": 6
+              }
+            ],
+            "ruta": {
+              "puntos": [
+                [
+                  -122.6,
+                  45.59
+                ],
+                [
+                  -122.31,
+                  47.45
+                ]
+              ],
+              "estilo": "aerea",
+              "movil": "avion",
+              "palabra": "lands",
+              "hasta": "waits."
+            },
+            "lugares": [
+              {
+                "texto": "Portland",
+                "lugar": [
+                  -122.6,
+                  45.59
+                ],
+                "tipo": "origen"
+              },
+              {
+                "texto": "Seattle-Tacoma",
+                "lugar": [
+                  -122.31,
+                  47.45
+                ],
+                "tipo": "destino",
+                "palabra": "Seattle,"
+              }
+            ],
+            "panel": {
+              "titulo": "Seattle-Tacoma",
+              "filas": [
+                {
+                  "etiqueta": "The jet",
+                  "valor": "Waiting",
+                  "palabra": "waits."
+                },
+                {
+                  "etiqueta": "On the ground",
+                  "valor": "FBI, airline",
+                  "palabra": "FBI"
+                }
+              ]
+            }
+          }
+        },
+        "c3-money": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "The money",
+                "palabra": "money"
+              },
+              {
+                "texto": "Serial No.",
+                "palabra": "numbers"
+              },
+              {
+                "texto": "Microfilm",
+                "palabra": "recorded"
+              }
+            ]
+          }
+        },
+        "c3-nine": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 9,
+            "unidad": "years",
+            "rotulo": "from now, on a riverbank",
+            "dibujo": "calendario"
+          }
+        },
+        "c3-pass": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "The passengers",
+              "walk off"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Passengers",
+              "numero": "36",
+              "abajo": "released",
+              "lado": "derecha",
+              "palabra": "thirty-six"
+            }
+          }
+        },
+        "c3-chutes": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "The parachutes",
+            "cifras": [
+              {
+                "valor": 4,
+                "unidad": "delivered",
+                "rotulo": "Parachutes arrive",
+                "palabra": "Four"
+              },
+              {
+                "valor": 1,
+                "unidad": "unusable",
+                "rotulo": "Could not be used",
+                "palabra": "one",
+                "resalta": true
+              }
+            ],
+            "barras": false
+          }
+        },
+        "c3-unknown": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Real or not?",
+              "No way to know"
+            ],
+            "todo_al_inicio": true,
+            "resalta": 1,
+            "dibujo": "balanza",
+            "palabra_dibujo": "know"
+          }
+        },
+        "c3-captain": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "piloto",
+            "anios": "Flight 305",
+            "rol": "Treated the threat as real"
+          }
+        },
+        "c3-unseen": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "The one part",
+              "nobody saw"
+            ],
+            "resalta": 1,
+            "insignia": "Seattle-Tacoma Airport"
+          }
+        },
+        "c3-handful": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "azafata",
+              "rol": "Crew still aboard"
+            },
+            "derecha": {
+              "personaje": "piloto",
+              "rol": "Crew still aboard"
+            }
+          }
+        },
+        "c3-takeoff": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -119.5,
+                  43.5
+                ],
+                "ancho": 22
+              },
+              {
+                "centro": [
+                  -111,
+                  33.5
+                ],
+                "ancho": 70,
+                "palabra": "Mexico."
+              }
+            ],
+            "ruta": {
+              "puntos": [
+                [
+                  -122.31,
+                  47.45
+                ],
+                [
+                  -99.13,
+                  19.43
+                ]
+              ],
+              "estilo": "discontinua",
+              "movil": "ninguno",
+              "palabra": "orders",
+              "hasta": "Mexico."
+            },
+            "lugares": [
+              {
+                "texto": "Seattle-Tacoma",
+                "lugar": [
+                  -122.31,
+                  47.45
+                ],
+                "tipo": "origen"
+              },
+              {
+                "texto": "Mexico City (ordered)",
+                "lugar": [
+                  -99.13,
+                  19.43
+                ],
+                "tipo": "destino",
+                "palabra": "Mexico."
+              }
+            ],
+            "panel": {
+              "titulo": "His demand",
+              "filas": [
+                {
+                  "etiqueta": "Head for",
+                  "valor": "Mexico City",
+                  "palabra": "Mexico."
+                }
+              ]
+            }
+          }
+        },
+        "c3-tail": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Northwest Orient Airlines Boeing 727-251 N274US at Fort Lauderdale Int'l Airport, 31 January 1970.jpg",
+            "pie": "Northwest Orient 727, 1970 (not the hijacked jet)",
+            "insignia": "Boeing 727",
+            "titulo": "A stairway in its tail",
+            "texto": "In 1971, a feature, not a flaw",
+            "marca": {
+              "x": 0.2,
+              "y": 0.43,
+              "r": 0.12,
+              "palabra": "tail"
+            },
+            "palabras": {
+              "foto": "Boeing",
+              "titulo": "stairway",
+              "texto": "stairway"
+            }
+          }
+        },
+        "c3-door": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "The most famous",
+              "back door in",
+              "aviation history"
+            ],
+            "resalta": 2
+          }
+        }
+      },
       "frases": [
         {
           "id": "f21",
-          "texto": "In Seattle, the jet lands and waits. While the airline and the FBI work to meet his demands, the money is gathered, and before it is handed over, the serial numbers of the bills are recorded on microfilm."
+          "escena": "c3-seattle",
+          "texto": "In Seattle, the jet lands and waits. While the airline and the FBI work to meet his demands, the money is gathered, and before it is handed over, the serial numbers of the bills are recorded on microfilm.",
+          "cortes": [
+            {
+              "escena": "c3-money",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f22",
+          "escena": "c3-nine",
           "texto": "Keep that detail in mind. It will matter nine years from now, on a riverbank."
         },
         {
           "id": "f23",
-          "texto": "Then the thirty-six passengers walk off the plane. A few crew members stay on board. Four parachutes arrive, and investigators later said that one of them could not actually be used, and doubted he knew."
+          "escena": "c3-pass",
+          "texto": "Then the thirty-six passengers walk off the plane. A few crew members stay on board. Four parachutes arrive, and investigators later said that one of them could not actually be used, and doubted he knew.",
+          "cortes": [
+            {
+              "escena": "c3-chutes",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f23b",
-          "texto": "For the people on the ground, there is no way to know whether the threat is real, so they treat it as real. Every decision is made with that in mind."
+          "escena": "c3-unknown",
+          "texto": "For the people on the ground, there is no way to know whether the threat is real, so they treat it as real. Every decision is made with that in mind.",
+          "cortes": [
+            {
+              "escena": "c3-captain",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f24",
-          "texto": "The jet is refueled, and the stage is set for the one part of the story that nobody saw. It takes off again, with only a handful of people aboard."
+          "escena": "c3-unseen",
+          "texto": "The jet is refueled, and the stage is set for the one part of the story that nobody saw. It takes off again, with only a handful of people aboard.",
+          "cortes": [
+            {
+              "escena": "c3-handful",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f25",
+          "escena": "c3-takeoff",
           "texto": "He orders the crew to head for Mexico. But what matters is not where the plane is going. It is what is at the very back of it."
         },
         {
           "id": "f26",
-          "texto": "A Boeing 727 has a stairway in its tail. In nineteen seventy-one, that is a feature, not a flaw. In a few minutes, it becomes the most famous back door in aviation history."
+          "escena": "c3-tail",
+          "texto": "A Boeing 727 has a stairway in its tail. In nineteen seventy-one, that is a feature, not a flaw. In a few minutes, it becomes the most famous back door in aviation history.",
+          "cortes": [
+            {
+              "escena": "c3-door",
+              "palabra": 19
+            }
+          ]
         }
       ]
     },
@@ -486,39 +1820,405 @@
       "id": "c4",
       "titulo": "The Jump",
       "sub": "Southwest Washington · about 8 p.m.",
-      "escenas": {},
+      "escenas": {
+        "c4-route": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -121.2,
+                  43.5
+                ],
+                "ancho": 26
+              }
+            ],
+            "ruta": {
+              "puntos": [
+                [
+                  -122.31,
+                  47.45
+                ],
+                [
+                  -119.77,
+                  39.53
+                ]
+              ],
+              "estilo": "aerea",
+              "movil": "avion",
+              "palabra": "leaves",
+              "hasta": "south."
+            },
+            "lugares": [
+              {
+                "texto": "Seattle",
+                "lugar": [
+                  -122.31,
+                  47.45
+                ],
+                "tipo": "origen",
+                "lado": "derecha"
+              },
+              {
+                "texto": "Reno, Nevada",
+                "lugar": [
+                  -119.77,
+                  39.53
+                ],
+                "tipo": "destino",
+                "palabra": "south."
+              }
+            ]
+          }
+        },
+        "c4-eight": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "A little after 8",
+              "he leaves the jet"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "eight",
+            "insignia": "According to the FBI"
+          }
+        },
+        "c4-evidence": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Flight path",
+                "palabra": "flight"
+              },
+              {
+                "texto": "Timing",
+                "palabra": "timing,"
+              },
+              {
+                "texto": "Weather",
+                "palabra": "weather"
+              }
+            ]
+          }
+        },
+        "c4-search": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "pasajero",
+            "gafas": "oscuras",
+            "corbata": "#0a0a0a",
+            "expresion": "serio",
+            "anios": "Dan Cooper",
+            "rol": "Search area: uncertain for decades"
+          }
+        },
+        "c4-unseen": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No one on board",
+              "sees what happens"
+            ],
+            "resalta": 1,
+            "insignia": "Dark, cloudy night · SW Washington"
+          }
+        },
+        "c4-ring": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -122.3,
+                  46.3
+                ],
+                "ancho": 5.5
+              }
+            ],
+            "ruta": {
+              "puntos": [
+                [
+                  -121.55,
+                  46.3
+                ],
+                [
+                  -121.65,
+                  46.65
+                ],
+                [
+                  -122,
+                  46.78
+                ],
+                [
+                  -122.45,
+                  46.75
+                ],
+                [
+                  -122.8,
+                  46.55
+                ],
+                [
+                  -122.95,
+                  46.25
+                ],
+                [
+                  -122.85,
+                  45.95
+                ],
+                [
+                  -122.5,
+                  45.82
+                ],
+                [
+                  -122.1,
+                  45.85
+                ],
+                [
+                  -121.75,
+                  46
+                ],
+                [
+                  -121.55,
+                  46.3
+                ]
+              ],
+              "estilo": "discontinua",
+              "movil": "ninguno",
+              "palabra": "southwest",
+              "hasta": "River."
+            },
+            "lugares": [
+              {
+                "texto": "Columbia River",
+                "lugar": [
+                  -122.75,
+                  45.62
+                ],
+                "tipo": "punto",
+                "palabra": "Columbia"
+              }
+            ],
+            "panel": {
+              "titulo": "Search area",
+              "filas": [
+                {
+                  "etiqueta": "Where",
+                  "valor": "SW Washington",
+                  "palabra": "southwest"
+                },
+                {
+                  "etiqueta": "Exact spot",
+                  "valor": "Unknown",
+                  "palabra": "Columbia"
+                }
+              ]
+            }
+          }
+        },
+        "c4-landed": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Flight 305 · Nov. 24, 1971, evening",
+            "actual": 2,
+            "palabra_actual": "Reno,",
+            "hitos": [
+              {
+                "anio": "Before 8",
+                "texto": "The jet leaves Seattle"
+              },
+              {
+                "anio": "After 8",
+                "texto": "The man leaves the plane"
+              },
+              {
+                "anio": "Hrs later",
+                "texto": "The 727 lands in Reno"
+              }
+            ]
+          }
+        },
+        "c4-cabin": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "agente",
+            "sombrero": "ninguno",
+            "anios": "Reno, Nevada",
+            "rol": "He is not there"
+          }
+        },
+        "c4-wire": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "The morning after",
+            "fichas": [
+              {
+                "texto": "Man and money gone",
+                "dibujo": "moneda",
+                "palabra": "gone,"
+              },
+              {
+                "texto": "Wire reports",
+                "dibujo": "documento",
+                "palabra": "Wire"
+              },
+              {
+                "texto": "Across the country",
+                "dibujo": "bandera",
+                "palabra": "country"
+              },
+              {
+                "texto": "A manhunt begins",
+                "dibujo": "reloj",
+                "palabra": "manhunt",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-legend": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "The part the",
+              "legend skips"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c4-quote": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "agente",
+            "sombrero": "ninguno",
+            "expresion": "serio",
+            "texto": "A dangerous proposition for a seasoned pro, which evidence suggests Cooper was not",
+            "autor": "The FBI",
+            "fuente": "UPI, July 2016 (FBI statement)",
+            "rol": "FBI statement, 2016"
+          }
+        },
+        "c4-norjak": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Case file:",
+              "NORJAK"
+            ],
+            "resalta": 1,
+            "insignia": "Short for Northwest hijacking",
+            "calendario": {
+              "arriba": "Open for",
+              "numero": "45",
+              "abajo": "years",
+              "lado": "derecha",
+              "palabra": "forty-five"
+            }
+          }
+        },
+        "c4-survive": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "pasajero",
+            "gafas": "oscuras",
+            "corbata": "#0a0a0a",
+            "expresion": "serio",
+            "anios": "The first theory",
+            "rol": "He did not survive the jump",
+            "palabra_rol": "survive"
+          }
+        },
+        "c4-never": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "No body.",
+              "No parachute.",
+              "No clothing."
+            ],
+            "resalta": 2,
+            "insignia": "Where the case turns strange"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f27",
-          "texto": "The jet leaves Seattle a little before eight o'clock, flying south. According to the FBI, a little after eight, somewhere between Seattle and Reno, the man leaves the plane from the back."
+          "escena": "c4-route",
+          "texto": "The jet leaves Seattle a little before eight o'clock, flying south. According to the FBI, a little after eight, somewhere between Seattle and Reno, the man leaves the plane from the back.",
+          "cortes": [
+            {
+              "escena": "c4-eight",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f27b",
-          "texto": "To narrow down where he landed, investigators have only the flight path, the timing, and the weather that night. That is not much, and it will keep the search area uncertain for decades."
+          "escena": "c4-evidence",
+          "texto": "To narrow down where he landed, investigators have only the flight path, the timing, and the weather that night. That is not much, and it will keep the search area uncertain for decades.",
+          "cortes": [
+            {
+              "escena": "c4-search",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f28",
-          "texto": "What happens next, no one on board actually sees. Outside, it is a dark, cloudy night over the forests, hills, and lakes of southwest Washington, north of the Columbia River."
+          "escena": "c4-unseen",
+          "texto": "What happens next, no one on board actually sees. Outside, it is a dark, cloudy night over the forests, hills, and lakes of southwest Washington, north of the Columbia River.",
+          "cortes": [
+            {
+              "escena": "c4-ring",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f29",
-          "texto": "A few hours later, the 727 lands in Reno, Nevada. Agents board and search the cabin. He is not there."
+          "escena": "c4-landed",
+          "texto": "A few hours later, the 727 lands in Reno, Nevada. Agents board and search the cabin. He is not there.",
+          "cortes": [
+            {
+              "escena": "c4-cabin",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f30",
+          "escena": "c4-wire",
           "texto": "The man is gone, and so is the money. Wire reports carry the story across the country the next morning, and a manhunt begins."
         },
         {
           "id": "f31",
-          "texto": "Here is the part the legend skips. The FBI later calls the jump a dangerous proposition for a seasoned pro, and says the evidence suggests Cooper was not one."
+          "escena": "c4-legend",
+          "texto": "Here is the part the legend skips. The FBI later calls the jump a dangerous proposition for a seasoned pro, and says the evidence suggests Cooper was not one.",
+          "cortes": [
+            {
+              "escena": "c4-quote",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f31b",
+          "escena": "c4-norjak",
           "texto": "Agents open a case file, code-named Norjak, short for Northwest hijacking. It will stay open for forty-five years."
         },
         {
           "id": "f32",
-          "texto": "So the first theory is simple: he did not survive. But in all the years that follow, no body, no parachute, and no clothing are ever found. And that is where the case turns strange."
+          "escena": "c4-survive",
+          "texto": "So the first theory is simple: he did not survive. But in all the years that follow, no body, no parachute, and no clothing are ever found. And that is where the case turns strange.",
+          "cortes": [
+            {
+              "escena": "c4-never",
+              "palabra": 17
+            }
+          ]
         }
       ]
     },
@@ -526,42 +2226,387 @@
       "id": "c5",
       "titulo": "The Hunt",
       "sub": "Southwest Washington · 1971 to 1976",
-      "escenas": {},
+      "escenas": {
+        "c5-zone": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -122.4,
+                  46.45
+                ],
+                "ancho": 5.5
+              }
+            ],
+            "ruta": {
+              "puntos": [
+                [
+                  -121.7,
+                  46.4
+                ],
+                [
+                  -121.85,
+                  46.7
+                ],
+                [
+                  -122.3,
+                  46.85
+                ],
+                [
+                  -122.8,
+                  46.7
+                ],
+                [
+                  -122.95,
+                  46.3
+                ],
+                [
+                  -122.75,
+                  45.95
+                ],
+                [
+                  -122.3,
+                  45.9
+                ],
+                [
+                  -121.9,
+                  46.05
+                ],
+                [
+                  -121.7,
+                  46.4
+                ]
+              ],
+              "estilo": "discontinua",
+              "movil": "ninguno",
+              "palabra": "search",
+              "hasta": "path."
+            },
+            "panel": {
+              "titulo": "Search area",
+              "filas": [
+                {
+                  "etiqueta": "Where",
+                  "valor": "SW Washington",
+                  "palabra": "forests"
+                },
+                {
+                  "etiqueta": "Terrain",
+                  "valor": "Forests, lakes",
+                  "palabra": "lakes"
+                }
+              ]
+            }
+          }
+        },
+        "c5-ground": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "agente",
+              "nombre": "FBI agents",
+              "rol": "Spring 1972",
+              "sombrero": "ninguno"
+            },
+            "derecha": {
+              "nombre": "Army soldiers",
+              "rol": "From Fort Lewis",
+              "piel": "#d1a27a",
+              "pelo": "#2a1d16",
+              "ropa": "#4b5320",
+              "detalle": "#c9c9a0",
+              "peinado": "corto",
+              "expresion": "serio",
+              "cuello": "ninguno"
+            }
+          }
+        },
+        "c5-merwin": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -122.4,
+                  46
+                ],
+                "ancho": 4.6
+              }
+            ],
+            "lugares": [
+              {
+                "texto": "Lake Merwin",
+                "lugar": [
+                  -122.55,
+                  45.96
+                ],
+                "tipo": "punto",
+                "palabra": "Merwin,"
+              },
+              {
+                "texto": "Lewis River",
+                "lugar": [
+                  -122.68,
+                  45.89
+                ],
+                "tipo": "punto",
+                "palabra": "Lewis",
+                "lado": "abajo"
+              }
+            ],
+            "panel": {
+              "titulo": "Early theory",
+              "filas": [
+                {
+                  "etiqueta": "Where",
+                  "valor": "Lake Merwin",
+                  "palabra": "Merwin,"
+                },
+                {
+                  "etiqueta": "Searched by",
+                  "valor": "Divers, sub",
+                  "palabra": "Divers,"
+                }
+              ]
+            }
+          }
+        },
+        "c5-nothing": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "NO PARACHUTE.",
+              "NO BODY.",
+              "NO TRACE OF MONEY."
+            ],
+            "resalta": 2,
+            "insignia": "THEY FIND NOTHING"
+          }
+        },
+        "c5-tips": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Tips",
+                "palabra": "tips,"
+              },
+              {
+                "texto": "Confessions",
+                "palabra": "confessions,"
+              },
+              {
+                "texto": "Theories",
+                "palabra": "theories"
+              }
+            ]
+          }
+        },
+        "c5-howmany": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "HOW MANY",
+              "SUSPECTS?"
+            ],
+            "resalta": 1,
+            "insignia": "THE FBI'S FIRST FIVE YEARS",
+            "calendario": {
+              "arriba": "FIRST",
+              "numero": "5",
+              "abajo": "YEARS",
+              "lado": "derecha",
+              "palabra": "five"
+            }
+          }
+        },
+        "c5-guess": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "50? 200?",
+            "rotulo": "Take a guess"
+          }
+        },
+        "c5-eight": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 800,
+            "antes": "more than",
+            "rotulo": "suspects · two dozen under consideration",
+            "palabra": "eight",
+            "palabra_rotulo": "dozen"
+          }
+        },
+        "c5-noname": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "We will not name a single one",
+            "fichas": [
+              {
+                "texto": "Some were ruled out",
+                "dibujo": "documento",
+                "palabra": "ruled"
+              },
+              {
+                "texto": "None ever proven",
+                "dibujo": "balanza",
+                "palabra": "none",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-evidence": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "A NAME IN THE NEWS",
+              "IS NOT EVIDENCE"
+            ],
+            "resalta": 1
+          }
+        },
+        "c5-cold": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "The trail goes cold",
+            "actual": 2,
+            "palabra_actual": "nineteen",
+            "hitos": [
+              {
+                "anio": "1971",
+                "texto": "The hijacking",
+                "palabra": "As"
+              },
+              {
+                "anio": "1972",
+                "texto": "Soldiers and divers search",
+                "palabra": "years"
+              },
+              {
+                "anio": "1976",
+                "texto": "A grand jury indicts John Doe",
+                "palabra": "seventy-six,"
+              }
+            ]
+          }
+        },
+        "c5-indict": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "INDICTED:",
+              "JOHN DOE,",
+              "A.K.A. DAN COOPER"
+            ],
+            "resalta": 2,
+            "dibujo": "documento",
+            "lado_dibujo": "derecha",
+            "palabra_dibujo": "indicts",
+            "insignia": "FEDERAL GRAND JURY · PORTLAND"
+          }
+        },
+        "c5-noname-man": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "pasajero",
+            "gafas": "oscuras",
+            "corbata": "#0c0c10",
+            "nombre": "John Doe",
+            "anios": "1976",
+            "rol": "An indictment with no real name",
+            "palabra_rol": "indictment"
+          }
+        },
+        "c5-five": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 5,
+            "unidad": "years",
+            "rotulo": "The biggest manhunt of its time"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f33",
-          "texto": "The search starts at once, in the forests and lakes below the flight path. In the spring of nineteen seventy-two, FBI agents and at least two hundred soldiers from Fort Lewis walk the ground, while divers search the water."
+          "escena": "c5-zone",
+          "texto": "The search starts at once, in the forests and lakes below the flight path. In the spring of nineteen seventy-two, FBI agents and at least two hundred soldiers from Fort Lewis walk the ground, while divers search the water.",
+          "cortes": [
+            {
+              "escena": "c5-ground",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f33b",
+          "escena": "c5-merwin",
           "texto": "One early theory puts him in Lake Merwin, a reservoir on the Lewis River. Divers, and even a submarine, search its depths."
         },
         {
           "id": "f34",
-          "texto": "They find nothing. No parachute, no body, no trace of the money. Meanwhile the tips, the confessions, and the amateur theories keep coming."
+          "escena": "c5-nothing",
+          "texto": "They find nothing. No parachute, no body, no trace of the money. Meanwhile the tips, the confessions, and the amateur theories keep coming.",
+          "cortes": [
+            {
+              "escena": "c5-tips",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f35",
+          "escena": "c5-howmany",
           "texto": "Guess before I tell you: how many suspects did the FBI look at in the first five years? Fifty? Two hundred?",
+          "cortes": [
+            {
+              "escena": "c5-guess",
+              "palabra": 18
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f36",
+          "escena": "c5-eight",
           "texto": "More than eight hundred. And about two dozen were still under serious consideration.",
           "interaccion": "revela-cifra"
         },
         {
           "id": "f37",
-          "texto": "We will not name a single one. Some were ruled out, none was ever proven, and a name in the news is not the same thing as evidence."
+          "escena": "c5-noname",
+          "texto": "We will not name a single one. Some were ruled out, none was ever proven, and a name in the news is not the same thing as evidence.",
+          "cortes": [
+            {
+              "escena": "c5-evidence",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f38",
-          "texto": "As the years pass, the trail goes cold. In nineteen seventy-six, just before the five-year statute of limitations runs out, a federal grand jury in Portland indicts John Doe, also known as Dan Cooper."
+          "escena": "c5-cold",
+          "texto": "As the years pass, the trail goes cold. In nineteen seventy-six, just before the five-year statute of limitations runs out, a federal grand jury in Portland indicts John Doe, also known as Dan Cooper.",
+          "cortes": [
+            {
+              "escena": "c5-indict",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f39",
-          "texto": "An indictment with no real name on it. That is how far the biggest manhunt of its time has gotten in five years."
+          "escena": "c5-noname-man",
+          "texto": "An indictment with no real name on it. That is how far the biggest manhunt of its time has gotten in five years.",
+          "cortes": [
+            {
+              "escena": "c5-five",
+              "palabra": 13
+            }
+          ]
         }
       ]
     },
@@ -569,67 +2614,593 @@
       "id": "c6",
       "titulo": "The Riverbank",
       "sub": "Columbia River, Washington · 1980 to 2016",
-      "escenas": {},
+      "escenas": {
+        "c6-date": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THEN, FEBRUARY",
+              "TENTH, 1980"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "FEB",
+              "numero": "10",
+              "abajo": "1980",
+              "lado": "derecha",
+              "palabra": "tenth,"
+            }
+          }
+        },
+        "c6-boy": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "nino",
+            "nombre": "Brian Ingram",
+            "anios": "8 years old",
+            "rol": "Smoothing sand for a campfire",
+            "palabra_anios": "eight-year-old",
+            "palabra_rol": "smoothing"
+          }
+        },
+        "c6-tena": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -122.6,
+                  45.85
+                ],
+                "ancho": 3.6
+              }
+            ],
+            "lugares": [
+              {
+                "texto": "Tena Bar",
+                "lugar": [
+                  -122.78,
+                  45.77
+                ],
+                "tipo": "x",
+                "palabra": "Tena",
+                "lado": "izquierda"
+              },
+              {
+                "texto": "Vancouver, WA",
+                "lugar": [
+                  -122.66,
+                  45.64
+                ],
+                "tipo": "punto",
+                "palabra": "Vancouver.",
+                "lado": "derecha"
+              }
+            ],
+            "panel": {
+              "titulo": "Columbia River",
+              "filas": [
+                {
+                  "etiqueta": "Side",
+                  "valor": "Washington",
+                  "palabra": "Washington"
+                },
+                {
+                  "etiqueta": "Found",
+                  "valor": "3 bundles",
+                  "palabra": "three"
+                }
+              ]
+            }
+          }
+        },
+        "c6-serial": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Serial No.",
+                "palabra": "numbers"
+              },
+              {
+                "texto": "Seattle list",
+                "palabra": "list"
+              },
+              {
+                "texto": "Match",
+                "palabra": "match"
+              }
+            ]
+          }
+        },
+        "c6-clue": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE FIRST CLUE",
+              "SINCE THE JUMP"
+            ],
+            "resalta": 1,
+            "insignia": "AGENTS BRING A BACKHOE"
+          }
+        },
+        "c6-bundles": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "What the beach gave back",
+            "fichas": [
+              {
+                "texto": "100 twenties",
+                "dibujo": "moneda",
+                "palabra": "Two"
+              },
+              {
+                "texto": "100 twenties",
+                "dibujo": "moneda",
+                "palabra": "hundred"
+              },
+              {
+                "texto": "90 twenties",
+                "dibujo": "moneda",
+                "palabra": "one"
+              },
+              {
+                "texto": "290 of 10,000 bills",
+                "dibujo": "balanza",
+                "palabra": "bills,",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-out": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 200000,
+            "moneda": "$",
+            "rotulo": "Went out the door",
+            "dibujo": "moneda"
+          }
+        },
+        "c6-howmuch": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "HOW MUCH",
+              "CAME BACK?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c6-back": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 5800,
+            "moneda": "$",
+            "rotulo": "Came back · about 3%",
+            "palabra": "Five",
+            "palabra_rotulo": "thousand"
+          }
+        },
+        "c6-how": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -122.5,
+                  46.05
+                ],
+                "ancho": 4.2
+              }
+            ],
+            "ruta": {
+              "puntos": [
+                [
+                  -122.2,
+                  46.45
+                ],
+                [
+                  -122.45,
+                  46.15
+                ],
+                [
+                  -122.62,
+                  45.95
+                ],
+                [
+                  -122.78,
+                  45.77
+                ]
+              ],
+              "estilo": "discontinua",
+              "movil": "ninguno",
+              "palabra": "how",
+              "hasta": "there."
+            },
+            "lugares": [
+              {
+                "texto": "Tena Bar",
+                "lugar": [
+                  -122.78,
+                  45.77
+                ],
+                "tipo": "x",
+                "palabra": "Columbia,",
+                "lado": "izquierda"
+              }
+            ],
+            "panel": {
+              "titulo": "The money",
+              "filas": [
+                {
+                  "etiqueta": "Found",
+                  "valor": "$5,800",
+                  "palabra": "money"
+                },
+                {
+                  "etiqueta": "Its path",
+                  "valor": "Unknown",
+                  "palabra": "nobody"
+                }
+              ]
+            }
+          }
+        },
+        "c6-questions": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "LAND NEARBY?",
+              "CARRIED BY RIVER?",
+              "SURVIVED AT ALL?"
+            ],
+            "resalta": 2
+          }
+        },
+        "c6-died": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "pasajero",
+            "gafas": "oscuras",
+            "corbata": "#0c0c10",
+            "anios": "Dan Cooper",
+            "rol": "FBI: he may well have died in the jump"
+          }
+        },
+        "c6-nobody": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "NO ONE EVER",
+              "FINDS HIM"
+            ],
+            "resalta": 1,
+            "insignia": "SO NO ONE CAN SAY FOR SURE"
+          }
+        },
+        "c6-years": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "The FBI case",
+            "actual": 3,
+            "palabra_actual": "stops",
+            "hitos": [
+              {
+                "anio": "1971",
+                "texto": "The hijacking"
+              },
+              {
+                "anio": "1976",
+                "texto": "A grand jury indicts John Doe"
+              },
+              {
+                "anio": "1980",
+                "texto": "Ransom bills found"
+              },
+              {
+                "anio": "2016",
+                "texto": "The FBI ends the active search",
+                "palabra": "July"
+              }
+            ]
+          }
+        },
+        "c6-longest": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "agente",
+            "sombrero": "ninguno",
+            "expresion": "serio",
+            "texto": "One of the longest and most exhaustive investigations in its history",
+            "autor": "The FBI",
+            "fuente": "UPI, July 2016 (paraphrased)",
+            "rol": "FBI statement, 2016"
+          }
+        },
+        "c6-priorities": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "RESOURCES GO TO",
+              "OTHER PRIORITIES"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-asking": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "STILL ASKING",
+            "rotulo": "Anyone with real information",
+            "dibujo": "documento"
+          }
+        },
+        "c6-tail": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "AND THE STAIRWAY",
+              "IN THE TAIL?"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-vane": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "1972 · The FAA's order",
+            "fichas": [
+              {
+                "texto": "Boeing 727s",
+                "dibujo": "documento",
+                "palabra": "Boeing"
+              },
+              {
+                "texto": "A spring-loaded blade",
+                "dibujo": "balanza",
+                "palabra": "spring-loaded"
+              },
+              {
+                "texto": "The Cooper vane",
+                "dibujo": "reloj",
+                "palabra": "Cooper",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-door": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE MYSTERY: OPEN.",
+              "THE DOOR: CLOSED."
+            ],
+            "resalta": 1,
+            "insignia": "THE LEGACY NOBODY PLANNED"
+          }
+        },
+        "c6-recap": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Quick recap, in order",
+            "actual": 4,
+            "palabra_actual": "riverbank",
+            "hitos": [
+              {
+                "anio": "1",
+                "texto": "A one-way ticket",
+                "palabra": "one-way"
+              },
+              {
+                "anio": "2",
+                "texto": "A note",
+                "palabra": "note,"
+              },
+              {
+                "anio": "3",
+                "texto": "10,000 twenty-dollar bills",
+                "palabra": "ten"
+              },
+              {
+                "anio": "4",
+                "texto": "A jump in the dark",
+                "palabra": "jump"
+              },
+              {
+                "anio": "5",
+                "texto": "A riverbank, nine years later",
+                "palabra": "riverbank"
+              }
+            ]
+          }
+        },
+        "c6-none": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "NO ARREST.",
+              "NO VERDICT.",
+              "NO BODY."
+            ],
+            "resalta": 2,
+            "insignia": "THE CASE WITH NO ENDING"
+          }
+        },
+        "c6-verdict": {
+          "plantilla": "veredicto",
+          "datos": {
+            "tipo": "unsolved",
+            "lineas": [
+              "MORE THAN 800 SUSPECTS",
+              "FBI ENDS ACTIVE SEARCH · JULY 2016"
+            ],
+            "botin": {
+              "robado": 200000,
+              "recuperado": 5800,
+              "moneda": "$"
+            },
+            "palabra": "question"
+          }
+        },
+        "c6-clue-q": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "WHICH CLUE",
+              "WOULD YOU",
+              "FOLLOW FIRST?"
+            ],
+            "resalta": 2,
+            "insignia": "TELL ME IN THE COMMENTS"
+          }
+        },
+        "c6-subscribe": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "SUBSCRIBE",
+            "rotulo": "Getaway Kings · the next case"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f40",
-          "texto": "Then, on February tenth, nineteen eighty, an eight-year-old boy named Brian Ingram is smoothing sand for a campfire at Tena Bar, on the Washington side of the Columbia River, near Vancouver. He finds three bundles of rotting twenty-dollar bills."
+          "escena": "c6-date",
+          "texto": "Then, on February tenth, nineteen eighty, an eight-year-old boy named Brian Ingram is smoothing sand for a campfire at Tena Bar, on the Washington side of the Columbia River, near Vancouver. He finds three bundles of rotting twenty-dollar bills.",
+          "cortes": [
+            {
+              "escena": "c6-boy",
+              "palabra": 7
+            },
+            {
+              "escena": "c6-tena",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f41",
-          "texto": "The FBI checks the serial numbers against the list recorded that night in Seattle. They match the ransom. It is the first clue since the jump, and agents bring a backhoe to dig up the beach."
+          "escena": "c6-serial",
+          "texto": "The FBI checks the serial numbers against the list recorded that night in Seattle. They match the ransom. It is the first clue since the jump, and agents bring a backhoe to dig up the beach.",
+          "cortes": [
+            {
+              "escena": "c6-clue",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f41b",
+          "escena": "c6-bundles",
           "texto": "Two bundles of a hundred twenties, and one of ninety. Two hundred ninety bills, out of ten thousand."
         },
         {
           "id": "f42",
+          "escena": "c6-out",
           "texto": "Quick question before the verdict: two hundred thousand dollars went out the door. How much do you think ever came back?",
+          "cortes": [
+            {
+              "escena": "c6-howmuch",
+              "palabra": 13
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f43",
+          "escena": "c6-back",
           "texto": "Five thousand eight hundred dollars. About three percent.",
           "interaccion": "revela-cifra"
         },
         {
           "id": "f44",
-          "texto": "And it raises more questions than it answers. The money turns up on the Columbia, and nobody can say for sure how it got there. Did he land nearby? Did the river carry it? Did he survive at all?"
+          "escena": "c6-how",
+          "texto": "And it raises more questions than it answers. The money turns up on the Columbia, and nobody can say for sure how it got there. Did he land nearby? Did the river carry it? Did he survive at all?",
+          "cortes": [
+            {
+              "escena": "c6-questions",
+              "palabra": 25
+            }
+          ]
         },
         {
           "id": "f45",
-          "texto": "The FBI says he may well have died in the jump. But no one ever finds him, so no one can say for sure."
+          "escena": "c6-died",
+          "texto": "The FBI says he may well have died in the jump. But no one ever finds him, so no one can say for sure.",
+          "cortes": [
+            {
+              "escena": "c6-nobody",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f46",
-          "texto": "In July twenty sixteen, after forty-five years, the FBI stops actively investigating. It calls the case one of the longest and most exhaustive investigations in its history, and says it will put its resources into other priorities."
+          "escena": "c6-years",
+          "texto": "In July twenty sixteen, after forty-five years, the FBI stops actively investigating. It calls the case one of the longest and most exhaustive investigations in its history, and says it will put its resources into other priorities.",
+          "cortes": [
+            {
+              "escena": "c6-longest",
+              "palabra": 12
+            },
+            {
+              "escena": "c6-priorities",
+              "palabra": 27
+            }
+          ]
         },
         {
           "id": "f47",
+          "escena": "c6-asking",
           "texto": "The evidence stays at FBI headquarters, and the agency still asks anyone with real information to come forward."
         },
         {
           "id": "f48",
-          "texto": "And what about the stairway in the tail? In nineteen seventy-two, the FAA ordered Boeing 727s fitted with a spring-loaded blade, now known as the Cooper vane, that keeps the rear stairs from lowering in flight."
+          "escena": "c6-tail",
+          "texto": "And what about the stairway in the tail? In nineteen seventy-two, the FAA ordered Boeing 727s fitted with a spring-loaded blade, now known as the Cooper vane, that keeps the rear stairs from lowering in flight.",
+          "cortes": [
+            {
+              "escena": "c6-vane",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f48b",
+          "escena": "c6-door",
           "texto": "That is the legacy nobody planned. The mystery stays open, but the door is closed."
         },
         {
           "id": "f49",
+          "escena": "c6-recap",
           "texto": "Quick recap, in order: a one-way ticket, a note, ten thousand twenty-dollar bills, a jump in the dark, and a riverbank nine years later.",
           "interaccion": "repaso"
         },
         {
           "id": "f50",
-          "texto": "On our list, this is the case with no ending. No arrest, no verdict, no body. Just a question mark, a river, and two hundred thousand dollars that mostly never came back."
+          "escena": "c6-none",
+          "texto": "On our list, this is the case with no ending. No arrest, no verdict, no body. Just a question mark, a river, and two hundred thousand dollars that mostly never came back.",
+          "cortes": [
+            {
+              "escena": "c6-verdict",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f51",
+          "escena": "c6-clue-q",
           "texto": "Which clue would you have followed first? Tell me in the comments, and subscribe to Getaway Kings for the next case.",
+          "cortes": [
+            {
+              "escena": "c6-subscribe",
+              "palabra": 12
+            }
+          ],
           "interaccion": "comentar"
         }
       ]
