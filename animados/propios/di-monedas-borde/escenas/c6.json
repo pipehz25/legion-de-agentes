@@ -1,0 +1,41 @@
+{
+  "capitulo": "c6",
+  "escenas": {
+    "c6-hoy": { "plantilla": "titular", "datos": { "lineas": ["Hoy casi ninguna", "moneda es de oro", "ni de plata"], "resalta": 2, "insignia": "Monedas de bolsillo" } },
+    "c6-porque": { "plantilla": "recorte", "datos": {
+      "foto": "File:Post Medieval coin, Crown of Charles II (FindID 590513).jpg",
+      "pie": "Corona de Carlos II (1679): letras en el canto",
+      "insignia": "Las rayitas", "titulo": "¿Por qué siguen?", "texto": "Recortarlas ya no daría nada",
+      "palabras": { "titulo": "siguen" } } },
+    "c6-tacto": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Tradición", "palabra": "tradición." }, { "texto": "Al tacto", "palabra": "reconocer" }, { "texto": "Ciegas", "palabra": "también" }] } },
+    "c6-euro": { "plantilla": "fichas", "datos": { "titulo": "El euro, pensado así", "fichas": [
+      { "texto": "20 céntimos: 7 muescas", "dibujo": "moneda", "palabra": "veinte" },
+      { "texto": "2 euros: con letras", "dibujo": "documento", "palabra": "letras", "resalta": true } ] } },
+    "c6-25": { "plantilla": "cifra", "datos": { "cifra": "25 centavos", "contar": false, "antes": "Moneda de", "rotulo": "de dólar: ¿cuántas rayitas?", "dibujo": "moneda", "en": 0.05 } },
+    "c6-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Cuántas rayitas", "tiene en el borde", "de 25 centavos?"], "resalta": 2, "insignia": "Adivina", "dibujo": "reloj", "palabra_dibujo": "borde" } },
+    "c6-revela": { "plantilla": "cifra", "datos": { "titulo": "Rayitas en el borde", "cifras": [
+      { "valor": 119, "unidad": "rayitas", "rotulo": "25 centavos", "en": 0.05, "resalta": true },
+      { "valor": 118, "unidad": "rayitas", "rotulo": "10 centavos", "palabra": "diez" } ] } },
+    "c6-latin": { "plantilla": "cita", "datos": { "texto": "Decus et tutamen: adorno y protección", "autor": "Inscripción latina en el canto", "fuente": "Moneda de cinco guineas, 1692 (Bundesbank)" } },
+    "c6-repaso1": { "plantilla": "titular", "datos": { "lineas": ["Repaso rápido:", "¿qué pasó", "en 1662?"], "resalta": 2, "dibujo": "calendario", "palabra_dibujo": "Repaso" } },
+    "c6-cadena": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Máquina", "palabra": "máquina" }, { "texto": "Reacuñación", "palabra": "Reacuñación" }], "anios": ["1662", "1696"], "palabra_atras": "llegada", "rotulo_atras": "De 1662 a 1696" } },
+    "c6-linea": { "plantilla": "linea-tiempo", "datos": { "titulo": "Repaso: tres fechas", "actual": 2, "palabra_actual": "Ejecutaron", "hitos": [
+      { "anio": "1662", "texto": "Monedas a máquina con el borde marcado" },
+      { "anio": "1696", "texto": "Gran Reacuñación; llega Newton" },
+      { "anio": "1699", "texto": "Ejecutan a Chaloner; Newton, al mando" } ] } },
+    "c6-pasa": { "plantilla": "titular", "datos": { "lineas": ["Pasa el dedo por", "el borde de una", "moneda de tu país"], "resalta": 2, "dibujo": "moneda", "palabra_dibujo": "dedo" } },
+    "c6-final": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Lisa", "palabra": "lisa," }, { "texto": "Rayitas", "palabra": "rayitas" }, { "texto": "Letras", "palabra": "letras?" }], "anios": ["Tu moneda"], "palabra_atras": "Cuéntanos", "rotulo_atras": "Cuéntanos en los comentarios" } }
+  },
+  "frases": [
+    { "id": "f37", "escena": "c6-hoy", "cortes": [{ "escena": "c6-porque", "palabra": 13 }] },
+    { "id": "f38", "escena": "c6-tacto" },
+    { "id": "f39", "escena": "c6-euro" },
+    { "id": "f40", "escena": "c6-25", "cortes": [{ "escena": "c6-pregunta", "palabra": 9 }] },
+    { "id": "f41", "escena": "c6-revela" },
+    { "id": "f42", "escena": "c6-latin" },
+    { "id": "f43", "escena": "c6-repaso1" },
+    { "id": "f44", "escena": "c6-cadena" },
+    { "id": "f45", "escena": "c6-linea" },
+    { "id": "f46", "escena": "c6-pasa", "cortes": [{ "escena": "c6-final", "palabra": 14 }] }
+  ]
+}

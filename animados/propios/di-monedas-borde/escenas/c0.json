@@ -1,0 +1,20 @@
+{
+  "capitulo": "c0",
+  "tarjeta": false,
+  "escenas": {
+    "c0-borde": { "plantilla": "recorte", "datos": { "foto": "File:Post Medieval coin, Crown of Charles II (FindID 590513).jpg", "pie": "Corona de plata de Carlos II (1679)", "insignia": "Una moneda cualquiera", "titulo": "Pasa la uña por el borde", "palabras": { "foto": "moneda", "titulo": "uña" } } },
+    "c0-rayitas": { "plantilla": "titular", "datos": { "lineas": ["Rayitas finas,", "como peinadas"], "resalta": 1 } },
+    "c0-adorno": { "plantilla": "recorte", "datos": { "foto": "File:Post-medieval Coin , Crown of Charles II (FindID 408165).jpg", "pie": "Corona de plata de Carlos II (1663)", "insignia": "¿Un adorno?", "titulo": "Parecen decoración", "lado": "derecha", "palabras": { "foto": "Parecen", "titulo": "adorno" } } },
+    "c0-pregunta": { "plantilla": "titular", "datos": { "lineas": ["¿Para qué", "sirven?"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "Piénsalo" } },
+    "c0-alarma": { "plantilla": "cifra", "datos": { "valor": 350, "antes": "más de", "unidad": "años", "rotulo": "de alarma contra ladrones en tu bolsillo", "dibujo": "reloj" } },
+    "c0-newton": { "plantilla": "personaje", "datos": { "personaje": "newton", "anios": "Guardián, 1696", "rol": "Persiguiendo falsificadores en la Casa de la Moneda", "palabra_anios": "Isaac", "palabra_rol": "persiguiendo" } },
+    "c0-promesas": { "plantilla": "fichas", "datos": { "titulo": "Lo que vas a hacer", "fichas": [ { "texto": "Adivinar", "dibujo": "pluma", "palabra": "adivinar," }, { "texto": "Mito o realidad", "dibujo": "balanza", "palabra": "mito" }, { "texto": "Repasar fechas", "dibujo": "calendario", "palabra": "repasar" } ] } },
+    "c0-sin-consejos": { "plantilla": "titular", "datos": { "lineas": ["Sin consejos", "de inversión"], "resalta": 1, "insignia": "Solo historia" } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-borde", "cortes": [ { "escena": "c0-rayitas", "palabra": 10 } ] },
+    { "id": "f2", "escena": "c0-adorno", "cortes": [ { "escena": "c0-pregunta", "palabra": 7 } ] },
+    { "id": "f3", "escena": "c0-alarma", "cortes": [ { "escena": "c0-newton", "palabra": 15 } ] },
+    { "id": "f4", "escena": "c0-promesas", "cortes": [ { "escena": "c0-sin-consejos", "palabra": 14 } ] }
+  ]
+}

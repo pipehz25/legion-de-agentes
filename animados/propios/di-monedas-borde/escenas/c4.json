@@ -1,0 +1,42 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-1695": { "plantilla": "cifra", "datos": { "cifra": "1695", "contar": false, "antes": "Inglaterra,", "rotulo": "sin plata confiable", "dibujo": "calendario", "en": 0.05 } },
+    "c4-comercio": { "plantilla": "titular", "datos": { "lineas": ["El comercio", "se frenaba"], "resalta": 1, "insignia": "Inglaterra, 1695", "dibujo": "reloj", "palabra_dibujo": "frenando" } },
+    "c4-gran": { "plantilla": "recorte", "datos": {
+      "foto": "File:Post-medieval Coin , Crown of Charles II (FindID 408165).jpg",
+      "pie": "Corona de Carlos II (1663), hecha a máquina",
+      "insignia": "Enero de 1696", "titulo": "Fundir y rehacer", "texto": "El Parlamento ordenó reacuñar la plata vieja",
+      "palabras": { "titulo": "comienzos", "texto": "mil" } } },
+    "c4-orden": { "plantilla": "cadena", "datos": { "eslabones": [{ "texto": "Recoger", "palabra": "recoger" }, { "texto": "Fundir", "palabra": "fundirla" }, { "texto": "Rehacer", "palabra": "hacerla" }], "anios": ["1696"], "palabra_atras": "Fue", "rotulo_atras": "La Gran Reacuñación" } },
+    "c4-faltante": { "plantilla": "fichas", "datos": { "titulo": "Quién pagaba lo que faltaba", "fichas": [
+      { "texto": "Monedas recortadas", "dibujo": "moneda", "palabra": "recortadas" },
+      { "texto": "A valor completo", "dibujo": "documento", "palabra": "valor" },
+      { "texto": "Alguien debía pagar", "dibujo": "balanza", "palabra": "pagar", "resalta": true } ] } },
+    "c4-adivina": { "plantilla": "titular", "datos": { "lineas": ["¿Qué cosa de las", "casas empezó a", "pagar impuesto?"], "resalta": 2, "insignia": "Adivina", "dibujo": "reloj", "palabra_dibujo": "Adivina" } },
+    "c4-ventanas": { "plantilla": "fichas", "datos": { "titulo": "Un impuesto a las casas", "fichas": [
+      { "texto": "Las ventanas", "dibujo": "documento", "palabra": "ventanas", "resalta": true },
+      { "texto": "Una ley de 1696", "dibujo": "calendario", "palabra": "ley" } ] } },
+    "c4-tasa": { "plantilla": "cifra", "datos": { "titulo": "Impuesto anual por casa, 1696", "cifras": [
+      { "valor": 2, "unidad": "chelines", "rotulo": "Con menos de diez ventanas", "en": 0.02 },
+      { "valor": 6, "unidad": "chelines", "rotulo": "Con diez ventanas", "palabra": "ventanas", "resalta": true } ] } },
+    "c4-primavera": { "plantilla": "titular", "datos": { "lineas": ["Primavera", "de 1696"], "resalta": 1, "insignia": "Casa de la Moneda", "dibujo": "calendario", "palabra_dibujo": "primavera" } },
+    "c4-newton": { "plantilla": "personaje", "datos": { "personaje": "newton", "pose": "neutral", "anios": "1696", "palabra_anios": "inesperado:", "palabra_rol": "Isaac" } },
+    "c4-persigue": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "newton", "pose": "senalar", "expresion": "serio" }, "derecha": { "personaje": "recortador", "pose": "brazos-cruzados", "expresion": "astuto" } } },
+    "c4-interroga": { "plantilla": "titular", "datos": { "lineas": ["Él mismo", "interrogaba a", "presos e informantes"], "resalta": 2, "insignia": "Isaac Newton", "dibujo": "documento", "palabra_dibujo": "interrogaba" } },
+    "c4-chaloner": { "plantilla": "personaje", "datos": { "personaje": "chaloner", "pose": "senalar", "anios": "1699", "rol": "Falsificador al que Newton llevó a juicio", "palabra_anios": "Chaloner,", "palabra_rol": "famosa" } },
+    "c4-condena": { "plantilla": "titular", "datos": { "lineas": ["Llevado a juicio,", "ejecutado", "en 1699"], "resalta": 2, "insignia": "Marzo de 1699", "dibujo": "balanza", "palabra_dibujo": "juicio" } },
+    "c4-seis": { "plantilla": "cifra", "datos": { "valor": 6, "unidad": "casas", "rotulo": "de moneda trabajando a la vez", "en": 0.05 } }
+  },
+  "frases": [
+    { "id": "f23", "escena": "c4-1695", "cortes": [{ "escena": "c4-comercio", "palabra": 11 }] },
+    { "id": "f24", "escena": "c4-gran", "cortes": [{ "escena": "c4-orden", "palabra": 10 }] },
+    { "id": "f25", "escena": "c4-faltante" },
+    { "id": "f26", "escena": "c4-adivina" },
+    { "id": "f27", "escena": "c4-ventanas", "cortes": [{ "escena": "c4-tasa", "palabra": 13 }] },
+    { "id": "f28", "escena": "c4-primavera", "cortes": [{ "escena": "c4-newton", "palabra": 16 }] },
+    { "id": "f29", "escena": "c4-persigue", "cortes": [{ "escena": "c4-interroga", "palabra": 10 }] },
+    { "id": "f30", "escena": "c4-chaloner", "cortes": [{ "escena": "c4-condena", "palabra": 12 }] },
+    { "id": "f31", "escena": "c4-seis" }
+  ]
+}

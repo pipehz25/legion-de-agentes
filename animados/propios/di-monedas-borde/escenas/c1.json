@@ -1,0 +1,18 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-400": { "plantilla": "cifra", "datos": { "valor": 400, "antes": "unos", "unidad": "años", "rotulo": "la moneda valía lo que pesaba su plata" } },
+    "c1-menos": { "plantilla": "titular", "datos": { "lineas": ["Menos plata,", "menos valor"], "resalta": 1, "dibujo": "moneda", "palabra_dibujo": "menos," } },
+    "c1-martillo": { "plantilla": "recorte", "datos": { "foto": "File:Post Medieval clipped hammered silver coin, an Elizabeth I sixpence of 1575 AD (North 1997) (FindID 603939).jpg", "pie": "Seis peniques de Isabel I, 1575 (a martillo)", "insignia": "A mano", "titulo": "Dos moldes y un golpe", "texto": "Disco de metal y dos moldes", "lado": "izquierda", "palabras": { "titulo": "moldes", "texto": "grabados," } } },
+    "c1-aplasta": { "plantilla": "titular", "datos": { "lineas": ["El metal se", "abre a los lados"], "resalta": 1, "dibujo": "derrumbe", "palabra_dibujo": "aplastaba" } },
+    "c1-disparejos": { "plantilla": "fichas", "datos": { "titulo": "Cada moneda, distinta", "foto": "File:Post Medieval clipped hammered silver coin, an Elizabeth I sixpence of 1575 AD (North 1997) (FindID 603939).jpg", "foto_pie": "Un borde disparejo, de 1575", "fichas": [ { "texto": "Bordes disparejos", "dibujo": "moneda", "palabra": "disparejos", "resalta": true }, { "texto": "No había dos iguales", "dibujo": "calendario", "palabra": "no" } ] } },
+    "c1-recortador": { "plantilla": "personaje", "datos": { "personaje": "recortador", "nombre": "El recortador", "anios": "Siglo XVII", "rol": "Le quitaba plata al borde", "palabra_anios": "problema:", "palabra_rol": "moneda" } },
+    "c1-pesarla": { "plantilla": "titular", "datos": { "lineas": ["La única forma", "era pesarla"], "resalta": 1, "dibujo": "balanza", "palabra_dibujo": "pesarla." } }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-400", "cortes": [ { "escena": "c1-menos", "palabra": 15 } ] },
+    { "id": "f6", "escena": "c1-martillo" },
+    { "id": "f7", "escena": "c1-aplasta", "cortes": [ { "escena": "c1-disparejos", "palabra": 10 } ] },
+    { "id": "f8", "escena": "c1-recortador", "cortes": [ { "escena": "c1-pesarla", "palabra": 13 } ] }
+  ]
+}

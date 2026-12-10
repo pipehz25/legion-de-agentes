@@ -1,0 +1,20 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-newton": { "plantilla": "recorte", "datos": { "foto": "File:Sir Isaac Newton by Sir Godfrey Kneller, Bt.jpg", "pie": "Isaac Newton en 1702 (retrato de Kneller)", "insignia": "La fama dice...", "titulo": "¿Inventó las rayitas?", "lado": "izquierda", "palabras": { "foto": "Newton", "titulo": "inventó" } } },
+    "c5-mito-realidad": { "plantilla": "fichas", "datos": { "titulo": "Te toca", "fichas": [ { "texto": "¿Mito?", "dibujo": "cruz", "palabra": "¿mito" }, { "texto": "¿Realidad?", "dibujo": "balanza", "palabra": "realidad?" } ] } },
+    "c5-veredicto": { "plantilla": "titular", "datos": { "lineas": ["Veredicto:", "mito"], "resalta": 1, "dibujo": "cruz", "palabra_dibujo": "Mito." } },
+    "c5-antes": { "plantilla": "linea-tiempo", "datos": { "titulo": "Antes de Newton", "actual": 1, "palabra_actual": "sesenta", "hitos": [ { "anio": "1661", "texto": "Newton entra al Trinity College, en Cambridge" }, { "anio": "1662", "texto": "Orden real: letras o rayas en el borde" }, { "anio": "1696", "texto": "Newton llega a la Casa de la Moneda" } ] } },
+    "c5-1696": { "plantilla": "cifra", "datos": { "cifra": "1696", "rotulo": "La reacuñación ya estaba en marcha", "dibujo": "calendario" } },
+    "c5-persigue": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "newton", "pose": "senalar", "expresion": "serio" }, "derecha": { "personaje": "chaloner", "pose": "brazos-cruzados", "expresion": "astuto" } } },
+    "c5-no-suyo": { "plantilla": "titular", "datos": { "lineas": ["El invento", "no era suyo"], "resalta": 1, "insignia": "Pero ayudó" } },
+    "c5-fin": { "plantilla": "linea-tiempo", "datos": { "titulo": "Newton en la Casa de la Moneda", "actual": 1, "palabra_actual": "dirigir", "hitos": [ { "anio": "1696", "texto": "Guardián de la Casa de la Moneda" }, { "anio": "1699", "texto": "Director de la Casa de la Moneda", "palabra": "dirigir" }, { "anio": "1727", "texto": "Muere, siendo director", "palabra": "setecientos" } ] } }
+  },
+  "frases": [
+    { "id": "f32", "escena": "c5-newton", "cortes": [ { "escena": "c5-mito-realidad", "palabra": 11 } ] },
+    { "id": "f33", "escena": "c5-veredicto", "cortes": [ { "escena": "c5-antes", "palabra": 14 } ] },
+    { "id": "f34", "escena": "c5-1696" },
+    { "id": "f35", "escena": "c5-persigue", "cortes": [ { "escena": "c5-no-suyo", "palabra": 13 } ] },
+    { "id": "f36", "escena": "c5-fin" }
+  ]
+}

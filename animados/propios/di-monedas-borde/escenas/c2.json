@@ -1,0 +1,32 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-oficio": { "plantilla": "personaje", "datos": { "personaje": "recortador", "pose": "brazos-cruzados", "expresion": "astuto", "anios": "Siglo XVII", "palabra_anios": "oficio", "palabra_rol": "ilegal:" } },
+    "c2-tirita": { "plantilla": "recorte", "datos": {
+      "foto": "File:Post Medieval clipped hammered silver coin, an Elizabeth I sixpence of 1575 AD (North 1997) (FindID 603939).jpg",
+      "pie": "Seis peniques de Isabel I (1575), recortados",
+      "insignia": "Moneda recortada", "titulo": "Una tirita menos", "texto": "Y siguió gastándose como si estuviera entera",
+      "marca": { "x": 0.5, "y": 0.5, "r": 0.28, "palabra": "borde" },
+      "palabras": { "titulo": "tirita", "texto": "gastando" } } },
+    "c2-cientos": { "plantilla": "cifra", "datos": { "cifra": "Cientos", "contar": false, "antes": "Una tirita, casi nada:", "rotulo": "de tiritas juntas, plata de verdad", "dibujo": "balanza", "en": 0.05 } },
+    "c2-escondites": { "plantilla": "recorte", "datos": {
+      "foto": "File:Post Medieval Hoard of Coin Clippings (FindID 532965).jpg",
+      "pie": "48 recortes de plata de reyes ingleses",
+      "insignia": "Inglaterra", "titulo": "Escondites de recortes", "texto": "Uno estaba guardado en una vasija de cerámica", "lado": "derecha",
+      "palabras": { "titulo": "escondites", "texto": "vasija" } } },
+    "c2-castigo": { "plantilla": "fichas", "datos": { "titulo": "Un delito grave", "fichas": [
+      { "texto": "Castigaban el recorte", "dibujo": "documento" },
+      { "texto": "Traición al rey", "dibujo": "balanza", "palabra": "traición" },
+      { "texto": "Hasta con la muerte", "dibujo": "cruz", "palabra": "muerte" },
+      { "texto": "Aun así, siguió", "dibujo": "reloj", "palabra": "Aun", "resalta": true } ] } },
+    "c2-pregunta": { "plantilla": "titular", "datos": { "lineas": ["Ahora piensa", "como el rey:", "¿qué harías?"], "resalta": 2, "insignia": "Piénsalo", "dibujo": "reloj", "palabra_dibujo": "harías" } }
+  },
+  "frases": [
+    { "id": "f9", "escena": "c2-oficio" },
+    { "id": "f10", "escena": "c2-oficio", "cortes": [{ "escena": "c2-tirita", "palabra": 6 }] },
+    { "id": "f11", "escena": "c2-cientos" },
+    { "id": "f12", "escena": "c2-escondites" },
+    { "id": "f13", "escena": "c2-castigo" },
+    { "id": "f14", "escena": "c2-pregunta" }
+  ]
+}
