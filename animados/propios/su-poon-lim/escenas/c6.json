@@ -1,0 +1,46 @@
+{
+  "capitulo": "c6",
+  "escenas": {
+    "c6-eeuu": { "plantilla": "titular", "datos": { "insignia": "Después", "lineas": ["Después,", "a vivir en", "Estados Unidos"], "resalta": 2, "dibujo": "bandera", "palabra_dibujo": "Unidos." } },
+    "c6-cupo": { "plantilla": "fichas", "datos": { "titulo": "Un camino con obstáculos", "fichas": [
+      { "texto": "Cupo de chinos lleno", "dibujo": "balanza", "palabra": "cupo" },
+      { "texto": "Permiso del Congreso", "dibujo": "pluma", "palabra": "permiso" },
+      { "texto": "Por fin, ciudadano", "dibujo": "documento", "palabra": "1952,", "resalta": true } ] } },
+    "c6-jefe": { "plantilla": "personaje", "datos": { "personaje": "poon", "pose": "neutral", "expresion": "sonrisa", "anios": "Brooklyn", "rol": "Llegó a jefe de camareros y formó su familia" } },
+    "c6-vida": { "plantilla": "cifra", "datos": { "valor": 72, "antes": "A los", "unidad": "años", "rotulo": "Murió en Brooklyn, en 1991" } },
+    "c6-repaso-a": { "plantilla": "titular", "datos": { "insignia": "Repaso rápido", "lineas": ["23 de noviembre", "de 1942:", "el hundimiento"], "resalta": 2, "calendario": { "arriba": "Nov", "numero": "23", "abajo": "1942", "lado": "derecha", "palabra": "noviembre" } } },
+    "c6-repaso": { "plantilla": "linea-tiempo", "datos": { "titulo": "Repaso rápido", "actual": 2, "palabra_actual": "provisiones;", "hitos": [
+      { "anio": "Nov 1942", "texto": "El hundimiento del Benlomond" },
+      { "anio": "2 min", "texto": "Dos minutos y el barco se hunde", "palabra": "dos" },
+      { "anio": "Mes 2", "texto": "Hacia el segundo mes, sin provisiones", "palabra": "segundo" } ] } },
+    "c6-repaso2": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Rescate", "palabra": "rescate;" },
+      { "texto": "133 días", "palabra": "ciento" },
+      { "texto": "Medalla", "palabra": "medalla." } ] } },
+    "c6-numero": { "plantilla": "cifra", "datos": { "valor": 133, "antes": "Aguantó", "unidad": "días", "rotulo": "tu número del principio", "dibujo": "reloj" } },
+    "c6-corrientes": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-38, 1], "ancho": 32 }, { "centro": [-47.6, -0.9], "ancho": 8, "palabra": "costa,", "dur": 1.8 }],
+      "rutas": [{ "puntos": [[-30, 2.8], [-46.9, -0.3]], "estilo": "flecha", "color": "acento", "grosor": 8, "palabra": "corrientes", "dur": 2.2 }],
+      "rotulos": [
+        { "texto": "Océano Atlántico", "lugar": [-35, 6.5], "estilo": "mar", "tam": 44, "en": 0 },
+        { "texto": "Brasil", "lugar": [-50.5, -1.6], "estilo": "pais", "tam": 44, "en": 0 }
+      ],
+      "marcas": [{ "texto": "Pescadores", "lugar": [-47.36, -0.61], "lado": "derecha", "tam": 38, "palabra": "pescadores" }],
+      "cartela": { "titulo": "No fue solo resistencia", "sub": "Las corrientes lo acercaron a la costa", "palabra": "resistencia:" } } },
+    "c6-memoria": { "plantilla": "titular", "datos": { "insignia": "Benlomond", "lineas": ["No es un manual:", "en memoria de", "los tripulantes"], "resalta": 2, "dibujo": "barco", "palabra_dibujo": "Benlomond." } },
+    "c6-123": { "plantilla": "cifra", "datos": { "cifra": "123", "antes": "En Colombia, llama al", "rotulo": "Emergencias: mar o río", "dibujo": "bandera" } },
+    "c6-pregunta": { "plantilla": "titular", "datos": { "insignia": "Ahora te toca a ti", "lineas": ["¿Qué fue lo más", "difícil para él?"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "difícil" } },
+    "c6-opciones": { "plantilla": "fichas", "datos": { "titulo": "Te leo en los comentarios", "fichas": [
+      { "texto": "El hambre", "dibujo": "balanza", "palabra": "hambre," },
+      { "texto": "La soledad", "dibujo": "montana", "palabra": "soledad" },
+      { "texto": "Ver pasar los barcos", "dibujo": "barco", "palabra": "barcos?" } ] } }
+  },
+  "frases": [
+    { "id": "f35", "escena": "c6-eeuu", "cortes": [{ "escena": "c6-cupo", "palabra": 8 }] },
+    { "id": "f36", "escena": "c6-jefe", "cortes": [{ "escena": "c6-vida", "palabra": 19 }] },
+    { "id": "f37", "escena": "c6-repaso-a", "cortes": [{ "escena": "c6-repaso", "palabra": 9 }, { "escena": "c6-repaso2", "palabra": 17 }] },
+    { "id": "f38", "escena": "c6-numero", "cortes": [{ "escena": "c6-corrientes", "palabra": 13 }] },
+    { "id": "f39", "escena": "c6-memoria", "cortes": [{ "escena": "c6-123", "palabra": 15 }] },
+    { "id": "f40", "escena": "c6-pregunta", "cortes": [{ "escena": "c6-opciones", "palabra": 14 }] }
+  ]
+}

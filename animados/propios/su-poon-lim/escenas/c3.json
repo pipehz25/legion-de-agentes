@@ -1,0 +1,224 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-provisiones": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Los relatos no coinciden en el día",
+        "lineas": [
+          "Se acabaron",
+          "las provisiones"
+        ],
+        "resalta": 0,
+        "calendario": {
+          "arriba": "Hacia el",
+          "numero": "2",
+          "abajo": "mes",
+          "lado": "derecha",
+          "palabra": "segundo",
+          "sello": "?",
+          "palabra_sello": "coinciden"
+        }
+      }
+    },
+    "c3-mar-lluvia": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Según su relato",
+        "fichas": [
+          {
+            "texto": "Lo que daba el mar",
+            "dibujo": "barco",
+            "palabra": "mar"
+          },
+          {
+            "texto": "Lo que traía la lluvia",
+            "dibujo": "lluvia",
+            "palabra": "lluvia,"
+          }
+        ]
+      }
+    },
+    "c3-aviso": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Aviso",
+        "lineas": [
+          "No es una guía",
+          "para imitar"
+        ],
+        "resalta": 1,
+        "dibujo": "documento",
+        "palabra_dibujo": "imitar:"
+      }
+    },
+    "c3-oeste": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [
+          {
+            "centro": [
+              -38,
+              2
+            ],
+            "ancho": 50
+          }
+        ],
+        "rutas": [
+          {
+            "puntos": [
+              [
+                -20,
+                0
+              ],
+              [
+                -28,
+                0.5
+              ],
+              [
+                -36,
+                1
+              ],
+              [
+                -44,
+                1.2
+              ]
+            ],
+            "estilo": "flecha",
+            "color": "acento",
+            "palabra": "balsa",
+            "dur": 3
+          }
+        ],
+        "rotulos": [
+          {
+            "texto": "Hacia el oeste",
+            "lugar": [
+              -30,
+              6
+            ],
+            "estilo": "titulo",
+            "tam": 40,
+            "palabra": "despacio"
+          }
+        ],
+        "cartela": {
+          "titulo": "A la deriva",
+          "sub": "Llevaba la cuenta de los días",
+          "palabra": "cuenta"
+        },
+        "fichas": [
+          {
+            "texto": "Un día tras otro",
+            "dibujo": "calendario",
+            "marcas": 12,
+            "palabra": "uno",
+            "lugar": "abajo-derecha"
+          }
+        ]
+      }
+    },
+    "c3-calma": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "En el mar",
+        "fichas": [
+          {
+            "texto": "Días de calma",
+            "dibujo": "reloj",
+            "palabra": "calma"
+          },
+          {
+            "texto": "Tormentas fuertes",
+            "dibujo": "lluvia",
+            "palabra": "tormentas",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c3-carguero": {
+      "plantilla": "vehiculo",
+      "datos": {
+        "tipo": "barco",
+        "rotulo": "Barco de carga",
+        "detalle": "Lo vio y siguió de largo",
+        "palabras": {
+          "entra": "pasó",
+          "rotulo": "barco",
+          "detalle": "siguió"
+        }
+      }
+    },
+    "c3-avion": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Avión de patrulla",
+        "lineas": [
+          "Un avión de EE. UU.",
+          "bajó a mirar"
+        ],
+        "resalta": 1,
+        "dibujo": "bandera",
+        "palabra_dibujo": "Estados"
+      }
+    },
+    "c3-tormenta": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Y otra vez, el mar",
+        "fichas": [
+          {
+            "texto": "Llegó una tormenta",
+            "dibujo": "lluvia",
+            "palabra": "tormenta,",
+            "resalta": true
+          },
+          {
+            "texto": "La balsa se perdió",
+            "dibujo": "barco",
+            "palabra": "perdió"
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f17",
+      "escena": "c3-provisiones"
+    },
+    {
+      "id": "f18",
+      "escena": "c3-mar-lluvia"
+    },
+    {
+      "id": "f19",
+      "escena": "c3-aviso"
+    },
+    {
+      "id": "f20",
+      "escena": "c3-oeste",
+      "cortes": [
+        {
+          "escena": "c3-calma",
+          "palabra": 19
+        }
+      ]
+    },
+    {
+      "id": "f21",
+      "escena": "c3-carguero"
+    },
+    {
+      "id": "f22",
+      "escena": "c3-avion",
+      "cortes": [
+        {
+          "escena": "c3-tormenta",
+          "palabra": 15
+        }
+      ]
+    }
+  ]
+}

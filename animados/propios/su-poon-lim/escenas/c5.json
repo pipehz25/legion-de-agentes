@@ -1,0 +1,27 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-mito": { "plantilla": "fichas", "datos": { "titulo": "¿El que más tiempo sobrevivió?", "fichas": [
+      { "texto": "Mito", "dibujo": "derrumbe", "palabra": "Mito" },
+      { "texto": "Realidad", "dibujo": "documento", "palabra": "realidad?" } ] } },
+    "c5-veredicto": { "plantilla": "titular", "datos": { "insignia": "Veredicto", "lineas": ["Mito,", "dicho así"], "resalta": 0, "dibujo": "balanza", "palabra_dibujo": "así." } },
+    "c5-guinness": { "plantilla": "cifra", "datos": { "valor": 133, "unidad": "días", "rotulo": "Guinness: sola en una balsa salvavidas", "dibujo": "documento" } },
+    "c5-otros": { "plantilla": "titular", "datos": { "insignia": "Otros casos", "lineas": ["Otros pasaron", "más tiempo"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "tiempo" } },
+    "c5-alvarenga": { "plantilla": "cifra", "datos": { "titulo": "Más tiempo, pero en una lancha", "cifras": [
+      { "valor": 133, "unidad": "días", "rotulo": "Poon Lim, balsa salvavidas", "en": 0.2 },
+      { "valor": 1, "moneda": "+", "unidad": "año", "rotulo": "Alvarenga, en una lancha", "palabra": "año", "resalta": true } ] } },
+    "c5-cita": { "plantilla": "cita", "datos": { "personaje": "poon", "expresion": "serio", "texto": "Espero que nadie tenga que romperlo nunca", "autor": "Poon Lim", "fuente": "Se le atribuye", "rol": "Segundo camarero" } },
+    "c5-rey": { "plantilla": "titular", "datos": { "insignia": "Julio de 1943", "lineas": ["Julio de 1943:", "el rey Jorge VI", "le concede"], "resalta": 2, "dibujo": "bandera", "palabra_dibujo": "rey" } },
+    "c5-medalla": { "plantilla": "recorte", "datos": { "foto": "File:80-G-42356 (27048304586).jpg", "pie": "Poon Lim en julio de 1943 (Marina de EE. UU.)", "insignia": "Julio de 1943", "titulo": "Medalla del Imperio Británico", "texto": "Por valor excepcional, fortaleza e ingenio", "lado": "izquierda", "palabras": { "titulo": "Medalla", "texto": "valor" } } },
+    "c5-prensa": { "plantilla": "titular", "datos": { "insignia": "Ese mismo año", "lineas": ["Su historia", "en los periódicos", "de EE. UU."], "resalta": 2, "dibujo": "documento", "palabra_dibujo": "periódicos" } },
+    "c5-marina": { "plantilla": "recorte", "datos": { "foto": "File:Poon Lin Receives Signaling Mirror August 1943.jpg", "pie": "Con la Marina de EE. UU. (agosto de 1943)", "insignia": "Agosto de 1943", "titulo": "La Marina lo entrevista", "texto": "Para ayudar a futuros náufragos", "lado": "derecha", "palabras": { "titulo": "Marina", "texto": "ayudar" } } }
+  },
+  "frases": [
+    { "id": "f29", "escena": "c5-mito" },
+    { "id": "f30", "escena": "c5-veredicto", "cortes": [{ "escena": "c5-guinness", "palabra": 7 }] },
+    { "id": "f31", "escena": "c5-otros", "cortes": [{ "escena": "c5-alvarenga", "palabra": 7 }] },
+    { "id": "f32", "escena": "c5-cita" },
+    { "id": "f33", "escena": "c5-rey", "cortes": [{ "escena": "c5-medalla", "palabra": 10 }] },
+    { "id": "f34", "escena": "c5-prensa", "cortes": [{ "escena": "c5-marina", "palabra": 11 }] }
+  ]
+}

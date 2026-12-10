@@ -1,0 +1,40 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-pescadores": { "plantilla": "personaje", "datos": { "personaje": "pescador", "pose": "senalar", "expresion": "sorprendido", "anios": "5 abril 1943", "rol": "Tres pescadores brasileños vieron la balsa", "palabra_anios": "abril", "palabra_rol": "pescadores" } },
+    "c4-costa": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-47.6, -0.9], "ancho": 7 }],
+      "rotulos": [
+        { "texto": "Océano Atlántico", "lugar": [-45.6, 0.35], "estilo": "mar", "tam": 40, "en": 0 },
+        { "texto": "Pará", "lugar": [-49.9, -2.3], "estilo": "pais", "tam": 44, "en": 0 }
+      ],
+      "marcas": [{ "texto": "Salinópolis", "lugar": [-47.36, -0.61], "lado": "derecha", "tam": 40, "palabra": "Salinópolis" }],
+      "cartela": { "titulo": "5 de abril de 1943", "sub": "Frente a Salinópolis, en la costa de Pará", "en": 0.2 } } },
+    "c4-cuantos": { "plantilla": "titular", "datos": { "insignia": "Piénsalo", "lineas": ["¿Cuántos días", "llevaba solo", "en el mar?"], "resalta": 2, "calendario": { "arriba": "Días", "numero": "?", "abajo": "a la deriva", "lado": "derecha", "en": 1.0 } } },
+    "c4-133": { "plantilla": "cifra", "datos": { "valor": 133, "unidad": "días", "rotulo": "a la deriva, sin nadie más", "dibujo": "calendario" } },
+    "c4-deriva": { "plantilla": "mapa", "datos": {
+      "vistas": [{ "centro": [-38, 1], "ancho": 32 }],
+      "rutas": [{ "puntos": [[-29, 2.5], [-46.8, -0.2]], "estilo": "flecha", "color": "acento", "grosor": 8, "palabra": "derivado", "dur": 2.6 }],
+      "rotulos": [
+        { "texto": "Océano Atlántico", "lugar": [-35, 6.5], "estilo": "mar", "tam": 44, "en": 0 },
+        { "texto": "Brasil", "lugar": [-50.5, -1.6], "estilo": "pais", "tam": 44, "en": 0 },
+        { "texto": "Oeste", "lugar": [-39, -1.6], "estilo": "titulo", "tam": 38, "palabra": "oeste." }
+      ],
+      "fichas": [{ "titulo": "+1.000", "texto": "km al oeste", "palabra": "mil", "lugar": "abajo-izquierda" }] } },
+    "c4-subieron": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "pescador", "expresion": "sorprendido", "pose": "senalar" }, "derecha": { "personaje": "poon", "expresion": "serio", "pose": "neutral" } } },
+    "c4-belem": { "plantilla": "recorte", "datos": { "foto": "File:Mercado Ver-o-Peso e Catedral (34743429846).jpg", "pie": "Mercado Ver-o-Peso y catedral de Belém (2017)", "insignia": "Belém, Pará", "titulo": "Tres días después", "texto": "Llegan a la ciudad de Belém", "lado": "izquierda" } },
+    "c4-consul": { "plantilla": "personaje", "datos": { "personaje": "consul", "pose": "brazos-cruzados", "anios": "Belém", "rol": "Confirmó la pérdida del barco", "palabra_anios": "cónsul", "palabra_rol": "cónsul" } },
+    "c4-unico": { "plantilla": "cifra", "datos": { "cifra": "1", "antes": "Solo", "rotulo": "sobreviviente, entre más de 50 a bordo" } },
+    "c4-cuerpo": { "plantilla": "fichas", "datos": { "titulo": "Después del mar", "fichas": [
+      { "texto": "Unos 9 kg menos", "dibujo": "balanza", "palabra": "perdido" },
+      { "texto": "Varias semanas en hospital", "dibujo": "calendario", "palabra": "semanas", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f23", "escena": "c4-pescadores", "cortes": [{ "escena": "c4-costa", "palabra": 12 }] },
+    { "id": "f24", "escena": "c4-cuantos" },
+    { "id": "f25", "escena": "c4-133" },
+    { "id": "f26", "escena": "c4-deriva", "cortes": [{ "escena": "c4-subieron", "palabra": 14 }, { "escena": "c4-belem", "palabra": 22 }] },
+    { "id": "f27", "escena": "c4-consul", "cortes": [{ "escena": "c4-unico", "palabra": 15 }] },
+    { "id": "f28", "escena": "c4-cuerpo" }
+  ]
+}

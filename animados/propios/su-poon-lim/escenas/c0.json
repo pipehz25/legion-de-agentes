@@ -1,0 +1,97 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-costa": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [{ "centro": [-47.5, -1.2], "ancho": 14 }],
+        "rotulos": [
+          { "texto": "Océano Atlántico", "lugar": [-44.2, 1.6], "estilo": "mar", "tam": 34, "en": 0 },
+          { "texto": "Brasil", "lugar": [-52.5, -2.6], "estilo": "pais", "tam": 52, "en": 0 }
+        ],
+        "marcas": [
+          { "texto": "Salinópolis", "lugar": [-47.36, -0.61], "lado": "derecha", "tam": 30, "palabra": "pescadores" }
+        ],
+        "cartela": { "titulo": "Abril de 1943", "sub": "Costa norte de Brasil", "en": 0 }
+      }
+    },
+    "c0-balsa": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:A Carley liferaft RMG PV1013.jpg",
+        "pie": "Ilustración de una balsa Carley (hacia 1914)",
+        "insignia": "Costa de Pará, 1943",
+        "titulo": "Una balsa pequeña",
+        "texto": "Encima, un hombre solo, a la deriva",
+        "lado": "izquierda",
+        "palabras": { "foto": "balsa", "titulo": "pequeña", "texto": "hombre" }
+      }
+    },
+    "c0-piensalo": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Antes de seguir, piénsalo",
+        "lineas": ["¿Cuánto tiempo", "puede aguantar", "una persona sola?"],
+        "resalta": 2,
+        "dibujo": "reloj",
+        "palabra_dibujo": "tiempo"
+      }
+    },
+    "c0-guarda": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "¿?",
+        "unidad": "días",
+        "antes": "Tu número:",
+        "rotulo": "Guárdalo: al final lo comparamos",
+        "dibujo": "calendario"
+      }
+    },
+    "c0-poon": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "poon",
+        "anios": "1918-1991",
+        "rol": "Camarero en un barco de carga",
+        "palabra_anios": "Lim.",
+        "palabra_rol": "camarero"
+      }
+    },
+    "c0-hundido": {
+      "plantilla": "vehiculo",
+      "datos": {
+        "tipo": "barco",
+        "anio": "1942",
+        "rotulo": "Barco de carga",
+        "detalle": "Segunda Guerra Mundial",
+        "palabras": { "anio": "plena", "entra": "hundido", "rotulo": "submarino", "detalle": "Segunda" }
+      }
+    },
+    "c0-real": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Esta es su historia",
+        "fichas": [
+          { "texto": "Historia real", "dibujo": "documento", "palabra": "historia" },
+          { "texto": "Respeto a sus compañeros", "dibujo": "balanza", "palabra": "respeto" }
+        ]
+      }
+    },
+    "c0-no-guia": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Es lo que él vivió y contó",
+        "lineas": ["No es una guía", "de supervivencia"],
+        "resalta": 1,
+        "dibujo": "documento",
+        "palabra_dibujo": "guía"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-costa", "cortes": [{ "escena": "c0-balsa", "palabra": 13 }] },
+    { "id": "f2", "escena": "c0-piensalo", "cortes": [{ "escena": "c0-guarda", "palabra": 18 }] },
+    { "id": "f3", "escena": "c0-poon", "cortes": [{ "escena": "c0-hundido", "palabra": 16 }] },
+    { "id": "f4", "escena": "c0-real", "cortes": [{ "escena": "c0-no-guia", "palabra": 14 }] }
+  ]
+}
