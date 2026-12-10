@@ -62,7 +62,7 @@ Actúas como orquestador: el trabajo pesado lo hacen subagentes y la skill `enca
 6. **Reintentar `completar`.** Para lo que quedó `subido` en este turno, corre `completar` cada 5 minutos, hasta 30 minutos como máximo. Un largo tarda de 10 a 20 minutos en procesarse; un Short, 1 o 2.
 7. **Limpiar.** Si la fecha de un largo ya pasó y estaba `programado`, borra su MP4 de `salidas/narrador/<id>/` (está ignorado por git y la copia de Descargas queda).
 8. **Cerrar.**
-   - Pon `ultimo_turno` con la fecha y hora ISO.
+   - Pon `ultimo_turno` con la fecha y hora ISO **local, con su zona** (`2026-12-10T08:15:00-05:00`). Nunca en UTC: el lanzador compara la fecha local y, con UTC, de noche creería que el turno de mañana ya corrió.
    - `git add datos/plano-del-golpe salidas/narrador/<ids tocados>`. No subas archivos de otras sesiones (`en-gk-*`, `hud`, `minimapa`, etc.).
    - Commit `Turno Plano: <n> programados, <n> producidos` con el pie de coautoría, y push. Si el push choca: `pull --rebase --autostash` y push otra vez.
 9. **Informe** (8 líneas como máximo):

@@ -1117,7 +1117,8 @@ switch ($Accion) {
             if ($Cuenta -and $Cuenta -ne $alias) { throw "El envio es para la cuenta $alias, no para $Cuenta" }
             UsarCuenta $Plataforma $alias
             if (Descartado ([string]$envio.clip)) { $res.estado = 'descartado'; throw "El usuario descarto este clip ($($prefijo)datos/publicador/descartados.json). No se sube a ninguna plataforma." }
-            $archivo = Join-Path $raiz ([string]$envio.archivo)
+            # Como en revisar, el archivo puede ser una ruta absoluta (p. ej. los Shorts del Narrador en Descargas)
+            $archivo = RutaDe ([string]$envio.archivo)
             if (-not (EsDeAqui ([IO.Path]::GetFullPath($archivo)))) { $res.estado = 'invalido'; throw "El video del envio ($($envio.archivo)) no es de esta PC, que trabaja en $dondeTrabaja. Sus clips estan en $($prefijo)salidas/clipero/clips/." }
             $v = Validar $envio $Plataforma $archivo
             $res.avisos = @($v.avisos)
