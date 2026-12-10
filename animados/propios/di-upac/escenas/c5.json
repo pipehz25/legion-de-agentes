@@ -1,0 +1,45 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-fecha": { "plantilla": "titular", "datos": { "insignia": "Ley 546 de 1999","lineas": ["Diciembre", "de 1999"], "resalta": 1, "todo_al_inicio": true, "calendario": { "arriba": "Dic", "numero": "23", "abajo": "1999", "lado": "derecha", "palabra": "veintitrés" } } },
+    "c5-capitolio": { "plantilla": "recorte", "datos": { "foto": "File:Capitolio Nacional de Colombia - Parte fachada sur.jpg", "pie": "Capitolio Nacional, en Bogotá (foto de 2022)", "insignia": "Congreso, 1999", "titulo": "La ley de vivienda", "texto": "Ley 546 de 1999, dictada por el Congreso", "lado": "derecha", "palabras": { "texto": "quinientos" } } },
+    "c5-uvr": { "plantilla": "cifra", "datos": { "cifra": "UVR", "contar": false, "antes": "Unidad de Valor Real", "rotulo": "Sigue solo a la inflación", "dibujo": "documento", "palabra_rotulo": "sigue" } },
+    "c5-prohibe": { "plantilla": "titular", "datos": { "insignia": "Ley 546, artículo 17", "lineas": ["Prohibido", "capitalizar", "intereses"], "resalta": 2, "dibujo": "documento", "palabra_dibujo": "prohibió" } },
+    "c5-recalcula": { "plantilla": "fichas", "datos": { "titulo": "La reliquidación", "fichas": [
+      { "texto": "Deuda en UPAC", "dibujo": "documento", "palabra": "deudas" },
+      { "texto": "Recalculada con inflación", "dibujo": "balanza", "palabra": "seguido", "resalta": true } ] } },
+    "c5-estado": { "plantilla": "cifra", "datos": { "cifra": "El Estado", "contar": false, "antes": "Abonó la diferencia", "rotulo": "Con títulos del Tesoro", "dibujo": "pluma" } },
+    "c5-repaso": { "plantilla": "titular", "datos": { "insignia": "Repaso rápido", "lineas": ["¿En qué año", "nació la UPAC?"], "resalta": 1, "todo_al_inicio": true,"dibujo": "calendario", "palabra_dibujo": "año" } },
+    "c5-adivina": { "plantilla": "fichas", "datos": { "titulo": "Tres años por adivinar", "fichas": [
+      { "texto": "¿Año de la UPAC?", "dibujo": "calendario", "en": 0.02 },
+      { "texto": "¿Año de la tasa?", "dibujo": "balanza", "palabra": "tasa" },
+      { "texto": "¿Año de la UVR?", "dibujo": "reloj", "palabra": "UVR" } ] } },
+    "c5-cadena": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "1972 idea", "palabra": "setenta" },
+      { "texto": "1994 fórmula", "palabra": "cuatro," } ] } },
+    "c5-fechas": { "plantilla": "linea-tiempo", "datos": { "titulo": "Las tres fechas", "actual": 2, "palabra_actual": "nueve,", "hitos": [
+      { "anio": "1972", "texto": "La idea: nace la UPAC" },
+      { "anio": "1994", "texto": "La fórmula: atada a la DTF" },
+      { "anio": "1999", "texto": "Los fallos y la ley nueva", "palabra": "nueve," } ] } },
+    "c5-familia": { "plantilla": "personaje", "datos": { "personaje": "deudora", "nombre": "Una deudora", "pose": "pensar", "anios": "Ilustración", "rol": "Su deuda creció más que su casa", "palabra_anios": "principio:", "palabra_rol": "una" } },
+    "c5-vara": { "plantilla": "fichas", "datos": { "titulo": "La vara de medir", "fichas": [
+      { "texto": "Una vara que sube", "dibujo": "reloj", "palabra": "mide" },
+      { "texto": "Más rápido que tu sueldo", "dibujo": "balanza", "palabra": "sube", "resalta": true } ] } },
+    "c5-uvr2": { "plantilla": "cifra", "datos": { "cifra": "UVR", "contar": false, "antes": "Por eso la", "rotulo": "Sigue solo a la inflación", "dibujo": "reloj", "palabra_rotulo": "sigue" } },
+    "c5-comenta": { "plantilla": "titular", "datos": { "insignia": "Ahora tú", "lineas": ["¿Alguien en tu", "familia tuvo un", "crédito en UPAC?"], "resalta": 2, "todo_al_inicio": true, "dibujo": "documento", "palabra_dibujo": "UPAC?" } },
+    "c5-cuentanos": { "plantilla": "fichas", "datos": { "titulo": "Cuéntanos en los comentarios", "fichas": [
+      { "texto": "Cómo lo vivieron", "dibujo": "documento", "palabra": "vivieron," },
+      { "texto": "Suscríbete al canal", "dibujo": "bandera", "palabra": "historias", "resalta": true } ] } },
+    "c5-aviso": { "plantilla": "cifra", "datos": { "cifra": "Educativo", "contar": false, "antes": "Contenido", "rotulo": "No es asesoría financiera", "dibujo": "documento" } }
+  },
+  "frases": [
+    { "id": "f34", "escena": "c5-fecha", "cortes": [{ "escena": "c5-capitolio", "palabra": 12 }] },
+    { "id": "f35", "escena": "c5-uvr", "cortes": [{ "escena": "c5-prohibe", "palabra": 14 }] },
+    { "id": "f36", "escena": "c5-recalcula", "cortes": [{ "escena": "c5-estado", "palabra": 13 }] },
+    { "id": "f37", "escena": "c5-repaso", "cortes": [{ "escena": "c5-adivina", "palabra": 12 }] },
+    { "id": "f38", "escena": "c5-cadena", "cortes": [{ "escena": "c5-fechas", "palabra": 14 }] },
+    { "id": "f39", "escena": "c5-familia", "cortes": [{ "escena": "c5-vara", "palabra": 11 }, { "escena": "c5-uvr2", "palabra": 24 }] },
+    { "id": "f40", "escena": "c5-comenta", "cortes": [{ "escena": "c5-cuentanos", "palabra": 12 }] },
+    { "id": "f41", "escena": "c5-aviso" }
+  ]
+}

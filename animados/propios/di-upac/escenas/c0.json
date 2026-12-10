@@ -1,0 +1,78 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-casa-anios": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Pagas tu casa", "durante años"],
+        "resalta": 1,
+        "dibujo": "calendario",
+        "palabra_dibujo": "años"
+      }
+    },
+    "c0-pregunta": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "¿Debes más de lo que vale?",
+        "foto": "File:Bogotá Carrera 14 A con calle 24 Sur barrio San José Sur.JPG",
+        "foto_pie": "Casa de ladrillo, Bogotá (foto de 2011)",
+        "fichas": [
+          { "texto": "Lo que debes", "dibujo": "documento", "palabra": "debiendo", "resalta": true },
+          { "texto": "Lo que vale la casa", "dibujo": "balanza", "palabra": "vale?" }
+        ]
+      }
+    },
+    "c0-mapa-colombia": {
+      "plantilla": "mapa",
+      "datos": {
+        "vistas": [{ "centro": [-74.2, 4.6], "ancho": 22 }],
+        "paises": [{ "id": "colombia", "color": "acento", "opacidad": 0.45, "en": 0 }],
+        "rotulos": [
+          { "texto": "Colombia", "lugar": [-73.2, 2.4], "estilo": "pais", "tam": 56, "en": 0.1 },
+          { "texto": "Mar Caribe", "lugar": [-75.5, 12.2], "estilo": "mar", "tam": 34, "en": 0.2 },
+          { "texto": "Océano Pacífico", "lugar": [-79.6, 3.4], "estilo": "mar", "tam": 34, "en": 0.2 }
+        ],
+        "marcas": [{ "texto": "Bogotá", "lugar": "bogota", "lado": "derecha", "tam": 34, "palabra": "familias" }],
+        "cartela": { "titulo": "Colombia", "sub": "Finales de los años noventa" },
+        "fichas": [{ "titulo": "Miles", "texto": "de familias", "dibujo": "documento", "lugar": "abajo-izquierda", "palabra": "miles" }]
+      }
+    },
+    "c0-creditos-upac": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Bogotá carrera 68 b con calle 25 Ciudad Salitre Occidental Fontibón.JPG",
+        "pie": "Edificio de ladrillo, Bogotá (2011)",
+        "insignia": "Vivienda a largo plazo",
+        "titulo": "Créditos en UPAC",
+        "texto": "Para comprar casa y pagarla a muchos años",
+        "lado": "izquierda",
+        "palabras": { "titulo": "UPAC,", "texto": "comprar" }
+      }
+    },
+    "c0-promesas": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "En este video",
+        "fichas": [
+          { "texto": "Adivinar cifras", "dibujo": "reloj", "palabra": "adivinar" },
+          { "texto": "¿Mito o realidad?", "dibujo": "balanza", "palabra": "mito" },
+          { "texto": "La Corte y el Congreso", "dibujo": "documento", "palabra": "Corte" }
+        ]
+      }
+    },
+    "c0-pista": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Una pista:", "el problema era", "una fórmula"],
+        "resalta": 2,
+        "dibujo": "documento",
+        "palabra_dibujo": "fórmula."
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-casa-anios", "cortes": [{ "escena": "c0-pregunta", "palabra": 10 }] },
+    { "id": "f2", "escena": "c0-mapa-colombia", "cortes": [{ "escena": "c0-creditos-upac", "palabra": 17 }] },
+    { "id": "f3", "escena": "c0-promesas", "cortes": [{ "escena": "c0-pista", "palabra": 19 }] }
+  ]
+}

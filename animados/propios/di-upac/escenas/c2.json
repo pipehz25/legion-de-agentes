@@ -1,0 +1,34 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-crecio": { "plantilla": "titular", "datos": { "insignia": "Años de auge", "lineas": ["El sistema", "creció"], "resalta": 1, "dibujo": "reloj", "palabra_dibujo": "años" } },
+    "c2-formula": { "plantilla": "fichas", "datos": { "titulo": "La fórmula de la UPAC", "fichas": [
+      { "texto": "La inflación", "dibujo": "reloj", "palabra": "cálculo" },
+      { "texto": "Más tasas de interés", "dibujo": "balanza", "palabra": "sumando", "resalta": true } ] } },
+    "c2-ley": { "plantilla": "cita", "datos": { "personaje": "congresista", "rol": "Congreso", "texto": "procurando que ésta también refleje los movimientos de la tasa de interés en la economía", "autor": "Ley 31 de 1992", "fuente": "Art. 16, literal f)" } },
+    "c2-linea": { "plantilla": "linea-tiempo", "datos": { "titulo": "Cómo cambió la fórmula", "actual": 2, "palabra_actual": "ató", "hitos": [
+      { "anio": "1972", "texto": "La UPAC sigue a la inflación" },
+      { "anio": "1992", "texto": "La ley pide reflejar las tasas de interés" },
+      { "anio": "1994", "texto": "La Junta la ata solo a la DTF", "palabra": "cuatro" } ] } },
+    "c2-mito": { "plantilla": "fichas", "datos": { "titulo": "La UPAC siempre siguió a la inflación", "fichas": [
+      { "texto": "¿Mito?", "dibujo": "balanza", "palabra": "Mito" },
+      { "texto": "¿Realidad?", "dibujo": "documento", "palabra": "realidad" } ] } },
+    "c2-veredicto": { "plantilla": "cifra", "datos": { "cifra": "Mito", "contar": false, "antes": "Veredicto:", "rotulo": "Nació atada a la inflación", "dibujo": "balanza" } },
+    "c2-tasa": { "plantilla": "titular", "datos": { "insignia": "No se mueve igual", "lineas": ["Una tasa", "de interés"], "resalta": 1, "todo_al_inicio": true,"dibujo": "balanza", "palabra_dibujo": "igual" } },
+    "c2-casas": { "plantilla": "recorte", "datos": { "foto": "File:Bogotá Carrera 14 A con calle 24 Sur barrio San José Sur.JPG", "pie": "Casa de ladrillo en Bogotá (foto de 2011)", "insignia": "Años noventa", "titulo": "Un crédito en auge", "texto": "Casas que subían de precio", "lado": "izquierda", "palabras": { "titulo": "crédito", "texto": "rápido," } } },
+    "c2-cuota": { "plantilla": "cifra", "datos": { "cifra": "Cuota baja", "contar": false, "antes": "Al principio:", "rotulo": "Menos plata al mes, más deuda después", "dibujo": "calendario" } },
+    "c2-cadena": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Cuota baja", "palabra": "cuota" },
+      { "texto": "Sin pagar", "palabra": "intereses" },
+      { "texto": "Más deuda", "palabra": "sumaban" } ] } },
+    "c2-intereses": { "plantilla": "titular", "datos": { "insignia": "Intereses no pagados", "lineas": ["Intereses", "sobre intereses"], "resalta": 1, "dibujo": "documento", "todo_al_inicio": true } }
+  },
+  "frases": [
+    { "id": "f12", "escena": "c2-crecio", "cortes": [{ "escena": "c2-formula", "palabra": 9 }] },
+    { "id": "f13", "escena": "c2-ley", "cortes": [{ "escena": "c2-linea", "palabra": 21 }] },
+    { "id": "f14", "escena": "c2-mito" },
+    { "id": "f15", "escena": "c2-veredicto", "cortes": [{ "escena": "c2-tasa", "palabra": 13 }] },
+    { "id": "f16", "escena": "c2-casas", "cortes": [{ "escena": "c2-cuota", "palabra": 15 }] },
+    { "id": "f17", "escena": "c2-cadena", "cortes": [{ "escena": "c2-intereses", "palabra": 15 }] }
+  ]
+}

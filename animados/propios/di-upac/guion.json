@@ -301,174 +301,1305 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-casa-anios": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Pagas tu casa",
+              "durante años"
+            ],
+            "resalta": 1,
+            "dibujo": "calendario",
+            "palabra_dibujo": "años"
+          }
+        },
+        "c0-pregunta": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Debes más de lo que vale?",
+            "foto": "File:Bogotá Carrera 14 A con calle 24 Sur barrio San José Sur.JPG",
+            "foto_pie": "Casa de ladrillo, Bogotá (foto de 2011)",
+            "fichas": [
+              {
+                "texto": "Lo que debes",
+                "dibujo": "documento",
+                "palabra": "debiendo",
+                "resalta": true
+              },
+              {
+                "texto": "Lo que vale la casa",
+                "dibujo": "balanza",
+                "palabra": "vale?"
+              }
+            ]
+          }
+        },
+        "c0-mapa-colombia": {
+          "plantilla": "mapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -74.2,
+                  4.6
+                ],
+                "ancho": 22
+              }
+            ],
+            "paises": [
+              {
+                "id": "colombia",
+                "color": "acento",
+                "opacidad": 0.45,
+                "en": 0
+              }
+            ],
+            "rotulos": [
+              {
+                "texto": "Colombia",
+                "lugar": [
+                  -73.2,
+                  2.4
+                ],
+                "estilo": "pais",
+                "tam": 56,
+                "en": 0.1
+              },
+              {
+                "texto": "Mar Caribe",
+                "lugar": [
+                  -75.5,
+                  12.2
+                ],
+                "estilo": "mar",
+                "tam": 34,
+                "en": 0.2
+              },
+              {
+                "texto": "Océano Pacífico",
+                "lugar": [
+                  -79.6,
+                  3.4
+                ],
+                "estilo": "mar",
+                "tam": 34,
+                "en": 0.2
+              }
+            ],
+            "marcas": [
+              {
+                "texto": "Bogotá",
+                "lugar": "bogota",
+                "lado": "derecha",
+                "tam": 34,
+                "palabra": "familias"
+              }
+            ],
+            "cartela": {
+              "titulo": "Colombia",
+              "sub": "Finales de los años noventa"
+            },
+            "fichas": [
+              {
+                "titulo": "Miles",
+                "texto": "de familias",
+                "dibujo": "documento",
+                "lugar": "abajo-izquierda",
+                "palabra": "miles"
+              }
+            ]
+          }
+        },
+        "c0-creditos-upac": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Bogotá carrera 68 b con calle 25 Ciudad Salitre Occidental Fontibón.JPG",
+            "pie": "Edificio de ladrillo, Bogotá (2011)",
+            "insignia": "Vivienda a largo plazo",
+            "titulo": "Créditos en UPAC",
+            "texto": "Para comprar casa y pagarla a muchos años",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "UPAC,",
+              "texto": "comprar"
+            }
+          }
+        },
+        "c0-promesas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "En este video",
+            "fichas": [
+              {
+                "texto": "Adivinar cifras",
+                "dibujo": "reloj",
+                "palabra": "adivinar"
+              },
+              {
+                "texto": "¿Mito o realidad?",
+                "dibujo": "balanza",
+                "palabra": "mito"
+              },
+              {
+                "texto": "La Corte y el Congreso",
+                "dibujo": "documento",
+                "palabra": "Corte"
+              }
+            ]
+          }
+        },
+        "c0-pista": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Una pista:",
+              "el problema era",
+              "una fórmula"
+            ],
+            "resalta": 2,
+            "dibujo": "documento",
+            "palabra_dibujo": "fórmula."
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
+          "escena": "c0-casa-anios",
           "texto": "¿Cómo puede alguien pagar su casa durante años y terminar debiendo más de lo que vale? Piénsalo un momento.",
+          "cortes": [
+            {
+              "escena": "c0-pregunta",
+              "palabra": 10
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f2",
-          "texto": "En la Colombia de finales de los noventa, eso les pasó a miles de familias con créditos en UPAC, un sistema para comprar vivienda a muchos años."
+          "escena": "c0-mapa-colombia",
+          "texto": "En la Colombia de finales de los noventa, eso les pasó a miles de familias con créditos en UPAC, un sistema para comprar vivienda a muchos años.",
+          "cortes": [
+            {
+              "escena": "c0-creditos-upac",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "Vas a adivinar cifras, votar entre mito y realidad y ver lo que decidieron la Corte y el Congreso. Una pista: el problema estaba en una fórmula."
+          "escena": "c0-promesas",
+          "texto": "Vas a adivinar cifras, votar entre mito y realidad y ver lo que decidieron la Corte y el Congreso. Una pista: el problema estaba en una fórmula.",
+          "cortes": [
+            {
+              "escena": "c0-pista",
+              "palabra": 19
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "Una idea contra la inflación",
-      "escenas": {},
+      "escenas": {
+        "c1-1972": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1972",
+            "rotulo": "El Gobierno crea un sistema nuevo",
+            "dibujo": "calendario",
+            "palabra_rotulo": "Gobierno"
+          }
+        },
+        "c1-currie": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Dr. Lauchlin Currie, Monopoly LCCN2016875650.jpg",
+            "pie": "Lauchlin Currie en 1939 (Library of Congress)",
+            "insignia": "Lauchlin Currie",
+            "titulo": "El economista",
+            "texto": "Nacido en Canadá, asesor del Gobierno",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "economista",
+              "texto": "Canadá,"
+            }
+          }
+        },
+        "c1-upac-nombre": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Se llamó",
+              "UPAC"
+            ],
+            "resalta": 1,
+            "insignia": "Unidad de Poder Adquisitivo Constante"
+          }
+        },
+        "c1-inflacion": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "El enemigo: la inflación",
+            "fichas": [
+              {
+                "texto": "Los precios suben",
+                "dibujo": "montana",
+                "palabra": "precios"
+              },
+              {
+                "texto": "Tu ahorro compra menos",
+                "dibujo": "balanza",
+                "palabra": "ahorro",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-sube-cada-dia": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La UPAC subía",
+              "cada día"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Cada",
+              "numero": "1",
+              "abajo": "día",
+              "lado": "derecha",
+              "palabra": "unidades"
+            }
+          }
+        },
+        "c1-cadena-ahorro": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Ahorro",
+                "palabra": 2
+              },
+              {
+                "texto": "Corporación",
+                "palabra": 5
+              },
+              {
+                "texto": "Préstamo",
+                "palabra": 10
+              }
+            ]
+          }
+        },
+        "c1-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Adivina antes",
+              "de que lo diga"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "Adivina"
+          }
+        },
+        "c1-que-pasa": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "¿Qué pasa con tu deuda?",
+            "fichas": [
+              {
+                "texto": "La UPAC sube",
+                "dibujo": "montana",
+                "palabra": "UPAC"
+              },
+              {
+                "texto": "¿Y tu deuda?",
+                "dibujo": "calendario",
+                "palabra": "sube?",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-sube-tambien": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Sube también.",
+              "Eso es indexar"
+            ],
+            "resalta": 1,
+            "insignia": "La deuda se ajusta con un índice"
+          }
+        },
+        "c1-indice-inflacion": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Si todo sigue a la inflación",
+            "fichas": [
+              {
+                "texto": "El índice: la inflación",
+                "dibujo": "documento",
+                "palabra": "índice"
+              },
+              {
+                "texto": "Tu sueldo la sigue",
+                "dibujo": "moneda",
+                "palabra": "sueldo"
+              },
+              {
+                "texto": "La cuenta se sostiene",
+                "dibujo": "balanza",
+                "palabra": "cuenta",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-ejemplo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Un ejemplo",
+              "1.000 UPAC",
+              "× $10.000 c/u"
+            ],
+            "resalta": 0,
+            "insignia": "Números redondos, no reales"
+          }
+        },
+        "c1-ejemplo-cifras": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Ejemplo con números redondos",
+            "cifras": [
+              {
+                "valor": 10,
+                "moneda": "$",
+                "unidad": "millones",
+                "rotulo": "Debes hoy",
+                "en": 0.1
+              },
+              {
+                "valor": 11,
+                "moneda": "$",
+                "unidad": "millones",
+                "rotulo": "Si la UPAC sube 10 %",
+                "palabra": "once",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f4",
+          "escena": "c1-1972",
           "texto": "Todo empieza en mil novecientos setenta y dos, cuando el Gobierno creó un sistema nuevo para financiar vivienda."
         },
         {
           "id": "f5",
-          "texto": "La idea era del economista Lauchlin Currie, nacido en Canadá y asesor del Gobierno. Se llamó UPAC: Unidad de Poder Adquisitivo Constante."
+          "escena": "c1-currie",
+          "texto": "La idea era del economista Lauchlin Currie, nacido en Canadá y asesor del Gobierno. Se llamó UPAC: Unidad de Poder Adquisitivo Constante.",
+          "cortes": [
+            {
+              "escena": "c1-upac-nombre",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f6",
-          "texto": "El enemigo era la inflación: si los precios suben, tu ahorro compra menos. Con la UPAC, el ahorro se contaba en unidades que subían cada día con la inflación."
+          "escena": "c1-inflacion",
+          "texto": "El enemigo era la inflación: si los precios suben, tu ahorro compra menos. Con la UPAC, el ahorro se contaba en unidades que subían cada día con la inflación.",
+          "cortes": [
+            {
+              "escena": "c1-sube-cada-dia",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f8",
+          "escena": "c1-cadena-ahorro",
           "texto": "Con ese ahorro, las nuevas corporaciones de ahorro y vivienda prestaban para comprar casa."
         },
         {
           "id": "f9",
+          "escena": "c1-adivina",
           "texto": "Adivina antes de que lo diga: si tu deuda también se cuenta en UPAC, ¿qué le pasa cuando la UPAC sube?",
+          "cortes": [
+            {
+              "escena": "c1-que-pasa",
+              "palabra": 14
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f10",
-          "texto": "Sube también. Eso es indexar: la deuda se ajusta con un índice. Si el índice es la inflación y tu sueldo la sigue, la cuenta se sostiene."
+          "escena": "c1-sube-tambien",
+          "texto": "Sube también. Eso es indexar: la deuda se ajusta con un índice. Si el índice es la inflación y tu sueldo la sigue, la cuenta se sostiene.",
+          "cortes": [
+            {
+              "escena": "c1-indice-inflacion",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f11",
-          "texto": "Un ejemplo redondo: debes mil UPAC de diez mil pesos, o sea, diez millones. Si la UPAC sube un diez por ciento, debes once millones sin pedir un peso más."
+          "escena": "c1-ejemplo",
+          "texto": "Un ejemplo redondo: debes mil UPAC de diez mil pesos, o sea, diez millones. Si la UPAC sube un diez por ciento, debes once millones sin pedir un peso más.",
+          "cortes": [
+            {
+              "escena": "c1-ejemplo-cifras",
+              "palabra": 12
+            }
+          ]
         }
       ]
     },
     {
       "id": "c2",
       "titulo": "La fórmula cambió",
-      "escenas": {},
+      "escenas": {
+        "c2-crecio": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Años de auge",
+            "lineas": [
+              "El sistema",
+              "creció"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "años"
+          }
+        },
+        "c2-formula": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La fórmula de la UPAC",
+            "fichas": [
+              {
+                "texto": "La inflación",
+                "dibujo": "reloj",
+                "palabra": "cálculo"
+              },
+              {
+                "texto": "Más tasas de interés",
+                "dibujo": "balanza",
+                "palabra": "sumando",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-ley": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "congresista",
+            "rol": "Congreso",
+            "texto": "procurando que ésta también refleje los movimientos de la tasa de interés en la economía",
+            "autor": "Ley 31 de 1992",
+            "fuente": "Art. 16, literal f)"
+          }
+        },
+        "c2-linea": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Cómo cambió la fórmula",
+            "actual": 2,
+            "palabra_actual": "ató",
+            "hitos": [
+              {
+                "anio": "1972",
+                "texto": "La UPAC sigue a la inflación"
+              },
+              {
+                "anio": "1992",
+                "texto": "La ley pide reflejar las tasas de interés"
+              },
+              {
+                "anio": "1994",
+                "texto": "La Junta la ata solo a la DTF",
+                "palabra": "cuatro"
+              }
+            ]
+          }
+        },
+        "c2-mito": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La UPAC siempre siguió a la inflación",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "balanza",
+                "palabra": "Mito"
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "documento",
+                "palabra": "realidad"
+              }
+            ]
+          }
+        },
+        "c2-veredicto": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Mito",
+            "contar": false,
+            "antes": "Veredicto:",
+            "rotulo": "Nació atada a la inflación",
+            "dibujo": "balanza"
+          }
+        },
+        "c2-tasa": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "No se mueve igual",
+            "lineas": [
+              "Una tasa",
+              "de interés"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "balanza",
+            "palabra_dibujo": "igual"
+          }
+        },
+        "c2-casas": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Bogotá Carrera 14 A con calle 24 Sur barrio San José Sur.JPG",
+            "pie": "Casa de ladrillo en Bogotá (foto de 2011)",
+            "insignia": "Años noventa",
+            "titulo": "Un crédito en auge",
+            "texto": "Casas que subían de precio",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "crédito",
+              "texto": "rápido,"
+            }
+          }
+        },
+        "c2-cuota": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Cuota baja",
+            "contar": false,
+            "antes": "Al principio:",
+            "rotulo": "Menos plata al mes, más deuda después",
+            "dibujo": "calendario"
+          }
+        },
+        "c2-cadena": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Cuota baja",
+                "palabra": "cuota"
+              },
+              {
+                "texto": "Sin pagar",
+                "palabra": "intereses"
+              },
+              {
+                "texto": "Más deuda",
+                "palabra": "sumaban"
+              }
+            ]
+          }
+        },
+        "c2-intereses": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Intereses no pagados",
+            "lineas": [
+              "Intereses",
+              "sobre intereses"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f12",
-          "texto": "Durante años el sistema creció. Pero su fórmula fue cambiando: al cálculo se le fueron sumando tasas de interés."
+          "escena": "c2-crecio",
+          "texto": "Durante años el sistema creció. Pero su fórmula fue cambiando: al cálculo se le fueron sumando tasas de interés.",
+          "cortes": [
+            {
+              "escena": "c2-formula",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f13",
-          "texto": "Una ley de mil novecientos noventa y dos pidió reflejar también las tasas de interés, y en mil novecientos noventa y cuatro la Junta del Banco de la República ató la UPAC solo a la DTF."
+          "escena": "c2-ley",
+          "texto": "Una ley de mil novecientos noventa y dos pidió reflejar también las tasas de interés, y en mil novecientos noventa y cuatro la Junta del Banco de la República ató la UPAC solo a la DTF.",
+          "cortes": [
+            {
+              "escena": "c2-linea",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f14",
+          "escena": "c2-mito",
           "texto": "¿Mito o realidad? «La UPAC siempre siguió a la inflación.» Piénsalo.",
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f15",
-          "texto": "Mito. Nació atada a la inflación, pero desde mil novecientos noventa y cuatro dependía de una tasa de interés, que no se mueve igual que los precios ni que los sueldos."
+          "escena": "c2-veredicto",
+          "texto": "Mito. Nació atada a la inflación, pero desde mil novecientos noventa y cuatro dependía de una tasa de interés, que no se mueve igual que los precios ni que los sueldos.",
+          "cortes": [
+            {
+              "escena": "c2-tasa",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f16",
-          "texto": "En los noventa, el crédito de vivienda crecía rápido, las casas subían de precio y había créditos con cuotas muy bajas al principio."
+          "escena": "c2-casas",
+          "texto": "En los noventa, el crédito de vivienda crecía rápido, las casas subían de precio y había créditos con cuotas muy bajas al principio.",
+          "cortes": [
+            {
+              "escena": "c2-cuota",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f17",
-          "texto": "Pero esa cuota baja tenía un costo: los intereses no pagados se sumaban a la deuda. Intereses sobre intereses."
+          "escena": "c2-cadena",
+          "texto": "Pero esa cuota baja tenía un costo: los intereses no pagados se sumaban a la deuda. Intereses sobre intereses.",
+          "cortes": [
+            {
+              "escena": "c2-intereses",
+              "palabra": 15
+            }
+          ]
         }
       ]
     },
     {
       "id": "c3",
       "titulo": "La tormenta de 1998",
-      "escenas": {},
+      "escenas": {
+        "c3-tormenta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La tormenta",
+              "de 1998"
+            ],
+            "resalta": 1,
+            "dibujo": "lluvia",
+            "palabra_dibujo": "tormenta:"
+          }
+        },
+        "c3-causas-1998": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Lo que pasó en 1998",
+            "fichas": [
+              {
+                "texto": "Crisis asiática",
+                "dibujo": "derrumbe",
+                "palabra": "crisis"
+              },
+              {
+                "texto": "Sale capital",
+                "dibujo": "barco",
+                "palabra": "salió"
+              },
+              {
+                "texto": "Defender el cambio",
+                "dibujo": "balanza",
+                "palabra": "defender"
+              },
+              {
+                "texto": "Tasas de interés suben",
+                "dibujo": "montana",
+                "palabra": "subieron",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-deuda-dispara": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Deuda atada",
+              "a la tasa:",
+              "se disparó"
+            ],
+            "resalta": 2,
+            "dibujo": "volcan",
+            "palabra_dibujo": "dispararon."
+          }
+        },
+        "c3-deuda-y-sueldo": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "deudor",
+              "rol": "La deuda se dispara",
+              "pose": "brazos-cruzados",
+              "expresion": "serio"
+            },
+            "derecha": {
+              "personaje": "deudora",
+              "rol": "El sueldo sigue la inflación",
+              "pose": "neutral",
+              "expresion": "pensativo"
+            }
+          }
+        },
+        "c3-frenaba": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Se frena",
+                "palabra": 4
+              },
+              {
+                "texto": "Desempleo",
+                "palabra": 6
+              },
+              {
+                "texto": "Casa baja",
+                "palabra": 10
+              }
+            ]
+          }
+        },
+        "c3-piezas": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Junta las piezas",
+            "hitos": [
+              {
+                "anio": "Pieza 1",
+                "texto": "Una deuda que crece",
+                "palabra": "deuda"
+              },
+              {
+                "anio": "Pieza 2",
+                "texto": "Un sueldo que no alcanza",
+                "palabra": "sueldo"
+              },
+              {
+                "anio": "Pieza 3",
+                "texto": "Una casa que vale menos",
+                "palabra": "casa"
+              }
+            ]
+          }
+        },
+        "c3-que-paso": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Qué crees",
+              "que pasó?"
+            ],
+            "resalta": 1,
+            "dibujo": "balanza",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-miles": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Para miles de familias",
+            "foto": "File:Bogotá Carrera 14 A con calle 24 Sur barrio San José Sur.JPG",
+            "foto_pie": "Casa de ladrillo, Bogotá (foto de 2011)",
+            "fichas": [
+              {
+                "texto": "La deuda",
+                "dibujo": "documento",
+                "palabra": "deuda"
+              },
+              {
+                "texto": "Más grande que la casa",
+                "dibujo": "montana",
+                "palabra": "grande",
+                "resalta": true
+              },
+              {
+                "texto": "Dejaron de pagar",
+                "dibujo": "reloj",
+                "palabra": "dejaron"
+              }
+            ]
+          }
+        },
+        "c3-adivina-cifra": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Adivina",
+              "esta cifra"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "cifra:"
+          }
+        },
+        "c3-cifra-oculta": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "? %",
+            "antes": "¿Qué parte?",
+            "rotulo": "de los créditos llegó a estar atrasada",
+            "dibujo": "reloj"
+          }
+        },
+        "c3-dic-1996": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Diciembre",
+              "de 1996"
+            ],
+            "resalta": 1,
+            "dibujo": "calendario"
+          }
+        },
+        "c3-cartera-vencida": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Cartera vencida de las corporaciones",
+            "decimales": 1,
+            "cifras": [
+              {
+                "valor": 5.6,
+                "unidad": "%",
+                "rotulo": "Dic. de 1996",
+                "palabra": "cinco"
+              },
+              {
+                "valor": 21.6,
+                "unidad": "%",
+                "rotulo": "Nov. de 1999: casi 4 veces",
+                "palabra": "veintiuno",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-entregar": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Miles entregaron",
+              "su casa"
+            ],
+            "resalta": 1,
+            "dibujo": "documento",
+            "palabra_dibujo": "casa"
+          }
+        },
+        "c3-dos-caminos": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Dos caminos",
+            "fichas": [
+              {
+                "texto": "Dación en pago",
+                "dibujo": "documento",
+                "palabra": "dación"
+              },
+              {
+                "texto": "Procesos de cobro",
+                "dibujo": "balanza",
+                "palabra": "procesos"
+              }
+            ]
+          }
+        },
+        "c3-emergencia": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Emergencia",
+              "económica,",
+              "con alivios"
+            ],
+            "resalta": 2,
+            "insignia": "Finales de 1998",
+            "dibujo": "documento",
+            "palabra_dibujo": "emergencia"
+          }
+        },
+        "c3-cayo-economia": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 4,
+            "antes": "más de",
+            "unidad": "%",
+            "rotulo": "cayó la economía en 1999",
+            "dibujo": "derrumbe"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f18",
-          "texto": "En mil novecientos noventa y ocho llegó la tormenta: tras la crisis asiática salió capital, y para defender la tasa de cambio las tasas de interés subieron con fuerza."
+          "escena": "c3-tormenta",
+          "texto": "En mil novecientos noventa y ocho llegó la tormenta: tras la crisis asiática salió capital, y para defender la tasa de cambio las tasas de interés subieron con fuerza.",
+          "cortes": [
+            {
+              "escena": "c3-causas-1998",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f19",
-          "texto": "Como la UPAC seguía a esa tasa, las deudas en pesos se dispararon. Los sueldos, en cambio, subían más o menos con la inflación."
+          "escena": "c3-deuda-dispara",
+          "texto": "Como la UPAC seguía a esa tasa, las deudas en pesos se dispararon. Los sueldos, en cambio, subían más o menos con la inflación.",
+          "cortes": [
+            {
+              "escena": "c3-deuda-y-sueldo",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f20",
+          "escena": "c3-frenaba",
           "texto": "Y la economía se frenaba: el desempleo subía, y las casas empezaron a valer menos."
         },
         {
           "id": "f21",
+          "escena": "c3-piezas",
           "texto": "Junta las piezas: una deuda que crece, un sueldo que no alcanza y una casa que vale menos. ¿Qué crees que pasó?",
+          "cortes": [
+            {
+              "escena": "c3-que-paso",
+              "palabra": 18
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f22",
+          "escena": "c3-miles",
           "texto": "Que para miles de familias la deuda terminó siendo más grande que el valor de su casa. Y muchas dejaron de poder pagar."
         },
         {
           "id": "f23",
+          "escena": "c3-adivina-cifra",
           "texto": "Adivina esta cifra: ¿qué parte de los créditos de las corporaciones llegó a estar atrasada? Piénsalo.",
+          "cortes": [
+            {
+              "escena": "c3-cifra-oculta",
+              "palabra": 11
+            }
+          ],
           "interaccion": "revela-cifra",
           "pausa_despues": 3
         },
         {
           "id": "f24",
-          "texto": "En diciembre de mil novecientos noventa y seis era el cinco coma seis por ciento. En noviembre de mil novecientos noventa y nueve, el veintiuno coma seis. Casi cuatro veces más."
+          "escena": "c3-dic-1996",
+          "texto": "En diciembre de mil novecientos noventa y seis era el cinco coma seis por ciento. En noviembre de mil novecientos noventa y nueve, el veintiuno coma seis. Casi cuatro veces más.",
+          "cortes": [
+            {
+              "escena": "c3-cartera-vencida",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f25",
-          "texto": "Así, miles de familias entregaron su casa para saldar la deuda, la llamada dación en pago; otras la perdieron en procesos de cobro."
+          "escena": "c3-entregar",
+          "texto": "Así, miles de familias entregaron su casa para saldar la deuda, la llamada dación en pago; otras la perdieron en procesos de cobro.",
+          "cortes": [
+            {
+              "escena": "c3-dos-caminos",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f26",
-          "texto": "A finales de mil novecientos noventa y ocho, el Gobierno declaró la emergencia económica, con alivios para los deudores. Y en mil novecientos noventa y nueve la economía cayó más de cuatro por ciento."
+          "escena": "c3-emergencia",
+          "texto": "A finales de mil novecientos noventa y ocho, el Gobierno declaró la emergencia económica, con alivios para los deudores. Y en mil novecientos noventa y nueve la economía cayó más de cuatro por ciento.",
+          "cortes": [
+            {
+              "escena": "c3-cayo-economia",
+              "palabra": 19
+            }
+          ]
         }
       ]
     },
     {
       "id": "c4",
       "titulo": "Los fallos de la Corte",
-      "escenas": {},
+      "escenas": {
+        "c4-demanda": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Palacio de Justicia de Colombia, Bogotá.jpg",
+            "pie": "Palacio de Justicia, en Bogotá (foto de 2020)",
+            "insignia": "Altas cortes",
+            "titulo": "Varios ciudadanos demandaron",
+            "texto": "El sistema UPAC, ante la Corte",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "ciudadanos",
+              "texto": "sistema,"
+            }
+          }
+        },
+        "c4-tres": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 3,
+            "unidad": "fallos",
+            "antes": "Tomó",
+            "rotulo": "La Corte Constitucional, en 1999",
+            "dibujo": "balanza"
+          }
+        },
+        "c4-mayo": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "magistrado",
+            "pose": "discurso",
+            "anios": "C-383/99",
+            "rol": "27 de mayo: la UPAC sin tasas de interés",
+            "palabra_anios": "mayo,",
+            "palabra_rol": "UPAC"
+          }
+        },
+        "c4-inflacion": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Inflación",
+            "contar": false,
+            "antes": "Solo debía seguir la",
+            "rotulo": "Mantener el poder de compra",
+            "dibujo": "balanza",
+            "palabra_rotulo": "poder"
+          }
+        },
+        "c4-sept": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Sentencia C-700 de 1999",
+            "lineas": [
+              "Sistema UPAC",
+              "inconstitucional"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Sep",
+              "numero": "16",
+              "abajo": "1999",
+              "lado": "derecha",
+              "palabra": "septiembre"
+            }
+          }
+        },
+        "c4-ley-marco": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "magistrado",
+              "nombre": "La Corte",
+              "rol": "Decide si es constitucional",
+              "expresion": "serio"
+            },
+            "derecha": {
+              "personaje": "congresista",
+              "nombre": "El Congreso",
+              "rol": "Dicta las leyes",
+              "expresion": "pensativo"
+            },
+            "firma": "derecha",
+            "palabra_firma": "ley"
+          }
+        },
+        "c4-plazo": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Junio de 2000",
+            "contar": false,
+            "antes": "Plazo para el Congreso:",
+            "rotulo": "Para dictar la ley marco",
+            "dibujo": "calendario"
+          }
+        },
+        "c4-oct": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Sentencia C-747 de 1999",
+            "lineas": [
+              "Intereses",
+              "sobre intereses"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Oct",
+              "numero": "6",
+              "abajo": "1999",
+              "lado": "derecha",
+              "palabra": "octubre"
+            }
+          }
+        },
+        "c4-mito": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La Corte borró las deudas de vivienda",
+            "fichas": [
+              {
+                "texto": "¿Mito?",
+                "dibujo": "balanza",
+                "palabra": "Mito"
+              },
+              {
+                "texto": "¿Realidad?",
+                "dibujo": "documento",
+                "palabra": "realidad"
+              }
+            ]
+          }
+        },
+        "c4-veredicto": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Mito",
+            "contar": false,
+            "antes": "Veredicto:",
+            "rotulo": "Las deudas siguieron",
+            "dibujo": "balanza"
+          }
+        },
+        "c4-congreso": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "congresista",
+            "pose": "senalar",
+            "anios": "Ley marco",
+            "rol": "Tuvo que crear un sistema nuevo",
+            "palabra_anios": "Congreso",
+            "palabra_rol": "tuvo"
+          }
+        },
+        "c4-lecturas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Dos lecturas de los fallos",
+            "fichas": [
+              {
+                "texto": "Protegió a los deudores",
+                "dibujo": "balanza",
+                "palabra": "discuten"
+              },
+              {
+                "texto": "Alargó la crisis del crédito",
+                "dibujo": "reloj",
+                "palabra": "otros,",
+                "resalta": true
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f27",
-          "texto": "Varios ciudadanos demandaron el sistema, y en mil novecientos noventa y nueve la Corte Constitucional tomó tres decisiones."
+          "escena": "c4-demanda",
+          "texto": "Varios ciudadanos demandaron el sistema, y en mil novecientos noventa y nueve la Corte Constitucional tomó tres decisiones.",
+          "cortes": [
+            {
+              "escena": "c4-tres",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f28",
-          "texto": "En mayo, dijo que la UPAC no podía reflejar las tasas de interés: solo debía mantener el poder de compra, es decir, seguir la inflación."
+          "escena": "c4-mayo",
+          "texto": "En mayo, dijo que la UPAC no podía reflejar las tasas de interés: solo debía mantener el poder de compra, es decir, seguir la inflación.",
+          "cortes": [
+            {
+              "escena": "c4-inflacion",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f29",
-          "texto": "En septiembre declaró inconstitucional el sistema UPAC: esas reglas debía darlas el Congreso con una ley marco, y le dio plazo hasta junio del año dos mil."
+          "escena": "c4-sept",
+          "texto": "En septiembre declaró inconstitucional el sistema UPAC: esas reglas debía darlas el Congreso con una ley marco, y le dio plazo hasta junio del año dos mil.",
+          "cortes": [
+            {
+              "escena": "c4-ley-marco",
+              "palabra": 7
+            },
+            {
+              "escena": "c4-plazo",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f30",
+          "escena": "c4-oct",
           "texto": "Y en octubre dijo que en los créditos de vivienda no se podían cobrar intereses sobre intereses."
         },
         {
           "id": "f31",
+          "escena": "c4-mito",
           "texto": "¿Mito o realidad? «La Corte borró las deudas de vivienda.» Piénsalo.",
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f32",
-          "texto": "Mito. Las deudas siguieron; cambió la forma de calcularlas, y el Congreso tuvo que crear un sistema nuevo."
+          "escena": "c4-veredicto",
+          "texto": "Mito. Las deudas siguieron; cambió la forma de calcularlas, y el Congreso tuvo que crear un sistema nuevo.",
+          "cortes": [
+            {
+              "escena": "c4-congreso",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f33",
+          "escena": "c4-lecturas",
           "texto": "Esos fallos aún se discuten: unos dicen que protegieron a los deudores; otros, que la incertidumbre alargó la crisis del crédito."
         }
       ]
@@ -476,41 +1607,344 @@
     {
       "id": "c5",
       "titulo": "Nace la UVR",
-      "escenas": {},
+      "escenas": {
+        "c5-fecha": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Ley 546 de 1999",
+            "lineas": [
+              "Diciembre",
+              "de 1999"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Dic",
+              "numero": "23",
+              "abajo": "1999",
+              "lado": "derecha",
+              "palabra": "veintitrés"
+            }
+          }
+        },
+        "c5-capitolio": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Capitolio Nacional de Colombia - Parte fachada sur.jpg",
+            "pie": "Capitolio Nacional, en Bogotá (foto de 2022)",
+            "insignia": "Congreso, 1999",
+            "titulo": "La ley de vivienda",
+            "texto": "Ley 546 de 1999, dictada por el Congreso",
+            "lado": "derecha",
+            "palabras": {
+              "texto": "quinientos"
+            }
+          }
+        },
+        "c5-uvr": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "UVR",
+            "contar": false,
+            "antes": "Unidad de Valor Real",
+            "rotulo": "Sigue solo a la inflación",
+            "dibujo": "documento",
+            "palabra_rotulo": "sigue"
+          }
+        },
+        "c5-prohibe": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Ley 546, artículo 17",
+            "lineas": [
+              "Prohibido",
+              "capitalizar",
+              "intereses"
+            ],
+            "resalta": 2,
+            "dibujo": "documento",
+            "palabra_dibujo": "prohibió"
+          }
+        },
+        "c5-recalcula": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La reliquidación",
+            "fichas": [
+              {
+                "texto": "Deuda en UPAC",
+                "dibujo": "documento",
+                "palabra": "deudas"
+              },
+              {
+                "texto": "Recalculada con inflación",
+                "dibujo": "balanza",
+                "palabra": "seguido",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-estado": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "El Estado",
+            "contar": false,
+            "antes": "Abonó la diferencia",
+            "rotulo": "Con títulos del Tesoro",
+            "dibujo": "pluma"
+          }
+        },
+        "c5-repaso": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Repaso rápido",
+            "lineas": [
+              "¿En qué año",
+              "nació la UPAC?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "calendario",
+            "palabra_dibujo": "año"
+          }
+        },
+        "c5-adivina": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Tres años por adivinar",
+            "fichas": [
+              {
+                "texto": "¿Año de la UPAC?",
+                "dibujo": "calendario",
+                "en": 0.02
+              },
+              {
+                "texto": "¿Año de la tasa?",
+                "dibujo": "balanza",
+                "palabra": "tasa"
+              },
+              {
+                "texto": "¿Año de la UVR?",
+                "dibujo": "reloj",
+                "palabra": "UVR"
+              }
+            ]
+          }
+        },
+        "c5-cadena": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "1972 idea",
+                "palabra": "setenta"
+              },
+              {
+                "texto": "1994 fórmula",
+                "palabra": "cuatro,"
+              }
+            ]
+          }
+        },
+        "c5-fechas": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Las tres fechas",
+            "actual": 2,
+            "palabra_actual": "nueve,",
+            "hitos": [
+              {
+                "anio": "1972",
+                "texto": "La idea: nace la UPAC"
+              },
+              {
+                "anio": "1994",
+                "texto": "La fórmula: atada a la DTF"
+              },
+              {
+                "anio": "1999",
+                "texto": "Los fallos y la ley nueva",
+                "palabra": "nueve,"
+              }
+            ]
+          }
+        },
+        "c5-familia": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "deudora",
+            "nombre": "Una deudora",
+            "pose": "pensar",
+            "anios": "Ilustración",
+            "rol": "Su deuda creció más que su casa",
+            "palabra_anios": "principio:",
+            "palabra_rol": "una"
+          }
+        },
+        "c5-vara": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La vara de medir",
+            "fichas": [
+              {
+                "texto": "Una vara que sube",
+                "dibujo": "reloj",
+                "palabra": "mide"
+              },
+              {
+                "texto": "Más rápido que tu sueldo",
+                "dibujo": "balanza",
+                "palabra": "sube",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-uvr2": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "UVR",
+            "contar": false,
+            "antes": "Por eso la",
+            "rotulo": "Sigue solo a la inflación",
+            "dibujo": "reloj",
+            "palabra_rotulo": "sigue"
+          }
+        },
+        "c5-comenta": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Ahora tú",
+            "lineas": [
+              "¿Alguien en tu",
+              "familia tuvo un",
+              "crédito en UPAC?"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true,
+            "dibujo": "documento",
+            "palabra_dibujo": "UPAC?"
+          }
+        },
+        "c5-cuentanos": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Cuéntanos en los comentarios",
+            "fichas": [
+              {
+                "texto": "Cómo lo vivieron",
+                "dibujo": "documento",
+                "palabra": "vivieron,"
+              },
+              {
+                "texto": "Suscríbete al canal",
+                "dibujo": "bandera",
+                "palabra": "historias",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-aviso": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Educativo",
+            "contar": false,
+            "antes": "Contenido",
+            "rotulo": "No es asesoría financiera",
+            "dibujo": "documento"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f34",
-          "texto": "El veintitrés de diciembre de mil novecientos noventa y nueve se expidió la Ley quinientos cuarenta y seis, la ley de vivienda."
+          "escena": "c5-fecha",
+          "texto": "El veintitrés de diciembre de mil novecientos noventa y nueve se expidió la Ley quinientos cuarenta y seis, la ley de vivienda.",
+          "cortes": [
+            {
+              "escena": "c5-capitolio",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f35",
-          "texto": "Creó la UVR, la Unidad de Valor Real, que sigue solo a la inflación. Y prohibió capitalizar intereses en estos créditos."
+          "escena": "c5-uvr",
+          "texto": "Creó la UVR, la Unidad de Valor Real, que sigue solo a la inflación. Y prohibió capitalizar intereses en estos créditos.",
+          "cortes": [
+            {
+              "escena": "c5-prohibe",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f36",
-          "texto": "También ordenó recalcular las deudas en UPAC como si hubieran seguido la inflación, y el Estado abonó la diferencia con títulos del Tesoro."
+          "escena": "c5-recalcula",
+          "texto": "También ordenó recalcular las deudas en UPAC como si hubieran seguido la inflación, y el Estado abonó la diferencia con títulos del Tesoro.",
+          "cortes": [
+            {
+              "escena": "c5-estado",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f37",
+          "escena": "c5-repaso",
           "texto": "Repaso rápido: ¿en qué año nació la UPAC, en cuál quedó atada a una tasa de interés y en cuál llegó la UVR?",
+          "cortes": [
+            {
+              "escena": "c5-adivina",
+              "palabra": 12
+            }
+          ],
           "interaccion": "repaso",
           "pausa_despues": 2.5
         },
         {
           "id": "f38",
-          "texto": "Mil novecientos setenta y dos, la idea; mil novecientos noventa y cuatro, la fórmula; y mil novecientos noventa y nueve, los fallos y la ley nueva."
+          "escena": "c5-cadena",
+          "texto": "Mil novecientos setenta y dos, la idea; mil novecientos noventa y cuatro, la fórmula; y mil novecientos noventa y nueve, los fallos y la ley nueva.",
+          "cortes": [
+            {
+              "escena": "c5-fechas",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f39",
-          "texto": "Volvamos al principio: una deuda puede crecer más que tu casa si se mide con una vara que sube más rápido que tu sueldo. Por eso la UVR sigue solo a la inflación."
+          "escena": "c5-familia",
+          "texto": "Volvamos al principio: una deuda puede crecer más que tu casa si se mide con una vara que sube más rápido que tu sueldo. Por eso la UVR sigue solo a la inflación.",
+          "cortes": [
+            {
+              "escena": "c5-vara",
+              "palabra": 11
+            },
+            {
+              "escena": "c5-uvr2",
+              "palabra": 24
+            }
+          ]
         },
         {
           "id": "f40",
+          "escena": "c5-comenta",
           "texto": "Y ahora tú: ¿alguien en tu familia tuvo un crédito en UPAC? Cuéntanos cómo lo vivieron, y si te gustan estas historias con fuentes, suscríbete.",
+          "cortes": [
+            {
+              "escena": "c5-cuentanos",
+              "palabra": 12
+            }
+          ],
           "interaccion": "comentar"
         },
         {
           "id": "f41",
+          "escena": "c5-aviso",
           "texto": "Contenido educativo, no es asesoría financiera."
         }
       ]

@@ -1,0 +1,127 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-1972": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "1972",
+        "rotulo": "El Gobierno crea un sistema nuevo",
+        "dibujo": "calendario",
+        "palabra_rotulo": "Gobierno"
+      }
+    },
+    "c1-currie": {
+      "plantilla": "recorte",
+      "datos": {
+        "foto": "File:Dr. Lauchlin Currie, Monopoly LCCN2016875650.jpg",
+        "pie": "Lauchlin Currie en 1939 (Library of Congress)",
+        "insignia": "Lauchlin Currie",
+        "titulo": "El economista",
+        "texto": "Nacido en Canadá, asesor del Gobierno",
+        "lado": "izquierda",
+        "palabras": { "titulo": "economista", "texto": "Canadá," }
+      }
+    },
+    "c1-upac-nombre": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Se llamó", "UPAC"],
+        "resalta": 1,
+        "insignia": "Unidad de Poder Adquisitivo Constante"
+      }
+    },
+    "c1-inflacion": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "El enemigo: la inflación",
+        "fichas": [
+          { "texto": "Los precios suben", "dibujo": "montana", "palabra": "precios" },
+          { "texto": "Tu ahorro compra menos", "dibujo": "balanza", "palabra": "ahorro", "resalta": true }
+        ]
+      }
+    },
+    "c1-sube-cada-dia": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["La UPAC subía", "cada día"],
+        "resalta": 1,
+        "calendario": { "arriba": "Cada", "numero": "1", "abajo": "día", "lado": "derecha", "palabra": "unidades" }
+      }
+    },
+    "c1-cadena-ahorro": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Ahorro", "palabra": 2 },
+          { "texto": "Corporación", "palabra": 5 },
+          { "texto": "Préstamo", "palabra": 10 }
+        ]
+      }
+    },
+    "c1-adivina": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Adivina antes", "de que lo diga"],
+        "resalta": 1,
+        "dibujo": "reloj",
+        "palabra_dibujo": "Adivina"
+      }
+    },
+    "c1-que-pasa": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "¿Qué pasa con tu deuda?",
+        "fichas": [
+          { "texto": "La UPAC sube", "dibujo": "montana", "palabra": "UPAC" },
+          { "texto": "¿Y tu deuda?", "dibujo": "calendario", "palabra": "sube?", "resalta": true }
+        ]
+      }
+    },
+    "c1-sube-tambien": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Sube también.", "Eso es indexar"],
+        "resalta": 1,
+        "insignia": "La deuda se ajusta con un índice"
+      }
+    },
+    "c1-indice-inflacion": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Si todo sigue a la inflación",
+        "fichas": [
+          { "texto": "El índice: la inflación", "dibujo": "documento", "palabra": "índice" },
+          { "texto": "Tu sueldo la sigue", "dibujo": "moneda", "palabra": "sueldo" },
+          { "texto": "La cuenta se sostiene", "dibujo": "balanza", "palabra": "cuenta", "resalta": true }
+        ]
+      }
+    },
+    "c1-ejemplo": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Un ejemplo", "1.000 UPAC", "× $10.000 c/u"],
+        "resalta": 0,
+        "insignia": "Números redondos, no reales"
+      }
+    },
+    "c1-ejemplo-cifras": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Ejemplo con números redondos",
+        "cifras": [
+          { "valor": 10, "moneda": "$", "unidad": "millones", "rotulo": "Debes hoy", "en": 0.1 },
+          { "valor": 11, "moneda": "$", "unidad": "millones", "rotulo": "Si la UPAC sube 10 %", "palabra": "once", "resalta": true }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f4", "escena": "c1-1972" },
+    { "id": "f5", "escena": "c1-currie", "cortes": [{ "escena": "c1-upac-nombre", "palabra": 14 }] },
+    { "id": "f6", "escena": "c1-inflacion", "cortes": [{ "escena": "c1-sube-cada-dia", "palabra": 13 }] },
+    { "id": "f8", "escena": "c1-cadena-ahorro" },
+    { "id": "f9", "escena": "c1-adivina", "cortes": [{ "escena": "c1-que-pasa", "palabra": 14 }] },
+    { "id": "f10", "escena": "c1-sube-tambien", "cortes": [{ "escena": "c1-indice-inflacion", "palabra": 12 }] },
+    { "id": "f11", "escena": "c1-ejemplo", "cortes": [{ "escena": "c1-ejemplo-cifras", "palabra": 12 }] }
+  ]
+}

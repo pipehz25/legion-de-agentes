@@ -1,0 +1,33 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-demanda": { "plantilla": "recorte", "datos": { "foto": "File:Palacio de Justicia de Colombia, Bogotá.jpg", "pie": "Palacio de Justicia, en Bogotá (foto de 2020)", "insignia": "Altas cortes", "titulo": "Varios ciudadanos demandaron", "texto": "El sistema UPAC, ante la Corte", "lado": "izquierda", "palabras": { "titulo": "ciudadanos", "texto": "sistema," } } },
+    "c4-tres": { "plantilla": "cifra", "datos": { "valor": 3, "unidad": "fallos", "antes": "Tomó", "rotulo": "La Corte Constitucional, en 1999", "dibujo": "balanza" } },
+    "c4-mayo": { "plantilla": "personaje", "datos": { "personaje": "magistrado", "pose": "discurso", "anios": "C-383/99", "rol": "27 de mayo: la UPAC sin tasas de interés", "palabra_anios": "mayo,", "palabra_rol": "UPAC" } },
+    "c4-inflacion": { "plantilla": "cifra", "datos": { "cifra": "Inflación", "contar": false, "antes": "Solo debía seguir la", "rotulo": "Mantener el poder de compra", "dibujo": "balanza", "palabra_rotulo": "poder" } },
+    "c4-sept": { "plantilla": "titular", "datos": { "insignia": "Sentencia C-700 de 1999", "lineas": ["Sistema UPAC", "inconstitucional"], "resalta": 1, "todo_al_inicio": true,"calendario": { "arriba": "Sep", "numero": "16", "abajo": "1999", "lado": "derecha", "palabra": "septiembre" } } },
+    "c4-ley-marco": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "magistrado", "nombre": "La Corte", "rol": "Decide si es constitucional", "expresion": "serio" },
+      "derecha": { "personaje": "congresista", "nombre": "El Congreso", "rol": "Dicta las leyes", "expresion": "pensativo" },
+      "firma": "derecha", "palabra_firma": "ley" } },
+    "c4-plazo": { "plantilla": "cifra", "datos": { "cifra": "Junio de 2000", "contar": false, "antes": "Plazo para el Congreso:", "rotulo": "Para dictar la ley marco", "dibujo": "calendario" } },
+    "c4-oct": { "plantilla": "titular", "datos": { "insignia": "Sentencia C-747 de 1999", "lineas": ["Intereses", "sobre intereses"], "resalta": 1, "todo_al_inicio": true,"calendario": { "arriba": "Oct", "numero": "6", "abajo": "1999", "lado": "derecha", "palabra": "octubre" } } },
+    "c4-mito": { "plantilla": "fichas", "datos": { "titulo": "La Corte borró las deudas de vivienda", "fichas": [
+      { "texto": "¿Mito?", "dibujo": "balanza", "palabra": "Mito" },
+      { "texto": "¿Realidad?", "dibujo": "documento", "palabra": "realidad" } ] } },
+    "c4-veredicto": { "plantilla": "cifra", "datos": { "cifra": "Mito", "contar": false, "antes": "Veredicto:", "rotulo": "Las deudas siguieron", "dibujo": "balanza" } },
+    "c4-congreso": { "plantilla": "personaje", "datos": { "personaje": "congresista", "pose": "senalar", "anios": "Ley marco", "rol": "Tuvo que crear un sistema nuevo", "palabra_anios": "Congreso", "palabra_rol": "tuvo" } },
+    "c4-lecturas": { "plantilla": "fichas", "datos": { "titulo": "Dos lecturas de los fallos", "fichas": [
+      { "texto": "Protegió a los deudores", "dibujo": "balanza", "palabra": "discuten" },
+      { "texto": "Alargó la crisis del crédito", "dibujo": "reloj", "palabra": "otros,", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f27", "escena": "c4-demanda", "cortes": [{ "escena": "c4-tres", "palabra": 12 }] },
+    { "id": "f28", "escena": "c4-mayo", "cortes": [{ "escena": "c4-inflacion", "palabra": 13 }] },
+    { "id": "f29", "escena": "c4-sept", "cortes": [{ "escena": "c4-ley-marco", "palabra": 7 }, { "escena": "c4-plazo", "palabra": 17 }] },
+    { "id": "f30", "escena": "c4-oct" },
+    { "id": "f31", "escena": "c4-mito" },
+    { "id": "f32", "escena": "c4-veredicto", "cortes": [{ "escena": "c4-congreso", "palabra": 8 }] },
+    { "id": "f33", "escena": "c4-lecturas" }
+  ]
+}
