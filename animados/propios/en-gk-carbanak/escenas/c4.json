@@ -1,0 +1,155 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-now": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["Now: the", "cash machines"], "resalta": 1, "dibujo": "cajero", "palabra_dibujo": "machines" }
+    },
+    "c4-settime": {
+      "plantilla": "fichas",
+      "datos": {
+        "fichas": [
+          { "texto": "At a set time", "dibujo": "reloj", "palabra": "set" },
+          { "texto": "Cash comes out", "dibujo": "cajero", "palabra": "dispense", "resalta": true }
+        ]
+      }
+    },
+    "c4-order": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Gang orders", "palabra": "ordered" },
+          { "texto": "ATM pays out", "palabra": "pay" },
+          { "texto": "Set time", "palabra": "time" }
+        ]
+      }
+    },
+    "c4-waiting": {
+      "plantilla": "personaje",
+      "datos": { "personaje": "cobrador", "pose": "brazos-cruzados", "anios": "Waiting", "rol": "Collects the cash", "palabra_rol": "collect" }
+    },
+    "c4-mules": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["Money", "mules"], "resalta": 1, "dibujo": "moneda", "palabra_dibujo": "money", "insignia": "Waiting helpers" }
+    },
+    "c4-notbroken": {
+      "plantilla": "fichas",
+      "datos": {
+        "fichas": [
+          { "texto": "Not broken", "dibujo": "cajero", "palabra": "broken" },
+          { "texto": "Doing as told", "dibujo": "documento", "palabra": "doing", "resalta": true }
+        ]
+      }
+    },
+    "c4-ukraine": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [31.5, 49], "ancho": 14 }],
+        "lugares": [{ "texto": "Ukraine", "lugar": [31.5, 49], "tipo": "punto", "palabra": "Ukraine" }],
+        "policia": [{ "lugar": [31.5, 49], "texto": "First alarm", "palabra": "alarm" }],
+        "panel": { "titulo": "The first alarm", "filas": [{ "etiqueta": "Where", "valor": "Ukraine", "palabra": "Ukraine" }, { "etiqueta": "Asks", "valor": "Kaspersky", "palabra": "Kaspersky" }] }
+      }
+    },
+    "c4-nothing": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["The machines", "reveal nothing"], "resalta": 1 }
+    },
+    "c4-russia": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          { "centro": [58, 54], "ancho": 28 },
+          { "centro": [86, 44], "ancho": 30, "palabra": "China" }
+        ],
+        "ruta": { "puntos": [[45, 56], [72, 52], [104, 36]], "estilo": "discontinua", "movil": "ninguno", "palabra": "sent", "hasta": "China" },
+        "lugares": [
+          { "texto": "A bank in Russia", "lugar": [45, 56], "tipo": "origen", "palabra": "Russia" },
+          { "texto": "China", "lugar": [104, 36], "tipo": "destino", "palabra": "China" }
+        ],
+        "panel": { "titulo": "The clue", "filas": [{ "etiqueta": "Data sent to", "valor": "China", "palabra": "China" }] }
+      }
+    },
+    "c4-mythreal": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Investigators proved $1 billion?",
+        "fichas": [
+          { "texto": "Myth", "dibujo": "derrumbe", "palabra": "Myth" },
+          { "texto": "Reality", "dibujo": "documento", "palabra": "reality" }
+        ]
+      }
+    },
+    "c4-myth": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["Myth,", "at least in 2015"], "resalta": 0 }
+    },
+    "c4-kaspersky": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Kaspersky, 2015",
+        "cifras": [
+          { "valor": 300, "moneda": "$", "unidad": "million", "rotulo": "Evidence of about", "palabra": "three" },
+          { "cifra": "1", "moneda": "$", "unidad": "billion", "rotulo": "Estimated total, up to", "palabra": "estimated", "resalta": true }
+        ]
+      }
+    },
+    "c4-later": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Same case, two numbers",
+        "actual": 1,
+        "palabra_actual": "Europol",
+        "hitos": [
+          { "anio": "2015", "texto": "Kaspersky: up to $1 billion" },
+          { "anio": "2018", "texto": "Europol: over 1 billion euros", "palabra": "Europol" }
+        ]
+      }
+    },
+    "c4-europol": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifras": [
+          { "cifra": "1", "moneda": "€", "unidad": "billion", "rotulo": "Europol: more than", "palabra": "one" },
+          { "valor": 1.2, "decimales": 1, "moneda": "$", "unidad": "billion", "rotulo": "About, in dollars", "palabra": "about", "resalta": true }
+        ]
+      }
+    },
+    "c4-upto": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["Up to", "$1 billion"], "resalta": 1, "dibujo": "moneda", "palabra_dibujo": "billion" }
+    },
+    "c4-range": {
+      "plantilla": "fichas",
+      "datos": {
+        "fichas": [
+          { "texto": "A range", "dibujo": "balanza", "palabra": "range", "resalta": true },
+          { "texto": "Not a receipt", "dibujo": "documento", "palabra": "receipt" }
+        ]
+      }
+    },
+    "c4-gap": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["That gap", "matters"], "resalta": 1 }
+    },
+    "c4-victims": {
+      "plantilla": "personaje",
+      "datos": { "personaje": "empleado", "nombre": "The victims", "expresion": "pensativo", "anios": "How much?", "rol": "Struggle to say how much is gone", "palabra_rol": "struggle" }
+    },
+    "c4-named": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["No victim bank", "was named"], "resalta": 1, "insignia": "According to PCWorld", "todo_al_inicio": true }
+    }
+  },
+  "frases": [
+    { "id": "f32", "escena": "c4-now" },
+    { "id": "f33", "escena": "c4-settime", "cortes": [{ "escena": "c4-order", "palabra": 19 }, { "escena": "c4-waiting", "palabra": 34 }] },
+    { "id": "f34", "escena": "c4-mules", "cortes": [{ "escena": "c4-notbroken", "palabra": 7 }] },
+    { "id": "f35", "escena": "c4-ukraine" },
+    { "id": "f36", "escena": "c4-nothing", "cortes": [{ "escena": "c4-russia", "palabra": 7 }] },
+    { "id": "f37", "escena": "c4-mythreal" },
+    { "id": "f38", "escena": "c4-myth", "cortes": [{ "escena": "c4-kaspersky", "palabra": 6 }] },
+    { "id": "f39", "escena": "c4-later", "cortes": [{ "escena": "c4-europol", "palabra": 9 }] },
+    { "id": "f40", "escena": "c4-upto", "cortes": [{ "escena": "c4-range", "palabra": 18 }] },
+    { "id": "f40b", "escena": "c4-gap", "cortes": [{ "escena": "c4-victims", "palabra": 8 }, { "escena": "c4-named", "palabra": 20 }] }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-titular": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["UP TO $1 BILLION", "AROUND 100 BANKS", "0 VAULTS DRILLED"],
+        "resalta": 0,
+        "insignia": "A real case",
+        "todo_al_inicio": true,
+        "dibujo": "moneda"
+      }
+    },
+    "c0-nofail": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "What did not happen",
+        "fichas": [
+          { "texto": "No vault drilled", "dibujo": "derrumbe", "palabra": "vault" },
+          { "texto": "No guard tied up", "dibujo": "esclusa", "palabra": "guard", "resalta": true }
+        ]
+      }
+    },
+    "c0-night": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["In the middle", "of the night"],
+        "resalta": 1,
+        "insignia": "A cash machine counts out bills",
+        "dibujo": "reloj",
+        "palabra_dibujo": "night,"
+      }
+    },
+    "c0-waiting": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "cobrador",
+        "nombre": "Someone",
+        "anios": "Waiting",
+        "rol": "Already standing there",
+        "palabra_anios": "Someone",
+        "palabra_rol": "already"
+      }
+    },
+    "c0-screens": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["REAL MONEY,", "SCREEN BREAK-IN"],
+        "resalta": 1,
+        "insignia": "Inside the banks themselves"
+      }
+    },
+    "c0-kaspersky": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "investigadora",
+        "anios": "Kaspersky",
+        "rol": "Called it an unprecedented cyber robbery",
+        "palabra_anios": "Kaspersky",
+        "palabra_rol": "unprecedented"
+      }
+    },
+    "c0-getaway": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "A getaway", "palabra": "getaway" },
+          { "texto": "Real", "palabra": "real," },
+          { "texto": "Not a car", "palabra": "car." }
+        ]
+      }
+    },
+    "c0-carbanak": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["The gang called", "CARBANAK"],
+        "resalta": 1,
+        "insignia": "February 2015",
+        "dibujo": "calendario",
+        "palabra_dibujo": "February"
+      }
+    },
+    "c0-world": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [10, 32], "ancho": 280 }],
+        "panel": {
+          "titulo": "Kaspersky, 2015",
+          "filas": [
+            { "etiqueta": "Banks", "valor": "up to 100", "palabra": "hundred" },
+            { "etiqueta": "Countries", "valor": "about 30", "palabra": "thirty" }
+          ]
+        }
+      }
+    },
+    "c0-timeline": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Three years later",
+        "actual": 2,
+        "palabra_actual": "Spanish",
+        "hitos": [
+          { "anio": "2013", "texto": "The attacks begin" },
+          { "anio": "Feb 2015", "texto": "Researchers describe the gang" },
+          { "anio": "Mar 2018", "texto": "Alleged leader arrested", "palabra": "Spanish" }
+        ]
+      }
+    },
+    "c0-alicante": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-0.5, 38.3], "ancho": 5 }],
+        "lugares": [{ "texto": "Alicante, Spain", "lugar": [-0.4815, 38.3452], "tipo": "destino", "palabra": "Alicante.", "lado": "derecha" }],
+        "panel": {
+          "titulo": "March 2018",
+          "filas": [
+            { "etiqueta": "Event", "valor": "Arrest", "palabra": "arrest" },
+            { "etiqueta": "Who", "valor": "Alleged leader", "palabra": "alleged" },
+            { "etiqueta": "Where", "valor": "Alicante", "palabra": "Alicante." }
+          ]
+        }
+      }
+    },
+    "c0-rob100": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Rob a hundred", "banks without", "breaking into one?"],
+        "resalta": 2,
+        "insignia": "The question"
+      }
+    },
+    "c0-leader": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "sospechoso",
+        "anios": "Alleged",
+        "rol": "The man at the top of the gang",
+        "palabra_anios": "does",
+        "palabra_rol": "man"
+      }
+    },
+    "c0-email": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["The answer", "starts with", "a single email"],
+        "resalta": 2,
+        "insignia": "Stay to the end",
+        "dibujo": "documento",
+        "palabra_dibujo": "email."
+      }
+    },
+    "c0-preview": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "What you will see",
+        "fichas": [
+          { "texto": "How the money moved", "dibujo": "moneda", "palabra": "money" },
+          { "texto": "How cases were connected", "dibujo": "documento", "palabra": "connected" },
+          { "texto": "What Europol says", "dibujo": "balanza", "palabra": "Europol", "resalta": true }
+        ]
+      }
+    },
+    "c0-sources": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Kaspersky", "palabra": "Kaspersky," },
+          { "texto": "Europol", "palabra": "Europol" },
+          { "texto": "The press", "palabra": "press." }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-titular", "cortes": [{ "escena": "c0-nofail", "palabra": 9 }] },
+    { "id": "f2", "escena": "c0-night", "cortes": [{ "escena": "c0-waiting", "palabra": 13 }] },
+    { "id": "f3", "escena": "c0-screens", "cortes": [{ "escena": "c0-kaspersky", "palabra": 13 }] },
+    { "id": "f4", "escena": "c0-getaway" },
+    { "id": "f5", "escena": "c0-carbanak", "cortes": [{ "escena": "c0-world", "palabra": 10 }] },
+    { "id": "f6", "escena": "c0-timeline", "cortes": [{ "escena": "c0-alicante", "palabra": 11 }] },
+    { "id": "f7", "escena": "c0-rob100", "cortes": [{ "escena": "c0-leader", "palabra": 12 }, { "escena": "c0-email", "palabra": 29 }] },
+    { "id": "f7b", "escena": "c0-preview", "cortes": [{ "escena": "c0-sources", "palabra": 25 }] }
+  ]
+}

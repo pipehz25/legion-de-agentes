@@ -1,0 +1,155 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-fact": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["A bank's money", "is not a pile", "of bills"],
+        "resalta": 2,
+        "insignia": "A strange fact about banks",
+        "dibujo": "moneda",
+        "palabra_dibujo": "bills."
+      }
+    },
+    "c1-numbers": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Numbers", "palabra": "numbers" },
+          { "texto": "Computers", "palabra": "computer" },
+          { "texto": "The gang", "palabra": "gang" }
+        ]
+      }
+    },
+    "c1-dec": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["First infections", "presumably begin"],
+        "resalta": 1,
+        "insignia": "December 2013",
+        "dibujo": "calendario",
+        "palabra_dibujo": "December"
+      }
+    },
+    "c1-targets": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The targets",
+        "fichas": [
+          { "texto": "Banks", "dibujo": "esclusa", "palabra": "banks," },
+          { "texto": "Payment systems", "dibujo": "moneda", "palabra": "payment" },
+          { "texto": "Other financial firms", "dibujo": "documento", "palabra": "other" }
+        ]
+      }
+    },
+    "c1-25": {
+      "plantilla": "cifra",
+      "datos": { "valor": 25, "antes": "about", "unidad": "countries", "rotulo": "named by Kaspersky", "dibujo": "documento" }
+    },
+    "c1-countries": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [30, 42], "ancho": 300 }],
+        "lugares": [
+          { "texto": "Russia", "lugar": [75, 60], "tipo": "punto", "palabra": "Russia,", "lado": "arriba" },
+          { "texto": "United States", "lugar": [-98, 39], "tipo": "punto", "palabra": "United", "lado": "derecha" },
+          { "texto": "Germany", "lugar": [10.4, 51.2], "tipo": "punto", "palabra": "Germany,", "lado": "izquierda" },
+          { "texto": "China", "lugar": [104, 35], "tipo": "punto", "palabra": "China", "lado": "derecha" },
+          { "texto": "Ukraine", "lugar": [31, 49], "tipo": "punto", "palabra": "Ukraine.", "lado": "abajo" }
+        ]
+      }
+    },
+    "c1-timeline": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Kaspersky's reading",
+        "actual": 2,
+        "palabra_actual": "June.",
+        "hitos": [
+          { "anio": "Dec 2013", "texto": "First infections, presumably" },
+          { "anio": "2014", "texto": "First thefts, early in the year", "palabra": "thefts" },
+          { "anio": "Jun 2014", "texto": "Infections peak", "palabra": "June." }
+        ]
+      }
+    },
+    "c1-onegang": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Different victims,", "one gang"],
+        "resalta": 1,
+        "insignia": "Only later"
+      }
+    },
+    "c1-trust": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "What the target is",
+        "fichas": [
+          { "texto": "Not a building", "dibujo": "esclusa", "palabra": "building." },
+          { "texto": "Trust", "dibujo": "balanza", "palabra": "trust.", "resalta": true }
+        ]
+      }
+    },
+    "c1-staff": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "empleado",
+        "nombre": "Customers and staff",
+        "anios": "Trust",
+        "rol": "Assume the numbers on the screen are true",
+        "palabra_anios": "customers,",
+        "palabra_rol": "assume"
+      }
+    },
+    "c1-half": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "AT LEAST HALF", "rotulo": "of up to 100 targets, money actually taken", "dibujo": "balanza" }
+    },
+    "c1-door": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Weakest door", "into a bank?"],
+        "resalta": 1,
+        "insignia": "Quick question"
+      }
+    },
+    "c1-person": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "empleado",
+        "anios": "Person?",
+        "rol": "Or is it a vault?",
+        "palabra_anios": "person?",
+        "palabra_rol": "vault"
+      }
+    },
+    "c1-rule": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Happened", "palabra": "happened" },
+          { "texto": "Found", "palabra": "found," },
+          { "texto": "Not how-to", "palabra": "never" }
+        ]
+      }
+    },
+    "c1-alleged": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Everyone accused", "is described", "as ALLEGED"],
+        "resalta": 2,
+        "insignia": "Unless a court says otherwise"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f8", "escena": "c1-fact", "cortes": [{ "escena": "c1-numbers", "palabra": 19 }] },
+    { "id": "f9", "escena": "c1-dec", "cortes": [{ "escena": "c1-targets", "palabra": 18 }] },
+    { "id": "f10", "escena": "c1-25", "cortes": [{ "escena": "c1-countries", "palabra": 11 }] },
+    { "id": "f11", "escena": "c1-timeline", "cortes": [{ "escena": "c1-onegang", "palabra": 17 }] },
+    { "id": "f11b", "escena": "c1-trust", "cortes": [{ "escena": "c1-staff", "palabra": 14 }] },
+    { "id": "f11c", "escena": "c1-half" },
+    { "id": "f12", "escena": "c1-door", "cortes": [{ "escena": "c1-person", "palabra": 17 }], "pausa_despues": 2.5 },
+    { "id": "f13", "escena": "c1-rule", "cortes": [{ "escena": "c1-alleged", "palabra": 18 }] }
+  ]
+}

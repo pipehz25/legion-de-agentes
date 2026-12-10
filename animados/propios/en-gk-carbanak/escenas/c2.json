@@ -1,0 +1,155 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-email": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["It begins with", "an email"],
+        "resalta": 1,
+        "insignia": "The most ordinary way possible",
+        "dibujo": "documento",
+        "palabra_dibujo": "email."
+      }
+    },
+    "c2-spear": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "empleado",
+        "anios": "Phishing",
+        "rol": "A message aimed at one specific employee",
+        "palabra_anios": "spear",
+        "palabra_rol": "message"
+      }
+    },
+    "c2-opens": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Someone opens it.", "Nothing seems", "to happen."],
+        "resalta": 2,
+        "insignia": "That is exactly the point",
+        "dibujo": "documento",
+        "palabra_dibujo": "opens"
+      }
+    },
+    "c2-nothing": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "What does not happen",
+        "fichas": [
+          { "texto": "No break-in", "dibujo": "derrumbe", "palabra": "break-in," },
+          { "texto": "No alarm", "dibujo": "reloj", "palabra": "alarm" },
+          { "texto": "No broken lock", "dibujo": "esclusa", "palabra": "broken", "resalta": true }
+        ]
+      }
+    },
+    "c2-job": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["A message that", "looks like", "part of the job"],
+        "resalta": 2,
+        "insignia": "Only this"
+      }
+    },
+    "c2-spread": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "One desk", "palabra": "desk," },
+          { "texto": "The network", "palabra": "network," },
+          { "texto": "Admins", "palabra": "administrators." }
+        ]
+      }
+    },
+    "c2-patient": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["The patient part:", "the gang watches", "the bank's screens"],
+        "resalta": 2,
+        "insignia": "Then comes",
+        "dibujo": "reloj",
+        "palabra_dibujo": "patient"
+      }
+    },
+    "c2-learns": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "What the gang learns",
+        "fichas": [
+          { "texto": "How employees move money", "dibujo": "moneda", "palabra": "employees" },
+          { "texto": "Their workday", "dibujo": "reloj", "palabra": "workday", "resalta": true }
+        ]
+      }
+    },
+    "c2-mimic": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "empleado", "nombre": "The staff", "rol": "Do the job" },
+        "derecha": { "nombre": "The criminals", "rol": "Mimic what staff do", "piel": "#d1a27a", "pelo": "#222222", "peinado": "corto", "ropa": "#4a5a78", "detalle": "#d9d9e6", "cuello": "corbata", "expresion": "astuto" }
+      }
+    },
+    "c2-sides": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Two sides of the clock",
+        "fichas": [
+          { "texto": "Bank: it is invisible", "dibujo": "esclusa", "palabra": "invisible." },
+          { "texto": "Gang: clock started", "dibujo": "reloj", "palabra": "clock", "resalta": true }
+        ]
+      }
+    },
+    "c2-knows": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Watches longer,", "knows more,", "guesses less"],
+        "resalta": 2,
+        "insignia": "The longer it watches"
+      }
+    },
+    "c2-cisa": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "CISA", "rotulo": "The U.S. agency lists the warning signs", "dibujo": "documento" }
+    },
+    "c2-signs": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Warning signs",
+        "fichas": [
+          { "texto": "Suspicious sender address", "dibujo": "documento", "palabra": "sender" },
+          { "texto": "A generic greeting", "dibujo": "pluma", "palabra": "greeting," },
+          { "texto": "Links that do not match", "dibujo": "balanza", "palabra": "links" },
+          { "texto": "Unexpected attachment", "dibujo": "reloj", "palabra": "attachment", "resalta": true }
+        ]
+      }
+    },
+    "c2-feels-off": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["Feels off?", "Use a different", "channel first"],
+        "resalta": 2,
+        "insignia": "Before you click"
+      }
+    },
+    "c2-open-door": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "One employee", "palabra": "employee," },
+          { "texto": "Attachment", "palabra": "attachment," },
+          { "texto": "Open door", "palabra": "door." }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f14", "escena": "c2-email" },
+    { "id": "f15", "escena": "c2-spear" },
+    { "id": "f16", "escena": "c2-opens" },
+    { "id": "f16b", "escena": "c2-nothing", "cortes": [{ "escena": "c2-job", "palabra": 21 }] },
+    { "id": "f17", "escena": "c2-spread" },
+    { "id": "f18", "escena": "c2-patient", "cortes": [{ "escena": "c2-learns", "palabra": 12 }] },
+    { "id": "f19", "escena": "c2-mimic" },
+    { "id": "f19b", "escena": "c2-sides", "cortes": [{ "escena": "c2-knows", "palabra": 15 }] },
+    { "id": "f20", "escena": "c2-cisa", "cortes": [{ "escena": "c2-signs", "palabra": 18 }] },
+    { "id": "f21", "escena": "c2-feels-off", "cortes": [{ "escena": "c2-open-door", "palabra": 15 }] }
+  ]
+}
