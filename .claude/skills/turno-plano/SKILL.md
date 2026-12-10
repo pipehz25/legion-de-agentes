@@ -50,7 +50,7 @@ Actúas como orquestador: el trabajo pesado lo hacen subagentes y la skill `enca
    1. escribe su `programado` en el envío, con node, en UTF-8 sin BOM;
    2. `revisar`: si falla, no se sube; queda `pendiente`, con el error en el informe;
    3. `subir`: queda `subido`;
-   4. `completar`: si ya está procesado, queda `programado`.
+   4. `completar`: si ya está procesado, queda `programado`. Puede responder `en_espera` con «YouTube no muestra la hora programada» justo después de programar, porque YouTube tarda unos segundos en reflejarla. Eso no es un error: repite `completar` una vez y suele confirmar (pasó el 2026-12-10 con 5 de 8).
 5. **Producir** (no en `solo-publicar`). Cuenta los largos del calendario cuya fecha no ha pasado, más los temas del encargo `en-produccion`.
    - **Cuándo se produce:** solo si son menos de 3 y hay al menos 8 GB libres. Si falta disco, no se produce y el informe lo dice primero: «Libera espacio en C:».
    - **Cómo se produce:** invoca la skill `encargo` con `producir enc-robos-famosos 1` y sigue todos sus pasos, incluidos voz, escenas, render, revisión de cuadros, paquete de YouTube, Shorts, Descargas y GitHub.

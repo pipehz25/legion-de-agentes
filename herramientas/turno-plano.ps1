@@ -20,4 +20,15 @@ Write-Host 'Turno de El Plano del Golpe: arranca en 1 minuto (deja que la red se
 Start-Sleep -Seconds 60
 $claude = Join-Path $env:USERPROFILE '.local\bin\claude.exe'
 if (-not (Test-Path -LiteralPath $claude)) { Write-Host "No encuentro Claude Code en $claude"; Start-Sleep -Seconds 30; exit 1 }
-& $claude --permission-mode auto '/turno-plano'
+# Sin ventana de chat: el 2026-12-10 la sesion interactiva abrio con la caja vacia y el turno nunca arranco.
+# -p corre el turno de una vez y escribe el informe al final; el registro queda en %TEMP%\legion-turno-plano.log
+$log = Join-Path $env:TEMP 'legion-turno-plano.log'
+Write-Host "Turno corriendo (puede tardar de 30 minutos a 2 horas si produce un video). No cierres esta ventana."
+Write-Host "Registro: $log"
+"=== $(Get-Date -Format s) ===" | Out-File -FilePath $log -Append -Encoding utf8
+# Los avisos de reglas de permisos (pueden traer claves de otros proyectos) no se muestran ni se guardan
+& $claude -p 'Invoca la skill turno-plano y sigue todos sus pasos, de principio a fin.' --permission-mode auto 2>&1 |
+    ForEach-Object { [string]$_ } | Where-Object { $_ -notmatch 'Permission allow rule' } | Tee-Object -FilePath $log -Append
+Write-Host ''
+Write-Host 'Turno terminado. Esta ventana se puede cerrar.'
+Read-Host 'Enter para cerrar'
