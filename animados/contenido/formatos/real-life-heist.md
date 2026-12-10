@@ -409,7 +409,13 @@ Razones:
 - **Textos:** `l1` es la cifra (blanco neón), `l2` son 2 o 3 palabras (dorado), y van con el sello del veredicto y la píldora del lugar y el año. Complementa el título: no lo repite.
 - **Ejemplo (Loomis Fargo):** «$17 MILLION / ONE NIGHT» con el sello BUSTED, 5 estrellas y «CHARLOTTE · 1997».
 - **Los protagonistas dibujados (desde el 2026-12-09, pedido de Santiago):** la miniatura lleva a las personas del caso en un dibujo hecho con IA, ilustrado o en caricatura, a la derecha (`&arte=`). La plantilla lo funde con el fondo, baja el medidor bajo el texto y achica el sello abajo a la derecha para no tapar las caras.
-  - **Cómo se hace:** `GEMINI_GENERATE_IMAGE` de Composio (Nano Banana 2 Lite, 1:1, unos US$0,035 por imagen). Se sacan 2 versiones y se escoge una. Se guarda como `salidas/narrador/<id>/arte-miniatura.jpg`, que no va a GitHub.
+  - **Cómo se hace (desde el 2026-12-10, con Canva):** con el conector de Canva, incluido en su plan y sin gasto aparte.
+    1. `generate-image` con el molde de abajo y `aspectRatio: SQUARE_1_1`. Devuelve un `jobId`, y `get-generate-image-job` da la vista previa (200 px) y el `media id`.
+    2. El original es de 2048 px, pero su enlace no se puede bajar. Por eso se hace un `create-design` con `references: [<media id>]`, formato «Instagram Post (Square)» y el brief «only the referenced illustration, full bleed, no text…».
+    3. `export-design` en jpg de 1440x1440, y se baja con curl.
+    4. Se guarda como `salidas/narrador/<id>/arte-miniatura.jpg`, que no va a GitHub.
+    - La primera vez (Fortaleza, Antwerp y Cooper) salió bien al primer intento.
+    - Antes se usaba `GEMINI_GENERATE_IMAGE` de Composio (unos US$0,035 por imagen), que queda de repuesto cuando la billetera tiene saldo.
   - **Molde del pedido** (en inglés): «Graphic-novel crime thriller cover illustration, not a photo. <quién: época, ropa, pelo, gesto> <dónde: el objeto del golpe y el lugar>, hot pink and orange sunset rim light, deep purple sky. Bold clean ink outlines, cel shading, saturated colors, slightly exaggerated caricature features, three-quarter view facing left, faces large in frame. No weapons, no text, no letters, no logos, no watermark.»
   - **Nunca:** foto real, estilo fotorrealista, el nombre ni el arte del juego en el pedido, armas en la mano, ni texto dentro del dibujo (una placa con «FORD V8» descartó una versión de Bonnie and Clyde).
   - **Personas poco conocidas:** si no hay retrato conocido (Ghantt, la banda de Fortaleza), el dibujo es representativo, por oficio, época y ropa, y no pretende ser su cara.
