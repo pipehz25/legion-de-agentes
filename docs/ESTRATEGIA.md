@@ -9,8 +9,8 @@ Versión 1 · 2026-11-19 · Para Santiago y Felipe Hernández. Sale de `LEGION_D
 | Cadena de clips | Funciona de punta a punta **solo en TikTok**, y con un paso humano: el video llega como borrador y alguien lo publica desde la app |
 | Clips producidos | 202 en la raíz (153 urbano, 49 risas), 15 de Lalo y 30 de CurioSismo (propios, sin registrar todavía) |
 | Publicados de verdad | 22: 18 de la raíz y 4 de Lalo. Otros 44 esperan en la bandeja de TikTok |
-| Derechos | **198 de los 202 clips de la raíz están `sin_verificar`**. Los de Lalo son `autorizado` y los de CurioSismo, `propio` |
-| De quién son los clips | Westcol 58 (29 %), Samulx 19, Momentos de la Mente 18, juan diego mm 11, La Cotorrisa 15 (sumando a Ricardo Pérez y a Slobotzky). Estos cinco suman el 60 % |
+| Derechos | **198 de los 202 clips de la raíz están marcados `sin_verificar`**. 18 de ellos son de Momentos de la Mente, canal propio de Felipe (D-33), así que de terceros sin permiso son 180. Los de Lalo son `autorizado`, y los de CurioSismo y Momentos de la Mente, `propio` |
+| De quién son los clips | De terceros: Westcol 58 (29 %), Samulx 19, juan diego mm 11 y La Cotorrisa 15 (sumando a Ricardo Pérez y a Slobotzky). Estos cuatro suman el 51 %. Otros 18 son de Momentos de la Mente, canal propio (D-33) |
 | Métricas | Casi ninguna: las vistas de TikTok están apagadas y YouTube no está conectado |
 | Contenido propio | Canal CurioSismo (YouTube, 4 videos largos), Animador (7 videos de venta hechos, 3 esperando voz) y kit de lanzamiento de Instagram de la Legión |
 | Unidad B (empresas) | Solo los videos de venta del Animador. Sin diagnóstico, sin propuesta y sin clientes |
@@ -37,7 +37,7 @@ Versión 1 · 2026-11-19 · Para Santiago y Felipe Hernández. Sale de `LEGION_D
 | `sin_verificar` | Resubida con subtítulos y crédito | No escala. Mientras se consiguen permisos, ver la decisión P-01 en `DECISIONS.md` |
 
 **Plan de permisos (30 días):**
-1. Escribir a los cinco creadores que suman el 60 % de los clips (Westcol, Samulx, Momentos de la Mente, juan diego mm y La Cotorrisa), con una plantilla que ofrezca algo a cambio: crédito, enlace, más alcance y reportes de vistas.
+1. Escribir a los cuatro creadores de terceros que suman el 51 % de los clips (Westcol, Samulx, juan diego mm y La Cotorrisa), con una plantilla que ofrezca algo a cambio: crédito, enlace, más alcance y reportes de vistas.
 2. Buscar si alguno ya tiene **programa de clippers**. Varios creadores pagan a clippers por vistas, y ese es el negocio legítimo detrás de cuentas como estas (lo que vende Butter).
 3. Llevar un **registro de licencias** (fuente, titular, tipo de permiso, evidencia, vigencia). El Clipero prioriza las fuentes autorizadas y el Publicador solo pone en automático lo `autorizado` o `propio`.
 

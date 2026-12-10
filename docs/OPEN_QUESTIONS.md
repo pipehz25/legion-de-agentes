@@ -23,7 +23,7 @@ Lo que falta saber para avanzar. Las marcadas **bloquea** frenan una tarea del r
 | Q-19 | ¿Presupuesto para una voz de IA de pago (P-10)? ¿En qué idiomas arrancan: español, inglés, alemán? | Sí, para videos largos | Santiago y Felipe |
 | Q-20 | ¿Los 4 o 5 canales que ya tiene Felipe (con Juli) entran a la Legión o siguen aparte? | No | Felipe |
 | Q-09 | ¿CurioSismo tiene cuentas en TikTok o Instagram, o solo YouTube? | **Sí**: dónde publicar sus clips | Dueño del canal |
-| Q-10 | ¿Alguno de los creadores principales (Westcol, Samulx, Momentos de la Mente, juan diego mm, La Cotorrisa) tiene programa de clippers? Escribirles lo hace Felipe (D-09, tarea F5) | **Sí**: plan de permisos | Felipe |
+| Q-10 | ¿Alguno de los creadores principales (Westcol, Samulx, juan diego mm, La Cotorrisa; Momentos de la Mente es canal propio, D-33) tiene programa de clippers? Escribirles lo hace Felipe (D-09, tarea F5) | **Sí**: plan de permisos | Felipe |
 | Q-11 | ¿Qué porcentaje del contenido será propio y cuánto de terceros? Recomendación: llegar al 50 % propio en 90 días | No | Santiago y Felipe |
 | Q-12 | ¿El permiso de Lalo está por escrito? Hace falta evidencia para el registro de licencias | No | Santiago |
 | Q-13 | ¿GTA sigue después del lanzamiento? ¿Con qué fuentes de derechos claros? | No | Santiago |

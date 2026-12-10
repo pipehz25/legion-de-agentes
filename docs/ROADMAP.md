@@ -30,7 +30,7 @@ Cuando una tarea mezcla las dos cosas, Felipe crea la cuenta y Santiago la conec
 | S13 Activar las vistas de TikTok (raíz) | S | A | 1 | — | El panel muestra vistas de TikTok |
 | F4 Loop de `/legion` y bandeja de TikTok al día | F | A | diario | — | Sin borradores viejos en la bandeja |
 | C3 Plan de permisos: lista de creadores, plantilla de solicitud y registro de licencias | C | A | 2 | — | Plantilla y registro en el repositorio |
-| F5 Pedir permiso a los 5 creadores principales | F | A | 1 | C3, T1 | Solicitud enviada a Westcol, Samulx, Momentos de la Mente, juan diego mm y La Cotorrisa |
+| F5 Pedir permiso a los 4 creadores principales | F | A | 1 | C3, T1 | Solicitud enviada a Westcol, Samulx, juan diego mm y La Cotorrisa (Momentos de la Mente es canal propio, D-33) |
 | C4 Medir costo y tiempo por ciclo | C | G | 3 | — | Cada informe anota inicio, fin y conteos; Mission Control muestra tiempo por video |
 | C5 Mission Control en la cadena (paso final de `/legion` y `/turno-lalo`) | C | G | 3 | S1 | Tras un ciclo, la pestaña Pipeline muestra la hora de ese ciclo |
 

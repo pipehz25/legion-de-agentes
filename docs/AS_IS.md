@@ -43,7 +43,7 @@ Las credenciales están fuera del repositorio (`%USERPROFILE%\.legion\publicador
 ## 4. Derechos
 
 - **Valores:** `propio`, `autorizado` y `sin_verificar` (`legion/02-clipero/metodologia.md`, `plataformas.md` §9). La única fuente autorizada es Lalo Ocampo, confirmada el 2026-11-02 (`legion/02-clipero/config.json`). [C]
-- **Datos:** 198 de los 202 clips de la raíz son `sin_verificar`. De quién son: Westcol 58 (contando WestcolClips), Samulx 19, Momentos de la Mente 18, juan diego mm 11, La Cotorrisa 15 y otros. [C]
+- **Datos:** 198 de los 202 clips de la raíz están marcados `sin_verificar`. 18 de ellos son de Momentos de la Mente, canal propio de Felipe (D-33), y deberían ser `propio`. De terceros: Westcol 58 (contando WestcolClips), Samulx 19, juan diego mm 11, La Cotorrisa 15 y otros. [C]
 - **⚠ `publicar.ps1` no revisa los derechos.** Sus guardas son el espacio, los descartados, los duplicados, los repetidos, las cuentas activas y la simulación. El control de derechos está solo en el prompt (`publicador.md`). [C]
 - **⚠ Los borradores salen sean cuales sean los derechos.** Con `aprobacion_automatica_borradores: true`, `publicador.md` crea la entrada aprobada aunque el clip sea `sin_verificar`. Por eso las 62 publicaciones de la raíz son de clips sin verificar. [C]
 - **Crédito:** el prompt lo pide cuando el clip no es `propio`. Pero en modo borrador el texto se pega a mano en la app, así que el crédito depende de ese paso. [I]
