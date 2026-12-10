@@ -60,7 +60,11 @@ Actúas como orquestador: el trabajo pesado lo hacen subagentes y la skill `enca
      - borra la caché de render `animados/propios/<id>/largo` y las copias `-tmp-*` para ahorrar disco;
      - repite los pasos 3 y 4 con el video nuevo.
 6. **Reintentar `completar`.** Para lo que quedó `subido` en este turno, corre `completar` cada 5 minutos, hasta 30 minutos como máximo. Un largo tarda de 10 a 20 minutos en procesarse; un Short, 1 o 2.
-7. **Limpiar.** Si la fecha de un largo ya pasó y estaba `programado`, borra su MP4 de `salidas/narrador/<id>/` (está ignorado por git y la copia de Descargas queda).
+7. **Limpiar** (pedido de Santiago: el disco de esta PC es chico). Apenas una publicación queda `programado`, es decir, en YouTube, privada y con su miniatura, se borran sus copias del MP4:
+   - de un largo: `salidas/narrador/<id>/<id>.mp4`, la copia de `Descargas\Narrador-encargos\enc-robos-famosos\<id>\` y la caché `animados/propios/<id>/largo/`;
+   - de un Short: su MP4 en Descargas.
+
+   Nunca se borran `assets/` (la voz pagada), el guion, las escenas, los textos, las miniaturas ni los envíos: si hubiera que volver a subir, se renderiza otra vez sin pagar voz.
 8. **Cerrar.**
    - Pon `ultimo_turno` con la fecha y hora ISO **local, con su zona** (`2026-12-10T08:15:00-05:00`). Nunca en UTC: el lanzador compara la fecha local y, con UTC, de noche creería que el turno de mañana ya corrió.
    - `git add datos/plano-del-golpe salidas/narrador/<ids tocados>`. No subas archivos de otras sesiones (`en-gk-*`, `hud`, `minimapa`, etc.).
