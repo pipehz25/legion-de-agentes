@@ -15,6 +15,7 @@
 #       -> termina una subida de YouTube (manual sec. 17.2): espera a que YouTube procese el video, pone la miniatura
 #          aprobada, comprueba que en YouTube quedo lo aprobado (canal, titulo, aviso, etiquetas, audiencia, IA) y
 #          solo entonces lo hace publico o lo programa ("programado": status.publishAt), segun el envio.
+#          Si ya estaba programado y el envio trae otra hora, lo reprograma (vuelve a comprobar todo antes).
 #   videos -Plataforma youtube [-Cuenta <alias>]
 #       -> JSON con los videos del canal (tambien los privados y los programados): titulo, privacidad, hora programada,
 #          vistas, me gusta y comentarios.
@@ -1210,7 +1211,11 @@ switch ($Accion) {
             $previo = LeerJson $rutaRes
             $res.id_publicacion = $previo.id_publicacion
             $res.url = $previo.url
-            if (@('publicado', 'programado', 'privado') -contains [string]$previo.estado) {
+            # Reprogramar: si ya estaba programado y el envio trae otra hora, se vuelve a comprobar todo y se cambia la hora
+            $horaNueva = FechaProgramada $envio
+            $horaVieja = [string](Campo $previo 'programado')
+            $reprogramar = ([string]$previo.estado -eq 'programado') -and $horaNueva -and $horaVieja -and ($horaNueva -ne [DateTimeOffset]::Parse($horaVieja, $cultura))
+            if (-not $reprogramar -and @('publicado', 'programado', 'privado') -contains [string]$previo.estado) {
                 $res.ok = $true; $res.estado = $previo.estado; $res.privacidad = $previo.privacidad; $res.programado = Campo $previo 'programado'; $res.detalle = 'Ya estaba completado'
                 Salir $res $true
             }

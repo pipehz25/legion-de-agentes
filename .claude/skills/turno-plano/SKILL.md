@@ -1,6 +1,6 @@
 ---
 name: turno-plano
-description: Turno diario del canal El Plano del Golpe (D-32), en la PC de Santiago. Baja lo último de GitHub y termina en YouTube lo que quedó a medias. Sube y programa lo que toca según el calendario (largos lunes, miércoles y viernes a las 6 pm; 2 Shorts al día). Produce un video nuevo del encargo enc-robos-famosos solo si quedan menos de 3 largos listos y hay disco. Lo lanza solo `herramientas/turno-plano.ps1` al prender la PC, una vez al día. Acepta `/turno-plano` o `/turno-plano solo-publicar`.
+description: Turno diario del canal El Plano del Golpe (D-32), en la PC de Santiago. Baja lo último de GitHub y termina en YouTube lo que quedó a medias. Sube y programa lo que toca según el calendario (largos martes, jueves y sábado a las 6 pm; 2 Shorts al día). Produce un video nuevo del encargo enc-robos-famosos solo si quedan menos de 3 largos listos y hay disco. Lo lanza solo `herramientas/turno-plano.ps1` al prender la PC, una vez al día. Acepta `/turno-plano` o `/turno-plano solo-publicar`.
 ---
 
 # Turno de El Plano del Golpe
@@ -13,7 +13,7 @@ Actúas como orquestador: el trabajo pesado lo hacen subagentes y la skill `enca
   - Cada publicación tiene `clip`, `formato`, `envio`, `programado` y `estado`; los Shorts llevan además `largo`.
   - Los estados posibles están en `_estados`.
 - **Huecos:**
-  - largos: lunes, miércoles y viernes a las 18:00 (-05:00);
+  - largos: martes, jueves y sábado a las 18:00 (-05:00) (desde el 2026-12-10; antes lunes, miércoles y viernes);
   - Shorts: 2 al día, a las 12:00 y a las 15:00, en el orden de su largo y nunca antes de que salga su largo.
 - **Publicar con `LEGION_ESPACIO`:** toda llamada a `publicar.ps1` lleva `$env:LEGION_ESPACIO = 'raiz';` delante, en la misma línea de PowerShell. Esta PC trabaja en el espacio `lalo` y la cuenta `robos` es de la raíz; sin eso, `publicar.ps1` busca la cuenta en el espacio equivocado.
 - **Se programa solo** (decisión de Santiago, D-32):
