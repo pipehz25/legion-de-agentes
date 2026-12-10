@@ -1,0 +1,75 @@
+---
+name: turno-plano
+description: Turno diario del canal El Plano del Golpe (D-32), en la PC de Santiago. Baja lo último de GitHub y termina en YouTube lo que quedó a medias. Sube y programa lo que toca según el calendario (largos lunes, miércoles y viernes a las 6 pm; 2 Shorts al día). Produce un video nuevo del encargo enc-robos-famosos solo si quedan menos de 3 largos listos y hay disco. Lo lanza solo `herramientas/turno-plano.ps1` al prender la PC, una vez al día. Acepta `/turno-plano` o `/turno-plano solo-publicar`.
+---
+
+# Turno de El Plano del Golpe
+
+Actúas como orquestador: el trabajo pesado lo hacen subagentes y la skill `encargo`. Anota la hora de inicio.
+
+## Reglas fijas (D-32)
+
+- **Calendario:** `datos/plano-del-golpe/calendario.json`. Solo lo escribe este turno, con node, en UTF-8 sin BOM.
+  - Cada publicación tiene `clip`, `formato`, `envio`, `programado` y `estado`; los Shorts llevan además `largo`.
+  - Los estados posibles están en `_estados`.
+- **Huecos:**
+  - largos: lunes, miércoles y viernes a las 18:00 (-05:00);
+  - Shorts: 2 al día, a las 12:00 y a las 15:00, en el orden de su largo y nunca antes de que salga su largo.
+- **Publicar con `LEGION_ESPACIO`:** toda llamada a `publicar.ps1` lleva `$env:LEGION_ESPACIO = 'raiz';` delante, en la misma línea de PowerShell. Esta PC trabaja en el espacio `lalo` y la cuenta `robos` es de la raíz; sin eso, `publicar.ps1` busca la cuenta en el espacio equivocado.
+- **Se programa solo** (decisión de Santiago, D-32):
+  - `subir` deja el video privado;
+  - `completar` pone la miniatura, comprueba lo aprobado y programa con el `programado` del envío;
+  - nunca se publica al instante.
+- **Topes:**
+  - como mucho 8 subidas al día en el canal (un canal nuevo choca hacia las 10);
+  - solo se sube lo que sale en los próximos 7 días, lo más próximo primero.
+- **Manual de YouTube (D-22):** si `completar` frena algo (`en_espera`), no se fuerza. Queda privado y va en el informe.
+
+## Pasos
+
+0. **Preparar.**
+   - `git pull --rebase --autostash`.
+   - En PowerShell, antepón `$env:Path = "C:\Program Files\nodejs;" + (Resolve-Path herramientas\bin).Path + ";" + $env:Path;`.
+   - Mira el disco libre: `(Get-PSDrive C).Free/1GB`.
+1. **Terminar lo pendiente.** Corre `completar -Plataforma youtube -Datos <envio>` en cada publicación `subido` o `en_espera`, y guarda el estado que devuelva en el calendario (`programado`, `en_espera` con su `detalle`, `error`).
+   - Si responde `procesando`, sigue igual y se reintenta en el paso 6.
+   - Si su hora ya pasó sin haberse programado, aplica el paso 2.
+2. **Reasignar lo atrasado.** Si una publicación `pendiente` o `subido` tiene la hora vencida o a menos de 2 horas, ella y todas las que la siguen de su mismo formato (sin subir o sin programar) pasan a los siguientes huecos libres, desde dentro de 2 horas y sin cambiar el orden. Si un largo se corre, sus Shorts también se corren para quedar después de él.
+3. **Videos nuevos al calendario.** Cada tema `hecho` de `enc-robos-famosos` en `datos/narrador/encargos.json` que no esté en el calendario se agrega así:
+   - **El largo:** su `envio` es `salidas/narrador/<id>/youtube.json` y toma el primer hueco de largo libre después del último largo del calendario, como mínimo dentro de 24 horas.
+   - **Los envíos de sus Shorts:** si no están, lanza un Agent `subagent_type: narrador`, `model: "sonnet"` con el mismo encargo que se usó el 2026-12-09:
+     - envíos `salidas/narrador/<id>/shorts/short-N.youtube.json` de los Shorts que están en `Descargas\Narrador-encargos\enc-robos-famosos\<id>\shorts\`;
+     - cuenta `robos`, formato `short`;
+     - aviso de `config.json` una sola vez;
+     - 25 etiquetas;
+     - `programado: null`;
+     - validados con `revisar`, con `LEGION_ESPACIO = 'raiz'`;
+     - el enlace al largo, si ya tiene `id_publicacion`.
+   - **Los Shorts en el calendario:** sus 5 toman los siguientes huecos de Short libres, después de que sale su largo.
+4. **Subir lo que toca.** Toma las publicaciones `pendiente` de los próximos 7 días, en orden de fecha, hasta completar 8 subidas en el día (cuenta las que ya se subieron hoy). Con cada una:
+   1. escribe su `programado` en el envío, con node, en UTF-8 sin BOM;
+   2. `revisar`: si falla, no se sube; queda `pendiente`, con el error en el informe;
+   3. `subir`: queda `subido`;
+   4. `completar`: si ya está procesado, queda `programado`.
+5. **Producir** (no en `solo-publicar`). Cuenta los largos del calendario cuya fecha no ha pasado, más los temas del encargo `en-produccion`.
+   - **Cuándo se produce:** solo si son menos de 3 y hay al menos 8 GB libres. Si falta disco, no se produce y el informe lo dice primero: «Libera espacio en C:».
+   - **Cómo se produce:** invoca la skill `encargo` con `producir enc-robos-famosos 1` y sigue todos sus pasos, incluidos voz, escenas, render, revisión de cuadros, paquete de YouTube, Shorts, Descargas y GitHub.
+     - Si no quedan temas propuestos, la skill pide 5 nuevos al Narrador y sigue con el primero.
+     - Voces: Bruno y Ángel se alternan (D-30).
+   - **Después:**
+     - borra la caché de render `animados/propios/<id>/largo` y las copias `-tmp-*` para ahorrar disco;
+     - repite los pasos 3 y 4 con el video nuevo.
+6. **Reintentar `completar`.** Para lo que quedó `subido` en este turno, corre `completar` cada 5 minutos, hasta 30 minutos como máximo. Un largo tarda de 10 a 20 minutos en procesarse; un Short, 1 o 2.
+7. **Limpiar.** Si la fecha de un largo ya pasó y estaba `programado`, borra su MP4 de `salidas/narrador/<id>/` (está ignorado por git y la copia de Descargas queda).
+8. **Cerrar.**
+   - Pon `ultimo_turno` con la fecha y hora ISO.
+   - `git add datos/plano-del-golpe salidas/narrador/<ids tocados>`. No subas archivos de otras sesiones (`en-gk-*`, `hud`, `minimapa`, etc.).
+   - Commit `Turno Plano: <n> programados, <n> producidos` con el pie de coautoría, y push. Si el push choca: `pull --rebase --autostash` y push otra vez.
+9. **Informe** (8 líneas como máximo):
+   - lo programado en este turno, con su fecha;
+   - lo que quedó en espera y por qué;
+   - el video producido (título y duración) o por qué no se produjo;
+   - el disco libre;
+   - cuántos largos quedan listos;
+   - el próximo largo y su fecha;
+   - tokens y tiempo.
