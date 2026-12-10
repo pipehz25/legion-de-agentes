@@ -1,0 +1,138 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-notbank": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["NOT A BANK.", "IT IS A MOVING", "POST OFFICE"], "resalta": 2, "insignia": "The target" }
+    },
+    "c1-route": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [{ "centro": [-2.2, 53.7], "ancho": 18 }],
+        "ruta": { "puntos": [[-4.25, 55.86], [-3.2, 54.7], [-2.6, 53.5], [-1.5, 52.5], [-0.67, 51.9], [-0.13, 51.51]], "estilo": "discontinua", "movil": "ninguno", "palabra": "train", "hasta": "London," },
+        "lugares": [
+          { "texto": "Glasgow", "lugar": [-4.25, 55.86], "tipo": "origen", "lado": "derecha", "palabra": "Glasgow" },
+          { "texto": "London", "lugar": [-0.13, 51.51], "tipo": "destino", "lado": "derecha", "palabra": "London," }
+        ],
+        "panel": { "titulo": "Night mail", "filas": [{ "etiqueta": "Operator", "valor": "Royal Mail", "palabra": "Royal" }, { "etiqueta": "Every", "valor": "night", "palabra": "Every" }] }
+      }
+    },
+    "c1-sorting": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "A moving post office",
+        "fichas": [
+          { "texto": "Workers sort the mail", "dibujo": "documento", "palabra": "sorting" },
+          { "texto": "Inside the carriages", "dibujo": "tren", "palabra": "carriages", "resalta": true }
+        ]
+      }
+    },
+    "c1-coach": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["SECOND CARRIAGE", "BEHIND THE ENGINE"], "resalta": 0, "insignia": "High-value packages coach", "dibujo": "tren", "palabra_dibujo": "engine" }
+    },
+    "c1-sacks": {
+      "plantilla": "cifra",
+      "datos": { "valor": 128, "unidad": "sacks", "rotulo": "of registered mail and banknotes", "dibujo": "documento" }
+    },
+    "c1-why": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Why rob a train?",
+        "fichas": [
+          { "texto": "A fixed track", "dibujo": "tren", "palabra": "track" },
+          { "texto": "A fixed schedule", "dibujo": "reloj", "palabra": "schedule," }
+        ]
+      }
+    },
+    "c1-dark": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["LONG STRETCHES", "OF DARK", "COUNTRYSIDE"], "resalta": 2, "dibujo": "montana", "palabra_dibujo": "dark" }
+    },
+    "c1-oneplace": {
+      "plantilla": "cifra",
+      "datos": { "valor": 1, "unidad": "place", "rotulo": "where the money rides" }
+    },
+    "c1-appeal": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["NO BANK VAULT:", "THAT IS THE", "WHOLE APPEAL"], "resalta": 2, "dibujo": "moneda", "palabra_dibujo": "vault," }
+    },
+    "c1-scale": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "One train", "palabra": "train," },
+          { "texto": "One night", "palabra": "night," },
+          { "texto": "A small crew", "palabra": "small" }
+        ]
+      }
+    },
+    "c1-door": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["THE SAME ROUTE", "EVERY NIGHT:", "ONE DOOR, NOT MANY"], "resalta": 2 }
+    },
+    "c1-remember": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Remember that coach",
+        "fichas": [
+          { "texto": "Its name", "dibujo": "tren", "palabra": "name" },
+          { "texto": "Decides what follows", "dibujo": "balanza", "palabra": "decides", "resalta": true }
+        ]
+      }
+    },
+    "c1-carriage": {
+      "plantilla": "cifra",
+      "datos": { "valor": 1, "unidad": "carriage", "rotulo": "The gang does not want the letters" }
+    },
+    "c1-habit": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "1963: a national habit",
+        "actual": 2,
+        "palabra_actual": "city.",
+        "hitos": [
+          { "anio": "Evening", "texto": "Letters are posted", "palabra": "posted" },
+          { "anio": "Night", "texto": "The night train rolls", "palabra": "and" },
+          { "anio": "Morning", "texto": "They are in another city", "palabra": "morning" }
+        ]
+      }
+    },
+    "c1-nobody": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "NOBODY", "contar": false, "rotulo": "thinks of that night train as a target" }
+    },
+    "c1-quick": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["QUICK QUESTION", "BEFORE WE GO ON"], "resalta": 0, "todo_al_inicio": true }
+    },
+    "c1-harder": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "What is harder?",
+        "fichas": [
+          { "texto": "The robbery itself", "dibujo": "tren", "palabra": "robbery" },
+          { "texto": "The hiding afterward", "dibujo": "montana", "palabra": "hiding", "resalta": true }
+        ]
+      }
+    },
+    "c1-half": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["THE ROBBERY:", "ABOUT HALF", "AN HOUR"], "resalta": 2, "dibujo": "reloj", "palabra_dibujo": "half" }
+    },
+    "c1-decided": {
+      "plantilla": "cifra",
+      "datos": { "cifra": "THE HIDING", "contar": false, "rotulo": "Where this story is really decided" }
+    }
+  },
+  "frases": [
+    { "id": "f7", "escena": "c1-notbank", "cortes": [{ "escena": "c1-route", "palabra": 12 }, { "escena": "c1-sorting", "palabra": 23 }] },
+    { "id": "f8", "escena": "c1-coach", "cortes": [{ "escena": "c1-sacks", "palabra": 11 }] },
+    { "id": "f9", "escena": "c1-why", "cortes": [{ "escena": "c1-dark", "palabra": 14 }, { "escena": "c1-oneplace", "palabra": 20 }, { "escena": "c1-appeal", "palabra": 27 }] },
+    { "id": "f10", "escena": "c1-scale", "cortes": [{ "escena": "c1-door", "palabra": 13 }] },
+    { "id": "f11", "escena": "c1-remember", "cortes": [{ "escena": "c1-carriage", "palabra": 12 }] },
+    { "id": "f12", "escena": "c1-habit", "cortes": [{ "escena": "c1-nobody", "palabra": 22 }] },
+    { "id": "f13", "escena": "c1-quick", "cortes": [{ "escena": "c1-harder", "palabra": 11 }], "pausa_despues": 2.5 },
+    { "id": "f14", "escena": "c1-half", "cortes": [{ "escena": "c1-decided", "palabra": 9 }] }
+  ]
+}

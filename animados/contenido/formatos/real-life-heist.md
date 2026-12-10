@@ -393,6 +393,9 @@ leonida: {
 | Carbanak | Carbanak Hackers Took Up to $1 BILLION From Banks — Then Spain Arrested Their Alleged Leader (sin condena en las fuentes: «alleged» y sello ARRESTED, no BUSTED) |
 | Banco Río, 2006 | Surrounded by 200+ Cops, They Vanished Through a SEWER — One Phone Call Got Them BUSTED |
 | Valledupar, 1994 | They Drove Off With $30 MILLION From Colombia's Central Bank — But Most of the Cash Was Marked (el propuesto, «…Then the Cash Became WORTHLESS», exageraba: los billetes marcados se siguieron vendiendo) |
+| Brink's, 1950 | They Took $2.7 MILLION From Brink's in Boston — and Were Days From Getting Away With It (voz y titulares con «up to then» / «at the time»: el récord de 1950 ya se rompió) |
+| Great Train Robbery, 1963 | The Great Train Robbery: 120 Sacks of Cash, £2.6 MILLION — and a Board Game Helped BUST Them (el propuesto, «…a Monopoly Board Got Them BUSTED», exageraba: las huellas del tablero ayudaron, y un hombre con huellas en él fue absuelto) |
+| Hatton Garden, 2015 | Pensioners Stole £14 MILLION From a London Vault — a White Mercedes and a Bus Pass Got Them BUSTED (el pase de bus solo pesó contra uno; el juez llamó al Mercedes «an important clue») |
 
 **Aprendido en la tanda del 2026-12-10 (Carbanak, Banco Río, Valledupar):**
 - **No se vuelve a renderizar después del paquete de YouTube:** `producir.mjs` reescribe `descripcion.txt` y `fuentes.md` y borra `creditos-imagenes.md`. Si hay que corregir una escena, se corrige y se renderiza antes de lanzar el paquete. Si ya pasó, `descripcion.txt` se rehace con el `titulo` y el `texto` de `youtube.json`, que no se toca.
@@ -400,6 +403,8 @@ leonida: {
 - **JSON con `$`:** las escenas se escriben con node o con la herramienta de edición; un «$100» dentro de comillas dobles de PowerShell se pierde («Over  million»).
 - **Paneles del minimapa:** un año suelto en una fila lo cuenta el motor como número («Since 2013» salió «1,827»).
 - **Efectos de sonido:** la `palabra` tiene que coincidir con la narración («Spain's», «twenty-one», «Twenty-four» no casaron y el motor los omitió sin avisar).
+- **Récords que ya se rompieron:** «el mayor robo de la historia» se dice con «at the time» o «up to then» cuando otro lo superó después. Brink's (1950) decía en presente «the biggest cash robbery in American history», y Loomis Fargo (1997), que salió en este mismo canal, fue mayor. Se corrigió antes del render, pagando solo las dos frases. Vale para la voz, los titulares, el título y la descripción (2026-12-10).
+- **Paleta propia de verdad:** los guiones hechos en paralelo eligieron tres verdes casi iguales para videos que salen en días seguidos. El orquestador compara `estilo.fondo` y `estilo.brillo` con los de los demás `en-gk-*` antes de la voz y cambia los que se parezcan.
 
 **«GTA» y la marca del juego:**
 - Por defecto, la palabra no va en el título.

@@ -1,0 +1,561 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-loaded": {
+      "plantilla": "tablero",
+      "datos": {
+        "personajes": [
+          {
+            "personaje": "cargador",
+            "sombrero": "ala",
+            "pelo": "#555555",
+            "nombre": "A crew member",
+            "rol": "Loading up"
+          },
+          "vigia",
+          {
+            "personaje": "vigia",
+            "sombrero": "bombin",
+            "barba": "bigote"
+          }
+        ],
+        "titulo": "A truck and two Land Rovers",
+        "palabras": {
+          "personajes": "vehicles",
+          "titulo": "truck"
+        }
+      }
+    },
+    "c5-minor": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "Away from the bridge",
+        "sub": "Minor roads, radio on",
+        "lugares": [
+          {
+            "texto": "The bridge",
+            "dibujo": "punto",
+            "x": 0.16,
+            "y": 0.7,
+            "exacto": true
+          },
+          {
+            "texto": "Minor roads",
+            "dibujo": "carro",
+            "x": 0.8,
+            "y": 0.34,
+            "palabra": "roads,",
+            "exacto": true
+          }
+        ],
+        "ruta": {
+          "de": 0,
+          "a": 1,
+          "estilo": "discontinua",
+          "forma": "curva",
+          "palabra": "stay"
+        },
+        "marcas": [
+          {
+            "tipo": "rotulo",
+            "texto": "Tuned to police",
+            "x": 0.5,
+            "y": 0.52,
+            "palabra": "radio"
+          }
+        ]
+      }
+    },
+    "c5-farm": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          {
+            "centro": [
+              -0.9,
+              51.8
+            ],
+            "ancho": 3
+          }
+        ],
+        "ruta": {
+          "puntos": [
+            [
+              -0.72,
+              51.87
+            ],
+            [
+              -0.82,
+              51.84
+            ],
+            [
+              -0.93,
+              51.83
+            ],
+            [
+              -1,
+              51.81
+            ],
+            [
+              -1.06,
+              51.8
+            ]
+          ],
+          "estilo": "discontinua",
+          "movil": "camion",
+          "palabra": "about",
+          "hasta": "Leatherslade"
+        },
+        "lugares": [
+          {
+            "texto": "London",
+            "lugar": [
+              -0.13,
+              51.51
+            ],
+            "tipo": "punto",
+            "lado": "derecha"
+          },
+          {
+            "texto": "The bridge",
+            "lugar": [
+              -0.72,
+              51.87
+            ],
+            "tipo": "origen",
+            "lado": "derecha"
+          },
+          {
+            "texto": "Leatherslade Farm",
+            "lugar": [
+              -1.06,
+              51.8
+            ],
+            "tipo": "destino",
+            "lado": "izquierda",
+            "palabra": "Leatherslade"
+          }
+        ]
+      }
+    },
+    "c5-alarm": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "The same morning",
+        "actual": 1,
+        "palabra_actual": "alarm",
+        "hitos": [
+          {
+            "anio": "4:30 a.m.",
+            "texto": "The gang reaches the farm"
+          },
+          {
+            "anio": "Same time",
+            "texto": "A railman raises the alarm at Cheddington",
+            "palabra": "alarm"
+          },
+          {
+            "anio": "Minutes",
+            "texto": "First reports on police radio",
+            "palabra": "reports"
+          }
+        ]
+      }
+    },
+    "c5-clue": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "POLICE HAVE",
+          "ONE CLUE"
+        ],
+        "resalta": 1
+      }
+    },
+    "c5-witness": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "A witness",
+            "palabra": "witness"
+          },
+          {
+            "texto": "Do not move",
+            "palabra": "move"
+          },
+          {
+            "texto": "Half an hour",
+            "palabra": "half"
+          }
+        ]
+      }
+    },
+    "c5-radius": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          {
+            "centro": [
+              -0.95,
+              51.85
+            ],
+            "ancho": 7
+          }
+        ],
+        "lugares": [
+          {
+            "texto": "London",
+            "lugar": [
+              -0.13,
+              51.51
+            ],
+            "tipo": "punto",
+            "lado": "derecha"
+          },
+          {
+            "texto": "The bridge",
+            "lugar": [
+              -0.72,
+              51.87
+            ],
+            "tipo": "punto",
+            "lado": "derecha"
+          }
+        ],
+        "panel": {
+          "titulo": "Detectives conclude",
+          "filas": [
+            {
+              "etiqueta": "Gang",
+              "valor": "Hiding",
+              "palabra": "hiding"
+            },
+            {
+              "etiqueta": "Drive",
+              "valor": "Half hour",
+              "palabra": "half"
+            }
+          ]
+        }
+      }
+    },
+    "c5-count": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "At the farm",
+        "fichas": [
+          {
+            "texto": "Count the money",
+            "dibujo": "moneda",
+            "palabra": "counts"
+          },
+          {
+            "texto": "Split into shares",
+            "dibujo": "balanza",
+            "palabra": "splits"
+          }
+        ]
+      }
+    },
+    "c5-share": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 150000,
+        "moneda": "£",
+        "antes": "about",
+        "rotulo": "each, by one account",
+        "dibujo": "moneda"
+      }
+    },
+    "c5-plan": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE PLAN:",
+          "STAY FOR DAYS"
+        ],
+        "resalta": 1,
+        "insignia": "At the farm"
+      }
+    },
+    "c5-news": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "The news",
+            "palabra": "news"
+          },
+          {
+            "texto": "Wide search",
+            "palabra": "search,"
+          },
+          {
+            "texto": "Leave early",
+            "palabra": "leave"
+          }
+        ]
+      }
+    },
+    "c5-friday": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "FRIDAY, AUG 9",
+        "contar": false,
+        "rotulo": "The gang leaves early",
+        "dibujo": "calendario"
+      }
+    },
+    "c5-clean": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "BEFORE THEY GO:",
+          "CLEAN THE FARM,",
+          "OR BURN IT DOWN"
+        ],
+        "resalta": 2
+      }
+    },
+    "c5-paid": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "cargador",
+        "nombre": "A man",
+        "anios": "Paid",
+        "rol": "Paid to do it. He never does.",
+        "sombrero": "ala",
+        "pelo": "#555555",
+        "palabra_anios": "paid",
+        "palabra_rol": "never"
+      }
+    },
+    "c5-butler": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "detective",
+        "anios": "Aug 12",
+        "rol": "Senior detective at Scotland Yard",
+        "palabra_anios": "twelfth,",
+        "palabra_rol": "Scotland"
+      }
+    },
+    "c5-charge": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "IN CHARGE OF",
+          "THE LONDON SIDE",
+          "OF THE HUNT"
+        ],
+        "resalta": 1
+      }
+    },
+    "c5-reward": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 10000,
+        "moneda": "£",
+        "antes": "Post Office offers",
+        "rotulo": "reward for information",
+        "dibujo": "moneda"
+      }
+    },
+    "c5-waiting": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "A plan",
+            "palabra": "plan"
+          },
+          {
+            "texto": "Waiting",
+            "palabra": "waiting:"
+          },
+          {
+            "texto": "Needs time",
+            "palabra": "time,"
+          }
+        ]
+      }
+    },
+    "c5-time": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "TIME",
+        "contar": false,
+        "rotulo": "Exactly what the police take away",
+        "dibujo": "reloj"
+      }
+    },
+    "c5-have": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A RADIUS,",
+          "A LEADER,",
+          "A REWARD"
+        ],
+        "resalta": 2
+      }
+    },
+    "c5-place": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "THE PLACE",
+        "contar": false,
+        "rotulo": "What they do not have"
+      }
+    },
+    "c5-empty": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "Five days",
+        "sub": "The farm sits empty",
+        "lugares": [
+          {
+            "texto": "The farm",
+            "dibujo": "casa",
+            "x": 0.3,
+            "y": 0.72,
+            "palabra": "farm",
+            "exacto": true
+          },
+          {
+            "texto": "Evidence inside",
+            "dibujo": "punto",
+            "x": 0.7,
+            "y": 0.35,
+            "palabra": "evidence",
+            "exacto": true
+          }
+        ],
+        "ruta": {
+          "de": 0,
+          "a": 0
+        },
+        "marcas": [
+          {
+            "tipo": "rotulo",
+            "texto": "Empty",
+            "x": 0.5,
+            "y": 0.52,
+            "palabra": "empty,"
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f41",
+      "escena": "c5-loaded",
+      "cortes": [
+        {
+          "escena": "c5-minor",
+          "palabra": 18
+        }
+      ]
+    },
+    {
+      "id": "f42",
+      "escena": "c5-farm",
+      "cortes": [
+        {
+          "escena": "c5-alarm",
+          "palabra": 12
+        }
+      ]
+    },
+    {
+      "id": "f43",
+      "escena": "c5-clue",
+      "cortes": [
+        {
+          "escena": "c5-witness",
+          "palabra": 8
+        },
+        {
+          "escena": "c5-radius",
+          "palabra": 26
+        }
+      ]
+    },
+    {
+      "id": "f44",
+      "escena": "c5-count",
+      "cortes": [
+        {
+          "escena": "c5-share",
+          "palabra": 13
+        }
+      ]
+    },
+    {
+      "id": "f45",
+      "escena": "c5-plan",
+      "cortes": [
+        {
+          "escena": "c5-news",
+          "palabra": 10
+        },
+        {
+          "escena": "c5-friday",
+          "palabra": 26
+        }
+      ]
+    },
+    {
+      "id": "f46",
+      "escena": "c5-clean",
+      "cortes": [
+        {
+          "escena": "c5-paid",
+          "palabra": 13
+        }
+      ]
+    },
+    {
+      "id": "f47",
+      "escena": "c5-butler",
+      "cortes": [
+        {
+          "escena": "c5-charge",
+          "palabra": 12
+        },
+        {
+          "escena": "c5-reward",
+          "palabra": 21
+        }
+      ]
+    },
+    {
+      "id": "f48",
+      "escena": "c5-waiting",
+      "cortes": [
+        {
+          "escena": "c5-time",
+          "palabra": 13
+        }
+      ]
+    },
+    {
+      "id": "f49",
+      "escena": "c5-have",
+      "cortes": [
+        {
+          "escena": "c5-place",
+          "palabra": 11
+        },
+        {
+          "escena": "c5-empty",
+          "palabra": 19
+        }
+      ]
+    }
+  ]
+}

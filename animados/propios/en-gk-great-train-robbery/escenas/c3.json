@@ -1,0 +1,388 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-route": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          {
+            "centro": [
+              -2.2,
+              53.7
+            ],
+            "ancho": 18
+          },
+          {
+            "centro": [
+              -0.95,
+              52.1
+            ],
+            "ancho": 6,
+            "palabra": "Hours"
+          }
+        ],
+        "ruta": {
+          "puntos": [
+            [
+              -4.25,
+              55.86
+            ],
+            [
+              -3.2,
+              54.7
+            ],
+            [
+              -2.6,
+              53.5
+            ],
+            [
+              -1.5,
+              52.5
+            ],
+            [
+              -0.9,
+              52.1
+            ],
+            [
+              -0.7,
+              51.93
+            ]
+          ],
+          "estilo": "solida",
+          "movil": "ninguno",
+          "palabra": "leaves",
+          "hasta": "slows"
+        },
+        "lugares": [
+          {
+            "texto": "Glasgow",
+            "lugar": [
+              -4.25,
+              55.86
+            ],
+            "tipo": "origen",
+            "lado": "derecha",
+            "palabra": "Glasgow"
+          },
+          {
+            "texto": "London",
+            "lugar": [
+              -0.13,
+              51.51
+            ],
+            "tipo": "punto",
+            "lado": "derecha",
+            "palabra": "Hours"
+          },
+          {
+            "texto": "Train stops",
+            "lugar": [
+              -0.7,
+              51.93
+            ],
+            "tipo": "x",
+            "lado": "izquierda",
+            "palabra": "slows"
+          }
+        ]
+      }
+    },
+    "c3-stops": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "IT SLOWS",
+          "AND STOPS"
+        ],
+        "resalta": 1,
+        "dibujo": "tren",
+        "palabra_dibujo": "stops"
+      }
+    },
+    "c3-red": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "RED",
+        "contar": false,
+        "rotulo": "A signal ahead is showing"
+      }
+    },
+    "c3-signal": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Signal: red",
+            "palabra": "ahead"
+          },
+          {
+            "texto": "Tampered",
+            "palabra": "tampered"
+          },
+          {
+            "texto": "Train stops",
+            "palabra": "stop"
+          }
+        ]
+      }
+    },
+    "c3-idea": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE WHOLE IDEA,",
+          "WORTH SAYING",
+          "CLEARLY"
+        ],
+        "resalta": 0
+      }
+    },
+    "c3-notspeed": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "NOT SPEED",
+        "contar": false,
+        "rotulo": "and not its guards"
+      }
+    },
+    "c3-trust": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A RAILWAY RUNS",
+          "ON TRUST IN",
+          "ITS SIGNALS"
+        ],
+        "resalta": 2,
+        "dibujo": "tren",
+        "palabra_dibujo": "railway"
+      }
+    },
+    "c3-time": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "TIME",
+        "contar": false,
+        "rotulo": "becomes the gang's biggest enemy"
+      }
+    },
+    "c3-sound": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "EVERY SOUND",
+          "IN THE DARK"
+        ],
+        "resalta": 1,
+        "dibujo": "montana",
+        "palabra_dibujo": "dark"
+      }
+    },
+    "c3-know": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": {
+          "personaje": "maquinista",
+          "nombre": "The engine crew",
+          "rol": "Know something is wrong",
+          "pose": "neutral"
+        },
+        "derecha": {
+          "personaje": "maquinista",
+          "nombre": "Sorting carriage staff",
+          "rol": "Know something is wrong",
+          "pelo": "#6a5a4a",
+          "peinado": "raya",
+          "ropa": "#5a4a3a",
+          "pose": "neutral"
+        }
+      }
+    },
+    "c3-coach": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "STRAIGHT FOR",
+          "THE HIGH-VALUE",
+          "PACKAGES COACH"
+        ],
+        "resalta": 2,
+        "dibujo": "tren",
+        "palabra_dibujo": "coach."
+      }
+    },
+    "c3-plan": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "The plan",
+        "sub": "Move the train a little further",
+        "lugares": [
+          {
+            "texto": "Where it stops",
+            "dibujo": "punto",
+            "x": 0.22,
+            "y": 0.68,
+            "palabra": "train",
+            "exacto": true
+          },
+          {
+            "texto": "A bridge",
+            "dibujo": "punto",
+            "x": 0.74,
+            "y": 0.36,
+            "palabra": "bridge",
+            "exacto": true
+          }
+        ],
+        "ruta": {
+          "de": 0,
+          "a": 1,
+          "estilo": "discontinua",
+          "forma": "curva",
+          "palabra": "move"
+        },
+        "marcas": [
+          {
+            "tipo": "x",
+            "x": 0.74,
+            "y": 0.36,
+            "palabra": "fails."
+          }
+        ]
+      }
+    },
+    "c3-driver": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "maquinista",
+        "anios": "August 8",
+        "rol": "The real driver, the one who moves it",
+        "palabra_anios": "So",
+        "palabra_rol": "real"
+      }
+    },
+    "c3-hurt": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "BADLY HURT",
+        "contar": false,
+        "rotulo": "The driver, during the attack",
+        "hud": false
+      }
+    },
+    "c3-guess": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "HOW MANY SACKS",
+          "OUT OF THAT",
+          "ONE COACH?"
+        ],
+        "resalta": 0,
+        "insignia": "Guess before I tell you",
+        "todo_al_inicio": true
+      }
+    },
+    "c3-reveal": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifras": [
+          {
+            "valor": 120,
+            "unidad": "sacks",
+            "rotulo": "Carried out",
+            "en": 0.02,
+            "resalta": true
+          },
+          {
+            "valor": 128,
+            "unidad": "sacks",
+            "rotulo": "On board",
+            "palabra": "twenty-eight"
+          }
+        ],
+        "barras": true
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f23",
+      "escena": "c3-route",
+      "cortes": [
+        {
+          "escena": "c3-stops",
+          "palabra": 18
+        }
+      ]
+    },
+    {
+      "id": "f24",
+      "escena": "c3-red",
+      "cortes": [
+        {
+          "escena": "c3-signal",
+          "palabra": 11
+        }
+      ]
+    },
+    {
+      "id": "f25",
+      "escena": "c3-idea",
+      "cortes": [
+        {
+          "escena": "c3-notspeed",
+          "palabra": 11
+        },
+        {
+          "escena": "c3-trust",
+          "palabra": 22
+        }
+      ]
+    },
+    {
+      "id": "f26",
+      "escena": "c3-time",
+      "cortes": [
+        {
+          "escena": "c3-sound",
+          "palabra": 12
+        }
+      ]
+    },
+    {
+      "id": "f27",
+      "escena": "c3-know",
+      "cortes": [
+        {
+          "escena": "c3-coach",
+          "palabra": 23
+        }
+      ]
+    },
+    {
+      "id": "f28",
+      "escena": "c3-plan"
+    },
+    {
+      "id": "f29",
+      "escena": "c3-driver",
+      "cortes": [
+        {
+          "escena": "c3-hurt",
+          "palabra": 13
+        }
+      ]
+    },
+    {
+      "id": "f30",
+      "escena": "c3-guess",
+      "pausa_despues": 3
+    },
+    {
+      "id": "f31",
+      "escena": "c3-reveal"
+    }
+  ]
+}
