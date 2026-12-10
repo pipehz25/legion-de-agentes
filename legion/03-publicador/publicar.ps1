@@ -248,7 +248,7 @@ function TokenYoutube {
 # El permiso amplio (auth/youtube) hace falta para terminar la publicacion con videos.update (manual sec. 16.8)
 $alcanceYoutube = 'https://www.googleapis.com/auth/youtube'
 function AlcanceCompletoYoutube { $null = TokenYoutube; @(($cacheAlc[(ClaveCred 'youtube')] -split '\s+')) -contains $alcanceYoutube }
-function CanalYoutube { @((Api Get 'https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true' $null @{ Authorization = "Bearer $(TokenYoutube)" }).items)[0] }
+function CanalYoutube { @((Api Get 'https://www.googleapis.com/youtube/v3/channels?part=snippet,status&mine=true' $null @{ Authorization = "Bearer $(TokenYoutube)" }).items)[0] }
 function UrlYoutube([string]$id, [string]$formato) { if ($formato -eq 'largo') { "https://www.youtube.com/watch?v=$id" } else { "https://www.youtube.com/shorts/$id" } }
 # Lo que manda el manual de YouTube (legion/03-publicador/manual-youtube.md, D-22) y se configura en config.json
 function AvisoYoutube { ([string](Campo $config.plataformas.youtube 'aviso')).Trim() }
@@ -1074,6 +1074,11 @@ switch ($Accion) {
                             if (-not $idCfg) { $notas += 'falta canal_id en config.json (copia el de esta fila)' }
                             elseif ($idCfg -ne $o.canal_id) { $notas += "OJO: el canal_id de config.json ($idCfg) no es el de este token" }
                             if (-not (AlcanceCompletoYoutube)) { $notas += 'falta el permiso de gestionar videos: vuelve a autorizar esta cuenta' }
+                            # Verificacion por telefono (funciones intermedias): sin ella no hay miniaturas propias ni videos de mas de 15 min.
+                            # La API no la da directa; longUploadsStatus = allowed es su senal.
+                            $largos = [string](Campo $ch.status 'longUploadsStatus')
+                            $o.verificado_telefono = ($largos -eq 'allowed')
+                            if ($largos -and $largos -ne 'allowed') { $notas += "canal sin verificar con telefono ($largos): sin miniaturas propias ni videos de mas de 15 min; se verifica en Studio > Configuracion > Canal > Funciones aptas" }
                             $o.detalle = $notas -join '; '
                         }
                         'tiktok' {
