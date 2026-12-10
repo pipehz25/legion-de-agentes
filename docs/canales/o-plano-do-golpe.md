@@ -39,9 +39,10 @@ assim roubaram, roubos famosos, roubos reais, o roubo do século, assaltos famos
 
 ## 4. Logo y banner
 
-Listos desde el 2026-12-10 en `Descargas\Assim-Roubaram-canal\` (PC de Santiago). Son propios y del mismo estilo que El Plano del Golpe: dibujados con Canva, sin costo. El título del banner se escribió con código (Anton plateado con brillo rojo).
-- **Logo:** `perfil-800x800.png`. Es la máscara blanca con el plano y la ruta roja que termina en una X, bajo una capucha negra de borde rojo. Se lee bien a 98 px. Hay otra opción, la bóveda con la ruta roja: `otra-opcion-perfil-boveda.png`.
-- **Banner:** `banner-2560x1440.jpg`. Lleva la bóveda abierta, los planos y la banda de encapuchados; encima, «ASSIM ROUBARAM» y «Roubos reais, explicados com o seu mecanismo». El título y el subtítulo caben completos en la zona segura del centro (1546 × 423), así que se ven también en el celular y en la TV.
+Listos desde el 2026-12-10 en `Descargas\Assim-Roubaram-canal\` (PC de Santiago), con las imágenes 3D de estilo película animada que Santiago escogió en ChatGPT (personajes originales):
+- **Logo:** `perfil-800x800.png`. El ladrón con antifaz, cadena y reloj de oro, y el plano con la ruta roja y la X.
+- **Banner:** `banner-2560x1440.jpg`. La banda huyendo en el auto rojo, con «ASSIM ROUBARAM» encima, puesto con código. El título y las cuatro caras caben en la zona segura (1546 × 423) y se ven completos en el celular.
+- Otras opciones, en la misma carpeta: el banner sin título, el de la bóveda y los logos de la máscara y de la bóveda.
 
 ## 5. Lo que se hace al crearlo
 
