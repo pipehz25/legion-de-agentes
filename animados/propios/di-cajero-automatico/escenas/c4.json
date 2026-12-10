@@ -1,0 +1,43 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-goodfellow": { "plantilla": "personaje", "datos": { "personaje": "goodfellow", "pose": "neutral", "anios": "n. 1937", "rol": "Joven ingeniero escocés, nacido en Paisley", "palabra_rol": "llamaba" } },
+    "c4-encargo": { "plantilla": "linea-tiempo", "datos": { "titulo": "Goodfellow, paso a paso", "actual": 0, "palabra_actual": "cinco,", "hitos": [
+      { "anio": "1965", "texto": "Le encargan una máquina que entregue dinero" },
+      { "anio": "1966", "texto": "Pide la patente: tarjeta y teclado" },
+      { "anio": "1967", "texto": "Se estrena el cajero de Enfield" } ] } },
+    "c4-patente": { "plantilla": "titular", "datos": { "insignia": "Reino Unido", "lineas": ["Pide la", "patente"], "resalta": 1, "todo_al_inicio": true, "calendario": { "arriba": "Mayo", "numero": "2", "abajo": "1966", "lado": "derecha", "palabra": "mayo" } } },
+    "c4-teclado": { "plantilla": "cifra", "datos": { "valor": 10, "unidad": "números", "antes": "Un teclado de", "rotulo": "y una tarjeta que la máquina lee" } },
+    "c4-dos": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "goodfellow", "expresion": "serio" }, "derecha": { "personaje": "shepherd_barron", "expresion": "pensativo" } } },
+    "c4-secreto": { "plantilla": "cifra", "datos": { "cifra": "Sin patente", "contar": false, "antes": "Shepherd-Barron:", "rotulo": "quiso mantener su máquina en secreto", "dibujo": "documento" } },
+    "c4-honor": { "plantilla": "titular", "datos": { "insignia": "Una condecoración", "lineas": ["2005:", "un honor británico"], "resalta": 1, "todo_al_inicio": true, "dibujo": "bandera", "palabra_dibujo": "británica" } },
+    "c4-tiempo": { "plantilla": "linea-tiempo", "datos": { "titulo": "La disputa por el crédito", "actual": 2, "palabra_actual": "condecoraron", "hitos": [
+      { "anio": "1966", "texto": "Goodfellow pide la patente de la clave", "palabra": "patente" },
+      { "anio": "2005", "texto": "Honor a Shepherd-Barron; Goodfellow muestra su patente", "palabra": "probar" },
+      { "anio": "2006", "texto": "Honor a Goodfellow", "palabra": "siguiente," } ] } },
+    "c4-nueve": { "plantilla": "cifra", "datos": { "valor": 9, "unidad": "días", "antes": "A solo", "rotulo": "de Enfield, otra máquina" } },
+    "c4-uppsala": { "plantilla": "titular", "datos": { "insignia": "La máquina sueca", "lineas": ["Uppsala,", "Suecia"], "resalta": 1, "todo_al_inicio": true, "calendario": { "arriba": "Jul", "numero": "6", "abajo": "1967", "lado": "derecha", "palabra": "Uppsala," } } },
+    "c4-rockville": { "plantilla": "cifra", "datos": { "cifra": "1969", "contar": false, "antes": "Nueva York,", "rotulo": "Rockville Centre", "dibujo": "calendario" } },
+    "c4-banda": { "plantilla": "titular", "datos": { "insignia": "La novedad", "lineas": ["Tarjeta magnética", "y clave"], "resalta": 1, "todo_al_inicio": true, "dibujo": "documento" } },
+    "c4-promesa": { "plantilla": "cita", "datos": { "texto": "Abriremos a las nueve de la mañana y no volveremos a cerrar", "autor": "Anuncio del banco", "fuente": "Septiembre de 1969 (traducción)", "medallon": false } },
+    "c4-wetzel": { "plantilla": "personaje", "datos": { "personaje": "wetzel", "pose": "pensar", "anios": "Docutel", "rol": "Directivo de una empresa de Dallas", "palabra_anios": "Don", "palabra_rol": "Wetzel," } },
+    "c4-fila": { "plantilla": "titular", "datos": { "insignia": "La idea de Wetzel", "lineas": ["Una fila", "en un banco"], "resalta": 1, "todo_al_inicio": true, "dibujo": "reloj", "palabra_dibujo": "fila" } },
+    "c4-quien": { "plantilla": "tablero", "datos": { "personajes": [{ "personaje": "goodfellow", "rol": "Patente de 1966" }, { "personaje": "shepherd_barron", "rol": "Cajero de Enfield" }, { "personaje": "wetzel", "rol": "Docutel, 1969" }], "titulo": "¿Quién inventó el cajero?", "palabras": { "personajes": "Entonces,", "hilos": "inventó", "titulo": "Entonces," } } },
+    "c4-paises": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Reino Unido", "palabra": "tiene" },
+      { "texto": "Suecia", "palabra": "solo" },
+      { "texto": "EE. UU.", "palabra": "inventor." } ], "anios": ["1966", "1967", "1969"], "palabra_atras": "casi", "rotulo_atras": "Casi a la vez" } }
+  },
+  "frases": [
+    { "id": "f27", "escena": "c4-goodfellow", "cortes": [{ "escena": "c4-encargo", "palabra": 8 }] },
+    { "id": "f28", "escena": "c4-patente", "cortes": [{ "escena": "c4-teclado", "palabra": 11 }] },
+    { "id": "f29", "escena": "c4-dos", "cortes": [{ "escena": "c4-secreto", "palabra": 12 }] },
+    { "id": "f30", "escena": "c4-honor", "cortes": [{ "escena": "c4-tiempo", "palabra": 18 }] },
+    { "id": "f31", "escena": "c4-nueve", "cortes": [{ "escena": "c4-uppsala", "palabra": 10 }] },
+    { "id": "f32", "escena": "c4-rockville", "cortes": [{ "escena": "c4-banda", "palabra": 13 }] },
+    { "id": "f33", "escena": "c4-promesa" },
+    { "id": "f34", "escena": "c4-wetzel", "cortes": [{ "escena": "c4-fila", "palabra": 14 }] },
+    { "id": "f35", "escena": "c4-quien", "cortes": [{ "escena": "c4-paises", "palabra": 8 }] }
+  ]
+}
+

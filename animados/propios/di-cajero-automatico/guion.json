@@ -368,98 +368,544 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-cuatro": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 4,
+            "antes": "La clave de",
+            "unidad": "cifras",
+            "rotulo": "lo normal en un cajero"
+          }
+        },
+        "c0-caroline": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "caroline",
+            "pose": "neutral",
+            "anios": "La esposa",
+            "rol": "Según la historia, no recordaba seis cifras",
+            "palabra_anios": "historia",
+            "palabra_rol": "famosa"
+          }
+        },
+        "c0-verdad": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La clave de la esposa",
+            "fichas": [
+              {
+                "texto": "¿Verdad?",
+                "dibujo": "documento",
+                "palabra": "Detente"
+              },
+              {
+                "texto": "¿Cuento?",
+                "dibujo": "pluma",
+                "palabra": "cuento?"
+              }
+            ]
+          }
+        },
+        "c0-prueba": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Enfield Church Street 1960 - geograph.org.uk - 513418.jpg",
+            "pie": "Church Street, Enfield, un sábado de 1960",
+            "insignia": "Enfield, 1960",
+            "titulo": "¿El primero del mundo?",
+            "texto": "Enfield, al norte de Londres",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "camino",
+              "texto": "conocer"
+            }
+          }
+        },
+        "c0-radiactivo": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Su secreto",
+            "lineas": [
+              "Un papel",
+              "levemente",
+              "radiactivo"
+            ],
+            "resalta": 2
+          }
+        },
+        "c0-promesas": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "En este video",
+            "fichas": [
+              {
+                "texto": "Una adivinanza",
+                "dibujo": "reloj",
+                "palabra": "adivinanza,"
+              },
+              {
+                "texto": "Un mito o realidad",
+                "dibujo": "balanza",
+                "palabra": "mito"
+              },
+              {
+                "texto": "Un repaso de fechas",
+                "dibujo": "calendario",
+                "palabra": "repaso"
+              }
+            ]
+          }
+        },
+        "c0-sin-consejos": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "0",
+            "contar": false,
+            "antes": "Aquí hay",
+            "rotulo": "consejos financieros: solo historia",
+            "dibujo": "documento"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "Cuando sacas plata de un cajero, lo normal es marcar una clave de cuatro cifras. Y hay una historia famosa que explica por qué: la esposa del inventor no era capaz de recordar seis."
+          "escena": "c0-cuatro",
+          "texto": "Cuando sacas plata de un cajero, lo normal es marcar una clave de cuatro cifras. Y hay una historia famosa que explica por qué: la esposa del inventor no era capaz de recordar seis.",
+          "cortes": [
+            {
+              "escena": "c0-caroline",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f2",
+          "escena": "c0-verdad",
           "texto": "Detente un segundo y piénsalo: ¿verdad o cuento?",
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f3",
-          "texto": "Hoy la ponemos a prueba. Y en el camino vas a conocer el cajero que se considera el primero del mundo, que funcionaba con un papel levemente radiactivo."
+          "escena": "c0-prueba",
+          "texto": "Hoy la ponemos a prueba. Y en el camino vas a conocer el cajero que se considera el primero del mundo, que funcionaba con un papel levemente radiactivo.",
+          "cortes": [
+            {
+              "escena": "c0-radiactivo",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "Habrá una adivinanza, un mito o realidad y un repaso de fechas. Y aquí no hay consejos financieros: solo historia."
+          "escena": "c0-promesas",
+          "texto": "Habrá una adivinanza, un mito o realidad y un repaso de fechas. Y aquí no hay consejos financieros: solo historia.",
+          "cortes": [
+            {
+              "escena": "c0-sin-consejos",
+              "palabra": 12
+            }
+          ]
         }
       ]
     },
     {
       "id": "c1",
       "titulo": "Un minuto tarde",
-      "escenas": {},
+      "escenas": {
+        "c1-calle": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:Enfield Church Street 1960 - geograph.org.uk - 513418.jpg",
+            "pie": "Church Street, Enfield, 1960 (foto de época)",
+            "insignia": "Inglaterra, 1960",
+            "titulo": "Mediados de los sesenta",
+            "lado": "izquierda",
+            "palabras": {
+              "foto": "Inglaterra,",
+              "titulo": "mediados"
+            }
+          }
+        },
+        "c1-john": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "shepherd_barron",
+            "pose": "neutral",
+            "expresion": "pensativo",
+            "anios": "1925-2010",
+            "rol": "Directivo de la empresa que hacía billetes",
+            "palabra_anios": "británico",
+            "palabra_rol": "empresa"
+          }
+        },
+        "c1-sabado": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Un sábado,",
+              "12:31"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "doce"
+          }
+        },
+        "c1-cierre": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "12:30",
+            "contar": false,
+            "rotulo": "El banco había cerrado un minuto antes"
+          }
+        },
+        "c1-noche": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "shepherd_barron",
+            "pose": "pensar",
+            "expresion": "pensativo",
+            "anios": "Esa noche",
+            "rol": "En la bañera, pensando en chocolatinas",
+            "palabra_anios": "noche,",
+            "palabra_rol": "máquinas"
+          }
+        },
+        "c1-chocolate": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Chocolate",
+              "a cualquier hora,",
+              "¿y billetes?"
+            ],
+            "resalta": 2
+          }
+        },
+        "c1-pitch": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "shepherd_barron",
+              "pose": "senalar",
+              "expresion": "astuto"
+            },
+            "derecha": {
+              "personaje": "directivo",
+              "pose": "neutral",
+              "expresion": "sorprendido"
+            }
+          }
+        },
+        "c1-noventa": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 90,
+            "unidad": "segundos",
+            "rotulo": "Para contarle la idea"
+          }
+        },
+        "c1-compro": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "directivo",
+            "expresion": "astuto",
+            "rol": "Según Shepherd-Barron",
+            "autor": "Directivo de Barclays",
+            "texto": "Si la puedes hacer, te la compro",
+            "fuente": "Relato de Shepherd-Barron, 2007 (su versión)"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f5",
-          "texto": "Inglaterra, a mediados de los años sesenta. John Shepherd-Barron, un británico nacido en la India, era directivo de De La Rue, una empresa que fabricaba billetes."
+          "escena": "c1-calle",
+          "texto": "Inglaterra, a mediados de los años sesenta. John Shepherd-Barron, un británico nacido en la India, era directivo de De La Rue, una empresa que fabricaba billetes.",
+          "cortes": [
+            {
+              "escena": "c1-john",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f6",
-          "texto": "Un sábado llegó a su banco a las doce y treinta y uno. Habían cerrado a las doce y media, y se quedó sin plata para el fin de semana."
+          "escena": "c1-sabado",
+          "texto": "Un sábado llegó a su banco a las doce y treinta y uno. Habían cerrado a las doce y media, y se quedó sin plata para el fin de semana.",
+          "cortes": [
+            {
+              "escena": "c1-cierre",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f7",
+          "escena": "c1-noche",
           "texto": "Esa noche, metido en la bañera, se acordó de las máquinas de chocolatinas que había en las estaciones de tren."
         },
         {
           "id": "f8",
+          "escena": "c1-chocolate",
           "texto": "Y pensó: si una máquina entrega chocolate a cualquier hora, ¿por qué no puede entregar billetes?"
         },
         {
           "id": "f9",
-          "texto": "Poco después le pidió a un directivo de Barclays noventa segundos para contarle la idea. Según él, la respuesta fue: si la puedes hacer, te la compro."
+          "escena": "c1-pitch",
+          "texto": "Poco después le pidió a un directivo de Barclays noventa segundos para contarle la idea. Según él, la respuesta fue: si la puedes hacer, te la compro.",
+          "cortes": [
+            {
+              "escena": "c1-noventa",
+              "palabra": 9
+            },
+            {
+              "escena": "c1-compro",
+              "palabra": 15
+            }
+          ]
         }
       ]
     },
     {
       "id": "c2",
       "titulo": "El vale radiactivo",
-      "escenas": {},
+      "escenas": {
+        "c2-fecha": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Barclays, Enfield",
+            "lineas": [
+              "Se estrena",
+              "la máquina"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Jun",
+              "numero": "27",
+              "abajo": "1967",
+              "lado": "derecha",
+              "palabra": "veintisiete"
+            }
+          }
+        },
+        "c2-placa": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:First cash machine blue plaque in Enfield.jpg",
+            "pie": "Placa azul en Enfield (foto de 2014)",
+            "insignia": "Enfield, 1967",
+            "titulo": "Aquí se estrenó",
+            "texto": "Una sucursal al norte de Londres",
+            "lado": "izquierda",
+            "palabras": {
+              "titulo": "Enfield,",
+              "texto": "Londres,"
+            }
+          }
+        },
+        "c2-varney": {
+          "plantilla": "tablero",
+          "datos": {
+            "personajes": [
+              {
+                "personaje": "varney",
+                "rol": "Actor de comedia"
+              }
+            ],
+            "papeles": [
+              {
+                "foto": "File:Reg Varney (1972).jpg",
+                "pie": "Reg Varney en 1972"
+              }
+            ],
+            "palabras": {
+              "personajes": "primero",
+              "papeles": "Reg"
+            }
+          }
+        },
+        "c2-sin-tarjetas": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Otra época",
+            "lineas": [
+              "Sin tarjetas",
+              "de plástico"
+            ],
+            "resalta": 1
+          }
+        },
+        "c2-cliente": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "cliente",
+            "nombre": "Cliente, 1967",
+            "pose": "senalar",
+            "anios": "Enfield",
+            "palabra_anios": "cliente",
+            "rol": "Con su vale de papel, tamaño de cheque",
+            "palabra_rol": "vales"
+          }
+        },
+        "c2-cajones": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Mete el vale",
+                "palabra": "vale"
+              },
+              {
+                "texto": "Marca clave",
+                "palabra": "clave."
+              },
+              {
+                "texto": "Sale dinero",
+                "palabra": "abría"
+              }
+            ]
+          }
+        },
+        "c2-copia": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "La pregunta",
+            "lineas": [
+              "¿Original",
+              "o copia?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "documento"
+          }
+        },
+        "c2-c14": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 14,
+            "antes": "Carbono",
+            "rotulo": "una pizca en cada vale"
+          }
+        },
+        "c2-marca": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Su señal",
+            "lineas": [
+              "La marca que",
+              "reconocía"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c2-inventor": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "shepherd_barron",
+            "pose": "pensar",
+            "anios": "1925-2010",
+            "rol": "Dijo que no hacía daño",
+            "palabra_anios": "inventor,",
+            "palabra_rol": "daño,"
+          }
+        },
+        "c2-adivina": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Antes de que lo diga",
+            "lineas": [
+              "Adivina:",
+              "¿cuánto daba",
+              "cada vez?"
+            ],
+            "resalta": 2,
+            "todo_al_inicio": true,
+            "dibujo": "reloj"
+          }
+        },
+        "c2-diez": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 10,
+            "unidad": "libras",
+            "antes": "Como máximo",
+            "rotulo": "por retiro: un fin de semana movido",
+            "palabra": "Diez",
+            "palabra_rotulo": "fin"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f10",
-          "texto": "El veintisiete de junio de mil novecientos sesenta y siete, en una sucursal de Barclays en Enfield, al norte de Londres, se estrenó la máquina."
+          "escena": "c2-fecha",
+          "texto": "El veintisiete de junio de mil novecientos sesenta y siete, en una sucursal de Barclays en Enfield, al norte de Londres, se estrenó la máquina.",
+          "cortes": [
+            {
+              "escena": "c2-placa",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f11",
+          "escena": "c2-varney",
           "texto": "El primero en sacar plata fue Reg Varney, un actor de una comedia de televisión."
         },
         {
           "id": "f12",
-          "texto": "Esta máquina no usaba tarjetas de plástico. El banco le daba al cliente unos vales de papel, del tamaño de un cheque."
+          "escena": "c2-sin-tarjetas",
+          "texto": "Esta máquina no usaba tarjetas de plástico. El banco le daba al cliente unos vales de papel, del tamaño de un cheque.",
+          "cortes": [
+            {
+              "escena": "c2-cliente",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f13",
+          "escena": "c2-cajones",
           "texto": "El cliente metía el vale en un cajoncito y marcaba su clave. Si todo cuadraba, se abría otro cajón con el dinero."
         },
         {
           "id": "f14",
+          "escena": "c2-copia",
           "texto": "Ahora, una pregunta: ¿cómo sabía la máquina que ese papel no era una copia?",
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f15",
-          "texto": "Cada vale llevaba una pizca de carbono catorce, una sustancia levemente radiactiva. Esa era la marca que la máquina reconocía."
+          "escena": "c2-c14",
+          "texto": "Cada vale llevaba una pizca de carbono catorce, una sustancia levemente radiactiva. Esa era la marca que la máquina reconocía.",
+          "cortes": [
+            {
+              "escena": "c2-marca",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f16",
+          "escena": "c2-inventor",
           "texto": "Según el inventor, no hacía daño, salvo que alguien se tragara cantidades enormes."
         },
         {
           "id": "f17",
+          "escena": "c2-adivina",
           "texto": "Adivina antes de que lo diga: ¿cuánto dinero entregaba, como máximo, cada vez?",
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f18",
+          "escena": "c2-diez",
           "texto": "Diez libras. Para él, eso alcanzaba para un fin de semana bien movido.",
           "interaccion": "revela-cifra"
         }
@@ -468,40 +914,263 @@
     {
       "id": "c3",
       "titulo": "La clave de Caroline",
-      "escenas": {},
+      "escenas": {
+        "c3-clave": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Ahora sí:",
+              "la clave"
+            ],
+            "resalta": 1
+          }
+        },
+        "c3-seis": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 6,
+            "unidad": "cifras",
+            "rotulo": "La clave que pensó primero"
+          }
+        },
+        "c3-pareja": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "shepherd_barron",
+              "pose": "neutral",
+              "expresion": "pensativo"
+            },
+            "derecha": {
+              "personaje": "caroline",
+              "rol": "Su esposa, según su relato",
+              "pose": "neutral",
+              "expresion": "serio"
+            },
+            "foto": "File:Grant Victor Founders meet John Shepherd-Barron (Inventor of ATM).jpg",
+            "foto_pie": "Caroline y John Shepherd-Barron, 2007",
+            "palabra_foto": "Caroline,"
+          }
+        },
+        "c3-estandar": {
+          "plantilla": "cita",
+          "datos": {
+            "personaje": "shepherd_barron",
+            "expresion": "sonrisa",
+            "rol": "Su relato, 2007",
+            "texto": "Así fue como el cuatro se volvió el estándar mundial",
+            "fuente": "Discurso, 2007 (traducción)"
+          }
+        },
+        "c3-estreno": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "El día",
+              "del estreno"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "Jun",
+              "numero": "27",
+              "abajo": "1967",
+              "lado": "derecha",
+              "palabra": "estreno"
+            }
+          }
+        },
+        "c3-cuatro": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 4,
+            "unidad": "cifras",
+            "rotulo": "La clave que le enseñó a marcar"
+          }
+        },
+        "c3-pregunta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Mito o",
+              "realidad?"
+            ],
+            "resalta": 1,
+            "insignia": "Cuatro cifras por la esposa del inventor",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-opciones": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Cuatro cifras, por la esposa",
+            "fichas": [
+              {
+                "texto": "Mito",
+                "dibujo": "derrumbe",
+                "en": 0.08
+              },
+              {
+                "texto": "Realidad",
+                "dibujo": "documento",
+                "en": 0.2
+              }
+            ]
+          }
+        },
+        "c3-mitad": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "50 / 50",
+            "contar": false,
+            "rotulo": "Veredicto: mitad y mitad",
+            "dibujo": "balanza"
+          }
+        },
+        "c3-version": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "La anécdota",
+            "fichas": [
+              {
+                "texto": "Lo contó el inventor",
+                "dibujo": "pluma",
+                "palabra": "inventor,"
+              },
+              {
+                "texto": "El banco la repite",
+                "dibujo": "documento",
+                "palabra": "banco"
+              }
+            ]
+          }
+        },
+        "c3-mito4": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Mito:",
+              "¿solo cuatro?"
+            ],
+            "resalta": 1
+          }
+        },
+        "c3-norma": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "La norma internacional",
+            "cifras": [
+              {
+                "valor": 4,
+                "unidad": "cifras",
+                "rotulo": "Mínimo",
+                "palabra": "cuatro"
+              },
+              {
+                "valor": 12,
+                "unidad": "cifras",
+                "rotulo": "Máximo",
+                "palabra": "doce",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-mayoria": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "La mayoría:",
+              "de 4 a 6"
+            ],
+            "resalta": 1,
+            "insignia": "Lo que admiten los sistemas"
+          }
+        },
+        "c3-antes": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 1,
+            "unidad": "año antes",
+            "rotulo": "Alguien ya pidió la patente de una clave",
+            "dibujo": "documento"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f19",
-          "texto": "Ahora sí, la clave. Shepherd-Barron contó que primero pensó en una de seis cifras."
+          "escena": "c3-clave",
+          "texto": "Ahora sí, la clave. Shepherd-Barron contó que primero pensó en una de seis cifras.",
+          "cortes": [
+            {
+              "escena": "c3-seis",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f20",
+          "escena": "c3-pareja",
           "texto": "Pero su esposa, Caroline, le dijo que no iba a poder recordar más de cuatro. Y él la bajó a cuatro."
         },
         {
           "id": "f21",
+          "escena": "c3-estandar",
           "texto": "Años después lo resumió así: «así fue como el cuatro se volvió el estándar mundial»."
         },
         {
           "id": "f22",
-          "texto": "Y contaba que el día del estreno tuvo que enseñarle al vicepresidente del banco a marcar su clave de cuatro cifras."
+          "escena": "c3-estreno",
+          "texto": "Y contaba que el día del estreno tuvo que enseñarle al vicepresidente del banco a marcar su clave de cuatro cifras.",
+          "cortes": [
+            {
+              "escena": "c3-cuatro",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f23",
+          "escena": "c3-pregunta",
           "texto": "Te toca: ¿mito o realidad? Las claves tienen cuatro cifras porque la esposa del inventor no recordaba seis.",
+          "cortes": [
+            {
+              "escena": "c3-opciones",
+              "palabra": 5
+            }
+          ],
           "interaccion": "mito-realidad",
           "pausa_despues": 3
         },
         {
           "id": "f24",
-          "texto": "Veredicto: mitad y mitad. La anécdota la contó el propio inventor, y el banco la repite. Pero es su versión."
+          "escena": "c3-mitad",
+          "texto": "Veredicto: mitad y mitad. La anécdota la contó el propio inventor, y el banco la repite. Pero es su versión.",
+          "cortes": [
+            {
+              "escena": "c3-version",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f25",
-          "texto": "Lo que sí es mito es que la clave tenga que ser de cuatro. La norma internacional permite de cuatro a doce cifras, y la mayoría de los sistemas admite de cuatro a seis."
+          "escena": "c3-mito4",
+          "texto": "Lo que sí es mito es que la clave tenga que ser de cuatro. La norma internacional permite de cuatro a doce cifras, y la mayoría de los sistemas admite de cuatro a seis.",
+          "cortes": [
+            {
+              "escena": "c3-norma",
+              "palabra": 14
+            },
+            {
+              "escena": "c3-mayoria",
+              "palabra": 23
+            }
+          ]
         },
         {
           "id": "f26",
+          "escena": "c3-antes",
           "texto": "Y hay más: un año antes de Enfield, otra persona ya había pedido la patente de una clave numérica."
         }
       ]
@@ -509,91 +1178,625 @@
     {
       "id": "c4",
       "titulo": "¿Quién lo inventó?",
-      "escenas": {},
+      "escenas": {
+        "c4-goodfellow": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "goodfellow",
+            "pose": "neutral",
+            "anios": "n. 1937",
+            "rol": "Joven ingeniero escocés, nacido en Paisley",
+            "palabra_rol": "llamaba"
+          }
+        },
+        "c4-encargo": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Goodfellow, paso a paso",
+            "actual": 0,
+            "palabra_actual": "cinco,",
+            "hitos": [
+              {
+                "anio": "1965",
+                "texto": "Le encargan una máquina que entregue dinero"
+              },
+              {
+                "anio": "1966",
+                "texto": "Pide la patente: tarjeta y teclado"
+              },
+              {
+                "anio": "1967",
+                "texto": "Se estrena el cajero de Enfield"
+              }
+            ]
+          }
+        },
+        "c4-patente": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Reino Unido",
+            "lineas": [
+              "Pide la",
+              "patente"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Mayo",
+              "numero": "2",
+              "abajo": "1966",
+              "lado": "derecha",
+              "palabra": "mayo"
+            }
+          }
+        },
+        "c4-teclado": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 10,
+            "unidad": "números",
+            "antes": "Un teclado de",
+            "rotulo": "y una tarjeta que la máquina lee"
+          }
+        },
+        "c4-dos": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "goodfellow",
+              "expresion": "serio"
+            },
+            "derecha": {
+              "personaje": "shepherd_barron",
+              "expresion": "pensativo"
+            }
+          }
+        },
+        "c4-secreto": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Sin patente",
+            "contar": false,
+            "antes": "Shepherd-Barron:",
+            "rotulo": "quiso mantener su máquina en secreto",
+            "dibujo": "documento"
+          }
+        },
+        "c4-honor": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "Una condecoración",
+            "lineas": [
+              "2005:",
+              "un honor británico"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "bandera",
+            "palabra_dibujo": "británica"
+          }
+        },
+        "c4-tiempo": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "La disputa por el crédito",
+            "actual": 2,
+            "palabra_actual": "condecoraron",
+            "hitos": [
+              {
+                "anio": "1966",
+                "texto": "Goodfellow pide la patente de la clave",
+                "palabra": "patente"
+              },
+              {
+                "anio": "2005",
+                "texto": "Honor a Shepherd-Barron; Goodfellow muestra su patente",
+                "palabra": "probar"
+              },
+              {
+                "anio": "2006",
+                "texto": "Honor a Goodfellow",
+                "palabra": "siguiente,"
+              }
+            ]
+          }
+        },
+        "c4-nueve": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 9,
+            "unidad": "días",
+            "antes": "A solo",
+            "rotulo": "de Enfield, otra máquina"
+          }
+        },
+        "c4-uppsala": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "La máquina sueca",
+            "lineas": [
+              "Uppsala,",
+              "Suecia"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "calendario": {
+              "arriba": "Jul",
+              "numero": "6",
+              "abajo": "1967",
+              "lado": "derecha",
+              "palabra": "Uppsala,"
+            }
+          }
+        },
+        "c4-rockville": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1969",
+            "contar": false,
+            "antes": "Nueva York,",
+            "rotulo": "Rockville Centre",
+            "dibujo": "calendario"
+          }
+        },
+        "c4-banda": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "La novedad",
+            "lineas": [
+              "Tarjeta magnética",
+              "y clave"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "documento"
+          }
+        },
+        "c4-promesa": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "Abriremos a las nueve de la mañana y no volveremos a cerrar",
+            "autor": "Anuncio del banco",
+            "fuente": "Septiembre de 1969 (traducción)",
+            "medallon": false
+          }
+        },
+        "c4-wetzel": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "wetzel",
+            "pose": "pensar",
+            "anios": "Docutel",
+            "rol": "Directivo de una empresa de Dallas",
+            "palabra_anios": "Don",
+            "palabra_rol": "Wetzel,"
+          }
+        },
+        "c4-fila": {
+          "plantilla": "titular",
+          "datos": {
+            "insignia": "La idea de Wetzel",
+            "lineas": [
+              "Una fila",
+              "en un banco"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true,
+            "dibujo": "reloj",
+            "palabra_dibujo": "fila"
+          }
+        },
+        "c4-quien": {
+          "plantilla": "tablero",
+          "datos": {
+            "personajes": [
+              {
+                "personaje": "goodfellow",
+                "rol": "Patente de 1966"
+              },
+              {
+                "personaje": "shepherd_barron",
+                "rol": "Cajero de Enfield"
+              },
+              {
+                "personaje": "wetzel",
+                "rol": "Docutel, 1969"
+              }
+            ],
+            "titulo": "¿Quién inventó el cajero?",
+            "palabras": {
+              "personajes": "Entonces,",
+              "hilos": "inventó",
+              "titulo": "Entonces,"
+            }
+          }
+        },
+        "c4-paises": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Reino Unido",
+                "palabra": "tiene"
+              },
+              {
+                "texto": "Suecia",
+                "palabra": "solo"
+              },
+              {
+                "texto": "EE. UU.",
+                "palabra": "inventor."
+              }
+            ],
+            "anios": [
+              "1966",
+              "1967",
+              "1969"
+            ],
+            "palabra_atras": "casi",
+            "rotulo_atras": "Casi a la vez"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f27",
-          "texto": "Se llamaba James Goodfellow, un joven ingeniero escocés. En mil novecientos sesenta y cinco, su empresa le encargó una máquina para entregar dinero."
+          "escena": "c4-goodfellow",
+          "texto": "Se llamaba James Goodfellow, un joven ingeniero escocés. En mil novecientos sesenta y cinco, su empresa le encargó una máquina para entregar dinero.",
+          "cortes": [
+            {
+              "escena": "c4-encargo",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f28",
-          "texto": "En mayo de mil novecientos sesenta y seis pidió la patente: una tarjeta que la máquina podía leer y un teclado para marcar un número secreto."
+          "escena": "c4-patente",
+          "texto": "En mayo de mil novecientos sesenta y seis pidió la patente: una tarjeta que la máquina podía leer y un teclado para marcar un número secreto.",
+          "cortes": [
+            {
+              "escena": "c4-teclado",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f29",
-          "texto": "Eso se parece más a los cajeros de hoy. Shepherd-Barron, en cambio, nunca patentó su máquina: quería mantener en secreto cómo funcionaba."
+          "escena": "c4-dos",
+          "texto": "Eso se parece más a los cajeros de hoy. Shepherd-Barron, en cambio, nunca patentó su máquina: quería mantener en secreto cómo funcionaba.",
+          "cortes": [
+            {
+              "escena": "c4-secreto",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f30",
-          "texto": "En dos mil cinco, cuando a Shepherd-Barron le dieron una condecoración británica por sus servicios a la banca, Goodfellow mostró su patente para probar que la clave había sido idea suya. Al año siguiente, lo condecoraron a él."
+          "escena": "c4-honor",
+          "texto": "En dos mil cinco, cuando a Shepherd-Barron le dieron una condecoración británica por sus servicios a la banca, Goodfellow mostró su patente para probar que la clave había sido idea suya. Al año siguiente, lo condecoraron a él.",
+          "cortes": [
+            {
+              "escena": "c4-tiempo",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f31",
-          "texto": "Y no fueron los únicos. Nueve días después de Enfield, otra máquina empezó a funcionar en Uppsala, en Suecia."
+          "escena": "c4-nueve",
+          "texto": "Y no fueron los únicos. Nueve días después de Enfield, otra máquina empezó a funcionar en Uppsala, en Suecia.",
+          "cortes": [
+            {
+              "escena": "c4-uppsala",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f32",
-          "texto": "En mil novecientos sesenta y nueve llegó a Rockville Centre, en Nueva York, una máquina con tarjeta de banda magnética y clave."
+          "escena": "c4-rockville",
+          "texto": "En mil novecientos sesenta y nueve llegó a Rockville Centre, en Nueva York, una máquina con tarjeta de banda magnética y clave.",
+          "cortes": [
+            {
+              "escena": "c4-banda",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f33",
+          "escena": "c4-promesa",
           "texto": "El banco la anunció con una promesa: «abriremos a las nueve de la mañana y no volveremos a cerrar»."
         },
         {
           "id": "f34",
-          "texto": "Allá, el crédito se lo suelen dar a Don Wetzel, de la empresa Docutel, a quien se le ocurrió mientras hacía fila en un banco."
+          "escena": "c4-wetzel",
+          "texto": "Allá, el crédito se lo suelen dar a Don Wetzel, de la empresa Docutel, a quien se le ocurrió mientras hacía fila en un banco.",
+          "cortes": [
+            {
+              "escena": "c4-fila",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f35",
-          "texto": "Entonces, ¿quién inventó el cajero? La respuesta honesta: no tiene un solo inventor. La idea apareció casi a la vez en varios países."
+          "escena": "c4-quien",
+          "texto": "Entonces, ¿quién inventó el cajero? La respuesta honesta: no tiene un solo inventor. La idea apareció casi a la vez en varios países.",
+          "cortes": [
+            {
+              "escena": "c4-paises",
+              "palabra": 8
+            }
+          ]
         }
       ]
     },
     {
       "id": "c5",
       "titulo": "Del baño al mundo",
-      "escenas": {},
+      "escenas": {
+        "c5-cuantos": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Cuántos cajeros",
+              "hay hoy?"
+            ],
+            "resalta": 1,
+            "insignia": "Una pregunta más antes del repaso",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-tres": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 3,
+            "antes": "Cerca de",
+            "unidad": "millones",
+            "rotulo": "de cajeros en el mundo"
+          }
+        },
+        "c5-menos": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Desde 2018,",
+              "cada año, menos"
+            ],
+            "resalta": 1,
+            "insignia": "Se usa menos efectivo",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-cincuenta": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 50,
+            "unidad": "años",
+            "rotulo": "Del primer cajero, en 2017"
+          }
+        },
+        "c5-placa": {
+          "plantilla": "recorte",
+          "datos": {
+            "foto": "File:First cash machine blue plaque in Enfield.jpg",
+            "pie": "Placa azul en Enfield: 27 de junio de 1967",
+            "insignia": "Enfield",
+            "titulo": "Donde todo empezó",
+            "lado": "izquierda",
+            "palabras": {
+              "foto": "Barclays",
+              "titulo": "dorado"
+            }
+          }
+        },
+        "c5-padre": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "Casi nunca",
+              "un solo padre"
+            ],
+            "resalta": 1,
+            "insignia": "La lección",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-cadena": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Bañera",
+                "palabra": "bañera,"
+              },
+              {
+                "texto": "Patente",
+                "palabra": "patente"
+              },
+              {
+                "texto": "Fila banco",
+                "palabra": "fila"
+              }
+            ]
+          }
+        },
+        "c5-repaso": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿En qué año",
+              "pidió Goodfellow",
+              "su patente?"
+            ],
+            "resalta": 2,
+            "insignia": "Repaso rápido",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-1966": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "1966",
+            "contar": false,
+            "rotulo": "Goodfellow pide la patente"
+          }
+        },
+        "c5-1967": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "1967:",
+              "cajero de Enfield"
+            ],
+            "resalta": 0,
+            "todo_al_inicio": true
+          }
+        },
+        "c5-fechas": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Las tres fechas",
+            "hitos": [
+              {
+                "anio": "1966",
+                "texto": "Patente de Goodfellow"
+              },
+              {
+                "anio": "1967",
+                "texto": "Cajero de Enfield"
+              },
+              {
+                "anio": "1969",
+                "texto": "Rockville Centre",
+                "palabra": "Mil"
+              }
+            ],
+            "actual": 2,
+            "palabra_actual": "nueve."
+          }
+        },
+        "c5-duelo": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "shepherd_barron",
+              "rol": "Cajero de Enfield, 1967",
+              "pose": "neutral",
+              "expresion": "sonrisa"
+            },
+            "derecha": {
+              "personaje": "goodfellow",
+              "rol": "Patente de tarjeta y clave, 1966",
+              "pose": "neutral",
+              "expresion": "serio"
+            }
+          }
+        },
+        "c5-comenta": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "¿Shepherd-Barron",
+              "o Goodfellow?"
+            ],
+            "resalta": 1,
+            "insignia": "Cuéntanoslo en los comentarios",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-historia": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "Solo historia",
+            "contar": false,
+            "rotulo": "Educativo: no es asesoría financiera"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f36",
+          "escena": "c5-cuantos",
           "texto": "Una pregunta más antes del repaso: ¿cuántos cajeros crees que hay hoy en el mundo?",
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f37",
+          "escena": "c5-tres",
           "texto": "Cerca de tres millones. Aunque desde dos mil dieciocho cada año hay un poco menos, porque se usa menos efectivo.",
+          "cortes": [
+            {
+              "escena": "c5-menos",
+              "palabra": 9
+            }
+          ],
           "interaccion": "revela-cifra"
         },
         {
           "id": "f38",
-          "texto": "Y en dos mil diecisiete, cuando el cajero cumplió cincuenta años, Barclays puso uno dorado en la sucursal de Enfield."
+          "escena": "c5-cincuenta",
+          "texto": "Y en dos mil diecisiete, cuando el cajero cumplió cincuenta años, Barclays puso uno dorado en la sucursal de Enfield.",
+          "cortes": [
+            {
+              "escena": "c5-placa",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f39",
-          "texto": "La lección: los inventos que usamos a diario casi nunca tienen un solo padre. El cajero salió de una bañera, de una patente y de una fila en un banco."
+          "escena": "c5-padre",
+          "texto": "La lección: los inventos que usamos a diario casi nunca tienen un solo padre. El cajero salió de una bañera, de una patente y de una fila en un banco.",
+          "cortes": [
+            {
+              "escena": "c5-cadena",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f40",
+          "escena": "c5-repaso",
           "texto": "Repaso rápido: ¿en qué año pidió Goodfellow su patente?",
           "interaccion": "repaso",
           "pausa_despues": 2.5
         },
         {
           "id": "f41",
-          "texto": "En mil novecientos sesenta y seis. ¿Y el cajero de Enfield? Mil novecientos sesenta y siete."
+          "escena": "c5-1966",
+          "texto": "En mil novecientos sesenta y seis. ¿Y el cajero de Enfield? Mil novecientos sesenta y siete.",
+          "cortes": [
+            {
+              "escena": "c5-1967",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f42",
+          "escena": "c5-fechas",
           "texto": "¿Y el de Rockville Centre, con tarjeta y clave? Mil novecientos sesenta y nueve."
         },
         {
           "id": "f43",
+          "escena": "c5-duelo",
           "texto": "¿Y tú a quién le das el crédito: al de la bañera y las chocolatinas, o al ingeniero de la patente? Cuéntanoslo en los comentarios.",
+          "cortes": [
+            {
+              "escena": "c5-comenta",
+              "palabra": 15
+            }
+          ],
           "interaccion": "comentar"
         },
         {
           "id": "f44",
+          "escena": "c5-historia",
           "texto": "Contenido educativo, no es asesoría financiera."
         }
       ]
