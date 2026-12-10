@@ -65,13 +65,22 @@ function Salir($obj, [bool]$ok) {
 # --- Espacio: una linea de contenido con su propio config.json, sus datos y sus salidas en espacios/<nombre>/ ---
 # Cada PC dice en cual trabaja con espacio.local.json, en la raiz del proyecto (no se sube a GitHub).
 # Sin ese archivo se trabaja en la raiz, como siempre. $prefijo es lo que se antepone a las rutas relativas.
+# Excepcion para una sola ejecucion: la variable de entorno LEGION_ESPACIO manda sobre el archivo ('raiz' = sin espacio).
+# Sirve para que la PC de un espacio publique los videos del Narrador de una cuenta de la raiz (p. ej. robos) sin
+# tocar espacio.local.json, que seguiria valiendo para los loops que corren a la vez en otras ventanas.
 $espacio = ''
+$origenEspacio = 'espacio.local.json'
 $rutaEspacio = Join-Path $raiz 'espacio.local.json'
-if (Test-Path -LiteralPath $rutaEspacio) { $espacio = ([string](Campo (LeerJson $rutaEspacio) 'espacio')).Trim() }
-if ($espacio -and $espacio -notmatch '^[a-z0-9][a-z0-9-]{0,30}$') { throw "espacio.local.json: nombre de espacio no valido ('$espacio'). Solo minusculas, numeros y guiones." }
+if ($env:LEGION_ESPACIO) {
+    $espacio = ([string]$env:LEGION_ESPACIO).Trim()
+    if ($espacio -eq 'raiz') { $espacio = '' }
+    $origenEspacio = 'LEGION_ESPACIO'
+}
+elseif (Test-Path -LiteralPath $rutaEspacio) { $espacio = ([string](Campo (LeerJson $rutaEspacio) 'espacio')).Trim() }
+if ($espacio -and $espacio -notmatch '^[a-z0-9][a-z0-9-]{0,30}$') { throw "${origenEspacio}: nombre de espacio no valido ('$espacio'). Solo minusculas, numeros y guiones." }
 $raizDatos = if ($espacio) { Join-Path $raiz "espacios\$espacio" } else { $raiz }
 $prefijo = if ($espacio) { "espacios/$espacio/" } else { '' }
-$dondeTrabaja = if ($espacio) { "el espacio $espacio (espacio.local.json)" } else { 'la raiz del proyecto, sin espacio' }
+$dondeTrabaja = if ($espacio) { "el espacio $espacio ($origenEspacio)" } elseif ($env:LEGION_ESPACIO) { 'la raiz del proyecto (LEGION_ESPACIO=raiz)' } else { 'la raiz del proyecto, sin espacio' }
 $rutaConfig = Join-Path $raizDatos 'legion\03-publicador\config.json'
 if (-not (Test-Path -LiteralPath $rutaConfig)) { throw "Falta $($prefijo)legion/03-publicador/config.json. Esta PC trabaja en $dondeTrabaja." }
 function Dentro([string]$ruta, [string]$carpeta) { $ruta.StartsWith($carpeta.TrimEnd('\') + '\', [StringComparison]::OrdinalIgnoreCase) }

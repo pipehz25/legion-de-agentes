@@ -51,8 +51,10 @@ Los hizo Santiago con ChatGPT el 2026-12-09, en estilo cinematográfico oscuro, 
 ## 6. Lo que hace Santiago después
 
 1. Pone el `canal_id` en la cuenta `robos` de `legion/03-publicador/config.json`.
-2. La autoriza en la PC que publica:
+2. La autoriza en la PC que publica. La de Santiago trabaja en el espacio `lalo` y la cuenta `robos` es de la raíz: la primera línea hace que solo esa ventana trabaje en la raíz, sin tocar `espacio.local.json`.
    ```
+   $env:LEGION_ESPACIO = 'raiz'
    powershell -NoProfile -ExecutionPolicy Bypass -File legion/03-publicador/publicar.ps1 autorizar -Plataforma youtube -Cuenta robos
    ```
+   Usa el mismo cliente OAuth de Google Cloud que los canales de GTA. En el navegador, elige el canal **El Plano del Golpe**, no la cuenta personal.
 3. Cada video sube **privado** y sigue el manual de YouTube (D-22).
