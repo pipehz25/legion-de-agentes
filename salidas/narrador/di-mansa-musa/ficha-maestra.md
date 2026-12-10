@@ -31,7 +31,7 @@
 
 ## Archivos
 - Nombre del MP4 (§7.2): `mansa-musa-oro-el-cairo-dinero-video-largo.mp4` (el canal en el nombre es provisional). Archivo actual: `salidas/narrador/di-mansa-musa/di-mansa-musa.mp4`
-- SHA-256 del MP4: `288489595ca2b655393e7afc86e35d09c9dfa6d4cb1672a281565699ba67f468`; duración 369,5 s (6:09), 1920x1080, -14,0 LUFS (según `revisar` y `meta.json`)
+- SHA-256 del MP4: `8b4ecef1b02dc428669e9db7aee6fb2219a138574fc29f56bf743d3b6be22d67`; duración 369,5 s (6:09), 1920x1080, -14,0 LUFS (según `revisar` y `meta.json`)
 - Nombre de miniatura: `mansa-musa-oro-el-cairo-dinero-miniatura-largo.jpg` (actual: `salidas/narrador/di-mansa-musa/miniatura.jpg`, 1280x720, 275.540 bytes, SHA-256 `6A5A9971BF57D71949BC39947133BD09CB8BD671B4646974433C851EC590FBF5`).
 - Revisión de la miniatura: detalle del Atlas Catalán (dominio público) con el texto «¿EL REY QUE ABARATÓ EL ORO?» en blanco y dorado, a la izquierda sobre fondo oscurecido. Una sola idea, buen contraste, legible en móvil, sin logos. Se plantea como pregunta, coherente con el tratamiento del video. No se cambió.
 - Subtítulos: `salidas/narrador/di-mansa-musa/di-mansa-musa.srt` (nombre §7.2: `mansa-musa-oro-el-cairo-dinero-subtitulos-es.srt`)

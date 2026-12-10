@@ -24,7 +24,7 @@
 
 ## Archivos
 - MP4 (§7.2): `burbuja-puntocom-historia-dinero-video-largo.mp4` (canal provisional). Actual: `salidas/narrador/di-puntocom/di-puntocom.mp4`
-- SHA-256: `7ccb35e130eb68283d20619f2ff5a830bbb470a1bb41663a856c43186f744924`; duración 379,7 s (6:19), 1920x1080, -14,0 LUFS
+- SHA-256: `6ba35551e56371f05306e6d590dc1e0eb6ef5109e4bd4a8c2cf9f785770827bb`; duración 379,7 s (6:19), 1920x1080, -14,0 LUFS
 - Miniatura: `burbuja-puntocom-historia-dinero-miniatura-largo.jpg` (actual: `salidas/narrador/di-puntocom/miniatura.jpg`, 1280x720). Texto «MILLONES / SOLO POR UN .COM» sobre un fax módem; no tapa ninguna cifra (no lleva cifras), sin logos ni marcas, buen contraste. Sin cambios.
 - Subtítulos: `salidas/narrador/di-puntocom/di-puntocom.srt` (§7.2: `...-subtitulos-es.srt`)
 - Almacenamiento: PC de Felipe; el MP4 no viaja por GitHub.

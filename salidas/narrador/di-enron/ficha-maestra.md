@@ -31,7 +31,7 @@
 
 ## Archivos
 - Nombre del MP4 (§7.2): `enron-quiebra-caida-dinero-video-largo.mp4` (el canal en el nombre es provisional). Archivo actual: `salidas/narrador/di-enron/di-enron.mp4`
-- SHA-256 del MP4: `38f2ca488e9f5008632f9b689a39adb7a8516fab5bd4773df777cfece1416e39`; duración 374,6 s (6:14), 1920x1080, -14,0 LUFS (según `revisar` y `meta.json`)
+- SHA-256 del MP4: `88940d112793e150197a31bacfbb2bbd5c26fc303998493817a90840d50a4447`; duración 374,6 s (6:14), 1920x1080, -14,0 LUFS (según `revisar` y `meta.json`)
 - Nombre de miniatura: `enron-quiebra-caida-dinero-miniatura-largo.jpg` (actual: `salidas/narrador/di-enron/miniatura.jpg`, 1280x720, 115.574 bytes, SHA-256 `B3C641DD75A1C4964A414B0F80EC96B3344366F113F521404557577A58B02539`).
 - Revisión de la miniatura: texto «DE 90 DÓLARES A 26 CENTAVOS» (blanco y dorado) sobre la comparación de dos tarjetas. La cifra 0,26 (30 de noviembre de 2001) queda libre y legible a la derecha; el texto tapa la mitad de la tarjeta de la izquierda, pero el «90» ya está en el propio titular, así que no se pierde ninguna cifra. Buen contraste, una sola idea, sin logos. No se cambió.
 - Subtítulos: `salidas/narrador/di-enron/di-enron.srt` (nombre §7.2: `...-subtitulos-es.srt`)

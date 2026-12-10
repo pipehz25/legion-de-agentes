@@ -27,7 +27,7 @@
 
 ## Archivos
 - Nombre del MP4 (§7.2): `historia-tarjeta-credito-historia-economica-dinero-video-largo.mp4` (el canal en el nombre es provisional). Archivo actual: `salidas/narrador/di-tarjeta-credito/di-tarjeta-credito.mp4`
-- Hash SHA-256: `9b468cc1d1ad1e471f4f589f078cf3f8dc1f382b32505a47de8516ac40193738` (de `revisar`; cambia si se vuelve a exportar)
+- Hash SHA-256: `8ce7f5ac205973d02a8d5ecc1db9fead818fbd17a16bc5c7e8000845785d9fec` (de `revisar`; cambia si se vuelve a exportar)
 - Duración y resolución: 386,5 s (6:26), 1920x1080, -14,0 LUFS
 - Nombre de miniatura: `historia-tarjeta-credito-historia-economica-dinero-miniatura-largo.jpg` (actual: `salidas/narrador/di-tarjeta-credito/miniatura.jpg`)
 - Miniatura: 1280x720, JPG; postal del correo de Fresno (dominio público) con «60.000 TARJETAS | QUE NADIE PIDIÓ». Revisada: sin logos ni marcas.

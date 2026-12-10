@@ -28,7 +28,7 @@
 
 ## Archivos
 - Nombre del MP4 (§7.2): `dmg-como-funciona-una-piramide-dinero-video-largo.mp4` (el canal en el nombre es provisional). Archivo actual: `salidas/narrador/di-dmg/di-dmg.mp4`
-- Hash SHA-256: `cf97f026b5087b82eea0a80bf49eb8995200e60b6bd52e999fe15cf651cd3f8c` (de `revisar`)
+- Hash SHA-256: `3a977c9b31a97a3b27ba773187e6f551e08e48ee2b1758e09674822a1f488a5d` (de `revisar`)
 - Duración y resolución: 363,5 s (6:03), 1920x1080, -14,0 LUFS
 - Nombre de miniatura: `dmg-como-funciona-una-piramide-dinero-miniatura-largo.jpg` (actual: `salidas/narrador/di-dmg/miniatura.jpg`, 123.100 bytes)
 - Subtítulos: `salidas/narrador/di-dmg/di-dmg.srt` (nombre §7.2: `dmg-como-funciona-una-piramide-dinero-subtitulos-es.srt`)

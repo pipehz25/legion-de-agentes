@@ -27,7 +27,7 @@
 
 ## Archivos
 - Nombre del MP4 (§7.2): `historia-quiebra-barings-historia-economica-dinero-video-largo.mp4` (el canal en el nombre es provisional). Archivo actual: `salidas/narrador/di-barings/di-barings.mp4`
-- Hash SHA-256: `90f039e3e668a55d6e05b020d9b9b834fac90d6305840985d26775751a031867` (de `revisar`; cambia si se vuelve a exportar)
+- Hash SHA-256: `dd7e3f5cb83bc53560b349601783a78f3b63e44d8d65cf76717c8dd04f12fb4b` (de `revisar`; cambia si se vuelve a exportar)
 - Duración y resolución: 390,9 s (6:31), 1920x1080, -14,0 LUFS
 - Nombre de miniatura: `historia-quiebra-barings-historia-economica-dinero-miniatura-largo.jpg` (actual: `salidas/narrador/di-barings/miniatura.jpg`)
 - Miniatura: 1280x720, JPG, SHA-256 `B72714C0A76D179991B1435C9D14CDDF21C46B4B8A712586BF1F556EAC7AE842`; retrato de los Baring (T. Lawrence, dominio público) con «233 AÑOS | VENDIDO POR 1 LIBRA» en blanco y dorado. Sin logos ni marcas. Nota: sus colores son carbón y dorado, no el índigo y cobalto del tema del video.

@@ -27,7 +27,7 @@
 
 ## Archivos
 - Nombre del MP4 (§7.2): `historia-esquema-ponzi-historia-economica-dinero-video-largo.mp4` (el canal en el nombre es provisional). Archivo actual: `salidas/narrador/di-ponzi/di-ponzi.mp4`
-- Hash SHA-256: `98b77b01d2b7c467790c345df53d6e08bf618ecbc69be86f5ace5f03b4c2e2ad` (de `revisar`; cambia si se vuelve a exportar)
+- Hash SHA-256: `63415dc5f59d6dc3d713d91338c94ad2f5cfa3138cc0e71d683a40307a97b01f` (de `revisar`; cambia si se vuelve a exportar)
 - Duración y resolución: 388,1 s (6:28), 1920x1080, -14,0 LUFS
 - Nombre de miniatura: `historia-esquema-ponzi-historia-economica-dinero-miniatura-largo.jpg` (actual: `salidas/narrador/di-ponzi/miniatura.jpg`)
 - Miniatura: 1280x720, JPG; foto de Ponzi de Bain News Service (Biblioteca del Congreso, dominio público) con «NO FUE | EL PRIMERO». Sin logos ni marcas. Nota: sus colores son carbón y dorado, no el índigo y carmín del tema del video.
