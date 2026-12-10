@@ -1,4 +1,6 @@
-# Canal en portugués de robos («O Plano do Golpe»): paquete para crearlo
+# Canal en portugués de robos («Assim Roubaram»): paquete para crearlo
+
+El nombre lo eligió Santiago el 2026-12-10 entre cuatro opciones; antes se había propuesto «O Plano do Golpe». El archivo conserva su nombre para no romper los enlaces.
 
 Decisión D-35 (2026-12-10). Es el tercer canal de robos, hermano de El Plano del Golpe (español) y de Getaway Kings (inglés). Cada caso sale en los tres canales, en distinto orden, para saber qué casos funcionan y cuáles no.
 - **Producción:** en la PC de Santiago, con el encargo `enc-golpe-pt`, el formato `robo-con-mecanismo` y el tema `expediente`. El guion se escribe en portugués de Brasil y lleva `"idioma": "pt"`.
@@ -10,8 +12,8 @@ Decisión D-35 (2026-12-10). Es el tercer canal de robos, hermano de El Plano de
 
 | Campo | Valor |
 |---|---|
-| Nombre | O Plano do Golpe (propuesto: es la misma marca, así sirven el logo y la máscara) |
-| Identificador | `@oplanodogolpe` (si está ocupado, avisa antes de escoger otro) |
+| Nombre | **Assim Roubaram** (elegido el 2026-12-10). Es la fórmula de los títulos que funcionan («Así ROBARON…») convertida en marca. El logo sirve igual, porque no lleva texto |
+| Identificador | `@assimroubaram` (el 2026-12-10 no aparecía tomado en YouTube; si al crearlo sale ocupado, `@assimroubaramtv` o `@assimroubarambr`) |
 | Idioma | Portugués (Brasil) |
 | País en la configuración | El país real de quien lleva el canal (lo pide el Programa de socios; no se cambia para aparentar Brasil) |
 | Categoría de los videos | Educación (27) |
@@ -22,7 +24,7 @@ Decisión D-35 (2026-12-10). Es el tercer canal de robos, hermano de El Plano de
 ```
 Roubos reais que pareciam impossíveis, explicados com o seu mecanismo.
 
-No O Plano do Golpe desenhamos cada golpe famoso (o túnel, o cofre, a rota de fuga) e contamos o detalhe que acabou entregando os ladrões. Casos do Brasil, da América Latina e do mundo, com fontes verificadas em cada vídeo.
+No canal Assim Roubaram, desenhamos cada golpe famoso (o túnel, o cofre, a rota de fuga) e contamos o detalhe que acabou entregando os ladrões. Casos do Brasil, da América Latina e do mundo, com fontes verificadas em cada vídeo.
 
 Contamos o que aconteceu e como foram pegos, nunca como repetir. As cenas são recriações desenhadas; os dados vêm de sentenças, imprensa e investigações que citamos na descrição de cada vídeo.
 
@@ -32,7 +34,7 @@ Vídeos novos toda semana. Inscreva-se e ative o sininho.
 ## 3. Palabras clave del canal
 
 ```
-roubos famosos, roubos reais, o roubo do século, assaltos famosos, assalto a banco, furto ao Banco Central, golpes famosos, casos reais, crime real, true crime em português, documentário em português, túnel Banco Central Fortaleza, hackers bancos, histórias reais, mistérios reais
+assim roubaram, roubos famosos, roubos reais, o roubo do século, assaltos famosos, assalto a banco, furto ao Banco Central, golpes famosos, casos reais, crime real, true crime em português, documentário em português, túnel Banco Central Fortaleza, hackers bancos, histórias reais, mistérios reais
 ```
 
 ## 4. Logo y banner
@@ -40,7 +42,7 @@ roubos famosos, roubos reais, o roubo do século, assaltos famosos, assalto a ba
 - **Logo:** el mismo de El Plano del Golpe (el ojo con el disco de caja fuerte y la ruta roja), que no lleva texto: `Descargas\El-Plano-del-Golpe-canal\perfil-800x800.png`.
 - **Banner:** el mismo de El Plano del Golpe, con el texto en portugués. En ChatGPT, sube `banner-2560x1440.jpg` y pide:
 
-  > Edita esta imagen sin cambiar nada más que el texto: reemplaza «EL PLANO DEL GOLPE» por «O PLANO DO GOLPE» y el subtítulo por «Roubos reais, explicados com o seu mecanismo». Misma tipografía, tamaño, color, posición y efectos. Formato 2560 × 1440.
+  > Edita esta imagen sin cambiar nada más que el texto: reemplaza «EL PLANO DEL GOLPE» por «ASSIM ROUBARAM» y el subtítulo por «Roubos reais, explicados com o seu mecanismo». Misma tipografía, tamaño, color, posición y efectos. Formato 2560 × 1440.
 
   Revisa que la zona segura del centro (1546 × 423) muestre el título completo en la vista previa de Studio.
 
@@ -64,7 +66,7 @@ roubos famosos, roubos reais, o roubo do século, assaltos famosos, assalto a ba
    $env:LEGION_ESPACIO = 'raiz'
    powershell -NoProfile -ExecutionPolicy Bypass -File legion/03-publicador/publicar.ps1 autorizar -Plataforma youtube -Cuenta golpe-pt
    ```
-   En el navegador, elige el canal **O Plano do Golpe**, no la cuenta personal.
+   En el navegador, elige el canal **Assim Roubaram**, no la cuenta personal.
 3. Cada video sube **privado** y sigue el manual de YouTube (D-22).
 
 ## 7. Voz
@@ -88,7 +90,7 @@ Hay más: `node animados/herramientas/voz.mjs --voces-ai33 --idioma=Portuguese n
 
 Ningún caso queda en la misma posición en dos canales:
 
-| # | El Plano del Golpe | Getaway Kings | O Plano do Golpe |
+| # | El Plano del Golpe | Getaway Kings | Assim Roubaram |
 |---|---|---|---|
 | 1 | Fortaleza | Loomis Fargo | Amberes |
 | 2 | Valledupar | Bonnie y Clyde | Fortaleza |

@@ -10,7 +10,7 @@ Se necesitan al menos 3 videos de robos públicos con más de 48 horas, y hoy no
 |---|---|---|
 | El Plano del Golpe | 0 de 16 | Los 16 son privados y están programados; el primero (Fortaleza) sale hoy a las 6 pm |
 | Getaway Kings | 0 de robos | Sus 40 públicos son Shorts de gameplay de GTA 6 anteriores a D-31 (el mejor, «boat party», unas 2 vistas por día). No son casos de robos y no cuentan. Sus largos de robos (Loomis, Bonnie, Antwerp, Fortaleza, Cooper) siguen privados y programados |
-| O Plano do Golpe (portugués) | — | El canal no existe todavía (cuenta `golpe-pt` apagada) |
+| Assim Roubaram (portugués) | — | El canal no existe todavía (cuenta `golpe-pt` apagada) |
 
 La cola de `enc-robos-famosos` sigue igual.
 
