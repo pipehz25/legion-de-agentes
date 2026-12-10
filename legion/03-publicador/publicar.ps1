@@ -16,6 +16,8 @@
 #          aprobada, comprueba que en YouTube quedo lo aprobado (canal, titulo, aviso, etiquetas, audiencia, IA) y
 #          solo entonces lo hace publico o lo programa ("programado": status.publishAt), segun el envio.
 #          Si ya estaba programado y el envio trae otra hora, lo reprograma (vuelve a comprobar todo antes).
+#          Con -NuevaMiniatura vuelve a poner la miniatura del envio en un video privado o programado (p. ej. tras
+#          cambiarla por la de los protagonistas dibujados); comprueba todo otra vez y deja la misma hora.
 #   videos -Plataforma youtube [-Cuenta <alias>]
 #       -> JSON con los videos del canal (tambien los privados y los programados): titulo, privacidad, hora programada,
 #          vistas, me gusta y comentarios.
@@ -47,7 +49,8 @@ param(
     [string]$Cuenta,
     [switch]$Simular,
     [switch]$SinRed,
-    [switch]$SinEnviar
+    [switch]$SinEnviar,
+    [switch]$NuevaMiniatura
 )
 
 $ErrorActionPreference = 'Stop'
@@ -1402,7 +1405,10 @@ switch ($Accion) {
             $horaNueva = FechaProgramada $envio
             $horaVieja = [string](Campo $previo 'programado')
             $reprogramar = ([string]$previo.estado -eq 'programado') -and $horaNueva -and $horaVieja -and ($horaNueva -ne [DateTimeOffset]::Parse($horaVieja, $cultura))
-            if (-not $reprogramar -and @('publicado', 'programado', 'privado') -contains [string]$previo.estado) {
+            # Cambiar la miniatura de un video que sigue privado o programado (-NuevaMiniatura): se vuelve a poner y a comprobar
+            $cambiaMini = $NuevaMiniatura -and (@('programado', 'privado') -contains [string]$previo.estado)
+            if ($cambiaMini) { $previo | Add-Member -NotePropertyName 'miniatura_aplicada' -NotePropertyValue $false -Force }
+            if (-not $reprogramar -and -not $cambiaMini -and @('publicado', 'programado', 'privado') -contains [string]$previo.estado) {
                 $res.ok = $true; $res.estado = $previo.estado; $res.privacidad = $previo.privacidad; $res.programado = Campo $previo 'programado'; $res.detalle = 'Ya estaba completado'
                 Salir $res $true
             }

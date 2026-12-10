@@ -100,3 +100,7 @@ Ningún caso queda en la misma posición en dos canales:
 | 8 | D. B. Cooper | Carbanak | Loomis Fargo |
 
 Los casos nuevos se estrenan en un canal y después entran en los otros dos (skill `encargo`, paso B.2).
+
+## Miniaturas
+
+Las mismas de El Plano del Golpe (`robo-con-mecanismo.md` §7): el dibujo de los protagonistas con Canva y `node animados/herramientas/miniatura-canal.mjs <id> --canal=plano-del-golpe`, con los textos en portugués (`--dato="FORTALEZA · 2005"`, `--sello=CAPTURADOS`, `FORAGIDOS` o `SEM SOLUÇÃO`). El dibujo se hace de nuevo para cada canal, con su propio ángulo (D-35).

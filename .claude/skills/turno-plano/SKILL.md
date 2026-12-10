@@ -49,6 +49,7 @@ Actúas como orquestador: el trabajo pesado lo hacen subagentes y la skill `enca
      - el enlace al largo, si ya tiene `id_publicacion`.
    - **Los Shorts en el calendario:** sus 5 toman los siguientes huecos de Short libres, después de que sale su largo.
 4. **Subir lo que toca.** Toma las publicaciones `pendiente` de los próximos 7 días, en orden de fecha, hasta completar 8 subidas en el día (cuenta las que ya se subieron hoy). Con cada una:
+   0. **Portada (solo largos, D-36):** si su `youtube.json` no apunta a `miniatura-plano.jpg`, hazla como dice `animados/contenido/formatos/robo-con-mecanismo.md` §7: el dibujo de los protagonistas con Canva y `node animados/herramientas/miniatura-canal.mjs <id> --canal=plano-del-golpe --dato=... [--sello=...]`. Mírala armada (Read) antes de seguir. Si Canva no responde, sube con la que tenga y dilo en el informe: «Falta la portada con personajes de <id>»; el turno siguiente la hace y la cambia con `completar ... -NuevaMiniatura`;
    1. escribe su `programado` en el envío, con node, en UTF-8 sin BOM;
    2. `revisar`: si falla, no se sube; queda `pendiente`, con el error en el informe;
    3. `subir`: queda `subido`;
@@ -61,6 +62,7 @@ Actúas como orquestador: el trabajo pesado lo hacen subagentes y la skill `enca
      - Si no quedan temas propuestos, la skill primero suma los casos de los otros canales de robos (D-35) y, si tampoco hay, pide 5 nuevos al Narrador con lo que dice el paso 8 «Aprender», y sigue con el primero.
      - Voces: Bruno y Ángel se alternan (D-30).
    - **Después:**
+     - haz su portada con personajes (paso 4.0) aunque todavía no toque subirlo, para que salga lista;
      - borra la caché de render `animados/propios/<id>/largo` y las copias `-tmp-*` para ahorrar disco;
      - repite los pasos 3 y 4 con el video nuevo.
 6. **Reintentar `completar`.** Para lo que quedó `subido` en este turno, corre `completar` cada 5 minutos, hasta 30 minutos como máximo. Un largo tarda de 10 a 20 minutos en procesarse; un Short, 1 o 2.

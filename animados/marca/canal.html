@@ -8,7 +8,9 @@
       pieza=zona     el banner con la zona segura marcada (solo para revisar)
       pieza=miniatura  1280x720 JPG/PNG de un video: &l1=&l2=&sello=&estrellas=&dato= y, opcional, &arte=
                        (file:/// del dibujo cuadrado de los protagonistas, hecho con IA; ver miniaturaGK)
-  Tipografias libres (SIL OFL, Google Fonts): Anton, Outfit, Chakra Petch. Nada de logos, letras ni arte
+    canal=plano-del-golpe  (tema expediente, D-32; tambien O Plano do Golpe, D-35)
+      pieza=miniatura  1280x720 de un video: &l1=&l2=&sello=&dato= y, opcional, &arte= (ver miniaturaPlano)
+  Tipografias libres (SIL OFL, Google Fonts): Anton, Bebas Neue, Outfit, Chakra Petch. Nada de logos, letras ni arte
   de Rockstar ni del juego: las letras van blancas (nunca con el degradado rosa y naranja).
   Captura:
     chrome --headless=new --hide-scrollbars --window-size=800,800
@@ -19,7 +21,7 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Outfit:wght@600;700;800&family=Chakra+Petch:wght@700&display=block" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Outfit:wght@600;700;800&family=Chakra+Petch:wght@700&display=block" rel="stylesheet" />
     <style>
       * {
         margin: 0;
@@ -373,14 +375,80 @@
         return `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 2560 1440">${s}</svg>`;
       }
 
+      // Miniatura de El Plano del Golpe (D-32) y de O Plano do Golpe (D-35), con la paleta del tema expediente:
+      // azul de plano con cuadricula, tinta blanca, amarillo de cinta policial y rojo de alarma.
+      //   &l1=  la cifra o el gancho (blanca)     &l2=  2 o 3 palabras (amarilla)
+      //   &dato= lugar y ano (pestana roja de carpeta)
+      //   &sello= sello de goma: CAPTURADOS, PROFUGOS, SIN RESOLVER... (CAPTURADOS, FORAGIDOS, SEM SOLUCAO en pt)
+      //   &arte= file:/// del dibujo cuadrado de los protagonistas (ilustrado o caricatura, nunca foto real).
+      // Con arte, el dibujo va a la derecha fundido con el fondo y el sello baja a la izquierda, bajo el texto,
+      // para no tapar caras ni chocar con la duracion que YouTube pone abajo a la derecha.
+      function miniaturaPlano() {
+        const l1 = (q.get("l1") || "").toUpperCase();
+        const l2 = (q.get("l2") || "").toUpperCase();
+        const sello = (q.get("sello") || "").toUpperCase();
+        const dato = (q.get("dato") || "").toUpperCase();
+        const arte = q.get("arte") || "";
+        const esc = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+        const maxTexto = arte ? 1240 : 1500;
+        let s = `<defs>
+            <radialGradient id="pLuz" cx="0.32" cy="0.45" r="0.85">
+              <stop offset="0" stop-color="#173353" />
+              <stop offset="1" stop-color="#071424" />
+            </radialGradient>
+            <pattern id="pCuad" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#b9d4f0" stroke-opacity="0.09" stroke-width="2" /></pattern>
+            <pattern id="pCuadG" width="240" height="240" patternUnits="userSpaceOnUse"><path d="M240 0H0V240" fill="none" stroke="#b9d4f0" stroke-opacity="0.15" stroke-width="3" /></pattern>
+          </defs>
+          <rect width="2560" height="1440" fill="url(#pLuz)" />
+          <rect width="2560" height="1440" fill="url(#pCuad)" />
+          <rect width="2560" height="1440" fill="url(#pCuadG)" />`;
+        if (arte)
+          s += `<defs>
+            <linearGradient id="pFundido" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#000" />
+              <stop offset="0.3" stop-color="#fff" />
+            </linearGradient>
+            <mask id="pMascara" maskUnits="userSpaceOnUse" x="1120" y="0" width="1440" height="1440">
+              <rect x="1120" y="0" width="1440" height="1440" fill="url(#pFundido)" />
+            </mask>
+          </defs>
+          <image href="${esc(arte)}" x="1120" y="0" width="1440" height="1440" preserveAspectRatio="xMidYMid slice" mask="url(#pMascara)" />`;
+        s += `<defs>
+            <linearGradient id="pVelo" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#071424" stop-opacity="0.92" />
+              <stop offset="${arte ? 0.36 : 0.45}" stop-color="#071424" stop-opacity="${arte ? 0.8 : 0.7}" />
+              <stop offset="${arte ? 0.55 : 0.68}" stop-color="#071424" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+          <rect width="2560" height="1440" fill="url(#pVelo)" />`;
+        const y0 = dato ? 0 : -110;
+        if (dato) {
+          const dw = 96 + dato.length * 34;
+          s += `<rect x="110" y="170" width="${dw}" height="96" rx="8" fill="#ff3b30" />
+            <text x="${110 + dw / 2}" y="240" text-anchor="middle" font-family="Bebas Neue" font-size="74" letter-spacing="7" fill="#ffffff">${esc(dato)}</text>`;
+        }
+        s += `<rect x="110" y="${y0 + 330}" width="300" height="26" fill="#ffc400" />`;
+        if (l1) s += `<text class="ajusta" data-max="${maxTexto}" x="104" y="${y0 + 720}" font-family="Bebas Neue" font-size="400" fill="#ffffff" stroke="#06101e" stroke-width="20" paint-order="stroke" stroke-linejoin="round">${esc(l1)}</text>`;
+        if (l2) s += `<text class="ajusta" data-max="${maxTexto}" x="104" y="${y0 + 1080}" font-family="Bebas Neue" font-size="380" fill="#ffc400" stroke="#06101e" stroke-width="20" paint-order="stroke" stroke-linejoin="round">${esc(l2)}</text>`;
+        if (sello)
+          s += `<g transform="${arte ? `translate(${110 + 290} ${y0 + 1250}) rotate(-6) scale(0.55)` : "translate(1960 720) rotate(-8)"}" opacity="0.95">
+            <rect x="-500" y="-170" width="1000" height="340" rx="22" fill="#071424" fill-opacity="0.55" stroke="#ff3b30" stroke-width="20" />
+            <rect x="-466" y="-136" width="932" height="272" rx="10" fill="none" stroke="#ff3b30" stroke-width="6" />
+            <text class="ajusta" data-max="860" x="0" y="92" text-anchor="middle" font-family="Bebas Neue" font-size="260" letter-spacing="10" fill="#ff3b30">${esc(sello)}</text>
+          </g>`;
+        return `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 2560 1440">${s}</svg>`;
+      }
+
       const PIEZAS = {
         "getaway-kings": { logo: [800, 800, logoGK], banner: [2560, 1440, () => bannerGK(false)], zona: [2560, 1440, () => bannerGK(true)], miniatura: [1280, 720, miniaturaGK] },
+        "plano-del-golpe": { miniatura: [1280, 720, miniaturaPlano] },
       };
       const p = (PIEZAS[canal] || {})[pieza];
       const lienzo = document.getElementById("lienzo");
       if (!p) lienzo.textContent = `No hay pieza "${pieza}" para el canal "${canal}".`;
       else {
         await document.fonts.load('196px "Anton"');
+        await document.fonts.load('196px "Bebas Neue"');
         await document.fonts.load('700 48px "Outfit"');
         await document.fonts.load('700 28px "Chakra Petch"');
         lienzo.style.width = p[0] + "px";
