@@ -1,0 +1,285 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-titular": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "21 ROYAL JEWELS",
+          "4,000+ DIAMONDS",
+          "A FEW MINUTES"
+        ],
+        "resalta": 2,
+        "insignia": "A real case",
+        "todo_al_inicio": true
+      }
+    },
+    "c0-map": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          {
+            "centro": [
+              11,
+              51.2
+            ],
+            "ancho": 12
+          },
+          {
+            "centro": [
+              13.74,
+              51.05
+            ],
+            "ancho": 5,
+            "palabra": "Dresden"
+          }
+        ],
+        "lugares": [
+          {
+            "texto": "Dresden",
+            "lugar": [
+              13.74,
+              51.05
+            ],
+            "tipo": "destino"
+          }
+        ],
+        "nota": "Schematic map"
+      }
+    },
+    "c0-date": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "JUST BEFORE FIVE",
+          "IN THE MORNING"
+        ],
+        "resalta": 1,
+        "calendario": {
+          "arriba": "November",
+          "numero": "25",
+          "abajo": "2019",
+          "lado": "derecha",
+          "palabra": "twenty-fifth"
+        }
+      }
+    },
+    "c0-inside": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "ladron",
+        "nombre": "Inside",
+        "anios": "Two men",
+        "rol": "In the Green Vault",
+        "palabra_anios": "Two",
+        "palabra_rol": "Green"
+      }
+    },
+    "c0-years": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 300,
+        "antes": "almost",
+        "unidad": "years",
+        "rotulo": "Through a world war",
+        "contar": true
+      }
+    },
+    "c0-intact": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "DID NOT COME",
+          "THROUGH THIS",
+          "NIGHT INTACT"
+        ],
+        "resalta": 2
+      }
+    },
+    "c0-fire": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "A fire",
+            "palabra": "fire"
+          },
+          {
+            "texto": "Lights cut",
+            "palabra": "lights"
+          }
+        ]
+      }
+    },
+    "c0-police": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "inspector",
+        "nombre": "The police",
+        "anios": "Racing in",
+        "rol": "The thieves are gone",
+        "palabra_anios": "race",
+        "palabra_rol": "thieves"
+      }
+    },
+    "c0-loss": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "The loss, in prosecutors' words",
+        "barras": false,
+        "cifras": [
+          {
+            "valor": 113,
+            "moneda": "€",
+            "unidad": "million",
+            "antes": "more than",
+            "rotulo": "More than, in euros"
+          },
+          {
+            "valor": 120,
+            "moneda": "$",
+            "unidad": "million",
+            "antes": "about",
+            "rotulo": "About, in dollars",
+            "palabra": "about",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c0-differ": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "REPORTS DIFFER",
+          "ON THE EXACT FIGURE",
+          "AND THE PIECE COUNT"
+        ],
+        "resalta": 1
+      }
+    },
+    "c0-audi": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Burned Audi",
+            "palabra": "burned"
+          },
+          {
+            "texto": "Garage",
+            "palabra": "underground"
+          }
+        ]
+      }
+    },
+    "c0-year": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 1,
+        "antes": "almost",
+        "unidad": "year",
+        "rotulo": "The trail runs cold",
+        "contar": false
+      }
+    },
+    "c0-mission": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Getaway mission",
+            "palabra": "plays"
+          },
+          {
+            "texto": "It was real",
+            "palabra": "Except"
+          }
+        ]
+      }
+    },
+    "c0-question": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "DID THAT BURNED CAR",
+          "GIVE THEM AWAY?",
+          "STAY TO THE END"
+        ],
+        "resalta": 1,
+        "insignia": "The question",
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f1",
+      "escena": "c0-titular",
+      "cortes": [
+        {
+          "escena": "c0-map",
+          "palabra": 11
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "escena": "c0-date",
+      "cortes": [
+        {
+          "escena": "c0-inside",
+          "palabra": 14
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "escena": "c0-years",
+      "cortes": [
+        {
+          "escena": "c0-intact",
+          "palabra": 11
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "escena": "c0-fire",
+      "cortes": [
+        {
+          "escena": "c0-police",
+          "palabra": 10
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "escena": "c0-loss",
+      "cortes": [
+        {
+          "escena": "c0-differ",
+          "palabra": 18
+        }
+      ]
+    },
+    {
+      "id": "f6",
+      "escena": "c0-audi",
+      "cortes": [
+        {
+          "escena": "c0-year",
+          "palabra": 10
+        }
+      ]
+    },
+    {
+      "id": "f7",
+      "escena": "c0-mission"
+    },
+    {
+      "id": "f8",
+      "escena": "c0-question"
+    }
+  ]
+}

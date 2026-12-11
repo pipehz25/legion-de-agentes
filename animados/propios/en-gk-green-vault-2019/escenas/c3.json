@@ -1,0 +1,141 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-dresden": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          { "centro": [11.2, 51.2], "ancho": 9 },
+          { "centro": [13.74, 51.05], "ancho": 3, "palabra": "stands", "dur": 2 }
+        ],
+        "lugares": [
+          { "texto": "Dresden", "lugar": [13.74, 51.05], "tipo": "destino", "lado": "derecha", "en": 0.2 }
+        ],
+        "nota": "Schematic map"
+      }
+    },
+    "c3-fire": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["A FIRE IN AN", "ELECTRICAL BOX"],
+        "resalta": 1,
+        "insignia": "Before dawn"
+      }
+    },
+    "c3-linked": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "The fire", "palabra": "Investigators" },
+          { "texto": "The break-in", "palabra": "connected" }
+        ]
+      }
+    },
+    "c3-dark": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE STREET LIGHTS", "GO OUT"],
+        "resalta": 1,
+        "insignia": "The streets go dark"
+      }
+    },
+    "c3-moves": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Two moves",
+        "fichas": [
+          { "texto": "First: lights out", "dibujo": "reloj", "palabra": "first" },
+          { "texto": "Second: window ready", "dibujo": "calendario", "palabra": "second", "resalta": true },
+          { "texto": "According to prosecutors", "dibujo": "balanza", "palabra": "Prosecutors" }
+        ]
+      }
+    },
+    "c3-earlier": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE HARD PART", "CAME EARLIER"],
+        "resalta": 1,
+        "insignia": "When nobody was looking"
+      }
+    },
+    "c3-scheme": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "The whole plan",
+        "sub": "Darkness, a prepared window, little time",
+        "lugares": [
+          { "texto": "Bridge", "dibujo": "punto", "x": 0.2, "y": 0.72, "lado": "arriba", "en": 0.1 },
+          { "texto": "Dark street", "dibujo": "punto", "x": 0.5, "y": 0.62, "lado": "abajo", "palabra": "Darkness" },
+          { "texto": "Palace", "dibujo": "edificio", "x": 0.8, "y": 0.3, "exacto": true, "palabra": "window" }
+        ],
+        "marcas": [
+          { "tipo": "rotulo", "texto": "Window ready", "x": 0.8, "y": 0.52, "palabra": "prepared" },
+          { "tipo": "alarma", "x": 0.66, "y": 0.27, "texto": "Little time", "palabra": "little" }
+        ],
+        "ruta": { "de": 1, "a": 3, "por": [[0.5, 0.62]], "forma": "curva", "estilo": "discontinua", "palabra": "Darkness" },
+        "nota": "Schematic, not to scale"
+      }
+    },
+    "c3-who": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Two inside", "palabra": "Two" },
+          { "texto": "Lookouts", "palabra": "Others" },
+          { "texto": "The clock", "palabra": "depends" }
+        ]
+      }
+    },
+    "c3-guess": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["HOW MANY MINUTES", "UNTIL POLICE", "REACH THE PALACE?"],
+        "resalta": 2,
+        "insignia": "Guess before I tell you",
+        "todo_al_inicio": true
+      }
+    },
+    "c3-five": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 5,
+        "unidad": "minutes",
+        "rotulo": "Until officers arrive",
+        "dibujo": "reloj",
+        "palabra": "Five"
+      }
+    },
+    "c3-after": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "The alert", "palabra": "alert," },
+          { "texto": "Police come", "palabra": "officers" },
+          { "texto": "Thieves gone", "palabra": "then," }
+        ]
+      }
+    },
+    "c3-few": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["A LOT CAN HAPPEN", "IN A FEW MINUTES"],
+        "resalta": 1,
+        "dibujo": "reloj",
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    { "id": "f30", "escena": "c3-dresden" },
+    { "id": "f31", "escena": "c3-fire", "cortes": [{ "escena": "c3-linked", "palabra": 10 }] },
+    { "id": "f32", "escena": "c3-dark" },
+    { "id": "f33", "escena": "c3-moves" },
+    { "id": "f34", "escena": "c3-earlier" },
+    { "id": "f35", "escena": "c3-scheme" },
+    { "id": "f36", "escena": "c3-who" },
+    { "id": "f37", "escena": "c3-guess" },
+    { "id": "f38", "escena": "c3-five", "cortes": [{ "escena": "c3-after", "palabra": 10 }] },
+    { "id": "f39", "escena": "c3-few" }
+  ]
+}

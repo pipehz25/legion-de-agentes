@@ -1,0 +1,151 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-room": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "On camera", "palabra": "cameras" },
+          { "texto": "Jewel Room", "palabra": "Jewel" },
+          { "texto": "Display case", "palabra": "display" }
+        ]
+      }
+    },
+    "c4-long": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["HOW LONG, EXACTLY?", "GONE WITHIN", "MINUTES"],
+        "resalta": 2,
+        "insignia": "Accounts differ"
+      }
+    },
+    "c4-pieces": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "What they carried out",
+        "barras": false,
+        "cifras": [
+          { "valor": 21, "unidad": "pieces", "rotulo": "According to prosecutors" },
+          { "valor": 4300, "unidad": "diamonds", "rotulo": "More than", "palabra": "four", "resalta": true }
+        ]
+      }
+    },
+    "c4-among": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "The sword", "palabra": "sword," },
+          { "texto": "Breast star", "palabra": "star" }
+        ]
+      }
+    },
+    "c4-diamond": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["SHOULDER ORNAMENT", "WITH THE DRESDEN", "WHITE DIAMOND"],
+        "resalta": 2
+      }
+    },
+    "c4-dollars": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "$119 to $129",
+        "unidad": "million",
+        "rotulo": "What outlets say it was worth",
+        "dibujo": "moneda"
+      }
+    },
+    "c4-public": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE FOOTAGE", "GOES PUBLIC"],
+        "resalta": 1,
+        "insignia": "Soon after"
+      }
+    },
+    "c4-first": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "First time", "palabra": "first" },
+          { "texto": "Two figures", "palabra": "two" }
+        ]
+      }
+    },
+    "c4-count": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE COUNT OF", "PIECES CHANGES"],
+        "resalta": 1
+      }
+    },
+    "c4-count-nums": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Two ways to count",
+        "barras": false,
+        "cifras": [
+          { "valor": 21, "unidad": "pieces", "rotulo": "Per prosecutors", "palabra": "twenty-one" },
+          { "valor": 100, "unidad": "parts", "rotulo": "Counted by the museum", "palabra": "around", "resalta": true }
+        ]
+      }
+    },
+    "c4-billion": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE LOOT WAS WORTH", "A BILLION EUROS?"],
+        "resalta": 1,
+        "insignia": "Myth or reality?",
+        "todo_al_inicio": true
+      }
+    },
+    "c4-myth": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "A billion euros?",
+        "fichas": [
+          { "texto": "Myth", "dibujo": "balanza", "palabra": "Myth.", "resalta": true },
+          { "texto": "Early headlines", "dibujo": "documento", "palabra": "headlines" }
+        ]
+      }
+    },
+    "c4-113": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "about",
+        "valor": 113,
+        "unidad": "million euros",
+        "rotulo": "Prosecutors' figure for the loss"
+      }
+    },
+    "c4-across": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "Across the river",
+        "sub": "The palace goes dark",
+        "lugares": [
+          { "texto": "Palace", "dibujo": "edificio", "x": 0.22, "y": 0.3, "exacto": true, "palabra": "palace" },
+          { "texto": "Quiet garage", "dibujo": "carro", "x": 0.78, "y": 0.72, "exacto": true, "palabra": "garage," }
+        ],
+        "marcas": [
+          { "tipo": "alarma", "lugar": 1, "texto": "About to burn", "palabra": "burn." }
+        ],
+        "ruta": { "de": 1, "a": 1 },
+        "nota": "Schematic, not to scale"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f40", "escena": "c4-room" },
+    { "id": "f41", "escena": "c4-long" },
+    { "id": "f42", "escena": "c4-pieces" },
+    { "id": "f43", "escena": "c4-among", "cortes": [{ "escena": "c4-diamond", "palabra": 12 }] },
+    { "id": "f44", "escena": "c4-dollars" },
+    { "id": "f45", "escena": "c4-public", "cortes": [{ "escena": "c4-first", "palabra": 8 }] },
+    { "id": "f46", "escena": "c4-count", "cortes": [{ "escena": "c4-count-nums", "palabra": 8 }] },
+    { "id": "f47", "escena": "c4-billion" },
+    { "id": "f48", "escena": "c4-myth", "cortes": [{ "escena": "c4-113", "palabra": 16 }] },
+    { "id": "f49", "escena": "c4-across" }
+  ]
+}

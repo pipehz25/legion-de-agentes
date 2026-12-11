@@ -1,0 +1,264 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-getaway": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "The getaway car",
+        "actual": 1,
+        "palabra_actual": "court",
+        "hitos": [
+          {
+            "anio": "Escape",
+            "texto": "The thieves flee in an Audi",
+            "palabra": "Audi."
+          },
+          {
+            "anio": "Later",
+            "texto": "Burned, the court found",
+            "palabra": "Later,"
+          }
+        ]
+      }
+    },
+    "c5-spread": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Garage fire",
+            "palabra": "spread."
+          },
+          {
+            "texto": "Residential building above",
+            "palabra": "residential"
+          },
+          {
+            "texto": "People in danger",
+            "palabra": "people"
+          }
+        ]
+      }
+    },
+    "c5-left": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE SUSPECTS THEN",
+          "LEFT FOR BERLIN"
+        ],
+        "resalta": 1,
+        "insignia": "Prosecutors say",
+        "todo_al_inicio": true
+      }
+    },
+    "c5-changes": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The case changes",
+        "fichas": [
+          {
+            "texto": "A theft",
+            "dibujo": "documento",
+            "palabra": "theft"
+          },
+          {
+            "texto": "Plus arson and bodily harm",
+            "dibujo": "balanza",
+            "palabra": "arson",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c5-found": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "inspector",
+        "nombre": "Dresden police",
+        "anios": "The hunt begins",
+        "rol": "Find the burned Audi"
+      }
+    },
+    "c5-reward": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 500000,
+        "unidad": "euros",
+        "rotulo": "Up to, for information",
+        "palabra": "reward"
+      }
+    },
+    "c5-trail": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          {
+            "centro": [
+              13.6,
+              51.8
+            ],
+            "ancho": 6
+          }
+        ],
+        "ruta": {
+          "puntos": [
+            [
+              13.74,
+              51.05
+            ],
+            [
+              13.55,
+              51.4
+            ],
+            [
+              13.65,
+              51.9
+            ],
+            [
+              13.4,
+              52.52
+            ]
+          ],
+          "estilo": "discontinua",
+          "movil": "carro",
+          "palabra": "trail",
+          "hasta": "Berlin,"
+        },
+        "lugares": [
+          {
+            "texto": "Dresden",
+            "lugar": [
+              13.74,
+              51.05
+            ],
+            "tipo": "origen",
+            "lado": "derecha"
+          },
+          {
+            "texto": "Berlin",
+            "lugar": [
+              13.4,
+              52.52
+            ],
+            "tipo": "destino",
+            "palabra": "Berlin,",
+            "lado": "derecha"
+          }
+        ],
+        "panel": {
+          "titulo": "The trail",
+          "filas": [
+            {
+              "etiqueta": "By road",
+              "valor": "~120 mi",
+              "palabra": "twenty"
+            }
+          ]
+        }
+      }
+    },
+    "c5-months": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "NO ONE",
+          "IS ARRESTED"
+        ],
+        "resalta": 1,
+        "insignia": "Weeks turn into months",
+        "todo_al_inicio": true
+      }
+    },
+    "c5-year": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 1,
+        "unidad": "year",
+        "rotulo": "No arrests",
+        "palabra": "year"
+      }
+    },
+    "c5-behind": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Investigators still looking",
+            "palabra": "investigators"
+          },
+          {
+            "texto": "The cameras",
+            "palabra": "cameras"
+          },
+          {
+            "texto": "Forensic evidence",
+            "palabra": "forensic"
+          }
+        ]
+      }
+    },
+    "c5-burned": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "SET ON FIRE TO",
+          "DESTROY EVIDENCE"
+        ],
+        "resalta": 1,
+        "insignia": "An underground garage across the river",
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f50",
+      "escena": "c5-getaway",
+      "cortes": [
+        {
+          "escena": "c5-burned",
+          "palabra": 13
+        }
+      ]
+    },
+    {
+      "id": "f51",
+      "escena": "c5-spread"
+    },
+    {
+      "id": "f52",
+      "escena": "c5-left"
+    },
+    {
+      "id": "f53",
+      "escena": "c5-changes"
+    },
+    {
+      "id": "f54",
+      "escena": "c5-found"
+    },
+    {
+      "id": "f55",
+      "escena": "c5-reward"
+    },
+    {
+      "id": "f56",
+      "escena": "c5-trail"
+    },
+    {
+      "id": "f57",
+      "escena": "c5-months"
+    },
+    {
+      "id": "f58",
+      "escena": "c5-year",
+      "cortes": [
+        {
+          "escena": "c5-behind",
+          "palabra": 12
+        }
+      ]
+    }
+  ]
+}
