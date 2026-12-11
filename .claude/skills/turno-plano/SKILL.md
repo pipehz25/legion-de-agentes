@@ -1,6 +1,6 @@
 ---
 name: turno-plano
-description: Turno diario del canal El Plano del Golpe (D-32), en la PC de Santiago. Baja lo último de GitHub y termina en YouTube lo que quedó a medias. Sube y programa lo que toca según el calendario (un largo cada día a las 6 pm desde el 20 de diciembre; 4 Shorts al día). Produce un video nuevo del encargo enc-robos-famosos en cada turno mientras queden menos de 7 largos listos, haya disco y créditos (D-36), y aprende de las vistas qué casos funcionan. Lleva igual el canal hermano en portugués, Assim Roubaram (encargo enc-golpe-pt), apenas su cuenta está conectada. Lo lanza solo `herramientas/turno-plano.ps1` al prender la PC, una vez al día. Acepta `/turno-plano` o `/turno-plano solo-publicar`.
+description: Turno diario del canal El Plano del Golpe (D-32), en la PC de Santiago. Baja lo último de GitHub y termina en YouTube lo que quedó a medias. Sube y programa lo que toca según el calendario (un largo cada día a las 6 pm desde el 20 de diciembre; 4 Shorts al día). Produce un video nuevo del encargo enc-robos-famosos en cada turno mientras queden menos de 7 largos listos, haya disco y créditos (D-36), y aprende de las vistas qué casos funcionan. Lleva igual el canal hermano en portugués, Assim Roubaram (encargo enc-golpe-pt), apenas su cuenta está conectada, y El Inspector Billete (encargo enc-dinero-ilustrado, D-37). Lo lanza solo `herramientas/turno-plano.ps1` al prender la PC, una vez al día. Acepta `/turno-plano` o `/turno-plano solo-publicar`.
 ---
 
 # Turno de El Plano del Golpe
@@ -49,6 +49,27 @@ El mismo turno lleva el canal hermano. Terminados los pasos 1 a 7 de El Plano de
   - Si `verificado_telefono` es `false`, se produce pero no se sube (YouTube no acepta la miniatura propia), y el informe lo pide.
 - **Producir:** un video por canal en cada turno, cada uno con su propia cuenta de menos de 7 largos listos. Si el disco o los créditos alcanzan para uno solo, va primero el canal con menos largos listos.
 - **Topes:** las 8 subidas al día son por canal.
+
+## Tercer canal: El Inspector Billete (español, D-37)
+
+Pedido de Santiago (2026-12-11): subir constantemente y ver si el canal crece. Después de Assim Roubaram, se repiten los pasos 1 a 7 con esto:
+
+| | El Inspector Billete (@ElInspectorBillete) |
+|---|---|
+| Calendario | `datos/inspector-billete/calendario.json` (los huecos están en sus `reglas`) |
+| Cuenta de `publicar.ps1` | `inspector` (también con `LEGION_ESPACIO = 'raiz'`); `canal_id` `UCpl8vN6BdCDx95vAyOifoCw` |
+| Encargo | `enc-dinero-ilustrado`, con la receta `animados/contenido/formatos/dinero-ilustrado.md` |
+| Largos | martes, jueves y sábado a las 17:00 |
+| Shorts | 2 al día, a las 12:00 y 19:00, nunca antes de su largo |
+| Voz | la de la receta («Lina», AI33), siempre la misma |
+| Escenas | plantilla `cuaderno`: manual `cuaderno-escenas.md` y `revisa-cuaderno.mjs` sin errores |
+| Shorts (video) | `animados/propios/<id>/shorts.json` y `node animados/herramientas/cuaderno-shorts.mjs`, no `shorts.mjs`; modelo: `en-lavado-osos-peluche` |
+| Portada | la del cuaderno con el Inspector, como la de `en-lavado-osos-peluche`; no usa `miniatura-canal.mjs` ni Canva |
+| Descargas | `Narrador-encargos\enc-dinero-ilustrado\` |
+
+- **Producir:** si hay menos de 3 largos listos, 8 GB libres y AI33 tiene al menos 10.000 créditos. Un video por turno; primero el que esté `en-produccion`.
+- **Reparto de los créditos:** si no alcanzan para todos los canales, va primero el que tenga menos largos listos.
+- **Aprender:** aparte de los canales de robos, en `datos/inspector-billete/aprendizaje.md`, con las mismas reglas del paso 8. Con 3 largos publicados hace más de 48 horas, el informe dice si el canal va subiendo o no.
 
 ## Pasos
 
@@ -101,8 +122,8 @@ El mismo turno lleva el canal hermano. Terminados los pasos 1 a 7 de El Plano de
      - Escribe en `datos/plano-del-golpe/aprendizaje.md` (lo reemplazas cada turno) los 3 mejores y los 3 peores de cada canal, con su caso, y en una línea qué tienen en común los mejores (tipo de caso, país, gancho del título, miniatura).
      - Si un caso o un tipo de caso le gana claramente al resto (el doble de vistas por día que la mediana, con al menos 3 videos publicados), muévelo al frente: en `encargos.json`, sube al principio de la cola de `enc-robos-famosos` los temas `propuesto` de ese tipo. Al pedir temas nuevos, añade al prompt «Funcionan mejor: <los 3 mejores con sus vistas por día>. Propón casos y ángulos de ese tipo».
      - Con menos de 3 videos públicos con 48 horas, no hay nada que aprender todavía: el archivo lo dice y la cola sigue igual.
-   - En los dos calendarios (el de Assim Roubaram, solo si está conectado), pon `ultimo_turno` con la fecha y hora ISO **local, con su zona** (`2026-12-10T08:15:00-05:00`). Nunca en UTC: el lanzador compara la fecha local y, con UTC, de noche creería que el turno de mañana ya corrió.
-   - `git add datos/plano-del-golpe datos/assim-roubaram salidas/narrador/<ids tocados>` (y `datos/narrador/encargos.json` si «Aprender» movió la cola). No subas archivos de otras sesiones (`en-gk-*`, `hud`, `minimapa`, etc.).
+   - En los calendarios (el de Assim Roubaram, solo si está conectado), pon `ultimo_turno` con la fecha y hora ISO **local, con su zona** (`2026-12-10T08:15:00-05:00`). Nunca en UTC: el lanzador compara la fecha local y, con UTC, de noche creería que el turno de mañana ya corrió.
+   - `git add datos/plano-del-golpe datos/assim-roubaram datos/inspector-billete salidas/narrador/<ids tocados>` (y `datos/narrador/encargos.json` si «Aprender» movió la cola). No subas archivos de otras sesiones (`en-gk-*`, `hud`, `minimapa`, etc.).
    - Commit `Turno Plano: <n> programados, <n> producidos` con el pie de coautoría, y push. Si el push choca: `pull --rebase --autostash` y push otra vez.
 9. **Informe** (8 líneas como máximo por canal):
    - lo programado en este turno, con su fecha;

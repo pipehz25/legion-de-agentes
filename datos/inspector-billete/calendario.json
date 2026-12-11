@@ -7,6 +7,11 @@
   "decision": "D-36 y D-37",
   "reglas": {
     "largos": {
+      "dias": [
+        "martes",
+        "jueves",
+        "sabado"
+      ],
       "hora": "17:00"
     },
     "shorts": {
@@ -20,7 +25,10 @@
     "zona": "-05:00",
     "subir_hasta_dias_antes": 7,
     "max_subidas_por_dia": 8,
-    "se_programa_solo": true
+    "se_programa_solo": true,
+    "producir_si_largos_listos_menos_de": 3,
+    "disco_minimo_gb": 8,
+    "creditos_ai33_minimos": 10000
   },
   "_estados": "pendiente (sin subir) | subido (privado, falta completar) | programado (con miniatura y hora en YouTube) | en_espera (completar lo freno: ver detalle) | error",
   "ultimo_turno": null,
