@@ -395,7 +395,7 @@ leonida: {
 | Valledupar, 1994 | They Drove Off With $30 MILLION From Colombia's Central Bank — But Most of the Cash Was Marked (el propuesto, «…Then the Cash Became WORTHLESS», exageraba: los billetes marcados se siguieron vendiendo) |
 | Brink's, 1950 | They Took $2.7 MILLION From Brink's in Boston — and Were Days From Getting Away With It (voz y titulares con «up to then» / «at the time»: el récord de 1950 ya se rompió) |
 | Great Train Robbery, 1963 | The Great Train Robbery: 120 Sacks of Cash, £2.6 MILLION — and a Board Game Helped BUST Them (el propuesto, «…a Monopoly Board Got Them BUSTED», exageraba: las huellas del tablero ayudaron, y un hombre con huellas en él fue absuelto) |
-| Hatton Garden, 2015 | Pensioners Stole £14 MILLION From a London Vault — a White Mercedes and a Bus Pass Got Them BUSTED (el pase de bus solo pesó contra uno; el juez llamó al Mercedes «an important clue») |
+| Hatton Garden, 2015 | Pensioners Stole £14 MILLION From a London Vault — a White Mercedes Got Them BUSTED (el pase de bus solo pesó contra uno; el juez llamó al Mercedes «an important clue») |
 
 **Aprendido en la tanda del 2026-12-10 (Carbanak, Banco Río, Valledupar):**
 - **No se vuelve a renderizar después del paquete de YouTube:** `producir.mjs` reescribe `descripcion.txt` y `fuentes.md` y borra `creditos-imagenes.md`. Si hay que corregir una escena, se corrige y se renderiza antes de lanzar el paquete. Si ya pasó, `descripcion.txt` se rehace con el `titulo` y el `texto` de `youtube.json`, que no se toca.
