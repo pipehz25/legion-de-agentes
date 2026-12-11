@@ -1,0 +1,300 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-titular": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "ONE VAULT",
+          "HUNDREDS OF BOXES"
+        ],
+        "resalta": -1,
+        "insignia": "A real case",
+        "todo_al_inicio": true
+      }
+    },
+    "c0-sound": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "An alarm",
+            "palabra": "alarm"
+          },
+          {
+            "texto": "No sound",
+            "palabra": "sound"
+          }
+        ]
+      }
+    },
+    "c0-taken": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "WHAT WAS TAKEN?",
+          "NOBODY CAN SAY"
+        ],
+        "resalta": -1,
+        "insignia": "Hundreds trusted that room"
+      }
+    },
+    "c0-date": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "1972",
+        "antes": "late March",
+        "rotulo": "Laguna Niguel, California",
+        "dibujo": "calendario"
+      }
+    },
+    "c0-above": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Not the door",
+            "palabra": "door"
+          },
+          {
+            "texto": "From above",
+            "palabra": "above"
+          }
+        ]
+      }
+    },
+    "c0-haul": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "The haul",
+        "barras": false,
+        "cifras": [
+          {
+            "valor": 9,
+            "moneda": "$",
+            "unidad": "million",
+            "antes": "about",
+            "rotulo": "Reports say",
+            "palabra": "about"
+          },
+          {
+            "valor": 12,
+            "moneda": "$",
+            "unidad": "million",
+            "rotulo": "Others say, or more",
+            "palabra": "twelve",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c0-thirty": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE PLANNER",
+          "WAS AFTER",
+          "$30 MILLION"
+        ],
+        "resalta": -1,
+        "todo_al_inicio": true
+      }
+    },
+    "c0-biggest": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The biggest bank burglary",
+        "fichas": [
+          {
+            "texto": "For years",
+            "dibujo": "calendario",
+            "palabra": "years"
+          },
+          {
+            "texto": "In American history",
+            "dibujo": "bandera",
+            "palabra": "American"
+          }
+        ]
+      }
+    },
+    "c0-home": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          {
+            "centro": [
+              -117.7,
+              33.6
+            ],
+            "ancho": 5
+          },
+          {
+            "centro": [
+              -80.65,
+              41.1
+            ],
+            "ancho": 7,
+            "palabra": "home"
+          }
+        ],
+        "lugares": [
+          {
+            "texto": "Laguna Niguel",
+            "lugar": [
+              -117.71,
+              33.52
+            ],
+            "tipo": "origen"
+          },
+          {
+            "texto": "Back home, Ohio",
+            "lugar": [
+              -80.65,
+              41.1
+            ],
+            "tipo": "destino",
+            "palabra": "Ohio"
+          }
+        ],
+        "panel": {
+          "titulo": "The distance",
+          "filas": [
+            {
+              "etiqueta": "Away",
+              "valor": "about 2,000 mi",
+              "palabra": "thousand"
+            }
+          ]
+        },
+        "nota": "Schematic map"
+      }
+    },
+    "c0-fbi": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": {
+          "personaje": "agente",
+          "nombre": "The FBI",
+          "rol": "No direct evidence",
+          "expresion": "pensativo"
+        },
+        "derecha": {
+          "personaje": "gerente",
+          "nombre": "The bank",
+          "rol": "An empty vault",
+          "expresion": "sorprendido"
+        }
+      }
+    },
+    "c0-mission": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Getaway mission",
+            "palabra": "plays"
+          },
+          {
+            "texto": "It was real",
+            "palabra": "Except"
+          }
+        ]
+      }
+    },
+    "c0-clues": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A FLIGHT LIST?",
+          "A SECOND JOB?",
+          "A DISHWASHER?"
+        ],
+        "resalta": -1,
+        "insignia": "What gave them away?"
+      }
+    },
+    "c0-official": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Even the crew disagrees",
+        "fichas": [
+          {
+            "texto": "Stay to the end",
+            "dibujo": "reloj",
+            "palabra": "Stay"
+          },
+          {
+            "texto": "The official answer",
+            "dibujo": "documento",
+            "palabra": "official"
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f1",
+      "escena": "c0-titular",
+      "cortes": [
+        {
+          "escena": "c0-sound",
+          "palabra": 7
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "escena": "c0-taken"
+    },
+    {
+      "id": "f3",
+      "escena": "c0-date",
+      "cortes": [
+        {
+          "escena": "c0-above",
+          "palabra": 16
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "escena": "c0-haul",
+      "cortes": [
+        {
+          "escena": "c0-thirty",
+          "palabra": 15
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "escena": "c0-biggest",
+      "cortes": [
+        {
+          "escena": "c0-home",
+          "palabra": 12
+        }
+      ]
+    },
+    {
+      "id": "f6",
+      "escena": "c0-fbi"
+    },
+    {
+      "id": "f7",
+      "escena": "c0-mission"
+    },
+    {
+      "id": "f8",
+      "escena": "c0-clues",
+      "cortes": [
+        {
+          "escena": "c0-official",
+          "palabra": 17
+        }
+      ]
+    }
+  ]
+}
