@@ -1,0 +1,191 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-kedgwick": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          { "centro": [-70.5, 46.1], "ancho": 10 },
+          { "centro": [-68.6, 47.0], "ancho": 5.5, "palabra": "Kedgwick," }
+        ],
+        "lugares": [
+          { "texto": "Warehouse", "lugar": [-71.97, 46.24], "tipo": "origen", "en": 0.1 },
+          { "texto": "Kedgwick, N.B.", "lugar": [-67.34, 47.65], "tipo": "destino", "palabra": "Kedgwick," }
+        ],
+        "policia": [
+          { "lugar": [-67.55, 47.45], "texto": "Search", "palabra": "search" }
+        ]
+      }
+    },
+    "c5-inside": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["INSIDE,", "SYRUP"],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c5-barrels": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "more than",
+        "valor": 600,
+        "unidad": "barrels",
+        "rotulo": "Found at the exporter · AP"
+      }
+    },
+    "c5-owner": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "exportador",
+        "anios": "THE OWNER",
+        "rol": "Shows his paperwork",
+        "palabra_anios": "owner",
+        "palabra_rol": "shows"
+      }
+    },
+    "c5-nosay": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["POLICE WON'T SAY", "WHAT LED THEM", "THERE"],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c5-convoy": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 16,
+        "unidad": "trailer loads",
+        "rotulo": "Driven back to Quebec"
+      }
+    },
+    "c5-border": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          { "centro": [-70.5, 46.1], "ancho": 10 }
+        ],
+        "ruta": [
+          {
+            "puntos": [[-71.97, 46.24], [-73.21, 44.48]],
+            "estilo": "discontinua",
+            "movil": "camion",
+            "palabra": "south",
+            "hasta": "Vermont"
+          },
+          {
+            "puntos": [[-71.97, 46.24], [-67.34, 47.65]],
+            "estilo": "discontinua",
+            "movil": "camion",
+            "palabra": "east",
+            "hasta": "Brunswick,"
+          }
+        ],
+        "lugares": [
+          { "texto": "Quebec", "lugar": [-71.97, 46.24], "tipo": "origen", "en": 0.1 },
+          { "texto": "Vermont", "lugar": [-73.21, 44.48], "tipo": "punto", "palabra": "Vermont" },
+          { "texto": "New Brunswick", "lugar": [-67.34, 47.65], "tipo": "destino", "palabra": "Brunswick," }
+        ]
+      }
+    },
+    "c5-agencies": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Help across the border",
+        "fichas": [
+          { "texto": "Canada Border Services", "dibujo": "documento", "palabra": "Canada" },
+          { "texto": "U.S. Immigration & Customs", "dibujo": "balanza", "palabra": "U.S.", "resalta": true }
+        ]
+      }
+    },
+    "c5-seize": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["TRUCKS, SCALES,", "ELECTRONIC LIFTS"],
+        "resalta": 1,
+        "insignia": "Seized through the fall",
+        "todo_al_inicio": true
+      }
+    },
+    "c5-prosecutors": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "fiscal",
+        "anios": "PROSECUTORS",
+        "rol": "Later ask a court to return money",
+        "palabra_anios": "Prosecutors",
+        "palabra_rol": "court"
+      }
+    },
+    "c5-vermont": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 50000,
+        "moneda": "US$",
+        "rotulo": "In a Vermont bank account"
+      }
+    },
+    "c5-arrests": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THREE MEN", "ARRESTED,", "A FOURTH NEXT DAY"],
+        "resalta": 1,
+        "todo_al_inicio": true,
+        "calendario": { "arriba": "Dec", "numero": "18", "abajo": "2012", "lado": "derecha" }
+      }
+    },
+    "c5-recovered": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Police say",
+        "fichas": [
+          { "texto": "2/3 of the syrup back", "dibujo": "moneda", "palabra": "two", "resalta": true },
+          { "texto": "Warrants for five more", "dibujo": "documento", "palabra": "warrants" }
+        ]
+      }
+    },
+    "c5-how": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["SO HOW DID", "THEY CATCH THEM?"],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c5-trail": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "The slow trail",
+        "actual": 3,
+        "palabra_actual": "bank.",
+        "hitos": [
+          { "anio": "BUYER", "texto": "Barrels at a buyer" },
+          { "anio": "TALKS", "texto": "Three hundred interviews", "palabra": "three" },
+          { "anio": "SEIZED", "texto": "Seized equipment", "palabra": "seized" },
+          { "anio": "MONEY", "texto": "Money in a Vermont bank", "palabra": "money" }
+        ]
+      }
+    },
+    "c5-counting": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "auditor",
+        "anios": "COUNTING",
+        "rol": "How a quiet theft ends",
+        "palabra_anios": "counting.",
+        "palabra_rol": "quiet"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f42", "escena": "c5-kedgwick" },
+    { "id": "f43", "escena": "c5-inside", "cortes": [ { "escena": "c5-barrels", "palabra": 4 }, { "escena": "c5-owner", "palabra": 13 } ] },
+    { "id": "f44", "escena": "c5-nosay", "cortes": [ { "escena": "c5-convoy", "palabra": 13 } ] },
+    { "id": "f45", "escena": "c5-border", "cortes": [ { "escena": "c5-agencies", "palabra": 20 } ] },
+    { "id": "f46", "escena": "c5-seize", "cortes": [ { "escena": "c5-prosecutors", "palabra": 10 }, { "escena": "c5-vermont", "palabra": 21 } ] },
+    { "id": "f47", "escena": "c5-arrests", "cortes": [ { "escena": "c5-recovered", "palabra": 15 } ] },
+    { "id": "f48", "escena": "c5-how", "cortes": [ { "escena": "c5-trail", "palabra": 12 } ] },
+    { "id": "f49", "escena": "c5-counting" }
+  ]
+}

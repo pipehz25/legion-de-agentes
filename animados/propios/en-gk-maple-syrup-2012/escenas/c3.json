@@ -1,0 +1,283 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-july": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "LATE JULY 2012",
+        "rotulo": "The auditor arrives",
+        "dibujo": "calendario",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c3-auditor": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "auditor",
+        "anios": "",
+        "rol": "Hired to count the Federation's barrels",
+        "palabra_anios": "walks",
+        "palabra_rol": "warehouse",
+        "pose": "neutral"
+      }
+    },
+    "c3-stack": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "BARRELS STACKED",
+          "TO THE CEILING"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true,
+        "insignia": "Barely room to walk"
+      }
+    },
+    "c3-sticky": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "STICKY FLOOR",
+        "rotulo": "By one account",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c3-climb": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "HE CLIMBS ONTO",
+          "A BARREL.",
+          "IT NEARLY TIPS."
+        ],
+        "resalta": 2,
+        "todo_al_inicio": true,
+        "insignia": "A better view"
+      }
+    },
+    "c3-weight": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "about",
+        "cifra": "600 LB",
+        "rotulo": "A full barrel should weigh",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c3-empties": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The Federation takes a look",
+        "fichas": [
+          {
+            "texto": "Federation alerted",
+            "dibujo": "documento",
+            "palabra": "alerts"
+          },
+          {
+            "texto": "More empties found",
+            "dibujo": "derrumbe",
+            "palabra": "empties"
+          },
+          {
+            "texto": "Some refilled with water",
+            "dibujo": "lluvia",
+            "palabra": "refilled",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c3-others": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Others: empty",
+            "palabra": "Others"
+          },
+          {
+            "texto": "Police called",
+            "palabra": "police"
+          }
+        ]
+      }
+    },
+    "c3-guess": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "HOW MANY BARRELS",
+          "WERE STOLEN?"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true,
+        "insignia": "Guess before I tell you"
+      }
+    },
+    "c3-nine": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 9500,
+        "antes": "about",
+        "unidad": "barrels",
+        "rotulo": "Give or take",
+        "palabra": "Nine"
+      }
+    },
+    "c3-vary": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Reports vary",
+            "palabra": "Reports"
+          },
+          {
+            "texto": "By a few dozen",
+            "palabra": "few"
+          },
+          {
+            "texto": "Courts and media",
+            "palabra": "courts"
+          }
+        ]
+      }
+    },
+    "c3-sixm": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "What went missing",
+        "barras": false,
+        "cifras": [
+          {
+            "valor": 6,
+            "unidad": "million lb",
+            "rotulo": "Of syrup",
+            "palabra": "six"
+          },
+          {
+            "valor": 18,
+            "moneda": "C$",
+            "unidad": "million",
+            "rotulo": "Canadian dollars",
+            "palabra": "eighteen",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c3-early": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "EARLY REPORTS",
+          "UP TO C$30 MILLION",
+          "ALL THE WAREHOUSE"
+        ],
+        "resalta": 2,
+        "insignia": "The whole warehouse, as it turned out"
+      }
+    },
+    "c3-year": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "FOR A YEAR",
+        "rotulo": "Somebody was draining the place",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c3-who": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "WHO TOOK IT?",
+          "WHERE DID",
+          "IT GO?"
+        ],
+        "resalta": 0,
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f26",
+      "escena": "c3-july",
+      "cortes": [
+        {
+          "escena": "c3-auditor",
+          "palabra": 14
+        }
+      ]
+    },
+    {
+      "id": "f27",
+      "escena": "c3-stack",
+      "cortes": [
+        {
+          "escena": "c3-sticky",
+          "palabra": 12
+        }
+      ]
+    },
+    {
+      "id": "f28",
+      "escena": "c3-climb",
+      "cortes": [
+        {
+          "escena": "c3-weight",
+          "palabra": 19
+        }
+      ]
+    },
+    {
+      "id": "f29",
+      "escena": "c3-empties",
+      "cortes": [
+        {
+          "escena": "c3-others",
+          "palabra": 17
+        }
+      ]
+    },
+    {
+      "id": "f30",
+      "escena": "c3-guess",
+      "pausa_despues": 3
+    },
+    {
+      "id": "f31",
+      "escena": "c3-nine",
+      "cortes": [
+        {
+          "escena": "c3-vary",
+          "palabra": 7
+        }
+      ]
+    },
+    {
+      "id": "f32",
+      "escena": "c3-sixm",
+      "cortes": [
+        {
+          "escena": "c3-early",
+          "palabra": 14
+        }
+      ]
+    },
+    {
+      "id": "f33",
+      "escena": "c3-year",
+      "cortes": [
+        {
+          "escena": "c3-who",
+          "palabra": 11
+        }
+      ]
+    }
+  ]
+}

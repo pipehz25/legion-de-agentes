@@ -1,0 +1,264 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-titular": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A WALL OF",
+          "STEEL BARRELS"
+        ],
+        "resalta": 1,
+        "insignia": "Quebec, Canada",
+        "todo_al_inicio": true
+      }
+    },
+    "c0-man": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "auditor",
+        "nombre": "A man",
+        "anios": "In Quebec",
+        "rol": "The barrel is empty",
+        "palabra_anios": "One",
+        "palabra_rol": "tips"
+      }
+    },
+    "c0-reserve": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A STRATEGIC",
+          "RESERVE"
+        ],
+        "resalta": 1,
+        "insignia": "Like countries keep for oil",
+        "todo_al_inicio": true
+      }
+    },
+    "c0-syrup": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "SYRUP",
+        "rotulo": "This reserve holds it"
+      }
+    },
+    "c0-year": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A YEAR OF",
+          "QUIET THEFT"
+        ],
+        "resalta": 1,
+        "calendario": {
+          "arriba": "ABOUT",
+          "numero": "1",
+          "abajo": "YEAR",
+          "lado": "derecha",
+          "palabra": "year"
+        },
+        "todo_al_inicio": true
+      }
+    },
+    "c0-tonnes": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Drained from the reserve",
+        "cifras": [
+          {
+            "valor": 3000,
+            "unidad": "tonnes",
+            "rotulo": "Nearly, drained in a year",
+            "palabra": "three"
+          },
+          {
+            "valor": 6,
+            "unidad": "million lbs",
+            "rotulo": "Roughly, in pounds",
+            "palabra": "six"
+          },
+          {
+            "valor": 18,
+            "moneda": "C$",
+            "unidad": "million",
+            "rotulo": "Worth, in Canadian dollars",
+            "palabra": "eighteen",
+            "resalta": true
+          }
+        ],
+        "barras": false
+      }
+    },
+    "c0-method": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Reports say",
+        "fichas": [
+          {
+            "texto": "A few barrels at a time",
+            "dibujo": "reloj",
+            "palabra": "emptied"
+          },
+          {
+            "texto": "Some refilled with water",
+            "dibujo": "lluvia",
+            "palabra": "put",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c0-mission": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A GETAWAY MISSION,",
+          "ONLY STICKIER",
+          "EXCEPT IT WAS REAL"
+        ],
+        "resalta": 2,
+        "todo_al_inicio": true
+      }
+    },
+    "c0-questions": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Hide the syrup",
+            "palabra": "hide"
+          },
+          {
+            "texto": "Who buys it?",
+            "palabra": "who"
+          }
+        ]
+      }
+    },
+    "c0-across": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "ACROSS PROVINCES,",
+          "ACROSS A BORDER"
+        ],
+        "resalta": 1,
+        "insignia": "Police follow the barrels",
+        "todo_al_inicio": true
+      }
+    },
+    "c0-court": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The last word",
+        "fichas": [
+          {
+            "texto": "Years later",
+            "dibujo": "calendario",
+            "palabra": "years"
+          },
+          {
+            "texto": "Canada's highest court",
+            "dibujo": "balanza",
+            "palabra": "highest",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c0-owes": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "HOW MUCH",
+          "DOES HE OWE?"
+        ],
+        "resalta": 1,
+        "insignia": "The ringleader",
+        "todo_al_inicio": true
+      }
+    },
+    "c0-stay": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Stay to the end",
+            "palabra": "Stay"
+          },
+          {
+            "texto": "A bigger bill",
+            "palabra": "bill"
+          },
+          {
+            "texto": "Than he says",
+            "palabra": "says"
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f1",
+      "escena": "c0-titular",
+      "cortes": [
+        {
+          "escena": "c0-man",
+          "palabra": 13
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "escena": "c0-reserve",
+      "cortes": [
+        {
+          "escena": "c0-syrup",
+          "palabra": 13
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "escena": "c0-year",
+      "cortes": [
+        {
+          "escena": "c0-tonnes",
+          "palabra": 7
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "escena": "c0-method"
+    },
+    {
+      "id": "f5",
+      "escena": "c0-mission"
+    },
+    {
+      "id": "f6",
+      "escena": "c0-questions"
+    },
+    {
+      "id": "f7",
+      "escena": "c0-across",
+      "cortes": [
+        {
+          "escena": "c0-court",
+          "palabra": 10
+        },
+        {
+          "escena": "c0-owes",
+          "palabra": 20
+        }
+      ]
+    },
+    {
+      "id": "f8",
+      "escena": "c0-stay"
+    }
+  ]
+}
