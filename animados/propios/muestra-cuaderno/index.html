@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="es" data-resolution="landscape">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: #fbf5e6; }
+  #main { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #fbf5e6; }
+  .esc { position: absolute; inset: 0; opacity: 0; }
+  .esc svg { position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: hidden; }
+  text { font-family: "Patrick Hand", sans-serif; fill: #23201d; }
+  .marc { font-family: "Permanent Marker", "Patrick Hand", sans-serif; }
+</style>
+</head>
+<body>
+<div id="main" data-composition-id="main" data-start="0" data-duration="17" data-width="1920" data-height="1080"></div>
+<script>
+const INK = "#23201d", ROJO = "#d4352b";
+const h = (i) => { const x = Math.sin(i * 12.9898 + 78.233) * 43758.5453; return x - Math.floor(x); };
+const n1 = (v) => Number(v).toFixed(1);
+const P = (d, o = {}) => `<path d="${d}" fill="${o.f || "none"}" stroke="${o.s || INK}" stroke-width="${o.w ?? 6}" stroke-linecap="round" stroke-linejoin="round" ${o.o != null ? `opacity="${o.o}"` : ""} ${o.x || ""}/>`;
+const C = (x, y, r, o = {}) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${o.f || "none"}" stroke="${o.s || INK}" stroke-width="${o.w ?? 6}" ${o.x || ""}/>`;
+const E = (x, y, a, b, o = {}) => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${o.f || "none"}" stroke="${o.s || INK}" stroke-width="${o.w ?? 6}" ${o.x || ""}/>`;
+const TX = (x, y, t, o = {}) => `<text x="${x}" y="${y}" font-size="${o.t || 60}" text-anchor="${o.a || "middle"}" style="fill:${o.c || INK}" ${o.m ? 'class="marc"' : `stroke="${o.c || INK}" stroke-width="${o.g ?? 1.6}"`} ${o.x || ""}>${t}</text>`;
+const G = (id, dentro, x = "") => `<g id="${id}" ${x}>${dentro}</g>`;
+
+// Trazo que tiembla: tres filtros que se turnan (como un dibujo animado hecho a mano).
+const FILTROS = [3, 11, 29].map((s, i) => `<filter id="t${i}" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.014" numOctaves="2" seed="${s}" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale="7" xChannelSelector="R" yChannelSelector="G"/></filter>`).join("");
+// Acuarela suave: manchas de color con borde irregular.
+const ACUA = `<filter id="acua" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.01" numOctaves="3" seed="7" result="r"/><feDisplacementMap in="SourceGraphic" in2="r" scale="90"/><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="grano" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0.35  0 0 0 0 0.28  0 0 0 0 0.2  0 0 0 0.09 0"/></filter>`;
+const mancha = (x, y, a, b, c, o = 0.5) => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${c}" opacity="${o}" filter="url(#acua)"/>`;
+const rayas = (x, y, w, alto, n, o = 0.25) => { let d = ""; for (let i = 0; i < n; i++) { const a = x + (w * i) / n; d += `M${n1(a + h(i) * 6)} ${n1(y + h(i + 9) * 14)} l${n1(-alto * 0.45)} ${n1(alto * (0.8 + h(i + 40) * 0.3))} `; } return P(d, { w: 3, o }); };
+
+// ---------- El Inspector: personaje propio (cabeza redonda, sombrero, gabardina ocre) ----------
+function cara(ex, m) {
+  const x1 = -30 + 14 * m, x2 = 30 + 14 * m, y = -428;
+  const ojo = (a, b, rx, ry) => `<ellipse cx="${a}" cy="${b}" rx="${rx}" ry="${ry}" fill="${INK}"/><circle cx="${a + 3}" cy="${b - 5}" r="3" fill="#fff"/>`;
+  const R = {
+    neutral: ojo(x1, y, 9, 13) + ojo(x2, y, 9, 13) + P(`M${x1 - 20} -458 q20 -10 38 -2 M${x2 - 18} -460 q20 -8 38 2`, { w: 9 }) + P(`M${x1 + 4} -388 q24 16 50 0`, { w: 7 }),
+    sorpresa: ojo(x1, y, 12, 17) + ojo(x2, y, 12, 17) + P(`M${x1 - 22} -466 q20 -24 40 -10 M${x2 - 16} -476 q22 -14 40 10`, { w: 9 }) + E(14 * m, -380, 19, 23, { f: "#8f2c26" }) + P(`M${14 * m - 10} -369 q10 -8 20 0`, { w: 5, s: "#e98a80" }),
+    sospecha: ojo(x1, y + 2, 9, 9) + ojo(x2, y, 9, 13) + P(`M${x1 - 22} -452 l40 10 M${x2 - 18} -446 l40 -18`, { w: 10 }) + P(`M${x1 + 8} -386 q22 -8 44 4`, { w: 7 }),
+    habla: ojo(x1, y, 9, 13) + ojo(x2, y, 9, 13) + P(`M${x1 - 20} -460 q20 -12 38 -2 M${x2 - 18} -462 q20 -10 38 4`, { w: 9 }) + P(`M${x1 + 4} -396 q26 10 52 -2 q-4 34 -28 34 q-20 -2 -24 -32 z`, { w: 6, f: "#8f2c26" }),
+    listo: ojo(x1, y, 9, 12) + ojo(x2, y, 9, 12) + P(`M${x1 - 22} -456 l40 8 M${x2 - 18} -450 l40 -14`, { w: 10 }) + P(`M${x1 + 2} -388 q34 18 60 -12`, { w: 7 }),
+  };
+  return R[ex];
+}
+function brazo(s, c, m, id, obj = "") {
+  const d = `M${s[0]} ${s[1]} Q${c[0]} ${c[1]} ${m[0]} ${m[1]}`;
+  return G(id, obj + P(d, { w: 58 }) + P(d, { w: 46, s: "#dba54a" }) + P(`M${m[0] - 16} ${m[1] - 6} l32 12`, { w: 40, s: "#a87428", o: 0 }) + C(m[0], m[1], 27, { f: "#fffdf6" }) + P(`M${m[0] - 10} ${m[1] - 4} q8 10 18 4`, { w: 4 }), `data-o="${s[0]} ${s[1]}"`);
+}
+function inspector(id, { x, y, k = 1, ex = "neutral", m = 0, izq = [[-150, -230], [-120, -150]], der = [[150, -230], [120, -150]], frente = true, obj = "" }) {
+  const gab = "#dba54a", osc = "#bd8630", luz = "#ecc67c";
+  let b = "";
+  b += E(0, 6, 150, 18, { f: "#23201d", s: "none", x: 'opacity="0.13"' });
+  b += P("M-76 -70 L-72 -12 L-16 -12 L-12 -70 Z", { f: "#3d3f4c" }) + P("M76 -70 L72 -12 L16 -12 L12 -70 Z", { f: "#3d3f4c" });
+  b += P("M-92 0 C-96 -26 -40 -30 -14 -14 L-12 0 Z", { f: "#2e2926" }) + P("M92 0 C96 -26 40 -30 14 -14 L12 0 Z", { f: "#2e2926" });
+  const bi = brazo([-88, -282], izq[0], izq[1], id + "-bi"), bd = brazo([88, -282], der[0], der[1], id + "-bd", obj);
+  if (!frente) b += bi + bd;
+  b += P("M-66 -338 C-104 -326 -114 -290 -114 -250 L-134 -58 L134 -58 L114 -250 C114 -290 104 -326 66 -338 Z", { f: gab });
+  b += P("M66 -338 C104 -326 114 -290 114 -250 L134 -58 L60 -58 C84 -150 84 -250 40 -330 Z", { f: osc, s: "none", o: 0.45 });
+  b += P("M-34 -342 L0 -258 L34 -342 Z", { f: "#fffdf6" }) + P("M0 -318 L-13 -300 L-5 -292 L-12 -246 L0 -226 L12 -246 L5 -292 L13 -300 Z", { f: ROJO, w: 4 });
+  b += P("M-36 -344 L-76 -300 L-56 -276 L-66 -262 L-4 -206 L0 -252 Z", { f: luz }) + P("M36 -344 L76 -300 L56 -276 L66 -262 L4 -206 L0 -252 Z", { f: luz });
+  b += P("M0 -206 L2 -58", { w: 5 });
+  for (const yy of [-188, -112, -84]) b += C(-24, yy, 7, { f: osc, w: 4 }) + C(26, yy, 7, { f: osc, w: 4 });
+  b += P("M-122 -168 L122 -168 L125 -136 L-125 -136 Z", { f: osc }) + P("M-22 -174 L22 -174 L22 -130 L-22 -130 Z", { f: luz, w: 5 });
+  b += P("M-104 -104 l34 -4 M104 -104 l-34 -4", { w: 5 });
+  const cab = C(0, -430, 94, { f: "#fffdf6" }) + P("M60 -364 Q92 -400 84 -452", { s: "#cfc7b4", w: 10, o: 0.6 }) + G(id + "-cara", cara(ex, m))
+    + '<g transform="translate(0 -20)">' + P("M-130 -486 C-84 -462 84 -462 130 -486 C126 -512 84 -522 0 -522 C-84 -522 -126 -512 -130 -486 Z", { f: "#7a5433" })
+    + P("M-78 -508 C-88 -588 -66 -622 -36 -612 C-14 -604 10 -604 32 -614 C64 -624 88 -588 78 -508 C40 -494 -40 -494 -78 -508 Z", { f: "#8c623d" })
+    + P("M-81 -538 C-40 -520 40 -520 81 -538 L78 -508 C40 -492 -40 -492 -78 -508 Z", { f: "#3a2a1d" }) + "</g>";
+  b += G(id + "-cab", cab, 'data-o="0 -340"');
+  if (frente) b += bi + bd;
+  return `<g transform="translate(${x} ${y}) scale(${k})">${G(id, b, 'data-o="0 0"')}</g>`;
+}
+const billete = (x, y, g = 0, k = 1) => `<g transform="translate(${x} ${y}) rotate(${g}) scale(${k})">${P("M-46 -24 L46 -24 L46 24 L-46 24 Z", { f: "#a9c08a", w: 4 })}${P("M-36 -15 L36 -15 L36 15 L-36 15 Z", { w: 2.5 })}${C(0, 0, 11, { w: 3, f: "#c9d8ae" })}</g>`;
+const fajo = (x, y, g = 0) => `<g transform="translate(${x} ${y}) rotate(${g})">${P("M-58 -14 L-30 -44 L70 -44 L58 -14 Z", { f: "#b8cc9a", w: 4 })}${P("M-58 -14 L58 -14 L58 20 L-58 20 Z", { f: "#94ad76", w: 4 })}${P("M58 -14 L70 -44 L70 -8 L58 20 Z", { f: "#7f985f", w: 4 })}${P("M-18 20 L-18 -14 L8 -44 L28 -44 L12 -14 L12 20 Z", { f: "#f1e2bd", w: 4 })}${P("M-52 -4 h30 M-52 8 h30 M20 -4 h32 M20 8 h32", { w: 2 })}</g>`;
+const piso = (y) => { let s = `<rect x="0" y="${y}" width="1920" height="${1080 - y}" fill="#ecd9b4"/>` + P(`M0 ${y} L1920 ${y}`, { w: 5 }); for (let i = 0; i < 9; i++) s += P(`M${i * 240 + 60} ${y} l${(i - 4) * 46} ${1080 - y}`, { w: 2.5, o: 0.35 }); return s + P(`M0 ${y + 60} L1920 ${y + 60} M0 ${y + 140} L1920 ${y + 140}`, { w: 2, o: 0.18 }); };
+const papel = `<rect width="1920" height="1080" fill="#fbf5e6"/>`;
+
+// ---------- 1. La maleta ----------
+function e1() {
+  let s = papel + mancha(1500, 420, 420, 300, "#f2d7d0", 0.55) + mancha(420, 360, 420, 260, "#dfe8d4", 0.6) + mancha(1100, 900, 700, 160, "#ead9b8", 0.5);
+  let d = P("M1130 120 h330 v420 h-330 z", { f: "#e8eef0", w: 5 }) + P("M1295 120 v420 M1130 330 h330", { w: 5 }) + P("M1110 552 h370", { w: 8 }) + P("M1160 170 l70 90 M1190 150 l60 80", { w: 3, o: 0.35 });
+  d += P("M60 800 L1200 800 L1290 1080 L-40 1080 Z", { f: "#d7b07a" }) + P("M60 800 L1200 800 L1206 836 L52 836 Z", { f: "#c79b62" }) + P("M180 880 h300 M620 910 h420 M300 980 h500", { w: 3, o: 0.35 });
+  // maleta
+  let mal = P("M250 470 C250 400 900 380 930 440 L952 560 L226 590 Z", { f: "#4b3a2e" }) + P("M282 486 C300 436 880 420 904 462 L918 548 L262 572 Z", { f: "#6a5240", w: 4 });
+  let din = ""; const pos = [[330, 560, -6], [450, 548, 4], [570, 556, -3], [690, 545, 6], [810, 552, -5], [390, 596, 5], [520, 590, -6], [640, 592, 3], [760, 594, -4], [862, 590, 6]]; for (const p of pos) din += fajo(...p);
+  mal += G("din", din) + P("M214 596 L962 580 L990 800 L190 806 Z", { f: "#5b4636" }) + P("M214 596 L962 580 L966 612 L210 630 Z", { f: "#7a5f49" }) + P("M500 612 v-26 h180 v22", { w: 12 }) + P("M300 640 l14 130 M890 630 l14 136", { w: 12, s: "#3c2d22" }) + P("M560 640 h60 v46 h-60 z", { f: "#d9b54a", w: 5 }) + rayas(700, 660, 200, 110, 14, 0.35);
+  d += G("maleta", mal, 'data-o="590 800"');
+  let vuelan = ""; for (let i = 0; i < 9; i++) vuelan += `<g class="vuela" data-i="${i}">${billete(320 + i * 78, 470 - h(i) * 60, -40 + h(i + 3) * 80, 0.95)}</g>`;
+  d += vuelan + inspector("i1", { x: 1440, y: 1080, k: 1.28, ex: "sorpresa", m: -1, izq: [[-210, -250], [-215, -360]], der: [[190, -220], [196, -350]] });
+  let chispas = ""; for (let i = 0; i < 7; i++) { const x = 250 + i * 118, y = 350 - Math.abs(3 - i) * -22; chispas += P(`M${x} ${y} l0 -46 M${x - 18} ${y - 8} l-16 -30 M${x + 18} ${y - 8} l16 -30`, { w: 5, s: "#d9a01e" }); }
+  d += G("chis", chispas) + G("g1", P("M640 112 C640 30 1262 22 1270 118 C1276 206 1120 214 1060 212 L1180 290 L940 216 C760 214 636 190 640 112 Z", { f: "#fffdf6" }) + TX(955, 138, "¡UN MILLÓN EN BILLETES!", { t: 62 }), 'data-o="1040 200"');
+  return s + G("b1", d, 'class="boil"');
+}
+// ---------- 2. El tablero ----------
+function e2() {
+  let s = papel + mancha(1200, 300, 700, 300, "#e7e3da", 0.6) + piso(884);
+  let d = P("M600 84 h1250 v720 h-1250 z", { f: "#ffffff", s: "#6d7278", w: 20 }) + P("M600 84 h1250 v720 h-1250 z", { w: 4 }) + P("M640 806 h1170 v26 h-1170 z", { f: "#b9bec4", w: 5 }) + P("M1480 800 h70 M1580 800 h70", { w: 14, s: ROJO }) + P("M1680 800 h80", { w: 14, s: "#2b62b5" });
+  d += P("M660 130 l150 0 M1700 760 l110 -60", { s: "#e6e9ec", w: 12, o: 0.7 });
+  d += TX(1225, 190, "EL TRUCO DEL DINERO SUCIO", { t: 84, g: 2.4 }) + P("M800 218 C1000 206 1400 228 1660 210", { s: ROJO, w: 9, x: 'class="traza" pathLength="1"' });
+  const ic1 = P("M760 560 C700 560 690 470 740 420 C770 396 830 396 860 420 C910 470 900 560 840 560 Z", { f: "#c9a877" }) + P("M762 414 C750 380 850 380 838 414 M756 416 h88", { w: 7 }) + TX(800, 515, "$", { t: 80, g: 3 }) + P("M700 420 q-18 -20 -8 -42 M900 420 q18 -20 8 -42 M690 480 q-22 -10 -26 -30", { s: "#7a7468", w: 4 }) + TX(800, 660, "DINERO SUCIO", { t: 50 });
+  const ic2 = P("M1120 560 V430 L1225 350 L1330 430 V560 Z", { f: "#f3e3a8" }) + P("M1100 436 L1225 340 L1350 436", { w: 10 }) + P("M1196 560 v-70 h58 v70", { f: "#7a5433" }) + P("M1142 448 h42 v42 h-42 z M1266 448 h42 v42 h-42 z", { f: "#cfe0ea", w: 5 }) + TX(1225, 660, "UN NEGOCIO REAL", { t: 50 }) + TX(1225, 716, "(y casi vacío)", { t: 40, c: "#6a6358", g: 0.6 });
+  const ic3 = fajo(1600, 540) + fajo(1690, 540) + fajo(1645, 488) + P("M1560 420 l12 26 28 4 -20 20 6 28 -26 -14 -26 14 6 -28 -20 -20 28 -4 z", { f: "#f6d35b", w: 4 }) + P("M1752 400 l0 40 M1732 420 l40 0 M1700 378 l0 26 M1687 391 l26 0", { s: "#d9a01e", w: 5 }) + TX(1650, 660, "«GANANCIAS»", { t: 50, c: "#2f7a3d" });
+  d += G("ic1", ic1, 'data-o="800 500"') + P("M925 490 C970 450 1030 450 1082 486 M1082 486 l-34 -4 M1082 486 l-14 -32", { s: "#2b62b5", w: 9, x: 'class="traza" pathLength="1"' }) + G("ic2", ic2, 'data-o="1225 500"') + P("M1372 490 C1410 450 1460 450 1512 486 M1512 486 l-34 -4 M1512 486 l-14 -32", { s: "#2b62b5", w: 9, x: 'class="traza" pathLength="1"' }) + G("ic3", ic3, 'data-o="1650 520"');
+  d += inspector("i2", { x: 320, y: 1010, k: 1.3, ex: "habla", m: 1, izq: [[-160, -200], [-110, -140]], der: [[196, -286], [196, -400]], obj: P("M184 -388 L272 -478", { w: 12 }) + P("M184 -388 L272 -478", { w: 5, s: "#a8764a" }) });
+  return s + G("b2", d, 'class="boil"');
+}
+// ---------- 3. La ciudad ----------
+function e3() {
+  const U = 46, ox = 960, oy = 40, c30 = 0.866;
+  const q = (x, y, z = 0) => [ox + (x - y) * c30 * U, oy + (x + y) * 0.5 * U - z * U];
+  const pol = (pts, f, w = 2.6, extra = "") => `<path d="M${pts.map((p) => n1(p[0]) + " " + n1(p[1])).join(" L")} Z" fill="${f}" stroke="${INK}" stroke-width="${w}" stroke-linejoin="round" ${extra}/>`;
+  const tonos = [["#efe7d3", "#ddd2b8", "#c9bd9f"], ["#e6e8d8", "#cfd3bd", "#b7bda3"], ["#f0ddd0", "#dfc6b5", "#c9ad99"], ["#e3e6e6", "#ccd1d1", "#b3baba"]];
+  let items = [];
+  const casa = (x, y, w, l, z, t) => {
+    const [a, b, c] = tonos[t]; let s = "";
+    s += pol([q(x, y + l), q(x + w, y + l), q(x + w, y + l, z), q(x, y + l, z)], b) + pol([q(x + w, y), q(x + w, y + l), q(x + w, y + l, z), q(x + w, y, z)], c) + pol([q(x, y, z), q(x + w, y, z), q(x + w, y + l, z), q(x, y + l, z)], a);
+    let v = ""; for (let k = 0.35; k < z - 0.3; k += 0.62) { for (let i = 0.25; i < w - 0.2; i += 0.5) { const p = [q(x + i, y + l, k), q(x + i + 0.26, y + l, k), q(x + i + 0.26, y + l, k + 0.34), q(x + i, y + l, k + 0.34)]; v += `M${p.map((m) => n1(m[0]) + " " + n1(m[1])).join(" L")} Z `; } for (let i = 0.25; i < l - 0.2; i += 0.5) { const p = [q(x + w, y + i, k), q(x + w, y + i + 0.26, k), q(x + w, y + i + 0.26, k + 0.34), q(x + w, y + i, k + 0.34)]; v += `M${p.map((m) => n1(m[0]) + " " + n1(m[1])).join(" L")} Z `; } }
+    s += P(v, { w: 1.6, f: "rgba(70,80,90,0.28)" });
+    s += pol([q(x + w * 0.3, y + l * 0.3, z), q(x + w * 0.55, y + l * 0.3, z), q(x + w * 0.55, y + l * 0.55, z), q(x + w * 0.3, y + l * 0.55, z)], c, 1.8);
+    items.push([x + y + w + l, s]);
+  };
+  const arbol = (x, y, k = 1) => { const [a, b] = q(x, y); items.push([x + y + 0.4, P(`M${n1(a)} ${n1(b)} v-16`, { w: 4 }) + P(`M${n1(a - 16 * k)} ${n1(b - 18)} c-10 -20 8 -36 16 -34 c14 -10 32 6 26 20 c8 14 -8 26 -20 20 c-8 4 -18 2 -22 -6 z`, { f: "#9db088", w: 2.4 })]); };
+  const gente = (x, y, i) => { const [a, b] = q(x, y); const col = ["#b9cbd8", "#d9b5a8", "#b7c6a4", "#e0cf9d", "#c3b6cf"][i % 5]; items.push([x + y + 0.2, P(`M${n1(a)} ${n1(b)} l-3 -9 M${n1(a)} ${n1(b)} m4 0 l-1 -9`, { w: 2.2 }) + `<rect x="${n1(a - 4)}" y="${n1(b - 22)}" width="9" height="14" rx="4" fill="${col}" stroke="${INK}" stroke-width="2"/>` + C(n1(a + 0.5), n1(b - 28), 6, { f: "#fffdf6", w: 2 })]); };
+  const carro = (x, y, col) => { const z = 0.3; let s = pol([q(x, y + 0.5), q(x + 1, y + 0.5), q(x + 1, y + 0.5, z), q(x, y + 0.5, z)], col, 2.2) + pol([q(x + 1, y), q(x + 1, y + 0.5), q(x + 1, y + 0.5, z), q(x + 1, y, z)], col, 2.2) + pol([q(x, y, z), q(x + 1, y, z), q(x + 1, y + 0.5, z), q(x, y + 0.5, z)], col, 2.2) + pol([q(x + 0.2, y + 0.45, z), q(x + 0.75, y + 0.45, z), q(x + 0.68, y + 0.42, z + 0.25), q(x + 0.28, y + 0.42, z + 0.25)], "#dfe9ee", 2); items.push([x + y + 1, s]); };
+  // suelo y calles
+  let suelo = `<rect width="1920" height="1080" fill="#efe9d6"/>`; let lin = "";
+  for (let i = -6; i <= 36; i += 4) { const a = q(i - 0.7, -10), b = q(i - 0.7, 40), c = q(i + 0.5, -10), d = q(i + 0.5, 40); suelo += pol([a, b, d, c], "#dcd5c0", 0); const a2 = q(-10, i - 0.7), b2 = q(40, i - 0.7), c2 = q(-10, i + 0.5), d2 = q(40, i + 0.5); suelo += pol([a2, b2, d2, c2], "#dcd5c0", 0); lin += `M${n1(q(i - 0.1, -10)[0])} ${n1(q(i - 0.1, -10)[1])} L${n1(q(i - 0.1, 40)[0])} ${n1(q(i - 0.1, 40)[1])} M${n1(q(-10, i - 0.1)[0])} ${n1(q(-10, i - 0.1)[1])} L${n1(q(40, i - 0.1)[0])} ${n1(q(40, i - 0.1)[1])} `; }
+  suelo += P(lin, { w: 2, o: 0.5, x: 'stroke-dasharray="12 12"' });
+  let k = 0;
+  for (let bx = -6; bx <= 32; bx += 4) for (let by = -6; by <= 32; by += 4) {
+    const [px, py] = q(bx + 2, by + 2); if (px < -250 || px > 2170 || py < -200 || py > 1330) continue;
+    k++;
+    if (bx === 10 && by === 10) { // el parqueadero
+      let s = pol([q(10.6, 10.6), q(13.3, 10.6), q(13.3, 13.3), q(10.6, 13.3)], "#cfcabb", 4); let r = ""; for (let i = 0; i < 6; i++) { const a = q(10.8 + i * 0.45, 10.8), b = q(10.8 + i * 0.45, 11.7); r += `M${n1(a[0])} ${n1(a[1])} L${n1(b[0])} ${n1(b[1])} `; const a2 = q(10.8 + i * 0.45, 12.2), b2 = q(10.8 + i * 0.45, 13.1); r += `M${n1(a2[0])} ${n1(a2[1])} L${n1(b2[0])} ${n1(b2[1])} `; }
+      items.push([20, s + P(r, { s: "#ffffff", w: 4 })]); carro(10.9, 10.9, "#c9a3a0"); carro(12.1, 12.5, "#9fb3c4");
+      continue;
+    }
+    const t = Math.floor(h(k * 7) * 4);
+    if (h(k * 3) < 0.16) { for (let i = 0; i < 7; i++) arbol(bx + 0.8 + h(k * 11 + i) * 2.4, by + 0.8 + h(k * 13 + i) * 2.4, 1); for (let i = 0; i < 5; i++) gente(bx + 0.8 + h(k * 17 + i) * 2.4, by + 0.8 + h(k * 19 + i) * 2.4, i + k); }
+    else if (h(k * 3) < 0.6) { casa(bx + 0.7, by + 0.7, 1.2, 2.6, 1 + h(k) * 2.4, t); casa(bx + 2.1, by + 0.7, 1.2, 1.2, 0.9 + h(k + 50) * 2.6, (t + 1) % 4); casa(bx + 2.1, by + 2.1, 1.2, 1.2, 0.8 + h(k + 90) * 1.5, (t + 2) % 4); }
+    else { casa(bx + 0.7, by + 0.7, 2.6, 2.6, 1 + h(k) * 2.6, t); }
+    for (let i = 0; i < 5; i++) gente(bx + 3.75 + h(k * 23 + i) * 0.5, by + h(k * 29 + i) * 4, i + k); for (let i = 0; i < 4; i++) gente(bx + h(k * 31 + i) * 4, by + 3.7 + h(k * 37 + i) * 0.4, i + k + 2);
+    if (h(k * 41) < 0.6) arbol(bx + 3.6, by + 0.5 + h(k * 43) * 3); if (h(k * 47) < 0.45) carro(bx + 4.0, by + h(k * 53) * 3, ["#c9b48f", "#a8b7a0", "#c7a59a", "#a9b4c0"][k % 4]);
+  }
+  items.sort((a, b) => a[0] - b[0]);
+  const [cx, cy] = q(12, 12);
+  window.__foco = [cx, cy];
+  let ciudad = suelo + items.map((i) => i[1]).join("");
+  ciudad += mancha(300, 200, 500, 260, "#c7d3bf", 0.22) + mancha(1600, 900, 520, 260, "#e3bfae", 0.2);
+  const let1 = G("letrero", P(`M${cx} ${cy - 10} v-70`, { w: 6 }) + P(`M${cx - 118} ${cy - 138} h236 v60 h-236 z`, { f: "#f6d35b", w: 4 }) + TX(cx, cy - 94, "PARQUEADERO", { t: 38, g: 1 }), `data-o="${cx} ${cy}"`);
+  return G("cam", G("b3", ciudad + let1, "") , `data-o="${cx} ${cy}"`) + G("rojo3", `<g transform="translate(0 130) scale(0.95 0.85)">` + P("M620 520 C600 300 1330 250 1350 520 C1366 760 640 800 606 560 C600 500 660 420 760 384", { s: ROJO, w: 13, x: 'class="traza" pathLength="1"' }) + "</g>" + G("d3", P("M1290 176 h500 v196 h-500 z", { f: "#fffdf6" }) + TX(1540, 250, "20 CUPOS", { t: 72, g: 2 }) + TX(1540, 336, "¿900 CARROS AL DÍA?", { t: 54, c: ROJO, g: 1.6 }) + P("M1296 372 C1270 420 1250 436 1226 452", { w: 6 }), 'data-o="1290 372"'), 'class="boil"');
+}
+// ---------- 4. La lupa ----------
+function e4() {
+  let s = papel + mancha(700, 480, 620, 360, "#dfe6ea", 0.6) + mancha(1500, 700, 360, 280, "#f2d7d0", 0.5) + piso(900);
+  let hoja = P("M250 70 L1090 40 L1120 930 L300 960 Z", { f: "#fffdf6" }) + P("M262 84 L1080 56", { w: 2, o: 0.3 }) + TX(670, 160, "LIBRO DE CUENTAS", { t: 74, g: 2.2, x: 'transform="rotate(-2 670 160)"' }) + P("M400 196 C600 180 800 178 960 172", { w: 6 });
+  const filas = [["Lunes", "898 carros"], ["Martes", "903 carros"], ["Miércoles", "911 carros"], ["Jueves", "900 carros"]]; filas.forEach((f, i) => { const y = 300 + i * 112; hoja += TX(380, y, f[0], { t: 60, a: "start", g: 1 }) + TX(960, y, f[1], { t: 64, a: "end", g: 1.2, c: i === 3 ? INK : INK }) + P(`M360 ${y + 26} h640`, { w: 2.5, o: 0.4 }); });
+  let d = G("hoja", hoja, 'data-o="680 960"');
+  d += inspector("i4", { x: 1480, y: 1070, k: 1.36, ex: "sospecha", m: -1, izq: [[-190, -230], [-268, -250]], der: [[160, -220], [112, -150]] });
+  const lupa = P("M1010 690 L1130 760", { w: 40 }) + P("M1010 690 L1130 760", { w: 28, s: "#7a5433" }) + C(850, 580, 178, { f: "#eaf3f7", w: 26, s: "#8a8f96" }) + C(850, 580, 178, { w: 5 }) + C(850, 580, 163, { w: 4 }) + TX(850, 565, "900", { t: 150, c: ROJO, g: 4 }) + TX(850, 640, "carros", { t: 64, g: 1.4 }) + P("M736 500 C752 462 790 432 830 424", { s: "#ffffff", w: 14 });
+  d += G("lupa", lupa, 'data-o="1120 760"');
+  d += G("sello", P("M318 742 L876 690 L892 856 L334 908 Z", { s: ROJO, w: 14, f: "rgba(255,253,246,0.82)" }) + P("M336 758 L860 709 L873 840 L349 889 Z", { s: ROJO, w: 5 }) + `<text x="605" y="828" transform="rotate(-5.4 605 800)" font-size="82" text-anchor="middle" class="marc" style="fill:${ROJO}">NO CUADRA</text>`, 'data-o="605 800"');
+  return s + G("b4", d, 'class="boil"');
+}
+const main = document.getElementById("main");
+main.innerHTML = `<svg width="0" height="0" style="position:absolute"><defs>${FILTROS}${ACUA}</defs></svg>` + [e1, e2, e3, e4].map((f, i) => `<div class="esc" id="esc${i + 1}"><svg viewBox="0 0 1920 1080">${f()}</svg></div>`).join("") + `<svg style="position:absolute;inset:0;width:1920px;height:1080px;pointer-events:none"><rect width="1920" height="1080" filter="url(#grano)"/></svg>`;
+
+// ---------- Movimiento ----------
+document.querySelectorAll("[data-o]").forEach((e) => gsap.set(e, { svgOrigin: e.getAttribute("data-o") }));
+const tl = gsap.timeline({ paused: true });
+const cortes = [0, 3.8, 8.6, 12.8, 17];
+cortes.slice(0, 4).forEach((t, i) => { tl.set(`#esc${i + 1}`, { opacity: 1 }, t); if (i < 3) tl.set(`#esc${i + 1}`, { opacity: 0 }, cortes[i + 1]); });
+const traza = (sel, t, d = 0.5) => { tl.set(sel, { attr: { "stroke-dasharray": "1", "stroke-dashoffset": "1" } }, 0); tl.to(sel, { attr: { "stroke-dashoffset": 0 }, duration: d, ease: "power1.inOut" }, t); };
+const pop = (sel, t) => { tl.fromTo(sel, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2)" }, t); };
+const hablar = (id, t, d) => { for (let k = 0; k < d / 0.5; k++) tl.to(`#${id}-cab`, { rotation: k % 2 ? 2.5 : -2.5, duration: 0.5, ease: "sine.inOut" }, t + k * 0.5); tl.fromTo(`#${id}`, { scaleY: 1 }, { scaleY: 1.015, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: Math.max(1, Math.round(d / 0.6) - 1) }, t); };
+// 1
+tl.fromTo("#maleta", { scaleY: 0.92, scaleX: 1.04 }, { scaleY: 1, scaleX: 1, duration: 0.7, ease: "elastic.out(1,0.5)" }, 0);
+tl.fromTo("#i1", { y: 60, scaleY: 0.94 }, { y: 0, scaleY: 1, duration: 0.5, ease: "back.out(3)" }, 0.05);
+tl.fromTo("#i1-bi", { rotation: 30 }, { rotation: 0, duration: 0.4, ease: "back.out(2)" }, 0.15); tl.fromTo("#i1-bd", { rotation: -30 }, { rotation: 0, duration: 0.4, ease: "back.out(2)" }, 0.15);
+tl.to("#i1-bi", { rotation: -8, duration: 0.18, yoyo: true, repeat: 15, ease: "sine.inOut" }, 0.8); tl.to("#i1-bd", { rotation: 8, duration: 0.18, yoyo: true, repeat: 15, ease: "sine.inOut" }, 0.8);
+hablar("i1", 0.7, 3);
+pop("#g1", 0.55); tl.fromTo("#chis", { opacity: 0 }, { opacity: 1, duration: 0.15, repeat: 11, yoyo: true }, 0.4);
+document.querySelectorAll(".vuela").forEach((v, i) => { tl.fromTo(v, { y: 120, x: 0, opacity: 0, rotation: 0 }, { y: -320 - h(i) * 240, x: -90 + h(i + 5) * 180, opacity: 1, rotation: -60 + h(i + 2) * 120, duration: 2.6 + h(i), ease: "power2.out" }, 0.2 + i * 0.16); });
+// 2
+const T2 = 3.8; traza("#esc2 .traza", T2 + 0.4, 0.5); tl.set("#ic1,#ic2,#ic3", { opacity: 0 }, 0);
+gsap.utils.toArray("#esc2 .traza").forEach((p, i) => { tl.set(p, { attr: { "stroke-dasharray": "1", "stroke-dashoffset": "1" } }, 0); });
+tl.killTweensOf("#esc2 .traza");
+gsap.utils.toArray("#esc2 .traza").forEach((p, i) => { tl.fromTo(p, { attr: { "stroke-dashoffset": 1 } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.45, ease: "power1.inOut" }, T2 + [0.3, 1.7, 2.9][i]); });
+pop("#ic1", T2 + 0.9); pop("#ic2", T2 + 2.0); pop("#ic3", T2 + 3.2);
+hablar("i2", T2, 4.6); tl.to("#i2-bd", { rotation: -6, duration: 0.3, yoyo: true, repeat: 13, ease: "sine.inOut" }, T2 + 0.3); tl.fromTo("#i2", { x: -40 }, { x: 0, duration: 0.4, ease: "back.out(2)" }, T2);
+// 3
+const T3 = 8.6; tl.fromTo("#cam", { scale: 1, x: 0, y: 0 }, { scale: 2.3, x: 900 - window.__foco[0], y: 620 - window.__foco[1], duration: 2.0, ease: "power2.inOut" }, T3 + 0.4);
+pop("#letrero", T3 + 1.2); gsap.utils.toArray("#esc3 .traza").forEach((p) => { tl.fromTo(p, { attr: { "stroke-dasharray": "1", "stroke-dashoffset": 1 } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.6, ease: "power1.inOut" }, T3 + 2.3); tl.set(p, { attr: { "stroke-dasharray": "1", "stroke-dashoffset": 1 } }, 0); }); pop("#d3", T3 + 2.7);
+// 4
+const T4 = 12.8; tl.fromTo("#hoja", { y: 900, rotation: 8 }, { y: 0, rotation: 0, duration: 0.5, ease: "back.out(1.4)" }, T4); tl.fromTo("#i4", { x: 260 }, { x: 0, duration: 0.5, ease: "back.out(1.6)" }, T4 + 0.1);
+tl.fromTo("#lupa", { x: 260, y: -260, rotation: 20 }, { x: 0, y: 0, rotation: 0, duration: 0.9, ease: "power2.inOut" }, T4 + 0.5); tl.to("#lupa", { x: -10, y: 8, duration: 0.9, yoyo: true, repeat: 2, ease: "sine.inOut" }, T4 + 1.5); hablar("i4", T4 + 0.6, 3.4);
+tl.fromTo("#sello", { scale: 3, opacity: 0, rotation: 10 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.28, ease: "power3.in" }, T4 + 2.1); tl.fromTo("#b4", { y: 10 }, { y: 0, duration: 0.4, ease: "elastic.out(1,0.3)" }, T4 + 2.38);
+// El trazo tiembla seis veces por segundo.
+const boil = document.querySelectorAll(".boil"); const pinta = () => { const f = Math.floor(tl.time() * 6 + 0.001) % 3; boil.forEach((b) => b.setAttribute("filter", `url(#t${f})`)); }; tl.eventCallback("onUpdate", pinta); pinta();
+tl.to({}, { duration: 0.01 }, 16.99);
+window.__timelines = window.__timelines || {}; window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
