@@ -278,28 +278,336 @@
       "frases": [
         {
           "id": "f1",
-          "texto": "Cien personas dejaron su abrigo en un guardarropa. Cuando volvieron por ellos, solo había sesenta abrigos."
+          "escena": "c0-e01",
+          "texto": "Cien personas dejaron su abrigo en un guardarropa. Cuando volvieron por ellos, solo había sesenta abrigos.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c0-e02"
+            }
+          ]
         },
         {
           "id": "f2",
-          "texto": "Los otros cuarenta estaban alquilados, y nadie había avisado. No cuadra."
+          "escena": "c0-e03",
+          "texto": "Los otros cuarenta estaban alquilados, y nadie había avisado. No cuadra.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c0-e04"
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "Cambia los abrigos por criptomonedas y el guardarropa por una bolsa de cripto, y tienes el caso FTX."
+          "escena": "c0-e05",
+          "texto": "Cambia los abrigos por criptomonedas y el guardarropa por una bolsa de cripto, y tienes el caso FTX.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c0-e06"
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "En el juicio, un perito contable dijo que más de once mil millones de dólares de los clientes tenían que estar guardados, y solo se ubicaron unos dos mil trescientos."
+          "escena": "c0-e07",
+          "texto": "En el juicio, un perito contable dijo que más de once mil millones de dólares de los clientes tenían que estar guardados, y solo se ubicaron unos dos mil trescientos.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c0-e08"
+            },
+            {
+              "palabra": 22,
+              "escena": "c0-e09"
+            }
+          ]
         },
         {
           "id": "f5",
+          "escena": "c0-e10",
           "texto": "Al final vas a reconocer esta trampa en cualquier lugar que guarde plata ajena. Pero antes, una pregunta: ¿cómo se destapó el hueco? La respuesta llega casi al final.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c0-e11"
+            },
+            {
+              "palabra": 14,
+              "escena": "c0-e12"
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         }
       ],
-      "escenas": {},
+      "escenas": {
+        "c0-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 420,
+                "cara": "habla",
+                "brazos": "lleva",
+                "lleva": "abrigo"
+              },
+              {
+                "q": "muchacha",
+                "pos": 960,
+                "seg": 0.3,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "abrigo"
+              },
+              {
+                "q": "joven",
+                "pos": 1520,
+                "seg": 0.6,
+                "cara": "habla",
+                "brazos": "lleva",
+                "lleva": "abrigo"
+              }
+            ],
+            "rotulo": {
+              "t": "CIEN ABRIGOS",
+              "palabra": "abrigo"
+            }
+          }
+        },
+        "c0-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "abrigo",
+            "n": 60,
+            "desde": 20,
+            "rotulo": {
+              "t": "SOLO 60 ABRIGOS",
+              "palabra": "sesenta"
+            }
+          }
+        },
+        "c0-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "ESTÁN",
+              "dibujo": "abrigo",
+              "t": "60 abrigos",
+              "color": "verde",
+              "seg": 0.1,
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "FALTAN",
+              "dibujo": "abrigo",
+              "t": "40 alquilados",
+              "color": "rojo",
+              "palabra": "cuarenta",
+              "marca": "equis"
+            }
+          }
+        },
+        "c0-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "enojo",
+                "brazos": "susto"
+              },
+              {
+                "q": "joven",
+                "pos": 1400,
+                "seg": 0.3,
+                "cara": "sorpresa"
+              }
+            ],
+            "globo": {
+              "t": "¿Y mi abrigo?",
+              "de": 0,
+              "palabra": "nadie"
+            },
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra",
+              "tam": 1.5,
+              "y": 850
+            },
+            "letrero": "GUARDARROPA",
+            "estante": [
+              "abrigo",
+              "abrigo",
+              "abrigo"
+            ]
+          }
+        },
+        "c0-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Un cambio",
+            "pasos": [
+              {
+                "dibujo": "abrigo",
+                "t": "Abrigos",
+                "palabra": "abrigos"
+              },
+              {
+                "dibujo": "moneda",
+                "t": "Criptomonedas",
+                "palabra": "criptomonedas"
+              }
+            ]
+          }
+        },
+        "c0-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 420,
+                "cara": "listo",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "banco",
+                "pos": 1250,
+                "palabra": "bolsa"
+              },
+              {
+                "q": "celular",
+                "pos": 1650,
+                "palabra": "cripto",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "FTX",
+              "palabra": "FTX"
+            }
+          }
+        },
+        "c0-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "contador",
+                "pos": 430,
+                "cara": "habla",
+                "brazos": "senala_der",
+                "seg": 0.3
+              }
+            ],
+            "rotulo": {
+              "t": "EL JUICIO",
+              "palabra": "juicio",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c0-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Debían estar guardados:",
+            "valor": "11.000",
+            "unidad": "millones de dólares",
+            "nota": "Según un perito",
+            "palabra": "once",
+            "dibujo": "caja_fuerte"
+          }
+        },
+        "c0-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Solo se ubicaron:",
+            "valor": "2.300",
+            "unidad": "millones de dólares",
+            "nota": "Según un perito",
+            "palabra": "dos",
+            "dibujo": "lupa",
+            "color": "rojo"
+          }
+        },
+        "c0-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "alerta",
+                "pos": 1400,
+                "palabra": "trampa"
+              }
+            ],
+            "rotulo": {
+              "t": "UNA TRAMPA",
+              "palabra": "trampa"
+            }
+          }
+        },
+        "c0-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": [
+              "casa",
+              "banco",
+              "tienda",
+              "caja_fuerte"
+            ],
+            "n": 12,
+            "desde": 2,
+            "rotulo": {
+              "t": "PLATA AJENA",
+              "palabra": "ajena"
+            }
+          }
+        },
+        "c0-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Pregunta",
+            "t": "¿Cómo se destapó el hueco?",
+            "cuenta": true,
+            "cara": "listo",
+            "dibujo": "lupa"
+          }
+        }
+      },
       "tarjeta": false
     },
     {
@@ -308,45 +616,127 @@
       "frases": [
         {
           "id": "f6",
+          "escena": "c1-e01",
           "texto": "Adivina antes de que lo diga: cien clientes dejan cien monedas en una caja. El dueño presta cuarenta a su propia empresa, y esa empresa las pierde. ¿Cuántas monedas quedan en la caja?",
+          "cortes": [
+            {
+              "palabra": 14,
+              "escena": "c1-e02"
+            },
+            {
+              "palabra": 27,
+              "escena": "c1-e03"
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f7",
-          "texto": "Sesenta. Pero en la pantalla de cada cliente sigue diciendo: cien."
+          "escena": "c1-e04",
+          "texto": "Sesenta. Pero en la pantalla de cada cliente sigue diciendo: cien.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c1-e05"
+            }
+          ]
         },
         {
           "id": "f8",
-          "texto": "Mientras nadie pida su plata, no pasa nada. Entra gente nueva, salen unos pocos, y la caja alcanza."
+          "escena": "c1-e06",
+          "texto": "Mientras nadie pida su plata, no pasa nada. Entra gente nueva, salen unos pocos, y la caja alcanza.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c1-e07"
+            }
+          ]
         },
         {
           "id": "f9",
-          "texto": "Hasta el viernes. Ese viernes llegan los cien al mismo tiempo. Los primeros sesenta sacan todo y se van felices."
+          "escena": "c1-e08",
+          "texto": "Hasta el viernes. Ese viernes llegan los cien al mismo tiempo. Los primeros sesenta sacan todo y se van felices.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c1-e09"
+            }
+          ]
         },
         {
           "id": "f10",
-          "texto": "Los otros cuarenta se encuentran con un letrero: «Estamos con problemas técnicos»."
+          "escena": "c1-e10",
+          "texto": "Los otros cuarenta se encuentran con un letrero: «Estamos con problemas técnicos».",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c1-e11"
+            }
+          ]
         },
         {
           "id": "f11",
-          "texto": "Eso se llama una estampida. Y no hace falta que alguien robe ese día: el hueco ya estaba ahí, y la estampida solo lo enseña."
+          "escena": "c1-e12",
+          "texto": "Eso se llama una estampida. Y no hace falta que alguien robe ese día: el hueco ya estaba ahí, y la estampida solo lo enseña.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c1-e13"
+            },
+            {
+              "palabra": 14,
+              "escena": "c1-e14"
+            }
+          ]
         },
         {
           "id": "f12",
-          "texto": "Una bolsa de cripto funciona como una casa de cambio por internet: tú dejas tus monedas digitales, y ella te las guarda, como un guardarropa. Tu abrigo no es del guardarropa."
+          "escena": "c1-e15",
+          "texto": "Una bolsa de cripto funciona como una casa de cambio por internet: tú dejas tus monedas digitales, y ella te las guarda, como un guardarropa. Tu abrigo no es del guardarropa.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c1-e16"
+            },
+            {
+              "palabra": 22,
+              "escena": "c1-e17"
+            }
+          ]
         },
         {
           "id": "f13",
-          "texto": "En el barrio pasa igual con una natillera. Cada vecina pone su cuota, la tesorera le presta una parte a su primo para un negocio, y en diciembre toca repartir."
+          "escena": "c1-e18",
+          "texto": "En el barrio pasa igual con una natillera. Cada vecina pone su cuota, la tesorera le presta una parte a su primo para un negocio, y en diciembre toca repartir.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c1-e19"
+            }
+          ]
         },
         {
           "id": "f14",
-          "texto": "La plata de diciembre no está. Nadie en la natillera es mala gente, pero sesenta no alcanzan para cien."
+          "escena": "c1-e20",
+          "texto": "La plata de diciembre no está. Nadie en la natillera es mala gente, pero sesenta no alcanzan para cien.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c1-e21"
+            }
+          ]
         },
         {
           "id": "f15",
-          "texto": "Esa es la prueba del Inspector: no pregunta cuánta plata hay, sino si alcanza para todos los que pueden pedirla."
+          "escena": "c1-e22",
+          "texto": "Esa es la prueba del Inspector: no pregunta cuánta plata hay, sino si alcanza para todos los que pueden pedirla.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c1-e23"
+            }
+          ]
         }
       ],
       "escenas": {
@@ -355,7 +745,539 @@
           "datos": {
             "tipo": "titulo",
             "numero": "Capítulo 1",
-            "t": "La cuenta del viernes"
+            "t": "La cuenta del viernes",
+            "dibujo": "calendario"
+          }
+        },
+        "c1-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 400,
+                "cara": "listo",
+                "brazos": "abre"
+              },
+              {
+                "q": "senora",
+                "pos": 900,
+                "palabra": "clientes",
+                "cara": "neutral"
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1500,
+                "palabra": "caja",
+                "tam": 0.8
+              }
+            ],
+            "globo": {
+              "t": "Adivina",
+              "de": 0,
+              "palabra": "Adivina"
+            },
+            "vuelan": {
+              "q": "moneda",
+              "de": 2,
+              "palabra": "monedas"
+            }
+          }
+        },
+        "c1-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "caja_fuerte",
+                "pos": 520
+              },
+              {
+                "q": "edificio",
+                "pos": 1400,
+                "palabra": "empresa",
+                "tam": 0.9
+              },
+              {
+                "q": "grafica_baja",
+                "pos": 960,
+                "palabra": "pierde",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "PRESTA 40",
+              "palabra": "cuarenta"
+            },
+            "vuelan": {
+              "q": "moneda",
+              "de": 0,
+              "palabra": "presta"
+            }
+          }
+        },
+        "c1-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Adivina",
+            "t": "¿Cuántas monedas quedan?",
+            "cuenta": true,
+            "cara": "listo",
+            "dibujo": "caja_fuerte"
+          }
+        },
+        "c1-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Quedan en la caja:",
+            "valor": "60",
+            "unidad": "monedas",
+            "palabra": "Sesenta",
+            "dibujo": "caja_fuerte",
+            "color": "rojo"
+          }
+        },
+        "c1-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "celular",
+            "titulo": "Su pantalla",
+            "renglones": [
+              [
+                "",
+                "Saldo: 100 monedas"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "cien"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c1-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "risa",
+                "brazos": "normal"
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1350,
+                "seg": 0.3
+              }
+            ],
+            "globo": {
+              "t": "Todo tranquilo",
+              "de": 0,
+              "palabra": "nada"
+            }
+          }
+        },
+        "c1-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": [
+              "persona",
+              "moneda"
+            ],
+            "n": 36,
+            "desde": 4,
+            "rotulo": {
+              "t": "ENTRA MÁS DE LO QUE SALE",
+              "palabra": "Entra"
+            }
+          }
+        },
+        "c1-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Viernes",
+            "globo": {
+              "t": "¡Llegan los cien!",
+              "palabra": "llegan"
+            },
+            "cara": "sorpresa"
+          }
+        },
+        "c1-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "muchacha",
+                "pos": 420,
+                "cara": "risa",
+                "brazos": "arriba"
+              },
+              {
+                "q": "joven",
+                "pos": 960,
+                "seg": 0.3,
+                "cara": "risa",
+                "brazos": "lleva",
+                "lleva": "moneda"
+              },
+              {
+                "q": "senora",
+                "pos": 1500,
+                "seg": 0.6,
+                "cara": "risa"
+              }
+            ],
+            "rotulo": {
+              "t": "SALEN 60 FELICES",
+              "palabra": "sesenta"
+            }
+          }
+        },
+        "c1-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 30,
+            "desde": 4,
+            "rotulo": {
+              "t": "LOS OTROS 40",
+              "palabra": "cuarenta"
+            }
+          }
+        },
+        "c1-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "miedo",
+                "brazos": "susto"
+              },
+              {
+                "q": "candado",
+                "pos": 1350,
+                "palabra": "letrero",
+                "entra": "cae"
+              }
+            ],
+            "letrero": "CERRADO"
+          }
+        },
+        "c1-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "sorpresa",
+            "t": "Esto es una estampida",
+            "palabra": "estampida"
+          }
+        },
+        "c1-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "maleta",
+                "pos": 560
+              },
+              {
+                "q": "equis",
+                "pos": 560,
+                "palabra": "robe",
+                "tam": 0.9
+              },
+              {
+                "q": "calendario",
+                "pos": 1350,
+                "palabra": "día",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "SIN ROBO ESE DÍA",
+              "palabra": "falta"
+            }
+          }
+        },
+        "c1-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "ANTES",
+              "dibujo": "caja_fuerte",
+              "t": "Ya había un hueco",
+              "color": "rojo",
+              "palabra": "hueco"
+            },
+            "der": {
+              "titulo": "ESTAMPIDA",
+              "dibujo": "gente",
+              "t": "Solo lo enseña",
+              "color": "verde",
+              "palabra": "enseña"
+            }
+          }
+        },
+        "c1-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "computador",
+                "pos": 520,
+                "hace": "late"
+              },
+              {
+                "q": "moneda",
+                "pos": 960,
+                "palabra": "cripto",
+                "tam": 0.8
+              },
+              {
+                "q": "mundo",
+                "pos": 1400,
+                "palabra": "internet",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "CASA DE CAMBIO",
+              "palabra": "casa"
+            }
+          }
+        },
+        "c1-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Así funciona",
+            "pasos": [
+              {
+                "dibujo": "celular",
+                "t": "Tus monedas",
+                "palabra": "monedas"
+              },
+              {
+                "dibujo": "banco",
+                "t": "La bolsa",
+                "palabra": "guarda"
+              }
+            ]
+          }
+        },
+        "c1-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "ABRIGO",
+              "dibujo": "abrigo",
+              "t": "Es tuyo",
+              "color": "verde",
+              "palabra": "abrigo",
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "GUARDARROPA",
+              "dibujo": "banco",
+              "t": "Solo lo guarda",
+              "color": "rojo",
+              "seg": 1.8,
+              "marca": "equis"
+            }
+          }
+        },
+        "c1-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "alcancia",
+                "pos": 960,
+                "hace": "late"
+              },
+              {
+                "q": "senora",
+                "pos": 420,
+                "palabra": "vecina",
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "moneda"
+              },
+              {
+                "q": "muchacha",
+                "pos": 1500,
+                "palabra": "cuota",
+                "cara": "listo"
+              }
+            ],
+            "rotulo": {
+              "t": "LA NATILLERA",
+              "palabra": "natillera"
+            }
+          }
+        },
+        "c1-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "duena",
+                "pos": 420,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "moneda"
+              },
+              {
+                "q": "empleado",
+                "pos": 960,
+                "palabra": "primo",
+                "cara": "codicia"
+              },
+              {
+                "q": "calendario",
+                "pos": 1500,
+                "palabra": "diciembre",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "PRESTA UNA PARTE",
+              "palabra": "parte"
+            }
+          }
+        },
+        "c1-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "La natillera",
+            "renglones": [
+              [
+                "Cuota de cada vecina",
+                "puesta"
+              ],
+              [
+                "Plata de diciembre",
+                "no está",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "seg": 0.2
+              },
+              {
+                "palabra": "no"
+              }
+            ],
+            "cara": "sorpresa"
+          }
+        },
+        "c1-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LA GENTE",
+              "dibujo": "gente",
+              "t": "No es mala gente",
+              "color": "verde",
+              "palabra": "natillera",
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "LA CUENTA",
+              "dibujo": "calculadora",
+              "t": "60 no alcanzan para 100",
+              "color": "rojo",
+              "palabra": "sesenta",
+              "marca": "equis"
+            }
+          }
+        },
+        "c1-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "La prueba del Inspector",
+            "pasos": [
+              {
+                "dibujo": "lupa",
+                "t": "La prueba",
+                "palabra": "prueba"
+              },
+              {
+                "dibujo": "billetes",
+                "t": "¿Cuánta plata hay?",
+                "palabra": "cuánta",
+                "marca": "equis"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c1-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "balanza",
+                "pos": 520,
+                "hace": "late"
+              },
+              {
+                "q": "gente",
+                "pos": 1400,
+                "palabra": "pueden",
+                "tam": 0.9
+              },
+              {
+                "q": "chulo",
+                "pos": 960,
+                "palabra": "alcanza",
+                "tam": 0.7
+              }
+            ],
+            "rotulo": {
+              "t": "¿ALCANZA PARA TODOS?",
+              "palabra": "todos"
+            }
           }
         }
       },
@@ -367,39 +1289,98 @@
       "frases": [
         {
           "id": "f16",
-          "texto": "Una moneda de un cliente entra a una bolsa de cripto. Síguela, porque ahí está el truco."
+          "escena": "c2-e01",
+          "texto": "Una moneda de un cliente entra a una bolsa de cripto. Síguela, porque ahí está el truco.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c2-e02"
+            }
+          ]
         },
         {
           "id": "f17",
-          "texto": "Primera parada: el cliente deposita. En su pantalla aparece un número: su saldo."
+          "escena": "c2-e03",
+          "texto": "Primera parada: el cliente deposita. En su pantalla aparece un número: su saldo.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c2-e04"
+            }
+          ]
         },
         {
           "id": "f18",
-          "texto": "Esa plata debería quedarse quieta, guardada, solo para él. Es su abrigo en el guardarropa."
+          "escena": "c2-e05",
+          "texto": "Esa plata debería quedarse quieta, guardada, solo para él. Es su abrigo en el guardarropa.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c2-e06"
+            }
+          ]
         },
         {
           "id": "f19",
-          "texto": "Segunda parada: el dueño tiene otra empresa, Alameda, que invierte en criptomonedas. Y esa empresa también es suya."
+          "escena": "c2-e07",
+          "texto": "Segunda parada: el dueño tiene otra empresa, Alameda, que invierte en criptomonedas. Y esa empresa también es suya.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c2-e08"
+            }
+          ]
         },
         {
           "id": "f20",
-          "texto": "Tercera parada: la plata de los clientes sale de FTX y entra a Alameda. El saldo del cliente sigue en la pantalla, pero la plata ya está en otro bolsillo."
+          "escena": "c2-e09",
+          "texto": "Tercera parada: la plata de los clientes sale de FTX y entra a Alameda. El saldo del cliente sigue en la pantalla, pero la plata ya está en otro bolsillo.",
+          "cortes": [
+            {
+              "palabra": 14,
+              "escena": "c2-e10"
+            },
+            {
+              "palabra": 25,
+              "escena": "c2-e11"
+            }
+          ]
         },
         {
           "id": "f21",
-          "texto": "Cuarta parada: según lo que decidió el jurado, esa plata se usó para invertir, para donaciones políticas, para gastos personales y para pagar deudas de Alameda."
+          "escena": "c2-e12",
+          "texto": "Cuarta parada: según lo que decidió el jurado, esa plata se usó para invertir, para donaciones políticas, para gastos personales y para pagar deudas de Alameda.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c2-e13"
+            },
+            {
+              "palabra": 17,
+              "escena": "c2-e14"
+            }
+          ]
         },
         {
           "id": "f22",
+          "escena": "c2-e15",
           "texto": "Mira lo que pasó: tu abrigo salió a pasear, y nadie te lo contó."
         },
         {
           "id": "f23",
+          "escena": "c2-e16",
           "texto": "Una bolsa que gasta la plata que debía guardar. No cuadra."
         },
         {
           "id": "f24",
-          "texto": "Ojo: esto no habla bien ni mal de las criptomonedas. Habla de una regla muy vieja: la plata ajena no se usa sin permiso."
+          "escena": "c2-e17",
+          "texto": "Ojo: esto no habla bien ni mal de las criptomonedas. Habla de una regla muy vieja: la plata ajena no se usa sin permiso.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c2-e18"
+            }
+          ]
         }
       ],
       "escenas": {
@@ -408,7 +1389,449 @@
           "datos": {
             "tipo": "titulo",
             "numero": "Capítulo 2",
-            "t": "La moneda que viajó"
+            "t": "La moneda que viajó",
+            "dibujo": "moneda"
+          }
+        },
+        "c2-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "muchacha",
+                "pos": 420,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "moneda"
+              },
+              {
+                "q": "banco",
+                "pos": 1450,
+                "palabra": "bolsa"
+              }
+            ],
+            "rotulo": {
+              "t": "UNA MONEDA",
+              "palabra": "moneda"
+            },
+            "vuelan": {
+              "q": "moneda",
+              "de": 1,
+              "palabra": "entra"
+            }
+          }
+        },
+        "c2-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "listo",
+            "brazos": "senala_der",
+            "t": "Sigue la moneda",
+            "palabra": "Síguela"
+          }
+        },
+        "c2-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "muchacha",
+                "pos": 420,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "moneda"
+              },
+              {
+                "q": "banco",
+                "pos": 1400,
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "PARADA 1",
+              "palabra": "Primera"
+            },
+            "vuelan": {
+              "q": "moneda",
+              "de": 1,
+              "palabra": "deposita"
+            }
+          }
+        },
+        "c2-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "celular",
+            "titulo": "Su pantalla",
+            "renglones": [
+              [
+                "",
+                "Saldo: 1 moneda"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "saldo"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c2-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "moneda",
+                "pos": 560,
+                "hace": "quieto",
+                "tam": 1.1
+              },
+              {
+                "q": "candado",
+                "pos": 1350,
+                "palabra": "guardada",
+                "tam": 0.9
+              },
+              {
+                "q": "muchacha",
+                "pos": 960,
+                "palabra": "quieta",
+                "cara": "listo"
+              }
+            ],
+            "rotulo": {
+              "t": "QUIETA Y GUARDADA",
+              "palabra": "quieta"
+            }
+          }
+        },
+        "c2-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "ABRIGO",
+              "dibujo": "abrigo",
+              "t": "Es del cliente",
+              "color": "verde",
+              "palabra": "abrigo",
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "GUARDARROPA",
+              "dibujo": "banco",
+              "t": "Solo lo guarda",
+              "color": "verde",
+              "seg": 1
+            }
+          }
+        },
+        "c2-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "abogado",
+                "pos": 420,
+                "cara": "neutral",
+                "brazos": "cadera"
+              },
+              {
+                "q": "banco",
+                "pos": 960,
+                "seg": 0.3,
+                "tam": 0.8
+              },
+              {
+                "q": "edificio",
+                "pos": 1500,
+                "palabra": "otra",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "PARADA 2",
+              "palabra": "Segunda"
+            }
+          }
+        },
+        "c2-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "Alameda",
+            "pasos": [
+              {
+                "dibujo": "edificio",
+                "t": "Otra empresa",
+                "palabra": "Alameda"
+              },
+              {
+                "dibujo": "grafica_real",
+                "t": "Invierte en cripto",
+                "palabra": "invierte"
+              },
+              {
+                "dibujo": "llave",
+                "t": "También es suya",
+                "palabra": "suya"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c2-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Parada 3",
+            "pasos": [
+              {
+                "dibujo": "banco",
+                "t": "FTX",
+                "palabra": "FTX"
+              },
+              {
+                "dibujo": "moneda",
+                "t": "La moneda",
+                "palabra": "sale"
+              },
+              {
+                "dibujo": "edificio",
+                "t": "Alameda",
+                "palabra": "Alameda"
+              }
+            ]
+          }
+        },
+        "c2-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "celular",
+            "titulo": "Su pantalla",
+            "renglones": [
+              [
+                "",
+                "Saldo: 1 moneda"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "saldo"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c2-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "muchacha",
+                "pos": 520,
+                "cara": "sorpresa",
+                "brazos": "susto"
+              },
+              {
+                "q": "edificio",
+                "pos": 1350,
+                "tam": 1
+              },
+              {
+                "q": "moneda",
+                "pos": 1350,
+                "palabra": "bolsillo",
+                "tam": 0.7,
+                "hace": "flota",
+                "arriba": true
+              }
+            ],
+            "rotulo": {
+              "t": "OTRO BOLSILLO",
+              "palabra": "otro"
+            }
+          }
+        },
+        "c2-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "gente",
+                "pos": 430,
+                "palabra": "jurado",
+                "tam": 0.8
+              },
+              {
+                "q": "moneda",
+                "pos": 1520,
+                "palabra": "decidió",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "PARADA 4",
+              "palabra": "Cuarta"
+            }
+          }
+        },
+        "c2-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "Según el jurado",
+            "pasos": [
+              {
+                "dibujo": "grafica_sube",
+                "t": "Invertir",
+                "palabra": "invertir"
+              },
+              {
+                "dibujo": "documento",
+                "t": "Donaciones políticas",
+                "palabra": "donaciones"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c2-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "PERSONALES",
+              "dibujo": "billetes",
+              "t": "Gastos personales",
+              "color": "rojo",
+              "palabra": "gastos"
+            },
+            "der": {
+              "titulo": "ALAMEDA",
+              "dibujo": "edificio",
+              "t": "Pagar sus deudas",
+              "color": "rojo",
+              "palabra": "deudas"
+            }
+          }
+        },
+        "c2-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "muchacha",
+                "pos": 520,
+                "cara": "miedo",
+                "brazos": "susto"
+              },
+              {
+                "q": "abrigo",
+                "pos": 1250,
+                "palabra": "abrigo",
+                "entra": "der",
+                "hace": "flota"
+              },
+              {
+                "q": "moneda",
+                "pos": 1700,
+                "palabra": "pasear",
+                "tam": 0.6
+              }
+            ],
+            "globo": {
+              "t": "Nadie te contó",
+              "de": 0,
+              "palabra": "nadie"
+            }
+          }
+        },
+        "c2-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 1
+              },
+              {
+                "q": "moneda",
+                "pos": 1350,
+                "palabra": "gasta",
+                "hace": "flota"
+              }
+            ],
+            "vuelan": {
+              "q": "moneda",
+              "de": 0,
+              "palabra": "plata"
+            },
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra",
+              "tam": 1.5,
+              "y": 880
+            }
+          }
+        },
+        "c2-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "habla",
+            "brazos": "abre",
+            "t": "Ni a favor ni en contra",
+            "palabra": "habla"
+          }
+        },
+        "c2-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "Una regla muy vieja",
+            "pasos": [
+              {
+                "dibujo": "billetes",
+                "t": "La plata ajena",
+                "palabra": "ajena"
+              },
+              {
+                "dibujo": "candado",
+                "t": "No se usa sin permiso",
+                "palabra": "usa"
+              }
+            ],
+            "cara": "habla"
           }
         }
       },
@@ -420,35 +1843,111 @@
       "frases": [
         {
           "id": "f25",
-          "texto": "A comienzos de dos mil veintidós, una bolsa de criptomonedas valía treinta y dos mil millones de dólares. Se llamaba FTX."
+          "escena": "c3-e01",
+          "texto": "A comienzos de dos mil veintidós, una bolsa de criptomonedas valía treinta y dos mil millones de dólares. Se llamaba FTX.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c3-e02"
+            }
+          ]
         },
         {
           "id": "f26",
-          "texto": "Su fundador, Sam Bankman-Fried, tenía treinta años. También había fundado Alameda, la empresa de inversión que ya conoces."
+          "escena": "c3-e03",
+          "texto": "Su fundador, Sam Bankman-Fried, tenía treinta años. También había fundado Alameda, la empresa de inversión que ya conoces.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c3-e04"
+            }
+          ]
         },
         {
           "id": "f27",
-          "texto": "Eran empresas vecinas: la bolsa guardaba la plata de los clientes, y Alameda invertía en criptomonedas."
+          "escena": "c3-e05",
+          "texto": "Eran empresas vecinas: la bolsa guardaba la plata de los clientes, y Alameda invertía en criptomonedas.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c3-e06"
+            }
+          ]
         },
         {
           "id": "f28",
-          "texto": "Ahora, la cuenta del juicio. Un perito contable explicó que, en junio de dos mil veintidós, más de once mil millones de dólares de clientes debían estar guardados, y solo se ubicaron unos dos mil trescientos."
+          "escena": "c3-e07",
+          "texto": "Ahora, la cuenta del juicio. Un perito contable explicó que, en junio de dos mil veintidós, más de once mil millones de dólares de clientes debían estar guardados, y solo se ubicaron unos dos mil trescientos.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c3-e08"
+            },
+            {
+              "palabra": 16,
+              "escena": "c3-e09"
+            },
+            {
+              "palabra": 28,
+              "escena": "c3-e10"
+            }
+          ]
         },
         {
           "id": "f29",
-          "texto": "Resta con el Inspector: faltaban unos nueve mil millones de dólares, y eso cinco meses antes de la quiebra."
+          "escena": "c3-e11",
+          "texto": "Resta con el Inspector: faltaban unos nueve mil millones de dólares, y eso cinco meses antes de la quiebra.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c3-e12"
+            }
+          ]
         },
         {
           "id": "f30",
-          "texto": "Después, el juez Lewis Kaplan calculó que los clientes perdieron unos ocho mil millones de dólares, y los inversionistas de la empresa, mil setecientos millones."
+          "escena": "c3-e13",
+          "texto": "Después, el juez Lewis Kaplan calculó que los clientes perdieron unos ocho mil millones de dólares, y los inversionistas de la empresa, mil setecientos millones.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c3-e14"
+            },
+            {
+              "palabra": 16,
+              "escena": "c3-e15"
+            }
+          ]
         },
         {
           "id": "f31",
-          "texto": "Las cifras cambian según quién cuenta y qué cuenta, y por eso aquí te digo de quién es cada una."
+          "escena": "c3-e16",
+          "texto": "Las cifras cambian según quién cuenta y qué cuenta, y por eso aquí te digo de quién es cada una.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c3-e17"
+            }
+          ]
         },
         {
           "id": "f32",
-          "texto": "El hombre que quedó a cargo de la quiebra, John Ray, le dijo al Congreso que era «malversación a la antigua». Es decir: usar plata ajena como si fuera propia."
+          "escena": "c3-e18",
+          "texto": "El hombre que quedó a cargo de la quiebra, John Ray, le dijo al Congreso que era «malversación a la antigua». Es decir: usar plata ajena como si fuera propia.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c3-e19"
+            },
+            {
+              "palabra": 17,
+              "escena": "c3-e20"
+            },
+            {
+              "palabra": 21,
+              "escena": "c3-e21"
+            }
+          ]
         }
       ],
       "escenas": {
@@ -457,7 +1956,432 @@
           "datos": {
             "tipo": "titulo",
             "numero": "Capítulo 3",
-            "t": "El hueco de FTX"
+            "t": "El hueco de FTX",
+            "dibujo": "banco"
+          }
+        },
+        "c3-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "2022",
+            "globo": {
+              "t": "Una bolsa de cripto",
+              "palabra": "bolsa"
+            },
+            "cara": "habla"
+          }
+        },
+        "c3-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "FTX valía:",
+            "valor": "32.000",
+            "unidad": "millones de dólares",
+            "palabra": "treinta",
+            "dibujo": "banco",
+            "color": "verde"
+          }
+        },
+        "c3-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "abogado",
+            "cara": "neutral",
+            "t": "Sam Bankman-Fried, fundador de FTX",
+            "palabra": "Sam"
+          }
+        },
+        "c3-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "edificio",
+                "pos": 520,
+                "tam": 1
+              },
+              {
+                "q": "abogado",
+                "pos": 1400,
+                "entra": "der",
+                "cara": "neutral",
+                "brazos": "cadera"
+              },
+              {
+                "q": "grafica_real",
+                "pos": 960,
+                "palabra": "inversión",
+                "tam": 0.7
+              }
+            ],
+            "rotulo": {
+              "t": "ALAMEDA",
+              "palabra": "Alameda"
+            }
+          }
+        },
+        "c3-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 420,
+                "tam": 0.9
+              },
+              {
+                "q": "edificio",
+                "pos": 1500,
+                "seg": 0.3,
+                "tam": 0.9
+              },
+              {
+                "q": "moneda",
+                "pos": 960,
+                "palabra": "plata",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "EMPRESAS VECINAS",
+              "palabra": "vecinas"
+            }
+          }
+        },
+        "c3-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LA BOLSA",
+              "dibujo": "banco",
+              "t": "Guardaba plata de clientes",
+              "color": "verde",
+              "palabra": "clientes"
+            },
+            "der": {
+              "titulo": "ALAMEDA",
+              "dibujo": "edificio",
+              "t": "Invertía en cripto",
+              "color": "rojo",
+              "palabra": "invertía"
+            }
+          }
+        },
+        "c3-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "contador",
+                "pos": 430,
+                "cara": "habla",
+                "brazos": "senala_der",
+                "seg": 0.3
+              }
+            ],
+            "rotulo": {
+              "t": "LA CUENTA DEL JUICIO",
+              "palabra": "cuenta",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c3-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Junio",
+            "quien": "contador",
+            "globo": {
+              "t": "Según un perito",
+              "palabra": "perito"
+            },
+            "cara": "habla"
+          }
+        },
+        "c3-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Debían estar guardados:",
+            "valor": "11.000",
+            "unidad": "millones de dólares",
+            "nota": "Según un perito",
+            "palabra": "once",
+            "dibujo": "caja_fuerte"
+          }
+        },
+        "c3-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Solo se ubicaron:",
+            "valor": "2.300",
+            "unidad": "millones de dólares",
+            "nota": "Según un perito",
+            "palabra": "unos",
+            "dibujo": "lupa",
+            "color": "rojo"
+          }
+        },
+        "c3-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "La resta",
+            "renglones": [
+              [
+                "Debían estar",
+                "11.000 millones"
+              ],
+              [
+                "Se ubicaron",
+                "2.300 millones"
+              ],
+              [
+                "Faltaban",
+                "unos 9.000 millones",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "seg": 0.3
+              },
+              {
+                "seg": 1
+              },
+              {
+                "palabra": "nueve"
+              }
+            ],
+            "cara": "listo"
+          }
+        },
+        "c3-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "calendario",
+                "pos": 1100,
+                "palabra": "meses",
+                "tam": 0.8
+              },
+              {
+                "q": "alerta",
+                "pos": 1600,
+                "palabra": "quiebra",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "5 MESES ANTES",
+              "palabra": "cinco"
+            }
+          }
+        },
+        "c3-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "calculadora",
+                "pos": 430,
+                "palabra": "calculó",
+                "tam": 0.9
+              },
+              {
+                "q": "gente",
+                "pos": 1520,
+                "palabra": "clientes",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "EL JUEZ KAPLAN",
+              "palabra": "Lewis",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c3-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Clientes, según el juez:",
+            "valor": "8.000",
+            "unidad": "millones de dólares",
+            "palabra": "ocho",
+            "dibujo": "gente",
+            "color": "rojo"
+          }
+        },
+        "c3-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "CLIENTES",
+              "dibujo": "gente",
+              "t": "Perdieron unos 8.000 millones",
+              "color": "rojo",
+              "seg": 0.1
+            },
+            "der": {
+              "titulo": "INVERSIONISTAS",
+              "dibujo": "persona",
+              "t": "Perdieron 1.700 millones",
+              "color": "rojo",
+              "palabra": "setecientos"
+            }
+          }
+        },
+        "c3-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "Las cifras cambian",
+            "pasos": [
+              {
+                "dibujo": "calculadora",
+                "t": "Según quién cuenta",
+                "palabra": "quién"
+              },
+              {
+                "dibujo": "lupa",
+                "t": "Y qué cuenta",
+                "palabra": "qué"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c3-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "habla",
+            "brazos": "senala_der",
+            "t": "Te digo de quién es cada una",
+            "palabra": "digo"
+          }
+        },
+        "c3-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 520,
+                "cara": "neutral",
+                "brazos": "normal"
+              },
+              {
+                "q": "documento",
+                "pos": 1400,
+                "palabra": "quiebra",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "CARGO DE LA QUIEBRA",
+              "palabra": "cargo"
+            }
+          }
+        },
+        "c3-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "edificio",
+                "pos": 1400,
+                "palabra": "Congreso",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "JOHN RAY",
+              "palabra": "John"
+            }
+          }
+        },
+        "c3-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "banquero",
+            "cara": "habla",
+            "t": "Malversación a la antigua",
+            "palabra": "malversación"
+          }
+        },
+        "c3-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LA PLATA",
+              "dibujo": "billetes",
+              "t": "Era de los clientes",
+              "color": "verde",
+              "palabra": "ajena",
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "EL USO",
+              "dibujo": "bolsa",
+              "t": "Gastada como propia",
+              "color": "rojo",
+              "palabra": "propia",
+              "marca": "equis"
+            }
           }
         }
       },
@@ -469,37 +2393,107 @@
       "frases": [
         {
           "id": "f33",
+          "escena": "c4-e01",
           "texto": "¿Mito o realidad? Si en tu pantalla dice que tienes cien, esos cien están guardados en una caja con tu nombre.",
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f34",
-          "texto": "Mito, al menos aquí. El saldo era un número. La plata de verdad estaba en otro lado."
+          "escena": "c4-e01",
+          "texto": "Mito, al menos aquí. El saldo era un número. La plata de verdad estaba en otro lado.",
+          "cortes": [
+            {
+              "palabra": 4,
+              "escena": "c4-e02"
+            }
+          ]
         },
         {
           "id": "f35",
-          "texto": "¿Y por qué nadie lo vio? Porque cada día entraban depósitos nuevos y salían retiros normales, y la caja parecía alcanzar."
+          "escena": "c4-e03",
+          "texto": "¿Y por qué nadie lo vio? Porque cada día entraban depósitos nuevos y salían retiros normales, y la caja parecía alcanzar.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c4-e04"
+            },
+            {
+              "palabra": 15,
+              "escena": "c4-e05"
+            }
+          ]
         },
         {
           "id": "f36",
-          "texto": "Además, el nuevo jefe de la quiebra dijo que nunca en su carrera había visto una falta tan completa de información financiera confiable."
+          "escena": "c4-e06",
+          "texto": "Además, el nuevo jefe de la quiebra dijo que nunca en su carrera había visto una falta tan completa de información financiera confiable.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c4-e07"
+            },
+            {
+              "palabra": 19,
+              "escena": "c4-e08"
+            }
+          ]
         },
         {
           "id": "f37",
-          "texto": "Sin papeles confiables, nadie puede hacer la cuenta. Y desde afuera, con una empresa valorada en treinta y dos mil millones, se veía éxito, no hueco."
+          "escena": "c4-e09",
+          "texto": "Sin papeles confiables, nadie puede hacer la cuenta. Y desde afuera, con una empresa valorada en treinta y dos mil millones, se veía éxito, no hueco.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c4-e10"
+            },
+            {
+              "palabra": 16,
+              "escena": "c4-e11"
+            }
+          ]
         },
         {
           "id": "f38",
-          "texto": "El Inspector sabe de un papel que siempre ayuda: el balance, la lista de lo que una empresa tiene y de lo que debe."
+          "escena": "c4-e12",
+          "texto": "El Inspector sabe de un papel que siempre ayuda: el balance, la lista de lo que una empresa tiene y de lo que debe.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c4-e13"
+            }
+          ]
         },
         {
           "id": "f39",
-          "texto": "Entonces, ¿quién pagó de verdad? El cliente: la persona que dejó sus monedas digitales y no pudo sacarlas."
+          "escena": "c4-e14",
+          "texto": "Entonces, ¿quién pagó de verdad? El cliente: la persona que dejó sus monedas digitales y no pudo sacarlas.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c4-e15"
+            },
+            {
+              "palabra": 10,
+              "escena": "c4-e16"
+            }
+          ]
         },
         {
           "id": "f40",
-          "texto": "Personas normales, con su celular y su saldo en la pantalla. Con la bolsa cerrada, esperaron casi dos años para saber cuánto iban a recuperar."
+          "escena": "c4-e17",
+          "texto": "Personas normales, con su celular y su saldo en la pantalla. Con la bolsa cerrada, esperaron casi dos años para saber cuánto iban a recuperar.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c4-e18"
+            },
+            {
+              "palabra": 16,
+              "escena": "c4-e19"
+            }
+          ]
         }
       ],
       "escenas": {
@@ -508,7 +2502,456 @@
           "datos": {
             "tipo": "titulo",
             "numero": "Capítulo 4",
-            "t": "Por qué nadie lo vio"
+            "t": "Por qué nadie lo vio",
+            "dibujo": "lupa"
+          }
+        },
+        "c4-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "¿Mito o realidad?",
+            "t": "Tu pantalla dice 100: ¿están guardados a tu nombre?",
+            "opciones": [
+              {
+                "t": "Mito",
+                "palabra": "Mito"
+              },
+              {
+                "t": "Realidad",
+                "palabra": "realidad"
+              }
+            ],
+            "correcta": 0,
+            "respuesta": {
+              "palabra": "aquí"
+            },
+            "cuenta": true,
+            "cara": "sospecha"
+          }
+        },
+        "c4-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "celular",
+                "pos": 520,
+                "tam": 1.1
+              },
+              {
+                "q": "edificio",
+                "pos": 1400,
+                "palabra": "otro",
+                "entra": "der",
+                "tam": 0.9
+              }
+            ],
+            "vuelan": {
+              "q": "moneda",
+              "de": 0,
+              "palabra": "plata"
+            },
+            "rotulo": {
+              "t": "SOLO UN NÚMERO",
+              "palabra": "número"
+            }
+          }
+        },
+        "c4-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "sospecha",
+            "brazos": "piensa",
+            "caras": [
+              {
+                "cara": "listo",
+                "palabra": "cada"
+              }
+            ],
+            "t": "¿Por qué nadie lo vio?",
+            "palabra": "nadie"
+          }
+        },
+        "c4-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "Entran",
+              "dibujo": "billetes",
+              "t": "Depósitos nuevos",
+              "color": "verde",
+              "palabra": "depósitos",
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "Salen",
+              "dibujo": "dolar",
+              "t": "Retiros normales",
+              "color": "verde",
+              "palabra": "retiros"
+            }
+          }
+        },
+        "c4-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "caja_fuerte",
+                "pos": 640,
+                "tam": 1.2
+              },
+              {
+                "q": "chulo",
+                "pos": 1350,
+                "palabra": "alcanzar",
+                "tam": 0.9
+              }
+            ],
+            "vuelan": {
+              "q": "billete",
+              "de": 0,
+              "palabra": "normales"
+            },
+            "rotulo": {
+              "t": "PARECÍA ALCANZAR",
+              "palabra": "parecía"
+            }
+          }
+        },
+        "c4-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 520,
+                "cara": "habla"
+              },
+              {
+                "q": "banco",
+                "pos": 1400,
+                "palabra": "quiebra",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "JEFE DE LA QUIEBRA",
+              "palabra": "jefe"
+            }
+          }
+        },
+        "c4-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "banquero",
+            "cara": "sorpresa",
+            "caras": [
+              {
+                "cara": "miedo",
+                "palabra": "completa"
+              }
+            ],
+            "t": "Una falta tan completa",
+            "palabra": "falta"
+          }
+        },
+        "c4-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "Información financiera",
+            "renglones": [
+              [
+                "Información",
+                "No confiable",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "confiable"
+              }
+            ],
+            "quien": "contador",
+            "cara": "miedo"
+          }
+        },
+        "c4-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "contador",
+                "pos": 520,
+                "cara": "miedo",
+                "brazos": "susto"
+              },
+              {
+                "q": "documento",
+                "pos": 1000,
+                "palabra": "papeles",
+                "tam": 0.9
+              },
+              {
+                "q": "equis",
+                "pos": 1450,
+                "palabra": "nadie",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "SIN PAPELES, SIN CUENTA",
+              "palabra": "cuenta"
+            }
+          }
+        },
+        "c4-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "muchacha",
+                "pos": 1000,
+                "cara": "listo",
+                "seg": 0.4
+              },
+              {
+                "q": "banco",
+                "pos": 1520,
+                "tam": 0.9,
+                "palabra": "empresa"
+              }
+            ],
+            "rotulo": {
+              "t": "DESDE AFUERA",
+              "palabra": "afuera"
+            }
+          }
+        },
+        "c4-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "valor": "32.000",
+            "unidad": "millones de dólares",
+            "antes": "Valorada en:",
+            "palabra": "treinta",
+            "dibujo": "banco",
+            "inspector": false,
+            "color": "verde",
+            "nota": "Éxito, no hueco"
+          }
+        },
+        "c4-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "abre"
+              },
+              {
+                "q": "documento",
+                "pos": 1400,
+                "palabra": "papel",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "UN PAPEL QUE AYUDA",
+              "palabra": "ayuda"
+            }
+          }
+        },
+        "c4-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "Balance",
+            "renglones": [
+              [
+                "Tiene",
+                "Activos"
+              ],
+              [
+                "Debe",
+                "Deudas",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "tiene"
+              },
+              {
+                "palabra": "debe"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c4-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "piensa"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1400,
+                "palabra": "quién",
+                "hace": "flota"
+              }
+            ],
+            "rotulo": {
+              "t": "¿QUIÉN PAGÓ?",
+              "palabra": "pagó"
+            }
+          }
+        },
+        "c4-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 30,
+            "desde": 3,
+            "rotulo": {
+              "t": "LOS CLIENTES",
+              "palabra": "cliente"
+            }
+          }
+        },
+        "c4-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "triste"
+              },
+              {
+                "q": "celular",
+                "pos": 1000,
+                "tam": 0.9,
+                "palabra": "monedas"
+              },
+              {
+                "q": "candado",
+                "pos": 1500,
+                "palabra": "sacarlas",
+                "entra": "cae"
+              }
+            ],
+            "vuelan": {
+              "q": "moneda",
+              "de": 1,
+              "palabra": "digitales"
+            },
+            "rotulo": {
+              "t": "MONEDAS ATRAPADAS",
+              "palabra": "pudo"
+            }
+          }
+        },
+        "c4-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "muchacha",
+            "cara": "neutral",
+            "caras": [
+              {
+                "cara": "sorpresa",
+                "palabra": "saldo"
+              }
+            ],
+            "t": "Personas normales, con celular",
+            "palabra": "normales"
+          }
+        },
+        "c4-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 560,
+                "tam": 1.1
+              },
+              {
+                "q": "candado",
+                "pos": 1300,
+                "palabra": "cerrada",
+                "entra": "cae"
+              }
+            ],
+            "rotulo": {
+              "t": "BOLSA CERRADA",
+              "palabra": "bolsa"
+            }
+          }
+        },
+        "c4-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 560,
+                "cara": "triste"
+              },
+              {
+                "q": "calendario",
+                "pos": 1300,
+                "palabra": "dos",
+                "tam": 1
+              }
+            ],
+            "rotulo": {
+              "t": "CASI DOS AÑOS",
+              "seg": 0.2
+            }
           }
         }
       },
@@ -520,61 +2963,203 @@
       "frases": [
         {
           "id": "f41",
-          "texto": "Un solo papel filtrado empezó a derrumbar una bolsa de treinta y dos mil millones de dólares. Era el balance de Alameda, publicado el dos de noviembre de dos mil veintidós."
+          "escena": "c5-e01",
+          "texto": "Un solo papel filtrado empezó a derrumbar una bolsa de treinta y dos mil millones de dólares. Era el balance de Alameda, publicado el dos de noviembre de dos mil veintidós.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c5-e02"
+            },
+            {
+              "palabra": 17,
+              "escena": "c5-e03"
+            },
+            {
+              "palabra": 24,
+              "escena": "c5-e04"
+            }
+          ]
         },
         {
           "id": "f42",
-          "texto": "De los catorce mil seiscientos millones de dólares que decía tener Alameda, unos cinco mil ochocientos estaban en una ficha llamada FTT."
+          "escena": "c5-e05",
+          "texto": "De los catorce mil seiscientos millones de dólares que decía tener Alameda, unos cinco mil ochocientos estaban en una ficha llamada FTT.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c5-e06"
+            },
+            {
+              "palabra": 16,
+              "escena": "c5-e07"
+            }
+          ]
         },
         {
           "id": "f43",
-          "texto": "Y FTT la había inventado la propia FTX. Es como si una tienda guardara, como tesoro, vales que ella misma imprimió."
+          "escena": "c5-e08",
+          "texto": "Y FTT la había inventado la propia FTX. Es como si una tienda guardara, como tesoro, vales que ella misma imprimió.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c5-e09"
+            },
+            {
+              "palabra": 16,
+              "escena": "c5-e10"
+            }
+          ]
         },
         {
           "id": "f44",
-          "texto": "El seis de noviembre, Binance, otra bolsa grande, anunció que vendería sus fichas FTT. Y muchos clientes empezaron a sacar su plata."
+          "escena": "c5-e11",
+          "texto": "El seis de noviembre, Binance, otra bolsa grande, anunció que vendería sus fichas FTT. Y muchos clientes empezaron a sacar su plata.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c5-e12"
+            },
+            {
+              "palabra": 14,
+              "escena": "c5-e13"
+            }
+          ]
         },
         {
           "id": "f45",
+          "escena": "c5-e14",
           "texto": "¿Cuánta plata sale de una bolsa en solo tres días? Según un mensaje del propio fundador a su equipo, fueron unos…",
           "interaccion": "revela-cifra",
           "pausa_despues": 2.5
         },
         {
           "id": "f46",
+          "escena": "c5-e15",
           "texto": "Seis mil millones de dólares."
         },
         {
           "id": "f47",
-          "texto": "El ocho de noviembre, la bolsa frenó los retiros. El once, FTX se declaró en quiebra, junto con Alameda y más de cien empresas del grupo."
+          "escena": "c5-e16",
+          "texto": "El ocho de noviembre, la bolsa frenó los retiros. El once, FTX se declaró en quiebra, junto con Alameda y más de cien empresas del grupo.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c5-e17"
+            },
+            {
+              "palabra": 16,
+              "escena": "c5-e18"
+            }
+          ]
         },
         {
           "id": "f48",
-          "texto": "Para el Inspector, una bolsa que debe guardar tu plata y no la tiene el día que la pides es el sello grande. NO CUADRA."
+          "escena": "c5-e19",
+          "texto": "Para el Inspector, una bolsa que debe guardar tu plata y no la tiene el día que la pides es el sello grande. NO CUADRA.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c5-e20"
+            },
+            {
+              "palabra": 19,
+              "escena": "c5-e21"
+            }
+          ]
         },
         {
           "id": "f49",
-          "texto": "Un jurado de Nueva York lo declaró culpable en noviembre de dos mil veintitrés, por siete cargos de fraude y conspiración."
+          "escena": "c5-e22",
+          "texto": "Un jurado de Nueva York lo declaró culpable en noviembre de dos mil veintitrés, por siete cargos de fraude y conspiración.",
+          "cortes": [
+            {
+              "palabra": 14,
+              "escena": "c5-e23"
+            }
+          ]
         },
         {
           "id": "f50",
-          "texto": "En marzo de dos mil veinticuatro, el juez Kaplan lo condenó a veinticinco años de prisión."
+          "escena": "c5-e24",
+          "texto": "En marzo de dos mil veinticuatro, el juez Kaplan lo condenó a veinticinco años de prisión.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c5-e25"
+            }
+          ]
         },
         {
           "id": "f51",
-          "texto": "En junio de dos mil veintiséis, un tribunal de apelaciones confirmó la condena. Su defensa pidió después a la Corte Suprema que revise el caso."
+          "escena": "c5-e26",
+          "texto": "En junio de dos mil veintiséis, un tribunal de apelaciones confirmó la condena. Su defensa pidió después a la Corte Suprema que revise el caso.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c5-e27"
+            },
+            {
+              "palabra": 13,
+              "escena": "c5-e28"
+            }
+          ]
         },
         {
           "id": "f52",
-          "texto": "Y hay un giro que sorprende: los clientes sí recuperaron plata. La quiebra reunió bienes por más de lo que se debía, y en octubre de dos mil veinticuatro un juez aprobó devolverle a casi todos alrededor del ciento diecinueve por ciento de su reclamo."
+          "escena": "c5-e29",
+          "texto": "Y hay un giro que sorprende: los clientes sí recuperaron plata. La quiebra reunió bienes por más de lo que se debía, y en octubre de dos mil veinticuatro un juez aprobó devolverle a casi todos alrededor del ciento diecinueve por ciento de su reclamo.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c5-e30"
+            },
+            {
+              "palabra": 11,
+              "escena": "c5-e31"
+            },
+            {
+              "palabra": 22,
+              "escena": "c5-e32"
+            },
+            {
+              "palabra": 31,
+              "escena": "c5-e33"
+            },
+            {
+              "palabra": 36,
+              "escena": "c5-e34"
+            }
+          ]
         },
         {
           "id": "f53",
-          "texto": "Pero con letra pequeña: ese porcentaje se calcula con los precios de noviembre de dos mil veintidós. Si las monedas subieron después, esa subida no entra en la cuenta."
+          "escena": "c5-e35",
+          "texto": "Pero con letra pequeña: ese porcentaje se calcula con los precios de noviembre de dos mil veintidós. Si las monedas subieron después, esa subida no entra en la cuenta.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c5-e36"
+            },
+            {
+              "palabra": 17,
+              "escena": "c5-e37"
+            }
+          ]
         },
         {
           "id": "f54",
-          "texto": "O sea: recibieron dólares, no sus monedas, y después de casi dos años. Recuperar la plata no borra el hueco, ni la espera."
+          "escena": "c5-e38",
+          "texto": "O sea: recibieron dólares, no sus monedas, y después de casi dos años. Recuperar la plata no borra el hueco, ni la espera.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c5-e39"
+            },
+            {
+              "palabra": 13,
+              "escena": "c5-e40"
+            }
+          ]
         }
       ],
       "escenas": {
@@ -583,7 +3168,917 @@
           "datos": {
             "tipo": "titulo",
             "numero": "Capítulo 5",
-            "t": "Lo que no cuadró"
+            "t": "Lo que no cuadró",
+            "dibujo": "documento"
+          }
+        },
+        "c5-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "documento",
+                "pos": 960,
+                "tam": 1.4,
+                "hace": "tiembla"
+              },
+              {
+                "q": "lupa",
+                "pos": 1500,
+                "tam": 0.8,
+                "palabra": "filtrado",
+                "entra": "der"
+              }
+            ],
+            "rotulo": {
+              "t": "UN SOLO PAPEL",
+              "seg": 0.1
+            }
+          }
+        },
+        "c5-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 960,
+                "tam": 1.2,
+                "hace": "tiembla"
+              },
+              {
+                "q": "grafica_baja",
+                "pos": 1500,
+                "palabra": "mil",
+                "tam": 0.9
+              },
+              {
+                "q": "billetes",
+                "pos": 420,
+                "palabra": "dólares",
+                "entra": "cae",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "FTX: 32.000 MILLONES",
+              "palabra": "treinta"
+            }
+          }
+        },
+        "c5-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "Balance de Alameda",
+            "renglones": [
+              [
+                "Quién",
+                "Alameda"
+              ],
+              [
+                "Publicado",
+                "2 nov 2022",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "Alameda"
+              },
+              {
+                "palabra": "publicado"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c5-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "calendario",
+                "pos": 560,
+                "tam": 1.3
+              },
+              {
+                "q": "edificio",
+                "pos": 1400,
+                "tam": 0.9,
+                "seg": 0.3
+              }
+            ],
+            "rotulo": {
+              "t": "2 NOVIEMBRE 2022",
+              "palabra": "noviembre"
+            }
+          }
+        },
+        "c5-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "valor": "14.600",
+            "unidad": "millones de dólares",
+            "antes": "Alameda decía tener:",
+            "palabra": "catorce",
+            "dibujo": "edificio",
+            "inspector": false
+          }
+        },
+        "c5-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "edificio",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "fajos",
+                "pos": 1400,
+                "palabra": "cinco",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "5.800 MILLONES",
+              "palabra": "cinco"
+            }
+          }
+        },
+        "c5-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "ficha",
+                "pos": 1000,
+                "tam": 1.6,
+                "hace": "late"
+              },
+              {
+                "q": "edificio",
+                "pos": 460,
+                "tam": 0.8,
+                "seg": 0.3
+              }
+            ],
+            "rotulo": {
+              "t": "FICHA FTT",
+              "palabra": "FTT"
+            }
+          }
+        },
+        "c5-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "De dónde sale",
+            "numeros": false,
+            "pasos": [
+              {
+                "dibujo": "ficha",
+                "t": "La ficha FTT",
+                "palabra": "FTT"
+              },
+              {
+                "dibujo": "imprenta",
+                "t": "La imprime",
+                "palabra": "inventado"
+              },
+              {
+                "dibujo": "banco",
+                "t": "La propia FTX",
+                "palabra": "FTX"
+              }
+            ]
+          }
+        },
+        "c5-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "cosas": [
+              {
+                "q": "tendero",
+                "pos": 520,
+                "cara": "risa"
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1450,
+                "palabra": "tesoro",
+                "tam": 1
+              }
+            ]
+          }
+        },
+        "c5-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "cosas": [
+              {
+                "q": "imprenta",
+                "pos": 520,
+                "tam": 1
+              },
+              {
+                "q": "recibo",
+                "pos": 1000,
+                "palabra": "vales",
+                "tam": 0.9
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1450,
+                "tam": 1,
+                "seg": 0.4
+              }
+            ],
+            "vuelan": {
+              "q": "recibo",
+              "de": 0,
+              "palabra": "imprimió"
+            },
+            "rotulo": {
+              "t": "SUS PROPIOS VALES",
+              "seg": 0.1
+            }
+          }
+        },
+        "c5-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Noviembre",
+            "tachar": 6,
+            "globo": {
+              "t": "Binance, otra bolsa",
+              "palabra": "Binance"
+            },
+            "cara": "habla"
+          }
+        },
+        "c5-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "edificio",
+                "pos": 520,
+                "tam": 1
+              },
+              {
+                "q": "ficha",
+                "pos": 1300,
+                "palabra": "fichas"
+              }
+            ],
+            "vuelan": {
+              "q": "ficha",
+              "de": 0,
+              "palabra": "vendería"
+            },
+            "rotulo": {
+              "t": "BINANCE VENDE FTT",
+              "palabra": "vendería"
+            }
+          }
+        },
+        "c5-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 30,
+            "desde": 2,
+            "rotulo": {
+              "t": "CLIENTES SACAN SU PLATA",
+              "palabra": "sacar"
+            }
+          }
+        },
+        "c5-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Adivina",
+            "t": "¿Cuánta plata sale en solo tres días?",
+            "cuenta": true,
+            "cara": "sospecha",
+            "dibujo": "banco"
+          }
+        },
+        "c5-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "valor": "6.000",
+            "unidad": "millones de dólares",
+            "antes": "En tres días:",
+            "palabra": "Seis",
+            "dibujo": "banco",
+            "inspector": false,
+            "vuelan": "billete"
+          }
+        },
+        "c5-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "calendario",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "banco",
+                "pos": 1400,
+                "palabra": "bolsa",
+                "tam": 1
+              },
+              {
+                "q": "candado",
+                "pos": 1400,
+                "palabra": "frenó",
+                "entra": "cae",
+                "tam": 0.6,
+                "y": 800
+              }
+            ],
+            "rotulo": {
+              "t": "RETIROS FRENADOS",
+              "palabra": "retiros"
+            }
+          }
+        },
+        "c5-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "Quiebra",
+            "renglones": [
+              [
+                "Quién",
+                "FTX y Alameda"
+              ],
+              [
+                "Estado",
+                "En quiebra",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "FTX"
+              },
+              {
+                "palabra": "quiebra"
+              }
+            ],
+            "cara": "sorpresa"
+          }
+        },
+        "c5-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "edificio",
+            "n": 24,
+            "desde": 2,
+            "rotulo": {
+              "t": "MÁS DE 100 EMPRESAS",
+              "palabra": "cien"
+            }
+          }
+        },
+        "c5-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "piensa"
+              },
+              {
+                "q": "banco",
+                "pos": 1450,
+                "palabra": "bolsa",
+                "tam": 0.9
+              },
+              {
+                "q": "monedas",
+                "pos": 1000,
+                "palabra": "plata",
+                "tam": 0.7
+              }
+            ],
+            "rotulo": {
+              "t": "DEBE GUARDAR TU PLATA",
+              "palabra": "guardar"
+            }
+          }
+        },
+        "c5-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "Debe guardar",
+              "dibujo": "monedas",
+              "t": "Tu plata",
+              "color": "verde",
+              "marca": "chulo",
+              "seg": 0.2
+            },
+            "der": {
+              "titulo": "Al pedirla",
+              "dibujo": "caja_fuerte",
+              "t": "No la tiene",
+              "color": "rojo",
+              "marca": "equis",
+              "palabra": "tiene"
+            }
+          }
+        },
+        "c5-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "enojo",
+            "brazos": "senala_der",
+            "t": "El sello grande",
+            "palabra": "sello",
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra",
+              "tam": 1.6,
+              "y": 850
+            }
+          }
+        },
+        "c5-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "gente",
+                "pos": 430,
+                "palabra": "jurado",
+                "tam": 0.9
+              },
+              {
+                "q": "abogado",
+                "pos": 1520,
+                "cara": "triste",
+                "seg": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "CULPABLE",
+              "palabra": "culpable"
+            }
+          }
+        },
+        "c5-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "7 cargos",
+            "renglones": [
+              [
+                "Cargo",
+                "Fraude"
+              ],
+              [
+                "Cargo",
+                "Conspiración",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "fraude"
+              },
+              {
+                "palabra": "conspiración"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c5-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "abogado",
+                "pos": 430,
+                "cara": "triste",
+                "seg": 0.3
+              },
+              {
+                "q": "martillo",
+                "pos": 1520,
+                "palabra": "juez",
+                "tam": 0.9,
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "MARZO DE 2024",
+              "palabra": "marzo"
+            }
+          }
+        },
+        "c5-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "valor": "25",
+            "unidad": "años de prisión",
+            "palabra": "veinticinco",
+            "dibujo": "esposas",
+            "inspector": false,
+            "hace": "tiembla"
+          }
+        },
+        "c5-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Junio",
+            "globo": {
+              "t": "Año 2026",
+              "palabra": "veintiséis"
+            },
+            "cara": "habla"
+          }
+        },
+        "c5-e27": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "ley",
+                "pos": 520,
+                "tam": 1
+              },
+              {
+                "q": "balanza",
+                "pos": 1450,
+                "palabra": "apelaciones"
+              },
+              {
+                "q": "chulo",
+                "pos": 1000,
+                "palabra": "confirmó",
+                "entra": "salto",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "TRIBUNAL DE APELACIONES",
+              "palabra": "tribunal"
+            }
+          }
+        },
+        "c5-e28": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "lleva": "maletin",
+                "cara": "neutral"
+              },
+              {
+                "q": "documento",
+                "pos": 1000,
+                "palabra": "pidió",
+                "tam": 0.8
+              },
+              {
+                "q": "edificio",
+                "pos": 1450,
+                "palabra": "Suprema",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "LA DEFENSA PIDE REVISAR",
+              "palabra": "defensa"
+            }
+          }
+        },
+        "c5-e29": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "listo",
+            "caras": [
+              {
+                "cara": "sorpresa",
+                "palabra": "giro"
+              }
+            ],
+            "t": "Un giro que sorprende",
+            "palabra": "Y"
+          }
+        },
+        "c5-e30": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "risa"
+              },
+              {
+                "q": "muchacha",
+                "pos": 960,
+                "cara": "risa",
+                "seg": 0.3
+              },
+              {
+                "q": "joven",
+                "pos": 1400,
+                "cara": "risa",
+                "seg": 0.6
+              }
+            ],
+            "vuelan": {
+              "q": "dolar",
+              "de": 1,
+              "palabra": "recuperaron"
+            },
+            "rotulo": {
+              "t": "SÍ RECUPERARON PLATA",
+              "palabra": "clientes"
+            }
+          }
+        },
+        "c5-e31": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "Reunió",
+              "dibujo": "fajos",
+              "t": "Bienes de la quiebra",
+              "color": "verde",
+              "palabra": "bienes",
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "Se debía",
+              "dibujo": "facturas",
+              "t": "Menos que eso",
+              "color": "rojo",
+              "palabra": "debía"
+            }
+          }
+        },
+        "c5-e32": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "calendario",
+                "pos": 430,
+                "palabra": "octubre",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "UN JUEZ APRUEBA",
+              "palabra": "juez"
+            }
+          }
+        },
+        "c5-e33": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 36,
+            "desde": 4,
+            "rotulo": {
+              "t": "CASI TODOS LOS CLIENTES",
+              "seg": 0.2
+            }
+          }
+        },
+        "c5-e34": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "valor": "119",
+            "unidad": "% de su reclamo",
+            "antes": "Alrededor del",
+            "nota": "A precios de noviembre de 2022",
+            "palabra": "ciento",
+            "dibujo": "dolar",
+            "inspector": false,
+            "color": "verde"
+          }
+        },
+        "c5-e35": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "Letra pequeña",
+            "renglones": [
+              [
+                "Porcentaje",
+                "119 %"
+              ],
+              [
+                "Calculado con",
+                "Nov. 2022",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "porcentaje"
+              },
+              {
+                "palabra": "calcula"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c5-e36": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "calendario",
+                "pos": 560,
+                "tam": 1.1
+              },
+              {
+                "q": "etiqueta",
+                "pos": 1400,
+                "seg": 0.4,
+                "tam": 1
+              }
+            ],
+            "rotulo": {
+              "t": "PRECIOS DE NOVIEMBRE 2022",
+              "palabra": "noviembre"
+            }
+          }
+        },
+        "c5-e37": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "El cálculo",
+              "dibujo": "calendario",
+              "t": "Precios de 2022",
+              "color": "rojo",
+              "seg": 0.2
+            },
+            "der": {
+              "titulo": "Si subieron",
+              "dibujo": "grafica_sube",
+              "t": "Esa subida no entra",
+              "marca": "equis",
+              "palabra": "entra",
+              "color": "rojo"
+            }
+          }
+        },
+        "c5-e38": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "Recibieron",
+              "dibujo": "dolar",
+              "t": "Dólares",
+              "color": "verde",
+              "palabra": "dólares",
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "Y no",
+              "dibujo": "moneda",
+              "t": "Sus monedas",
+              "color": "rojo",
+              "palabra": "monedas",
+              "marca": "equis"
+            }
+          }
+        },
+        "c5-e39": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 560,
+                "cara": "triste"
+              },
+              {
+                "q": "calendario",
+                "pos": 1300,
+                "palabra": "dos",
+                "tam": 1
+              }
+            ],
+            "rotulo": {
+              "t": "CASI DOS AÑOS",
+              "seg": 0.2
+            }
+          }
+        },
+        "c5-e40": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "triste",
+            "caras": [
+              {
+                "cara": "neutral",
+                "palabra": "espera"
+              }
+            ],
+            "t": "No borra el hueco ni la espera",
+            "palabra": "borra"
           }
         }
       },
@@ -595,44 +4090,114 @@
       "frases": [
         {
           "id": "f55",
-          "texto": "Tres señales para saber si una cuenta cuadra, en cualquier lugar que guarde plata ajena, sea una natillera, una caja o una bolsa."
+          "escena": "c6-e01",
+          "texto": "Tres señales para saber si una cuenta cuadra, en cualquier lugar que guarde plata ajena, sea una natillera, una caja o una bolsa.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c6-e02"
+            },
+            {
+              "palabra": 15,
+              "escena": "c6-e03"
+            }
+          ]
         },
         {
           "id": "f56",
-          "texto": "Primera: el dueño tiene otra empresa que puede usar la misma plata. Cuando la misma mano guarda y arriesga, la cuenta se enreda."
+          "escena": "c6-e04",
+          "texto": "Primera: el dueño tiene otra empresa que puede usar la misma plata. Cuando la misma mano guarda y arriesga, la cuenta se enreda.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c6-e05"
+            }
+          ]
         },
         {
           "id": "f57",
-          "texto": "Segunda: el tesoro es una ficha que inventó la misma casa. Si lo que respalda todo lo imprimió el dueño, es un vale hecho en casa."
+          "escena": "c6-e06",
+          "texto": "Segunda: el tesoro es una ficha que inventó la misma casa. Si lo que respalda todo lo imprimió el dueño, es un vale hecho en casa.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c6-e07"
+            }
+          ]
         },
         {
           "id": "f58",
-          "texto": "Tercera: nadie independiente puede ver los papeles. Sin un balance claro y revisable, la cuenta no se puede hacer."
+          "escena": "c6-e08",
+          "texto": "Tercera: nadie independiente puede ver los papeles. Sin un balance claro y revisable, la cuenta no se puede hacer.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c6-e09"
+            }
+          ]
         },
         {
           "id": "f59",
-          "texto": "Todas se resumen en la pregunta del Inspector: ¿dónde está la plata, y en la cuenta de quién?"
+          "escena": "c6-e10",
+          "texto": "Todas se resumen en la pregunta del Inspector: ¿dónde está la plata, y en la cuenta de quién?",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c6-e11"
+            }
+          ]
         },
         {
           "id": "f60",
-          "texto": "Esto no es consejo de inversión: no dice qué comprar ni qué evitar, ni si las criptomonedas son buenas o malas. Es el hábito de hacer la cuenta."
+          "escena": "c6-e12",
+          "texto": "Esto no es consejo de inversión: no dice qué comprar ni qué evitar, ni si las criptomonedas son buenas o malas. Es el hábito de hacer la cuenta.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c6-e13"
+            },
+            {
+              "palabra": 21,
+              "escena": "c6-e14"
+            }
+          ]
         },
         {
           "id": "f61",
+          "escena": "c6-e15",
           "texto": "Repasa conmigo, en cadena: cien monedas entran, cuarenta se prestan, cuarenta se pierden, y el viernes quedan sesenta para cien.",
           "interaccion": "repaso"
         },
         {
           "id": "f62",
+          "escena": "c6-e16",
           "texto": "Ahora te toca a ti. ¿Cuál de las tres señales te parece más fácil de notar en la vida diaria? Cuéntalo en los comentarios.",
+          "cortes": [
+            {
+              "palabra": 20,
+              "escena": "c6-e17"
+            }
+          ],
           "interaccion": "comentar"
         },
         {
           "id": "f63",
-          "texto": "Si te sirvió la cuenta, suscríbete a El Inspector Billete. Aquí la plata siempre tiene que cuadrar."
+          "escena": "c6-e18",
+          "texto": "Si te sirvió la cuenta, suscríbete a El Inspector Billete. Aquí la plata siempre tiene que cuadrar.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c6-e19"
+            },
+            {
+              "palabra": 10,
+              "escena": "c6-e20"
+            }
+          ]
         },
         {
           "id": "f64",
+          "escena": "c6-e21",
           "texto": "Hasta la próxima cuenta."
         }
       ],
@@ -642,7 +4207,491 @@
           "datos": {
             "tipo": "titulo",
             "numero": "Capítulo 6",
-            "t": "Tres señales"
+            "t": "Tres señales",
+            "dibujo": "lupa"
+          }
+        },
+        "c6-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "listo",
+            "brazos": "abre",
+            "caras": [
+              {
+                "cara": "sospecha",
+                "palabra": "cuadra"
+              }
+            ],
+            "t": "Tres señales: ¿la cuenta cuadra?",
+            "palabra": "señales"
+          }
+        },
+        "c6-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "mundo",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1000,
+                "palabra": "guarde",
+                "tam": 0.9
+              },
+              {
+                "q": "monedas",
+                "pos": 1450,
+                "palabra": "plata",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "PLATA AJENA",
+              "palabra": "ajena"
+            }
+          }
+        },
+        "c6-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": [
+              "alcancia",
+              "caja_fuerte",
+              "banco"
+            ],
+            "n": 9,
+            "desde": 2,
+            "rotulo": {
+              "t": "NATILLERA, CAJA, BOLSA",
+              "palabra": "natillera"
+            }
+          }
+        },
+        "c6-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "abogado",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "monedas",
+                "pos": 1000,
+                "palabra": "plata",
+                "tam": 0.8
+              },
+              {
+                "q": "edificio",
+                "pos": 1450,
+                "palabra": "empresa",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "SEÑAL 1: OTRA EMPRESA",
+              "seg": 0.1
+            }
+          }
+        },
+        "c6-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "Guarda",
+              "dibujo": "caja_fuerte",
+              "t": "La plata de todos",
+              "color": "verde",
+              "palabra": "guarda"
+            },
+            "der": {
+              "titulo": "Arriesga",
+              "dibujo": "dado",
+              "t": "Con la misma mano",
+              "color": "rojo",
+              "palabra": "arriesga"
+            }
+          }
+        },
+        "c6-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "caja_fuerte",
+                "pos": 520,
+                "tam": 1
+              },
+              {
+                "q": "ficha",
+                "pos": 1000,
+                "palabra": "ficha",
+                "tam": 1
+              },
+              {
+                "q": "imprenta",
+                "pos": 1450,
+                "palabra": "inventó",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "SEÑAL 2: FICHA PROPIA",
+              "seg": 0.1
+            }
+          }
+        },
+        "c6-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "imprenta",
+                "pos": 520,
+                "tam": 1
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1450,
+                "palabra": "respalda",
+                "tam": 1
+              }
+            ],
+            "vuelan": {
+              "q": "recibo",
+              "de": 0,
+              "palabra": "imprimió"
+            },
+            "rotulo": {
+              "t": "VALE HECHO EN CASA",
+              "palabra": "hecho"
+            }
+          }
+        },
+        "c6-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Señal 3",
+            "renglones": [
+              [
+                "Revisor",
+                "Independiente"
+              ],
+              [
+                "Puede ver",
+                "Nadie",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "independiente"
+              },
+              {
+                "palabra": "ver"
+              }
+            ],
+            "quien": "contador",
+            "cara": "sospecha"
+          }
+        },
+        "c6-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "contador",
+                "pos": 520,
+                "cara": "miedo",
+                "brazos": "susto"
+              },
+              {
+                "q": "documento",
+                "pos": 1000,
+                "palabra": "balance",
+                "tam": 0.9
+              },
+              {
+                "q": "equis",
+                "pos": 1450,
+                "palabra": "hacer",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "SIN BALANCE CLARO",
+              "palabra": "claro"
+            }
+          }
+        },
+        "c6-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "sospecha",
+            "caras": [
+              {
+                "cara": "listo",
+                "palabra": "Inspector"
+              }
+            ],
+            "t": "La pregunta de siempre",
+            "palabra": "pregunta"
+          }
+        },
+        "c6-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Su pregunta",
+            "t": "¿Dónde está la plata, y en la cuenta de quién?",
+            "cara": "sospecha",
+            "dibujo": "moneda"
+          }
+        },
+        "c6-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "habla",
+            "brazos": "abre",
+            "caras": [
+              {
+                "cara": "neutral",
+                "palabra": "evitar"
+              }
+            ],
+            "t": "Esto no es consejo de inversión",
+            "seg": 0.1
+          }
+        },
+        "c6-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "moneda",
+                "pos": 560,
+                "tam": 1.2,
+                "hace": "gira"
+              },
+              {
+                "q": "balanza",
+                "pos": 1400,
+                "palabra": "buenas",
+                "tam": 1
+              }
+            ],
+            "rotulo": {
+              "t": "NI BUENAS NI MALAS",
+              "palabra": "criptomonedas"
+            }
+          }
+        },
+        "c6-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "libreta",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "calculadora",
+                "pos": 1400,
+                "palabra": "hacer",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "HÁBITO: HACER LA CUENTA",
+              "palabra": "hábito"
+            }
+          }
+        },
+        "c6-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Repaso",
+            "numeros": true,
+            "pasos": [
+              {
+                "dibujo": "monedas",
+                "t": "Entran 100",
+                "palabra": "cadena"
+              },
+              {
+                "dibujo": "fajos",
+                "t": "Se prestan 40",
+                "palabra": "prestan"
+              },
+              {
+                "dibujo": "grafica_baja",
+                "t": "Se pierden 40",
+                "palabra": "pierden"
+              },
+              {
+                "dibujo": "caja_fuerte",
+                "t": "Viernes: 60 de 100",
+                "palabra": "viernes"
+              }
+            ]
+          }
+        },
+        "c6-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Te toca a ti",
+            "t": "¿Cuál señal es más fácil de notar a diario?",
+            "opciones": [
+              {
+                "t": "Otra empresa",
+                "palabra": "tres"
+              },
+              {
+                "t": "Ficha propia",
+                "palabra": "señales"
+              },
+              {
+                "t": "Sin balance",
+                "palabra": "fácil"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c6-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "celular",
+            "titulo": "Comentarios",
+            "renglones": [
+              "¿Cuál señal notas?",
+              [
+                "",
+                "Cuéntalo aquí"
+              ]
+            ],
+            "cara": "listo"
+          }
+        },
+        "c6-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "muchacha",
+                "pos": 520,
+                "cara": "risa"
+              },
+              {
+                "q": "calculadora",
+                "pos": 1400,
+                "palabra": "cuenta",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "SI TE SIRVIÓ",
+              "seg": 0.1
+            }
+          }
+        },
+        "c6-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "risa",
+            "brazos": "saluda",
+            "caras": [
+              {
+                "cara": "listo",
+                "palabra": "Billete"
+              }
+            ],
+            "t": "El Inspector Billete",
+            "palabra": "Inspector"
+          }
+        },
+        "c6-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "balanza",
+                "pos": 960,
+                "tam": 1.2,
+                "hace": "late"
+              },
+              {
+                "q": "monedas",
+                "pos": 420,
+                "palabra": "plata",
+                "tam": 0.8
+              },
+              {
+                "q": "chulo",
+                "pos": 1500,
+                "palabra": "cuadrar",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "TIENE QUE CUADRAR",
+              "palabra": "tiene"
+            }
+          }
+        },
+        "c6-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "risa",
+            "brazos": "saluda",
+            "caras": [
+              {
+                "cara": "listo",
+                "palabra": "cuenta"
+              }
+            ],
+            "t": "Hasta la próxima cuenta",
+            "seg": 0.1
           }
         }
       },
