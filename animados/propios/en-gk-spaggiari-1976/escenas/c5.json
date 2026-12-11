@@ -1,0 +1,200 @@
+{
+  "capitulo": "c5",
+  "escenas": {
+    "c5-months": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "about",
+        "valor": 3,
+        "unidad": "months",
+        "rotulo": "An empty vault, no arrests"
+      }
+    },
+    "c5-tip": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["A TIP BREAKS", "IT OPEN"],
+        "resalta": 1,
+        "insignia": "Late October"
+      }
+    },
+    "c5-thief": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "One arrest", "palabra": "arrested" },
+          { "texto": "After a tip", "palabra": "tip," },
+          { "texto": "A name", "palabra": "name:" }
+        ]
+      }
+    },
+    "c5-albert": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "sospechoso",
+        "nombre": "Albert Spaggiari",
+        "anios": "Arrested",
+        "rol": "Admits the robbery, per accounts",
+        "palabra_anios": "arrested",
+        "palabra_rol": "admits"
+      }
+    },
+    "c5-judge": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": {
+          "personaje": "juez",
+          "nombre": "Investigating judge",
+          "rol": "Takes the case in Nice"
+        },
+        "derecha": {
+          "personaje": "sospechoso",
+          "nombre": "Albert Spaggiari",
+          "rol": "Held, waiting for trial"
+        }
+      }
+    },
+    "c5-cuffs": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "No handcuffs", "palabra": "handcuffs," },
+          { "texto": "Not dangerous", "palabra": "dangerous." }
+        ]
+      }
+    },
+    "c5-march": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["IT IS MARCH", "TENTH, 1977"],
+        "resalta": 1,
+        "calendario": {
+          "arriba": "March",
+          "numero": "10",
+          "abajo": "1977",
+          "lado": "derecha",
+          "palabra": "tenth,"
+        }
+      }
+    },
+    "c5-office": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Spaggiari is inside",
+        "fichas": [
+          { "texto": "The judge's office", "dibujo": "documento", "palabra": "judge's" },
+          { "texto": "Courthouse, Nice", "dibujo": "balanza", "palabra": "courthouse", "resalta": true }
+        ]
+      }
+    },
+    "c5-jump": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "The window", "palabra": "window," },
+          { "texto": "He jumps", "palabra": "jumps." },
+          { "texto": "A parked car", "palabra": "drops" }
+        ]
+      }
+    },
+    "c5-floor": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "FIRST OR SECOND",
+        "unidad": "floor",
+        "rotulo": "Accounts disagree on the fall"
+      }
+    },
+    "c5-bike": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "equipo",
+        "nombre": "An accomplice",
+        "anios": "Waiting",
+        "rol": "Waits with a motorcycle",
+        "palabra_anios": "accomplice",
+        "palabra_rol": "motorcycle"
+      }
+    },
+    "c5-luck": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["SOMEONE HAD THE", "BIKE READY.", "NOT LUCK."],
+        "resalta": 2,
+        "insignia": "Waiting outside"
+      }
+    },
+    "c5-thousand": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "about",
+        "valor": 1000,
+        "unidad": "officers",
+        "rotulo": "Search for him that day"
+      }
+    },
+    "c5-route": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          { "centro": [7.8, 44.2], "ancho": 9 }
+        ],
+        "ruta": {
+          "puntos": [[7.27, 43.7], [8.2, 44.45]],
+          "estilo": "discontinua",
+          "movil": "ninguno",
+          "palabra": "flees",
+          "hasta": "Italy,"
+        },
+        "lugares": [
+          { "texto": "Nice", "lugar": [7.27, 43.7], "tipo": "origen", "lado": "izquierda" },
+          { "texto": "Italy?", "lugar": [8.2, 44.45], "tipo": "punto", "palabra": "Italy," }
+        ],
+        "panel": {
+          "titulo": "Accounts say",
+          "filas": [
+            { "etiqueta": "First", "valor": "Italy", "palabra": "Italy," },
+            { "etiqueta": "Later", "valor": "South America?", "palabra": "South" }
+          ]
+        },
+        "nota": "Schematic map"
+      }
+    },
+    "c5-gone": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Gone for good", "palabra": "gone" },
+          { "texto": "The courts", "palabra": "courts," },
+          { "texto": "Not finished", "palabra": "finished" }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f48", "escena": "c5-months" },
+    {
+      "id": "f49",
+      "escena": "c5-tip",
+      "cortes": [{ "escena": "c5-thief", "palabra": 9 }]
+    },
+    { "id": "f50", "escena": "c5-albert" },
+    { "id": "f51", "escena": "c5-judge" },
+    { "id": "f52", "escena": "c5-cuffs" },
+    {
+      "id": "f53",
+      "escena": "c5-march",
+      "cortes": [{ "escena": "c5-office", "palabra": 6 }]
+    },
+    {
+      "id": "f54",
+      "escena": "c5-jump",
+      "cortes": [{ "escena": "c5-floor", "palabra": 15 }]
+    },
+    { "id": "f55", "escena": "c5-bike" },
+    { "id": "f56", "escena": "c5-luck" },
+    { "id": "f57", "escena": "c5-thousand" },
+    { "id": "f58", "escena": "c5-route" },
+    { "id": "f59", "escena": "c5-gone" }
+  ]
+}

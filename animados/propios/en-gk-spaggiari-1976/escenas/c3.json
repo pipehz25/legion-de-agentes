@@ -1,0 +1,389 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-idea": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE PART THAT",
+          "MADE IT FAMOUS"
+        ],
+        "resalta": 1,
+        "insignia": "Only the idea",
+        "dibujo": "documento",
+        "palabra_dibujo": "idea,"
+      }
+    },
+    "c3-sewers": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "The sewers",
+        "sub": "A map of tunnels",
+        "lugares": [
+          {
+            "texto": "Sewers",
+            "dibujo": "alcantarilla",
+            "x": 0.2,
+            "y": 0.72,
+            "palabra": "sewers"
+          },
+          {
+            "texto": "Tunnels nobody walks",
+            "dibujo": "punto",
+            "x": 0.74,
+            "y": 0.3,
+            "palabra": "tunnels"
+          }
+        ],
+        "ruta": {
+          "estilo": "subterranea",
+          "palabra": "tunnels",
+          "hasta": "walks."
+        }
+      }
+    },
+    "c3-road": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A ROAD TO",
+          "THE VAULT"
+        ],
+        "resalta": 1,
+        "insignia": "The one place they want",
+        "dibujo": "balanza",
+        "palabra_dibujo": "vault."
+      }
+    },
+    "c3-dig": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "corte",
+        "titulo": "From the sewer line",
+        "sub": "Only the idea",
+        "origen": {
+          "texto": "Sewer line",
+          "dibujo": "alcantarilla",
+          "palabra": "sewer"
+        },
+        "destino": {
+          "texto": "The bank",
+          "dibujo": "banco",
+          "boveda": "The vault",
+          "palabra": "bank,"
+        },
+        "tunel": {
+          "estilo": "tunel",
+          "texto": "Tunnel",
+          "palabra": "dig",
+          "hasta": "tunnel."
+        },
+        "calle": {
+          "texto": "The street",
+          "carros": 1,
+          "personas": 1
+        }
+      }
+    },
+    "c3-meters": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "8 to 10",
+        "unidad": "meters",
+        "rotulo": "Depending on the account",
+        "palabra_rotulo": "account,"
+      }
+    },
+    "c3-feet": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "ROUGHLY 26 TO 33",
+          "FEET LONG"
+        ],
+        "resalta": 0,
+        "todo_al_inicio": true
+      }
+    },
+    "c3-months": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "about",
+        "valor": 2,
+        "unidad": "months",
+        "rotulo": "Slow, physical work",
+        "dibujo": "calendario"
+      }
+    },
+    "c3-barrier": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Tunnel's end",
+            "palabra": "end,"
+          },
+          {
+            "texto": "One barrier",
+            "palabra": "barrier:"
+          },
+          {
+            "texto": "The vault",
+            "palabra": "vault"
+          }
+        ]
+      }
+    },
+    "c3-fact": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "EVERYTHING DEPENDS",
+          "ON ONE FACT"
+        ],
+        "resalta": 1,
+        "insignia": "Closed for the weekend"
+      }
+    },
+    "c3-monday": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Weekend",
+            "palabra": "weekend,"
+          },
+          {
+            "texto": "No staff",
+            "palabra": "staff"
+          },
+          {
+            "texto": "Until Monday",
+            "palabra": "Monday."
+          }
+        ]
+      }
+    },
+    "c3-friday": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "INSIDE BY",
+          "FRIDAY EVENING"
+        ],
+        "resalta": 1,
+        "calendario": {
+          "arriba": "Friday",
+          "numero": "16",
+          "abajo": "July",
+          "lado": "derecha",
+          "palabra": "sixteenth."
+        }
+      }
+    },
+    "c3-closed": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "corte",
+        "titulo": "Above them",
+        "sub": "The bank is closed",
+        "origen": {
+          "texto": "Sewer line",
+          "dibujo": "alcantarilla",
+          "palabra": "bank"
+        },
+        "destino": {
+          "texto": "The bank",
+          "dibujo": "banco",
+          "boveda": "The vault",
+          "palabra": "bank"
+        },
+        "tunel": {
+          "estilo": "tunel",
+          "texto": "Tunnel",
+          "palabra": "bank",
+          "hasta": "closed"
+        },
+        "calle": {
+          "texto": "Closed for the weekend",
+          "carros": 0,
+          "personas": 0
+        }
+      }
+    },
+    "c3-guess": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "HOW LONG IN",
+          "THE VAULT?"
+        ],
+        "resalta": 1,
+        "insignia": "Guess before I tell you",
+        "dibujo": "reloj",
+        "palabra_dibujo": "long",
+        "todo_al_inicio": true
+      }
+    },
+    "c3-hours": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Nobody notices either way",
+        "cifras": [
+          {
+            "valor": 50,
+            "unidad": "hours",
+            "rotulo": "Some reports: more than",
+            "palabra": "fifty"
+          },
+          {
+            "valor": 30,
+            "unidad": "hours",
+            "rotulo": "Others: closer to",
+            "palabra": "thirty."
+          }
+        ]
+      }
+    },
+    "c3-upstairs": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "UPSTAIRS, THE",
+          "WEEKEND GOES ON"
+        ],
+        "resalta": 1,
+        "insignia": "Nobody is looking",
+        "dibujo": "calendario",
+        "palabra_dibujo": "weekend"
+      }
+    },
+    "c3-recipe": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Patience",
+            "palabra": "Patience,"
+          },
+          {
+            "texto": "Sewer line",
+            "palabra": "sewer"
+          },
+          {
+            "texto": "Closed bank",
+            "palabra": "closed"
+          }
+        ]
+      }
+    },
+    "c3-door": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "NO ONE FORCED",
+          "THE FRONT DOOR"
+        ],
+        "resalta": 1,
+        "insignia": "No one needed to"
+      }
+    },
+    "c3-wall": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "equipo",
+        "anios": "Before leaving",
+        "rol": "Writes something on the wall",
+        "palabra_anios": "leave,",
+        "palabra_rol": "writes"
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f26",
+      "escena": "c3-idea"
+    },
+    {
+      "id": "f27",
+      "escena": "c3-sewers",
+      "cortes": [
+        {
+          "escena": "c3-road",
+          "palabra": 15
+        }
+      ]
+    },
+    {
+      "id": "f28",
+      "escena": "c3-dig",
+      "cortes": [
+        {
+          "escena": "c3-meters",
+          "palabra": 11
+        },
+        {
+          "escena": "c3-feet",
+          "palabra": 22
+        }
+      ]
+    },
+    {
+      "id": "f29",
+      "escena": "c3-months",
+      "cortes": [
+        {
+          "escena": "c3-barrier",
+          "palabra": 11
+        }
+      ]
+    },
+    {
+      "id": "f30",
+      "escena": "c3-fact",
+      "cortes": [
+        {
+          "escena": "c3-monday",
+          "palabra": 15
+        }
+      ]
+    },
+    {
+      "id": "f31",
+      "escena": "c3-friday",
+      "cortes": [
+        {
+          "escena": "c3-closed",
+          "palabra": 10
+        }
+      ]
+    },
+    {
+      "id": "f32",
+      "escena": "c3-guess"
+    },
+    {
+      "id": "f33",
+      "escena": "c3-hours"
+    },
+    {
+      "id": "f34",
+      "escena": "c3-upstairs"
+    },
+    {
+      "id": "f35",
+      "escena": "c3-recipe",
+      "cortes": [
+        {
+          "escena": "c3-door",
+          "palabra": 8
+        }
+      ]
+    },
+    {
+      "id": "f36",
+      "escena": "c3-wall"
+    }
+  ]
+}
