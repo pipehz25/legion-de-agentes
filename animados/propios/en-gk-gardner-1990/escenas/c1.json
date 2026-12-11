@@ -1,0 +1,265 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-palace": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A VENETIAN-STYLE",
+          "PALACE IN BOSTON"
+        ],
+        "resalta": 1,
+        "insignia": "Isabella Stewart Gardner Museum"
+      }
+    },
+    "c1-isabella": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "isabella",
+        "anios": "Died 1924",
+        "rol": "Her will forbids any change",
+        "palabra_anios": "twenty-four,",
+        "palabra_rol": "will"
+      }
+    },
+    "c1-rule": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE ARRANGEMENT",
+          "CAN NEVER",
+          "BE CHANGED"
+        ],
+        "resalta": 2,
+        "dibujo": "documento",
+        "palabra_dibujo": "rule:"
+      }
+    },
+    "c1-stolen": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The rule matters later",
+        "fichas": [
+          {
+            "texto": "Something is stolen",
+            "dibujo": "documento",
+            "palabra": "stolen,"
+          },
+          {
+            "texto": "Nothing takes its place",
+            "dibujo": "esclusa",
+            "palabra": "cannot",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c1-best": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE BEST-KNOWN",
+          "WORKS IN THE CITY"
+        ],
+        "resalta": 1,
+        "insignia": "By 1990"
+      }
+    },
+    "c1-masters": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Rembrandts",
+            "palabra": "Rembrandts,"
+          },
+          {
+            "texto": "Manet",
+            "palabra": "Manet,"
+          },
+          {
+            "texto": "Degas",
+            "palabra": "Degas"
+          }
+        ]
+      }
+    },
+    "c1-concert": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 34,
+        "antes": "about",
+        "unidad": "paintings",
+        "rotulo": "Attributed to Vermeer"
+      }
+    },
+    "c1-rooms": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A COURTYARD GARDEN",
+          "THE DUTCH ROOM",
+          "THE SHORT GALLERY"
+        ],
+        "resalta": 2,
+        "insignia": "Rooms with their own names"
+      }
+    },
+    "c1-maze": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Quiet rooms",
+            "palabra": "quiet"
+          },
+          {
+            "texto": "Lots of walls",
+            "palabra": "walls"
+          },
+          {
+            "texto": "Few people",
+            "palabra": "many"
+          }
+        ]
+      }
+    },
+    "c1-guards": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "guardia",
+        "anios": "Two guards",
+        "rol": "On duty that night",
+        "palabra_anios": "two",
+        "palabra_rol": "duty."
+      }
+    },
+    "c1-closed": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "That night",
+        "fichas": [
+          {
+            "texto": "Museum closed",
+            "dibujo": "esclusa",
+            "palabra": "closed,"
+          },
+          {
+            "texto": "Long holiday weekend",
+            "dibujo": "calendario",
+            "palabra": "holiday",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c1-question": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "WHAT PROTECTS",
+          "A MUSEUM BEST?"
+        ],
+        "resalta": 1,
+        "insignia": "Quick question",
+        "todo_al_inicio": true
+      }
+    },
+    "c1-options": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "An alarm",
+            "palabra": "alarm,"
+          },
+          {
+            "texto": "A guard",
+            "palabra": "guard,"
+          },
+          {
+            "texto": "A rule",
+            "palabra": "rule"
+          }
+        ]
+      }
+    },
+    "c1-hold": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "HOLD THAT",
+          "THOUGHT"
+        ],
+        "resalta": 1,
+        "insignia": "Tested in about a minute"
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f8",
+      "escena": "c1-palace"
+    },
+    {
+      "id": "f9",
+      "escena": "c1-isabella",
+      "cortes": [
+        {
+          "escena": "c1-rule",
+          "palabra": 7
+        }
+      ]
+    },
+    {
+      "id": "f10",
+      "escena": "c1-stolen"
+    },
+    {
+      "id": "f11",
+      "escena": "c1-best",
+      "cortes": [
+        {
+          "escena": "c1-masters",
+          "palabra": 14
+        }
+      ]
+    },
+    {
+      "id": "f12",
+      "escena": "c1-concert"
+    },
+    {
+      "id": "f13",
+      "escena": "c1-rooms"
+    },
+    {
+      "id": "f14",
+      "escena": "c1-maze"
+    },
+    {
+      "id": "f15",
+      "escena": "c1-guards",
+      "cortes": [
+        {
+          "escena": "c1-closed",
+          "palabra": 10
+        }
+      ]
+    },
+    {
+      "id": "f16",
+      "escena": "c1-question",
+      "cortes": [
+        {
+          "escena": "c1-options",
+          "palabra": 14
+        },
+        {
+          "escena": "c1-hold",
+          "palabra": 26
+        }
+      ]
+    }
+  ]
+}
