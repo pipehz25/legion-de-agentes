@@ -1,0 +1,117 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-beat": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "What beat the security?",
+        "fichas": [
+          { "texto": "Not the electronics", "dibujo": "reloj", "palabra": "electronic" },
+          { "texto": "Trust", "dibujo": "balanza", "palabra": "trust", "resalta": true }
+        ]
+      }
+    },
+    "c3-chain": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "A uniform", "palabra": "uniform" },
+          { "texto": "A reason", "palabra": "reason" },
+          { "texto": "One door", "palabra": "decision" }
+        ]
+      }
+    },
+    "c3-routine": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["A DISTURBANCE", "CALL IS ORDINARY"],
+        "resalta": 2
+      }
+    },
+    "c3-sounds": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "policia1",
+        "nombre": "Man in uniform",
+        "anios": "?",
+        "rol": "Sounds like what police say",
+        "palabra_anios": "sounds",
+        "palabra_rol": "police"
+      }
+    },
+    "c3-social": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["SOCIAL", "ENGINEERING"],
+        "resalta": 2,
+        "insignia": "Security people call this"
+      }
+    },
+    "c3-lock": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "You don't beat the lock",
+        "fichas": [
+          { "texto": "Beat the lock", "dibujo": "esclusa", "palabra": "lock" },
+          { "texto": "Ask them to open it", "dibujo": "documento", "palabra": "ask", "resalta": true },
+          { "texto": "Museum: protocol broken", "dibujo": "bandera", "palabra": "museum" }
+        ]
+      }
+    },
+    "c3-myth-q": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["DID THE THIEVES", "BREAK IN?"],
+        "resalta": 2,
+        "insignia": "Myth or reality?",
+        "todo_al_inicio": true
+      }
+    },
+    "c3-myth": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "MYTH",
+        "rotulo": "Nobody forced anything",
+        "dibujo": "balanza",
+        "palabra": "Myth"
+      }
+    },
+    "c3-museum": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "According to the museum",
+        "fichas": [
+          { "texto": "They were let in", "dibujo": "esclusa", "palabra": "let" },
+          { "texto": "After a disturbance call", "dibujo": "documento", "palabra": "responding", "resalta": true }
+        ]
+      }
+    },
+    "c3-locks": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Best locks", "palabra": "locks" },
+          { "texto": "Lose it all", "palabra": "lose" },
+          { "texto": "A costume", "palabra": "costume" }
+        ]
+      }
+    },
+    "c3-clock": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE CLOCK", "STARTS"],
+        "resalta": 1,
+        "dibujo": "reloj",
+        "palabra_dibujo": "clock"
+      }
+    }
+  },
+  "frases": [
+    { "id": "f30", "escena": "c3-beat", "cortes": [{ "escena": "c3-chain", "palabra": 12 }] },
+    { "id": "f31", "escena": "c3-routine", "cortes": [{ "escena": "c3-sounds", "palabra": 11 }] },
+    { "id": "f32", "escena": "c3-social", "cortes": [{ "escena": "c3-lock", "palabra": 6 }] },
+    { "id": "f33", "escena": "c3-myth-q" },
+    { "id": "f34", "escena": "c3-myth", "cortes": [{ "escena": "c3-museum", "palabra": 4 }] },
+    { "id": "f35", "escena": "c3-locks", "cortes": [{ "escena": "c3-clock", "palabra": 19 }] }
+  ]
+}
