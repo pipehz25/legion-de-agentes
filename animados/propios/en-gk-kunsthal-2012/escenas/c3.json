@@ -1,0 +1,258 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-clock": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "THE CLOCK",
+        "rotulo": "The part everybody remembers",
+        "dibujo": "reloj",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c3-walls": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "OF EVERYTHING",
+          "ON THOSE WALLS"
+        ],
+        "resalta": 1,
+        "insignia": "On those walls"
+      }
+    },
+    "c3-seven": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 7,
+        "unidad": "works",
+        "rotulo": "Taken, and fast",
+        "dibujo": "reloj"
+      }
+    },
+    "c3-guess": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "HOW LONG WERE THE",
+          "THIEVES INSIDE",
+          "THE MUSEUM?"
+        ],
+        "resalta": 2,
+        "insignia": "Guess before I tell you",
+        "dibujo": "reloj",
+        "todo_al_inicio": true
+      }
+    },
+    "c3-time": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "2 MINUTES, 48 SECONDS",
+        "rotulo": "The figure prosecutors gave",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c3-less": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "EARLY REPORTS:",
+          "LESS THAN",
+          "2 MINUTES"
+        ],
+        "resalta": 2,
+        "insignia": "The reports differ",
+        "todo_al_inicio": true
+      }
+    },
+    "c3-five": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Thieves inside",
+            "palabra": "Either"
+          },
+          {
+            "texto": "Police: 5 min",
+            "palabra": "five"
+          }
+        ]
+      }
+    },
+    "c3-quote": {
+      "plantilla": "cita",
+      "datos": {
+        "texto": "A very stupid act",
+        "autor": "A director at Christie's, Amsterdam",
+        "fuente": "On trying to sell such works"
+      }
+    },
+    "c3-three": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Three possibilities",
+        "fichas": [
+          {
+            "texto": "A theft for ransom",
+            "dibujo": "moneda",
+            "palabra": "ransom"
+          },
+          {
+            "texto": "A theft to sell",
+            "dibujo": "balanza",
+            "palabra": "sell"
+          },
+          {
+            "texto": "A theft to order",
+            "dibujo": "documento",
+            "palabra": "order",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c3-wall": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "ON A WALL",
+          "SOMEWHERE,",
+          "NEVER SEEN AGAIN"
+        ],
+        "resalta": 2,
+        "insignia": "A theft to order"
+      }
+    },
+    "c3-impossible": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "ALMOST IMPOSSIBLE",
+        "unidad": "to sell",
+        "rotulo": "A stolen masterpiece",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c3-lists": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "All seven are listed",
+        "fichas": [
+          {
+            "texto": "Interpol",
+            "dibujo": "documento",
+            "palabra": "Interpol"
+          },
+          {
+            "texto": "Art Loss Register",
+            "dibujo": "balanza",
+            "palabra": "Art"
+          },
+          {
+            "texto": "Dealers check them",
+            "dibujo": "reloj",
+            "palabra": "dealers",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c3-buyer": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "WHO COULD",
+          "ACTUALLY BUY",
+          "A STOLEN PICASSO?"
+        ],
+        "resalta": 2,
+        "insignia": "Quick question",
+        "todo_al_inicio": true
+      }
+    },
+    "c3-nobody": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Almost nobody",
+            "palabra": "Almost"
+          },
+          {
+            "texto": "Problem waiting",
+            "palabra": "problem"
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f23",
+      "escena": "c3-clock"
+    },
+    {
+      "id": "f24",
+      "escena": "c3-walls",
+      "cortes": [
+        {
+          "escena": "c3-seven",
+          "palabra": 8
+        }
+      ]
+    },
+    {
+      "id": "f25",
+      "escena": "c3-guess"
+    },
+    {
+      "id": "f26",
+      "escena": "c3-time",
+      "cortes": [
+        {
+          "escena": "c3-less",
+          "palabra": 11
+        }
+      ]
+    },
+    {
+      "id": "f27",
+      "escena": "c3-five"
+    },
+    {
+      "id": "f28",
+      "escena": "c3-quote"
+    },
+    {
+      "id": "f62",
+      "escena": "c3-three",
+      "cortes": [
+        {
+          "escena": "c3-wall",
+          "palabra": 21
+        }
+      ]
+    },
+    {
+      "id": "f29",
+      "escena": "c3-impossible",
+      "cortes": [
+        {
+          "escena": "c3-lists",
+          "palabra": 8
+        }
+      ]
+    },
+    {
+      "id": "f30",
+      "escena": "c3-buyer"
+    },
+    {
+      "id": "f31",
+      "escena": "c3-nobody"
+    }
+  ]
+}

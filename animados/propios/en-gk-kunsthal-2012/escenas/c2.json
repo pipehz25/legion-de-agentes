@@ -1,0 +1,303 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-alarm": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "ABOUT THREE",
+          "IN THE MORNING",
+          "THE ALARM GOES OFF"
+        ],
+        "resalta": 2,
+        "insignia": "Tuesday",
+        "dibujo": "reloj",
+        "palabra_dibujo": "three"
+      }
+    },
+    "c2-response": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The alarm response",
+        "fichas": [
+          {
+            "texto": "Security firm alerted",
+            "dibujo": "documento",
+            "palabra": "security"
+          },
+          {
+            "texto": "Police on the way",
+            "dibujo": "bandera",
+            "palabra": "alerted,"
+          }
+        ]
+      }
+    },
+    "c2-five": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 5,
+        "antes": "about",
+        "unidad": "minutes",
+        "rotulo": "Until police arrive"
+      }
+    },
+    "c2-gone": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Alarm set off",
+            "palabra": "set"
+          },
+          {
+            "texto": "Already gone",
+            "palabra": "gone."
+          }
+        ]
+      }
+    },
+    "c2-look": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE FIRST LOOK",
+          "IS NOT ENOUGH"
+        ],
+        "resalta": 1,
+        "insignia": "Dutch media report"
+      }
+    },
+    "c2-checked": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Officers check",
+            "palabra": "checked"
+          },
+          {
+            "texto": "Nothing noticed",
+            "palabra": "realize"
+          }
+        ]
+      }
+    },
+    "c2-admit": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Prosecutors admit",
+        "fichas": [
+          {
+            "texto": "Police left",
+            "dibujo": "reloj",
+            "palabra": "left"
+          },
+          {
+            "texto": "Came back later",
+            "dibujo": "calendario",
+            "palabra": "came"
+          },
+          {
+            "texto": "Not a blunder",
+            "dibujo": "balanza",
+            "palabra": "but",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c2-truth": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE TRUTH",
+          "SINKS IN",
+          "SEVEN WORKS GONE"
+        ],
+        "resalta": 2,
+        "todo_al_inicio": true
+      }
+    },
+    "c2-photos": {
+      "plantilla": "tablero",
+      "datos": {
+        "personajes": [
+          {
+            "personaje": "cabecilla",
+            "nombre": "Young man",
+            "corto": "Young man",
+            "rol": "Seen on camera"
+          },
+          {
+            "personaje": "complice",
+            "nombre": "Young man",
+            "corto": "Young man",
+            "rol": "Seen on camera"
+          }
+        ],
+        "titulo": "Grainy camera pictures",
+        "palabras": {
+          "personajes": "following",
+          "titulo": "grainy"
+        }
+      }
+    },
+    "c2-interpol": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "INTERPOL",
+          "ISSUES AN ALERT"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c2-headlines": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Headlines",
+            "palabra": "headlines"
+          },
+          {
+            "texto": "Worldwide",
+            "palabra": "world."
+          }
+        ]
+      }
+    },
+    "c2-spokesman": {
+      "plantilla": "cita",
+      "datos": {
+        "texto": "It looks very well prepared",
+        "autor": "Police spokesman",
+        "fuente": "Irish Times"
+      }
+    },
+    "c2-prosecutors": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "fiscal",
+        "nombre": "Prosecutors",
+        "anios": "Months later",
+        "rol": "Put it more strongly",
+        "palabra_anios": "Months",
+        "palabra_rol": "put"
+      }
+    },
+    "c2-detail": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "PLANNED,",
+          "DOWN TO THE",
+          "LAST DETAIL"
+        ],
+        "resalta": 2,
+        "insignia": "Prosecutors' words",
+        "todo_al_inicio": true
+      }
+    },
+    "c2-weak": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 1,
+        "unidad": "weak spot",
+        "rotulo": "In the plan"
+      }
+    },
+    "c2-hard": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "GETTING RID OF",
+          "SEVEN FAMOUS",
+          "PAINTINGS"
+        ],
+        "resalta": 2,
+        "insignia": "The hard part"
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f15",
+      "escena": "c2-alarm"
+    },
+    {
+      "id": "f16",
+      "escena": "c2-response",
+      "cortes": [
+        {
+          "escena": "c2-five",
+          "palabra": 9
+        },
+        {
+          "escena": "c2-gone",
+          "palabra": 15
+        }
+      ]
+    },
+    {
+      "id": "f17",
+      "escena": "c2-look",
+      "cortes": [
+        {
+          "escena": "c2-checked",
+          "palabra": 12
+        },
+        {
+          "escena": "c2-admit",
+          "palabra": 23
+        }
+      ]
+    },
+    {
+      "id": "f18",
+      "escena": "c2-truth"
+    },
+    {
+      "id": "f19",
+      "escena": "c2-photos",
+      "cortes": [
+        {
+          "escena": "c2-interpol",
+          "palabra": 12
+        }
+      ]
+    },
+    {
+      "id": "f20",
+      "escena": "c2-headlines",
+      "cortes": [
+        {
+          "escena": "c2-spokesman",
+          "palabra": 7
+        }
+      ]
+    },
+    {
+      "id": "f21",
+      "escena": "c2-prosecutors",
+      "cortes": [
+        {
+          "escena": "c2-detail",
+          "palabra": 8
+        }
+      ]
+    },
+    {
+      "id": "f22",
+      "escena": "c2-weak",
+      "cortes": [
+        {
+          "escena": "c2-hard",
+          "palabra": 11
+        }
+      ]
+    }
+  ]
+}
