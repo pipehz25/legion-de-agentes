@@ -1,0 +1,252 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-two": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Two obstacles",
+        "fichas": [
+          {
+            "texto": "Protective glass case",
+            "dibujo": "moneda",
+            "palabra": "protective"
+          },
+          {
+            "texto": "The clock",
+            "dibujo": "reloj",
+            "palabra": "clock.",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c3-idea": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Heavy vehicle",
+            "palabra": "vehicle"
+          },
+          {
+            "texto": "Smoke",
+            "palabra": "smoke"
+          },
+          {
+            "texto": "In fast, out faster",
+            "palabra": "fast,"
+          }
+        ]
+      }
+    },
+    "c3-tide": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "The escape",
+        "sub": "A boat needs the tide",
+        "lugares": [
+          {
+            "texto": "Dome",
+            "dibujo": "edificio",
+            "x": 0.2,
+            "y": 0.3,
+            "exacto": true,
+            "en": 0.2
+          },
+          {
+            "texto": "Boat",
+            "dibujo": "punto",
+            "x": 0.78,
+            "y": 0.72,
+            "lado": "arriba",
+            "palabra": "boat"
+          }
+        ],
+        "marcas": [
+          {
+            "tipo": "alarma",
+            "lugar": 1,
+            "texto": "Tide too low",
+            "palabra": "low,"
+          }
+        ],
+        "ruta": {
+          "de": 0,
+          "a": 1,
+          "forma": "curva",
+          "estilo": "discontinua",
+          "palabra": "getting"
+        },
+        "nota": "Schematic, not to scale"
+      }
+    },
+    "c3-late": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "The gang keeps postponing",
+        "hitos": [
+          {
+            "anio": "EARLY OCT",
+            "texto": "The getaway boat breaks down",
+            "palabra": "October,"
+          },
+          {
+            "anio": "NOV 6",
+            "texto": "Tide too low: called off again",
+            "palabra": "sixth,"
+          },
+          {
+            "anio": "NOV 7",
+            "texto": "The raid",
+            "palabra": "raid,"
+          }
+        ]
+      }
+    },
+    "c3-other": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE OTHER SIDE",
+          "OF THE CLOCK"
+        ],
+        "resalta": 1,
+        "dibujo": "reloj"
+      }
+    },
+    "c3-magician": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Police were counting days too",
+        "fichas": [
+          {
+            "texto": "Operation Magician",
+            "dibujo": "documento",
+            "palabra": "Magician"
+          },
+          {
+            "texto": "The likely raid days",
+            "dibujo": "calendario",
+            "palabra": "days",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c3-guess": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "HOW MANY LIKELY DAYS",
+          "DID POLICE MARK?"
+        ],
+        "resalta": 1,
+        "insignia": "Guess before I tell you",
+        "todo_al_inicio": true
+      }
+    },
+    "c3-24": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 24,
+        "unidad": "risk days",
+        "rotulo": "Days police expected the raid",
+        "dibujo": "calendario"
+      }
+    },
+    "c3-dates": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "ONE OF 24 DATES",
+          "THEY EXPECTED"
+        ],
+        "resalta": 0
+      }
+    },
+    "c3-swap": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Everything in place",
+        "fichas": [
+          {
+            "texto": "Dome and De Beers warned",
+            "dibujo": "bandera",
+            "palabra": "warned."
+          },
+          {
+            "texto": "Real stones taken away",
+            "dibujo": "moneda",
+            "palabra": "taken"
+          },
+          {
+            "texto": "Crystal copies instead",
+            "dibujo": "balanza",
+            "palabra": "copies,",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c3-arrive": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "ON NOVEMBER 7",
+          "THEY ARRIVE"
+        ],
+        "resalta": 1,
+        "dibujo": "calendario"
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f25",
+      "escena": "c3-two"
+    },
+    {
+      "id": "f26",
+      "escena": "c3-idea"
+    },
+    {
+      "id": "f27",
+      "escena": "c3-tide"
+    },
+    {
+      "id": "f28",
+      "escena": "c3-late"
+    },
+    {
+      "id": "f29",
+      "escena": "c3-other"
+    },
+    {
+      "id": "f30",
+      "escena": "c3-magician"
+    },
+    {
+      "id": "f31",
+      "escena": "c3-guess"
+    },
+    {
+      "id": "f32",
+      "escena": "c3-24",
+      "cortes": [
+        {
+          "escena": "c3-dates",
+          "palabra": 13
+        }
+      ]
+    },
+    {
+      "id": "f33",
+      "escena": "c3-swap"
+    },
+    {
+      "id": "f34",
+      "escena": "c3-arrive"
+    }
+  ]
+}
