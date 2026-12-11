@@ -1,0 +1,289 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-titular": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "35 PAYMENT ORDERS",
+          "ALMOST $1 BILLION",
+          "ONE CENTRAL BANK"
+        ],
+        "resalta": 1,
+        "insignia": "A real case",
+        "todo_al_inicio": true
+      }
+    },
+    "c0-billion": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 1,
+        "moneda": "$",
+        "unidad": "billion",
+        "antes": "almost",
+        "rotulo": "On its way out of a central bank",
+        "contar": false
+      }
+    },
+    "c0-friday": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A FRIDAY MORNING",
+          "IN FEBRUARY 2016"
+        ],
+        "resalta": 1,
+        "dibujo": "reloj",
+        "palabra_dibujo": "Friday"
+      }
+    },
+    "c0-dhaka": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          {
+            "centro": [
+              90.41,
+              23.81
+            ],
+            "ancho": 8
+          }
+        ],
+        "lugares": [
+          {
+            "texto": "Dhaka",
+            "lugar": [
+              90.41,
+              23.81
+            ],
+            "tipo": "destino",
+            "en": 0.1
+          }
+        ],
+        "nota": "Schematic map"
+      }
+    },
+    "c0-official": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "funcionario",
+        "nombre": "An official",
+        "anios": "Overnight",
+        "rol": "The tray is empty"
+      }
+    },
+    "c0-81": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 81,
+        "moneda": "$",
+        "unidad": "million",
+        "rotulo": "Of the country's reserves",
+        "contar": true
+      }
+    },
+    "c0-novault": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "NO VAULT",
+          "WAS OPENED"
+        ],
+        "resalta": 1
+      }
+    },
+    "c0-thieves": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "intruso",
+        "nombre": "The thieves",
+        "anios": "Just before",
+        "rol": "Fake orders that looked real"
+      }
+    },
+    "c0-asked": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THEY ASKED FOR",
+          "$951 MILLION"
+        ],
+        "resalta": 1
+      }
+    },
+    "c0-paid": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Five orders went through",
+        "cifras": [
+          {
+            "valor": 101,
+            "moneda": "$",
+            "unidad": "million",
+            "rotulo": "Went through",
+            "palabra": "worth"
+          },
+          {
+            "valor": 20,
+            "moneda": "$",
+            "unidad": "million",
+            "rotulo": "Came back",
+            "palabra": "Twenty",
+            "resalta": true
+          }
+        ],
+        "barras": true
+      }
+    },
+    "c0-remember": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "EVERYONE REMEMBERS",
+          "ONE DETAIL",
+          "A TYPO"
+        ],
+        "resalta": 2
+      }
+    },
+    "c0-one": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "That typo stopped",
+        "fichas": [
+          {
+            "texto": "A single order",
+            "dibujo": "documento",
+            "palabra": "single"
+          },
+          {
+            "texto": "$20 million",
+            "dibujo": "moneda",
+            "palabra": "twenty",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c0-850": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 850,
+        "moneda": "$",
+        "unidad": "million",
+        "rotulo": "Not stopped. Or so.",
+        "contar": true
+      }
+    },
+    "c0-options": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "So what did?",
+        "fichas": [
+          {
+            "texto": "A letter",
+            "dibujo": "documento",
+            "palabra": "letter"
+          },
+          {
+            "texto": "A word",
+            "dibujo": "pluma",
+            "palabra": "word"
+          },
+          {
+            "texto": "Plain luck",
+            "dibujo": "moneda",
+            "palabra": "luck"
+          }
+        ]
+      }
+    },
+    "c0-question": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "STAY TO THE END",
+          "THE REAL ANSWER",
+          "IS STRANGER"
+        ],
+        "resalta": 2,
+        "insignia": "The question",
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f1",
+      "escena": "c0-titular",
+      "cortes": [
+        {
+          "escena": "c0-billion",
+          "palabra": 8
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "escena": "c0-friday",
+      "cortes": [
+        {
+          "escena": "c0-dhaka",
+          "palabra": 9
+        },
+        {
+          "escena": "c0-official",
+          "palabra": 14
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "escena": "c0-81"
+    },
+    {
+      "id": "f4",
+      "escena": "c0-novault",
+      "cortes": [
+        {
+          "escena": "c0-thieves",
+          "palabra": 7
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "escena": "c0-asked",
+      "cortes": [
+        {
+          "escena": "c0-paid",
+          "palabra": 8
+        }
+      ]
+    },
+    {
+      "id": "f6",
+      "escena": "c0-remember",
+      "cortes": [
+        {
+          "escena": "c0-one",
+          "palabra": 6
+        },
+        {
+          "escena": "c0-850",
+          "palabra": 17
+        }
+      ]
+    },
+    {
+      "id": "f7",
+      "escena": "c0-options",
+      "cortes": [
+        {
+          "escena": "c0-question",
+          "palabra": 10
+        }
+      ]
+    }
+  ]
+}
