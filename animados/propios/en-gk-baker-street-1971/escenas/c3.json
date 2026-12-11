@@ -1,0 +1,148 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-barrier": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE BARRIER:", "THE FRONT DOOR"],
+        "resalta": 1,
+        "insignia": "The idea, in plain terms",
+        "todo_al_inicio": true
+      }
+    },
+    "c3-guard": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Front doors", "palabra": "doors" },
+          { "texto": "Time lock", "palabra": "time" },
+          { "texto": "From below", "palabra": "below." }
+        ]
+      }
+    },
+    "c3-weekends": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["DIGGING MOSTLY", "ON WEEKENDS"],
+        "resalta": 1,
+        "insignia": "When the bank is closed",
+        "dibujo": "calendario",
+        "palabra_dibujo": "weekends,"
+      }
+    },
+    "c3-under": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "Under the street",
+        "sub": "A tunnel, shown as an idea",
+        "lugares": [
+          { "texto": "Leather shop", "dibujo": "edificio", "x": 0.16, "y": 0.72, "en": 0 },
+          { "texto": "Restaurant", "dibujo": "edificio", "x": 0.5, "y": 0.72, "palabra": "restaurant" },
+          { "texto": "Bank", "dibujo": "banco", "x": 0.84, "y": 0.72, "en": 0.04 }
+        ],
+        "ruta": {
+          "de": 1,
+          "a": 3,
+          "por": [[0.5, 0.82]],
+          "forma": "recta",
+          "estilo": "subterranea",
+          "palabra": "tunnel",
+          "hasta": "way."
+        }
+      }
+    },
+    "c3-eight": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "about",
+        "valor": 8,
+        "unidad": "tons",
+        "rotulo": "Of earth and rubble"
+      }
+    },
+    "c3-shop": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["JUST A SHOP", "THAT SELLS LEATHER"],
+        "resalta": 1,
+        "insignia": "Nobody would guess"
+      }
+    },
+    "c3-floor": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "corte",
+        "titulo": "Under the vault",
+        "sub": "The idea, not a blueprint",
+        "origen": { "texto": "Leather shop", "dibujo": "edificio", "en": 0 },
+        "destino": { "texto": "Bank", "dibujo": "banco", "boveda": "Vault floor", "palabra": "vault" },
+        "tunel": { "estilo": "tunel", "nivel": 0.45, "texto": "The tunnel", "palabra": "comes", "hasta": "itself." },
+        "calle": { "texto": "Baker Street", "carros": 1, "personas": 1 }
+      }
+    },
+    "c3-break": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "New approach", "palabra": "approach," },
+          { "texto": "Saturday", "palabra": "Saturday," },
+          { "texto": "Breakthrough", "palabra": "finally" }
+        ]
+      }
+    },
+    "c3-inside": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE FLOOR OPENS.", "THEY ARE INSIDE"],
+        "resalta": 1,
+        "insignia": "A room full of boxes",
+        "todo_al_inicio": true
+      }
+    },
+    "c3-boxes": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Inside the vault",
+        "fichas": [
+          { "texto": "Safe deposit boxes", "dibujo": "documento", "palabra": "safe" },
+          { "texto": "Closed until Monday", "dibujo": "calendario", "palabra": "stays", "resalta": true }
+        ]
+      }
+    },
+    "c3-awake": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["SOMEONE ELSE", "IS AWAKE"],
+        "resalta": 1,
+        "insignia": "And he has a radio",
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f24",
+      "escena": "c3-barrier",
+      "cortes": [{ "escena": "c3-guard", "palabra": 10 }]
+    },
+    { "id": "f25", "escena": "c3-weekends" },
+    {
+      "id": "f26",
+      "escena": "c3-under",
+      "cortes": [{ "escena": "c3-eight", "palabra": 12 }]
+    },
+    { "id": "f26b", "escena": "c3-shop" },
+    {
+      "id": "f28",
+      "escena": "c3-floor",
+      "cortes": [{ "escena": "c3-break", "palabra": 13 }]
+    },
+    {
+      "id": "f29",
+      "escena": "c3-inside",
+      "cortes": [{ "escena": "c3-boxes", "palabra": 13 }]
+    },
+    { "id": "f30", "escena": "c3-awake" }
+  ]
+}

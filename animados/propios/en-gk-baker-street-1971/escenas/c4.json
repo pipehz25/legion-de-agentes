@@ -1,0 +1,175 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-friday": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The long weekend begins",
+        "fichas": [
+          { "texto": "Friday, September 10", "dibujo": "calendario", "palabra": "Friday," },
+          { "texto": "The bank closes", "dibujo": "reloj", "palabra": "closes," },
+          { "texto": "The gang gets to work", "dibujo": "documento", "palabra": "gang", "resalta": true }
+        ]
+      }
+    },
+    "c4-260": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "more than",
+        "valor": 260,
+        "unidad": "boxes",
+        "rotulo": "Safe deposit boxes opened"
+      }
+    },
+    "c4-agree": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["WHAT IS IN THEM?", "NOBODY AGREES"],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c4-range": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Estimates of the loot",
+        "barras": false,
+        "cifras": [
+          { "valor": 500000, "moneda": "£", "rotulo": "Low estimate, about", "palabra": "five" },
+          { "valor": 3, "moneda": "£", "unidad": "million", "rotulo": "High estimate, or more", "palabra": "three", "resalta": true }
+        ]
+      }
+    },
+    "c4-half": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["SOME SOURCES LAND", "NEAR £1.5 MILLION"],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c4-lookout": {
+      "plantilla": "personaje",
+      "datos": {
+        "nombre": "The lookout",
+        "piel": "#d4a07a",
+        "pelo": "#2a2420",
+        "peinado": "corto",
+        "barba": "ninguna",
+        "ropa": "#2f3a44",
+        "detalle": "#8a8a8a",
+        "sombrero": "ninguno",
+        "cuello": "ninguno",
+        "expresion": "serio",
+        "anios": "On a roof",
+        "rol": "Watches the street, reports by radio",
+        "palabra_anios": "roof",
+        "palabra_rol": "reports"
+      }
+    },
+    "c4-range-radio": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Short range", "palabra": "short-range" },
+          { "texto": "Not enough", "palabra": "Just" }
+        ]
+      }
+    },
+    "c4-eleven": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "around",
+        "cifra": "11",
+        "unidad": "at night",
+        "rotulo": "Saturday night",
+        "dibujo": "reloj"
+      }
+    },
+    "c4-halfmile": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["HALF A MILE AWAY,", "ON WIMPOLE STREET"],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c4-rowlands": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "rowlands",
+        "anios": "Wimpole St.",
+        "rol": "A radio hobbyist tuning in a station",
+        "palabra_anios": "Rowlands",
+        "palabra_rol": "hobbyist,"
+      }
+    },
+    "c4-voices": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["HE HEARS MEN", "ON WALKIE-TALKIES"],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c4-crime": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "A crime", "palabra": "crime" },
+          { "texto": "In progress", "palabra": "progress." }
+        ]
+      }
+    },
+    "c4-where": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["HE CANNOT TELL", "WHERE THEY ARE"],
+        "resalta": 1,
+        "insignia": "But it is happening now",
+        "todo_al_inicio": true
+      }
+    },
+    "c4-phone": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "One thing", "palabra": "thing" },
+          { "texto": "Phone call", "palabra": "picks" }
+        ]
+      }
+    }
+  },
+  "frases": [
+    { "id": "f31", "escena": "c4-friday" },
+    { "id": "f32", "escena": "c4-260" },
+    {
+      "id": "f33",
+      "escena": "c4-agree",
+      "cortes": [
+        { "escena": "c4-range", "palabra": 12 },
+        { "escena": "c4-half", "palabra": 22 }
+      ]
+    },
+    {
+      "id": "f34",
+      "escena": "c4-lookout",
+      "cortes": [{ "escena": "c4-range-radio", "palabra": 14 }]
+    },
+    {
+      "id": "f35",
+      "escena": "c4-eleven",
+      "cortes": [
+        { "escena": "c4-halfmile", "palabra": 7 },
+        { "escena": "c4-rowlands", "palabra": 17 }
+      ]
+    },
+    {
+      "id": "f36",
+      "escena": "c4-voices",
+      "cortes": [{ "escena": "c4-crime", "palabra": 8 }]
+    },
+    { "id": "f37", "escena": "c4-where" },
+    { "id": "f38", "escena": "c4-phone" }
+  ]
+}
