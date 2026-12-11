@@ -1,0 +1,280 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-back": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "GO BACK",
+          "FOUR MONTHS"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c2-date": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "APR. 5",
+        "dibujo": "calendario",
+        "rotulo": "2004"
+      }
+    },
+    "c2-map": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          {
+            "centro": [
+              8,
+              59.5
+            ],
+            "ancho": 10
+          }
+        ],
+        "lugares": [
+          {
+            "texto": "Oslo",
+            "lugar": [
+              10.75,
+              59.91
+            ],
+            "tipo": "punto",
+            "en": 0.3
+          },
+          {
+            "texto": "Stavanger",
+            "lugar": [
+              5.73,
+              58.97
+            ],
+            "tipo": "destino",
+            "palabra": "Stavanger,"
+          }
+        ],
+        "nota": "Schematic map"
+      }
+    },
+    "c2-deadly": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A DEADLY ROBBERY",
+          "ONE OF NORWAY'S",
+          "BIGGEST EVER"
+        ],
+        "resalta": 0,
+        "todo_al_inicio": true,
+        "hud": false
+      }
+    },
+    "c2-hunt": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The hunt",
+        "fichas": [
+          {
+            "texto": "Police across the country",
+            "dibujo": "bandera",
+            "palabra": "Police"
+          },
+          {
+            "texto": "Hunting the robbers",
+            "dibujo": "documento",
+            "palabra": "hunting"
+          }
+        ]
+      }
+    },
+    "c2-return": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Keep in mind",
+            "palabra": "Keep"
+          },
+          {
+            "texto": "Comes back",
+            "palabra": "because"
+          },
+          {
+            "texto": "At the end",
+            "palabra": "comes"
+          }
+        ]
+      }
+    },
+    "c2-who": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "WHO WALKS IN",
+          "THAT SUNDAY?"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c2-two": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Reports from the day",
+        "fichas": [
+          {
+            "texto": "Two men go inside",
+            "dibujo": "documento",
+            "palabra": "two"
+          },
+          {
+            "texto": "A third at the wheel",
+            "dibujo": "reloj",
+            "palabra": "third",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c2-noname": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "WE WILL NOT NAME",
+          "ANY OF THE MEN",
+          "LATER ACCUSED"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c2-courts": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The courts",
+        "fichas": [
+          {
+            "texto": "Some convicted",
+            "dibujo": "balanza",
+            "palabra": "convicted,"
+          },
+          {
+            "texto": "Some acquitted",
+            "dibujo": "bandera",
+            "palabra": "acquitted,"
+          },
+          {
+            "texto": "Did not always agree",
+            "dibujo": "documento",
+            "palabra": "courts",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c2-outside": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "HOW IT LOOKS",
+          "FROM OUTSIDE"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c2-look": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Two paintings",
+            "palabra": "paintings"
+          },
+          {
+            "texto": "Broad daylight",
+            "palabra": "daylight,"
+          },
+          {
+            "texto": "Car waiting",
+            "palabra": "waiting."
+          }
+        ]
+      }
+    },
+    "c2-sunday": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "BACK TO",
+          "SUNDAY"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f17",
+      "escena": "c2-back"
+    },
+    {
+      "id": "f18",
+      "escena": "c2-date",
+      "cortes": [
+        {
+          "escena": "c2-map",
+          "palabra": 6
+        },
+        {
+          "escena": "c2-deadly",
+          "palabra": 18
+        }
+      ]
+    },
+    {
+      "id": "f19",
+      "escena": "c2-hunt",
+      "cortes": [
+        {
+          "escena": "c2-return",
+          "palabra": 8
+        }
+      ]
+    },
+    {
+      "id": "f20",
+      "escena": "c2-who",
+      "cortes": [
+        {
+          "escena": "c2-two",
+          "palabra": 10
+        }
+      ]
+    },
+    {
+      "id": "f21",
+      "escena": "c2-noname",
+      "cortes": [
+        {
+          "escena": "c2-courts",
+          "palabra": 10
+        }
+      ]
+    },
+    {
+      "id": "f22",
+      "escena": "c2-outside",
+      "cortes": [
+        {
+          "escena": "c2-look",
+          "palabra": 8
+        }
+      ]
+    },
+    {
+      "id": "f23",
+      "escena": "c2-sunday"
+    }
+  ]
+}

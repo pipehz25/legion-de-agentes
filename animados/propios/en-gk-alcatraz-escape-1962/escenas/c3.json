@@ -1,0 +1,290 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-date": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "JUNE 11, 1962",
+        "rotulo": "Lights out: 9:30 p.m.",
+        "dibujo": "calendario",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c3-beds": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THREE BEDS,",
+          "THREE DUMMY HEADS,",
+          "THREE BLANKETS"
+        ],
+        "resalta": 2,
+        "insignia": "The last night",
+        "todo_al_inicio": true
+      }
+    },
+    "c3-leave": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "Lights out",
+        "sub": "The cell house, 9:30 p.m.",
+        "lugares": [
+          {
+            "texto": "Cell house",
+            "dibujo": "edificio",
+            "x": 0.5,
+            "y": 0.3,
+            "exacto": true,
+            "lado": "abajo",
+            "en": 0.1
+          }
+        ],
+        "marcas": [
+          {
+            "tipo": "rotulo",
+            "texto": "Three men leave",
+            "x": 0.5,
+            "y": 0.78,
+            "palabra": "leave"
+          }
+        ],
+        "ruta": {
+          "de": 0,
+          "a": 0
+        },
+        "nota": "Schematic, not to scale"
+      }
+    },
+    "c3-ten": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "ABOUT 10 P.M.",
+        "rotulo": "On the water, by most estimates",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c3-map": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "On the water",
+        "sub": "About 10 p.m.",
+        "lugares": [
+          {
+            "texto": "Alcatraz",
+            "dibujo": "punto",
+            "x": 0.3,
+            "y": 0.32,
+            "exacto": true,
+            "lado": "abajo",
+            "en": 0.1
+          }
+        ],
+        "marcas": [
+          {
+            "tipo": "rotulo",
+            "texto": "A dark bay",
+            "x": 0.55,
+            "y": 0.3,
+            "palabra": "dark"
+          },
+          {
+            "tipo": "rotulo",
+            "texto": "1+ mile to go",
+            "x": 0.6,
+            "y": 0.74,
+            "palabra": "more"
+          }
+        ],
+        "ruta": {
+          "de": 0,
+          "a": 0
+        },
+        "nota": "Schematic, not to scale"
+      }
+    },
+    "c3-morning": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "MORNING COUNT,",
+          "JUNE 12"
+        ],
+        "resalta": 1,
+        "insignia": "One man will not get up",
+        "todo_al_inicio": true
+      }
+    },
+    "c3-guard": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "guardia",
+        "nombre": "A guard",
+        "anios": "AT THE COUNT",
+        "rol": "Reaches in",
+        "palabra_anios": "guard",
+        "palabra_rol": "reaches",
+        "expresion": "sorprendido"
+      }
+    },
+    "c3-others": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Two more beds",
+            "en": 0.3
+          },
+          {
+            "texto": "Same secret",
+            "palabra": "secret."
+          }
+        ]
+      }
+    },
+    "c3-head": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "MANY HOURS",
+        "rotulo": "A possible head start",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c3-sirens": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "AN OFFICIAL'S",
+          "DAUGHTER:",
+          "THE SIRENS"
+        ],
+        "resalta": 3,
+        "insignia": "Fifteen at the time",
+        "todo_al_inicio": true
+      }
+    },
+    "c3-hunt": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The hunt begins",
+        "fichas": [
+          {
+            "texto": "The FBI joins in",
+            "dibujo": "documento",
+            "palabra": "FBI"
+          },
+          {
+            "texto": "Coast Guard searches",
+            "dibujo": "bandera",
+            "palabra": "Coast"
+          }
+        ]
+      }
+    },
+    "c3-listed": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "OFFICIALLY:",
+          "MISSING,",
+          "PRESUMED DROWNED"
+        ],
+        "resalta": 3,
+        "todo_al_inicio": true
+      }
+    },
+    "c3-quick": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "QUICK QUESTION",
+        "rotulo": "Before we go on",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c3-ask": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A HUGE, COLD BAY.",
+          "THREE MEN.",
+          "LOOK FOR WHAT?"
+        ],
+        "resalta": 3,
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f20",
+      "escena": "c3-date"
+    },
+    {
+      "id": "f21",
+      "escena": "c3-beds",
+      "cortes": [
+        {
+          "escena": "c3-leave",
+          "palabra": 10
+        }
+      ]
+    },
+    {
+      "id": "f22",
+      "escena": "c3-ten",
+      "cortes": [
+        {
+          "escena": "c3-map",
+          "palabra": 13
+        }
+      ]
+    },
+    {
+      "id": "f23",
+      "escena": "c3-morning",
+      "cortes": [
+        {
+          "escena": "c3-guard",
+          "palabra": 17
+        }
+      ]
+    },
+    {
+      "id": "f23b",
+      "escena": "c3-others"
+    },
+    {
+      "id": "f24",
+      "escena": "c3-head"
+    },
+    {
+      "id": "f24b",
+      "escena": "c3-sirens"
+    },
+    {
+      "id": "f25",
+      "escena": "c3-hunt",
+      "cortes": [
+        {
+          "escena": "c3-listed",
+          "palabra": 12
+        }
+      ]
+    },
+    {
+      "id": "f26",
+      "escena": "c3-quick",
+      "cortes": [
+        {
+          "escena": "c3-ask",
+          "palabra": 9
+        }
+      ]
+    }
+  ]
+}

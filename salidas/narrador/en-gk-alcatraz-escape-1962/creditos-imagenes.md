@@ -1,0 +1,3 @@
+# Créditos de imágenes: en-gk-alcatraz-escape-1962
+
+No hay imágenes de terceros: todas las escenas están dibujadas y animadas con código (animados/), incluidos el plano de la bahía (Alcatraz, Angel Island y el Golden Gate) y los minimapas esquemáticos, que llevan solo lugares y una deriva simulada en discontinua, sin ruta real. Los tres hombres y el cuarto (Allen West) son figuras representativas dibujadas, no retratos; el guardia y el delegado de los Marshals son figuras genéricas sin nombre. No se usan fotos de archivo ni de Commons. La miniatura (`miniatura-gk.jpg`, «3 FAKE HEADS / 0 BODIES», sello UNSOLVED, 3 estrellas) es un dibujo representativo y sin rostro real, hecho por el orquestador.

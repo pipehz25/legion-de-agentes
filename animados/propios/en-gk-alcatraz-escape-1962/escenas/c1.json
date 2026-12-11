@@ -1,0 +1,289 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-place": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE PLACE",
+          "ALCATRAZ ISLAND"
+        ],
+        "resalta": 1,
+        "insignia": "San Francisco Bay"
+      }
+    },
+    "c1-bay": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "The island",
+        "sub": "San Francisco Bay",
+        "lugares": [
+          {
+            "texto": "Alcatraz",
+            "dibujo": "edificio",
+            "x": 0.28,
+            "y": 0.3,
+            "exacto": true,
+            "lado": "abajo",
+            "en": 0.1
+          },
+          {
+            "texto": "The shore",
+            "dibujo": "punto",
+            "x": 0.74,
+            "y": 0.72,
+            "exacto": true,
+            "lado": "izquierda",
+            "palabra": "shore."
+          }
+        ],
+        "ruta": {
+          "de": 0,
+          "a": 1,
+          "estilo": "discontinua",
+          "palabra": "more",
+          "hasta": "shore."
+        },
+        "cifra": {
+          "valor": 1,
+          "unidad": "mile",
+          "antes": "more than",
+          "rotulo": "to the shore"
+        }
+      }
+    },
+    "c1-years": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "1934 TO 1963",
+        "rotulo": "A federal prison",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c1-wall": {
+      "plantilla": "vehiculo",
+      "datos": {
+        "tipo": "barco",
+        "rotulo": "The bay was a wall",
+        "detalle": "Cold, treacherous water",
+        "palabras": {
+          "entra": "bay",
+          "rotulo": "wall,",
+          "detalle": "treacherous"
+        }
+      }
+    },
+    "c1-official": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "OFFICIALLY,",
+          "NO ONE EVER",
+          "ESCAPED"
+        ],
+        "resalta": 2,
+        "insignia": "Bureau of Prisons"
+      }
+    },
+    "c1-attempts": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Over 29 years",
+        "barras": false,
+        "cifras": [
+          {
+            "valor": 36,
+            "unidad": "men",
+            "rotulo": "Tried to escape",
+            "en": 1.4
+          },
+          {
+            "valor": 14,
+            "unidad": "attempts",
+            "rotulo": "Escape attempts",
+            "palabra": "fourteen",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c1-missing": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Still listed as",
+        "fichas": [
+          {
+            "texto": "Five men missing",
+            "dibujo": "documento",
+            "palabra": "Five"
+          },
+          {
+            "texto": "Presumed drowned",
+            "dibujo": "bandera",
+            "palabra": "presumed",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c1-three": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "3 OF THE 5",
+        "rotulo": "The men in this story",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c1-clear": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "WHO THEY WERE",
+          "FRANK MORRIS",
+          "JOHN & CLARENCE ANGLIN"
+        ],
+        "resalta": 2,
+        "todo_al_inicio": true
+      }
+    },
+    "c1-notheroes": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Not heroes",
+        "fichas": [
+          {
+            "texto": "Convicted robbers",
+            "dibujo": "balanza",
+            "palabra": "convicted"
+          },
+          {
+            "texto": "Bank robberies",
+            "dibujo": "documento",
+            "palabra": "bank",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c1-morris": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "morris",
+        "nombre": "Frank Morris",
+        "anios": "IN TROUBLE",
+        "rol": "Since his teens",
+        "palabra_anios": "trouble",
+        "palabra_rol": "since"
+      }
+    },
+    "c1-anglins": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": {
+          "personaje": "john",
+          "nombre": "John Anglin",
+          "rol": "Farming family",
+          "palabra_rol": "farming"
+        },
+        "derecha": {
+          "personaje": "clarence",
+          "nombre": "Clarence Anglin",
+          "rol": "Brothers",
+          "palabra_rol": "brothers"
+        }
+      }
+    },
+    "c1-sent": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "ALCATRAZ",
+        "rotulo": "After trying to escape other prisons",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c1-quiet": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE ONE PRISON",
+          "NOBODY WAS",
+          "SUPPOSED TO LEAVE"
+        ],
+        "resalta": 2,
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f8",
+      "escena": "c1-place",
+      "cortes": [
+        {
+          "escena": "c1-bay",
+          "palabra": 9
+        },
+        {
+          "escena": "c1-years",
+          "palabra": 19
+        }
+      ]
+    },
+    {
+      "id": "f9",
+      "escena": "c1-wall",
+      "cortes": [
+        {
+          "escena": "c1-official",
+          "palabra": 15
+        }
+      ]
+    },
+    {
+      "id": "f10",
+      "escena": "c1-attempts",
+      "cortes": [
+        {
+          "escena": "c1-missing",
+          "palabra": 9
+        },
+        {
+          "escena": "c1-three",
+          "palabra": 18
+        }
+      ]
+    },
+    {
+      "id": "f11",
+      "escena": "c1-clear",
+      "cortes": [
+        {
+          "escena": "c1-notheroes",
+          "palabra": 14
+        }
+      ]
+    },
+    {
+      "id": "f12",
+      "escena": "c1-morris",
+      "cortes": [
+        {
+          "escena": "c1-anglins",
+          "palabra": 8
+        },
+        {
+          "escena": "c1-sent",
+          "palabra": 17
+        }
+      ]
+    },
+    {
+      "id": "f13",
+      "escena": "c1-quiet"
+    }
+  ]
+}
