@@ -404,6 +404,8 @@ leonida: {
 - **Paneles del minimapa:** un año suelto en una fila lo cuenta el motor como número («Since 2013» salió «1,827»).
 - **Efectos de sonido:** la `palabra` tiene que coincidir con la narración («Spain's», «twenty-one», «Twenty-four» no casaron y el motor los omitió sin avisar).
 - **Récords que ya se rompieron:** «el mayor robo de la historia» se dice con «at the time» o «up to then» cuando otro lo superó después. Brink's (1950) decía en presente «the biggest cash robbery in American history», y Loomis Fargo (1997), que salió en este mismo canal, fue mayor. Se corrigió antes del render, pagando solo las dos frases. Vale para la voz, los titulares, el título y la descripción (2026-12-10).
+- **Pantallas vacías (2026-12-11):** las líneas de un `titular` salen cuando la voz dice su primera palabra; si tarda más de 1,2 s, la pantalla queda vacía y hay que ponerle `todo_al_inicio: true`. Los eslabones de `cadena`, de 16 letras como mucho. Antes de exportar se corre `node animados/herramientas/revisa-pantallas.mjs <id>`; después, con `--vacio <segundo vacío>`, que lista los tramos de 1,5 s o más sin nada en pantalla.
+- **Sello del veredicto:** necesita al menos 4 s. Si la frase es corta, la frase siguiente repite la misma escena (`escena`) y cambia con un corte; un corte no puede llevar a una escena que otra frase ya usa.
 - **Paleta propia de verdad:** los guiones hechos en paralelo eligieron tres verdes casi iguales para videos que salen en días seguidos. El orquestador compara `estilo.fondo` y `estilo.brillo` con los de los demás `en-gk-*` antes de la voz y cambia los que se parezcan.
 
 **«GTA» y la marca del juego:**
