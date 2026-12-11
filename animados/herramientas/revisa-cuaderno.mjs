@@ -26,6 +26,9 @@ for (const p of partes) {
   if (!cap) { E(`el capitulo "${p.capitulo}" no esta en el guion`); continue; }
   const esc = p.escenas || {}, orden = [];
   const abre = (id, t, f) => { if (orden.length && orden.at(-1).id === id) return; if (orden.some((o) => o.id === id)) E(`${id}: aparece en dos sitios distintos`); if (!esc[id]) E(`${p.capitulo} ${f}: la escena "${id}" no esta en "escenas"`); orden.push({ id, t, f, palabras: [] }); };
+  // El motor (escenas.mjs) exige que cada corte estrene escena: no puede ser la inicial de ninguna frase ni repetirse.
+  const estrenan = (p.frases || []).flatMap((f) => (f.cortes || []).map((c) => ({ f: f.id, e: c.escena }))), iniciales = new Set((p.frases || []).map((f) => f.escena));
+  estrenan.forEach((k, i) => { if (iniciales.has(k.e) || estrenan.findIndex((o) => o.e === k.e) !== i) E(`${k.f}: el corte lleva a ${k.e}, que ya usa otra frase (los cortes estrenan escena; la frase siguiente necesita la suya)`); });
   for (const g of cap.frases) {
     const f = (p.frases || []).find((x) => x.id === g.id), tf = T[g.id];
     if (!f) { E(`${p.capitulo}: falta la frase ${g.id}`); continue; }

@@ -61,7 +61,7 @@ La **primera** cosa de `cosas` sin momento está desde el principio: así la pan
 - `rotulo`: `"DINERO SUCIO"` o `{ "t", "palabra", "pos": "arriba" | "abajo" }`.
 - `vuelan`: `"billete"` o cualquier dibujo (salen de la primera cosa), o `{ "q": "oso", "de": 1, "palabra": "..." }`.
 - `sello`: `"NO CUADRA"` o `{ "t", "palabra", "x", "y", "tam" }`.
-- `letrero` (en `tienda`): lo que dice el aviso. `estante`: dibujos del estante. `producto` (en `fabrica`).
+- `letrero` (en `tienda`): lo que dice el aviso (por defecto «TIENDA»). `estante`: dibujos del estante. `producto` (en `fabrica`): lo que va en la banda (por defecto, cajas).
 
 ### `tablero`: el Inspector explica en un tablero blanco
 `titulo` (28 letras), `pasos` de 1 a 4: `{ "dibujo", "t" (22 letras), "palabra", "nota"?, "marca": "chulo" | "equis"? }`. `cara`, `quien` (otro personaje), `lado: "der"`, `flechas: false`.
@@ -107,7 +107,7 @@ La **primera** cosa de `cosas` sin momento está desde el principio: así la pan
 
 Personajes: `inspector` (solo él lleva sombrero y bigote), `jefe`, `capo`, `duena`, `socia`, `cajera`, `cajero_banco`, `tendero`, `vendedora`, `juez`, `jueza`, `fiscal`, `policia`, `agente`, `contador`, `banquero`, `senora`, `senor`, `joven`, `muchacha`, `nina`, `empleado`, `obrero`, `ladron`, `mensajero`, `abogado`, `periodista`. El mismo personaje hace siempre de la misma persona en todo el video.
 
-Dibujos: `oso`, `oso_roto`, `osos`, `oso_etiqueta`, `billete`, `billetes`, `fajo`, `fajos`, `monedas`, `moneda`, `pesos`, `dolar`, `bolsa`, `bolsa_sucia`, `maleta`, `maletin`, `caja_fuerte`, `alcancia`, `cajero`, `registradora`, `contadora` (máquina de contar billetes), `contenedor`, `barco`, `barco_osos`, `avion`, `camion`, `carro`, `patrulla`, `parqueadero`, `casa`, `tienda`, `jugueteria`, `peluqueria`, `banco`, `edificio`, `fabrica`, `bodega`, `caja`, `cajas`, `caja_osos`, `paquete`, `celular`, `telefono`, `computador`, `television`, `carta`, `documento`, `ley`, `libreta`, `recibo`, `factura`, `facturas`, `periodico`, `calculadora`, `lupa`, `sello`, `martillo`, `balanza`, `esposas`, `celda`, `placa`, `reloj`, `calendario`, `grafica_sube`, `grafica_baja`, `etiqueta`, `etiqueta_barata`, `bombilla`, `candado`, `llave`, `tragamonedas`, `ficha`, `dado`, `balota`, `imprenta`, `camara`, `mundo`, `piramide`, `gaseosas`, `silla`, `tijeras`, `pregunta`, `alerta`, `chulo`, `equis`, `huella`, `oreja`, `regalo`, `persona`, `gente`, `fila`.
+Dibujos: `oso`, `oso_roto`, `osos`, `oso_etiqueta`, `billete`, `billetes`, `fajo`, `fajos`, `monedas`, `moneda`, `pesos`, `dolar`, `bolsa`, `bolsa_sucia`, `maleta`, `maletin`, `caja_fuerte`, `alcancia`, `cajero`, `registradora`, `contadora` (máquina de contar billetes), `contenedor`, `barco`, `barco_osos`, `avion`, `camion`, `carro`, `patrulla`, `parqueadero`, `casa`, `tienda`, `jugueteria`, `peluqueria`, `banco`, `edificio`, `fabrica`, `bodega`, `caja`, `cajas`, `caja_osos`, `paquete`, `celular`, `telefono`, `computador`, `television`, `carta`, `documento`, `ley`, `libreta`, `recibo`, `factura`, `facturas`, `periodico`, `calculadora`, `lupa`, `sello`, `martillo`, `balanza`, `esposas`, `celda`, `placa`, `reloj`, `calendario`, `grafica_sube`, `grafica_baja`, `grafica_pareja` (línea recta), `grafica_real` (sube y baja), `etiqueta`, `etiqueta_barata`, `bombilla`, `candado`, `llave`, `tragamonedas`, `ruleta`, `ficha`, `dado`, `balota`, `tombola`, `cerebro`, `imprenta`, `camara`, `mundo`, `piramide`, `gaseosas`, `silla`, `tijeras`, `pregunta`, `alerta`, `chulo`, `equis`, `huella`, `oreja`, `regalo`, `persona`, `gente`, `fila`.
 
 Caras: `neutral`, `sorpresa`, `sospecha`, `habla`, `listo`, `enojo`, `triste`, `risa`, `miedo`, `codicia`. Brazos: `normal`, `abre`, `arriba`, `susto`, `piensa`, `cadera`, `senala_der`, `senala_izq`, `saluda`, `lleva`, `lleva_izq`, `frente`, `secreto`.
 
@@ -128,3 +128,15 @@ Si falta un dibujo, usa el más parecido. No se inventan nombres: la escena no s
 - La palabra de un corte es **una sola** y se busca exacta en la frase.
 - **Antes de montar:** `node animados/herramientas/revisa-cuaderno.mjs animados/propios/<id> <todos los c*.json>`. Cero errores.
 - `c0` no lleva tarjeta (`"tarjeta": false`). El id de una escena no se repite en el video.
+- **El corte estrena escena:** la escena a la que lleva un corte no puede ser, además, la inicial de otra frase (ni aparecer en otro corte). Si la frase siguiente sigue en ella, dale una escena nueva o quita el corte. Si no, el montaje se detiene.
+
+## 6. Errores ya corregidos (no los repitas)
+
+- **Cifras:** solo las que dice la frase. Ni porcentajes ni números de serie inventados (para un ejemplo, «12345»).
+- **Arriba:** los rótulos y el título del mapa ocupan el 15 % de arriba: nada con `arriba: true` debajo de un rótulo, y los puntos del mapa van lejos del borde (sube `ancho` o mueve `centro`).
+- **Abajo:** un rótulo de abajo no tapa lo importante (el candado, el signo, la cara).
+- **Sello:** no tapa la cara de nadie (`"y": 850`, o sobre la hoja).
+- **Juzgado:** nadie delante del estrado (pos 430 o 1520).
+- **Dibujos grandes:** no se pisan: 700 px de separación o menos `tam`.
+- **`celda`:** muestra a una mujer; para un hombre, lugar `carcel` con el personaje.
+- **`calendario`:** el título es una sola palabra.

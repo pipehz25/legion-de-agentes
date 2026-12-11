@@ -122,7 +122,7 @@ const matera = (x) => P(`M${x - 50} 780 h100 l-14 92 h-72 z`, { f: "#c9704f" }) 
 const LUGAR = {
   papel: (d, sem) => manchas(d.manchas, sem),
   piso: (d, sem) => manchas(d.manchas, sem) + piso(850),
-  tienda: (d, sem) => manchas(d.manchas, sem) + piso(850) + estante(70, 150, 560, d.estante || ["oso", "caja", "regalo"]) + estante(1290, 150, 560, d.estante || ["regalo", "oso", "caja"]) + R(700, 130, 520, 110, { f: AMAR, w: 5 }) + TX(960, 208, d.letrero || "JUGUETES", { t: cabe(d.letrero || "JUGUETES", 470, 84), g: 2 }),
+  tienda: (d, sem) => manchas(d.manchas, sem) + piso(850) + estante(70, 150, 560, d.estante || ["caja", "gaseosas", "regalo"]) + estante(1290, 150, 560, d.estante || ["regalo", "caja", "gaseosas"]) + R(700, 130, 520, 110, { f: AMAR, w: 5 }) + TX(960, 208, d.letrero || "TIENDA", { t: cabe(d.letrero || "TIENDA", 470, 84), g: 2 }),
   oficina: (d, sem) => manchas(d.manchas || ["azul", "arena"], sem) + piso(850, "#dfd2bb") + ventana(140, 150, 380, 420) + R(1400, 170, 340, 240, { f: "#e6cfa4", w: 5 }) + R(1424, 194, 292, 192, { f: CREMA, w: 4 }) + P("M1440 360 l80 -90 l60 60 l50 -50 l70 80", { w: 5, s: VERDE }) + R(1410, 560, 320, 300, { f: "#b9a483", w: 5 }) + P("M1410 660 h320 M1410 760 h320 M1550 610 h40 M1550 710 h40 M1550 810 h40", { w: 5 }) + matera(640),
   juzgado: (d, sem) => manchas(d.manchas || ["arena", "gris"], sem) + piso(850, "#d9c19a") + columna(130) + columna(1790) + R(330, 110, 1260, 90, { f: "#b98a5a", w: 5 }) + S(0.9, DIB.balanza(), 960, 330),
   calle: (d, sem) => {
@@ -135,7 +135,7 @@ const LUGAR = {
   banco: (d, sem) => manchas(["gris", "azul"], sem) + piso(850, "#e0dccf") + columna(110) + columna(1810) + R(300, 90, 1320, 110, { f: "#e9e2d0", w: 5 }) + TX(960, 172, "BANCO", { t: 92, g: 2.4 }) + [420, 820, 1220].map((x, i) => R(x, 270, 300, 420, { f: "#e3edf2", w: 5 }) + R(x + 60, 230, 180, 64, { f: AMAR, w: 4 }) + TX(x + 150, 278, "CAJA " + (i + 1), { t: 48, g: 1.4 })).join(""),
   bodega: (d, sem) => manchas(["arena", "gris"], sem) + piso(850, "#d3cdbf") + estante(60, 150, 700, d.estante || ["caja", "cajas"]) + estante(1160, 150, 700, d.estante || ["cajas", "caja"]) + P("M0 90 H1920 M960 90 V190 M900 190 h120", { w: 8 }) + P("M900 190 l-40 60 h200 l-40 -60 z", { f: AMAR, w: 5 }),
   casa: (d, sem) => manchas(["rosa", "amarillo"], sem) + piso(850) + ventana(200, 160, 400, 330) + P("M1080 560 C1080 480 1760 480 1760 560 V830 H1080 Z", { f: "#a9b98f", w: 5 }) + P("M1030 650 C1030 600 1120 600 1120 660 V760 H1720 V660 C1720 600 1810 600 1810 650 V850 H1030 Z", { f: "#9db088", w: 5 }) + R(1260, 170, 260, 200, { f: "#e6cfa4", w: 5 }) + S(0.5, DIB.casa(), 1390, 280) + matera(760),
-  fabrica: (d, sem) => manchas(["gris", "azul"], sem) + piso(850, "#cfcabb") + [160, 620, 1080, 1540].map((x) => P(`M${x} 160 l110 -70 v70 l110 -70 v70`, { w: 5 }) + R(x, 160, 220, 160, { f: "#e3edf2", w: 4 })).join("") + P("M0 640 H1920 V720 H0 Z", { f: "#8f979e", w: 5 }) + [100, 400, 700, 1000, 1300, 1600, 1860].map((x) => C(x, 680, 30, { f: "#c3cad0", w: 5 })).join("") + [180, 560, 940, 1320, 1700].map((x) => S(0.62, DIB[d.producto || "oso"](), x, 546)).join(""),
+  fabrica: (d, sem) => manchas(["gris", "azul"], sem) + piso(850, "#cfcabb") + [160, 620, 1080, 1540].map((x) => P(`M${x} 160 l110 -70 v70 l110 -70 v70`, { w: 5 }) + R(x, 160, 220, 160, { f: "#e3edf2", w: 4 })).join("") + P("M0 640 H1920 V720 H0 Z", { f: "#8f979e", w: 5 }) + [100, 400, 700, 1000, 1300, 1600, 1860].map((x) => C(x, 680, 30, { f: "#c3cad0", w: 5 })).join("") + [180, 560, 940, 1320, 1700].map((x) => S(0.62, DIB[d.producto || "caja"](), x, 546)).join(""),
   noche: (d, sem) => {
     let s = `<rect width="1920" height="1080" fill="#39435c"/>` + C(1560, 210, 90, { f: "#f6e7b0", w: 5 }) + mancha(600, 300, 600, 260, "#4d5a78", 0.6);
     for (let i = 0; i < 26; i++) s += C(h(i) * 1920, h(i + 60) * 420, 3, { f: "#fff", w: 0 });
@@ -349,7 +349,7 @@ TIPO.pregunta = (d, ctx) => {
     ctx.anim.push({ k: "atras", s: "aro", t: 0 });
   }
   if (conI) a += pon(ctx, "c0", { q: "inspector", cara: d.cara || "sospecha", caras: d.caras, brazos: d.brazos || "piensa", mira: "izq" }, 1590, 1045, 1.3, 0.02, true);
-  if (d.dibujo) a += pon(ctx, "c1", { q: d.dibujo }, conI ? 1590 : 960, 300, 0.9, 0.3);
+  if (d.dibujo) a += pon(ctx, "c1", { q: d.dibujo }, conI ? 250 : 960, conI ? 880 : 300, 0.8, 0.3);
   return { fondo: papel() + manchas(d.manchas || ["azul", "amarillo"], ctx.sem) + S(1, TX(0, 0, "?", { t: 900, m: true, c: "#dfe6ea", x: 'opacity="0.55" data-layout-ignore="1"' }), cx + 60, 860), arte: a };
 };
 const w2 = (t) => Math.max(120, (String(t).length * 64 * 0.5) / 2 + 60);
