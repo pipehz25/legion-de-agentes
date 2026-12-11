@@ -59,16 +59,16 @@ Pedido de Santiago (2026-12-11): subir constantemente y ver si el canal crece. D
 | Calendario | `datos/inspector-billete/calendario.json` (los huecos están en sus `reglas`) |
 | Cuenta de `publicar.ps1` | `inspector` (también con `LEGION_ESPACIO = 'raiz'`); `canal_id` `UCpl8vN6BdCDx95vAyOifoCw` |
 | Encargo | `enc-dinero-ilustrado`, con la receta `animados/contenido/formatos/dinero-ilustrado.md` |
-| Largos | martes, jueves y sábado a las 17:00 |
-| Shorts | 2 al día, a las 12:00 y 19:00, nunca antes de su largo |
-| Voz | la de la receta («Lina», AI33), siempre la misma |
+| Largos | martes, jueves, sábado y domingo a las 17:00 |
+| Shorts | 3 al día, a las 12:00, 15:00 y 19:00, nunca antes de su largo |
+| Voz | «Lina» por ElevenLabs (`"motor": "elevenlabs"`, `"voz": "yfUfwZTRubVrsUZWqzwp"`, `"modelo_voz": "eleven_flash_v2_5"`), siempre la misma |
 | Escenas | plantilla `cuaderno`: manual `cuaderno-escenas.md` y `revisa-cuaderno.mjs` sin errores |
 | Shorts (video) | `animados/propios/<id>/shorts.json` y `node animados/herramientas/cuaderno-shorts.mjs`, no `shorts.mjs`; modelo: `en-lavado-osos-peluche` |
-| Portada | la del cuaderno con el Inspector, como la de `en-lavado-osos-peluche`; no usa `miniatura-canal.mjs` ni Canva |
+| Portada | `node animados/herramientas/cuaderno-arte.mjs miniatura`; no usa `miniatura-canal.mjs` ni Canva |
+| Textos de YouTube | `animados/propios/<id>/publica.json` y `node animados/herramientas/cuaderno-publica.mjs` (largo y Shorts); modelo: `en-piramide-stanford` |
 | Descargas | `Narrador-encargos\enc-dinero-ilustrado\` |
 
-- **Producir:** si hay menos de 3 largos listos, 8 GB libres y AI33 tiene al menos 10.000 créditos. Un video por turno; primero el que esté `en-produccion`.
-- **Reparto de los créditos:** si no alcanzan para todos los canales, va primero el que tenga menos largos listos.
+- **Producir:** si hay menos de 3 largos listos, 8 GB libres y ElevenLabs tiene al menos 9.000 caracteres (la voz lo dice al empezar). Un video por turno; primero el que esté `en-produccion`.
 - **Aprender:** aparte de los canales de robos, en `datos/inspector-billete/aprendizaje.md`, con las mismas reglas del paso 8. Con 3 largos publicados hace más de 48 horas, el informe dice si el canal va subiendo o no.
 
 ## Pasos
