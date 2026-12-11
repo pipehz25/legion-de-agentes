@@ -361,39 +361,300 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-titular": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "SIX MEN,",
+              "THIRTY MINUTES"
+            ],
+            "resalta": 1,
+            "insignia": "A real case",
+            "todo_al_inicio": true,
+            "dibujo": "moneda"
+          }
+        },
+        "c0-cash": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 18.9,
+            "decimales": 1,
+            "moneda": "$",
+            "unidad": "million",
+            "rotulo": "in cash"
+          }
+        },
+        "c0-midnight": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "JUST AFTER",
+              "MIDNIGHT,",
+              "SEPTEMBER 1997"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "midnight,"
+          }
+        },
+        "c0-la": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -117.9,
+                  34.5
+                ],
+                "ancho": 9
+              }
+            ],
+            "lugares": [
+              {
+                "texto": "Los Angeles",
+                "lugar": [
+                  -118.24,
+                  34.05
+                ],
+                "tipo": "punto",
+                "palabra": "Los"
+              }
+            ]
+          }
+        },
+        "c0-largest": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE LARGEST CASH",
+              "ROBBERY OF AN",
+              "ARMORED CAR COMPANY"
+            ],
+            "resalta": 0,
+            "insignia": "Federal authorities say"
+          }
+        },
+        "c0-truck": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "The crew",
+                "palabra": "crew"
+              },
+              {
+                "texto": "Rented truck",
+                "palabra": "truck"
+              },
+              {
+                "texto": "Away",
+                "palabra": "away,"
+              }
+            ]
+          }
+        },
+        "c0-left": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE POLICE ARE",
+              "LEFT WITH",
+              "ALMOST NOTHING"
+            ],
+            "resalta": 2
+          }
+        },
+        "c0-investigators": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "detective",
+            "nombre": "Investigators",
+            "anios": "The depot",
+            "rol": "Find one small piece",
+            "palabra_anios": "At"
+          }
+        },
+        "c0-lens": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 1,
+            "antes": "one small",
+            "unidad": "piece",
+            "rotulo": "of plastic: a broken taillight lens"
+          }
+        },
+        "c0-inspector": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "inspector",
+            "nombre": "A Dunbar inspector",
+            "anios": "Inspector",
+            "rol": "Knew the building from the inside",
+            "palabra_anios": "inspector",
+            "palabra_rol": "knew"
+          }
+        },
+        "c0-fired": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 1,
+            "antes": "fired",
+            "unidad": "day before",
+            "rotulo": "the company had fired him"
+          }
+        },
+        "c0-twoyears": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "FOR TWO YEARS,",
+              "NOBODY IS ARRESTED"
+            ],
+            "resalta": 1,
+            "dibujo": "calendario",
+            "palabra_dibujo": "years,"
+          }
+        },
+        "c0-stack": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 1,
+            "antes": "a single",
+            "unidad": "stack of cash",
+            "rotulo": "changes everything",
+            "palabra_rotulo": "changes"
+          }
+        },
+        "c0-mission": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "IT PLAYS LIKE A",
+              "GETAWAY MISSION",
+              "EXCEPT IT WAS REAL"
+            ],
+            "resalta": 2
+          }
+        },
+        "c0-questions": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Three questions",
+            "fichas": [
+              {
+                "texto": "Six friends, half an hour?",
+                "dibujo": "reloj",
+                "palabra": "six"
+              },
+              {
+                "texto": "Two years, no arrest?",
+                "dibujo": "calendario",
+                "palabra": "Why",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-question": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "WHAT FINALLY",
+              "ENDS IT?"
+            ],
+            "resalta": 1,
+            "insignia": "The question",
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "Six men. Thirty minutes. Eighteen point nine million dollars in cash."
+          "escena": "c0-titular",
+          "texto": "Six men. Thirty minutes. Eighteen point nine million dollars in cash.",
+          "cortes": [
+            {
+              "escena": "c0-cash",
+              "palabra": 4
+            }
+          ]
         },
         {
           "id": "f2",
-          "texto": "It is just after midnight, at the end of a Friday in September, nineteen ninety-seven, in downtown Los Angeles. Federal authorities will call it the largest cash robbery of an armored car company in U.S. history."
+          "escena": "c0-midnight",
+          "texto": "It is just after midnight, at the end of a Friday in September, nineteen ninety-seven, in downtown Los Angeles. Federal authorities will call it the largest cash robbery of an armored car company in U.S. history.",
+          "cortes": [
+            {
+              "escena": "c0-la",
+              "palabra": 16
+            },
+            {
+              "escena": "c0-largest",
+              "palabra": 24
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "No one fires a shot. The crew loads the money into a rented truck and drives away, and the police are left with almost nothing."
+          "escena": "c0-truck",
+          "texto": "No one fires a shot. The crew loads the money into a rented truck and drives away, and the police are left with almost nothing.",
+          "cortes": [
+            {
+              "escena": "c0-left",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "Almost nothing. At the depot, investigators find one small piece of plastic: a broken taillight lens."
+          "escena": "c0-investigators",
+          "texto": "Almost nothing. At the depot, investigators find one small piece of plastic: a broken taillight lens.",
+          "cortes": [
+            {
+              "escena": "c0-lens",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f5",
-          "texto": "A court will later find that the man behind it was a Dunbar inspector who knew the building from the inside. The company had fired him the day before."
+          "escena": "c0-inspector",
+          "texto": "A court will later find that the man behind it was a Dunbar inspector who knew the building from the inside. The company had fired him the day before.",
+          "cortes": [
+            {
+              "escena": "c0-fired",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f6",
-          "texto": "For two years, nobody is arrested. Then a single stack of cash changes everything."
+          "escena": "c0-twoyears",
+          "texto": "For two years, nobody is arrested. Then a single stack of cash changes everything.",
+          "cortes": [
+            {
+              "escena": "c0-stack",
+              "palabra": 6
+            }
+          ]
         },
         {
           "id": "f7",
+          "escena": "c0-mission",
           "texto": "It plays like a getaway mission. Except it was real."
         },
         {
           "id": "f8",
-          "texto": "So how do six friends empty an armored car depot in half an hour? Why do police go two years without an arrest? And what finally ends it?"
+          "escena": "c0-questions",
+          "texto": "So how do six friends empty an armored car depot in half an hour? Why do police go two years without an arrest? And what finally ends it?",
+          "cortes": [
+            {
+              "escena": "c0-question",
+              "palabra": 23
+            }
+          ]
         }
       ]
     },
@@ -401,44 +662,442 @@
       "id": "c1",
       "titulo": "The Depot",
       "sub": "Los Angeles, California · 1997",
-      "escenas": {},
+      "escenas": {
+        "c1-dunbar": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "DUNBAR ARMORED",
+              "MOVES OTHER",
+              "PEOPLE'S MONEY"
+            ],
+            "resalta": 2
+          }
+        },
+        "c1-handover": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Banks",
+                "palabra": "Banks"
+              },
+              {
+                "texto": "Businesses",
+                "palabra": "businesses"
+              },
+              {
+                "texto": "Trucks",
+                "palabra": "trucks"
+              }
+            ]
+          }
+        },
+        "c1-kept": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "CASH HAS TO BE",
+              "KEPT SOMEWHERE"
+            ],
+            "resalta": 1,
+            "dibujo": "moneda",
+            "palabra_dibujo": "cash"
+          }
+        },
+        "c1-depot": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -118.2,
+                  34.05
+                ],
+                "ancho": 5
+              }
+            ],
+            "lugares": [
+              {
+                "texto": "Los Angeles",
+                "lugar": [
+                  -118.24,
+                  34.05
+                ],
+                "tipo": "punto",
+                "palabra": "Angeles,"
+              }
+            ],
+            "panel": {
+              "titulo": "The depot",
+              "filas": [
+                {
+                  "etiqueta": "City",
+                  "valor": "Los Angeles",
+                  "palabra": "Angeles,"
+                },
+                {
+                  "etiqueta": "Street",
+                  "valor": "Mateo Street",
+                  "palabra": "Mateo"
+                },
+                {
+                  "etiqueta": "Area",
+                  "valor": "Downtown",
+                  "palabra": "downtown"
+                }
+              ]
+            }
+          }
+        },
+        "c1-friday": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "FRIDAY NIGHTS",
+              "ARE THE BUSIEST"
+            ],
+            "resalta": 1,
+            "dibujo": "calendario",
+            "palabra_dibujo": "busiest."
+          }
+        },
+        "c1-week": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "The end of the week",
+            "fichas": [
+              {
+                "texto": "Large amounts of cash",
+                "dibujo": "moneda",
+                "palabra": "large"
+              },
+              {
+                "texto": "The vault is left open",
+                "dibujo": "reloj",
+                "palabra": "left",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-record": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "1997: A YEAR OF",
+              "RECORD CASH",
+              "ROBBERIES"
+            ],
+            "resalta": 1
+          }
+        },
+        "c1-jax": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -96,
+                  38
+                ],
+                "ancho": 60
+              },
+              {
+                "centro": [
+                  -84,
+                  32.5
+                ],
+                "ancho": 16,
+                "palabra": "Jacksonville,"
+              }
+            ],
+            "lugares": [
+              {
+                "texto": "Jacksonville",
+                "lugar": [
+                  -81.66,
+                  30.33
+                ],
+                "tipo": "punto",
+                "palabra": "Jacksonville,"
+              }
+            ],
+            "panel": {
+              "titulo": "Record robbery",
+              "filas": [
+                {
+                  "etiqueta": "Month",
+                  "valor": "March",
+                  "palabra": "March,"
+                },
+                {
+                  "etiqueta": "State",
+                  "valor": "Florida",
+                  "palabra": "Florida,"
+                },
+                {
+                  "etiqueta": "Taken",
+                  "valor": "$18.8M",
+                  "palabra": "eighteen"
+                }
+              ]
+            }
+          }
+        },
+        "c1-driver": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "amigo",
+            "nombre": "Jacksonville driver",
+            "anios": "Mexico",
+            "rol": "Arrested at a border crossing",
+            "pelo": "#3a2c20",
+            "ropa": "#2f3a4a",
+            "palabra_anios": "Mexico.",
+            "palabra_rol": "arrested"
+          }
+        },
+        "c1-months": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 5,
+            "antes": "about",
+            "unidad": "months",
+            "rotulo": "until the arrest"
+          }
+        },
+        "c1-sentence": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "SENTENCED TO",
+              "25 YEARS"
+            ],
+            "resalta": 1
+          }
+        },
+        "c1-two": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -98,
+                  37
+                ],
+                "ancho": 64
+              }
+            ],
+            "lugares": [
+              {
+                "texto": "Jacksonville",
+                "lugar": [
+                  -81.66,
+                  30.33
+                ],
+                "tipo": "punto"
+              },
+              {
+                "texto": "Los Angeles",
+                "lugar": [
+                  -118.24,
+                  34.05
+                ],
+                "tipo": "punto",
+                "palabra": "Los"
+              }
+            ]
+          }
+        },
+        "c1-charlotte": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 17,
+            "antes": "about",
+            "moneda": "$",
+            "unidad": "million",
+            "rotulo": "from a Charlotte vault",
+            "palabra_rotulo": "Charlotte,"
+          }
+        },
+        "c1-told": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "WE TOLD THAT",
+              "STORY ON THIS",
+              "CHANNEL"
+            ],
+            "resalta": 2
+          }
+        },
+        "c1-guards": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Guards",
+                "palabra": "guards,"
+              },
+              {
+                "texto": "Cameras",
+                "palabra": "cameras,"
+              },
+              {
+                "texto": "Locks",
+                "palabra": "locks,"
+              }
+            ]
+          }
+        },
+        "c1-inspectors": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "inspector",
+            "nombre": "A Dunbar inspector",
+            "anios": "Checks",
+            "rol": "How buildings and vehicles are run",
+            "palabra_anios": "inspectors,",
+            "palabra_rol": "check"
+          }
+        },
+        "c1-question": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "NO BREAK-IN:",
+              "WHO DO THEY",
+              "LOOK AT FIRST?"
+            ],
+            "resalta": 2,
+            "insignia": "Quick question",
+            "todo_al_inicio": true
+          }
+        },
+        "c1-hold": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "detective",
+            "nombre": "Investigators",
+            "anios": "Hold on",
+            "rol": "Hold that thought"
+          }
+        },
+        "c1-answer": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "A MAN WITH A",
+              "DUNBAR JOB AND",
+              "A SET OF KEYS"
+            ],
+            "resalta": 2
+          }
+        }
+      },
       "frases": [
         {
           "id": "f9",
-          "texto": "Dunbar Armored is a company that moves other people's money. Banks and businesses hand over their cash, and Dunbar's trucks carry it from place to place."
+          "escena": "c1-dunbar",
+          "texto": "Dunbar Armored is a company that moves other people's money. Banks and businesses hand over their cash, and Dunbar's trucks carry it from place to place.",
+          "cortes": [
+            {
+              "escena": "c1-handover",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f10",
-          "texto": "Between pickups and deliveries, that cash has to be kept somewhere. In Los Angeles, one of those places is the Dunbar depot on Mateo Street, in the downtown area."
+          "escena": "c1-kept",
+          "texto": "Between pickups and deliveries, that cash has to be kept somewhere. In Los Angeles, one of those places is the Dunbar depot on Mateo Street, in the downtown area.",
+          "cortes": [
+            {
+              "escena": "c1-depot",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f11",
-          "texto": "Friday nights are the busiest. At the end of the week, large amounts of cash move through the building, and the vault is left open while they do."
+          "escena": "c1-friday",
+          "texto": "Friday nights are the busiest. At the end of the week, large amounts of cash move through the building, and the vault is left open while they do.",
+          "cortes": [
+            {
+              "escena": "c1-week",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f12",
-          "texto": "Nineteen ninety-seven is already a year of record cash robberies. In March, an armored car driver in Jacksonville, Florida, takes eighteen point eight million dollars."
+          "escena": "c1-record",
+          "texto": "Nineteen ninety-seven is already a year of record cash robberies. In March, an armored car driver in Jacksonville, Florida, takes eighteen point eight million dollars.",
+          "cortes": [
+            {
+              "escena": "c1-jax",
+              "palabra": 10
+            }
+          ]
         },
         {
           "id": "f13",
-          "texto": "That Jacksonville driver, Philip Johnson, runs to Mexico. He is arrested at a border crossing about five months later, and he is eventually sentenced to twenty-five years."
+          "escena": "c1-driver",
+          "texto": "That Jacksonville driver, Philip Johnson, runs to Mexico. He is arrested at a border crossing about five months later, and he is eventually sentenced to twenty-five years.",
+          "cortes": [
+            {
+              "escena": "c1-months",
+              "palabra": 15
+            },
+            {
+              "escena": "c1-sentence",
+              "palabra": 23
+            }
+          ]
         },
         {
           "id": "f14",
-          "texto": "Less than six months later, Los Angeles will top that by about a hundred thousand dollars. And three weeks after that, a vault in Charlotte, North Carolina, loses about seventeen million of its own. We told that story on this channel."
+          "escena": "c1-two",
+          "texto": "Less than six months later, Los Angeles will top that by about a hundred thousand dollars. And three weeks after that, a vault in Charlotte, North Carolina, loses about seventeen million of its own. We told that story on this channel.",
+          "cortes": [
+            {
+              "escena": "c1-charlotte",
+              "palabra": 16
+            },
+            {
+              "escena": "c1-told",
+              "palabra": 33
+            }
+          ]
         },
         {
           "id": "f15",
-          "texto": "A depot like this one has guards, cameras, and locks, like any armored car company. It also has inspectors, whose job is to check how its buildings and vehicles are run."
+          "escena": "c1-guards",
+          "texto": "A depot like this one has guards, cameras, and locks, like any armored car company. It also has inspectors, whose job is to check how its buildings and vehicles are run.",
+          "cortes": [
+            {
+              "escena": "c1-inspectors",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f16",
+          "escena": "c1-question",
           "texto": "Quick question before we go on: when a robbery shows no sign of a break-in, who do investigators look at first? Hold that thought.",
+          "cortes": [
+            {
+              "escena": "c1-hold",
+              "palabra": 21
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f17",
+          "escena": "c1-answer",
           "texto": "Because the answer is a man with a Dunbar job and a set of keys."
         }
       ]
@@ -447,50 +1106,447 @@
       "id": "c2",
       "titulo": "The Inspector",
       "sub": "Los Angeles · 1997",
-      "escenas": {},
+      "escenas": {
+        "c2-inside": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE ANSWER",
+              "IS THE INSIDE"
+            ],
+            "resalta": 1
+          }
+        },
+        "c2-job": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Police",
+                "palabra": "police"
+              },
+              {
+                "texto": "Realize",
+                "palabra": "realize"
+              },
+              {
+                "texto": "Inside job",
+                "palabra": "inside"
+              }
+            ]
+          }
+        },
+        "c2-pace": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "inspector",
+            "nombre": "Allen Pace III",
+            "anios": "Compton, CA",
+            "rol": "Regional safety inspector at Dunbar",
+            "palabra_anios": "Compton,",
+            "palabra_rol": "regional"
+          }
+        },
+        "c2-buildings": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THROUGH THE",
+              "COMPANY'S",
+              "BUILDINGS"
+            ],
+            "resalta": 2,
+            "insignia": "His job"
+          }
+        },
+        "c2-accounts": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "According to accounts of the case",
+            "fichas": [
+              {
+                "texto": "He photographs it",
+                "dibujo": "documento",
+                "palabra": "photographs"
+              },
+              {
+                "texto": "Studies it on the clock",
+                "dibujo": "reloj",
+                "palabra": "studies",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-fired": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "DUNBAR",
+              "FIRES HIM"
+            ],
+            "resalta": 1,
+            "dibujo": "calendario",
+            "palabra_dibujo": "day"
+          }
+        },
+        "c2-reason": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Reports say",
+            "fichas": [
+              {
+                "texto": "Tampering",
+                "dibujo": "balanza",
+                "palabra": "tampering"
+              },
+              {
+                "texto": "Company vehicles",
+                "dibujo": "documento",
+                "palabra": "company"
+              }
+            ]
+          }
+        },
+        "c2-alone": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "HE DOES NOT",
+              "PLAN ALONE"
+            ],
+            "resalta": 1
+          }
+        },
+        "c2-five": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 5,
+            "unidad": "friends",
+            "rotulo": "childhood friends become the crew"
+          }
+        },
+        "c2-knows": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "amigo",
+              "nombre": "The other five",
+              "rol": "His friends, the crew"
+            },
+            "derecha": {
+              "personaje": "inspector",
+              "nombre": "Allen Pace III",
+              "rol": "Knows the depot"
+            }
+          }
+        },
+        "c2-pair": {
+          "plantilla": "tablero",
+          "datos": {
+            "personajes": [
+              {
+                "personaje": "amigo",
+                "nombre": "Eugene Hill",
+                "corto": "Hill",
+                "rol": "Bellflower",
+                "peinado": "corto",
+                "pelo": "#2a1f18",
+                "ropa": "#3a2a4a",
+                "sombrero": "ninguno"
+              },
+              {
+                "personaje": "amigo",
+                "nombre": "Erik Boyd",
+                "corto": "Boyd",
+                "rol": "Buena Park",
+                "peinado": "raya",
+                "pelo": "#15110f",
+                "ropa": "#2a3a3a",
+                "sombrero": "ninguno"
+              }
+            ],
+            "titulo": "The friends",
+            "palabras": {
+              "personajes": "Eugene",
+              "titulo": "Boyd,"
+            }
+          }
+        },
+        "c2-duo": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "amigo",
+              "nombre": "Freddie McCrary",
+              "rol": "Arleta",
+              "pelo": "#3a2a1f",
+              "ropa": "#4a2a2a"
+            },
+            "derecha": {
+              "personaje": "amigo",
+              "nombre": "Terry Brown",
+              "rol": "Los Angeles",
+              "pelo": "#1d1712",
+              "ropa": "#2c3a5a",
+              "peinado": "raya"
+            }
+          }
+        },
+        "c2-johnson": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "amigo",
+            "nombre": "Thomas Johnson",
+            "anios": "Las Vegas",
+            "rol": "The fifth friend",
+            "pelo": "#2a2018",
+            "ropa": "#4a3a2a",
+            "palabra_anios": "Johnson,",
+            "palabra_rol": "from"
+          }
+        },
+        "c2-sources": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Where this comes from",
+            "fichas": [
+              {
+                "texto": "News reports",
+                "dibujo": "documento",
+                "palabra": "news"
+              },
+              {
+                "texto": "Court summaries",
+                "dibujo": "balanza",
+                "palabra": "court"
+              }
+            ]
+          }
+        },
+        "c2-hill": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "amigo",
+            "nombre": "Eugene Hill",
+            "anios": "Remember",
+            "rol": "His name matters later",
+            "pelo": "#2a1f18",
+            "ropa": "#3a2a4a",
+            "palabra_anios": "Hill's",
+            "palabra_rol": "name"
+          }
+        },
+        "c2-gear": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Floor plans",
+                "palabra": "plans"
+              },
+              {
+                "texto": "Ski masks",
+                "palabra": "masks"
+              },
+              {
+                "texto": "Headsets",
+                "palabra": "headsets."
+              }
+            ]
+          }
+        },
+        "c2-party": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "FRIDAY NIGHT,",
+              "A HOUSE PARTY"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "September",
+              "numero": "12",
+              "abajo": "Friday",
+              "lado": "derecha",
+              "palabra": "twelfth,"
+            }
+          }
+        },
+        "c2-route": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "The Friday night",
+            "hitos": [
+              {
+                "anio": "Fri",
+                "texto": "A house party"
+              },
+              {
+                "anio": "Then",
+                "texto": "On to the depot",
+                "palabra": "depot,"
+              },
+              {
+                "anio": "Waiting",
+                "texto": "The Friday cash",
+                "palabra": "where"
+              }
+            ]
+          }
+        },
+        "c2-has": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "What Pace has",
+            "fichas": [
+              {
+                "texto": "Keys to the building",
+                "dibujo": "documento",
+                "palabra": "keys"
+              },
+              {
+                "texto": "When the vault is open",
+                "dibujo": "reloj",
+                "palabra": "knows",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c2-follows": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "ALMOST EVERYTHING",
+              "ELSE FOLLOWS",
+              "FROM THAT"
+            ],
+            "resalta": 2
+          }
+        },
+        "c2-lunch": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "guardia",
+            "nombre": "The night shift",
+            "anios": "Lunch break",
+            "rol": "A little after midnight",
+            "palabra_anios": "lunch",
+            "palabra_rol": "midnight,"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f18",
-          "texto": "The answer is the inside. On the night of the robbery, the police immediately realize it was an inside job."
+          "escena": "c2-inside",
+          "texto": "The answer is the inside. On the night of the robbery, the police immediately realize it was an inside job.",
+          "cortes": [
+            {
+              "escena": "c2-job",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f19",
+          "escena": "c2-pace",
           "texto": "The man at the center is Allen Pace the third, from Compton, California. He works for Dunbar as a regional safety inspector."
         },
         {
           "id": "f20",
-          "texto": "His job takes him through the company's buildings. That includes the depot on Mateo Street, and according to accounts of the case, he photographs it and studies it while he is on the clock."
+          "escena": "c2-buildings",
+          "texto": "His job takes him through the company's buildings. That includes the depot on Mateo Street, and according to accounts of the case, he photographs it and studies it while he is on the clock.",
+          "cortes": [
+            {
+              "escena": "c2-accounts",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f21",
-          "texto": "Then, the day before the robbery, Dunbar fires him. Reports say it is for tampering with company vehicles."
+          "escena": "c2-fired",
+          "texto": "Then, the day before the robbery, Dunbar fires him. Reports say it is for tampering with company vehicles.",
+          "cortes": [
+            {
+              "escena": "c2-reason",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f22",
-          "texto": "He does not plan alone. Accounts say he brings in five childhood friends, and they become the crew. The others are his friends, and he is the one who knows the depot."
+          "escena": "c2-alone",
+          "texto": "He does not plan alone. Accounts say he brings in five childhood friends, and they become the crew. The others are his friends, and he is the one who knows the depot.",
+          "cortes": [
+            {
+              "escena": "c2-five",
+              "palabra": 10
+            },
+            {
+              "escena": "c2-knows",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f23",
-          "texto": "Eugene Hill, from Bellflower, and Erik Boyd, from Buena Park. Freddie McCrary, from Arleta, and Terry Brown, from Los Angeles. And Thomas Johnson, from Las Vegas."
+          "escena": "c2-pair",
+          "texto": "Eugene Hill, from Bellflower, and Erik Boyd, from Buena Park. Freddie McCrary, from Arleta, and Terry Brown, from Los Angeles. And Thomas Johnson, from Las Vegas.",
+          "cortes": [
+            {
+              "escena": "c2-duo",
+              "palabra": 10
+            },
+            {
+              "escena": "c2-johnson",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f24",
-          "texto": "Everything in this story comes from news reports and court summaries, and everyone named here was convicted. Keep Hill's name in mind, because it matters later."
+          "escena": "c2-sources",
+          "texto": "Everything in this story comes from news reports and court summaries, and everyone named here was convicted. Keep Hill's name in mind, because it matters later.",
+          "cortes": [
+            {
+              "escena": "c2-hill",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f25",
+          "escena": "c2-gear",
           "texto": "They work from floor plans of the depot, and they bring ski masks and radio headsets."
         },
         {
           "id": "f26",
-          "texto": "On Friday night, September twelfth, the six meet at a house party. Then they head to the depot, where the Friday cash is waiting."
+          "escena": "c2-party",
+          "texto": "On Friday night, September twelfth, the six meet at a house party. Then they head to the depot, where the Friday cash is waiting.",
+          "cortes": [
+            {
+              "escena": "c2-route",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f27",
-          "texto": "Pace has keys to the building, and he knows when the vault is open. Almost everything else in this story follows from that."
+          "escena": "c2-has",
+          "texto": "Pace has keys to the building, and he knows when the vault is open. Almost everything else in this story follows from that.",
+          "cortes": [
+            {
+              "escena": "c2-follows",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f28",
+          "escena": "c2-lunch",
           "texto": "A little after midnight, the night shift goes on its lunch break."
         }
       ]
@@ -499,58 +1555,352 @@
       "id": "c3",
       "titulo": "The Open Vault",
       "sub": "Mateo Street, Los Angeles · September 1997",
-      "escenas": {},
+      "escenas": {
+        "c3-ownkeys": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "NO FORCED ENTRY",
+              "HIS OWN KEYS"
+            ],
+            "resalta": 1
+          }
+        },
+        "c3-pace-keys": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "inspector",
+            "nombre": "Allen Pace III",
+            "anios": "His own keys",
+            "rol": "Opens it with them",
+            "palabra_anios": "Pace",
+            "palabra_rol": "opens"
+          }
+        },
+        "c3-barrier": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE BARRIER IS",
+              "INSIDE KNOWLEDGE"
+            ],
+            "resalta": 1,
+            "insignia": "Not a wall or a safe"
+          }
+        },
+        "c3-which": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Which door",
+                "palabra": "door,"
+              },
+              {
+                "texto": "Which key",
+                "palabra": "key,"
+              },
+              {
+                "texto": "Friday night",
+                "palabra": "Friday"
+              }
+            ]
+          }
+        },
+        "c3-lunch": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "about",
+            "cifra": "12:30",
+            "unidad": "a.m.",
+            "rotulo": "Guards start their lunch breaks",
+            "dibujo": "reloj"
+          }
+        },
+        "c3-guards": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "guardia",
+            "anios": "Night shift",
+            "rol": "Surprised, one by one",
+            "palabra_anios": "workers",
+            "palabra_rol": "one"
+          }
+        },
+        "c3-tape": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "EMPLOYEES BOUND",
+              "WITH DUCT TAPE"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c3-six": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 6,
+            "unidad": "men",
+            "rotulo": "in the crew"
+          }
+        },
+        "c3-noshots": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "BY EVERY ACCOUNT,",
+              "NO SHOTS FIRED"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c3-informed": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "The plan",
+            "fichas": [
+              {
+                "texto": "Not complicated",
+                "dibujo": "documento",
+                "palabra": "plan"
+              },
+              {
+                "texto": "Very well informed",
+                "dibujo": "balanza",
+                "palabra": "just",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c3-clock": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE CLOCK",
+              "IS RUNNING"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "clock"
+          }
+        },
+        "c3-timing": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Friday cash",
+                "palabra": "Friday"
+              },
+              {
+                "texto": "Open vault",
+                "palabra": "open"
+              },
+              {
+                "texto": "Lunch 12:30",
+                "palabra": "lunch"
+              }
+            ]
+          }
+        },
+        "c3-guess": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "HOW LONG TO LOAD",
+              "ALMOST $19 MILLION",
+              "INTO A TRUCK?"
+            ],
+            "resalta": 2,
+            "insignia": "Guess before I tell you",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-thirty": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 30,
+            "unidad": "minutes",
+            "rotulo": "In the accounts of the case"
+          }
+        },
+        "c3-uhaul": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "The money",
+                "palabra": "money"
+              },
+              {
+                "texto": "Rented truck",
+                "palabra": "rented"
+              }
+            ]
+          }
+        },
+        "c3-weight": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Think about the weight",
+            "fichas": [
+              {
+                "texto": "Every bill a $100",
+                "dibujo": "moneda",
+                "palabra": "every"
+              },
+              {
+                "texto": "$18.9 million",
+                "dibujo": "documento",
+                "palabra": "eighteen"
+              }
+            ]
+          }
+        },
+        "c3-pounds": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "more than",
+            "valor": 400,
+            "unidad": "pounds",
+            "rotulo": "even if every bill were a $100"
+          }
+        },
+        "c3-quiet": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE DEPOT",
+              "GOES QUIET"
+            ],
+            "resalta": 1
+          }
+        },
+        "c3-behind": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Crew has it",
+                "palabra": "has"
+              },
+              {
+                "texto": "Left behind",
+                "palabra": "stays"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f29",
-          "texto": "The crew is already inside. They do not force the building. According to accounts of the case, Pace opens it with his own keys."
+          "escena": "c3-ownkeys",
+          "texto": "The crew is already inside. They do not force the building. According to accounts of the case, Pace opens it with his own keys.",
+          "cortes": [
+            {
+              "escena": "c3-pace-keys",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f30",
-          "texto": "This is the barrier, and it is not a wall or a safe. It is inside knowledge: which door, which key, and what the building is doing on a Friday night."
+          "escena": "c3-barrier",
+          "texto": "This is the barrier, and it is not a wall or a safe. It is inside knowledge: which door, which key, and what the building is doing on a Friday night.",
+          "cortes": [
+            {
+              "escena": "c3-which",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f31",
+          "escena": "c3-lunch",
           "texto": "They wait in the staff area until about twelve-thirty a.m., when the guards start taking their lunch breaks."
         },
         {
           "id": "f32",
-          "texto": "They surprise the workers one by one. The guards are overpowered as they take their breaks, and the employees are bound with duct tape."
+          "escena": "c3-guards",
+          "texto": "They surprise the workers one by one. The guards are overpowered as they take their breaks, and the employees are bound with duct tape.",
+          "cortes": [
+            {
+              "escena": "c3-tape",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f33",
-          "texto": "Some of the crew carry pistols and a shotgun. By every account, no shots are fired."
+          "escena": "c3-six",
+          "texto": "Some of the crew carry pistols and a shotgun. By every account, no shots are fired.",
+          "cortes": [
+            {
+              "escena": "c3-noshots",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f34",
+          "escena": "c3-informed",
           "texto": "The plan is not complicated. It is just very well informed."
         },
         {
           "id": "f35",
-          "texto": "The vault is open, the workers are secured, and the clock is running. The whole plan depends on timing: the Friday cash, the open vault, and a lunch break at twelve-thirty."
+          "escena": "c3-clock",
+          "texto": "The vault is open, the workers are secured, and the clock is running. The whole plan depends on timing: the Friday cash, the open vault, and a lunch break at twelve-thirty.",
+          "cortes": [
+            {
+              "escena": "c3-timing",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f36",
+          "escena": "c3-guess",
           "texto": "Guess before I tell you: how long does it take to load almost nineteen million dollars into a truck?",
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f37",
+          "escena": "c3-thirty",
           "texto": "Thirty minutes. That is the figure in the accounts of the case.",
           "interaccion": "revela-cifra"
         },
         {
           "id": "f38",
+          "escena": "c3-uhaul",
           "texto": "The money goes into a rented U-Haul truck."
         },
         {
           "id": "f39",
-          "texto": "Think about the weight. Even if every bill were a hundred, eighteen point nine million dollars would weigh more than four hundred pounds."
+          "escena": "c3-weight",
+          "texto": "Think about the weight. Even if every bill were a hundred, eighteen point nine million dollars would weigh more than four hundred pounds.",
+          "cortes": [
+            {
+              "escena": "c3-pounds",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f40",
-          "texto": "The truck pulls away, and the depot goes quiet. The crew has what it came for. But one thing stays behind."
+          "escena": "c3-quiet",
+          "texto": "The truck pulls away, and the depot goes quiet. The crew has what it came for. But one thing stays behind.",
+          "cortes": [
+            {
+              "escena": "c3-behind",
+              "palabra": 9
+            }
+          ]
         }
       ]
     },
@@ -558,56 +1908,441 @@
       "id": "c4",
       "titulo": "The Morning After",
       "sub": "Los Angeles · September 13, 1997",
-      "escenas": {},
+      "escenas": {
+        "c4-morning": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "BY MORNING,",
+              "A CRIME SCENE"
+            ],
+            "resalta": 1
+          }
+        },
+        "c4-gone": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 18.9,
+            "decimales": 1,
+            "moneda": "$",
+            "unidad": "million",
+            "rotulo": "gone",
+            "palabra": "eighteen"
+          }
+        },
+        "c4-onenight": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "One night. One company.",
+            "fichas": [
+              {
+                "texto": "A lot of cash",
+                "dibujo": "moneda",
+                "palabra": "cash"
+              },
+              {
+                "texto": "A lot of questions",
+                "dibujo": "documento",
+                "palabra": "questions",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-nobreakin": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "NO SIGN OF",
+              "A BREAK-IN"
+            ],
+            "resalta": 1
+          }
+        },
+        "c4-police": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "detective",
+            "anios": "To the police",
+            "rol": "An inside job",
+            "palabra_anios": "police,",
+            "palabra_rol": "this"
+          }
+        },
+        "c4-whoknew": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "WHO KNEW",
+              "THIS BUILDING?"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c4-list": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "inspector",
+            "nombre": "The fired inspector",
+            "anios": "On the list",
+            "rol": "Looked at closely",
+            "palabra_anios": "list,",
+            "palabra_rol": "they"
+          }
+        },
+        "c4-nothing": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "NOTHING LINKS",
+              "HIM TO THE ROBBERY"
+            ],
+            "resalta": 0
+          }
+        },
+        "c4-oneclue": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "just",
+            "valor": 1,
+            "unidad": "physical clue",
+            "rotulo": "found at the depot"
+          }
+        },
+        "c4-lens": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "A PLASTIC",
+              "TAILLIGHT LENS"
+            ],
+            "resalta": 1,
+            "insignia": "Not from any Dunbar vehicle"
+          }
+        },
+        "c4-match": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Lens",
+                "palabra": "lens"
+              },
+              {
+                "texto": "U-Haul truck",
+                "palabra": "U-Haul"
+              }
+            ]
+          }
+        },
+        "c4-rented": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "A PLACE TO START:",
+              "WHO RENTED ONE?"
+            ],
+            "resalta": 1
+          }
+        },
+        "c4-narrows": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "What the lens tells them",
+            "fichas": [
+              {
+                "texto": "The kind of truck",
+                "dibujo": "documento",
+                "palabra": "truck,"
+              },
+              {
+                "texto": "Not the person",
+                "dibujo": "balanza",
+                "palabra": "not"
+              },
+              {
+                "texto": "For now: the lens",
+                "dibujo": "reloj",
+                "palabra": "now,",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-theory": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "A theory",
+                "palabra": "theory,"
+              },
+              {
+                "texto": "A suspect",
+                "palabra": "suspect"
+              },
+              {
+                "texto": "One piece",
+                "palabra": "piece"
+              }
+            ]
+          }
+        },
+        "c4-years": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Until the case is closed",
+            "cifras": [
+              {
+                "valor": 2,
+                "unidad": "years",
+                "rotulo": "About, to first arrests",
+                "palabra": "two"
+              },
+              {
+                "valor": 3,
+                "unidad": "years",
+                "rotulo": "More than, in court",
+                "palabra": "three",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-myth": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "STILL THE BIGGEST",
+              "CASH ROBBERY",
+              "IN U.S. HISTORY?"
+            ],
+            "resalta": 2,
+            "insignia": "Myth or reality?",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-verdict": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Still the biggest?",
+            "fichas": [
+              {
+                "texto": "Reality, with an asterisk",
+                "dibujo": "balanza",
+                "palabra": "Reality,",
+                "resalta": true
+              },
+              {
+                "texto": "At the time: largest",
+                "dibujo": "calendario",
+                "palabra": "largest"
+              }
+            ]
+          }
+        },
+        "c4-sylmar": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -118.35,
+                  34.12
+                ],
+                "ancho": 2.6
+              }
+            ],
+            "lugares": [
+              {
+                "texto": "Dunbar depot",
+                "lugar": [
+                  -118.24,
+                  34.04
+                ],
+                "tipo": "origen",
+                "palabra": "topped"
+              },
+              {
+                "texto": "Sylmar",
+                "lugar": [
+                  -118.449,
+                  34.307
+                ],
+                "tipo": "destino",
+                "palabra": "Sylmar,"
+              }
+            ]
+          }
+        },
+        "c4-count": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Sylmar's total",
+            "fichas": [
+              {
+                "texto": "Early: up to $30M",
+                "dibujo": "documento",
+                "palabra": "thirty"
+              },
+              {
+                "texto": "Later: above $20M",
+                "dibujo": "balanza",
+                "palabra": "twenty",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-today": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Dunbar's take",
+            "cifras": [
+              {
+                "cifra": "18.9",
+                "moneda": "$",
+                "unidad": "million",
+                "rotulo": "Then",
+                "palabra": "eighteen"
+              },
+              {
+                "valor": 35,
+                "moneda": "$",
+                "unidad": "million",
+                "rotulo": "Today's money, more than",
+                "palabra": "thirty-five",
+                "resalta": true
+              }
+            ],
+            "barras": false
+          }
+        },
+        "c4-fast": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "STEALING IT",
+              "WAS THE FAST PART"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "thieves"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f41",
-          "texto": "By morning, the depot is a crime scene, and eighteen point nine million dollars is gone. That is a lot of cash for one night, and a lot of questions for one company."
+          "escena": "c4-morning",
+          "texto": "By morning, the depot is a crime scene, and eighteen point nine million dollars is gone. That is a lot of cash for one night, and a lot of questions for one company.",
+          "cortes": [
+            {
+              "escena": "c4-gone",
+              "palabra": 8
+            },
+            {
+              "escena": "c4-onenight",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f42",
-          "texto": "And nothing about it looks like a break-in. To the police, this is an inside job."
+          "escena": "c4-nobreakin",
+          "texto": "And nothing about it looks like a break-in. To the police, this is an inside job.",
+          "cortes": [
+            {
+              "escena": "c4-police",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f43",
-          "texto": "So they start with the obvious question: who knew this building? The fired inspector is on the list, and they look closely at Pace. But they find nothing that links him to the robbery."
+          "escena": "c4-whoknew",
+          "texto": "So they start with the obvious question: who knew this building? The fired inspector is on the list, and they look closely at Pace. But they find nothing that links him to the robbery.",
+          "cortes": [
+            {
+              "escena": "c4-list",
+              "palabra": 11
+            },
+            {
+              "escena": "c4-nothing",
+              "palabra": 24
+            }
+          ]
         },
         {
           "id": "f44",
-          "texto": "What they do find at the depot is one physical clue: a plastic taillight lens that does not belong to any Dunbar vehicle."
+          "escena": "c4-oneclue",
+          "texto": "What they do find at the depot is one physical clue: a plastic taillight lens that does not belong to any Dunbar vehicle.",
+          "cortes": [
+            {
+              "escena": "c4-lens",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f45",
-          "texto": "The lens turns out to match the kind used on U-Haul trucks. Now investigators have a place to start: who rented one?"
+          "escena": "c4-match",
+          "texto": "The lens turns out to match the kind used on U-Haul trucks. Now investigators have a place to start: who rented one?",
+          "cortes": [
+            {
+              "escena": "c4-rented",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f46",
-          "texto": "It narrows down the kind of truck, but not the person behind the wheel. For now, the lens is all they have. Detectives have a theory, a suspect they cannot prove, and one piece of plastic."
+          "escena": "c4-narrows",
+          "texto": "It narrows down the kind of truck, but not the person behind the wheel. For now, the lens is all they have. Detectives have a theory, a suspect they cannot prove, and one piece of plastic.",
+          "cortes": [
+            {
+              "escena": "c4-theory",
+              "palabra": 22
+            }
+          ]
         },
         {
           "id": "f47",
+          "escena": "c4-years",
           "texto": "It will take about two years to make the first arrests, and more than three years to finish the case in court."
         },
         {
           "id": "f48",
+          "escena": "c4-myth",
           "texto": "Myth or reality? This is still the biggest cash robbery in U.S. history.",
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f49",
+          "escena": "c4-verdict",
           "texto": "Reality, with an asterisk. At the time, it was called the largest cash robbery in the country."
         },
         {
           "id": "f50",
-          "texto": "Then, in two thousand twenty-four, a break-in at a cash storage facility in Sylmar, also in Los Angeles, topped it. Early reports said as much as thirty million dollars, and later estimates put it above twenty million."
+          "escena": "c4-sylmar",
+          "texto": "Then, in two thousand twenty-four, a break-in at a cash storage facility in Sylmar, also in Los Angeles, topped it. Early reports said as much as thirty million dollars, and later estimates put it above twenty million.",
+          "cortes": [
+            {
+              "escena": "c4-count",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f51",
+          "escena": "c4-today",
           "texto": "In today's money, Dunbar's eighteen point nine million would be worth more than thirty-five million dollars."
         },
         {
           "id": "f52",
+          "escena": "c4-fast",
           "texto": "But stealing a fortune was the fast part. Now the thieves have to wait."
         }
       ]
@@ -615,127 +2350,1066 @@
     {
       "id": "c5",
       "titulo": "The Quiet Years",
-      "sub": "Los Angeles · 1997 to 1999",
-      "escenas": {},
+      "sub": "California and Nevada",
+      "escenas": {
+        "c5-works": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "The getaway works",
+            "fichas": [
+              {
+                "texto": "Truck leaves the depot",
+                "dibujo": "reloj",
+                "palabra": "truck"
+              },
+              {
+                "texto": "Money inside",
+                "dibujo": "moneda",
+                "palabra": "money",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-years": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "more than",
+            "valor": 2,
+            "unidad": "years",
+            "rotulo": "and no one is arrested"
+          }
+        },
+        "c5-route": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE TRUCK'S ROUTE",
+              "IS NOT DOCUMENTED"
+            ],
+            "resalta": 1,
+            "insignia": "Not publicly documented"
+          }
+        },
+        "c5-lived": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  -116.6,
+                  34.75
+                ],
+                "ancho": 7.4
+              }
+            ],
+            "lugares": [
+              {
+                "texto": "Los Angeles County",
+                "lugar": [
+                  -118.24,
+                  34.05
+                ],
+                "tipo": "punto",
+                "lado": "izquierda",
+                "palabra": "Los"
+              },
+              {
+                "texto": "Orange County",
+                "lugar": [
+                  -117.85,
+                  33.8
+                ],
+                "tipo": "punto",
+                "lado": "derecha",
+                "palabra": "Orange"
+              },
+              {
+                "texto": "Las Vegas",
+                "lugar": [
+                  -115.14,
+                  36.17
+                ],
+                "tipo": "punto",
+                "palabra": "Vegas"
+              }
+            ]
+          }
+        },
+        "c5-wait": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "amigo",
+            "nombre": "The crew",
+            "anios": "The plan",
+            "rol": "They wait",
+            "palabra_anios": "crew",
+            "palabra_rol": "wait."
+          }
+        },
+        "c5-sixmonths": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "about",
+            "valor": 6,
+            "unidad": "months",
+            "rotulo": "before moving the cash",
+            "palabra": "six"
+          }
+        },
+        "c5-longtime": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "A LONG TIME",
+              "TO SIT ON IT"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "time"
+          }
+        },
+        "c5-help": {
+          "plantilla": "tablero",
+          "datos": {
+            "personajes": [
+              {
+                "personaje": "amigo",
+                "nombre": "David Matsumoto",
+                "corto": "Matsumoto",
+                "rol": "Lawyer",
+                "peinado": "raya",
+                "pelo": "#1a1a1a",
+                "sombrero": "ninguno",
+                "cuello": "corbata",
+                "ropa": "#2c3a4d",
+                "gafas": true
+              },
+              {
+                "personaje": "amigo",
+                "nombre": "Joaquin Bin",
+                "corto": "Bin",
+                "rol": "Office manager",
+                "peinado": "corto",
+                "pelo": "#3a2c22",
+                "sombrero": "ninguno",
+                "cuello": "corbata",
+                "ropa": "#4a3a32"
+              }
+            ],
+            "titulo": "They get help",
+            "palabras": {
+              "personajes": "Matsumoto,",
+              "titulo": "help."
+            }
+          }
+        },
+        "c5-million": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 1,
+            "moneda": "$",
+            "unidad": "million",
+            "rotulo": "each, for helping with the cash"
+          }
+        },
+        "c5-police": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Meanwhile",
+            "fichas": [
+              {
+                "texto": "Checking U-Haul rentals",
+                "dibujo": "documento",
+                "palabra": "checking"
+              },
+              {
+                "texto": "Pace: still looked at",
+                "dibujo": "balanza",
+                "palabra": "Pace",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-noname": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "The lens",
+                "palabra": "lens"
+              },
+              {
+                "texto": "No name",
+                "palabra": "name,"
+              },
+              {
+                "texto": "Not proven",
+                "palabra": "proven"
+              }
+            ]
+          }
+        },
+        "c5-time": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "actual": 2,
+            "palabra_actual": "two,",
+            "hitos": [
+              {
+                "anio": "Months",
+                "texto": "Pass",
+                "palabra": "Months"
+              },
+              {
+                "anio": "1 year",
+                "texto": "Still nothing",
+                "palabra": "year."
+              },
+              {
+                "anio": "2 years",
+                "texto": "And no one is arrested",
+                "palabra": "two,"
+              }
+            ]
+          }
+        },
+        "c5-nochase": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "NOTHING TO SEE:",
+              "NO CHASE,",
+              "NO SUSPECT"
+            ],
+            "resalta": 2,
+            "insignia": "To the outside world"
+          }
+        },
+        "c5-jax": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "guardia",
+            "nombre": "Jacksonville driver",
+            "anios": "Caught",
+            "rol": "Within five months",
+            "palabra_anios": "caught",
+            "palabra_rol": "five"
+          }
+        },
+        "c5-notlike": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "NOTHING LIKE THAT",
+              "FOR TWO YEARS"
+            ],
+            "resalta": 1
+          }
+        },
+        "c5-six": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "None of the six caught by",
+            "fichas": [
+              {
+                "texto": "A chase",
+                "dibujo": "bandera"
+              },
+              {
+                "texto": "A camera",
+                "dibujo": "documento",
+                "palabra": "camera.",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-stack": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "ONE STACK OF CASH",
+              "BRINGS IT ALL BACK"
+            ],
+            "resalta": 1
+          }
+        },
+        "c5-twoyrs": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "about",
+            "valor": 2,
+            "unidad": "years",
+            "rotulo": "after the robbery"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f53",
-          "texto": "The getaway itself works. The truck leaves the depot with the money inside, and for more than two years, no one is arrested."
+          "escena": "c5-works",
+          "texto": "The getaway itself works. The truck leaves the depot with the money inside, and for more than two years, no one is arrested.",
+          "cortes": [
+            {
+              "escena": "c5-years",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f54",
-          "texto": "Where the truck goes next is not publicly documented. What is known is where the six men live: in Los Angeles County, in Orange County, and in Las Vegas."
+          "escena": "c5-route",
+          "texto": "Where the truck goes next is not publicly documented. What is known is where the six men live: in Los Angeles County, in Orange County, and in Las Vegas.",
+          "cortes": [
+            {
+              "escena": "c5-lived",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f55",
-          "texto": "Then the crew does something simple: they wait. For about six months, they hold off before moving the cash."
+          "escena": "c5-wait",
+          "texto": "Then the crew does something simple: they wait. For about six months, they hold off before moving the cash.",
+          "cortes": [
+            {
+              "escena": "c5-sixmonths",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f56",
+          "escena": "c5-longtime",
           "texto": "Six months is a long time to sit on that much money."
         },
         {
           "id": "f57",
-          "texto": "When they do, they get help. A Los Angeles lawyer, David Matsumoto, and his office manager, Joaquin Bin, each receive a million dollars for helping the crew make the cash look legitimate."
+          "escena": "c5-help",
+          "texto": "When they do, they get help. A Los Angeles lawyer, David Matsumoto, and his office manager, Joaquin Bin, each receive a million dollars for helping the crew make the cash look legitimate.",
+          "cortes": [
+            {
+              "escena": "c5-million",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f59",
-          "texto": "Meanwhile, the police keep checking U-Haul rentals, and Pace is still looked at. But the lens has not led to a name, and by every account, nothing is proven against him."
+          "escena": "c5-police",
+          "texto": "Meanwhile, the police keep checking U-Haul rentals, and Pace is still looked at. But the lens has not led to a name, and by every account, nothing is proven against him.",
+          "cortes": [
+            {
+              "escena": "c5-noname",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f60",
+          "escena": "c5-time",
           "texto": "Months pass. Then a year. Then two, and still no one is arrested."
         },
         {
           "id": "f61",
+          "escena": "c5-nochase",
           "texto": "To the outside world, there is nothing to see: no chase, and no suspect in custody."
         },
         {
           "id": "f62",
-          "texto": "Remember the Jacksonville driver, who was caught within five months. Here, nothing like that happens for two years. None of these six is caught by a chase or a camera."
+          "escena": "c5-jax",
+          "texto": "Remember the Jacksonville driver, who was caught within five months. Here, nothing like that happens for two years. None of these six is caught by a chase or a camera.",
+          "cortes": [
+            {
+              "escena": "c5-notlike",
+              "palabra": 10
+            },
+            {
+              "escena": "c5-six",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f63",
-          "texto": "And then, about two years after the robbery, one stack of cash brings it all back."
+          "escena": "c5-twoyrs",
+          "texto": "And then, about two years after the robbery, one stack of cash brings it all back.",
+          "cortes": [
+            {
+              "escena": "c5-stack",
+              "palabra": 8
+            }
+          ]
         }
       ]
     },
     {
       "id": "c6",
       "titulo": "The Stack of Cash",
-      "sub": "Los Angeles · 1999 to 2020",
-      "escenas": {},
+      "sub": "Los Angeles · 2001",
+      "escenas": {
+        "c6-hill": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "amigo",
+            "nombre": "Eugene Hill",
+            "anios": "Accounts say",
+            "rol": "Pays a friend with cash",
+            "palabra_anios": "accounts,",
+            "palabra_rol": "pays"
+          }
+        },
+        "c6-straps": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "A STACK OF CASH",
+              "IN BANK STRAPS"
+            ],
+            "resalta": 1,
+            "insignia": "Paid to a friend, a real estate broker",
+            "dibujo": "moneda",
+            "palabra_dibujo": "stack"
+          }
+        },
+        "c6-broker": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "corredor",
+            "nombre": "A real estate broker",
+            "anios": "Hill's friend",
+            "rol": "Goes to the police"
+          }
+        },
+        "c6-rental": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "The rental record",
+            "fichas": [
+              {
+                "texto": "Hill rented a U-Haul",
+                "dibujo": "documento",
+                "palabra": "rented"
+              },
+              {
+                "texto": "The day of the robbery",
+                "dibujo": "calendario",
+                "palabra": "day",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-match": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "The lens",
+                "palabra": "lens"
+              },
+              {
+                "texto": "That truck",
+                "palabra": "truck"
+              }
+            ]
+          }
+        },
+        "c6-confess": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "HILL IS ARRESTED,",
+              "AND CONFESSES"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-names": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "He names",
+            "fichas": [
+              {
+                "texto": "Five other robbers",
+                "dibujo": "bandera",
+                "palabra": "five"
+              },
+              {
+                "texto": "Three who helped",
+                "dibujo": "moneda",
+                "palabra": "three",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-custody": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "all",
+            "valor": 6,
+            "unidad": "robbers",
+            "rotulo": "in custody"
+          }
+        },
+        "c6-sixnames": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Not a lens",
+                "palabra": "lens."
+              },
+              {
+                "texto": "Six names",
+                "palabra": "names.",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-clue": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "WHICH CLUE",
+              "DID MOST DAMAGE?"
+            ],
+            "resalta": 1,
+            "insignia": "Quick question",
+            "todo_al_inicio": true
+          }
+        },
+        "c6-options": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "The lens",
+                "palabra": "lens,"
+              },
+              {
+                "texto": "The rental",
+                "palabra": "rental,"
+              },
+              {
+                "texto": "The cash",
+                "palabra": "cash?"
+              }
+            ]
+          }
+        },
+        "c6-trial": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "inspector",
+              "nombre": "Allen Pace III",
+              "rol": "Feb 2001: convicted at trial"
+            },
+            "derecha": {
+              "personaje": "amigo",
+              "nombre": "Erik Boyd",
+              "peinado": "corto",
+              "pelo": "#2a1f18",
+              "sombrero": "ninguno",
+              "ropa": "#3a2a44",
+              "rol": "Feb 2001: convicted at trial"
+            }
+          }
+        },
+        "c6-four": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE OTHER FOUR",
+              "PLEADED GUILTY"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-top": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Sentences",
+            "cifras": [
+              {
+                "valor": 17,
+                "unidad": "years",
+                "rotulo": "Boyd, about",
+                "palabra": "seventeen"
+              },
+              {
+                "valor": 24,
+                "unidad": "years",
+                "rotulo": "Pace",
+                "palabra": "twenty-four",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-four-names": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Roughly 8 to 10 years each",
+            "fichas": [
+              {
+                "texto": "Hill",
+                "dibujo": "balanza",
+                "palabra": "Hill,"
+              },
+              {
+                "texto": "McCrary",
+                "dibujo": "documento",
+                "palabra": "McCrary,"
+              },
+              {
+                "texto": "Brown",
+                "dibujo": "balanza",
+                "palabra": "Brown,"
+              },
+              {
+                "texto": "Johnson",
+                "dibujo": "documento",
+                "palabra": "Johnson"
+              }
+            ]
+          }
+        },
+        "c6-helpers": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "amigo",
+              "nombre": "David Matsumoto",
+              "rol": "More than 2 years",
+              "peinado": "raya",
+              "pelo": "#1a1a1a",
+              "sombrero": "ninguno",
+              "cuello": "corbata",
+              "ropa": "#2c3a4d",
+              "gafas": true
+            },
+            "derecha": {
+              "personaje": "amigo",
+              "nombre": "Joaquin Bin",
+              "rol": "More than 2 years",
+              "peinado": "corto",
+              "pelo": "#3a2c22",
+              "sombrero": "ninguno",
+              "cuello": "corbata",
+              "ropa": "#4a3a32"
+            }
+          }
+        },
+        "c6-license": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE LAWYER GIVES",
+              "UP HIS LICENSE"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-payback": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "The order",
+            "fichas": [
+              {
+                "texto": "All of the robbers",
+                "dibujo": "bandera",
+                "palabra": "robbers"
+              },
+              {
+                "texto": "Ordered to pay it back",
+                "dibujo": "balanza",
+                "palabra": "ordered",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-full": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 18.9,
+            "decimales": 1,
+            "moneda": "$",
+            "unidad": "million",
+            "rotulo": "the full amount"
+          }
+        },
+        "c6-third": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "LESS THAN",
+              "A THIRD"
+            ],
+            "resalta": 1,
+            "insignia": "Of the loot, recovered"
+          }
+        },
+        "c6-five": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "about",
+            "valor": 5,
+            "moneda": "$",
+            "unidad": "million",
+            "rotulo": "recovered"
+          }
+        },
+        "c6-rest": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "The rest",
+            "fichas": [
+              {
+                "texto": "Most of it",
+                "dibujo": "moneda",
+                "palabra": "Most"
+              },
+              {
+                "texto": "Never found",
+                "dibujo": "reloj",
+                "palabra": "never",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-fromnight": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "FROM THE NIGHT",
+              "TO THE SENTENCE"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-fouryears": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "nearly",
+            "valor": 4,
+            "unidad": "years",
+            "rotulo": "from robbery to sentence"
+          }
+        },
+        "c6-out": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "inspector",
+            "nombre": "Allen Pace III",
+            "anios": "October 2020",
+            "rol": "Out of federal prison",
+            "palabra_anios": "October",
+            "palabra_rol": "federal"
+          }
+        },
+        "c6-sight": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "PLAN LASTS AS LONG",
+              "AS THE MONEY STAYS",
+              "OUT OF SIGHT"
+            ],
+            "resalta": 2
+          }
+        },
+        "c6-busted": {
+          "plantilla": "veredicto",
+          "datos": {
+            "tipo": "busted",
+            "palabra": "busted",
+            "lineas": [
+              "ARRESTED · TWO YEARS LATER",
+              "SENTENCED · 2001",
+              "LOOT · MOSTLY NEVER FOUND"
+            ],
+            "botin": {
+              "robado": 18900000,
+              "recuperado": 5000000,
+              "moneda": "$",
+              "etiqueta_robado": "Stolen",
+              "etiqueta_recuperado": "Recovered"
+            }
+          }
+        },
+        "c6-bustedby": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Busted by",
+            "fichas": [
+              {
+                "texto": "A piece of plastic",
+                "dibujo": "documento",
+                "palabra": "plastic,"
+              },
+              {
+                "texto": "A rental record",
+                "dibujo": "calendario",
+                "palabra": "rental"
+              },
+              {
+                "texto": "A stack of cash",
+                "dibujo": "moneda",
+                "palabra": "stack",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-recap1": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Friday night",
+                "palabra": "Friday"
+              },
+              {
+                "texto": "30 minutes",
+                "palabra": "thirty"
+              },
+              {
+                "texto": "The depot",
+                "palabra": "depot,"
+              }
+            ]
+          }
+        },
+        "c6-recap2": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "actual": 3,
+            "palabra_actual": "sentences",
+            "hitos": [
+              {
+                "anio": "Lens",
+                "texto": "A taillight lens",
+                "palabra": "taillight"
+              },
+              {
+                "anio": "2 years",
+                "texto": "Two quiet years",
+                "palabra": "quiet"
+              },
+              {
+                "anio": "Cash",
+                "texto": "A stack of cash",
+                "palabra": "stack"
+              },
+              {
+                "anio": "2001",
+                "texto": "Sentences",
+                "palabra": "sentences"
+              }
+            ]
+          }
+        },
+        "c6-q": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "WHICH MISTAKE",
+              "WOULD YOU SPOT",
+              "FIRST?"
+            ],
+            "resalta": 2,
+            "insignia": "Tell me in the comments",
+            "todo_al_inicio": true
+          }
+        },
+        "c6-sub": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "SUBSCRIBE",
+            "rotulo": "Getaway Kings: the next case"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f64",
-          "texto": "According to published accounts, Eugene Hill pays a friend, a real estate broker, with a stack of cash that is still wrapped in its original bank straps."
+          "escena": "c6-hill",
+          "texto": "According to published accounts, Eugene Hill pays a friend, a real estate broker, with a stack of cash that is still wrapped in its original bank straps.",
+          "cortes": [
+            {
+              "escena": "c6-straps",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f65",
+          "escena": "c6-broker",
           "texto": "The broker goes to the police."
         },
         {
           "id": "f66",
-          "texto": "Detectives find that Hill rented a U-Haul on the day of the robbery, and the lens from the depot traces back to a truck like that one."
+          "escena": "c6-rental",
+          "texto": "Detectives find that Hill rented a U-Haul on the day of the robbery, and the lens from the depot traces back to a truck like that one.",
+          "cortes": [
+            {
+              "escena": "c6-match",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f67",
-          "texto": "Hill is arrested, and he confesses. He names the five other robbers, and three more men who helped with the money."
+          "escena": "c6-confess",
+          "texto": "Hill is arrested, and he confesses. He names the five other robbers, and three more men who helped with the money.",
+          "cortes": [
+            {
+              "escena": "c6-names",
+              "palabra": 6
+            }
+          ]
         },
         {
           "id": "f68",
+          "escena": "c6-custody",
           "texto": "Soon after, all six robbers are in custody."
         },
         {
           "id": "f69",
+          "escena": "c6-sixnames",
           "texto": "Now the case is no longer about a lens. It is about six names."
         },
         {
           "id": "f70",
+          "escena": "c6-clue",
           "texto": "Quick question before the verdict: which clue do you think did the most damage, the lens, the rental, or the cash?",
+          "cortes": [
+            {
+              "escena": "c6-options",
+              "palabra": 14
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f71",
-          "texto": "In February of two thousand one, Pace and Boyd are convicted at trial. The other four have pleaded guilty."
+          "escena": "c6-trial",
+          "texto": "In February of two thousand one, Pace and Boyd are convicted at trial. The other four have pleaded guilty.",
+          "cortes": [
+            {
+              "escena": "c6-four",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f72",
-          "texto": "Boyd is sentenced to about seventeen years. Pace, the man the court says masterminded it, gets twenty-four. Hill, McCrary, Brown, and Johnson get roughly eight to ten years each."
+          "escena": "c6-top",
+          "texto": "Boyd is sentenced to about seventeen years. Pace, the man the court says masterminded it, gets twenty-four. Hill, McCrary, Brown, and Johnson get roughly eight to ten years each.",
+          "cortes": [
+            {
+              "escena": "c6-four-names",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f73",
-          "texto": "The lawyer and his office manager get more than two years each, and the lawyer gives up his law license. All of the robbers are ordered to pay back the full eighteen point nine million dollars."
+          "escena": "c6-helpers",
+          "texto": "The lawyer and his office manager get more than two years each, and the lawyer gives up his law license. All of the robbers are ordered to pay back the full eighteen point nine million dollars.",
+          "cortes": [
+            {
+              "escena": "c6-license",
+              "palabra": 12
+            },
+            {
+              "escena": "c6-payback",
+              "palabra": 20
+            },
+            {
+              "escena": "c6-full",
+              "palabra": 31
+            }
+          ]
         },
         {
           "id": "f74",
-          "texto": "Police recover less than a third of the loot, about five million dollars. Most of the rest has never been found."
+          "escena": "c6-third",
+          "texto": "Police recover less than a third of the loot, about five million dollars. Most of the rest has never been found.",
+          "cortes": [
+            {
+              "escena": "c6-five",
+              "palabra": 9
+            },
+            {
+              "escena": "c6-rest",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f75",
-          "texto": "From the night of the robbery to Pace's sentence, it takes nearly four years."
+          "escena": "c6-fromnight",
+          "texto": "From the night of the robbery to Pace's sentence, it takes nearly four years.",
+          "cortes": [
+            {
+              "escena": "c6-fouryears",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f76",
+          "escena": "c6-out",
           "texto": "Pace walks out of federal prison in October of twenty twenty."
         },
         {
           "id": "f77",
+          "escena": "c6-sight",
           "texto": "In other words, the plan lasts exactly as long as the money stays out of sight."
         },
         {
           "id": "f78",
-          "texto": "The verdict: busted. Not by a chase, but by a piece of plastic, a rental record, and a stack of cash a broker took to the police."
+          "escena": "c6-busted",
+          "texto": "The verdict: busted. Not by a chase, but by a piece of plastic, a rental record, and a stack of cash a broker took to the police.",
+          "cortes": [
+            {
+              "escena": "c6-bustedby",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f79",
+          "escena": "c6-recap1",
           "texto": "Quick recap, in order: a Friday night in September, thirty minutes at the depot, a taillight lens, two quiet years, a stack of cash, and sentences in two thousand one.",
+          "cortes": [
+            {
+              "escena": "c6-recap2",
+              "palabra": 14
+            }
+          ],
           "interaccion": "repaso"
         },
         {
           "id": "f80",
+          "escena": "c6-q",
           "texto": "Which mistake would you have spotted first? Tell me in the comments, and subscribe to Getaway Kings for the next case.",
+          "cortes": [
+            {
+              "escena": "c6-sub",
+              "palabra": 12
+            }
+          ],
           "interaccion": "comentar"
         }
       ]

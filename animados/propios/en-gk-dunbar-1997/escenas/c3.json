@@ -1,0 +1,218 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-ownkeys": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["NO FORCED ENTRY", "HIS OWN KEYS"],
+        "resalta": 1
+      }
+    },
+    "c3-pace-keys": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "inspector",
+        "nombre": "Allen Pace III",
+        "anios": "His own keys",
+        "rol": "Opens it with them",
+        "palabra_anios": "Pace",
+        "palabra_rol": "opens"
+      }
+    },
+    "c3-barrier": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE BARRIER IS", "INSIDE KNOWLEDGE"],
+        "resalta": 1,
+        "insignia": "Not a wall or a safe"
+      }
+    },
+    "c3-which": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Which door", "palabra": "door," },
+          { "texto": "Which key", "palabra": "key," },
+          { "texto": "Friday night", "palabra": "Friday" }
+        ]
+      }
+    },
+    "c3-lunch": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "about",
+        "cifra": "12:30",
+        "unidad": "a.m.",
+        "rotulo": "Guards start their lunch breaks",
+        "dibujo": "reloj"
+      }
+    },
+    "c3-guards": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "guardia",
+        "anios": "Night shift",
+        "rol": "Surprised, one by one",
+        "palabra_anios": "workers",
+        "palabra_rol": "one"
+      }
+    },
+    "c3-tape": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["EMPLOYEES BOUND", "WITH DUCT TAPE"],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c3-six": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 6,
+        "unidad": "men",
+        "rotulo": "in the crew"
+      }
+    },
+    "c3-noshots": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["BY EVERY ACCOUNT,", "NO SHOTS FIRED"],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c3-informed": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The plan",
+        "fichas": [
+          { "texto": "Not complicated", "dibujo": "documento", "palabra": "plan" },
+          { "texto": "Very well informed", "dibujo": "balanza", "palabra": "just", "resalta": true }
+        ]
+      }
+    },
+    "c3-clock": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE CLOCK", "IS RUNNING"],
+        "resalta": 1,
+        "dibujo": "reloj",
+        "palabra_dibujo": "clock"
+      }
+    },
+    "c3-timing": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Friday cash", "palabra": "Friday" },
+          { "texto": "Open vault", "palabra": "open" },
+          { "texto": "Lunch 12:30", "palabra": "lunch" }
+        ]
+      }
+    },
+    "c3-guess": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["HOW LONG TO LOAD", "ALMOST $19 MILLION", "INTO A TRUCK?"],
+        "resalta": 2,
+        "insignia": "Guess before I tell you",
+        "todo_al_inicio": true
+      }
+    },
+    "c3-thirty": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 30,
+        "unidad": "minutes",
+        "rotulo": "In the accounts of the case"
+      }
+    },
+    "c3-uhaul": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "The money", "palabra": "money" },
+          { "texto": "Rented truck", "palabra": "rented" }
+        ]
+      }
+    },
+    "c3-weight": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Think about the weight",
+        "fichas": [
+          { "texto": "Every bill a $100", "dibujo": "moneda", "palabra": "every" },
+          { "texto": "$18.9 million", "dibujo": "documento", "palabra": "eighteen" }
+        ]
+      }
+    },
+    "c3-pounds": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "more than",
+        "valor": 400,
+        "unidad": "pounds",
+        "rotulo": "even if every bill were a $100"
+      }
+    },
+    "c3-quiet": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": ["THE DEPOT", "GOES QUIET"],
+        "resalta": 1
+      }
+    },
+    "c3-behind": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "Crew has it", "palabra": "has" },
+          { "texto": "Left behind", "palabra": "stays" }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f29",
+      "escena": "c3-ownkeys",
+      "cortes": [{ "escena": "c3-pace-keys", "palabra": 11 }]
+    },
+    {
+      "id": "f30",
+      "escena": "c3-barrier",
+      "cortes": [{ "escena": "c3-which", "palabra": 17 }]
+    },
+    { "id": "f31", "escena": "c3-lunch" },
+    {
+      "id": "f32",
+      "escena": "c3-guards",
+      "cortes": [{ "escena": "c3-tape", "palabra": 16 }]
+    },
+    {
+      "id": "f33",
+      "escena": "c3-six",
+      "cortes": [{ "escena": "c3-noshots", "palabra": 9 }]
+    },
+    { "id": "f34", "escena": "c3-informed" },
+    {
+      "id": "f35",
+      "escena": "c3-clock",
+      "cortes": [{ "escena": "c3-timing", "palabra": 13 }]
+    },
+    { "id": "f36", "escena": "c3-guess" },
+    { "id": "f37", "escena": "c3-thirty" },
+    { "id": "f38", "escena": "c3-uhaul" },
+    {
+      "id": "f39",
+      "escena": "c3-weight",
+      "cortes": [{ "escena": "c3-pounds", "palabra": 15 }]
+    },
+    {
+      "id": "f40",
+      "escena": "c3-quiet",
+      "cortes": [{ "escena": "c3-behind", "palabra": 9 }]
+    }
+  ]
+}
+

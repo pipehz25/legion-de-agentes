@@ -94,3 +94,33 @@ Sigla: **WP** = [Wikipedia, Vincenzo Peruggia](https://en.wikipedia.org/wiki/Vin
 
 - Los dos amigos que ayudaron a Peruggia (solo COL), los 6.500 volantes y los 40.000 francos de recompensa (solo NZH), los casi 60 inspectores y las 257 huellas (solo SOR), «no hay alarma eléctrica» y el número de guardias (no confirmados), Kafka y Brod mirando el hueco (solo NZH), el rastro de Brasil y Japón (solo COL), la fecha del nacimiento de su hija o su tienda de pintura (TIME, WP: irrelevante).
 - Valor en dólares de las 500.000 liras: The American Magazine dice unos 100.000 dólares y The Art Newspaper unos 650.000 (probablemente una conversión moderna); ninguna se verificó con una tasa de 1913, así que la voz y la pantalla dicen «500,000 lire».
+
+## Verificación para el paquete de YouTube (2026-12-10)
+
+Releído con fuentes que se pudieron abrir: The Art Newspaper (2024), Slate (2011), Sortiraparis, TIME (2010), Wikipedia (apoyo), búsquedas de NPR, Smithsonian, History.com y Guinness. **Smithsonian, History.com, History Today y Britannica devolvieron 403 o redirección** al abrirlos: solo se vieron sus titulares y resúmenes de buscador. Por eso los datos de abajo se apoyan en las demás.
+
+| Dato del guion | Resultado |
+|---|---|
+| Lunes 21 de agosto de 1911 | Confirmado: Wikipedia, Slate, Sortiraparis, The Art Newspaper (21 ago). Era el cierre semanal del verano (Wikipedia) |
+| 26 horas | Confirmado por History Hit y NZ Herald (NG dice «más de 24»). Ni Slate, ni TIME, ni Wikipedia lo dicen: la descripción dice «about 26 hours» |
+| Louis Béroud halla las cuatro clavijas el martes | Confirmado: Slate (a las 11 se avisa a la policía), The Week, Sortiraparis |
+| El Louvre cerrado una semana | The Week (reabrió el 29 de agosto), Collector, HH |
+| Apollinaire arrestado el 7 de septiembre y Picasso interrogado | Confirmado: Slate, Sortiraparis (La Santé del 7 al 11), The Art Newspaper. **Matiz:** The Art Newspaper y Wikipedia dicen que Picasso también fue «arrestado»; el guion dice «brought in for questioning», que es compatible y más prudente |
+| Peruggia visitado por la policía **«twice in September»** (f44) | **NO CONFIRMADO.** Solo Wikipedia dice «visited his apartment and questioned him twice». Slate dice que un detective lo visitó **una vez**; TIME y Sortiraparis solo dicen «en los primeros días» sin número. Corrección propuesta abajo |
+| Huella | Sortiraparis: Bertillon halló huellas en el marco y el vidrio y se compararon con las de 257 empleados sin coincidencia (TIME y The Week igual). Slate la pone en la pared y de pulgar izquierdo. El guion dice «on the glass»: compatible con Sortiraparis, discutido en lugar |
+| 500.000 liras, carta a Geri, Geri y Poggi | Confirmado: The Art Newspaper (500.000 liras), Slate (carta del 29 nov. 1913 firmada «Leonardo»), Collector, WP, HH. Poggi: Collector, WP, HH, Sortiraparis |
+| Arresto a mediados de diciembre de 1913 | Fechas discutidas: 10 dic. (Sortiraparis, HH), 11 (Slate/History.com por el resumen de buscador), 12 (Wikipedia, Collector). «mid-December» cubre las tres sin precisión; **«in December» sería más seguro** |
+| Regreso al Louvre el 4 de enero de 1914 | Confirmado: Sortiraparis, HH, pie de foto de Wikipedia. TIME dice 1913 y el texto de Wikipedia también: error de esas fuentes |
+| Sentencia de un año y 15 días, reducida a unos siete meses | Confirmado en lo central: Wikipedia, Collector, NZH, Sortiraparis, Guinness, Slate (rebaja el 29 de julio de 1914 a siete meses y nueve días). Discutido: TIME dice seis meses y Smithsonian (por resumen) ocho. «about seven months» es la lectura mayoritaria |
+| Muerte en 1925 a los 44 años | Confirmado: Wikipedia (8 oct. 1925, ataque al corazón), Collector, TIME, The Week |
+| NYT el 23 de agosto (f41) | **DISCUTIDO.** The Collector dice 23 de agosto; NPR y Smithsonian dan el titular del NYT del 24 («60 Detectives Seek Stolen Mona Lisa»); NZ Herald dice que The Washington Post la dio primero. Corrección propuesta abajo |
+
+### Frases del guion que la verificación desmiente o debilita
+
+1. **f44**: «Detectives even come to Peruggia's door, twice in September. They question him, accept his alibi, and leave. The painting is in the apartment the whole time.» → «Detectives even come to Peruggia's door in September. They question him, accept his alibi, and leave. The painting is in the apartment the whole time.» (quitar «twice»: Slate dice una visita y solo Wikipedia dice dos).
+2. **f41**: «On August twenty-third, The New York Times reports the theft, and newspapers on both sides of the Atlantic follow.» → «Within days, The New York Times reports the theft, and newspapers on both sides of the Atlantic follow.» (23 o 24 de agosto según la fuente).
+3. **f62** (opcional): «…arrest Peruggia in his hotel room in mid-December…» → «…in December…» (las fuentes van del 10 al 12).
+4. **f66** (opcional): «cut to about seven months» está bien, pero conviene que la voz no suene a cifra exacta; ya dice «about».
+5. **f6** (matiz, sin cambio necesario): «that letter ends it». La carta abre el contacto; lo que lo delata es el intento de venta y el aviso de Geri y Poggi. El título dice «a Letter … Got the Thief BUSTED», coherente con lo que cuentan Slate y The Week (la carta lleva a Geri, Geri a la policía).
+
+La descripción no da por hecho nada de lo discutido: cómo entró, Londres, Valfierno y las copias, el patriotismo, la fecha del arresto y la sentencia exacta.
