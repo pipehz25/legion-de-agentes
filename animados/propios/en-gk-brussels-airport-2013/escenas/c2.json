@@ -1,0 +1,317 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-who": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "WHO WERE THE",
+          "EIGHT MEN?",
+          "NO COURT HAS SAID"
+        ],
+        "resalta": 2
+      }
+    },
+    "c2-know": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "What we know",
+            "palabra": "know"
+          },
+          {
+            "texto": "Prosecutors",
+            "palabra": "prosecutors"
+          }
+        ]
+      }
+    },
+    "c2-masked": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "falso_policia",
+        "nombre": "Eight men",
+        "anios": "Masked",
+        "rol": "Dark clothing like police uniforms",
+        "palabra_anios": "masked",
+        "palabra_rol": "clothing"
+      }
+    },
+    "c2-vehicles": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 2,
+        "unidad": "black vehicles",
+        "rotulo": "With flashing blue lights",
+        "contar": true
+      }
+    },
+    "c2-passoff": {
+      "plantilla": "cita",
+      "datos": {
+        "texto": "They tried to pass themselves off as police officers",
+        "autor": "Prosecutors' spokeswoman",
+        "fuente": "News reports, Feb 2013",
+        "medallon": false
+      }
+    },
+    "c2-notseen": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "MOST HEISTS:",
+          "NOT BEING SEEN"
+        ],
+        "resalta": 1
+      }
+    },
+    "c2-believed": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "guardia",
+        "nombre": "This heist",
+        "anios": "Be seen",
+        "rol": "And be believed",
+        "palabra_anios": "seen",
+        "palabra_rol": "and",
+        "expresion": "serio"
+      }
+    },
+    "c2-lights": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "WHAT DO POLICE",
+          "LIGHTS ON AN",
+          "AIRFIELD MEAN?"
+        ],
+        "resalta": 2
+      }
+    },
+    "c2-steps": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Wrong",
+            "palabra": "wrong"
+          },
+          {
+            "texto": "Official",
+            "palabra": "official"
+          },
+          {
+            "texto": "Step aside",
+            "palabra": "step"
+          }
+        ]
+      }
+    },
+    "c2-no": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "NO TUNNEL",
+          "NO DRILL",
+          "NO VAULT"
+        ],
+        "resalta": 2,
+        "todo_al_inicio": true
+      }
+    },
+    "c2-costume": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "A costume",
+            "palabra": "costume"
+          },
+          {
+            "texto": "Short window",
+            "palabra": "window"
+          }
+        ]
+      }
+    },
+    "c2-pro": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "inspector",
+        "nombre": "Prosecutors",
+        "anios": "The robbers",
+        "rol": "Very professional",
+        "palabra_anios": "robbers",
+        "palabra_rol": "professional"
+      }
+    },
+    "c2-timing": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE TIMING",
+          "WAS ALMOST",
+          "TOO GOOD"
+        ],
+        "resalta": 2
+      }
+    },
+    "c2-window": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "The window",
+        "sub": "After the truck, before takeoff",
+        "lugares": [
+          {
+            "texto": "Armored truck",
+            "dibujo": "carro",
+            "x": 0.2,
+            "y": 0.72,
+            "exacto": true,
+            "palabra": "armored"
+          },
+          {
+            "texto": "The plane",
+            "dibujo": "punto",
+            "x": 0.78,
+            "y": 0.3,
+            "exacto": true,
+            "palabra": "plane"
+          }
+        ],
+        "ruta": {
+          "de": 0,
+          "a": 0
+        },
+        "marcas": [
+          {
+            "tipo": "rotulo",
+            "texto": "Short window",
+            "x": 0.5,
+            "y": 0.5,
+            "palabra": "short"
+          }
+        ],
+        "nota": "Schematic, not to scale"
+      }
+    },
+    "c2-help": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "MANY SUSPECTED",
+          "HELP FROM",
+          "THE INSIDE"
+        ],
+        "resalta": 2
+      }
+    },
+    "c2-plane": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "piloto",
+        "nombre": "On the plane",
+        "anios": "Nobody knows",
+        "rol": "Anything is wrong",
+        "palabra_anios": "nobody",
+        "palabra_rol": "wrong"
+      }
+    },
+    "c2-moving": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE BLUE LIGHTS",
+          "ARE ALREADY",
+          "MOVING"
+        ],
+        "resalta": 2,
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f21",
+      "escena": "c2-who"
+    },
+    {
+      "id": "f22",
+      "escena": "c2-know",
+      "cortes": [
+        {
+          "escena": "c2-masked",
+          "palabra": 7
+        },
+        {
+          "escena": "c2-vehicles",
+          "palabra": 17
+        }
+      ]
+    },
+    {
+      "id": "f23",
+      "escena": "c2-passoff"
+    },
+    {
+      "id": "f24",
+      "escena": "c2-notseen",
+      "cortes": [
+        {
+          "escena": "c2-believed",
+          "palabra": 7
+        }
+      ]
+    },
+    {
+      "id": "f25",
+      "escena": "c2-lights",
+      "cortes": [
+        {
+          "escena": "c2-steps",
+          "palabra": 10
+        }
+      ]
+    },
+    {
+      "id": "f27",
+      "escena": "c2-no",
+      "cortes": [
+        {
+          "escena": "c2-costume",
+          "palabra": 13
+        }
+      ]
+    },
+    {
+      "id": "f28",
+      "escena": "c2-pro",
+      "cortes": [
+        {
+          "escena": "c2-timing",
+          "palabra": 7
+        },
+        {
+          "escena": "c2-window",
+          "palabra": 16
+        }
+      ]
+    },
+    {
+      "id": "f29",
+      "escena": "c2-help"
+    },
+    {
+      "id": "f30",
+      "escena": "c2-plane",
+      "cortes": [
+        {
+          "escena": "c2-moving",
+          "palabra": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-stopped": {
+      "plantilla": "tablero",
+      "datos": {
+        "personajes": [
+          {
+            "personaje": "piloto",
+            "rol": "Flight to Zurich"
+          },
+          {
+            "personaje": "guardia",
+            "rol": "Armored-truck guard"
+          }
+        ],
+        "titulo": "Stopped at the plane",
+        "palabras": {
+          "personajes": "plane",
+          "hilos": "guards",
+          "titulo": "plane"
+        }
+      }
+    },
+    "c4-hurt": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "NOBODY",
+          "IS HURT"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c4-load": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "From the hold to the cars",
+        "sub": "Parcels change hands",
+        "lugares": [
+          {
+            "texto": "Plane hold",
+            "dibujo": "punto",
+            "x": 0.22,
+            "y": 0.28,
+            "lado": "abajo",
+            "exacto": true,
+            "en": 0.1
+          },
+          {
+            "texto": "Two cars",
+            "dibujo": "carro",
+            "x": 0.78,
+            "y": 0.72,
+            "lado": "arriba",
+            "exacto": true,
+            "en": 0.3
+          }
+        ],
+        "ruta": {
+          "de": 0,
+          "a": 1,
+          "forma": "curva",
+          "por": [
+            [
+              0.5,
+              0.45
+            ]
+          ],
+          "estilo": "solida",
+          "palabra": "About",
+          "hasta": "cars"
+        },
+        "cifra": {
+          "valor": 120,
+          "antes": "about",
+          "unidad": "parcels",
+          "rotulo": "of diamonds"
+        },
+        "nota": "Schematic, not to scale"
+      }
+    },
+    "c4-nothing": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "PASSENGERS",
+          "SEE NOTHING"
+        ],
+        "resalta": 1,
+        "insignia": "Until the flight is cancelled"
+      }
+    },
+    "c4-leave": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Cars leave",
+            "palabra": "leave"
+          },
+          {
+            "texto": "Police called",
+            "palabra": "Police"
+          },
+          {
+            "texto": "Probe begins",
+            "palabra": "investigation"
+          }
+        ]
+      }
+    },
+    "c4-nobody": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "NOBODY KNOWS",
+          "HOW MUCH"
+        ],
+        "resalta": 1,
+        "insignia": "At first"
+      }
+    },
+    "c4-350": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "as high as",
+        "valor": 350,
+        "unidad": "million",
+        "rotulo": "Early reports guessed"
+      }
+    },
+    "c4-later": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Later figures",
+        "fichas": [
+          {
+            "texto": "Near 38 million euros",
+            "dibujo": "moneda",
+            "palabra": "thirty-eight"
+          },
+          {
+            "texto": "About $50 million",
+            "dibujo": "moneda",
+            "palabra": "fifty",
+            "resalta": true
+          },
+          {
+            "texto": "\"Heist of the century\"",
+            "dibujo": "documento",
+            "palabra": "heist"
+          }
+        ]
+      }
+    },
+    "c4-inside": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "AN INSIDE",
+          "JOB?"
+        ],
+        "resalta": 1,
+        "insignia": "Myth or reality?",
+        "todo_al_inicio": true
+      }
+    },
+    "c4-unproven": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "An inside job?",
+        "fichas": [
+          {
+            "texto": "UNPROVEN",
+            "dibujo": "balanza",
+            "palabra": "Unproven",
+            "resalta": true
+          },
+          {
+            "texto": "A consultant was certain",
+            "dibujo": "documento",
+            "palabra": "consultant"
+          },
+          {
+            "texto": "The timing raised doubts",
+            "dibujo": "reloj",
+            "palabra": "timing"
+          }
+        ]
+      }
+    },
+    "c4-zero": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "0",
+        "unidad": "people",
+        "rotulo": "Convicted as the insider"
+      }
+    },
+    "c4-where": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "WHERE ARE",
+          "THE DIAMONDS?"
+        ],
+        "resalta": 1,
+        "insignia": "The question",
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f41",
+      "escena": "c4-stopped",
+      "cortes": [
+        {
+          "escena": "c4-hurt",
+          "palabra": 12
+        }
+      ]
+    },
+    {
+      "id": "f42",
+      "escena": "c4-load"
+    },
+    {
+      "id": "f43",
+      "escena": "c4-nothing"
+    },
+    {
+      "id": "f44",
+      "escena": "c4-leave"
+    },
+    {
+      "id": "f46",
+      "escena": "c4-nobody",
+      "cortes": [
+        {
+          "escena": "c4-350",
+          "palabra": 8
+        }
+      ]
+    },
+    {
+      "id": "f47",
+      "escena": "c4-later"
+    },
+    {
+      "id": "f48",
+      "escena": "c4-inside"
+    },
+    {
+      "id": "f49",
+      "escena": "c4-unproven",
+      "cortes": [
+        {
+          "escena": "c4-zero",
+          "palabra": 17
+        }
+      ]
+    },
+    {
+      "id": "f50",
+      "escena": "c4-where"
+    }
+  ]
+}

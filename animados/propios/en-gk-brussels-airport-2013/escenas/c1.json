@@ -1,0 +1,359 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-map": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          {
+            "centro": [
+              4.5,
+              51
+            ],
+            "ancho": 7
+          },
+          {
+            "centro": [
+              4.4,
+              51.15
+            ],
+            "ancho": 4,
+            "palabra": "Antwerp"
+          }
+        ],
+        "lugares": [
+          {
+            "texto": "Antwerp",
+            "lugar": [
+              4.4,
+              51.22
+            ],
+            "tipo": "origen",
+            "palabra": "Antwerp"
+          }
+        ],
+        "nota": "Schematic map"
+      }
+    },
+    "c1-leave": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "STONES LEAVE",
+          "EVERY DAY",
+          "FOR THE GLOBE"
+        ],
+        "resalta": 1
+      }
+    },
+    "c1-route": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          {
+            "centro": [
+              4.45,
+              51.06
+            ],
+            "ancho": 4.5
+          }
+        ],
+        "ruta": {
+          "puntos": [
+            [
+              4.4,
+              51.22
+            ],
+            [
+              4.47,
+              51.03
+            ],
+            [
+              4.48,
+              50.9
+            ]
+          ],
+          "estilo": "solida",
+          "movil": "furgon",
+          "palabra": "carries",
+          "hasta": "Airport"
+        },
+        "lugares": [
+          {
+            "texto": "Antwerp",
+            "lugar": [
+              4.4,
+              51.22
+            ],
+            "tipo": "origen",
+            "en": 0.1
+          },
+          {
+            "texto": "Brussels Airport",
+            "lugar": [
+              4.48,
+              50.9
+            ],
+            "tipo": "destino",
+            "palabra": "Brussels"
+          }
+        ],
+        "panel": {
+          "titulo": "The run",
+          "filas": [
+            {
+              "etiqueta": "Distance",
+              "valor": "27 mi",
+              "palabra": "twenty-seven"
+            }
+          ]
+        },
+        "nota": "Schematic map"
+      }
+    },
+    "c1-zurich": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "BOUND FOR",
+          "ZURICH,",
+          "SWITZERLAND"
+        ],
+        "resalta": 1
+      }
+    },
+    "c1-parcels": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 120,
+        "antes": "about",
+        "unidad": "parcels",
+        "rotulo": "Mostly uncut diamonds",
+        "contar": true
+      }
+    },
+    "c1-load": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "From truck to plane",
+        "sub": "About 120 parcels, mostly uncut",
+        "lugares": [
+          {
+            "texto": "Armored truck",
+            "dibujo": "carro",
+            "x": 0.2,
+            "y": 0.72,
+            "exacto": true,
+            "en": 0.1
+          },
+          {
+            "texto": "The plane",
+            "dibujo": "punto",
+            "x": 0.76,
+            "y": 0.3,
+            "exacto": true,
+            "palabra": "plane"
+          }
+        ],
+        "ruta": {
+          "de": 0,
+          "a": 1,
+          "estilo": "solida",
+          "palabra": "into"
+        },
+        "nota": "Schematic, not to scale"
+      }
+    },
+    "c1-worth": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "What the parcels are worth",
+        "barras": false,
+        "cifras": [
+          {
+            "valor": 38,
+            "moneda": "€",
+            "unidad": "million",
+            "antes": "about",
+            "rotulo": "In euros",
+            "palabra": "thirty-eight"
+          },
+          {
+            "valor": 50,
+            "moneda": "$",
+            "unidad": "million",
+            "antes": "roughly",
+            "rotulo": "In dollars, at the time",
+            "palabra": "fifty",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c1-each": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "EACH PARCEL",
+          "AVERAGES",
+          "AROUND €300,000"
+        ],
+        "resalta": 2,
+        "dibujo": "moneda",
+        "palabra_dibujo": "euros"
+      }
+    },
+    "c1-aboard": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "On the plane",
+        "cifras": [
+          {
+            "valor": 29,
+            "unidad": "passengers",
+            "rotulo": "Already on board",
+            "palabra": "twenty-nine"
+          },
+          {
+            "valor": 4,
+            "unidad": "crew members",
+            "rotulo": "Waiting for takeoff",
+            "palabra": "four",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c1-airport": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "NO REMOTE",
+          "AIRSTRIP:",
+          "A BUSY AIRPORT"
+        ],
+        "resalta": 2
+      }
+    },
+    "c1-rules": {
+      "plantilla": "cita",
+      "datos": {
+        "texto": "We abide by the most stringent rules",
+        "autor": "Airport spokesman",
+        "fuente": "News reports, Feb 2013",
+        "medallon": false
+      }
+    },
+    "c1-lights": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Blue lights",
+            "palabra": "flashing"
+          },
+          {
+            "texto": "Roll toward",
+            "palabra": "toward"
+          },
+          {
+            "texto": "A plane",
+            "palabra": "plane"
+          }
+        ]
+      }
+    },
+    "c1-ask": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "WOULD YOU STOP",
+          "TO ASK WHO",
+          "IS INSIDE?"
+        ],
+        "resalta": 2,
+        "insignia": "Quick question",
+        "todo_al_inicio": true
+      }
+    },
+    "c1-bet": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "falso_policia",
+        "nombre": "Eight men",
+        "anios": "That night",
+        "rol": "Bet everything on the answer",
+        "palabra_anios": "night",
+        "palabra_rol": "bet"
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f10",
+      "escena": "c1-map",
+      "cortes": [
+        {
+          "escena": "c1-leave",
+          "palabra": 16
+        }
+      ]
+    },
+    {
+      "id": "f11",
+      "escena": "c1-route"
+    },
+    {
+      "id": "f12",
+      "escena": "c1-zurich"
+    },
+    {
+      "id": "f13",
+      "escena": "c1-parcels",
+      "cortes": [
+        {
+          "escena": "c1-load",
+          "palabra": 8
+        }
+      ]
+    },
+    {
+      "id": "f14",
+      "escena": "c1-worth"
+    },
+    {
+      "id": "f16",
+      "escena": "c1-each"
+    },
+    {
+      "id": "f17",
+      "escena": "c1-aboard"
+    },
+    {
+      "id": "f18",
+      "escena": "c1-airport",
+      "cortes": [
+        {
+          "escena": "c1-rules",
+          "palabra": 11
+        }
+      ]
+    },
+    {
+      "id": "f19",
+      "escena": "c1-lights",
+      "cortes": [
+        {
+          "escena": "c1-ask",
+          "palabra": 16
+        }
+      ],
+      "pausa_despues": 2.5
+    },
+    {
+      "id": "f20",
+      "escena": "c1-bet"
+    }
+  ]
+}

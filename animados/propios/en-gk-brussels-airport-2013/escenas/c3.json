@@ -1,0 +1,284 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-layers": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "The barrier",
+            "palabra": "barrier"
+          },
+          {
+            "texto": "Fences",
+            "palabra": "fences"
+          },
+          {
+            "texto": "Gates",
+            "palabra": "gates"
+          }
+        ]
+      }
+    },
+    "c3-away": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "AND GUARDS KEEP",
+          "STRANGERS AWAY"
+        ],
+        "resalta": 1,
+        "insignia": "Badges and guards"
+      }
+    },
+    "c3-fence": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "titulo": "An airfield, in concept",
+        "sub": "Fence, runway, plane",
+        "lugares": [
+          {
+            "texto": "Perimeter fence",
+            "dibujo": "punto",
+            "x": 0.18,
+            "y": 0.74,
+            "lado": "arriba",
+            "exacto": true,
+            "en": 0.1
+          },
+          {
+            "texto": "Plane",
+            "dibujo": "punto",
+            "x": 0.8,
+            "y": 0.26,
+            "lado": "abajo",
+            "exacto": true,
+            "en": 0.3
+          }
+        ],
+        "marcas": [
+          {
+            "tipo": "rotulo",
+            "texto": "Runway",
+            "x": 0.3,
+            "y": 0.5,
+            "en": 0.5
+          }
+        ],
+        "ruta": {
+          "de": 0,
+          "a": 1,
+          "forma": "curva",
+          "por": [
+            [
+              0.45,
+              0.6
+            ]
+          ],
+          "estilo": "solida",
+          "palabra": "came",
+          "hasta": "plane"
+        },
+        "nota": "Schematic, not to scale"
+      }
+    },
+    "c3-costume": {
+      "plantilla": "tablero",
+      "datos": {
+        "personajes": [
+          {
+            "personaje": "falso_policia",
+            "rol": "Police-style clothing"
+          },
+          {
+            "personaje": "piloto",
+            "rol": "Flight to Zurich"
+          }
+        ],
+        "titulo": "Who questions the police?",
+        "palabras": {
+          "personajes": "that",
+          "hilos": "Police",
+          "titulo": "question"
+        }
+      }
+    },
+    "c3-clock": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE CLOCK",
+          "WAS TIGHT"
+        ],
+        "resalta": 1,
+        "dibujo": "reloj",
+        "palabra_dibujo": "clock"
+      }
+    },
+    "c3-times": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Two times",
+        "barras": false,
+        "cifras": [
+          {
+            "cifra": "8:05",
+            "rotulo": "Flight due to leave",
+            "palabra": "five"
+          },
+          {
+            "valor": 20,
+            "unidad": "minutes",
+            "rotulo": "Cars came about this early",
+            "palabra": "twenty",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c3-window": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "ALL OF IT FITS",
+          "INSIDE THE WINDOW"
+        ],
+        "resalta": 1,
+        "dibujo": "reloj"
+      }
+    },
+    "c3-guess": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "HOW MANY MINUTES BETWEEN THE TWO?",
+        "fichas": [
+          {
+            "texto": "Cars reach the plane",
+            "dibujo": "reloj",
+            "palabra": "cars"
+          },
+          {
+            "texto": "Cars drive away",
+            "dibujo": "bandera",
+            "palabra": "drive",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c3-five": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 5,
+        "unidad": "minutes",
+        "rotulo": "According to prosecutors",
+        "dibujo": "reloj",
+        "palabra": "Five"
+      }
+    },
+    "c3-three": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "SOME ACCOUNTS",
+          "SAY 3 MINUTES"
+        ],
+        "resalta": 1,
+        "dibujo": "balanza",
+        "palabra_dibujo": "accounts"
+      }
+    },
+    "c3-permin": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "Next to the value",
+        "barras": false,
+        "cifras": [
+          {
+            "valor": 50,
+            "moneda": "$",
+            "unidad": "million",
+            "rotulo": "About the value",
+            "palabra": "fifty"
+          },
+          {
+            "valor": 10,
+            "moneda": "$",
+            "unidad": "million",
+            "rotulo": "A minute, in round numbers",
+            "palabra": "ten",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c3-what": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "WHAT HAPPENS IN",
+          "THOSE 5 MINUTES?"
+        ],
+        "resalta": 1,
+        "insignia": "Inside the window"
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f31",
+      "escena": "c3-layers",
+      "cortes": [
+        {
+          "escena": "c3-away",
+          "palabra": 13
+        }
+      ]
+    },
+    {
+      "id": "f32",
+      "escena": "c3-fence"
+    },
+    {
+      "id": "f33",
+      "escena": "c3-costume"
+    },
+    {
+      "id": "f34",
+      "escena": "c3-clock",
+      "cortes": [
+        {
+          "escena": "c3-times",
+          "palabra": 11
+        }
+      ]
+    },
+    {
+      "id": "f35",
+      "escena": "c3-window"
+    },
+    {
+      "id": "f36",
+      "escena": "c3-guess"
+    },
+    {
+      "id": "f37",
+      "escena": "c3-five",
+      "cortes": [
+        {
+          "escena": "c3-three",
+          "palabra": 5
+        }
+      ]
+    },
+    {
+      "id": "f39",
+      "escena": "c3-permin"
+    },
+    {
+      "id": "f40",
+      "escena": "c3-what"
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-titular": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "8 MEN AS POLICE",
+          "2 BLACK CARS",
+          "BLUE LIGHTS"
+        ],
+        "resalta": 2,
+        "insignia": "A real case",
+        "todo_al_inicio": true
+      }
+    },
+    "c0-pax": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 29,
+        "unidad": "passengers",
+        "rotulo": "Who never notice a thing",
+        "contar": true
+      }
+    },
+    "c0-date": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "JUST BEFORE EIGHT",
+          "AT NIGHT"
+        ],
+        "resalta": 1,
+        "calendario": {
+          "arriba": "Monday",
+          "numero": "18",
+          "abajo": "Feb 2013",
+          "lado": "derecha",
+          "palabra": "eighteenth"
+        },
+        "todo_al_inicio": true
+      }
+    },
+    "c0-map": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          {
+            "centro": [
+              4.45,
+              50.85
+            ],
+            "ancho": 6
+          },
+          {
+            "centro": [
+              6.3,
+              49.2
+            ],
+            "ancho": 13,
+            "palabra": "Zurich"
+          }
+        ],
+        "ruta": {
+          "puntos": [
+            [
+              4.48,
+              50.9
+            ],
+            [
+              8.54,
+              47.38
+            ]
+          ],
+          "estilo": "aerea",
+          "movil": "ninguno",
+          "palabra": "Zurich",
+          "dur": 2
+        },
+        "lugares": [
+          {
+            "texto": "Brussels Airport",
+            "lugar": [
+              4.48,
+              50.9
+            ],
+            "tipo": "destino",
+            "palabra": "Brussels"
+          },
+          {
+            "texto": "Zurich",
+            "lugar": [
+              8.54,
+              47.38
+            ],
+            "tipo": "punto",
+            "palabra": "Zurich"
+          }
+        ],
+        "nota": "Schematic map"
+      }
+    },
+    "c0-hold": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A SHIPMENT OF",
+          "DIAMONDS",
+          "FROM ANTWERP"
+        ],
+        "resalta": 1
+      }
+    },
+    "c0-fifty": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 50,
+        "moneda": "$",
+        "unidad": "million",
+        "antes": "about",
+        "rotulo": "In diamonds, gone",
+        "contar": true
+      }
+    },
+    "c0-minutes": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "5 minutes",
+            "palabra": "minutes"
+          },
+          {
+            "texto": "Some say 3",
+            "palabra": "three"
+          },
+          {
+            "texto": "Nobody hurt",
+            "palabra": "hurt"
+          }
+        ]
+      }
+    },
+    "c0-gone": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "BY THE TIME",
+          "ANYONE GETS IT,",
+          "THE CARS ARE GONE"
+        ],
+        "resalta": 2
+      }
+    },
+    "c0-van": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "inspector",
+        "nombre": "The police",
+        "anios": "Near airport",
+        "rol": "A burned-out van, and little else",
+        "palabra_anios": "near",
+        "palabra_rol": "burned-out"
+      }
+    },
+    "c0-mission": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "PLAYS LIKE A",
+          "GETAWAY MISSION",
+          "IT WAS REAL"
+        ],
+        "resalta": 2,
+        "todo_al_inicio": true
+      }
+    },
+    "c0-heist": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The Brussels Airport heist",
+        "fichas": [
+          {
+            "texto": "A diamond heist",
+            "dibujo": "moneda",
+            "palabra": "diamond"
+          },
+          {
+            "texto": "Fell apart in court",
+            "dibujo": "balanza",
+            "palabra": "fell",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c0-question": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "HOW DO YOU CATCH",
+          "A CREW NOBODY",
+          "CAN IDENTIFY?"
+        ],
+        "resalta": 2,
+        "insignia": "The question",
+        "todo_al_inicio": true
+      }
+    },
+    "c0-detained": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 31,
+        "unidad": "people",
+        "rotulo": "Detained in three countries",
+        "contar": true
+      }
+    },
+    "c0-free": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "ALMOST EVERYONE",
+          "CHARGED",
+          "WALKED FREE"
+        ],
+        "resalta": 2,
+        "insignia": "Stay to the end",
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f1",
+      "escena": "c0-titular",
+      "cortes": [
+        {
+          "escena": "c0-pax",
+          "palabra": 13
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "escena": "c0-date",
+      "cortes": [
+        {
+          "escena": "c0-map",
+          "palabra": 12
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "escena": "c0-hold",
+      "cortes": [
+        {
+          "escena": "c0-fifty",
+          "palabra": 10
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "escena": "c0-minutes"
+    },
+    {
+      "id": "f5",
+      "escena": "c0-gone",
+      "cortes": [
+        {
+          "escena": "c0-van",
+          "palabra": 11
+        }
+      ]
+    },
+    {
+      "id": "f6",
+      "escena": "c0-mission"
+    },
+    {
+      "id": "f7",
+      "escena": "c0-heist"
+    },
+    {
+      "id": "f8",
+      "escena": "c0-question"
+    },
+    {
+      "id": "f9",
+      "escena": "c0-detained",
+      "cortes": [
+        {
+          "escena": "c0-free",
+          "palabra": 11
+        }
+      ]
+    }
+  ]
+}
