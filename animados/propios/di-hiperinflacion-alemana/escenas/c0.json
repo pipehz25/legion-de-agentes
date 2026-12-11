@@ -1,0 +1,26 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-alemania": { "plantilla": "titular", "datos": { "lineas": ["Alemania,", "1923"], "resalta": 1, "dibujo": "calendario", "insignia": "Un país y su dinero", "palabra_dibujo": "Alemania," } },
+    "c0-carretilla": { "plantilla": "recorte", "datos": { "foto": "File:Berlin - la foule assiège la voiture d'un boulanger et se dispute le pain à coup de millions de Marks - btv1b9024458p.jpg", "pie": "Multitud ante un panadero, Berlín, 1923", "insignia": "El rumor", "titulo": "¿Una carretilla por un pan?", "texto": "Eso se cuenta de la Alemania de 1923", "palabras": { "titulo": "cuenta", "texto": "carretilla" } } },
+
+    "c0-mito": { "plantilla": "fichas", "datos": { "titulo": "La carretilla de billetes", "fichas": [
+      { "texto": "Mito", "dibujo": "balanza", "palabra": "Mito" },
+      { "texto": "Realidad", "dibujo": "documento", "palabra": "realidad?" } ] } },
+
+    "c0-panadera": { "plantilla": "personaje", "datos": { "personaje": "panadera", "pose": "neutral", "anios": "Berlín, 1923", "rol": "Vende pan en Berlín", "palabra_anios": "ponemos", "palabra_rol": "prueba," } },
+    "c0-confianza": { "plantilla": "titular", "datos": { "lineas": ["Un país perdió", "la confianza", "y la recuperó"], "resalta": 2, "insignia": "El precio de un pan" } },
+
+    "c0-menu": { "plantilla": "fichas", "datos": { "titulo": "Lo que viene", "fichas": [
+      { "texto": "Adivinanzas", "dibujo": "reloj", "palabra": "adivinanzas," },
+      { "texto": "Mito o realidad", "dibujo": "balanza", "palabra": "mito", "resalta": true },
+      { "texto": "Un repaso final", "dibujo": "calendario", "palabra": "un" } ] } },
+    "c0-historia": { "plantilla": "titular", "datos": { "lineas": ["Solo historia,", "sin consejos", "de inversión"], "resalta": 0, "insignia": "Contenido educativo" } }
+  },
+  "frases": [
+    { "id": "f1", "escena": "c0-alemania", "cortes": [{ "escena": "c0-carretilla", "palabra": 4 }] },
+    { "id": "f2", "escena": "c0-mito" },
+    { "id": "f3", "escena": "c0-panadera", "cortes": [{ "escena": "c0-confianza", "palabra": 11 }] },
+    { "id": "f4", "escena": "c0-menu", "cortes": [{ "escena": "c0-historia", "palabra": 11 }] }
+  ]
+}

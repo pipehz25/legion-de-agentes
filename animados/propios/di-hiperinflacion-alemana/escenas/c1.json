@@ -1,0 +1,34 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-1914": { "plantilla": "titular", "datos": { "lineas": ["Empecemos en", "1914"], "resalta": 1, "dibujo": "calendario", "palabra_dibujo": "catorce." } },
+    "c1-dolar": { "plantilla": "cifra", "datos": { "valor": 4.2, "decimales": 2, "unidad": "marcos", "rotulo": "por un dólar, en 1914", "dibujo": "balanza" } },
+
+    "c1-guerra": { "plantilla": "titular", "datos": { "lineas": ["Estalla la", "Primera Guerra", "Mundial"], "resalta": 2, "insignia": "1914", "dibujo": "canon", "palabra_dibujo": "Primera" } },
+    "c1-deuda": { "plantilla": "cadena", "datos": { "eslabones": [
+      { "texto": "Sin oro", "palabra": "oro" },
+      { "texto": "Préstamos", "palabra": "préstamos" },
+      { "texto": "Más billetes", "palabra": "nuevos," } ], "anios": ["1914"], "palabra_atras": "impuestos.", "rotulo_atras": "Sin impuestos" } },
+
+    "c1-reparaciones": { "plantilla": "fichas", "datos": { "titulo": "Las reparaciones", "fichas": [
+      { "texto": "A los ganadores", "dibujo": "balanza", "palabra": "ganadores" },
+      { "texto": "En oro", "dibujo": "documento", "palabra": "oro" },
+      { "texto": "O monedas extranjeras", "dibujo": "barco", "palabra": "monedas" } ] } },
+    "c1-imprimir": { "plantilla": "recorte", "datos": { "foto": "File:Bundesarchiv Bild 102-00131, Berlin, Reichsbank, Geldtransport mit Taschen.jpg", "pie": "Berlín, 1923: bolsas para cargar billetes", "insignia": "Lo más fácil", "titulo": "Imprimir marcos", "texto": "Más billetes para pagar las deudas", "palabras": { "titulo": "conseguirlas,", "texto": "gobierno" } } },
+
+    "c1-mas-billetes": { "plantilla": "fichas", "datos": { "titulo": "Más billetes, el mismo pan", "fichas": [
+      { "texto": "Muchos más billetes", "dibujo": "documento", "palabra": "circulan" },
+      { "texto": "El mismo pan", "dibujo": "reloj", "palabra": "no" } ] } },
+    "c1-pregunta": { "plantilla": "cifra", "datos": { "cifra": "?", "contar": false, "antes": "Más billetes, mismo pan:", "rotulo": "¿Qué pasa con el precio del pan?", "dibujo": "balanza", "palabra_rotulo": "precio" } },
+
+    "c1-sube": { "plantilla": "titular", "datos": { "lineas": ["Sube.", "Cada billete", "compra menos"], "resalta": 0, "insignia": "Eso es la inflación" } },
+    "c1-hiper": { "plantilla": "cifra", "datos": { "valor": 50, "antes": "más de", "unidad": "% al mes", "rotulo": "Más de la mitad en un mes: hiperinflación", "dibujo": "reloj", "palabra_rotulo": "hiperinflación." } }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-1914", "cortes": [{ "escena": "c1-dolar", "palabra": 7 }] },
+    { "id": "f6", "escena": "c1-guerra", "cortes": [{ "escena": "c1-deuda", "palabra": 6 }] },
+    { "id": "f7", "escena": "c1-reparaciones", "cortes": [{ "escena": "c1-imprimir", "palabra": 15 }] },
+    { "id": "f8", "escena": "c1-mas-billetes", "cortes": [{ "escena": "c1-pregunta", "palabra": 12 }] },
+    { "id": "f9", "escena": "c1-sube", "cortes": [{ "escena": "c1-hiper", "palabra": 9 }] }
+  ]
+}

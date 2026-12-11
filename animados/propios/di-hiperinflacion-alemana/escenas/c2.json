@@ -1,0 +1,39 @@
+{
+  "capitulo": "c2",
+  "escenas": {
+    "c2-ocupacion": { "plantilla": "titular", "datos": { "lineas": ["La ocupación", "del Ruhr"], "resalta": 1, "calendario": { "arriba": "Enero", "numero": "11", "abajo": "1923", "lado": "derecha", "palabra": "enero" } } },
+    "c2-essen": { "plantilla": "recorte", "datos": { "foto": "File:French enter Essen.jpg", "pie": "Tropas francesas entran a Essen, 1923", "insignia": "Francia y Bélgica", "titulo": "El centro industrial", "texto": "Para cobrar reparaciones atrasadas", "palabras": { "titulo": "centro", "texto": "cobrarse" } } },
+
+    "c2-resistencia": { "plantilla": "dos-personajes", "datos": {
+      "izquierda": { "personaje": "obrero", "rol": "No colabora con los ocupantes", "pose": "brazos-cruzados", "expresion": "serio" },
+      "derecha": { "personaje": "soldado", "bandera": "francia", "palabra_bandera": "Francia", "pose": "neutral", "expresion": "serio" } } },
+    "c2-sueldos": { "plantilla": "titular", "datos": { "lineas": ["Sueldos pagados", "con billetes", "recién impresos"], "resalta": 2, "insignia": "El gobierno imprime todavía más" } },
+
+    "c2-adivina-1": { "plantilla": "cifra", "datos": { "cifra": "?", "contar": false, "antes": "Adivina:", "rotulo": "¿Cuántas imprentas privadas?", "dibujo": "documento", "palabra_rotulo": "imprentas" } },
+
+    "c2-130": { "plantilla": "cifra", "datos": { "valor": 130, "antes": "más de", "unidad": "imprentas", "rotulo": "privadas, día y noche", "dibujo": "reloj", "palabra_rotulo": "noche," } },
+    "c2-abasto": { "plantilla": "fichas", "datos": { "titulo": "Imprentas al límite", "fichas": [
+      { "texto": "No daban abasto", "dibujo": "reloj", "palabra": "daban" },
+      { "texto": "Impresos por un solo lado", "dibujo": "documento", "palabra": "impresos", "resalta": true } ] } },
+    "c2-estampado": { "plantilla": "recorte", "datos": { "foto": "File:1 Milliarde Mark 1923.jpg", "pie": "Billete sellado en 1923", "insignia": "Impreso en 1922", "titulo": "Una cifra nueva encima", "texto": "El sello dice: mil millones de marcos", "marca": { "x": 0.5, "y": 0.5, "r": 0.2, "palabra": "nueva" }, "palabras": { "titulo": "viejos", "texto": "cifra" } } },
+
+    "c2-dolar-1914": { "plantilla": "cifra", "datos": { "valor": 4.2, "decimales": 2, "unidad": "marcos", "rotulo": "por un dólar, en 1914", "dibujo": "balanza" } },
+    "c2-adivina-2": { "plantilla": "titular", "datos": { "lineas": ["Noviembre de 1923:", "¿cuánto costaba?"], "resalta": 1, "insignia": "Antes: 1 dólar = 4,20 marcos" } },
+
+    "c2-4-billones": { "plantilla": "cifra", "datos": { "valor": 4.2, "decimales": 1, "unidad": "billones", "rotulo": "4.200.000.000.000 de marcos por un dólar", "dibujo": "reloj", "palabra_rotulo": "billones" } },
+    "c2-escala": { "plantilla": "titular", "datos": { "lineas": ["Un billón, en", "español, es", "1.000.000.000.000"], "resalta": 2, "todo_al_inicio": true, "insignia": "Un millón de millones: un 1 con 12 ceros" } },
+
+    "c2-comparar": { "plantilla": "cifra", "datos": { "titulo": "Un dólar, en marcos", "barras": false, "cifras": [
+      { "cifra": "4,20", "unidad": "marcos", "rotulo": "1914", "en": 0.02 },
+      { "cifra": "4,2", "unidad": "billones", "rotulo": "Noviembre de 1923", "palabra": "doce", "resalta": true } ] } }
+  },
+  "frases": [
+    { "id": "f10", "escena": "c2-ocupacion", "cortes": [{ "escena": "c2-essen", "palabra": 11 }] },
+    { "id": "f11", "escena": "c2-resistencia", "cortes": [{ "escena": "c2-sueldos", "palabra": 14 }] },
+    { "id": "f12", "escena": "c2-adivina-1" },
+    { "id": "f13", "escena": "c2-130", "cortes": [{ "escena": "c2-abasto", "palabra": 13 }, { "escena": "c2-estampado", "palabra": 24 }] },
+    { "id": "f14", "escena": "c2-dolar-1914", "cortes": [{ "escena": "c2-adivina-2", "palabra": 12 }] },
+    { "id": "f15", "escena": "c2-4-billones", "cortes": [{ "escena": "c2-escala", "palabra": 7 }] },
+    { "id": "f16", "escena": "c2-comparar" }
+  ]
+}

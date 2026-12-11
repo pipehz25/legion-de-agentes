@@ -1,0 +1,28 @@
+{
+  "capitulo": "c3",
+  "escenas": {
+    "c3-ronda1": { "plantilla": "titular", "datos": { "lineas": ["Primera ronda:", "¿mito o realidad?"], "resalta": 1 } },
+    "c3-pregunta1": { "plantilla": "fichas", "datos": { "titulo": "Los sueldos se pagaban todos los días", "fichas": [
+      { "texto": "Mito", "dibujo": "balanza", "palabra": "pagaban" },
+      { "texto": "Realidad", "dibujo": "documento", "palabra": "días»." } ] } },
+
+    "c3-veredicto1": { "plantilla": "titular", "datos": { "lineas": ["Primera ronda:", "Realidad"], "resalta": 1, "todo_al_inicio": true, "insignia": "Sueldos pagados cada día" } },
+    "c3-pagos": { "plantilla": "linea-tiempo", "datos": { "titulo": "Cómo cambió el pago", "actual": 2, "palabra_actual": "almuerzo", "hitos": [
+      { "anio": "Semanal", "texto": "Pago cada semana", "palabra": "semana" },
+      { "anio": "Diario", "texto": "Pago cada día", "palabra": "día," },
+      { "anio": "Almuerzo", "texto": "Pago en la pausa del almuerzo", "palabra": "algunas" } ] } },
+    "c3-corria": { "plantilla": "personaje", "datos": { "personaje": "obrero", "pose": "senalar", "expresion": "sorprendido", "anios": "Berlín, 1923", "rol": "Gastaba el sueldo antes de que valiera menos", "palabra_anios": "gente", "palabra_rol": "gastar" } },
+
+    "c3-pregunta2": { "plantilla": "fichas", "datos": { "titulo": "Los niños jugaban con fajos de billetes", "fichas": [
+      { "texto": "Mito", "dibujo": "balanza", "palabra": "jugaban" },
+      { "texto": "Realidad", "dibujo": "documento", "palabra": "billetes»." } ] } },
+
+    "c3-ninos": { "plantilla": "recorte", "datos": { "foto": "File:Children using bundles of marks as toys in Germany, Literary Digest (1923-12-08), p17.jpg", "pie": "Niños con fajos de marcos, 1923", "insignia": "Segunda ronda: realidad", "titulo": "Fajos como bloques", "texto": "Foto publicada el 8 de diciembre de 1923", "palabras": { "titulo": "fotos", "texto": "apilan" } } }
+  },
+  "frases": [
+    { "id": "f17", "escena": "c3-ronda1", "cortes": [{ "escena": "c3-pregunta1", "palabra": 6 }] },
+    { "id": "f18", "escena": "c3-veredicto1", "cortes": [{ "escena": "c3-pagos", "palabra": 3 }, { "escena": "c3-corria", "palabra": 18 }] },
+    { "id": "f19", "escena": "c3-pregunta2" },
+    { "id": "f20", "escena": "c3-ninos" }
+  ]
+}
