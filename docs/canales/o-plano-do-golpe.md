@@ -99,3 +99,5 @@ Los casos nuevos se estrenan en un canal y después entran en los otros dos (ski
 ## Miniaturas
 
 Las mismas de El Plano del Golpe (`robo-con-mecanismo.md` §7): el dibujo de los protagonistas con Canva y `node animados/herramientas/miniatura-canal.mjs <id> --canal=plano-del-golpe`, con los textos en portugués (`--dato="FORTALEZA · 2005"`, `--sello=CAPTURADOS`, `FORAGIDOS` o `SEM SOLUÇÃO`). El dibujo se hace de nuevo para cada canal, con su propio ángulo (D-35).
+
+**El dibujo va en 3D animado** (tipo película de animación, como el logo y el banner que eligió Santiago el 2026-12-10): personajes caricaturescos con antifaz, noche con luces de colores y el objeto que delató a la banda en primer plano. Nunca la cara de una persona real ni un personaje de una película. Referencia: `salidas/narrador/en-pt-diamantes-antuerpia/miniatura-plano.jpg`.
