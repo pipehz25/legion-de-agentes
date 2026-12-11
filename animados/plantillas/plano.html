@@ -21,6 +21,9 @@
       un video en ingles; false lo quita). Con el tema leonida va abajo a la izquierda (arriba a la
       derecha esta el medidor de busqueda)
   Datos de vista:
+    terreno: "mar" cambia las manzanas por agua con olas (una bahia, un lago, un rio ancho), con:
+      tierra: [[[x, y], ...], ...] (costas e islas: poligonos de 3 puntos o mas, en las mismas coordenadas de
+        los lugares; pueden salirse de 0 a 1) y puente: [[x, y], [x, y]] (una raya doble sobre el agua)
     lugares: [{ texto (22 letras), dibujo: casa|banco|edificio|boveda|alcantarilla|carro|punto,
                 x, y (de 0 a 1: x de izquierda a derecha, y de arriba abajo; la avenida ancha cruza en
                 y = 0,5), tam (1), color, lado (del rotulo: arriba|abajo|izquierda|derecha),
@@ -65,6 +68,27 @@
       fill: color-mix(in srgb, var(--tinta) 5%, transparent);
       stroke: color-mix(in srgb, var(--tinta) 30%, transparent);
       stroke-width: 2;
+    }
+    .{{id}}-agua {
+      fill: color-mix(in srgb, var(--acento2) 9%, var(--fondo));
+    }
+    .{{id}}-ola {
+      fill: none;
+      stroke: color-mix(in srgb, var(--acento2) 34%, transparent);
+      stroke-width: 3;
+      stroke-linecap: round;
+    }
+    .{{id}}-tierra {
+      fill: color-mix(in srgb, var(--acento) 14%, color-mix(in srgb, var(--tinta) 16%, var(--fondo)));
+      stroke: color-mix(in srgb, var(--acento2) 70%, transparent);
+      stroke-width: 4;
+      stroke-linejoin: round;
+    }
+    .{{id}}-bajo {
+      fill: none;
+      stroke: color-mix(in srgb, var(--acento2) 14%, transparent);
+      stroke-width: 34;
+      stroke-linejoin: round;
     }
     .{{id}}-lote {
       fill: none;
@@ -479,6 +503,37 @@
         if (s > 0.3 && s < 0.88) mz += `<path d="M${q.x} ${n1(q.y + BH * (0.38 + h(q.i * 5 + q.j * 3 + 2) * 0.24))} H${q.x + BW}" class="{{id}}-lote" />`;
       }
       let ejes = ejesX.map((x) => `M${x} -100 V1180`).join(" ") + " " + ejesY.map((y) => `M-100 ${y} H2020`).join(" ");
+      if (D.terreno === "mar") {
+        // Agua con olas sueltas y las costas como poligonos suavizados.
+        let olas = "";
+        for (let k = 0; k < 64; k++) {
+          const x = -60 + ((k % 8) + 0.15 + h(k + 11) * 0.7) * 258;
+          const y = -20 + (Math.floor(k / 8) + 0.15 + h(k + 71) * 0.7) * 138;
+          olas += `M${n1(x)} ${n1(y)} q14 -12 28 0 t28 0`;
+        }
+        // Curva cerrada que pasa por el medio de cada lado (esquinas redondeadas).
+        const costa = (pol) => {
+          const P = pol.map((q) => enPantalla(q[0], q[1]));
+          const medio = (a, b, u) => [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u];
+          let d = "";
+          P.forEach((q, k) => {
+            const a = P[(k + P.length - 1) % P.length];
+            const b = P[(k + 1) % P.length];
+            const e = medio(q, a, 0.35);
+            const s = medio(q, b, 0.35);
+            d += `${k ? "L" : "M"}${n1(e[0])} ${n1(e[1])} Q${n1(q[0])} ${n1(q[1])} ${n1(s[0])} ${n1(s[1])} `;
+          });
+          return d + "Z";
+        };
+        const costas = (D.tierra || []).filter((q) => Array.isArray(q) && q.length > 2).map(costa);
+        mz = `<rect x="-200" y="-200" width="2320" height="1480" class="{{id}}-agua" /><path d="${olas}" class="{{id}}-ola" />`;
+        mz += costas.map((d) => `<path d="${d}" class="{{id}}-bajo" />`).join("") + costas.map((d) => `<path d="${d}" class="{{id}}-tierra" />`).join("");
+        if (Array.isArray(D.puente) && D.puente.length === 2) {
+          const [a, b] = D.puente.map((q) => enPantalla(q[0], q[1]));
+          mz += `<path d="M${n1(a[0])} ${n1(a[1])} L${n1(b[0])} ${n1(b[1])}" style="stroke: var(--alerta)" stroke-width="12" stroke-linecap="round" /><path d="M${n1(a[0])} ${n1(a[1])} L${n1(b[0])} ${n1(b[1])}" style="stroke: var(--fondo)" stroke-width="3" stroke-dasharray="8 8" />`;
+        }
+        ejes = "";
+      }
       capas += `<g id="{{id}}-mapa"><path d="${ejes}" class="{{id}}-eje" />${mz}</g>`;
 
       // Ruta.

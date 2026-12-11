@@ -2,7 +2,7 @@
 
 ## Identificación
 - Content ID: en-gk-alcatraz-escape-1962
-- Canal: Getaway Kings, cuenta `gta-us` (espacio gta), `UCR786Gejoa_mVOR23t2_UQw`
+- Canal: Getaway Kings Escapes, cuenta `gta-chases` (espacio gta), `UCBgfLj0Jpf5S68v6NKxw3Kw` (D-38)
 - Familia: encargo `enc-getaway-kings`, formato `real-life-heist` (no es un robo: se dice en el c0, sin glorificar, eran ladrones condenados)
 - Formato: largo (1920x1080), inglés (EE. UU.), voz AI33 (`elevenlabs_ZmqEPiBIr4itJeB29TyD`, aún sin generar), tema visual `leonida` (nombre interno: no sale en título, descripción, etiquetas ni pantalla), paleta propia noche de bahía con luna #0d1526 / #6b7fa8
 - Fecha: 2026-12-11
@@ -19,7 +19,7 @@
 - Secundarias: alcatraz 1962, prison escape, true crime documentary, cold case
 - Hashtags: #truecrime #alcatraz #unsolved
 - 25 etiquetas, 431 caracteres contados como la API (límite 500; comprobado con `revisar`)
-- Categoría: Educación (27); el config del espacio gta pone 20, cambiar al completar (la cuenta gta-us tiene `categoria: 27`)
+- Categoría: Educación (27); el config del espacio gta pone 20, cambiar al completar (la cuenta gta-chases tiene `categoria: 27`)
 - Capítulos: **00:00 en todos como marcador**; los tiempos reales los pone el orquestador (inicio de la primera frase menos 2,5 s; c0 en 0:00). Capítulos: Introduction · The Rock · Six Months of Patience · The Last Night · What the Bay Gave Back · The Case for Survival · No One Knows. Hay que reescribirlos en `youtube.json` y `descripcion.txt` antes de subir (el mismo texto en los dos).
 
 ## Archivos
@@ -37,7 +37,7 @@
 ## Decisiones y su porqué
 - **Título del guion.** «Three Men Left Dummy Heads in Their Beds and Vanished From ALCATRAZ — Did They Make It?»: tres cabezas falsas en tres camas (conteo de la mañana), los tres desaparecieron y la pregunta se responde en el video con «nobody knows» (no promete respuesta). Mayúscula solo en ALCATRAZ (manual §9.1). Búsqueda de títulos iguales (2026-12-11): ninguno idéntico; los parecidos son de divulgación («The Prisoners who Used Fake Heads to Escape Alcatraz», Simple History, 2022). Alternativas en `publicacion.titulos_alternativos` del guion.
 - La descripción no da por hecho lo discutido (que murieran, que sobrevivieran, la carta, la foto), nombra solo a los tres y al cuarto, y no dice nada que el guion no diga. El archivo de los Marshals se dice «according to the latest reports we could find».
-- Cuenta `gta-us`, privado y sin hora; la decide el usuario.
+- Cuenta `gta-chases`, privado y sin hora; la decide el usuario.
 
 ## Pendiente
 - El MP4, la miniatura, los tiempos reales de capítulos y la voz.

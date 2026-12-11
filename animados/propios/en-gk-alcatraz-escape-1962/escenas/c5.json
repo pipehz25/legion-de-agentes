@@ -1,591 +1,836 @@
 {
-    "capitulo":  "c5",
-    "escenas":  {
-                    "c5-other":  {
-                                     "plantilla":  "cifra",
-                                     "datos":  {
-                                                   "cifra":  "NOT NOTHING",
-                                                   "rotulo":  "The case for survival",
-                                                   "contar":  false,
-                                                   "en":  0.1
-                                               }
-                                 },
-                    "c5-dutch":  {
-                                     "plantilla":  "titular",
-                                     "datos":  {
-                                                   "lineas":  [
-                                                                  "A DUTCH",
-                                                                  "COMPUTER MODEL"
-                                                              ],
-                                                   "resalta":  1,
-                                                   "insignia":  "Researchers, 2014",
-                                                   "todo_al_inicio":  true
-                                               }
-                                 },
-                    "c5-tides":  {
-                                     "plantilla":  "cadena",
-                                     "datos":  {
-                                                   "eslabones":  [
-                                                                     {
-                                                                         "texto":  "Tides",
-                                                                         "palabra":  "tides"
-                                                                     },
-                                                                     {
-                                                                         "texto":  "Currents",
-                                                                         "palabra":  "currents"
-                                                                     }
-                                                                 ]
-                                               }
-                                 },
-                    "c5-boats":  {
-                                     "plantilla":  "cifra",
-                                     "datos":  {
-                                                   "valor":  30,
-                                                   "antes":  "every",
-                                                   "unidad":  "minutes",
-                                                   "rotulo":  "A virtual boat, 8 p.m. to 4 a.m.",
-                                                   "palabra":  "thirty",
-                                                   "palabra_rotulo":  "from"
-                                               }
-                                 },
-                    "c5-guess":  {
-                                     "plantilla":  "titular",
-                                     "datos":  {
-                                                   "lineas":  [
-                                                                  "THE LAUNCH:",
-                                                                  "AROUND 10 P.M.",
-                                                                  "IN THE MODEL..."
-                                                              ],
-                                                   "resalta":  1,
-                                                   "insignia":  "Guess before I tell you",
-                                                   "todo_al_inicio":  true
-                                               }
-                                 },
-                    "c5-early":  {
-                                     "plantilla":  "fichas",
-                                     "datos":  {
-                                                   "titulo":  "A 10 p.m. launch was...",
-                                                   "fichas":  [
-                                                                  {
-                                                                      "texto":  "Too early?",
-                                                                      "dibujo":  "reloj",
-                                                                      "palabra":  "early"
-                                                                  },
-                                                                  {
-                                                                      "texto":  "Or too late?",
-                                                                      "dibujo":  "calendario",
-                                                                      "palabra":  "late"
-                                                                  }
-                                                              ]
-                                               }
-                                 },
-                    "c5-time":  {
-                                    "plantilla":  "cifra",
-                                    "datos":  {
-                                                  "cifra":  "TOO EARLY",
-                                                  "rotulo":  "A 10 p.m. launch, in the model",
-                                                  "contar":  false,
-                                                  "en":  0.1
-                                              }
-                                },
-                    "c5-out":  {
-                                   "plantilla":  "titular",
-                                   "datos":  {
-                                                 "lineas":  [
-                                                                "BEFORE 11:30 P.M.",
-                                                                "OUT TO SEA"
-                                                            ],
-                                                 "resalta":  1,
-                                                 "todo_al_inicio":  true
-                                             }
-                               },
-                    "c5-window":  {
-                                      "plantilla":  "linea-tiempo",
-                                      "datos":  {
-                                                    "titulo":  "The Dutch model",
-                                                    "actual":  2,
-                                                    "palabra_actual":  "north",
-                                                    "hitos":  [
-                                                                  {
-                                                                      "anio":  "11:30 PM",
-                                                                      "texto":  "The window opens",
-                                                                      "palabra":  "between"
-                                                                  },
-                                                                  {
-                                                                      "anio":  "Midnight",
-                                                                      "texto":  "The window ends",
-                                                                      "palabra":  "midnight"
-                                                                  },
-                                                                  {
-                                                                      "anio":  "Landing",
-                                                                      "texto":  "Just north of the bridge",
-                                                                      "palabra":  "land"
-                                                                  }
-                                                              ]
-                                                }
-                                  },
-                    "c5-route":  {
-                                     "plantilla":  "plano",
-                                     "datos":  {
-                                                   "modo":  "vista",
-                                                   "titulo":  "In the model, not in history",
-                                                   "sub":  "Debris drift after a landing",
-                                                   "lugares":  [
-                                                                   {
-                                                                       "texto":  "Modeled landing",
-                                                                       "dibujo":  "punto",
-                                                                       "x":  0.2,
-                                                                       "y":  0.4,
-                                                                       "exacto":  true,
-                                                                       "lado":  "abajo",
-                                                                       "en":  0.1
-                                                                   },
-                                                                   {
-                                                                       "texto":  "Alcatraz",
-                                                                       "dibujo":  "punto",
-                                                                       "x":  0.74,
-                                                                       "y":  0.64,
-                                                                       "exacto":  true,
-                                                                       "lado":  "abajo",
-                                                                       "en":  0.4
-                                                                   },
-                                                                   {
-                                                                       "texto":  "Angel Island",
-                                                                       "dibujo":  "punto",
-                                                                       "x":  0.7,
-                                                                       "y":  0.2,
-                                                                       "exacto":  true,
-                                                                       "lado":  "derecha",
-                                                                       "palabra":  "Angel"
-                                                                   }
-                                                               ],
-                                                   "marcas":  [
-                                                                  {
-                                                                      "tipo":  "alarma",
-                                                                      "lugar":  2,
-                                                                      "texto":  "Paddle, packet",
-                                                                      "palabra":  "paddle"
-                                                                  }
-                                                              ],
-                                                   "ruta":  {
-                                                                "de":  0,
-                                                                "a":  2,
-                                                                "por":  [
-                                                                            [
-                                                                                0.34,
-                                                                                0.3
-                                                                            ],
-                                                                            [
-                                                                                0.52,
-                                                                                0.22
-                                                                            ]
-                                                                        ],
-                                                                "forma":  "curva",
-                                                                "estilo":  "discontinua",
-                                                                "palabra":  "drift"
-                                                            },
-                                                   "nota":  "Simulated drift, not a known route"
-                                               }
-                                 },
-                    "c5-careful":  {
-                                       "plantilla":  "fichas",
-                                       "datos":  {
-                                                     "titulo":  "The researchers are careful",
-                                                     "fichas":  [
-                                                                    {
-                                                                        "texto":  "Assumed: paddling near land",
-                                                                        "dibujo":  "documento",
-                                                                        "palabra":  "assumed"
-                                                                    },
-                                                                    {
-                                                                        "texto":  "Does not prove what happened",
-                                                                        "dibujo":  "balanza",
-                                                                        "palabra":  "does"
-                                                                    },
-                                                                    {
-                                                                        "texto":  "Only: it was possible",
-                                                                        "dibujo":  "reloj",
-                                                                        "palabra":  "possible",
-                                                                        "resalta":  true
-                                                                    }
-                                                                ]
-                                                 }
-                                   },
-                    "c5-tv":  {
-                                  "plantilla":  "titular",
-                                  "datos":  {
-                                                "lineas":  [
-                                                               "TELEVISION",
-                                                               "TRIED IT TOO"
-                                                           ],
-                                                "resalta":  1,
-                                                "todo_al_inicio":  true
-                                            }
-                              },
-                    "c5-myth":  {
-                                    "plantilla":  "fichas",
-                                    "datos":  {
-                                                  "titulo":  "MythBusters, 2003",
-                                                  "fichas":  [
-                                                                 {
-                                                                     "texto":  "The MythBusters crew",
-                                                                     "dibujo":  "pluma",
-                                                                     "palabra":  "MythBusters"
-                                                                 },
-                                                                 {
-                                                                     "texto":  "Inmates\u0027 materials",
-                                                                     "dibujo":  "documento",
-                                                                     "palabra":  "materials"
-                                                                 },
-                                                                 {
-                                                                     "texto":  "Made it across the bay",
-                                                                     "dibujo":  "bandera",
-                                                                     "palabra":  "made",
-                                                                     "resalta":  true
-                                                                 }
-                                                             ]
-                                              }
-                                },
-                    "c5-plausible":  {
-                                         "plantilla":  "cifra",
-                                         "datos":  {
-                                                       "cifra":  "PLAUSIBLE",
-                                                       "rotulo":  "The MythBusters verdict",
-                                                       "contar":  false,
-                                                       "en":  0.1
-                                                   }
-                                     },
-                    "c5-family":  {
-                                      "plantilla":  "titular",
-                                      "datos":  {
-                                                    "lineas":  [
-                                                                   "THEN THERE ARE",
-                                                                   "THE RELATIVES"
-                                                               ],
-                                                    "resalta":  1,
-                                                    "todo_al_inicio":  true
-                                                }
-                                  },
-                    "c5-cards":  {
-                                     "plantilla":  "fichas",
-                                     "datos":  {
-                                                   "titulo":  "They say, for years",
-                                                   "fichas":  [
-                                                                  {
-                                                                      "texto":  "Postcards",
-                                                                      "dibujo":  "documento",
-                                                                      "en":  0.1
-                                                                  },
-                                                                  {
-                                                                      "texto":  "Christmas cards",
-                                                                      "dibujo":  "calendario",
-                                                                      "palabra":  "Christmas"
-                                                                  },
-                                                                  {
-                                                                      "texto":  "Mother\u0027s Day flowers",
-                                                                      "dibujo":  "pluma",
-                                                                      "palabra":  "Mother\u0027s"
-                                                                  }
-                                                              ]
-                                               }
-                                 },
-                    "c5-unconfirmed":  {
-                                           "plantilla":  "cifra",
-                                           "datos":  {
-                                                         "antes":  "Investigators:",
-                                                         "cifra":  "NEVER CONFIRMED",
-                                                         "rotulo":  "Where they came from",
-                                                         "contar":  false,
-                                                         "en":  0.1
-                                                     }
-                                       },
-                    "c5-sister":  {
-                                      "plantilla":  "cita",
-                                      "datos":  {
-                                                    "texto":  "She has always believed they made it",
-                                                    "autor":  "One of their sisters",
-                                                    "fuente":  "NBC News, 2012",
-                                                    "medallon":  false
-                                                }
-                                  },
-                    "c5-photo":  {
-                                     "plantilla":  "titular",
-                                     "datos":  {
-                                                   "lineas":  [
-                                                                  "RELEASED IN 2015:",
-                                                                  "A GRAINY PHOTO"
-                                                              ],
-                                                   "resalta":  1,
-                                                   "todo_al_inicio":  true
-                                               }
-                                 },
-                    "c5-brazil":  {
-                                      "plantilla":  "cifra",
-                                      "datos":  {
-                                                    "cifra":  "BRAZIL, 1975",
-                                                    "rotulo":  "Two men in sunglasses",
-                                                    "contar":  false,
-                                                    "en":  0.1,
-                                                    "palabra_rotulo":  "two"
-                                                }
-                                  },
-                    "c5-split":  {
-                                     "plantilla":  "fichas",
-                                     "datos":  {
-                                                   "titulo":  "Experts disagree",
-                                                   "fichas":  [
-                                                                  {
-                                                                      "texto":  "Family\u0027s analyst: a match",
-                                                                      "dibujo":  "documento",
-                                                                      "palabra":  "analyst"
-                                                                  },
-                                                                  {
-                                                                      "texto":  "Marshals deputy: no match",
-                                                                      "dibujo":  "balanza",
-                                                                      "palabra":  "Marshals",
-                                                                      "resalta":  true
-                                                                  }
-                                                              ]
-                                               }
-                                 },
-                    "c5-letter-in":  {
-                                         "plantilla":  "titular",
-                                         "datos":  {
-                                                       "lineas":  [
-                                                                      "2013: A LETTER",
-                                                                      "REACHES THE POLICE",
-                                                                      "IN SAN FRANCISCO"
-                                                                  ],
-                                                       "resalta":  0,
-                                                       "todo_al_inicio":  true
-                                                   }
-                                     },
-                    "c5-letter":  {
-                                      "plantilla":  "cita",
-                                      "datos":  {
-                                                    "texto":  "Yes, we all made it that night, but barely",
-                                                    "autor":  "Signed John Anglin",
-                                                    "fuente":  "Sent to SF police, 2013",
-                                                    "medallon":  false
-                                                }
-                                  },
-                    "c5-public":  {
-                                      "plantilla":  "titular",
-                                      "datos":  {
-                                                    "lineas":  [
-                                                                   "THE LETTER",
-                                                                   "BECOMES PUBLIC"
-                                                               ],
-                                                    "resalta":  1,
-                                                    "insignia":  "Five years later",
-                                                    "todo_al_inicio":  true
-                                                }
-                                  },
-                    "c5-lab":  {
-                                   "plantilla":  "fichas",
-                                   "datos":  {
-                                                 "titulo":  "The FBI lab checks it",
-                                                 "fichas":  [
-                                                                {
-                                                                    "texto":  "Fingerprints",
-                                                                    "dibujo":  "documento",
-                                                                    "palabra":  "fingerprints"
-                                                                },
-                                                                {
-                                                                    "texto":  "DNA",
-                                                                    "dibujo":  "reloj",
-                                                                    "palabra":  "DNA"
-                                                                },
-                                                                {
-                                                                    "texto":  "Handwriting",
-                                                                    "dibujo":  "pluma",
-                                                                    "palabra":  "handwriting"
-                                                                }
-                                                            ]
-                                             }
-                               },
-                    "c5-merit":  {
-                                     "plantilla":  "titular",
-                                     "datos":  {
-                                                   "lineas":  [
-                                                                  "INCONCLUSIVE,",
-                                                                  "MARSHALS: NO MERIT"
-                                                              ],
-                                                   "resalta":  1,
-                                                   "todo_al_inicio":  true
-                                               }
-                                 },
-                    "c5-hole":  {
-                                    "plantilla":  "fichas",
-                                    "datos":  {
-                                                  "titulo":  "The case for survival",
-                                                  "fichas":  [
-                                                                 {
-                                                                     "texto":  "A computer model",
-                                                                     "dibujo":  "documento",
-                                                                     "palabra":  "computer"
-                                                                 },
-                                                                 {
-                                                                     "texto":  "A television test",
-                                                                     "dibujo":  "reloj",
-                                                                     "palabra":  "television"
-                                                                 },
-                                                                 {
-                                                                     "texto":  "A photo",
-                                                                     "dibujo":  "calendario",
-                                                                     "palabra":  "photo"
-                                                                 },
-                                                                 {
-                                                                     "texto":  "A letter",
-                                                                     "dibujo":  "pluma",
-                                                                     "palabra":  "letter"
-                                                                 }
-                                                             ]
-                                              }
-                                },
-                    "c5-simple":  {
-                                      "plantilla":  "titular",
-                                      "datos":  {
-                                                    "lineas":  [
-                                                                   "ONE VERY SIMPLE",
-                                                                   "ARGUMENT"
-                                                               ],
-                                                    "resalta":  1,
-                                                    "insignia":  "The case against",
-                                                    "todo_al_inicio":  true
-                                                }
-                                  }
-                },
-    "frases":  [
-                   {
-                       "id":  "f34",
-                       "escena":  "c5-other"
-                   },
-                   {
-                       "id":  "f34b",
-                       "escena":  "c5-dutch",
-                       "cortes":  [
-                                      {
-                                          "escena":  "c5-tides",
-                                          "palabra":  9
-                                      },
-                                      {
-                                          "escena":  "c5-boats",
-                                          "palabra":  19
-                                      }
-                                  ]
-                   },
-                   {
-                       "id":  "f35",
-                       "escena":  "c5-guess",
-                       "cortes":  [
-                                      {
-                                          "escena":  "c5-early",
-                                          "palabra":  16
-                                      }
-                                  ]
-                   },
-                   {
-                       "id":  "f36",
-                       "escena":  "c5-time",
-                       "cortes":  [
-                                      {
-                                          "escena":  "c5-out",
-                                          "palabra":  9
-                                      },
-                                      {
-                                          "escena":  "c5-window",
-                                          "palabra":  19
-                                      }
-                                  ]
-                   },
-                   {
-                       "id":  "f37",
-                       "escena":  "c5-route"
-                   },
-                   {
-                       "id":  "f38",
-                       "escena":  "c5-careful"
-                   },
-                   {
-                       "id":  "f39",
-                       "escena":  "c5-tv",
-                       "cortes":  [
-                                      {
-                                          "escena":  "c5-myth",
-                                          "palabra":  8
-                                      },
-                                      {
-                                          "escena":  "c5-plausible",
-                                          "palabra":  26
-                                      }
-                                  ]
-                   },
-                   {
-                       "id":  "f40",
-                       "escena":  "c5-family",
-                       "cortes":  [
-                                      {
-                                          "escena":  "c5-cards",
-                                          "palabra":  7
-                                      },
-                                      {
-                                          "escena":  "c5-unconfirmed",
-                                          "palabra":  20
-                                      },
-                                      {
-                                          "escena":  "c5-sister",
-                                          "palabra":  27
-                                      }
-                                  ]
-                   },
-                   {
-                       "id":  "f41",
-                       "escena":  "c5-photo",
-                       "cortes":  [
-                                      {
-                                          "escena":  "c5-brazil",
-                                          "palabra":  9
-                                      },
-                                      {
-                                          "escena":  "c5-split",
-                                          "palabra":  23
-                                      }
-                                  ]
-                   },
-                   {
-                       "id":  "f42a",
-                       "escena":  "c5-letter-in",
-                       "cortes":  [
-                                      {
-                                          "escena":  "c5-letter",
-                                          "palabra":  15
-                                      }
-                                  ]
-                   },
-                   {
-                       "id":  "f42b",
-                       "escena":  "c5-public",
-                       "cortes":  [
-                                      {
-                                          "escena":  "c5-lab",
-                                          "palabra":  7
-                                      },
-                                      {
-                                          "escena":  "c5-merit",
-                                          "palabra":  20
-                                      }
-                                  ]
-                   },
-                   {
-                       "id":  "f43",
-                       "escena":  "c5-hole",
-                       "cortes":  [
-                                      {
-                                          "escena":  "c5-simple",
-                                          "palabra":  17
-                                      }
-                                  ]
-                   }
-               ]
+  "capitulo": "c5",
+  "escenas": {
+    "c5-other": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "NOT NOTHING",
+        "rotulo": "The case for survival",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c5-dutch": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A DUTCH",
+          "COMPUTER MODEL"
+        ],
+        "resalta": 1,
+        "insignia": "Researchers, 2014",
+        "todo_al_inicio": true
+      }
+    },
+    "c5-tides": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Tides",
+            "palabra": "tides"
+          },
+          {
+            "texto": "Currents",
+            "palabra": "currents"
+          }
+        ]
+      }
+    },
+    "c5-boats": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 30,
+        "antes": "every",
+        "unidad": "minutes",
+        "rotulo": "A virtual boat, 8 p.m. to 4 a.m.",
+        "palabra": "thirty",
+        "palabra_rotulo": "from"
+      }
+    },
+    "c5-guess": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE LAUNCH:",
+          "AROUND 10 P.M.",
+          "IN THE MODEL..."
+        ],
+        "resalta": 1,
+        "insignia": "Guess before I tell you",
+        "todo_al_inicio": true
+      }
+    },
+    "c5-early": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "A 10 p.m. launch was...",
+        "fichas": [
+          {
+            "texto": "Too early?",
+            "dibujo": "reloj",
+            "palabra": "early"
+          },
+          {
+            "texto": "Or too late?",
+            "dibujo": "calendario",
+            "palabra": "late"
+          }
+        ]
+      }
+    },
+    "c5-time": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "TOO EARLY",
+        "rotulo": "A 10 p.m. launch, in the model",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c5-out": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "BEFORE 11:30 P.M.",
+          "OUT TO SEA"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c5-window": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "The Dutch model",
+        "actual": 2,
+        "palabra_actual": "north",
+        "hitos": [
+          {
+            "anio": "11:30 PM",
+            "texto": "The window opens",
+            "palabra": "between"
+          },
+          {
+            "anio": "Midnight",
+            "texto": "The window ends",
+            "palabra": "midnight"
+          },
+          {
+            "anio": "Landing",
+            "texto": "Just north of the bridge",
+            "palabra": "land"
+          }
+        ]
+      }
+    },
+    "c5-route": {
+      "plantilla": "plano",
+      "datos": {
+        "modo": "vista",
+        "terreno": "mar",
+        "tierra": [
+          [
+            [
+              0.072,
+              1.614
+            ],
+            [
+              0.072,
+              1.257
+            ],
+            [
+              0.115,
+              1.143
+            ],
+            [
+              0.215,
+              1.086
+            ],
+            [
+              0.254,
+              0.82
+            ],
+            [
+              0.335,
+              0.879
+            ],
+            [
+              0.431,
+              0.85
+            ],
+            [
+              0.545,
+              0.821
+            ],
+            [
+              0.598,
+              0.85
+            ],
+            [
+              0.651,
+              1.029
+            ],
+            [
+              0.689,
+              1.214
+            ],
+            [
+              0.694,
+              1.614
+            ]
+          ],
+          [
+            [
+              -0.215,
+              0.614
+            ],
+            [
+              0.005,
+              0.743
+            ],
+            [
+              0.144,
+              0.65
+            ],
+            [
+              0.239,
+              0.593
+            ],
+            [
+              0.263,
+              0.429
+            ],
+            [
+              0.258,
+              0.229
+            ],
+            [
+              0.211,
+              0.029
+            ],
+            [
+              0.249,
+              -0.171
+            ],
+            [
+              0.325,
+              -0.114
+            ],
+            [
+              0.392,
+              -0.05
+            ],
+            [
+              0.431,
+              -0.257
+            ],
+            [
+              0.431,
+              -0.6
+            ],
+            [
+              -0.215,
+              -0.6
+            ]
+          ],
+          [
+            [
+              0.419,
+              0.086
+            ],
+            [
+              0.445,
+              -0.029
+            ],
+            [
+              0.488,
+              -0.05
+            ],
+            [
+              0.536,
+              0.021
+            ],
+            [
+              0.545,
+              0.143
+            ],
+            [
+              0.512,
+              0.229
+            ],
+            [
+              0.464,
+              0.207
+            ],
+            [
+              0.416,
+              0.15
+            ]
+          ],
+          [
+            [
+              0.49,
+              0.557
+            ],
+            [
+              0.51,
+              0.554
+            ],
+            [
+              0.533,
+              0.6
+            ],
+            [
+              0.524,
+              0.626
+            ],
+            [
+              0.495,
+              0.597
+            ]
+          ],
+          [
+            [
+              0.722,
+              0.529
+            ],
+            [
+              0.766,
+              0.514
+            ],
+            [
+              0.794,
+              0.614
+            ],
+            [
+              0.785,
+              0.757
+            ],
+            [
+              0.813,
+              0.857
+            ],
+            [
+              0.766,
+              0.9
+            ],
+            [
+              0.737,
+              0.757
+            ]
+          ],
+          [
+            [
+              0.943,
+              1.614
+            ],
+            [
+              0.928,
+              1.086
+            ],
+            [
+              1.014,
+              0.971
+            ],
+            [
+              0.995,
+              0.543
+            ],
+            [
+              1.024,
+              0.143
+            ],
+            [
+              0.995,
+              -0.171
+            ],
+            [
+              0.938,
+              -0.6
+            ],
+            [
+              1.292,
+              -0.6
+            ],
+            [
+              1.292,
+              1.614
+            ]
+          ]
+        ],
+        "puente": [
+          [
+            0.251,
+            0.836
+          ],
+          [
+            0.241,
+            0.579
+          ]
+        ],
+        "titulo": "The Dutch model",
+        "sub": "Debris drift after a landing",
+        "lugares": [
+          {
+            "texto": "Modeled landing",
+            "dibujo": "punto",
+            "x": 0.261,
+            "y": 0.5,
+            "exacto": true,
+            "lado": "izquierda",
+            "en": 0.1
+          },
+          {
+            "texto": "Alcatraz",
+            "dibujo": "punto",
+            "x": 0.512,
+            "y": 0.589,
+            "exacto": true,
+            "lado": "derecha",
+            "en": 0.4
+          },
+          {
+            "texto": "Angel Island",
+            "dibujo": "punto",
+            "x": 0.467,
+            "y": 0.136,
+            "exacto": true,
+            "lado": "derecha",
+            "palabra": "Angel"
+          }
+        ],
+        "marcas": [
+          {
+            "tipo": "alarma",
+            "x": 0.522,
+            "y": 0.293,
+            "texto": "Paddle, packet",
+            "palabra": "paddle"
+          }
+        ],
+        "ruta": {
+          "de": 0,
+          "a": 2,
+          "por": [
+            [
+              0.306,
+              0.45
+            ],
+            [
+              0.373,
+              0.321
+            ],
+            [
+              0.431,
+              0.25
+            ]
+          ],
+          "estilo": "discontinua",
+          "palabra": "drift"
+        },
+        "nota": "Simulated drift, not a known route"
+      }
+    },
+    "c5-careful": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The researchers are careful",
+        "fichas": [
+          {
+            "texto": "Assumed: paddling near land",
+            "dibujo": "documento",
+            "palabra": "assumed"
+          },
+          {
+            "texto": "Does not prove what happened",
+            "dibujo": "balanza",
+            "palabra": "does"
+          },
+          {
+            "texto": "Only: it was possible",
+            "dibujo": "reloj",
+            "palabra": "possible",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c5-tv": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "TELEVISION",
+          "TRIED IT TOO"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c5-myth": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "MythBusters, 2003",
+        "fichas": [
+          {
+            "texto": "The MythBusters crew",
+            "dibujo": "pluma",
+            "palabra": "MythBusters"
+          },
+          {
+            "texto": "Inmates' materials",
+            "dibujo": "documento",
+            "palabra": "materials"
+          },
+          {
+            "texto": "Made it across the bay",
+            "dibujo": "bandera",
+            "palabra": "made",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c5-plausible": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "PLAUSIBLE",
+        "rotulo": "The MythBusters verdict",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c5-family": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THEN THERE ARE",
+          "THE RELATIVES"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c5-cards": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "They say, for years",
+        "fichas": [
+          {
+            "texto": "Postcards",
+            "dibujo": "documento",
+            "en": 0.1
+          },
+          {
+            "texto": "Christmas cards",
+            "dibujo": "calendario",
+            "palabra": "Christmas"
+          },
+          {
+            "texto": "Mother's Day flowers",
+            "dibujo": "pluma",
+            "palabra": "Mother's"
+          }
+        ]
+      }
+    },
+    "c5-unconfirmed": {
+      "plantilla": "cifra",
+      "datos": {
+        "antes": "Investigators:",
+        "cifra": "NEVER CONFIRMED",
+        "rotulo": "Where they came from",
+        "contar": false,
+        "en": 0.1
+      }
+    },
+    "c5-sister": {
+      "plantilla": "cita",
+      "datos": {
+        "texto": "She has always believed they made it",
+        "autor": "One of their sisters",
+        "fuente": "NBC News, 2012",
+        "medallon": false
+      }
+    },
+    "c5-photo": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "RELEASED IN 2015:",
+          "A GRAINY PHOTO"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c5-brazil": {
+      "plantilla": "cifra",
+      "datos": {
+        "cifra": "BRAZIL, 1975",
+        "rotulo": "Two men in sunglasses",
+        "contar": false,
+        "en": 0.1,
+        "palabra_rotulo": "two"
+      }
+    },
+    "c5-split": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Experts disagree",
+        "fichas": [
+          {
+            "texto": "Family's analyst: a match",
+            "dibujo": "documento",
+            "palabra": "analyst"
+          },
+          {
+            "texto": "Marshals deputy: no match",
+            "dibujo": "balanza",
+            "palabra": "Marshals",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c5-letter-in": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "2013: A LETTER",
+          "REACHES THE POLICE",
+          "IN SAN FRANCISCO"
+        ],
+        "resalta": 0,
+        "todo_al_inicio": true
+      }
+    },
+    "c5-letter": {
+      "plantilla": "cita",
+      "datos": {
+        "texto": "Yes, we all made it that night, but barely",
+        "autor": "Signed John Anglin",
+        "fuente": "Sent to SF police, 2013",
+        "medallon": false
+      }
+    },
+    "c5-public": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "THE LETTER",
+          "BECOMES PUBLIC"
+        ],
+        "resalta": 1,
+        "insignia": "Five years later",
+        "todo_al_inicio": true
+      }
+    },
+    "c5-lab": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The FBI lab checks it",
+        "fichas": [
+          {
+            "texto": "Fingerprints",
+            "dibujo": "documento",
+            "palabra": "fingerprints"
+          },
+          {
+            "texto": "DNA",
+            "dibujo": "reloj",
+            "palabra": "DNA"
+          },
+          {
+            "texto": "Handwriting",
+            "dibujo": "pluma",
+            "palabra": "handwriting"
+          }
+        ]
+      }
+    },
+    "c5-merit": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "INCONCLUSIVE,",
+          "MARSHALS: NO MERIT"
+        ],
+        "resalta": 1,
+        "todo_al_inicio": true
+      }
+    },
+    "c5-hole": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "The case for survival",
+        "fichas": [
+          {
+            "texto": "A computer model",
+            "dibujo": "documento",
+            "palabra": "computer"
+          },
+          {
+            "texto": "A television test",
+            "dibujo": "reloj",
+            "palabra": "television"
+          },
+          {
+            "texto": "A photo",
+            "dibujo": "calendario",
+            "palabra": "photo"
+          },
+          {
+            "texto": "A letter",
+            "dibujo": "pluma",
+            "palabra": "letter"
+          }
+        ]
+      }
+    },
+    "c5-simple": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "ONE VERY SIMPLE",
+          "ARGUMENT"
+        ],
+        "resalta": 1,
+        "insignia": "The case against",
+        "todo_al_inicio": true
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f34",
+      "escena": "c5-other"
+    },
+    {
+      "id": "f34b",
+      "escena": "c5-dutch",
+      "cortes": [
+        {
+          "escena": "c5-tides",
+          "palabra": 9
+        },
+        {
+          "escena": "c5-boats",
+          "palabra": 19
+        }
+      ]
+    },
+    {
+      "id": "f35",
+      "escena": "c5-guess",
+      "cortes": [
+        {
+          "escena": "c5-early",
+          "palabra": 16
+        }
+      ]
+    },
+    {
+      "id": "f36",
+      "escena": "c5-time",
+      "cortes": [
+        {
+          "escena": "c5-out",
+          "palabra": 9
+        },
+        {
+          "escena": "c5-window",
+          "palabra": 19
+        }
+      ]
+    },
+    {
+      "id": "f37",
+      "escena": "c5-route"
+    },
+    {
+      "id": "f38",
+      "escena": "c5-careful"
+    },
+    {
+      "id": "f39",
+      "escena": "c5-tv",
+      "cortes": [
+        {
+          "escena": "c5-myth",
+          "palabra": 8
+        },
+        {
+          "escena": "c5-plausible",
+          "palabra": 26
+        }
+      ]
+    },
+    {
+      "id": "f40",
+      "escena": "c5-family",
+      "cortes": [
+        {
+          "escena": "c5-cards",
+          "palabra": 7
+        },
+        {
+          "escena": "c5-unconfirmed",
+          "palabra": 20
+        },
+        {
+          "escena": "c5-sister",
+          "palabra": 27
+        }
+      ]
+    },
+    {
+      "id": "f41",
+      "escena": "c5-photo",
+      "cortes": [
+        {
+          "escena": "c5-brazil",
+          "palabra": 9
+        },
+        {
+          "escena": "c5-split",
+          "palabra": 23
+        }
+      ]
+    },
+    {
+      "id": "f42a",
+      "escena": "c5-letter-in",
+      "cortes": [
+        {
+          "escena": "c5-letter",
+          "palabra": 15
+        }
+      ]
+    },
+    {
+      "id": "f42b",
+      "escena": "c5-public",
+      "cortes": [
+        {
+          "escena": "c5-lab",
+          "palabra": 7
+        },
+        {
+          "escena": "c5-merit",
+          "palabra": 20
+        }
+      ]
+    },
+    {
+      "id": "f43",
+      "escena": "c5-hole",
+      "cortes": [
+        {
+          "escena": "c5-simple",
+          "palabra": 17
+        }
+      ]
+    }
+  ]
 }
