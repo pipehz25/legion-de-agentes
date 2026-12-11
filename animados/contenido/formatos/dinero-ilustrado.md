@@ -8,7 +8,7 @@ palabras: 1450-1600
 caracteres_max: 8900     # total de `texto` del guion; unos 10.000 créditos de AI33 (1,12 por carácter)
 voz_velocidad: 1.0       # meta: unas 150 palabras por minuto (la referencia va a 152); se ajusta al medir la voz elegida
 pausa: 0.25              # y pausa_capitulo: 2,5
-voz: elevenlabs_yfUfwZTRubVrsUZWqzwp  # motor ai33, sin modelo_voz: «Lina», colombiana, cálida y segura (elegida el 2026-12-11, D-36). Nunca la de narrador.local.json
+voz: elevenlabs_yfUfwZTRubVrsUZWqzwp  # motor ai33, sin modelo_voz: «Lina», colombiana, cálida y segura (elegida el 2026-12-11, D-36). La misma voz está en ElevenLabs directo: motor elevenlabs, voz yfUfwZTRubVrsUZWqzwp, modelo_voz eleven_flash_v2_5 (medio crédito por carácter); es la que se usa desde el 2026-12-11 mientras AI33 no tenga saldo. Nunca la de narrador.local.json
 musica: curiosidad-ligera
 nicho: robos             # con los límites de robos y, además, los de dinero
 tema_visual: cuaderno    # plantilla `cuaderno` (animados/plantillas/cuaderno.html); manual: cuaderno-escenas.md
