@@ -439,8 +439,156 @@
         return `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 2560 1440">${s}</svg>`;
       }
 
+      // ---------- Getaway Kings Escapes (D-38): misma familia, de noche, con luna, reja rota y naranja de presidiario ----------
+      const ESC = { noche: "#06121f", azul: "#0c2740", luna: "#e8f6ff", cian: "#5cc8e8", naranja: "#ff7a1a", claro: "#fff6ec" };
+      // Reja de 7 barrotes con los dos del centro abiertos a la fuerza. cx, arriba, abajo, paso y grueso.
+      function reja(cx, y0, y1, paso, grueso, color) {
+        let s = "";
+        for (let i = -3; i <= 3; i++) {
+          if (i === 0) continue;
+          const x = cx + i * paso + (i < 0 ? paso / 2 : -paso / 2) * (Math.abs(i) === 1 ? 1 : 0);
+          const abre = Math.abs(i) === 1 ? Math.sign(i) * paso * 1.05 : 0;
+          const ym = (y0 + y1) / 2;
+          s += '<path d="M' + f(x) + " " + f(y0) + "C" + f(x) + " " + f(ym - 90) + " " + f(x + abre) + " " + f(ym - 90) + " " + f(x + abre) + " " + f(ym) + "S" + f(x) + " " + f(ym + 90) + " " + f(x) + " " + f(y1) + '" fill="none" stroke="' + color + '" stroke-width="' + grueso + '" />';
+        }
+        return s;
+      }
+
+      function logoEscapes() {
+        const W = 800;
+        const c = 400;
+        const R = 292;
+        const cy = 362;
+        return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${W}" viewBox="0 0 ${W} ${W}">
+          <defs>
+            <radialGradient id="luna" cx="0.42" cy="0.36" r="0.75">
+              <stop offset="0" stop-color="#ffffff" />
+              <stop offset="0.55" stop-color="#cdeefb" />
+              <stop offset="1" stop-color="#5cc8e8" />
+            </radialGradient>
+            <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+              <stop offset="0.6" stop-color="#5cc8e8" stop-opacity="0.45" />
+              <stop offset="1" stop-color="#5cc8e8" stop-opacity="0" />
+            </radialGradient>
+            <clipPath id="disco"><circle cx="${c}" cy="${cy}" r="${R}" /></clipPath>
+            <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur in="SourceAlpha" stdDeviation="10" result="b" />
+              <feFlood flood-color="#06121f" flood-opacity="1" />
+              <feComposite in2="b" operator="in" result="g" />
+              <feMerge><feMergeNode in="g" /><feMergeNode in="g" /><feMergeNode in="SourceGraphic" /></feMerge>
+            </filter>
+          </defs>
+          <rect width="${W}" height="${W}" fill="${ESC.noche}" />
+          <circle cx="${c}" cy="${cy}" r="${R + 80}" fill="url(#halo)" />
+          <circle cx="${c}" cy="${cy}" r="${R}" fill="url(#luna)" />
+          <circle cx="${c}" cy="${c}" r="390" fill="none" stroke="${ESC.naranja}" stroke-width="10" />
+          <g clip-path="url(#disco)">${reja(c, cy - R - 10, cy + R + 10, 104, 30, ESC.azul)}</g>
+          <circle cx="${c}" cy="${cy}" r="${R}" fill="none" stroke="${ESC.azul}" stroke-width="18" />
+          <g filter="url(#neon)">
+            <text x="${c}" y="${cy + 168}" text-anchor="middle" font-family="Anton" font-size="318" letter-spacing="-4" fill="#ffffff" stroke="${ESC.noche}" stroke-width="34" paint-order="stroke" stroke-linejoin="round">GK</text>
+          </g>
+          <rect x="182" y="584" width="436" height="132" rx="20" fill="${ESC.naranja}" stroke="${ESC.noche}" stroke-width="12" />
+          <text x="${c + 3}" y="691" text-anchor="middle" font-family="Anton" font-size="100" letter-spacing="6" fill="${ESC.noche}">ESCAPES</text>
+        </svg>`;
+      }
+
+      function bannerEscapes(conZona) {
+        const W = 2560;
+        const H = 1440;
+        const HOR = 792; // horizonte, dentro de la franja que se ve en el computador
+        let s = `<defs>
+          <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#030a14" />
+            <stop offset="0.35" stop-color="#071a2e" />
+            <stop offset="0.55" stop-color="#0f3a58" />
+          </linearGradient>
+          <linearGradient id="mar" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0d3550" />
+            <stop offset="0.4" stop-color="#082036" />
+            <stop offset="1" stop-color="#030b16" />
+          </linearGradient>
+          <linearGradient id="haz" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#fff3c9" stop-opacity="0.75" />
+            <stop offset="1" stop-color="#fff3c9" stop-opacity="0" />
+          </linearGradient>
+          <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0.2" stop-color="#9fe0f5" stop-opacity="0.6" />
+            <stop offset="1" stop-color="#9fe0f5" stop-opacity="0" />
+          </radialGradient>
+          <filter id="neon" x="-20%" y="-40%" width="140%" height="180%">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="b" />
+            <feFlood flood-color="#1aa7d8" flood-opacity="0.9" />
+            <feComposite in2="b" operator="in" result="g" />
+            <feMerge><feMergeNode in="g" /><feMergeNode in="g" /><feMergeNode in="SourceGraphic" /></feMerge>
+          </filter>
+          <filter id="brillo" x="-60%" y="-60%" width="220%" height="220%">
+            <feGaussianBlur stdDeviation="6" result="b" />
+            <feFlood flood-color="#ff9a4a" flood-opacity="0.95" />
+            <feComposite in2="b" operator="in" result="g" />
+            <feMerge><feMergeNode in="g" /><feMergeNode in="SourceGraphic" /></feMerge>
+          </filter>
+          <filter id="suave"><feGaussianBlur stdDeviation="7" /></filter>
+        </defs>
+        <rect width="${W}" height="${H}" fill="url(#cielo)" />`;
+        // Estrellas del cielo.
+        let pts = "";
+        for (let i = 0; i < 170; i++) pts += "M" + f(h(i + 3) * W) + " " + f(h(i + 403) * (HOR - 60)) + "h" + f(2 + h(i + 803) * 3) + "v" + f(2 + h(i + 803) * 3) + "h-3Z";
+        s += '<path d="' + pts + '" fill="#cfeaf7" opacity="0.6" />';
+        // Luna y su reflejo.
+        s += '<circle cx="2270" cy="610" r="240" fill="url(#halo)" /><circle cx="2270" cy="610" r="88" fill="#eaf7ff" /><circle cx="2244" cy="588" r="17" fill="#bfe3f2" /><circle cx="2296" cy="636" r="24" fill="#bfe3f2" /><circle cx="2300" cy="572" r="9" fill="#bfe3f2" />';
+        // Costa lejana con luces.
+        let costa = "M0 " + HOR;
+        for (let i = 0; i <= 64; i++) costa += "L" + i * 40 + " " + f(HOR - 8 - h(i + 60) * 22 - (i > 22 && i < 46 ? 18 : 0));
+        s += '<path d="' + costa + "L" + W + " " + HOR + 'Z" fill="#061423" />';
+        let luces = "";
+        for (let i = 0; i < 90; i++) luces += "M" + f(560 + h(i + 900) * 1450) + " " + f(HOR - 5 - h(i + 1200) * 24) + "h4v4h-4Z";
+        s += '<path d="' + luces + '" fill="#ffd9a0" opacity="0.55" />';
+        s += '<rect x="0" y="' + HOR + '" width="' + W + '" height="' + (H - HOR) + '" fill="url(#mar)" />';
+        // Olas: rayas cortas, mas largas cerca.
+        let olas = "";
+        for (let i = 0; i < 260; i++) {
+          const u = Math.pow(h(i + 2000), 1.6);
+          const y = HOR + 10 + u * (H - HOR);
+          const l = 14 + u * 130;
+          const x = h(i + 2400) * W;
+          olas += "M" + f(x) + " " + f(y) + "q" + f(l / 2) + " " + f(-3 - u * 7) + " " + f(l) + " 0";
+        }
+        s += '<path d="' + olas + '" stroke="#5cc8e8" stroke-opacity="0.22" stroke-width="3" fill="none" />';
+        let refl = "";
+        for (let i = 0; i < 26; i++) { const y = HOR + 8 + i * 14; const l = 150 - i * 3 + h(i + 70) * 70; refl += '<rect x="' + f(2270 - l / 2 + (h(i + 90) - 0.5) * 50) + '" y="' + y + '" width="' + f(l) + '" height="4" rx="2" />'; }
+        s += '<g fill="#d8f2fd" opacity="0.4">' + refl + "</g>";
+        // Isla con la prision y su faro, a la izquierda.
+        s += '<path d="M60 ' + (HOR - 78 - 2) + "L520 " + (HOR - 52) + "L470 " + (HOR - 96) + "L60 " + (HOR - 130) + 'Z" fill="none" />';
+        s += '<path d="M330 ' + (HOR - 206) + "L1700 " + (HOR - 330) + "L1700 " + (HOR - 120) + 'Z" fill="url(#haz)" opacity="0.5" />';
+        s += '<path d="M20 ' + (HOR + 14) + "C60 " + (HOR - 40) + " 90 " + (HOR - 70) + " 150 " + (HOR - 78) + "L420 " + (HOR - 74) + "C470 " + (HOR - 62) + " 500 " + (HOR - 20) + " 548 " + (HOR + 14) + 'Z" fill="#020912" />';
+        s += '<path d="M128 ' + (HOR - 70) + "V" + (HOR - 138) + "H292V" + (HOR - 70) + "ZM150 " + (HOR - 136) + "V" + (HOR - 152) + "H270V" + (HOR - 136) + "ZM392 " + (HOR - 66) + "V" + (HOR - 112) + "H452V" + (HOR - 66) + 'Z" fill="#020912" />';
+        s += '<path d="M318 ' + (HOR - 66) + "L323 " + (HOR - 192) + "H343L348 " + (HOR - 66) + "ZM314 " + (HOR - 192) + "H352V" + (HOR - 199) + "H314ZM322 " + (HOR - 220) + "H344L333 " + (HOR - 236) + 'Z" fill="#020912" />';
+        s += '<rect x="324" y="' + (HOR - 220) + '" width="18" height="22" fill="#fff3c9" /><circle cx="333" cy="' + (HOR - 209) + '" r="34" fill="#fff3c9" opacity="0.55" filter="url(#suave)" />';
+        let vent = "";
+        for (let i = 0; i < 10; i++) for (let k = 0; k < 2; k++) if (h(i * 3 + k + 5100) > 0.35) vent += "M" + (138 + i * 15) + " " + (HOR - 126 + k * 26) + "h6v11h-6Z";
+        s += '<path d="' + vent + '" fill="#ffd9a0" opacity="0.85" />';
+        // La balsa con tres siluetas, a la derecha, y su ruta punteada desde la isla.
+        s += '<path d="M560 ' + (HOR + 26) + "C900 " + (HOR + 190) + " 1700 " + (HOR + 210) + " 2160 " + (HOR + 92) + '" stroke="' + ESC.naranja + '" stroke-width="7" stroke-dasharray="4 22" stroke-linecap="round" fill="none" />';
+        s += '<g transform="translate(2290 ' + (HOR + 84) + ') scale(1.25)"><ellipse cx="0" cy="26" rx="118" ry="10" fill="#01060c" opacity="0.6" /><path d="M-100 4C-70 14 70 14 104 -2C112 8 104 24 84 26H-80C-98 26 -108 14 -100 4Z" fill="#01060c" />' +
+          [-52, 0, 50].map((x, i) => '<g transform="translate(' + x + ' 0)"><circle cx="0" cy="-42" r="12" fill="#01060c" /><path d="M-17 8C-19 -16 -13 -29 0 -29C13 -29 19 -16 17 8Z" fill="#01060c" />' + (i !== 1 ? '<path d="M' + (i ? 12 : -12) + " -14L" + (i ? 46 : -46) + ' 20" stroke="#01060c" stroke-width="6" stroke-linecap="round" />' : "") + "</g>").join("") + "</g>";
+        const Z = { x: 507, y: 508.5, w: 1546, h: 423 };
+        const CX = W / 2;
+        const PW = 560;
+        const px = CX - PW / 2;
+        const py = Z.y + 22;
+        let est = "";
+        for (let k = 0; k < 5; k++) est += '<path d="' + estrella(px + 296 + k * 54, py + 38, 21) + '" fill="#fff4d6" stroke="#fff4d6" stroke-width="4" stroke-linejoin="round" />';
+        s += '<g><rect x="' + px + '" y="' + py + '" width="' + PW + '" height="76" rx="38" fill="#04101c" fill-opacity="0.88" stroke="' + ESC.naranja + '" stroke-width="4" /><text x="' + (px + 38) + '" y="' + (py + 48) + '" font-family="Chakra Petch" font-weight="700" font-size="30" letter-spacing="4" fill="' + ESC.cian + '">ON THE RUN</text><g filter="url(#brillo)">' + est + "</g></g>";
+        s += '<g filter="url(#neon)"><text class="ajusta" data-max="1490" x="' + CX + '" y="' + (Z.y + 286) + '" text-anchor="middle" font-family="Anton" font-size="196" letter-spacing="2" fill="#ffffff" stroke="#04101c" stroke-width="10" paint-order="stroke">GETAWAY KINGS <tspan fill="' + ESC.naranja + '">ESCAPES</tspan></text></g>';
+        s += '<rect x="' + (CX - 600) + '" y="' + (Z.y + 336) + '" width="1200" height="72" rx="36" fill="#04101c" fill-opacity="0.96" />';
+        s += '<text x="' + CX + '" y="' + (Z.y + 388) + '" text-anchor="middle" font-family="Outfit" font-weight="700" font-size="46" fill="' + ESC.claro + '" letter-spacing="0.5">Real prison breaks. Real manhunts. Who got away?</text>';
+        if (conZona) s += '<rect x="' + Z.x + '" y="' + Z.y + '" width="' + Z.w + '" height="' + Z.h + '" fill="none" stroke="#00ff66" stroke-width="3" stroke-dasharray="16 10" /><rect x="0" y="' + (H - 423) / 2 + '" width="2560" height="423" fill="none" stroke="#ffee00" stroke-width="2" stroke-dasharray="6 8" />';
+        return '<svg xmlns="http://www.w3.org/2000/svg" width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + " " + H + '">' + s + "</svg>";
+      }
+
       const PIEZAS = {
         "getaway-kings": { logo: [800, 800, logoGK], banner: [2560, 1440, () => bannerGK(false)], zona: [2560, 1440, () => bannerGK(true)], miniatura: [1280, 720, miniaturaGK] },
+        "getaway-kings-escapes": { logo: [800, 800, logoEscapes], banner: [2560, 1440, () => bannerEscapes(false)], zona: [2560, 1440, () => bannerEscapes(true)] },
         "plano-del-golpe": { miniatura: [1280, 720, miniaturaPlano] },
       };
       const p = (PIEZAS[canal] || {})[pieza];
