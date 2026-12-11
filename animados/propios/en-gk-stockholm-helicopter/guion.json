@@ -358,39 +358,308 @@
     {
       "id": "c0",
       "titulo": "",
-      "escenas": {},
+      "escenas": {
+        "c0-titular": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "ONE HELICOPTER",
+              "ONE ROOFTOP",
+              "ABOUT $5 MILLION"
+            ],
+            "resalta": 2,
+            "insignia": "A real case",
+            "todo_al_inicio": true
+          }
+        },
+        "c0-police": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "inspector",
+            "nombre": "The police",
+            "ropa": "#2b3a52",
+            "detalle": "#c9c9d6",
+            "sombrero": "gorra",
+            "anios": "Watching",
+            "rol": "From the street",
+            "palabra_anios": "watching",
+            "palabra_rol": "street"
+          }
+        },
+        "c0-date": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "A LITTLE AFTER",
+              "FIVE IN THE MORNING"
+            ],
+            "resalta": 1,
+            "calendario": {
+              "arriba": "September",
+              "numero": "23",
+              "abajo": "2009",
+              "lado": "derecha",
+              "palabra": "twenty-third"
+            }
+          }
+        },
+        "c0-map": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  18.2,
+                  59.4
+                ],
+                "ancho": 9
+              },
+              {
+                "centro": [
+                  18.07,
+                  59.33
+                ],
+                "ancho": 4,
+                "palabra": "stolen"
+              }
+            ],
+            "lugares": [
+              {
+                "texto": "Stockholm",
+                "lugar": [
+                  18.07,
+                  59.33
+                ],
+                "tipo": "destino",
+                "palabra": "Stockholm"
+              }
+            ],
+            "nota": "Schematic map"
+          }
+        },
+        "c0-air": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "OBJECTS THAT LOOK",
+              "LIKE BOMBS",
+              "NO CHASE BY AIR"
+            ],
+            "resalta": 2
+          }
+        },
+        "c0-road": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "No rush in",
+                "palabra": "rush"
+              },
+              {
+                "texto": "Spikes",
+                "palabra": "spikes"
+              },
+              {
+                "texto": "Streets",
+                "palabra": "streets"
+              }
+            ]
+          }
+        },
+        "c0-mission": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "PLAYS LIKE",
+              "A GETAWAY MISSION",
+              "EXCEPT IT WAS REAL"
+            ],
+            "resalta": 2
+          }
+        },
+        "c0-loot": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "The take",
+            "cifras": [
+              {
+                "valor": 39,
+                "unidad": "million kronor",
+                "antes": "about",
+                "rotulo": "About 39 million kronor",
+                "palabra": "about"
+              },
+              {
+                "valor": 5,
+                "moneda": "$",
+                "unidad": "million",
+                "antes": "roughly",
+                "rotulo": "Roughly $5 million",
+                "palabra": "roughly",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c0-none": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "ALMOST NONE",
+              "EVER RECOVERED"
+            ],
+            "resalta": 1
+          }
+        },
+        "c0-perfect": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Not perfect",
+                "palabra": "perfect"
+              },
+              {
+                "texto": "Four days",
+                "palabra": "Four"
+              },
+              {
+                "texto": "Six arrested",
+                "palabra": "arrest"
+              }
+            ]
+          }
+        },
+        "c0-seven": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 7,
+            "unidad": "people",
+            "rotulo": "Convicted in the end",
+            "palabra": "seven"
+          }
+        },
+        "c0-question": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "LAND ON A ROOF.",
+              "GROUND THE POLICE.",
+              "STILL GET CAUGHT?"
+            ],
+            "resalta": 2,
+            "insignia": "The question",
+            "todo_al_inicio": true
+          }
+        },
+        "c0-inspector": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "inspector",
+            "nombre": "A police investigator",
+            "anios": "Small clues",
+            "rol": "Tied the crew together",
+            "palabra_anios": "clues",
+            "palabra_rol": "tied"
+          }
+        },
+        "c0-clues": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Phones",
+                "palabra": "phones"
+              },
+              {
+                "texto": "Receipt",
+                "palabra": "receipt"
+              },
+              {
+                "texto": "DNA",
+                "palabra": "DNA"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f1",
-          "texto": "One helicopter. One rooftop. And about five million dollars gone, with the police watching from the street."
+          "escena": "c0-titular",
+          "texto": "One helicopter. One rooftop. And about five million dollars gone, with the police watching from the street.",
+          "cortes": [
+            {
+              "escena": "c0-police",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f2",
-          "texto": "It is a little after five in the morning on September twenty-third, two thousand nine, in southern Stockholm. A stolen helicopter drops onto the roof of a cash depot."
+          "escena": "c0-date",
+          "texto": "It is a little after five in the morning on September twenty-third, two thousand nine, in southern Stockholm. A stolen helicopter drops onto the roof of a cash depot.",
+          "cortes": [
+            {
+              "escena": "c0-map",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "Police can't chase the robbers by air, because objects that look like bombs have been left at their helicopter base. And they can't rush in by road, because spikes have been scattered across the streets."
+          "escena": "c0-air",
+          "texto": "Police can't chase the robbers by air, because objects that look like bombs have been left at their helicopter base. And they can't rush in by road, because spikes have been scattered across the streets.",
+          "cortes": [
+            {
+              "escena": "c0-road",
+              "palabra": 20
+            }
+          ]
         },
         {
           "id": "f4",
+          "escena": "c0-mission",
           "texto": "It plays like a getaway mission. Except it was real."
         },
         {
           "id": "f5",
-          "texto": "The robbers fly off with about thirty-nine million kronor, roughly five million dollars. Almost none of it is ever recovered."
+          "escena": "c0-loot",
+          "texto": "The robbers fly off with about thirty-nine million kronor, roughly five million dollars. Almost none of it is ever recovered.",
+          "cortes": [
+            {
+              "escena": "c0-none",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f6",
-          "texto": "But this was not a perfect crime. Four days later, police arrest six men. In the end, seven people are convicted."
+          "escena": "c0-perfect",
+          "texto": "But this was not a perfect crime. Four days later, police arrest six men. In the end, seven people are convicted.",
+          "cortes": [
+            {
+              "escena": "c0-seven",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f7",
+          "escena": "c0-question",
           "texto": "So how do you land on a roof, ground the police, and still get caught?"
         },
         {
           "id": "f8",
-          "texto": "Stay with me, because the clues that tied the crew together were small: a handful of mobile phones, a store receipt, and traces of DNA."
+          "escena": "c0-inspector",
+          "texto": "Stay with me, because the clues that tied the crew together were small: a handful of mobile phones, a store receipt, and traces of DNA.",
+          "cortes": [
+            {
+              "escena": "c0-clues",
+              "palabra": 16
+            }
+          ]
         }
       ]
     },
@@ -398,49 +667,415 @@
       "id": "c1",
       "titulo": "A Depot Full of Cash",
       "sub": "Västberga, Stockholm · September 2009",
-      "escenas": {},
+      "escenas": {
+        "c1-target": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE TARGET",
+              "A G4S CASH DEPOT"
+            ],
+            "resalta": 1
+          }
+        },
+        "c1-map": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  18,
+                  59.3
+                ],
+                "ancho": 9
+              },
+              {
+                "centro": [
+                  18,
+                  59.3
+                ],
+                "ancho": 3.2,
+                "palabra": "south"
+              }
+            ],
+            "lugares": [
+              {
+                "texto": "Västberga",
+                "lugar": [
+                  17.99,
+                  59.295
+                ],
+                "tipo": "destino",
+                "palabra": "Västberga"
+              }
+            ],
+            "nota": "Schematic map"
+          }
+        },
+        "c1-banknotes": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Banknotes",
+                "palabra": "banknotes"
+              },
+              {
+                "texto": "ATMs",
+                "palabra": "ATMs"
+              },
+              {
+                "texto": "Stores",
+                "palabra": "stores"
+              }
+            ]
+          }
+        },
+        "c1-share": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "A LARGE SHARE",
+              "OF THE AREA'S CASH"
+            ],
+            "resalta": 1,
+            "insignia": "A retail trade group says"
+          }
+        },
+        "c1-paychecks": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "This week",
+            "fichas": [
+              {
+                "texto": "Paychecks days away",
+                "dibujo": "calendario",
+                "palabra": "paychecks"
+              },
+              {
+                "texto": "More money inside",
+                "dibujo": "moneda",
+                "palabra": "money",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c1-wontsay": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE COMPANY WON'T",
+              "SAY HOW MUCH"
+            ],
+            "resalta": 1
+          }
+        },
+        "c1-billion": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "A crime expert's guess",
+            "cifras": [
+              {
+                "valor": 1,
+                "unidad": "billion kronor",
+                "antes": "as much as",
+                "rotulo": "Told Swedish news",
+                "palabra": "billion",
+                "resalta": true
+              },
+              {
+                "valor": 150,
+                "moneda": "$",
+                "unidad": "million",
+                "antes": "about",
+                "rotulo": "In dollars",
+                "palabra": "hundred"
+              }
+            ]
+          }
+        },
+        "c1-number": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "HOLD ON TO",
+              "THAT NUMBER"
+            ],
+            "resalta": 1,
+            "insignia": "It matters later"
+          }
+        },
+        "c1-staff": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "empleado",
+            "nombre": "Employees on site",
+            "anios": "Alarms, cameras",
+            "rol": "About twenty employees",
+            "palabra_anios": "alarms",
+            "palabra_rol": "twenty"
+          }
+        },
+        "c1-warning": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "POLICE HAVE",
+              "A WARNING"
+            ],
+            "resalta": 1
+          }
+        },
+        "c1-serbia": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  20.4,
+                  46.6
+                ],
+                "ancho": 24
+              },
+              {
+                "centro": [
+                  18.6,
+                  57.4
+                ],
+                "ancho": 24,
+                "palabra": "Swedish",
+                "dur": 3
+              }
+            ],
+            "ruta": {
+              "puntos": [
+                [
+                  20.46,
+                  44.8
+                ],
+                [
+                  19.6,
+                  52
+                ],
+                [
+                  18.07,
+                  59.33
+                ]
+              ],
+              "estilo": "aerea",
+              "movil": "ninguno",
+              "palabra": "told",
+              "hasta": "Stockholm"
+            },
+            "lugares": [
+              {
+                "texto": "Serbia",
+                "lugar": [
+                  20.46,
+                  44.8
+                ],
+                "tipo": "origen",
+                "palabra": "Serbia"
+              },
+              {
+                "texto": "Stockholm",
+                "lugar": [
+                  18.07,
+                  59.33
+                ],
+                "tipo": "destino",
+                "palabra": "Stockholm"
+              }
+            ],
+            "nota": "Schematic map"
+          }
+        },
+        "c1-tip": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Tip received",
+                "palabra": "tip"
+              },
+              {
+                "texto": "Robbery",
+                "palabra": "robbery"
+              },
+              {
+                "texto": "Off guard",
+                "palabra": "guard"
+              }
+            ]
+          }
+        },
+        "c1-different": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "WATCHING A",
+              "DIFFERENT DEPOT"
+            ],
+            "resalta": 1,
+            "insignia": "Reports say"
+          }
+        },
+        "c1-question": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "WHAT STOPS",
+              "A ROBBERY BEST?"
+            ],
+            "resalta": 1,
+            "insignia": "Quick question",
+            "todo_al_inicio": true
+          }
+        },
+        "c1-options": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Walls or speed?",
+            "fichas": [
+              {
+                "texto": "Strong walls",
+                "dibujo": "esclusa",
+                "palabra": "walls"
+              },
+              {
+                "texto": "Fast help",
+                "dibujo": "reloj",
+                "palabra": "fast"
+              }
+            ]
+          }
+        },
+        "c1-first": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE FIRST MOVE",
+              "IS NOT AT",
+              "THE DEPOT"
+            ],
+            "resalta": 2
+          }
+        },
+        "c1-airfield": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Airfield",
+                "palabra": "airfield"
+              },
+              {
+                "texto": "North",
+                "palabra": "north"
+              },
+              {
+                "texto": "Norrtälje",
+                "palabra": "Norrtälje"
+              }
+            ]
+          }
+        }
+      },
       "frases": [
         {
           "id": "f9",
-          "texto": "Let's start with the target. It is a cash depot run by the British security company G4S, in a district called Västberga, in the south of Stockholm."
+          "escena": "c1-target",
+          "texto": "Let's start with the target. It is a cash depot run by the British security company G4S, in a district called Västberga, in the south of Stockholm.",
+          "cortes": [
+            {
+              "escena": "c1-map",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f10",
-          "texto": "This is where banknotes wait before they go out to ATMs and stores. A retail trade group says it holds a large share of the cash for the whole area."
+          "escena": "c1-banknotes",
+          "texto": "This is where banknotes wait before they go out to ATMs and stores. A retail trade group says it holds a large share of the cash for the whole area.",
+          "cortes": [
+            {
+              "escena": "c1-share",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f11",
+          "escena": "c1-paychecks",
           "texto": "And this week, paychecks are only days away, so there may be more money inside than usual."
         },
         {
           "id": "f12",
-          "texto": "The company won't say how much. A crime expert told Swedish news it could be as much as a billion kronor, about a hundred and fifty million dollars."
+          "escena": "c1-wontsay",
+          "texto": "The company won't say how much. A crime expert told Swedish news it could be as much as a billion kronor, about a hundred and fifty million dollars.",
+          "cortes": [
+            {
+              "escena": "c1-billion",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f13",
+          "escena": "c1-number",
           "texto": "Hold on to that number, because it matters later."
         },
         {
           "id": "f14",
+          "escena": "c1-staff",
           "texto": "That night, the building has alarms, cameras, and about twenty employees on site."
         },
         {
           "id": "f15",
-          "texto": "Police, meanwhile, have a warning. About a month earlier, police in Serbia told their Swedish counterparts that a criminal group was planning a robbery in Stockholm."
+          "escena": "c1-warning",
+          "texto": "Police, meanwhile, have a warning. About a month earlier, police in Serbia told their Swedish counterparts that a criminal group was planning a robbery in Stockholm.",
+          "cortes": [
+            {
+              "escena": "c1-serbia",
+              "palabra": 9
+            }
+          ]
         },
         {
           "id": "f16",
-          "texto": "Swedish police did receive that tip. But when the day comes, the robbery still catches them off guard. Reports say the police had been watching a different cash depot."
+          "escena": "c1-tip",
+          "texto": "Swedish police did receive that tip. But when the day comes, the robbery still catches them off guard. Reports say the police had been watching a different cash depot.",
+          "cortes": [
+            {
+              "escena": "c1-different",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f17",
+          "escena": "c1-question",
           "texto": "Quick question before we go on: what matters more for stopping a robbery, strong walls around the cash, or how fast help can arrive? Hold that thought, because this case tests both.",
+          "cortes": [
+            {
+              "escena": "c1-options",
+              "palabra": 13
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         },
         {
           "id": "f18",
-          "texto": "Because the first move of this plan is not at the depot at all. It is at a small airfield north of Stockholm, in a town called Norrtälje."
+          "escena": "c1-first",
+          "texto": "Because the first move of this plan is not at the depot at all. It is at a small airfield north of Stockholm, in a town called Norrtälje.",
+          "cortes": [
+            {
+              "escena": "c1-airfield",
+              "palabra": 14
+            }
+          ]
         }
       ]
     },
@@ -448,50 +1083,396 @@
       "id": "c2",
       "titulo": "Before the Roof",
       "sub": "Stockholm area · Before dawn, Sept. 23, 2009",
-      "escenas": {},
+      "escenas": {
+        "c2-bell": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "A BELL 206",
+              "TAKEN FROM A HANGAR"
+            ],
+            "resalta": 1,
+            "insignia": "Around twenty to five"
+          }
+        },
+        "c2-radar": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "Military radar",
+            "hitos": [
+              {
+                "anio": "Hangar",
+                "texto": "Twenty to five"
+              },
+              {
+                "anio": "Radar",
+                "texto": "About 4:43"
+              }
+            ]
+          }
+        },
+        "c2-first": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "ONLY THE FIRST",
+              "PIECE OF THE PLAN"
+            ],
+            "resalta": 1
+          }
+        },
+        "c2-three": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 3,
+            "unidad": "more things",
+            "rotulo": "None at the depot",
+            "palabra": "three"
+          }
+        },
+        "c2-map": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  18.3,
+                  59.35
+                ],
+                "ancho": 3.6
+              }
+            ],
+            "lugares": [
+              {
+                "texto": "Stockholm",
+                "lugar": [
+                  18.07,
+                  59.33
+                ],
+                "tipo": "punto",
+                "lado": "izquierda",
+                "palabra": "Stockholm"
+              },
+              {
+                "texto": "Police helicopter base",
+                "lugar": [
+                  18.55,
+                  59.3
+                ],
+                "tipo": "destino",
+                "palabra": "Värmdö"
+              }
+            ],
+            "nota": "Schematic map"
+          }
+        },
+        "c2-ratliff": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "ACCORDING TO",
+              "EVAN RATLIFF"
+            ],
+            "resalta": 1,
+            "insignia": "The Atavist magazine"
+          }
+        },
+        "c2-masked": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "ladron",
+            "nombre": "A masked man",
+            "anios": "Two boxes",
+            "rol": "Blinking red lights",
+            "palabra_anios": "boxes",
+            "palabra_rol": "blinking"
+          }
+        },
+        "c2-fakes": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THEY ARE FAKES"
+            ],
+            "resalta": 0,
+            "insignia": "Nobody knows yet"
+          }
+        },
+        "c2-grounded": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Pilots run",
+                "palabra": "run"
+              },
+              {
+                "texto": "Afraid",
+                "palabra": "afraid"
+              },
+              {
+                "texto": "Stay grounded",
+                "palabra": "ground"
+              }
+            ]
+          }
+        },
+        "c2-techs": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "inspector",
+            "nombre": "Bomb technicians",
+            "ropa": "#3a4a5c",
+            "detalle": "#c9c9d6",
+            "sombrero": "gorra",
+            "anios": "Hours later",
+            "rol": "Take the boxes apart",
+            "palabra_anios": "Hours",
+            "palabra_rol": "apart"
+          }
+        },
+        "c2-second": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "SECOND:",
+              "THE ROADS"
+            ],
+            "resalta": 1
+          }
+        },
+        "c2-spikes": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Spikes",
+                "palabra": "Spikes"
+              },
+              {
+                "texto": "Streets",
+                "palabra": "streets"
+              },
+              {
+                "texto": "Police tires",
+                "palabra": "tires"
+              }
+            ]
+          }
+        },
+        "c2-third": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THIRD:",
+              "A SMALL CAR CRASH"
+            ],
+            "resalta": 1
+          }
+        },
+        "c2-alibi": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "piloto",
+            "nombre": "The helicopter pilot",
+            "anios": "Staged crash",
+            "rol": "An alibi",
+            "palabra_anios": "staged",
+            "palabra_rol": "alibi"
+          }
+        },
+        "c2-none": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "NONE OF THESE",
+              "IS THE ROBBERY"
+            ],
+            "resalta": 1
+          }
+        },
+        "c2-slow": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Fakes",
+                "palabra": "Together"
+              },
+              {
+                "texto": "Spikes",
+                "palabra": "meant"
+              },
+              {
+                "texto": "Crash",
+                "palabra": "slow"
+              }
+            ]
+          }
+        },
+        "c2-south": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  18.35,
+                  59.5
+                ],
+                "ancho": 2.6
+              }
+            ],
+            "ruta": {
+              "puntos": [
+                [
+                  18.7,
+                  59.76
+                ],
+                [
+                  18.4,
+                  59.55
+                ],
+                [
+                  18,
+                  59.3
+                ]
+              ],
+              "estilo": "aerea",
+              "movil": "avion",
+              "palabra": "air",
+              "hasta": "Stockholm"
+            },
+            "lugares": [
+              {
+                "texto": "Norrtälje",
+                "lugar": [
+                  18.7,
+                  59.76
+                ],
+                "tipo": "origen",
+                "palabra": "By"
+              },
+              {
+                "texto": "Stockholm",
+                "lugar": [
+                  18.07,
+                  59.33
+                ],
+                "tipo": "destino",
+                "palabra": "Stockholm"
+              }
+            ],
+            "nota": "Schematic map"
+          }
+        },
+        "c2-top": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "ON TOP OF",
+              "A CASH DEPOT"
+            ],
+            "resalta": 1,
+            "insignia": "In a few minutes"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f19",
-          "texto": "Around twenty to five in the morning, a Bell two-oh-six helicopter is taken from a hangar at that airfield. Military radar later shows it taking off at about four forty-three."
+          "escena": "c2-bell",
+          "texto": "Around twenty to five in the morning, a Bell two-oh-six helicopter is taken from a hangar at that airfield. Military radar later shows it taking off at about four forty-three.",
+          "cortes": [
+            {
+              "escena": "c2-radar",
+              "palabra": 19
+            }
+          ]
         },
         {
           "id": "f20",
-          "texto": "It is a small, ordinary helicopter. And it is only the first piece of the plan, because over the next hour, three more things happen, and none of them is at the depot."
+          "escena": "c2-first",
+          "texto": "It is a small, ordinary helicopter. And it is only the first piece of the plan, because over the next hour, three more things happen, and none of them is at the depot.",
+          "cortes": [
+            {
+              "escena": "c2-three",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f21",
+          "escena": "c2-map",
           "texto": "First, the police helicopter base. It sits on an island east of Stockholm called Värmdö, in a place called Myttinge."
         },
         {
           "id": "f22",
-          "texto": "Evan Ratliff investigated the case for The Atavist magazine. According to Ratliff, shortly before five, a masked man leaves two plastic boxes with blinking red lights near the hangar door."
+          "escena": "c2-ratliff",
+          "texto": "Evan Ratliff investigated the case for The Atavist magazine. According to Ratliff, shortly before five, a masked man leaves two plastic boxes with blinking red lights near the hangar door.",
+          "cortes": [
+            {
+              "escena": "c2-masked",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f23",
-          "texto": "They are fakes. But nobody knows that yet. Ratliff reports that the police pilot and his partner run, afraid the bombs are real, and the police helicopters stay on the ground."
+          "escena": "c2-fakes",
+          "texto": "They are fakes. But nobody knows that yet. Ratliff reports that the police pilot and his partner run, afraid the bombs are real, and the police helicopters stay on the ground.",
+          "cortes": [
+            {
+              "escena": "c2-grounded",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f24",
+          "escena": "c2-techs",
           "texto": "Hours later, bomb technicians take the boxes apart with a water cannon."
         },
         {
           "id": "f25",
-          "texto": "Second, the roads. Spikes are scattered on the streets leading to the depot, to puncture police tires."
+          "escena": "c2-second",
+          "texto": "Second, the roads. Spikes are scattered on the streets leading to the depot, to puncture police tires.",
+          "cortes": [
+            {
+              "escena": "c2-spikes",
+              "palabra": 3
+            }
+          ]
         },
         {
           "id": "f26",
-          "texto": "Third, a small car crash that morning. A Swedish court will later find that it was staged to give the helicopter pilot an alibi."
+          "escena": "c2-third",
+          "texto": "Third, a small car crash that morning. A Swedish court will later find that it was staged to give the helicopter pilot an alibi.",
+          "cortes": [
+            {
+              "escena": "c2-alibi",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f27",
-          "texto": "None of these things is the robbery. Together, they are meant to slow the police down."
+          "escena": "c2-none",
+          "texto": "None of these things is the robbery. Together, they are meant to slow the police down.",
+          "cortes": [
+            {
+              "escena": "c2-slow",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f28",
+          "escena": "c2-south",
           "texto": "By now, the stolen helicopter is in the air and heading south toward Stockholm."
         },
         {
           "id": "f29",
+          "escena": "c2-top",
           "texto": "In a few minutes, it will be sitting on top of a cash depot."
         }
       ]
@@ -500,61 +1481,324 @@
       "id": "c3",
       "titulo": "From Above",
       "sub": "Västberga · About 5:15 a.m.",
-      "escenas": {},
+      "escenas": {
+        "c3-515": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "about",
+            "cifra": "5:15",
+            "unidad": "a.m.",
+            "rotulo": "A helicopter hovers over the depot",
+            "dibujo": "reloj"
+          }
+        },
+        "c3-roof": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "IT COMES DOWN",
+              "ON THE ROOF"
+            ],
+            "resalta": 1
+          }
+        },
+        "c3-vibration": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "empleado",
+            "nombre": "A depot employee",
+            "anios": "Inside",
+            "rol": "A vibration",
+            "palabra_anios": "inside",
+            "palabra_rol": "sign"
+          }
+        },
+        "c3-three": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 3,
+            "unidad": "masked men",
+            "rotulo": "Climb out",
+            "palabra": "Three"
+          }
+        },
+        "c3-through": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "NOT A DOOR.",
+              "THROUGH THE ROOF"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c3-secure": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Secure room",
+                "palabra": "secure"
+              },
+              {
+                "texto": "Nobody hurt",
+                "palabra": "nobody"
+              }
+            ]
+          }
+        },
+        "c3-519": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "5:19 A.M.",
+              "THE CALL"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "nineteen"
+          }
+        },
+        "c3-525": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "about",
+            "cifra": "5:25",
+            "unidad": "a.m.",
+            "rotulo": "First patrol arrives, then waits"
+          }
+        },
+        "c3-command": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "COMMAND POST",
+              "AT A GAS STATION"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c3-650": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "about",
+            "valor": 650,
+            "unidad": "yards",
+            "rotulo": "From the depot"
+          }
+        },
+        "c3-spikes": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Road spikes",
+                "palabra": "spikes"
+              },
+              {
+                "texto": "Professional",
+                "palabra": "professional"
+              }
+            ]
+          }
+        },
+        "c3-order": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "inspector",
+            "nombre": "A police officer",
+            "anios": "The order",
+            "rol": "Hold until the National Task Force",
+            "palabra_anios": "order",
+            "palabra_rol": "hold"
+          }
+        },
+        "c3-nohelo": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "NO HELICOPTER.",
+              "NO CLEAR ROAD."
+            ],
+            "resalta": 1,
+            "insignia": "Orders: hold back"
+          }
+        },
+        "c3-loading": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Police wait",
+                "palabra": "stand"
+              },
+              {
+                "texto": "Robbers load",
+                "palabra": "loading"
+              }
+            ]
+          }
+        },
+        "c3-guess": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "HOW LONG DOES",
+              "THE HELICOPTER",
+              "STAY ON THE ROOF?"
+            ],
+            "resalta": 2,
+            "insignia": "Guess before I tell you",
+            "todo_al_inicio": true
+          }
+        },
+        "c3-twenty": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "about",
+            "valor": 20,
+            "unidad": "minutes",
+            "rotulo": "On the roof"
+          }
+        },
+        "c3-times": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "On the roof",
+            "actual": 3,
+            "palabra_actual": "gone",
+            "hitos": [
+              {
+                "anio": "5:15",
+                "texto": "The helicopter lands",
+                "palabra": "lands"
+              },
+              {
+                "anio": "5:19",
+                "texto": "The police get the call"
+              },
+              {
+                "anio": "5:25",
+                "texto": "First patrol, then it waits"
+              },
+              {
+                "anio": "5:35",
+                "texto": "The helicopter is gone",
+                "palabra": "gone"
+              }
+            ]
+          }
+        },
+        "c3-inside": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "TWENTY MINUTES.",
+              "LET'S GO INSIDE"
+            ],
+            "resalta": 1,
+            "dibujo": "reloj",
+            "palabra_dibujo": "twenty"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f30",
-          "texto": "At about quarter past five, witnesses see a helicopter hovering above the depot. Then it comes down on the roof."
+          "escena": "c3-515",
+          "texto": "At about quarter past five, witnesses see a helicopter hovering above the depot. Then it comes down on the roof.",
+          "cortes": [
+            {
+              "escena": "c3-roof",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f31",
+          "escena": "c3-vibration",
           "texto": "According to Ratliff, the first sign inside the building is a vibration."
         },
         {
           "id": "f32",
+          "escena": "c3-three",
           "texto": "Three masked men climb out, reportedly armed with automatic weapons."
         },
         {
           "id": "f33",
+          "escena": "c3-through",
           "texto": "They do not go for a door. They go through the roof."
         },
         {
           "id": "f34",
+          "escena": "c3-secure",
           "texto": "Inside, some of the employees get into a secure room, and nobody is hurt."
         },
         {
           "id": "f35",
+          "escena": "c3-519",
           "texto": "At nineteen minutes past five, the police get the call."
         },
         {
           "id": "f36",
+          "escena": "c3-525",
           "texto": "The first patrol is there by about twenty-five past five. And then it waits."
         },
         {
           "id": "f37",
-          "texto": "According to Ratliff, officers set up a command post at a gas station about six hundred and fifty yards from the depot, citing the spikes on the roads as a sign of professional planning."
+          "escena": "c3-command",
+          "texto": "According to Ratliff, officers set up a command post at a gas station about six hundred and fifty yards from the depot, citing the spikes on the roads as a sign of professional planning.",
+          "cortes": [
+            {
+              "escena": "c3-650",
+              "palabra": 13
+            },
+            {
+              "escena": "c3-spikes",
+              "palabra": 22
+            }
+          ]
         },
         {
           "id": "f38",
+          "escena": "c3-order",
           "texto": "The order is to hold position until the National Task Force arrives."
         },
         {
           "id": "f39",
-          "texto": "So the police have no helicopter in the air, no clear road, and orders to hold back. Officers stand on the street while the robbers are still loading cash."
+          "escena": "c3-nohelo",
+          "texto": "So the police have no helicopter in the air, no clear road, and orders to hold back. Officers stand on the street while the robbers are still loading cash.",
+          "cortes": [
+            {
+              "escena": "c3-loading",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f40",
+          "escena": "c3-guess",
           "texto": "Guess before I tell you: how long does the helicopter stay on that roof?",
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f41",
+          "escena": "c3-twenty",
           "texto": "About twenty minutes. It lands at about quarter past five, and it is gone by about twenty-five to six.",
+          "cortes": [
+            {
+              "escena": "c3-times",
+              "palabra": 7
+            }
+          ],
           "interaccion": "revela-cifra"
         },
         {
           "id": "f42",
+          "escena": "c3-inside",
           "texto": "So what do the robbers do with those twenty minutes? Let's go inside."
         }
       ]
@@ -563,57 +1807,358 @@
       "id": "c4",
       "titulo": "Twenty Minutes",
       "sub": "Västberga · 5:15 to 5:35 a.m.",
-      "escenas": {},
+      "escenas": {
+        "c4-force": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Force",
+                "palabra": "force"
+              },
+              {
+                "texto": "Doors",
+                "palabra": "doors"
+              },
+              {
+                "texto": "Cash",
+                "palabra": "cash."
+              }
+            ]
+          }
+        },
+        "c4-bangs": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "LOUD BANGS",
+              "HEARD NEARBY"
+            ],
+            "resalta": 0,
+            "todo_al_inicio": true
+          }
+        },
+        "c4-bags": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "ladron",
+            "anios": "Filling bags",
+            "rol": "Not stopped",
+            "palabra_anios": "fill",
+            "palabra_rol": "no"
+          }
+        },
+        "c4-535": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "about",
+            "cifra": "5:35",
+            "unidad": "a.m.",
+            "rotulo": "The helicopter lifts off",
+            "dibujo": "reloj"
+          }
+        },
+        "c4-watch": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "OFFICERS WATCH",
+              "IT GO"
+            ],
+            "resalta": 1
+          }
+        },
+        "c4-swat": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "inspector",
+            "nombre": "The SWAT team",
+            "anios": "Later that morning",
+            "rol": "A battering ram",
+            "palabra_anios": "Later",
+            "palabra_rol": "morning,"
+          }
+        },
+        "c4-gone": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "BY THEN, THE",
+              "ROBBERS ARE GONE"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c4-feed": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "The company",
+                "palabra": "company's"
+              },
+              {
+                "texto": "Offers",
+                "palabra": "offers"
+              },
+              {
+                "texto": "Live feed",
+                "palabra": "live"
+              }
+            ]
+          }
+        },
+        "c4-seven": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "7:00",
+            "unidad": "a.m.",
+            "rotulo": "Police say none of the employees is hurt"
+          }
+        },
+        "c4-nobody": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "NOBODY CAN SAY",
+              "WHAT WAS TAKEN"
+            ],
+            "resalta": 1,
+            "insignia": "The company won't confirm"
+          }
+        },
+        "c4-number": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "The number is clear",
+            "barras": false,
+            "cifras": [
+              {
+                "valor": 39,
+                "unidad": "million kronor",
+                "rotulo": "About",
+                "palabra": "thirty-nine"
+              },
+              {
+                "valor": 5,
+                "moneda": "$",
+                "unidad": "million",
+                "rotulo": "Roughly, in dollars",
+                "palabra": "five",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c4-worry": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "SHOPS AND BANKS",
+              "WORRY ABOUT CASH"
+            ],
+            "resalta": 1
+          }
+        },
+        "c4-share": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "One depot",
+                "palabra": "depot"
+              },
+              {
+                "texto": "Big share",
+                "palabra": "big"
+              },
+              {
+                "texto": "Of the cash",
+                "palabra": "cash"
+              }
+            ]
+          }
+        },
+        "c4-billion": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "DID THEY GET",
+              "A BILLION KRONOR?"
+            ],
+            "resalta": 1,
+            "insignia": "Myth or reality?",
+            "todo_al_inicio": true
+          }
+        },
+        "c4-myth": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "A billion kronor?",
+            "fichas": [
+              {
+                "texto": "Myth",
+                "dibujo": "balanza",
+                "palabra": "Myth.",
+                "resalta": true
+              },
+              {
+                "texto": "The most it could hold",
+                "dibujo": "moneda",
+                "palabra": "billion"
+              }
+            ]
+          }
+        },
+        "c4-39": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "about",
+            "valor": 39,
+            "unidad": "million kronor",
+            "rotulo": "What they left with"
+          }
+        },
+        "c4-real": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "STILL REAL MONEY,",
+              "ALL IN BAGS"
+            ],
+            "resalta": 1
+          }
+        },
+        "c4-find": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "The police",
+                "palabra": "police"
+              },
+              {
+                "texto": "Must find",
+                "palabra": "find"
+              }
+            ]
+          }
+        },
+        "c4-air": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE ROBBERS",
+              "ARE IN THE AIR"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        }
+      },
       "frases": [
         {
           "id": "f43",
-          "texto": "Inside the building, the robbers force their way through several interior doors on the way to the cash. People nearby hear loud bangs."
+          "escena": "c4-force",
+          "texto": "Inside the building, the robbers force their way through several interior doors on the way to the cash. People nearby hear loud bangs.",
+          "cortes": [
+            {
+              "escena": "c4-bangs",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f44",
+          "escena": "c4-bags",
           "texto": "They fill bags with banknotes, and no one stops them."
         },
         {
           "id": "f45",
-          "texto": "At about twenty-five to six, the helicopter lifts off with the money, and officers on the street watch it go."
+          "escena": "c4-535",
+          "texto": "At about twenty-five to six, the helicopter lifts off with the money, and officers on the street watch it go.",
+          "cortes": [
+            {
+              "escena": "c4-watch",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f46",
-          "texto": "Later that morning, a SWAT team is seen trying to enter the depot with a battering ram. By then, the robbers are long gone."
+          "escena": "c4-swat",
+          "texto": "Later that morning, a SWAT team is seen trying to enter the depot with a battering ram. By then, the robbers are long gone.",
+          "cortes": [
+            {
+              "escena": "c4-gone",
+              "palabra": 17
+            }
+          ]
         },
         {
           "id": "f47",
+          "escena": "c4-feed",
           "texto": "According to Ratliff, the company's security director offers police the live camera feed from the depot."
         },
         {
           "id": "f48",
+          "escena": "c4-seven",
           "texto": "At seven, police say none of the employees is hurt."
         },
         {
           "id": "f49",
+          "escena": "c4-nobody",
           "texto": "At first, nobody can say what was taken. The company won't confirm an amount."
         },
         {
           "id": "f50",
+          "escena": "c4-number",
           "texto": "Within days, the number is clear: about thirty-nine million kronor, roughly five million dollars."
         },
         {
           "id": "f51",
-          "texto": "In Stockholm, shops and banks worry about running short of banknotes, because that one depot supplies a big share of the cash in the area."
+          "escena": "c4-worry",
+          "texto": "In Stockholm, shops and banks worry about running short of banknotes, because that one depot supplies a big share of the cash in the area.",
+          "cortes": [
+            {
+              "escena": "c4-share",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f52",
+          "escena": "c4-billion",
           "texto": "Myth or reality? The robbers got away with a billion kronor.",
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f53",
-          "texto": "Myth. A billion was the most the depot might have held, according to one crime expert. The robbers left with about thirty-nine million kronor."
+          "escena": "c4-myth",
+          "texto": "Myth. A billion was the most the depot might have held, according to one crime expert. The robbers left with about thirty-nine million kronor.",
+          "cortes": [
+            {
+              "escena": "c4-39",
+              "palabra": 16
+            }
+          ]
         },
         {
           "id": "f54",
-          "texto": "Still, that is real money, and every bit of it left the building in bags. Now the police have to find the robbers, and the robbers are in the air."
+          "escena": "c4-real",
+          "texto": "Still, that is real money, and every bit of it left the building in bags. Now the police have to find the robbers, and the robbers are in the air.",
+          "cortes": [
+            {
+              "escena": "c4-find",
+              "palabra": 15
+            },
+            {
+              "escena": "c4-air",
+              "palabra": 22
+            }
+          ]
         }
       ]
     },
@@ -621,49 +2166,392 @@
       "id": "c5",
       "titulo": "The Empty Helicopter",
       "sub": "Stockholm area · 5:35 to 8:15 a.m.",
-      "escenas": {},
+      "escenas": {
+        "c5-map": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  18,
+                  59.37
+                ],
+                "ancho": 2.4
+              }
+            ],
+            "lugares": [
+              {
+                "texto": "Västberga",
+                "lugar": [
+                  18,
+                  59.295
+                ],
+                "tipo": "origen",
+                "lado": "izquierda"
+              },
+              {
+                "texto": "Found here",
+                "lugar": [
+                  18.15,
+                  59.465
+                ],
+                "tipo": "destino",
+                "palabra": "ends,"
+              }
+            ],
+            "panel": {
+              "titulo": "The route",
+              "filas": [
+                {
+                  "etiqueta": "Route",
+                  "valor": "Partly known",
+                  "palabra": "partly"
+                }
+              ]
+            },
+            "nota": "Schematic map"
+          }
+        },
+        "c5-twice": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "reports say",
+            "valor": 2,
+            "unidad": "landings",
+            "rotulo": "To unload the money"
+          }
+        },
+        "c5-stops": {
+          "plantilla": "minimapa",
+          "datos": {
+            "vistas": [
+              {
+                "centro": [
+                  17.98,
+                  59.345
+                ],
+                "ancho": 1.3
+              },
+              {
+                "centro": [
+                  17.95,
+                  59.33
+                ],
+                "ancho": 1.15,
+                "palabra": "Another"
+              }
+            ],
+            "ruta": [
+              {
+                "puntos": [
+                  [
+                    18,
+                    59.295
+                  ],
+                  [
+                    17.82,
+                    59.24
+                  ]
+                ],
+                "estilo": "discontinua",
+                "movil": "ninguno",
+                "palabra": "stop",
+                "hasta": "Norsborg"
+              },
+              {
+                "puntos": [
+                  [
+                    17.82,
+                    59.24
+                  ],
+                  [
+                    17.92,
+                    59.355
+                  ]
+                ],
+                "estilo": "discontinua",
+                "movil": "ninguno",
+                "palabra": "Another",
+                "hasta": "Kanaanbadet"
+              }
+            ],
+            "lugares": [
+              {
+                "texto": "Västberga",
+                "lugar": [
+                  18,
+                  59.295
+                ],
+                "tipo": "origen",
+                "lado": "derecha"
+              },
+              {
+                "texto": "Gravel pit, Norsborg?",
+                "lugar": [
+                  17.82,
+                  59.24
+                ],
+                "tipo": "punto",
+                "lado": "derecha",
+                "palabra": "gravel"
+              },
+              {
+                "texto": "Kanaanbadet?",
+                "lugar": [
+                  17.92,
+                  59.355
+                ],
+                "tipo": "punto",
+                "lado": "izquierda",
+                "palabra": "Kanaanbadet"
+              },
+              {
+                "texto": "Found here",
+                "lugar": [
+                  18.15,
+                  59.465
+                ],
+                "tipo": "destino",
+                "lado": "derecha"
+              }
+            ],
+            "nota": "Schematic map"
+          }
+        },
+        "c5-north": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Flies north",
+                "palabra": "north"
+              },
+              {
+                "texto": "Woods",
+                "palabra": "woods"
+              },
+              {
+                "texto": "Arninge",
+                "palabra": "Arninge,"
+              }
+            ]
+          }
+        },
+        "c5-leave": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE ROBBERS",
+              "LEAVE IT THERE"
+            ],
+            "resalta": 1,
+            "insignia": "A suburb north of Stockholm"
+          }
+        },
+        "c5-815": {
+          "plantilla": "cifra",
+          "datos": {
+            "antes": "about",
+            "cifra": "8:15",
+            "unidad": "a.m.",
+            "rotulo": "Police find the helicopter",
+            "dibujo": "reloj"
+          }
+        },
+        "c5-nobody": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "NOBODY INSIDE.",
+              "OFFICERS KEEP",
+              "SEARCHING"
+            ],
+            "resalta": 2,
+            "insignia": "Around the lake"
+          }
+        },
+        "c5-gps": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Left behind",
+                "palabra": "something"
+              },
+              {
+                "texto": "A GPS unit",
+                "palabra": "behind:"
+              }
+            ]
+          }
+        },
+        "c5-scatter": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "ladron",
+            "nombre": "The men",
+            "anios": "Meanwhile",
+            "rol": "They have scattered",
+            "palabra_anios": "Meanwhile,",
+            "palabra_rol": "the"
+          }
+        },
+        "c5-jets": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "FIGHTER JETS",
+              "CHASED IT?"
+            ],
+            "resalta": 1,
+            "insignia": "Myth or reality?",
+            "todo_al_inicio": true
+          }
+        },
+        "c5-myth": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Fighter jets?",
+            "fichas": [
+              {
+                "texto": "Myth",
+                "dibujo": "balanza",
+                "palabra": "Myth.",
+                "resalta": true
+              },
+              {
+                "texto": "Jets available, Baltic",
+                "dibujo": "bandera",
+                "palabra": "available"
+              }
+            ]
+          }
+        },
+        "c5-civil": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Turned down",
+                "palabra": "down,"
+              },
+              {
+                "texto": "Civilian",
+                "palabra": "civilian"
+              },
+              {
+                "texto": "Not military",
+                "palabra": "military"
+              }
+            ]
+          }
+        },
+        "c5-head": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "The crew",
+            "fichas": [
+              {
+                "texto": "A head start",
+                "dibujo": "reloj",
+                "palabra": "head"
+              },
+              {
+                "texto": "The money, gone",
+                "dibujo": "moneda",
+                "palabra": "and",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c5-left": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "WHAT THEY LEFT",
+              "BEHIND WILL MATTER"
+            ],
+            "resalta": 1
+          }
+        }
+      },
       "frases": [
         {
           "id": "f55",
+          "escena": "c5-map",
           "texto": "From here, the route is only partly known. We know where it ends, and we know the helicopter did not go straight there."
         },
         {
           "id": "f56",
+          "escena": "c5-twice",
           "texto": "Reports say the helicopter landed twice to unload the money."
         },
         {
           "id": "f57",
+          "escena": "c5-stops",
           "texto": "According to Ratliff, one stop is a gravel pit near Norsborg, where some of the men get out. Another is near a swimming spot on Lake Mälaren called Kanaanbadet."
         },
         {
           "id": "f58",
-          "texto": "Then the helicopter flies north and comes down in a patch of woods in Arninge, a suburb north of Stockholm. The robbers leave it there."
+          "escena": "c5-north",
+          "texto": "Then the helicopter flies north and comes down in a patch of woods in Arninge, a suburb north of Stockholm. The robbers leave it there.",
+          "cortes": [
+            {
+              "escena": "c5-leave",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f59",
-          "texto": "At about quarter past eight, police find it. Nobody is inside, and officers keep searching the area around the lake."
+          "escena": "c5-815",
+          "texto": "At about quarter past eight, police find it. Nobody is inside, and officers keep searching the area around the lake.",
+          "cortes": [
+            {
+              "escena": "c5-nobody",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f60",
+          "escena": "c5-gps",
           "texto": "They also find something the robbers left behind: a GPS unit."
         },
         {
           "id": "f61",
+          "escena": "c5-scatter",
           "texto": "Meanwhile, the men have scattered."
         },
         {
           "id": "f62",
+          "escena": "c5-jets",
           "texto": "Myth or reality? Fighter jets chased the helicopter.",
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f63",
-          "texto": "Myth. Sweden's Air Force had fighter jets available over the Baltic Sea. The offer was turned down, because this was treated as a civilian matter, not a military one."
+          "escena": "c5-myth",
+          "texto": "Myth. Sweden's Air Force had fighter jets available over the Baltic Sea. The offer was turned down, because this was treated as a civilian matter, not a military one.",
+          "cortes": [
+            {
+              "escena": "c5-civil",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f64",
-          "texto": "So the crew has a head start, and the money is gone. But a helicopter is hard to hide, and what the crew left behind will matter."
+          "escena": "c5-head",
+          "texto": "So the crew has a head start, and the money is gone. But a helicopter is hard to hide, and what the crew left behind will matter.",
+          "cortes": [
+            {
+              "escena": "c5-left",
+              "palabra": 12
+            }
+          ]
         }
       ]
     },
@@ -671,84 +2559,729 @@
       "id": "c6",
       "titulo": "What Gave Them Away",
       "sub": "Stockholm · 2009 to 2011",
-      "escenas": {},
+      "escenas": {
+        "c6-clues": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "The clues",
+                "palabra": "clues."
+              },
+              {
+                "texto": "The story turns",
+                "palabra": "turns,"
+              },
+              {
+                "texto": "Small things",
+                "palabra": "small"
+              }
+            ]
+          }
+        },
+        "c6-first": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE FIRST CLUE:",
+              "THE PHONES"
+            ],
+            "resalta": 1,
+            "insignia": "Prosecutors say",
+            "todo_al_inicio": true
+          }
+        },
+        "c6-records": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Call records",
+                "palabra": "records"
+              },
+              {
+                "texto": "Helicopter",
+                "palabra": "helicopter"
+              },
+              {
+                "texto": "Accomplices",
+                "palabra": "accomplices"
+              }
+            ]
+          }
+        },
+        "c6-analyst": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "inspector",
+            "nombre": "A police analyst",
+            "anios": "According to Ratliff",
+            "rol": "Builds a database"
+          }
+        },
+        "c6-base": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "The database, about",
+            "barras": false,
+            "cifras": [
+              {
+                "valor": 18000,
+                "unidad": "numbers",
+                "rotulo": "Phone numbers",
+                "palabra": "eighteen"
+              },
+              {
+                "valor": 300000,
+                "unidad": "calls",
+                "rotulo": "Calls logged",
+                "palabra": "three",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-prepaid": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "A SMALL GROUP OF",
+              "PREPAID PHONES"
+            ],
+            "resalta": 1,
+            "insignia": "Only ever called each other"
+          }
+        },
+        "c6-receipt": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Prosecutors say",
+            "fichas": [
+              {
+                "texto": "A store receipt",
+                "dibujo": "documento",
+                "palabra": "receipt,"
+              },
+              {
+                "texto": "Ties one man to phones",
+                "dibujo": "balanza",
+                "palabra": "ties",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-dna": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "DNA",
+                "palabra": "DNA."
+              },
+              {
+                "texto": "Cable ties",
+                "palabra": "cable"
+              },
+              {
+                "texto": "The depot",
+                "palabra": "depot"
+              }
+            ]
+          }
+        },
+        "c6-third": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE THIRD CLUE:",
+              "THE GPS UNIT"
+            ],
+            "resalta": 1,
+            "insignia": "Recorded part of its route"
+          }
+        },
+        "c6-four": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 4,
+            "unidad": "days later",
+            "rotulo": "Police arrest six men"
+          }
+        },
+        "c6-3and3": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Six men arrested",
+            "fichas": [
+              {
+                "texto": "Three released",
+                "dibujo": "bandera",
+                "palabra": "released."
+              },
+              {
+                "texto": "Three held",
+                "dibujo": "balanza",
+                "palabra": "held.",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-more": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "MORE ARRESTS",
+              "FOLLOW"
+            ],
+            "resalta": 1,
+            "insignia": "Over the next weeks"
+          }
+        },
+        "c6-five": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 5,
+            "unidad": "men",
+            "rotulo": "In custody by late October"
+          }
+        },
+        "c6-largest": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "LARGEST POLICE",
+              "INVESTIGATIONS",
+              "IN SWEDISH HISTORY"
+            ],
+            "resalta": 2,
+            "insignia": "AP describes it as one of the"
+          }
+        },
+        "c6-dominican": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "One more suspect",
+            "actual": 1,
+            "palabra_actual": "January",
+            "hitos": [
+              {
+                "anio": "Abroad",
+                "texto": "One suspect is not in Sweden",
+                "palabra": "suspect"
+              },
+              {
+                "anio": "Jan 2010",
+                "texto": "Arrested in the Dominican Republic",
+                "palabra": "January"
+              },
+              {
+                "anio": "Later",
+                "texto": "Brought back",
+                "palabra": "brought"
+              }
+            ]
+          }
+        },
+        "c6-trial": {
+          "plantilla": "cifra",
+          "datos": {
+            "valor": 10,
+            "unidad": "men on trial",
+            "rotulo": "August 2010",
+            "palabra": "Ten"
+          }
+        },
+        "c6-ask": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Not guilty",
+                "palabra": "guilty."
+              },
+              {
+                "texto": "Prosecutor",
+                "palabra": "prosecutor"
+              },
+              {
+                "texto": "Ten years",
+                "palabra": "ten"
+              }
+            ]
+          }
+        },
+        "c6-parallel": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "WITHOUT PARALLEL",
+              "IN SWEDEN'S",
+              "HISTORY"
+            ],
+            "resalta": 0,
+            "insignia": "The prosecutor calls the crime"
+          }
+        },
+        "c6-admits": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Partway through the trial",
+            "fichas": [
+              {
+                "texto": "A defendant admits",
+                "dibujo": "balanza",
+                "palabra": "admits"
+              },
+              {
+                "texto": "He is the man on video",
+                "dibujo": "documento",
+                "palabra": "man",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-pilot": {
+          "plantilla": "personaje",
+          "datos": {
+            "personaje": "piloto",
+            "nombre": "The helicopter pilot",
+            "anios": "His lawyer says",
+            "rol": "He could not fly at night"
+          }
+        },
+        "c6-court": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "COURT DOES NOT",
+              "ACCEPT THE PILOT'S",
+              "ACCOUNT"
+            ],
+            "resalta": 2
+          }
+        },
+        "c6-verdict": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "District court, October 2010",
+            "barras": false,
+            "cifras": [
+              {
+                "valor": 7,
+                "unidad": "men",
+                "rotulo": "Convicted",
+                "resalta": true
+              },
+              {
+                "valor": 3,
+                "unidad": "men",
+                "rotulo": "Acquitted",
+                "palabra": "and"
+              }
+            ]
+          }
+        },
+        "c6-seven": {
+          "plantilla": "dos-personajes",
+          "datos": {
+            "izquierda": {
+              "personaje": "piloto",
+              "nombre": "The pilot",
+              "rol": "Seven years at first"
+            },
+            "derecha": {
+              "personaje": "ladron",
+              "nombre": "Man who went inside",
+              "rol": "Seven years at first"
+            }
+          }
+        },
+        "c6-eight": {
+          "plantilla": "cifra",
+          "datos": {
+            "titulo": "Each, after the appeal",
+            "barras": false,
+            "cifras": [
+              {
+                "valor": 7,
+                "unidad": "years",
+                "rotulo": "At first"
+              },
+              {
+                "valor": 8,
+                "unidad": "years",
+                "rotulo": "After the appeal",
+                "palabra": "appeal",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-others": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "THE OTHERS GET",
+              "ONE TO FIVE YEARS"
+            ],
+            "resalta": 1
+          }
+        },
+        "c6-roles": {
+          "plantilla": "fichas",
+          "datos": {
+            "titulo": "Their roles",
+            "fichas": [
+              {
+                "texto": "Supplied SIM cards",
+                "dibujo": "documento",
+                "palabra": "SIM"
+              },
+              {
+                "texto": "Supplied equipment",
+                "dibujo": "moneda",
+                "palabra": "equipment,"
+              },
+              {
+                "texto": "Staged the car crash",
+                "dibujo": "reloj",
+                "palabra": "staged"
+              },
+              {
+                "texto": "Harbored a criminal",
+                "dibujo": "balanza",
+                "palabra": "harbored",
+                "resalta": true
+              }
+            ]
+          }
+        },
+        "c6-none": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "ALMOST NONE OF IT",
+              "WAS RECOVERED"
+            ],
+            "resalta": 1,
+            "insignia": "The money is another story"
+          }
+        },
+        "c6-large": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "Police say",
+                "palabra": "say"
+              },
+              {
+                "texto": "Suspects",
+                "palabra": "suspects"
+              },
+              {
+                "texto": "At large",
+                "palabra": "large"
+              }
+            ]
+          }
+        },
+        "c6-crew": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "GROUNDED, SPIKED,",
+              "VANISHED BY AIR"
+            ],
+            "resalta": 1,
+            "insignia": "A crew that"
+          }
+        },
+        "c6-busted": {
+          "plantilla": "veredicto",
+          "datos": {
+            "tipo": "busted",
+            "palabra": "traced",
+            "lineas": [
+              "ARRESTS · FOUR DAYS LATER",
+              "SENTENCES · 1 TO 8 YEARS",
+              "LOOT · ALMOST NONE RECOVERED"
+            ]
+          }
+        },
+        "c6-recap-intro": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "QUICK RECAP,",
+              "IN ORDER"
+            ],
+            "resalta": 1,
+            "todo_al_inicio": true
+          }
+        },
+        "c6-recap": {
+          "plantilla": "linea-tiempo",
+          "datos": {
+            "titulo": "The case in order",
+            "actual": 4,
+            "palabra_actual": "convictions.",
+            "hitos": [
+              {
+                "anio": "Sep 2009",
+                "texto": "A helicopter lands on a roof",
+                "palabra": "September"
+              },
+              {
+                "anio": "20 min",
+                "texto": "Twenty minutes later, it is gone",
+                "palabra": "minutes"
+              },
+              {
+                "anio": "4 days",
+                "texto": "Six arrests",
+                "palabra": "Four"
+              },
+              {
+                "anio": "Jan 2010",
+                "texto": "A suspect in the Dominican Republic",
+                "palabra": "January"
+              },
+              {
+                "anio": "Oct 2010",
+                "texto": "Seven convictions",
+                "palabra": "October"
+              }
+            ]
+          }
+        },
+        "c6-q": {
+          "plantilla": "titular",
+          "datos": {
+            "lineas": [
+              "WHICH CLUE WOULD",
+              "YOU HAVE SPOTTED",
+              "FIRST?"
+            ],
+            "resalta": 2,
+            "insignia": "Tell me in the comments",
+            "todo_al_inicio": true
+          }
+        },
+        "c6-options": {
+          "plantilla": "cadena",
+          "datos": {
+            "eslabones": [
+              {
+                "texto": "The warning",
+                "palabra": "warning"
+              },
+              {
+                "texto": "Phones",
+                "palabra": "phone"
+              },
+              {
+                "texto": "GPS unit",
+                "palabra": "GPS"
+              }
+            ]
+          }
+        },
+        "c6-sub": {
+          "plantilla": "cifra",
+          "datos": {
+            "cifra": "SUBSCRIBE",
+            "rotulo": "Getaway Kings: the next real-life case"
+          }
+        }
+      },
       "frases": [
         {
           "id": "f65",
+          "escena": "c6-clues",
           "texto": "Remember the clues. This is where the story turns, and it turns on small things."
         },
         {
           "id": "f66",
-          "texto": "The first is the phones. Prosecutors say call records show people in the helicopter talking with accomplices on the ground."
+          "escena": "c6-first",
+          "texto": "The first is the phones. Prosecutors say call records show people in the helicopter talking with accomplices on the ground.",
+          "cortes": [
+            {
+              "escena": "c6-records",
+              "palabra": 7
+            }
+          ]
         },
         {
           "id": "f67",
-          "texto": "According to Ratliff, an analyst builds a database of about eighteen thousand numbers and three hundred thousand calls, and finds a small group of prepaid phones that only ever called each other."
+          "escena": "c6-analyst",
+          "texto": "According to Ratliff, an analyst builds a database of about eighteen thousand numbers and three hundred thousand calls, and finds a small group of prepaid phones that only ever called each other.",
+          "cortes": [
+            {
+              "escena": "c6-base",
+              "palabra": 10
+            },
+            {
+              "escena": "c6-prepaid",
+              "palabra": 18
+            }
+          ]
         },
         {
           "id": "f68",
+          "escena": "c6-receipt",
           "texto": "One trail leads to a store receipt, and prosecutors say it ties one man to the purchase of mobile phones."
         },
         {
           "id": "f69",
+          "escena": "c6-dna",
           "texto": "The second is DNA. Traces turn up on cable ties, and at the depot itself."
         },
         {
           "id": "f70",
+          "escena": "c6-third",
           "texto": "The third is the GPS unit left in the helicopter, which recorded part of its route."
         },
         {
           "id": "f71",
-          "texto": "Four days after the robbery, police arrest six men in the Stockholm area. Three are released. Three are held."
+          "escena": "c6-four",
+          "texto": "Four days after the robbery, police arrest six men in the Stockholm area. Three are released. Three are held.",
+          "cortes": [
+            {
+              "escena": "c6-3and3",
+              "palabra": 13
+            }
+          ]
         },
         {
           "id": "f72",
-          "texto": "Over the next weeks, more arrests follow. By late October, five men are in custody, in a case AP describes as one of the largest police investigations in Swedish history."
+          "escena": "c6-more",
+          "texto": "Over the next weeks, more arrests follow. By late October, five men are in custody, in a case AP describes as one of the largest police investigations in Swedish history.",
+          "cortes": [
+            {
+              "escena": "c6-five",
+              "palabra": 7
+            },
+            {
+              "escena": "c6-largest",
+              "palabra": 15
+            }
+          ]
         },
         {
           "id": "f73",
+          "escena": "c6-dominican",
           "texto": "One more suspect is not in Sweden. In January twenty ten, he is arrested in the Dominican Republic, and brought back."
         },
         {
           "id": "f74",
-          "texto": "Ten men go on trial in August twenty ten. They plead not guilty. In September, the prosecutor asks for ten years, and calls the crime without parallel in Sweden's history."
+          "escena": "c6-trial",
+          "texto": "Ten men go on trial in August twenty ten. They plead not guilty. In September, the prosecutor asks for ten years, and calls the crime without parallel in Sweden's history.",
+          "cortes": [
+            {
+              "escena": "c6-ask",
+              "palabra": 9
+            },
+            {
+              "escena": "c6-parallel",
+              "palabra": 21
+            }
+          ]
         },
         {
           "id": "f75",
+          "escena": "c6-admits",
           "texto": "Partway through the trial, one defendant admits he is the man seen on the surveillance video."
         },
         {
           "id": "f76",
-          "texto": "The pilot's lawyer says his client could not fly at night. The court does not accept the pilot's account."
+          "escena": "c6-pilot",
+          "texto": "The pilot's lawyer says his client could not fly at night. The court does not accept the pilot's account.",
+          "cortes": [
+            {
+              "escena": "c6-court",
+              "palabra": 11
+            }
+          ]
         },
         {
           "id": "f77",
+          "escena": "c6-verdict",
           "texto": "In October twenty ten, a district court convicts seven men and acquits three."
         },
         {
           "id": "f78",
-          "texto": "The pilot and the man who went inside the depot each get seven years. After an appeal in February twenty eleven, both sentences go up to eight."
+          "escena": "c6-seven",
+          "texto": "The pilot and the man who went inside the depot each get seven years. After an appeal in February twenty eleven, both sentences go up to eight.",
+          "cortes": [
+            {
+              "escena": "c6-eight",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f79",
-          "texto": "The others get between one and five years. One supplied SIM cards, one supplied equipment, one staged the car crash, and one harbored a criminal."
+          "escena": "c6-others",
+          "texto": "The others get between one and five years. One supplied SIM cards, one supplied equipment, one staged the car crash, and one harbored a criminal.",
+          "cortes": [
+            {
+              "escena": "c6-roles",
+              "palabra": 8
+            }
+          ]
         },
         {
           "id": "f80",
-          "texto": "The money is another story. Almost none of it is ever recovered, and police say several suspects are still at large."
+          "escena": "c6-none",
+          "texto": "The money is another story. Almost none of it is ever recovered, and police say several suspects are still at large.",
+          "cortes": [
+            {
+              "escena": "c6-large",
+              "palabra": 12
+            }
+          ]
         },
         {
           "id": "f81",
-          "texto": "So a crew that grounded police helicopters, spiked the roads, and vanished by air was traced through phones, a receipt, a GPS unit, and DNA."
+          "escena": "c6-crew",
+          "texto": "So a crew that grounded police helicopters, spiked the roads, and vanished by air was traced through phones, a receipt, a GPS unit, and DNA.",
+          "cortes": [
+            {
+              "escena": "c6-busted",
+              "palabra": 14
+            }
+          ]
         },
         {
           "id": "f82",
+          "escena": "c6-recap-intro",
           "texto": "Quick recap, in order. September twenty-third, two thousand nine, a helicopter lands on a roof. Twenty minutes later, it is gone. Four days later, six arrests. January twenty ten, a suspect in the Dominican Republic. October twenty ten, seven convictions.",
+          "cortes": [
+            {
+              "escena": "c6-recap",
+              "palabra": 4
+            }
+          ],
           "interaccion": "repaso"
         },
         {
           "id": "f83",
+          "escena": "c6-q",
           "texto": "Which clue would you have spotted first: the warning from Serbia, the phone records, or the GPS unit left behind? Tell me in the comments, and subscribe to Getaway Kings for the next real-life case.",
+          "cortes": [
+            {
+              "escena": "c6-options",
+              "palabra": 7
+            },
+            {
+              "escena": "c6-sub",
+              "palabra": 20
+            }
+          ],
           "interaccion": "comentar"
         }
       ]

@@ -1,0 +1,299 @@
+{
+  "capitulo": "c0",
+  "escenas": {
+    "c0-titular": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "ONE HELICOPTER",
+          "ONE ROOFTOP",
+          "ABOUT $5 MILLION"
+        ],
+        "resalta": 2,
+        "insignia": "A real case",
+        "todo_al_inicio": true
+      }
+    },
+    "c0-police": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "inspector",
+        "nombre": "The police",
+        "ropa": "#2b3a52",
+        "detalle": "#c9c9d6",
+        "sombrero": "gorra",
+        "anios": "Watching",
+        "rol": "From the street",
+        "palabra_anios": "watching",
+        "palabra_rol": "street"
+      }
+    },
+    "c0-date": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "A LITTLE AFTER",
+          "FIVE IN THE MORNING"
+        ],
+        "resalta": 1,
+        "calendario": {
+          "arriba": "September",
+          "numero": "23",
+          "abajo": "2009",
+          "lado": "derecha",
+          "palabra": "twenty-third"
+        }
+      }
+    },
+    "c0-map": {
+      "plantilla": "minimapa",
+      "datos": {
+        "vistas": [
+          {
+            "centro": [
+              18.2,
+              59.4
+            ],
+            "ancho": 9
+          },
+          {
+            "centro": [
+              18.07,
+              59.33
+            ],
+            "ancho": 4,
+            "palabra": "stolen"
+          }
+        ],
+        "lugares": [
+          {
+            "texto": "Stockholm",
+            "lugar": [
+              18.07,
+              59.33
+            ],
+            "tipo": "destino",
+            "palabra": "Stockholm"
+          }
+        ],
+        "nota": "Schematic map"
+      }
+    },
+    "c0-air": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "OBJECTS THAT LOOK",
+          "LIKE BOMBS",
+          "NO CHASE BY AIR"
+        ],
+        "resalta": 2
+      }
+    },
+    "c0-road": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "No rush in",
+            "palabra": "rush"
+          },
+          {
+            "texto": "Spikes",
+            "palabra": "spikes"
+          },
+          {
+            "texto": "Streets",
+            "palabra": "streets"
+          }
+        ]
+      }
+    },
+    "c0-mission": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "PLAYS LIKE",
+          "A GETAWAY MISSION",
+          "EXCEPT IT WAS REAL"
+        ],
+        "resalta": 2
+      }
+    },
+    "c0-loot": {
+      "plantilla": "cifra",
+      "datos": {
+        "titulo": "The take",
+        "cifras": [
+          {
+            "valor": 39,
+            "unidad": "million kronor",
+            "antes": "about",
+            "rotulo": "About 39 million kronor",
+            "palabra": "about"
+          },
+          {
+            "valor": 5,
+            "moneda": "$",
+            "unidad": "million",
+            "antes": "roughly",
+            "rotulo": "Roughly $5 million",
+            "palabra": "roughly",
+            "resalta": true
+          }
+        ]
+      }
+    },
+    "c0-none": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "ALMOST NONE",
+          "EVER RECOVERED"
+        ],
+        "resalta": 1
+      }
+    },
+    "c0-perfect": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Not perfect",
+            "palabra": "perfect"
+          },
+          {
+            "texto": "Four days",
+            "palabra": "Four"
+          },
+          {
+            "texto": "Six arrested",
+            "palabra": "arrest"
+          }
+        ]
+      }
+    },
+    "c0-seven": {
+      "plantilla": "cifra",
+      "datos": {
+        "valor": 7,
+        "unidad": "people",
+        "rotulo": "Convicted in the end",
+        "palabra": "seven"
+      }
+    },
+    "c0-question": {
+      "plantilla": "titular",
+      "datos": {
+        "lineas": [
+          "LAND ON A ROOF.",
+          "GROUND THE POLICE.",
+          "STILL GET CAUGHT?"
+        ],
+        "resalta": 2,
+        "insignia": "The question",
+        "todo_al_inicio": true
+      }
+    },
+    "c0-inspector": {
+      "plantilla": "personaje",
+      "datos": {
+        "personaje": "inspector",
+        "nombre": "A police investigator",
+        "anios": "Small clues",
+        "rol": "Tied the crew together",
+        "palabra_anios": "clues",
+        "palabra_rol": "tied"
+      }
+    },
+    "c0-clues": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          {
+            "texto": "Phones",
+            "palabra": "phones"
+          },
+          {
+            "texto": "Receipt",
+            "palabra": "receipt"
+          },
+          {
+            "texto": "DNA",
+            "palabra": "DNA"
+          }
+        ]
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f1",
+      "escena": "c0-titular",
+      "cortes": [
+        {
+          "escena": "c0-police",
+          "palabra": 12
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "escena": "c0-date",
+      "cortes": [
+        {
+          "escena": "c0-map",
+          "palabra": 15
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "escena": "c0-air",
+      "cortes": [
+        {
+          "escena": "c0-road",
+          "palabra": 20
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "escena": "c0-mission"
+    },
+    {
+      "id": "f5",
+      "escena": "c0-loot",
+      "cortes": [
+        {
+          "escena": "c0-none",
+          "palabra": 13
+        }
+      ]
+    },
+    {
+      "id": "f6",
+      "escena": "c0-perfect",
+      "cortes": [
+        {
+          "escena": "c0-seven",
+          "palabra": 14
+        }
+      ]
+    },
+    {
+      "id": "f7",
+      "escena": "c0-question"
+    },
+    {
+      "id": "f8",
+      "escena": "c0-inspector",
+      "cortes": [
+        {
+          "escena": "c0-clues",
+          "palabra": 16
+        }
+      ]
+    }
+  ]
+}
