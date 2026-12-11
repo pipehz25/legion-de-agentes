@@ -7,7 +7,7 @@
 - Formato: Largo (1920x1080)
 - Fecha de creación: 2026-12-11
 - Fecha de última aprobación: ninguna
-- Estado actual: aprobado (D-36); falta conectar la cuenta para subirlo
+- Estado actual: subido y programado para el 2026-12-12 a las 17:00 (-05:00): https://www.youtube.com/watch?v=it2BPYZ1JBE
 
 ## Tema, narrativa y aprobaciones
 - Tema: cómo funciona por dentro el «cambio negro del peso» (lavado de dinero) y cómo cayó Angel Toy, empresa de juguetes de Los Ángeles condenada
@@ -57,7 +57,7 @@
 - Notify subscribers: por defecto
 
 ## YouTube (resultado real)
-- Pendiente: conectar la cuenta (`herramientas\conectar-inspector.cmd`) y subirlo.
+- Subido el 2026-12-11 por la API, con su miniatura (D-36).
 
 ## Opciones alternativas conservadas
 - Títulos alternativos: «Una empresa de PELUCHES lavó 8 MILLONES: así funciona por dentro» · «Así se LAVA el DINERO por dentro: 8 MILLONES en PELUCHES»
