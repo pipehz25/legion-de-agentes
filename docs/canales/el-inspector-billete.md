@@ -39,7 +39,7 @@ el inspector billete, lavado de dinero, lavado de activos, fraudes financieros, 
 
 ## 4. Logo y banner
 
-En `Descargas\Inspector-Billete-canal\` (PC de Santiago). Los dibuja `animados/propios/muestra-cuaderno/arte.mjs`.
+En `Descargas\Inspector-Billete-canal\` (PC de Santiago). Los dibuja `node animados/herramientas/cuaderno-arte.mjs canal <carpeta>`.
 - **Logo:** `perfil-800x800.png`. El Inspector con la lupa en el ojo; cabe completo en el círculo de YouTube.
 - **Banner:** `banner-2560x1440.jpg`. El letrero cabe en la zona segura y se lee en el celular.
 

@@ -11,7 +11,7 @@ pausa: 0.25              # y pausa_capitulo: 2,5
 voz: elevenlabs_yfUfwZTRubVrsUZWqzwp  # motor ai33, sin modelo_voz: «Lina», colombiana, cálida y segura (elegida el 2026-12-11, D-36). Nunca la de narrador.local.json
 musica: curiosidad-ligera
 nicho: robos             # con los límites de robos y, además, los de dinero
-tema_visual: cuaderno    # nuevo: solo existe como muestra (animados/propios/muestra-cuaderno); faltan las plantillas (§5)
+tema_visual: cuaderno    # plantilla `cuaderno` (animados/plantillas/cuaderno.html); manual: cuaderno-escenas.md
 canal: El Inspector Billete   # nombre propuesto (D-37); docs/canales/el-inspector-billete.md
 referencias:
   - https://www.youtube.com/watch?v=MsGGJ1w5bW4 · 2.719.893 vistas · 5.260 suscriptores · 2026-11-03
@@ -134,15 +134,14 @@ Para 10 min. Los nombres son los del tramo; el título de cada capítulo es prop
 
 **Cómo se comparan con la referencia** (60 cuadros mirados, uno cada 13 s): láminas vistas desde arriba 32 %, tablero 25 %, personaje en un lugar o conversando 17 %, objeto o metáfora 15 %, documento, celular o calendario 8 %, primer plano y cierre 3 %. Nosotros bajamos las láminas (son las más pesadas de dibujar y de renderizar) y subimos el objeto y el documento, que es donde vive la broma del sello.
 
-**Lo que falta** (propuestas para el orquestador, en orden; el Narrador no toca plantillas):
-1. **Convertir los 4 tipos en plantillas** con datos: objeto o dibujo a elegir, cara, globo, rótulos, renglones de la hoja, texto del sello (por defecto «NO CUADRA») y momentos por `palabra`. El nombre `tablero` ya está tomado por la de investigación: usar otro (p. ej. `cuaderno-tablero`).
-2. **Dos personas en un lugar** (12 %): mostrador, oficina, sala de juicio, calle; dos personajes con globo. Necesita 4 o 5 **secundarios** que se distingan del Inspector (cajera, comerciante, vendedor, juez, señora) con otra piel, pelo y ropa.
-3. **Variantes del documento:** celular, calendario, recibo, titular de periódico, boleto.
-4. **Cifra, mapa y línea de tiempo en cuaderno** (6 %): los colores y letras del tema `cuaderno` para `cifra`, `mapa` o `minimapa`, `linea-tiempo` y `cadena`.
-5. **Ciudad con semilla:** que cada video tenga otra ciudad, y variantes (puerto, barrio, centro comercial).
-6. **Dibujos:** oso de peluche, contenedor, barco, tragamonedas, bola de lotería, imprenta, sobre, celular, alcancía.
+**Cómo se hace (desde el 2026-12-11):** todo el video usa una sola plantilla, `cuaderno`, que se llena con datos.
+- **Manual de las escenas:** `animados/contenido/formatos/cuaderno-escenas.md` (13 tipos de escena, lugares, personajes, dibujos, movimientos y reglas). Es lectura obligatoria antes de diseñar.
+- **Ver qué hay:** `node animados/herramientas/prepara-cuaderno.mjs --lista`, o `--catalogo <html>` para verlo dibujado. Si falta un dibujo o un personaje, se agrega en `animados/herramientas/cuaderno-dibujos.mjs`.
+- **Antes de montar:** `node animados/herramientas/revisa-cuaderno.mjs animados/propios/<id> <escenas/c0.json ...>`. Cero errores; una escena cada 3,5 a 4,5 s; ninguna de más de 7 s.
+- **Un texto en pantalla necesita tiempo:** 0,5 s más 0,3 s por palabra antes de que cambie la escena. Los rótulos y globos entran en una palabra del principio de la escena, no en la última.
+- **Miniatura, logo y banner:** `node animados/herramientas/cuaderno-arte.mjs`.
 
-**Cuidado con el render:** el temblor es un filtro sobre el cuadro entero y la ciudad tiene miles de trazos. Medir cuánto tarda un minuto antes de diseñar 140 escenas.
+El video de muestra del método es `animados/propios/en-lavado-osos-peluche/` (148 escenas en 9 min 27 s).
 
 ## 6. Voz, música y sonido
 

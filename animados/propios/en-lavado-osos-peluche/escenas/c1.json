@@ -1,0 +1,827 @@
+{
+ "capitulo": "c1",
+ "tarjeta": "c1-tarjeta",
+ "escenas": {
+  "c1-tarjeta": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "titulo",
+    "numero": "Capítulo 1",
+    "t": "El parqueadero"
+   }
+  },
+  "c1-e01": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "momento",
+    "lugar": "papel",
+    "cosas": [
+     {
+      "q": "inspector",
+      "pos": 480,
+      "cara": "habla",
+      "brazos": "senala_der"
+     },
+     {
+      "q": "reloj",
+      "pos": 1300,
+      "palabra": "día",
+      "hace": "tiembla"
+     }
+    ],
+    "rotulo": {
+     "t": "1.440 minutos",
+     "palabra": "mil"
+    }
+   }
+  },
+  "c1-e02": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "pregunta",
+    "etiqueta": "Adivina",
+    "t": "¿Cada cuánto entra un carro a cada cupo?",
+    "opciones": [
+     "Cada 5 minutos",
+     "Cada 32 minutos",
+     "Cada 2 horas"
+    ],
+    "cuenta": true
+   }
+  },
+  "c1-e03": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "cifra",
+    "antes": "Cada",
+    "valor": "32",
+    "unidad": "minutos, un carro",
+    "palabra": "treinta",
+    "dibujo": "reloj",
+    "hace": "tiembla"
+   }
+  },
+  "c1-e04": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "momento",
+    "lugar": "noche",
+    "cosas": [
+     {
+      "q": "parqueadero",
+      "pos": 560,
+      "tam": 1.1
+     },
+     {
+      "q": "empleado",
+      "pos": 1000,
+      "cara": "triste",
+      "brazos": "susto",
+      "seg": 0.3
+     },
+     {
+      "q": "carro",
+      "pos": 1480,
+      "palabra": "noche",
+      "entra": "der"
+     }
+    ],
+    "globo": {
+     "t": "¡Ya no más!",
+     "de": 1,
+     "palabra": "solo"
+    }
+   }
+  },
+  "c1-e05": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "momento",
+    "lugar": "calle",
+    "cosas": [
+     {
+      "q": "parqueadero",
+      "pos": 560,
+      "tam": 1.2,
+      "hace": "tiembla"
+     },
+     {
+      "q": "carro",
+      "pos": 1180,
+      "seg": 0.4,
+      "entra": "der"
+     },
+     {
+      "q": "carro",
+      "pos": 1620,
+      "palabra": "aguanta",
+      "entra": "der"
+     }
+    ],
+    "vuelan": {
+     "q": "carro",
+     "de": 0,
+     "palabra": "eso"
+    }
+   }
+  },
+  "c1-e06": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "hoja",
+    "titulo": "Parqueadero",
+    "renglones": [
+     [
+      "Cupos",
+      "20"
+     ],
+     [
+      "Carros",
+      "900",
+      "rojo"
+     ]
+    ],
+    "momentos": [
+     {
+      "seg": 0.05
+     },
+     {
+      "palabra": "cuenta"
+     }
+    ],
+    "lupa": {
+     "renglon": 1,
+     "t": "900",
+     "t2": "carros",
+     "palabra": "lugar"
+    },
+    "cara": "sospecha",
+    "caras": [
+     {
+      "cara": "enojo",
+      "palabra": "miente"
+     }
+    ],
+    "globo": {
+     "t": "¡Mentira!",
+     "de": 0,
+     "palabra": "miente"
+    }
+   }
+  },
+  "c1-e07": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "momento",
+    "lugar": "oficina",
+    "cosas": [
+     {
+      "q": "contador",
+      "pos": 520,
+      "cara": "listo",
+      "brazos": "cadera"
+     },
+     {
+      "q": "calculadora",
+      "pos": 1180,
+      "seg": 0.3,
+      "tam": 1.3,
+      "hace": "late"
+     },
+     {
+      "q": "libreta",
+      "pos": 1600,
+      "palabra": "vieja"
+     }
+    ],
+    "rotulo": {
+     "t": "LA PRUEBA MÁS VIEJA",
+     "palabra": "prueba"
+    }
+   }
+  },
+  "c1-e08": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "tablero",
+    "titulo": "La prueba del contador",
+    "pasos": [
+     {
+      "dibujo": "parqueadero",
+      "t": "El lugar",
+      "palabra": "lugar"
+     },
+     {
+      "dibujo": "reloj",
+      "t": "El tiempo",
+      "palabra": "tiempo"
+     },
+     {
+      "dibujo": "calculadora",
+      "t": "La cifra",
+      "palabra": "cifra"
+     }
+    ],
+    "flechas": false,
+    "quien": "contador",
+    "cara": "habla"
+   }
+  },
+  "c1-e09": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "momento",
+    "lugar": "calle",
+    "cosas": [
+     {
+      "q": "inspector",
+      "pos": 430,
+      "lleva": "lupa",
+      "cara": "sospecha"
+     },
+     {
+      "q": "tienda",
+      "pos": 980,
+      "tam": 0.95,
+      "seg": 0.5
+     },
+     {
+      "q": "peluqueria",
+      "pos": 1540,
+      "tam": 0.95,
+      "palabra": "cualquier"
+     }
+    ]
+   }
+  },
+  "c1-e10": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "compara",
+    "izq": {
+     "titulo": "Él no pregunta",
+     "dibujo": "fajos",
+     "t": "¿Cuánta plata hay?",
+     "marca": "equis",
+     "color": "rojo"
+    },
+    "der": {
+     "titulo": "Pregunta",
+     "dibujo": "tienda",
+     "t": "¿Cabe aquí adentro?",
+     "palabra": "Pregunta si",
+     "marca": "chulo",
+     "color": "verde"
+    }
+   }
+  },
+  "c1-e11": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "momento",
+    "lugar": "calle",
+    "cosas": [
+     {
+      "q": "peluqueria",
+      "pos": 520,
+      "tam": 1.3
+     },
+     {
+      "q": "silla",
+      "pos": 1180,
+      "palabra": "silla"
+     },
+     {
+      "q": "senor",
+      "pos": 1600,
+      "cara": "neutral",
+      "palabra": "sola"
+     }
+    ]
+   }
+  },
+  "c1-e12": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "muchos",
+    "dibujo": "tijeras",
+    "n": 50,
+    "desde": 4,
+    "t": "500 CORTES EN UN DÍA",
+    "color": "rojo",
+    "rotulo": {
+     "palabra": "quinientos"
+    }
+   }
+  },
+  "c1-e13": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "momento",
+    "lugar": "papel",
+    "cosas": [
+     {
+      "q": "vendedora",
+      "pos": 520,
+      "lleva": "tijeras",
+      "cara": "miedo",
+      "c2": "#7aa06a"
+     },
+     {
+      "q": "reloj",
+      "pos": 1300,
+      "seg": 0.4,
+      "hace": "late"
+     }
+    ],
+    "rotulo": {
+     "t": "1 corte = 30 minutos",
+     "palabra": "corte"
+    }
+   }
+  },
+  "c1-e14": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "momento",
+    "lugar": "oficina",
+    "cosas": [
+     {
+      "q": "contador",
+      "pos": 520,
+      "cara": "listo",
+      "brazos": "senala_der"
+     },
+     {
+      "q": "facturas",
+      "pos": 1250,
+      "palabra": "ventas",
+      "hace": "tiembla",
+      "tam": 1.1
+     }
+    ],
+    "vuelan": {
+     "q": "factura",
+     "de": 1,
+     "palabra": "ventas"
+    }
+   }
+  },
+  "c1-e15": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "momento",
+    "lugar": "noche",
+    "cosas": [
+     {
+      "q": "jefe",
+      "pos": 560,
+      "cara": "miedo",
+      "brazos": "abre"
+     },
+     {
+      "q": "bolsa_sucia",
+      "pos": 1280,
+      "palabra": "plata",
+      "entra": "cae"
+     }
+    ],
+    "globo": {
+     "t": "Eh… me la gané",
+     "de": 0,
+     "palabra": "puede"
+    }
+   }
+  },
+  "c1-e16": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "mapa",
+    "centro": [
+     -97,
+     36
+    ],
+    "ancho": 64,
+    "puntos": [
+     {
+      "t": "Los Ángeles",
+      "lugar": [
+       -118.2,
+       34
+      ],
+      "dibujo": "billetes"
+     },
+     {
+      "t": "Nueva York",
+      "lugar": [
+       -74,
+       40.7
+      ],
+      "dibujo": "billetes",
+      "palabra": "calles"
+     },
+     {
+      "t": "Miami",
+      "lugar": [
+       -80.2,
+       25.8
+      ],
+      "dibujo": "billetes",
+      "palabra": "Estados"
+     }
+    ]
+   }
+  },
+  "c1-e17": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "momento",
+    "lugar": "papel",
+    "cosas": [
+     {
+      "q": "fajos",
+      "pos": 960,
+      "tam": 1.1
+     },
+     {
+      "q": "dolar",
+      "pos": 400,
+      "tam": 0.8,
+      "seg": 0.4
+     },
+     {
+      "q": "billetes",
+      "pos": 1540,
+      "tam": 0.8,
+      "seg": 0.8
+     }
+    ],
+    "rotulo": {
+     "t": "SOLO EFECTIVO",
+     "palabra": "efectivo"
+    },
+    "vuelan": {
+     "q": "billete",
+     "de": 0,
+     "seg": 0.3
+    }
+   }
+  },
+  "c1-e18": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "momento",
+    "lugar": "casa",
+    "cosas": [
+     {
+      "q": "capo",
+      "pos": 960,
+      "cara": "listo",
+      "brazos": "cadera",
+      "caras": [
+       {
+        "cara": "risa",
+        "palabra": "Están en"
+       }
+      ]
+     },
+     {
+      "q": "caja_fuerte",
+      "pos": 380,
+      "tam": 0.8,
+      "seg": 0.6
+     }
+    ],
+    "rotulo": {
+     "t": "COLOMBIA",
+     "palabra": "Colombia"
+    }
+   }
+  },
+  "c1-e19": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "momento",
+    "lugar": "tienda",
+    "cosas": [
+     {
+      "q": "tendero",
+      "pos": 700,
+      "cara": "habla"
+     },
+     {
+      "q": "senora",
+      "pos": 1330,
+      "lleva_izq": "pesos",
+      "seg": 0.2,
+      "cara": "listo"
+     }
+    ],
+    "mostrador": [
+     480,
+     620
+    ],
+    "letrero": "TIENDA",
+    "estante": [
+     "gaseosas",
+     "caja",
+     "alcancia"
+    ],
+    "globo": {
+     "t": "Son diez mil",
+     "de": 0,
+     "palabra": "vive"
+    }
+   }
+  },
+  "c1-e20": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "momento",
+    "lugar": "papel",
+    "cosas": [
+     {
+      "q": "inspector",
+      "pos": 380,
+      "cara": "sospecha",
+      "brazos": "senala_der",
+      "tam": 1.15
+     },
+     {
+      "q": "bolsa_sucia",
+      "pos": 960,
+      "hace": "tiembla",
+      "seg": 0.15
+     },
+     {
+      "q": "alerta",
+      "pos": 1370,
+      "tam": 0.8,
+      "palabra": "dos"
+     },
+     {
+      "q": "alerta",
+      "pos": 1690,
+      "tam": 0.8,
+      "palabra": "problemas"
+     }
+    ]
+   }
+  },
+  "c1-e21": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "tablero",
+    "titulo": "Problema 1",
+    "pasos": [
+     {
+      "dibujo": "fajos",
+      "t": "Son dólares",
+      "palabra": "dólares"
+     },
+     {
+      "dibujo": "mundo",
+      "t": "Lejos de casa",
+      "palabra": "lejos"
+     }
+    ],
+    "cara": "habla"
+   }
+  },
+  "c1-e22": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "hoja",
+    "clase": "factura",
+    "titulo": "Factura",
+    "renglones": [
+     [
+      "Producto",
+      "¿?",
+      "rojo"
+     ],
+     [
+      "Salió de",
+      "¿?",
+      "rojo"
+     ]
+    ],
+    "momentos": [
+     {
+      "palabra": "factura"
+     },
+     {
+      "palabra": "dónde"
+     }
+    ],
+    "quien": "jefe",
+    "brazos": "susto",
+    "cara": "miedo"
+   }
+  },
+  "c1-e23": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "momento",
+    "lugar": "puerto",
+    "cosas": [
+     {
+      "q": "mensajero",
+      "pos": 560,
+      "lleva": "maletin",
+      "cara": "triste"
+     },
+     {
+      "q": "policia",
+      "pos": 1350,
+      "cara": "sospecha",
+      "mira": "izq",
+      "palabra": "pesa"
+     }
+    ],
+    "globo": {
+     "t": "¿Qué lleva ahí?",
+     "de": 1,
+     "palabra": "nota"
+    }
+   }
+  },
+  "c1-e24": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "momento",
+    "lugar": "oficina",
+    "cosas": [
+     {
+      "q": "jefe",
+      "pos": 560,
+      "brazos": "piensa",
+      "cara": "listo"
+     },
+     {
+      "q": "bombilla",
+      "pos": 900,
+      "y": 330,
+      "tam": 0.6,
+      "palabra": "pensó",
+      "hace": "late"
+     },
+     {
+      "q": "caja",
+      "pos": 1420,
+      "palabra": "otra",
+      "tam": 1
+     }
+    ]
+   }
+  },
+  "c1-e25": {
+   "plantilla": "cuaderno",
+   "datos": {
+    "tipo": "cadena",
+    "titulo": "¿Qué cosa?",
+    "pasos": [
+     {
+      "dibujo": "barco",
+      "t": "Viaja legal",
+      "palabra": "viaje"
+     },
+     {
+      "dibujo": "factura",
+      "t": "Con factura",
+      "palabra": "factura"
+     },
+     {
+      "dibujo": "regalo",
+      "t": "Todos la compran",
+      "palabra": "cualquiera"
+     }
+    ]
+   }
+  }
+ },
+ "frases": [
+  {
+   "id": "f6",
+   "escena": "c1-e01",
+   "cortes": [
+    {
+     "palabra": "Cada",
+     "escena": "c1-e02"
+    }
+   ]
+  },
+  {
+   "id": "f7",
+   "escena": "c1-e03",
+   "cortes": [
+    {
+     "palabra": "De",
+     "escena": "c1-e04"
+    }
+   ]
+  },
+  {
+   "id": "f8",
+   "escena": "c1-e05",
+   "cortes": [
+    {
+     "palabra": "Cuando",
+     "escena": "c1-e06"
+    }
+   ]
+  },
+  {
+   "id": "f9",
+   "escena": "c1-e07",
+   "cortes": [
+    {
+     "palabra": "contador",
+     "escena": "c1-e08"
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "escena": "c1-e09",
+   "cortes": [
+    {
+     "palabra": "No",
+     "escena": "c1-e10"
+    }
+   ]
+  },
+  {
+   "id": "f12",
+   "escena": "c1-e11",
+   "cortes": [
+    {
+     "palabra": "no",
+     "escena": "c1-e12"
+    },
+    {
+     "palabra": "Cada",
+     "escena": "c1-e13"
+    }
+   ]
+  },
+  {
+   "id": "f14",
+   "escena": "c1-e14",
+   "cortes": [
+    {
+     "palabra": "Porque",
+     "escena": "c1-e15"
+    }
+   ]
+  },
+  {
+   "id": "f15",
+   "escena": "c1-e16",
+   "cortes": [
+    {
+     "palabra": "paga",
+     "escena": "c1-e17"
+    }
+   ]
+  },
+  {
+   "id": "f16",
+   "escena": "c1-e18",
+   "cortes": [
+    {
+     "palabra": "y",
+     "escena": "c1-e19"
+    }
+   ]
+  },
+  {
+   "id": "f17",
+   "escena": "c1-e20",
+   "cortes": [
+    {
+     "palabra": "primero",
+     "escena": "c1-e21"
+    },
+    {
+     "palabra": "segundo",
+     "escena": "c1-e22"
+    }
+   ]
+  },
+  {
+   "id": "f18",
+   "escena": "c1-e23",
+   "cortes": [
+    {
+     "palabra": "Entonces",
+     "escena": "c1-e24"
+    }
+   ]
+  },
+  {
+   "id": "f19",
+   "escena": "c1-e25"
+  }
+ ]
+}
