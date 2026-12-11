@@ -1,7 +1,7 @@
 ---
 formato: dinero-ilustrado
 nombre: Dinero por dentro (cuaderno ilustrado, largo)
-tipo: largo              # horizontal; de cada uno salen 4 o 5 Shorts con shorts.mjs
+tipo: largo              # horizontal; de cada uno salen 5 Shorts con cuaderno-shorts.mjs
 orientacion: horizontal
 duracion: 9:30-10:30 min # la referencia dura 12:54; más corto para que la voz quepa en el saldo
 palabras: 1450-1600
@@ -70,7 +70,7 @@ Para 10 min. Los nombres son los del tramo; el título de cada capítulo es prop
 | c5 Lo que no cuadró | 420-520 | El detalle por el que cayeron, la investigación y las condenas según la sentencia. **Revela-cifra** y el sello grande. Responde la pregunta del gancho | documento con lupa y sello, tablero, dos personas | `tension`, `sello`, `sirena` |
 | c6 Cómo se reconoce | 520-600 | Tres señales para el espectador (prevención), **repaso** en cadena, **pregunta** para comentar y cierre del Inspector | tablero, documento, objeto y reacción | `tic`, `ding` |
 
-**Cada capítulo es un Short.** `shorts.mjs` corta hasta 58 s desde el comienzo de c0 a c4. Esas primeras frases se entienden solas: abren con una cifra o un objeto, nunca con «como vimos», y cierran una idea antes del segundo 55.
+**Cada capítulo da para un Short.** `cuaderno-shorts.mjs` arma cada uno con los tramos de frases de `shorts.json` (40 a 58 s; se pueden saltar frases). **Su estilo está aprobado por Santiago (2026-12-11, «me encantaron») y no se cambia:** hoja de cuaderno con argollas sobre rayos de color, título de dos líneas a marcador (negra y roja), la escena en el medio, la frase en cinta amarilla y el Inspector abajo con un gesto distinto en cada uno. Modelo: `en-lavado-osos-peluche`. Las primeras frases se entienden solas: abren con una cifra o un objeto, nunca con «como vimos», y cierran una idea antes del segundo 55.
 
 **Línea roja** (límites de `robos` y `dinero` en `nichos.json`, y la norma de YouTube contra instrucciones para delitos): se explica **cómo funciona y cómo los atrapan**, nunca cómo hacerlo.
 - **Sí:**
@@ -197,3 +197,4 @@ El video de muestra del método es `animados/propios/en-lavado-osos-peluche/` (1
 | 2026-12-11 | santiago | «quiero hacer un video con esta misma estética y de estos mismos temas por favor» | §5 (cuaderno dibujado a mano), §1 y los temas de `enc-dinero-ilustrado`. Con el límite del README §1: se toma el género (dibujo a mano, papel crema, tablero, personaje sencillo), no su personaje ni sus dibujos (§8) |
 | 2026-12-11 | santiago | «la idea es que creemos un canal totalmente diferente a los diseños que ya hemos sacado pero referente a estos temas por favor» | Cabecera (`canal`, `tema_visual`, `voz`), §5 (estilo propio, nada de `expediente` ni planos), §6 (voz que no use otro canal) |
 | 2026-12-11 | orquestador de /encargo | El estilo es «cuaderno», con el Inspector y el sello «NO CUADRA» de muletilla; 4 tipos de escena probados; el parqueadero de 20 cupos y 900 carros sirve de ejemplo en el video 1; en los textos, «El Inspector Billete» | §5, §2 (molde «No cabe»), §8 (cómo usar el parqueadero) |
+| 2026-12-11 | santiago | «esos shorts me encantaron uf uf están una locura» | §3 (el estilo de los Shorts queda fijo) |
