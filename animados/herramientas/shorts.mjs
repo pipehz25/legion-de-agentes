@@ -41,14 +41,21 @@ const cues = fs.readFileSync(srtArchivo, "utf8").replace(/^﻿/, "").split(/\r?\
 const duracion = meta.duracion_s || cues[cues.length - 1].fin;
 const caps = (meta.capitulos || []).map((c) => ({ ...c, t: aSeg("00:" + c.inicio) }));
 
-// Frases de ventana: cada capitulo, hasta TOPE s, terminando en el final de un subtitulo.
+// Ventanas: cada capitulo, hasta TOPE s, terminando donde termina una frase (no a media frase).
+// Los capitulos de meta.json vienen en segundos enteros: lo que manda es que el subtitulo empiece antes del siguiente.
+const cierra = (t) => /[.!?…]["'»”’)]*$/.test(t.trim());
 const ventanas = [];
 for (let i = 0; i < caps.length && ventanas.length < MAX; i++) {
   const ini = Math.max(0, caps[i].t - 0.1);
-  const limite = Math.min(ini + TOPE, i + 1 < caps.length ? caps[i + 1].t : duracion);
-  const dentro = cues.filter((c) => c.ini >= ini - 0.05 && c.fin <= limite + 0.05);
+  const tope = i + 1 < caps.length ? caps[i + 1].t : duracion;
+  let dentro = cues.filter((c) => c.ini >= ini - 0.05 && c.ini < tope && c.fin <= ini + TOPE + 0.05);
   if (dentro.length < 3) continue;
-  const fin = dentro[dentro.length - 1].fin + 0.4;
+  let n = dentro.length;
+  while (n > 0 && !cierra(dentro[n - 1].texto)) n--;
+  if (n >= 3 && dentro[n - 1].fin - ini >= 25) dentro = dentro.slice(0, n);
+  const ultimo = dentro[dentro.length - 1].fin;
+  const siguiente = cues.find((c) => c.ini >= ultimo - 0.01 && !dentro.includes(c));
+  const fin = Math.max(ultimo + 0.05, Math.min(ultimo + 0.4, siguiente ? siguiente.ini - 0.03 : ultimo + 0.4));
   ventanas.push({ ini, fin, titulo: caps[i].titulo, cues: dentro });
 }
 
