@@ -1,0 +1,27 @@
+{
+  "capitulo": "c4",
+  "escenas": {
+    "c4-sigue": { "plantilla": "titular", "datos": { "lineas": ["El pánico", "no se apagaba"], "resalta": 1, "insignia": "Noviembre de 1907", "dibujo": "derrumbe", "lado_dibujo": "derecha" } },
+    "c4-peligro": { "plantilla": "fichas", "datos": { "titulo": "Todavía en peligro", "fichas": [{ "texto": "Una fiduciaria", "dibujo": "derrumbe", "palabra": "fiduciarias" }, { "texto": "Otra fiduciaria", "dibujo": "reloj", "palabra": "seguían" }, { "texto": "Una gran casa de bolsa", "dibujo": "documento", "palabra": "gran", "resalta": true }] } },
+    "c4-biblioteca": { "plantilla": "recorte", "datos": { "foto": "File:Pierpont Morgan Library LOC gsc.5a29820.jpg", "pie": "Sala principal de la biblioteca de Morgan (foto de 1963)", "insignia": "Nueva York, 1907", "titulo": "La biblioteca de Morgan", "texto": "Banqueros y presidentes de fiduciarias, reunidos", "lado": "derecha", "palabras": { "titulo": "biblioteca", "texto": "banqueros" } } },
+    "c4-noche": { "plantilla": "titular", "datos": { "lineas": ["La reunión", "duró toda la noche"], "resalta": 1, "insignia": "En la biblioteca de Morgan", "dibujo": "reloj", "lado_dibujo": "derecha", "palabra_dibujo": "noche." } },
+    "c4-llave": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "morgan", "pose": "brazos-cruzados", "expresion": "serio" }, "derecha": { "personaje": "fiduciario", "nombre": "Presidentes de fiduciarias", "rol": "Figuras genéricas", "pose": "neutral", "expresion": "sorprendido" } } },
+    "c4-fuertes": { "plantilla": "tablero", "datos": { "personajes": [{ "personaje": "fiduciario", "nombre": "Fiduciarias fuertes", "corto": "Fuertes", "rol": "Figura genérica", "peinado": "corto", "pelo": "#5a4a3a", "barba": "bigote", "expresion": "serio" }, "morgan", { "personaje": "fiduciario", "nombre": "Fiduciarias débiles", "corto": "Débiles", "rol": "Figura genérica", "peinado": "raya", "pelo": "#3a2a20", "barba": "ninguna", "expresion": "sorprendido" }], "titulo": "Fuertes pagan por débiles", "palabras": { "personajes": "fuertes", "titulo": "salvar" } } },
+    "c4-cedieron": { "plantilla": "titular", "datos": { "lineas": ["De madrugada,", "cedieron"], "resalta": 1, "insignia": "En la biblioteca de Morgan", "dibujo": "reloj", "lado_dibujo": "derecha", "palabra_dibujo": "madrugada," } },
+    "c4-veinticinco": { "plantilla": "cifra", "datos": { "valor": 25, "moneda": "US$", "unidad": "millones", "rotulo": "el fondo entre todos", "dibujo": "balanza" } },
+    "c4-calma": { "plantilla": "titular", "datos": { "lineas": ["El pánico", "empieza a calmarse"], "resalta": 1, "insignia": "Por fin" } },
+    "c4-trato": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "morgan", "pose": "firmar", "expresion": "serio" }, "derecha": { "personaje": "fiduciario", "nombre": "Una gran acerera", "rol": "Ligada a su banco", "peinado": "corto", "pelo": "#4a4a4a", "barba": "bigote", "pose": "neutral", "expresion": "neutral" }, "firma": "izquierda", "palabra_firma": "trato:" } },
+    "c4-rival": { "plantilla": "cifra", "datos": { "antes": "La acerera de su banco", "cifra": "Compró", "contar": false, "rotulo": "a una rival, para salvar a la casa de bolsa", "dibujo": "documento" } },
+    "c4-roosevelt": { "plantilla": "personaje", "datos": { "personaje": "roosevelt", "pose": "neutral", "anios": "Presidente", "rol": "Dio su visto bueno", "palabra_anios": "presidente", "palabra_rol": "visto" } },
+    "c4-unos": { "plantilla": "titular", "datos": { "lineas": ["Para unos:", "salvó al país"], "resalta": 1, "insignia": "Una lectura", "dibujo": "balanza", "lado_dibujo": "derecha" } },
+    "c4-otros": { "plantilla": "cita", "datos": { "personaje": "morgan", "pose": "neutral", "expresion": "neutral", "texto": "También salió ganando con la crisis", "autor": "Otra lectura", "fuente": "Reservas Federales de Atlanta y Boston", "rol": "Banquero de Nueva York" } }
+  },
+  "frases": [
+    { "id": "f29", "escena": "c4-sigue", "cortes": [{ "escena": "c4-peligro", "palabra": 10 }] },
+    { "id": "f30", "escena": "c4-biblioteca", "cortes": [{ "escena": "c4-noche", "palabra": 14 }] },
+    { "id": "f31", "escena": "c4-llave", "cortes": [{ "escena": "c4-fuertes", "palabra": 10 }] },
+    { "id": "f32", "escena": "c4-cedieron", "cortes": [{ "escena": "c4-veinticinco", "palabra": 6 }, { "escena": "c4-calma", "palabra": 10 }] },
+    { "id": "f33", "escena": "c4-trato", "cortes": [{ "escena": "c4-rival", "palabra": 14 }, { "escena": "c4-roosevelt", "palabra": 25 }] },
+    { "id": "f34", "escena": "c4-unos", "cortes": [{ "escena": "c4-otros", "palabra": 8 }] }
+  ]
+}

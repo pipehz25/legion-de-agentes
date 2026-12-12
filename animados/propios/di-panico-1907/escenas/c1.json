@@ -1,0 +1,24 @@
+{
+  "capitulo": "c1",
+  "escenas": {
+    "c1-potencia": { "plantilla": "titular", "datos": { "lineas": ["Una potencia", "económica"], "resalta": 1, "insignia": "Estados Unidos, 1907", "dibujo": "balanza", "lado_dibujo": "derecha" } },
+    "c1-sin-banco": { "plantilla": "cifra", "datos": { "cifra": "Sin banco central", "contar": false, "antes": "La única de las grandes", "rotulo": "Estados Unidos, 1907" } },
+    "c1-sin-red": { "plantilla": "titular", "datos": { "lineas": ["Sin una red", "de emergencia"], "resalta": 1, "insignia": "Ninguna institución prestaba a los bancos" } },
+    "c1-cadena-apuro": { "plantilla": "fichas", "datos": { "titulo": "Un banco en apuros", "fichas": [{ "texto": "Una emergencia", "dibujo": "derrumbe", "palabra": "emergencia" }, { "texto": "Nadie que les preste", "dibujo": "balanza", "palabra": "prestarles" }, { "texto": "Clientes sin su dinero", "dibujo": "documento", "palabra": "pagarles", "resalta": true }] } },
+    "c1-fiduciarias": { "plantilla": "titular", "datos": { "lineas": ["Nacen las", "fiduciarias"], "resalta": 1, "insignia": "Junto a los bancos", "dibujo": "documento", "lado_dibujo": "derecha", "palabra_dibujo": "fiduciarias" } },
+    "c1-casi-bancos": { "plantilla": "dos-personajes", "datos": { "izquierda": { "personaje": "fiduciario", "rol": "Compañía fiduciaria", "pose": "neutral" }, "derecha": { "personaje": "depositante", "pose": "neutral", "expresion": "neutral" }, "firma": "derecha", "palabra_firma": "depósitos" } },
+    "c1-efectivo": { "plantilla": "titular", "datos": { "lineas": ["Efectivo en", "la caja"], "resalta": 1, "insignia": "Un banco nacional de Nueva York" } },
+    "c1-reserva": { "plantilla": "cifra", "datos": { "titulo": "Efectivo que debían guardar", "cifras": [{ "valor": 25, "unidad": "de cada 100", "rotulo": "dólares: banco nacional", "palabra": "veinticinco" }, { "valor": 5, "unidad": "de cada 100", "rotulo": "dólares: fiduciaria (unos)", "palabra": "fiduciaria", "resalta": true }] } },
+    "c1-todos": { "plantilla": "tablero", "datos": { "personajes": ["depositante", "depositante2", { "personaje": "depositante", "peinado": "calvo", "barba": "completa", "pelo": "#777", "sombrero": "ninguno", "ropa": "#3d4a3a" }], "titulo": "Todos, el mismo día", "palabras": { "personajes": "clientes", "titulo": "mismo" } } },
+    "c1-alcanza": { "plantilla": "titular", "datos": { "lineas": ["¿Alcanza", "el efectivo?"], "resalta": 1, "insignia": "Piénsalo" } },
+    "c1-corrida": { "plantilla": "recorte", "datos": { "foto": "File:1907 Panic.png", "pie": "Multitud en Wall Street, octubre de 1907", "insignia": "Wall Street, 1907", "titulo": "Una corrida bancaria", "texto": "Una fila que no se acaba, hasta que la caja se vacía", "palabras": { "titulo": "corrida", "texto": "fila" } } }
+  },
+  "frases": [
+    { "id": "f5", "escena": "c1-potencia", "cortes": [{ "escena": "c1-sin-banco", "palabra": 11 }] },
+    { "id": "f6", "escena": "c1-sin-red", "cortes": [{ "escena": "c1-cadena-apuro", "palabra": 9 }] },
+    { "id": "f7", "escena": "c1-fiduciarias", "cortes": [{ "escena": "c1-casi-bancos", "palabra": 10 }] },
+    { "id": "f8", "escena": "c1-efectivo", "cortes": [{ "escena": "c1-reserva", "palabra": 10 }] },
+    { "id": "f9", "escena": "c1-todos", "cortes": [{ "escena": "c1-alcanza", "palabra": 13 }] },
+    { "id": "f10", "escena": "c1-corrida" }
+  ]
+}
