@@ -246,28 +246,452 @@
       "frases": [
         {
           "id": "f1",
-          "texto": "Este billete dice cien billones. Un uno con catorce ceros. Y no alcanzaba ni para pagar el bus de una semana."
+          "escena": "c0-e01",
+          "texto": "Este billete dice cien billones. Un uno con catorce ceros. Y no alcanzaba ni para pagar el bus de una semana.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c0-e02"
+            },
+            {
+              "palabra": 11,
+              "escena": "c0-e03"
+            }
+          ]
         },
         {
           "id": "f2",
-          "texto": "Es el más grande que sacó Zimbabue, en enero de dos mil nueve. Tiene más ceros que cualquier billete de tu bolsillo, y vale menos que un pasaje. No cuadra."
+          "escena": "c0-e04",
+          "texto": "Es el más grande que sacó Zimbabue, en enero de dos mil nueve. Tiene más ceros que cualquier billete de tu bolsillo, y vale menos que un pasaje. No cuadra.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c0-e05"
+            },
+            {
+              "palabra": 22,
+              "escena": "c0-e06"
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "Aquí no hay ladrón, ni juicio, ni condena. Nadie se robó nada. Lo que pasó es lo que todos nos preguntamos de niños: si se pueden imprimir billetes, ¿por qué no imprimen para todos y listo?"
+          "escena": "c0-e07",
+          "texto": "Aquí no hay ladrón, ni juicio, ni condena. Nadie se robó nada. Lo que pasó es lo que todos nos preguntamos de niños: si se pueden imprimir billetes, ¿por qué no imprimen para todos y listo?",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c0-e08"
+            },
+            {
+              "palabra": 23,
+              "escena": "c0-e09"
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "Hoy el Inspector no persigue a nadie. Persigue una cuenta, la más sencilla del mundo, que cabe en un pueblo de diez panes."
+          "escena": "c0-e10",
+          "texto": "Hoy el Inspector no persigue a nadie. Persigue una cuenta, la más sencilla del mundo, que cabe en un pueblo de diez panes.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c0-e11"
+            },
+            {
+              "palabra": 15,
+              "escena": "c0-e12"
+            }
+          ]
         },
         {
           "id": "f5",
+          "escena": "c0-e13",
           "texto": "Al final vas a saber por qué un billete con catorce ceros pudo valer casi nada. Pero antes, una pregunta: ¿por qué imprimir plata para todos no nos hace ricos, y cuánto valió al final ese billete? La respuesta llega casi al final.",
+          "cortes": [
+            {
+              "palabra": 16,
+              "escena": "c0-e14"
+            },
+            {
+              "palabra": 20,
+              "escena": "c0-e15"
+            },
+            {
+              "palabra": 30,
+              "escena": "c0-e16"
+            },
+            {
+              "palabra": 37,
+              "escena": "c0-e17"
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         }
       ],
-      "escenas": {},
+      "escenas": {
+        "c0-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "billete_ceros",
+                "pos": 1300,
+                "tam": 1.2
+              },
+              {
+                "q": "inspector",
+                "pos": 440,
+                "entra": "izq",
+                "seg": 0.3,
+                "cara": "sorpresa",
+                "brazos": "senala_der"
+              }
+            ],
+            "rotulo": {
+              "t": "CIEN BILLONES",
+              "palabra": "billones"
+            }
+          }
+        },
+        "c0-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Un uno con catorce ceros:",
+            "valor": "100 billones",
+            "unidad": "dólares zimbabuenses",
+            "palabra": "uno",
+            "dibujo": "billete_ceros"
+          }
+        },
+        "c0-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "joven",
+                "pos": 520,
+                "cara": "triste",
+                "brazos": "lleva",
+                "lleva": "billete_ceros"
+              },
+              {
+                "q": "autobus",
+                "pos": 1380,
+                "palabra": "bus",
+                "entra": "der"
+              }
+            ],
+            "rotulo": {
+              "t": "NI PARA EL BUS",
+              "palabra": "alcanzaba"
+            }
+          }
+        },
+        "c0-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Enero",
+            "tachar": 0,
+            "globo": {
+              "t": "Zimbabue, 2009",
+              "palabra": "Zimbabue"
+            },
+            "cara": "habla"
+          }
+        },
+        "c0-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "ESTE BILLETE",
+              "dibujo": "billete_ceros",
+              "t": "Catorce ceros",
+              "color": "rojo",
+              "palabra": "ceros"
+            },
+            "der": {
+              "titulo": "EL TUYO",
+              "dibujo": "billete",
+              "t": "Muy pocos ceros",
+              "color": "verde",
+              "palabra": "bolsillo"
+            }
+          }
+        },
+        "c0-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "billete_ceros",
+                "pos": 520
+              },
+              {
+                "q": "autobus",
+                "pos": 1380,
+                "palabra": "pasaje",
+                "entra": "der"
+              }
+            ],
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra",
+              "tam": 1.5,
+              "y": 850
+            }
+          }
+        },
+        "c0-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "Aquí no hay",
+            "cara": "habla",
+            "pasos": [
+              {
+                "dibujo": "esposas",
+                "t": "Ladrón",
+                "palabra": "ladrón",
+                "marca": "equis"
+              },
+              {
+                "dibujo": "martillo",
+                "t": "Juicio",
+                "palabra": "juicio",
+                "marca": "equis"
+              },
+              {
+                "dibujo": "celda",
+                "t": "Condena",
+                "palabra": "condena",
+                "marca": "equis"
+              }
+            ]
+          }
+        },
+        "c0-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "nina",
+                "pos": 520,
+                "cara": "sorpresa",
+                "brazos": "piensa"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1380,
+                "palabra": "preguntamos",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "COSAS DE NIÑOS",
+              "palabra": "niños"
+            }
+          }
+        },
+        "c0-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "imprenta",
+                "pos": 520
+              },
+              {
+                "q": "nina",
+                "pos": 1400,
+                "entra": "der",
+                "seg": 0.3,
+                "cara": "risa",
+                "brazos": "arriba"
+              }
+            ],
+            "vuelan": {
+              "q": "billete",
+              "de": 0,
+              "palabra": "billetes"
+            },
+            "globo": {
+              "t": "¿Para todos?",
+              "de": 1,
+              "palabra": "todos"
+            }
+          }
+        },
+        "c0-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "listo",
+            "t": "Hoy no persigo a nadie",
+            "palabra": "persigue"
+          }
+        },
+        "c0-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "calculadora"
+              },
+              {
+                "q": "libreta",
+                "pos": 1380,
+                "palabra": "cuenta"
+              }
+            ],
+            "rotulo": {
+              "t": "LA CUENTA MÁS SENCILLA",
+              "palabra": "sencilla"
+            }
+          }
+        },
+        "c0-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "letrero": "PANADERÍA",
+            "mostrador": true,
+            "cosas": [
+              {
+                "q": "tendero",
+                "pos": 560,
+                "cara": "risa"
+              },
+              {
+                "q": "panes",
+                "pos": 1300,
+                "sobre": "mostrador",
+                "palabra": "panes"
+              }
+            ],
+            "rotulo": {
+              "t": "UN PUEBLO DE DIEZ PANES",
+              "palabra": "pueblo",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c0-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "CATORCE CEROS",
+              "dibujo": "billete_ceros",
+              "t": "El billete",
+              "color": "rojo",
+              "palabra": "catorce"
+            },
+            "der": {
+              "titulo": "SU VALOR",
+              "dibujo": "monedas",
+              "t": "Casi nada",
+              "color": "rojo",
+              "palabra": "nada",
+              "marca": "equis"
+            }
+          }
+        },
+        "c0-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1380,
+                "palabra": "pregunta",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "ANTES, UNA PREGUNTA",
+              "palabra": "antes"
+            }
+          }
+        },
+        "c0-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Pregunta",
+            "t": "¿Imprimir plata para todos nos hace ricos?",
+            "cara": "listo",
+            "dibujo": "imprenta"
+          }
+        },
+        "c0-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "billete_ceros",
+                "pos": 1380,
+                "tam": 1.1
+              },
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "piensa"
+              }
+            ],
+            "globo": {
+              "t": "¿Cuánto valió?",
+              "de": 1,
+              "palabra": "cuánto"
+            }
+          }
+        },
+        "c0-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Dos preguntas",
+            "t": "¿Ricos con la imprenta? ¿Cuánto valió el billete?",
+            "cuenta": true,
+            "cara": "listo",
+            "dibujo": "billete_ceros"
+          }
+        }
+      },
       "tarjeta": false
     },
     {
@@ -276,41 +700,627 @@
       "frases": [
         {
           "id": "f6",
-          "texto": "Vamos a un pueblo chiquito. Tiene una sola panadería, que hace diez panes al día. Y en todo el pueblo hay diez billetes."
+          "escena": "c1-e01",
+          "texto": "Vamos a un pueblo chiquito. Tiene una sola panadería, que hace diez panes al día. Y en todo el pueblo hay diez billetes.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c1-e02"
+            },
+            {
+              "palabra": 15,
+              "escena": "c1-e03"
+            }
+          ]
         },
         {
           "id": "f7",
-          "texto": "Cada pan cuesta un billete. Diez panes, diez billetes. Cuenta fácil, vecinos tranquilos."
+          "escena": "c1-e04",
+          "texto": "Cada pan cuesta un billete. Diez panes, diez billetes. Cuenta fácil, vecinos tranquilos.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c1-e05"
+            }
+          ]
         },
         {
           "id": "f8",
-          "texto": "Un día, el alcalde dice: «¡Qué bueno sería que todos tuvieran más plata!». Y reparte entre los vecinos otros diez billetes nuevos, recién salidos de la imprenta."
+          "escena": "c1-e06",
+          "texto": "Un día, el alcalde dice: «¡Qué bueno sería que todos tuvieran más plata!». Y reparte entre los vecinos otros diez billetes nuevos, recién salidos de la imprenta.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c1-e07"
+            },
+            {
+              "palabra": 20,
+              "escena": "c1-e08"
+            }
+          ]
         },
         {
           "id": "f9",
+          "escena": "c1-e09",
           "texto": "Adivina antes de que lo diga: ahora hay veinte billetes en el pueblo, pero la panadería sigue haciendo diez panes. ¿Cuántos billetes va a costar cada pan?",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c1-e10"
+            },
+            {
+              "palabra": 20,
+              "escena": "c1-e11"
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f10",
-          "texto": "Dos. Cada pan pasó de valer un billete a valer dos. Nadie comió más pan, solo se multiplicaron los papelitos."
+          "escena": "c1-e12",
+          "texto": "Dos. Cada pan pasó de valer un billete a valer dos. Nadie comió más pan, solo se multiplicaron los papelitos.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c1-e13"
+            }
+          ]
         },
         {
           "id": "f11",
-          "texto": "Fíjate bien: el pueblo tiene el doble de billetes y los mismos diez panes. Nadie quedó más rico, porque lo que alimenta es el pan, no el papel."
+          "escena": "c1-e14",
+          "texto": "Fíjate bien: el pueblo tiene el doble de billetes y los mismos diez panes. Nadie quedó más rico, porque lo que alimenta es el pan, no el papel.",
+          "cortes": [
+            {
+              "palabra": 14,
+              "escena": "c1-e15"
+            },
+            {
+              "palabra": 21,
+              "escena": "c1-e16"
+            }
+          ]
         },
         {
           "id": "f12",
-          "texto": "La plata sirve por una sola razón: porque alguien te la cambia por algo. Si hay mucha plata corriendo detrás de poco pan, el pan se encarece."
+          "escena": "c1-e17",
+          "texto": "La plata sirve por una sola razón: porque alguien te la cambia por algo. Si hay mucha plata corriendo detrás de poco pan, el pan se encarece.",
+          "cortes": [
+            {
+              "palabra": 14,
+              "escena": "c1-e18"
+            },
+            {
+              "palabra": 21,
+              "escena": "c1-e19"
+            }
+          ]
         },
         {
           "id": "f13",
-          "texto": "Ese es el truco de la cuenta, y en un pueblo se ve a simple vista. Un país funciona igual, solo que con más ceros y más panaderías. Por eso el Inspector no pregunta cuántos billetes hay, sino cuántos panes."
+          "escena": "c1-e20",
+          "texto": "Ese es el truco de la cuenta, y en un pueblo se ve a simple vista. Un país funciona igual, solo que con más ceros y más panaderías. Por eso el Inspector no pregunta cuántos billetes hay, sino cuántos panes.",
+          "cortes": [
+            {
+              "palabra": 16,
+              "escena": "c1-e21"
+            },
+            {
+              "palabra": 28,
+              "escena": "c1-e22"
+            },
+            {
+              "palabra": 36,
+              "escena": "c1-e23"
+            }
+          ]
         }
       ],
-      "escenas": {},
-      "tarjeta": false
+      "escenas": {
+        "c1-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 1",
+            "t": "El pueblo de diez panes",
+            "dibujo": "panes"
+          }
+        },
+        "c1-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "casa",
+                "pos": 480
+              },
+              {
+                "q": "casa",
+                "pos": 1000,
+                "tam": 0.8,
+                "palabra": "pueblo"
+              },
+              {
+                "q": "arbol",
+                "pos": 1500,
+                "palabra": "chiquito"
+              }
+            ],
+            "rotulo": {
+              "t": "UN PUEBLO CHIQUITO",
+              "palabra": "Vamos"
+            }
+          }
+        },
+        "c1-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "letrero": "PANADERÍA",
+            "mostrador": true,
+            "cosas": [
+              {
+                "q": "tendero",
+                "pos": 560,
+                "cara": "risa"
+              },
+              {
+                "q": "panes",
+                "pos": 1300,
+                "sobre": "mostrador",
+                "palabra": "panes"
+              }
+            ],
+            "rotulo": {
+              "t": "DIEZ PANES AL DÍA",
+              "palabra": "diez",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c1-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "billete",
+            "n": 10,
+            "desde": 3,
+            "rotulo": {
+              "t": "DIEZ BILLETES",
+              "palabra": "diez"
+            }
+          }
+        },
+        "c1-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "PANES",
+              "dibujo": "panes",
+              "t": "Diez panes",
+              "color": "verde",
+              "palabra": "panes"
+            },
+            "der": {
+              "titulo": "BILLETES",
+              "dibujo": "billetes",
+              "t": "Diez billetes",
+              "color": "verde",
+              "palabra": "billetes"
+            }
+          }
+        },
+        "c1-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "risa"
+              },
+              {
+                "q": "tendero",
+                "pos": 1380,
+                "entra": "der",
+                "cara": "risa"
+              },
+              {
+                "q": "chulo",
+                "pos": 960,
+                "palabra": "fácil",
+                "arriba": true
+              }
+            ]
+          }
+        },
+        "c1-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "risa",
+                "brazos": "abre"
+              },
+              {
+                "q": "senora",
+                "pos": 1400,
+                "entra": "der",
+                "seg": 0.4,
+                "cara": "neutral"
+              }
+            ],
+            "globo": {
+              "t": "¡Más plata para todos!",
+              "de": 0,
+              "palabra": "bueno"
+            }
+          }
+        },
+        "c1-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "El reparto",
+            "pasos": [
+              {
+                "dibujo": "gente",
+                "t": "Los vecinos",
+                "palabra": "vecinos"
+              },
+              {
+                "dibujo": "billetes",
+                "t": "Otros diez",
+                "palabra": "otros"
+              }
+            ]
+          }
+        },
+        "c1-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "imprenta",
+                "pos": 960,
+                "tam": 1.2
+              },
+              {
+                "q": "senor",
+                "pos": 420,
+                "cara": "risa",
+                "entra": "izq",
+                "seg": 0.3
+              }
+            ],
+            "vuelan": {
+              "q": "billete",
+              "de": 0,
+              "palabra": "salidos"
+            },
+            "rotulo": {
+              "t": "DE LA IMPRENTA",
+              "palabra": "recién"
+            }
+          }
+        },
+        "c1-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "abre"
+              },
+              {
+                "q": "calculadora",
+                "pos": 1380,
+                "palabra": "diga"
+              }
+            ],
+            "globo": {
+              "t": "¡Adivina!",
+              "de": 0,
+              "palabra": "Adivina"
+            }
+          }
+        },
+        "c1-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "BILLETES",
+              "dibujo": "billetes",
+              "t": "Ahora veinte",
+              "color": "rojo",
+              "palabra": "veinte"
+            },
+            "der": {
+              "titulo": "PANES",
+              "dibujo": "panes",
+              "t": "Los mismos diez",
+              "color": "verde",
+              "palabra": "diez"
+            }
+          }
+        },
+        "c1-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Adivina",
+            "t": "¿Cuántos billetes va a costar cada pan?",
+            "cuenta": true,
+            "cara": "listo",
+            "dibujo": "pan"
+          }
+        },
+        "c1-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Cada pan ahora vale:",
+            "valor": "2",
+            "unidad": "billetes",
+            "palabra": "Dos",
+            "dibujo": "pan",
+            "nota": "Antes valía 1"
+          }
+        },
+        "c1-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "panes",
+                "pos": 520
+              },
+              {
+                "q": "joven",
+                "pos": 1400,
+                "cara": "neutral",
+                "entra": "der"
+              }
+            ],
+            "vuelan": {
+              "q": "billete",
+              "de": 1,
+              "palabra": "multiplicaron"
+            },
+            "rotulo": {
+              "t": "MÁS PAPEL, MISMO PAN",
+              "palabra": "Nadie"
+            }
+          }
+        },
+        "c1-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "La cuenta",
+            "cara": "habla",
+            "pasos": [
+              {
+                "dibujo": "billetes",
+                "t": "El doble de billetes",
+                "palabra": "doble"
+              },
+              {
+                "dibujo": "panes",
+                "t": "Los mismos panes",
+                "palabra": "mismos"
+              }
+            ]
+          }
+        },
+        "c1-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "muchacha",
+                "pos": 520,
+                "cara": "neutral",
+                "brazos": "abre",
+                "lleva": "billetes"
+              },
+              {
+                "q": "joven",
+                "pos": 1380,
+                "cara": "neutral",
+                "entra": "der",
+                "seg": 0.4
+              }
+            ],
+            "rotulo": {
+              "t": "NADIE MÁS RICO",
+              "palabra": "Nadie"
+            }
+          }
+        },
+        "c1-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "ALIMENTA",
+              "dibujo": "pan",
+              "t": "El pan",
+              "color": "verde",
+              "palabra": "pan",
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "NO ALIMENTA",
+              "dibujo": "billete",
+              "t": "El papel",
+              "color": "rojo",
+              "palabra": "papel",
+              "marca": "equis"
+            }
+          }
+        },
+        "c1-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Para qué sirve la plata",
+            "pasos": [
+              {
+                "dibujo": "billete",
+                "t": "Tu plata",
+                "palabra": "plata"
+              },
+              {
+                "dibujo": "pan",
+                "t": "Algo a cambio",
+                "palabra": "algo"
+              }
+            ]
+          }
+        },
+        "c1-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "billete",
+            "n": 40,
+            "desde": 6,
+            "rotulo": {
+              "t": "MUCHA PLATA",
+              "palabra": "mucha"
+            }
+          }
+        },
+        "c1-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "pan",
+                "pos": 520
+              },
+              {
+                "q": "etiqueta",
+                "pos": 1380,
+                "palabra": "encarece"
+              },
+              {
+                "q": "grafica_sube",
+                "pos": 960,
+                "arriba": true,
+                "palabra": "se"
+              }
+            ]
+          }
+        },
+        "c1-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "panes",
+                "pos": 1380,
+                "palabra": "pueblo"
+              }
+            ],
+            "rotulo": {
+              "t": "SE VE A SIMPLE VISTA",
+              "palabra": "truco"
+            }
+          }
+        },
+        "c1-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "UN PUEBLO",
+              "dibujo": "casa",
+              "t": "Diez panes",
+              "color": "verde",
+              "palabra": "Un"
+            },
+            "der": {
+              "titulo": "UN PAÍS",
+              "dibujo": "mundo",
+              "t": "Más ceros, más panaderías",
+              "color": "rojo",
+              "palabra": "ceros"
+            }
+          }
+        },
+        "c1-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "habla",
+            "t": "¿Cuántos billetes hay?",
+            "palabra": "Inspector",
+            "brazos": "senala_der"
+          }
+        },
+        "c1-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "panes",
+                "pos": 1380,
+                "tam": 1.3,
+                "palabra": "panes"
+              }
+            ],
+            "rotulo": {
+              "t": "¿CUÁNTOS PANES?",
+              "palabra": "sino"
+            }
+          }
+        }
+      },
+      "tarjeta": "c1-tarjeta"
     },
     {
       "id": "c2",
@@ -318,39 +1328,631 @@
       "frases": [
         {
           "id": "f14",
-          "texto": "Ahora sube la apuesta. Si el alcalde repite el reparto cada semana, el pan cuesta cuatro billetes, luego ocho, luego dieciséis."
+          "escena": "c2-e01",
+          "texto": "Ahora sube la apuesta. Si el alcalde repite el reparto cada semana, el pan cuesta cuatro billetes, luego ocho, luego dieciséis.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c2-e02"
+            }
+          ]
         },
         {
           "id": "f15",
-          "texto": "A eso le dicen inflación: cuando todo cuesta cada vez más billetes. Y cuando se desboca de verdad, le dicen hiperinflación."
+          "escena": "c2-e03",
+          "texto": "A eso le dicen inflación: cuando todo cuesta cada vez más billetes. Y cuando se desboca de verdad, le dicen hiperinflación.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c2-e04"
+            },
+            {
+              "palabra": 12,
+              "escena": "c2-e05"
+            }
+          ]
         },
         {
           "id": "f16",
-          "texto": "Entonces aparece un problema práctico. Si un pan vale mil billetes, tendrías que cargar mil billetes para comprarlo. Y el banco central responde sacando billetes con más ceros."
+          "escena": "c2-e06",
+          "texto": "Entonces aparece un problema práctico. Si un pan vale mil billetes, tendrías que cargar mil billetes para comprarlo. Y el banco central responde sacando billetes con más ceros.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c2-e07"
+            },
+            {
+              "palabra": 11,
+              "escena": "c2-e08"
+            },
+            {
+              "palabra": 18,
+              "escena": "c2-e09"
+            }
+          ]
         },
         {
           "id": "f17",
-          "texto": "Pero un billete con más ceros es más papel detrás de los mismos panes. Los precios suben otra vez y toca sacar un billete todavía más grande. Es como llenar un balde que tiene el fondo roto."
+          "escena": "c2-e10",
+          "texto": "Pero un billete con más ceros es más papel detrás de los mismos panes. Los precios suben otra vez y toca sacar un billete todavía más grande. Es como llenar un balde que tiene el fondo roto.",
+          "cortes": [
+            {
+              "palabra": 14,
+              "escena": "c2-e11"
+            },
+            {
+              "palabra": 27,
+              "escena": "c2-e12"
+            }
+          ]
         },
         {
           "id": "f18",
-          "texto": "En Zimbabue el banco central tuvo que borrar ceros tres veces. En dos mil seis le quitó tres. En dos mil ocho, diez. Y en febrero de dos mil nueve, doce más."
+          "escena": "c2-e13",
+          "texto": "En Zimbabue el banco central tuvo que borrar ceros tres veces. En dos mil seis le quitó tres. En dos mil ocho, diez. Y en febrero de dos mil nueve, doce más.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c2-e14"
+            },
+            {
+              "palabra": 25,
+              "escena": "c2-e15"
+            }
+          ]
         },
         {
           "id": "f19",
-          "texto": "Borrar ceros es como cambiar el termómetro cuando sube la fiebre: se lee más bonito, pero el cuerpo sigue igual."
+          "escena": "c2-e16",
+          "texto": "Borrar ceros es como cambiar el termómetro cuando sube la fiebre: se lee más bonito, pero el cuerpo sigue igual.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c2-e17"
+            }
+          ]
         },
         {
           "id": "f20",
-          "texto": "Veinticinco ceros borrados en menos de tres años, y los precios siguieron corriendo."
+          "escena": "c2-e18",
+          "texto": "Veinticinco ceros borrados en menos de tres años, y los precios siguieron corriendo.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c2-e19"
+            }
+          ]
         },
         {
           "id": "f21",
-          "texto": "No es una rareza de un solo país. Alemania en mil novecientos veintitrés y Hungría en mil novecientos cuarenta y seis también vivieron inflaciones gigantes, de las que quedan escritas en los libros de historia."
+          "escena": "c2-e20",
+          "texto": "No es una rareza de un solo país. Alemania en mil novecientos veintitrés y Hungría en mil novecientos cuarenta y seis también vivieron inflaciones gigantes, de las que quedan escritas en los libros de historia.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c2-e21"
+            },
+            {
+              "palabra": 22,
+              "escena": "c2-e22"
+            },
+            {
+              "palabra": 28,
+              "escena": "c2-e23"
+            }
+          ]
         }
       ],
-      "escenas": {},
-      "tarjeta": false
+      "escenas": {
+        "c2-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 2",
+            "t": "Billetes con más ceros",
+            "dibujo": "billete_ceros"
+          }
+        },
+        "c2-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "risa",
+                "brazos": "abre"
+              },
+              {
+                "q": "imprenta",
+                "pos": 1380,
+                "palabra": "repite"
+              }
+            ],
+            "vuelan": {
+              "q": "billete",
+              "de": 1,
+              "palabra": "reparto"
+            },
+            "rotulo": {
+              "t": "OTRO REPARTO",
+              "palabra": "sube"
+            }
+          }
+        },
+        "c2-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Cada semana, un pan cuesta",
+            "pasos": [
+              {
+                "dibujo": "billete",
+                "t": "Cuatro billetes",
+                "palabra": "cuatro"
+              },
+              {
+                "dibujo": "billetes",
+                "t": "Ocho",
+                "palabra": "ocho"
+              },
+              {
+                "dibujo": "fajos",
+                "t": "Dieciséis",
+                "palabra": "dieciséis",
+                "color": "rojo"
+              }
+            ]
+          }
+        },
+        "c2-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "grafica_sube",
+                "pos": 1300,
+                "tam": 1.2
+              },
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre",
+                "entra": "izq",
+                "seg": 0.3
+              }
+            ],
+            "rotulo": {
+              "t": "INFLACIÓN",
+              "palabra": "inflación"
+            }
+          }
+        },
+        "c2-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "etiqueta",
+            "n": 30,
+            "desde": 4,
+            "rotulo": {
+              "t": "TODO MÁS CARO",
+              "palabra": "todo"
+            }
+          }
+        },
+        "c2-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "grafica_sube",
+                "pos": 1300,
+                "tam": 1.5,
+                "hace": "tiembla"
+              },
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "miedo",
+                "brazos": "susto"
+              }
+            ],
+            "rotulo": {
+              "t": "HIPERINFLACIÓN",
+              "palabra": "desboca"
+            }
+          }
+        },
+        "c2-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "sospecha",
+            "t": "Un problema muy práctico",
+            "palabra": "problema"
+          }
+        },
+        "c2-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "letrero": "PANADERÍA",
+            "mostrador": true,
+            "cosas": [
+              {
+                "q": "tendero",
+                "pos": 560,
+                "cara": "neutral"
+              },
+              {
+                "q": "pan",
+                "pos": 1300,
+                "sobre": "mostrador"
+              },
+              {
+                "q": "fajos",
+                "pos": 1600,
+                "tam": 0.7,
+                "palabra": "mil",
+                "sobre": "mostrador"
+              }
+            ],
+            "rotulo": {
+              "t": "UN PAN, MIL BILLETES",
+              "palabra": "mil",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c2-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Para comprar un pan:",
+            "valor": "1.000",
+            "unidad": "billetes",
+            "palabra": "mil",
+            "dibujo": "fajos"
+          }
+        },
+        "c2-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 420,
+                "tam": 0.9
+              },
+              {
+                "q": "imprenta",
+                "pos": 960,
+                "palabra": "sacando"
+              },
+              {
+                "q": "billete_ceros",
+                "pos": 1500,
+                "tam": 0.9,
+                "palabra": "ceros",
+                "entra": "der"
+              }
+            ],
+            "rotulo": {
+              "t": "MÁS CEROS",
+              "palabra": "central"
+            }
+          }
+        },
+        "c2-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "MÁS CEROS",
+              "dibujo": "billete_ceros",
+              "t": "Más papel",
+              "color": "rojo",
+              "palabra": "ceros"
+            },
+            "der": {
+              "titulo": "LO MISMO",
+              "dibujo": "panes",
+              "t": "Los mismos panes",
+              "color": "verde",
+              "palabra": "mismos"
+            }
+          }
+        },
+        "c2-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Y otra vez",
+            "pasos": [
+              {
+                "dibujo": "grafica_sube",
+                "t": "Los precios suben",
+                "palabra": "suben"
+              },
+              {
+                "dibujo": "billete_ceros",
+                "t": "Billete más grande",
+                "palabra": "billete"
+              }
+            ]
+          }
+        },
+        "c2-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "balde",
+                "pos": 1300,
+                "tam": 1.3
+              },
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              }
+            ],
+            "rotulo": {
+              "t": "UN BALDE ROTO",
+              "palabra": "balde"
+            }
+          }
+        },
+        "c2-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "billete_ceros",
+                "pos": 1380,
+                "palabra": "ceros",
+                "entra": "der"
+              }
+            ],
+            "rotulo": {
+              "t": "BORRAR CEROS",
+              "palabra": "borrar"
+            }
+          }
+        },
+        "c2-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "linea",
+            "titulo": "Ceros borrados",
+            "puntos": [
+              {
+                "fecha": "2006",
+                "t": "Se quitan tres ceros",
+                "dibujo": "billete",
+                "palabra": "seis"
+              },
+              {
+                "fecha": "2008",
+                "t": "Se quitan diez ceros",
+                "dibujo": "billetes",
+                "palabra": "ocho"
+              }
+            ]
+          }
+        },
+        "c2-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Febrero de 2009:",
+            "valor": "12",
+            "unidad": "ceros más",
+            "palabra": "doce",
+            "dibujo": "billete_ceros"
+          }
+        },
+        "c2-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "termometro",
+                "pos": 1380,
+                "tam": 1.3,
+                "palabra": "termómetro"
+              },
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "piensa"
+              }
+            ],
+            "rotulo": {
+              "t": "CAMBIAR EL TERMÓMETRO",
+              "palabra": "Borrar"
+            }
+          }
+        },
+        "c2-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "EL NÚMERO",
+              "dibujo": "grafica_baja",
+              "t": "Se lee más bonito",
+              "color": "verde",
+              "palabra": "bonito"
+            },
+            "der": {
+              "titulo": "EL CUERPO",
+              "dibujo": "grafica_sube",
+              "t": "Sigue igual",
+              "color": "rojo",
+              "palabra": "cuerpo"
+            }
+          }
+        },
+        "c2-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "En menos de tres años:",
+            "valor": "25",
+            "unidad": "ceros borrados",
+            "palabra": "Veinticinco",
+            "dibujo": "billete_ceros"
+          }
+        },
+        "c2-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "grafica_sube",
+                "pos": 1300,
+                "tam": 1.2
+              },
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "sorpresa",
+                "entra": "izq",
+                "brazos": "susto"
+              }
+            ],
+            "rotulo": {
+              "t": "LOS PRECIOS SIGUEN",
+              "palabra": "precios"
+            }
+          }
+        },
+        "c2-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "mundo",
+                "pos": 960,
+                "tam": 1.2,
+                "hace": "gira"
+              },
+              {
+                "q": "inspector",
+                "pos": 420,
+                "cara": "habla",
+                "entra": "izq",
+                "seg": 0.3
+              }
+            ],
+            "rotulo": {
+              "t": "NO SOLO ZIMBABUE",
+              "palabra": "rareza"
+            }
+          }
+        },
+        "c2-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "linea",
+            "titulo": "Otras inflaciones gigantes",
+            "puntos": [
+              {
+                "fecha": "1923",
+                "t": "Alemania",
+                "dibujo": "billetes",
+                "palabra": "Alemania"
+              },
+              {
+                "fecha": "1946",
+                "t": "Hungría",
+                "dibujo": "billetes",
+                "palabra": "Hungría"
+              }
+            ]
+          }
+        },
+        "c2-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "grafica_sube",
+                "pos": 1300,
+                "tam": 1.5,
+                "hace": "flota"
+              },
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "abre"
+              }
+            ],
+            "rotulo": {
+              "t": "INFLACIONES GIGANTES",
+              "palabra": "inflaciones"
+            }
+          }
+        },
+        "c2-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "libreta",
+                "pos": 1380,
+                "tam": 1.4
+              },
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "senala_der"
+              }
+            ],
+            "rotulo": {
+              "t": "LIBROS DE HISTORIA",
+              "palabra": "escritas"
+            }
+          }
+        }
+      },
+      "tarjeta": "c2-tarjeta"
     },
     {
       "id": "c3",
@@ -358,39 +1960,605 @@
       "frases": [
         {
           "id": "f22",
-          "texto": "Vamos a Zimbabue, un país del sur de África, en dos mil ocho. Ahí la cuenta del pueblo ya no cabía en ninguna libreta, ni siquiera en la del Inspector."
+          "escena": "c3-e01",
+          "texto": "Vamos a Zimbabue, un país del sur de África, en dos mil ocho. Ahí la cuenta del pueblo ya no cabía en ninguna libreta, ni siquiera en la del Inspector.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c3-e02"
+            },
+            {
+              "palabra": 22,
+              "escena": "c3-e03"
+            }
+          ]
         },
         {
           "id": "f23",
-          "texto": "Según el Fondo Monetario Internacional, los precios de un año a otro subieron casi quinientos mil millones por ciento. Casi quinientos mil millones."
+          "escena": "c3-e04",
+          "texto": "Según el Fondo Monetario Internacional, los precios de un año a otro subieron casi quinientos mil millones por ciento. Casi quinientos mil millones.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c3-e05"
+            },
+            {
+              "palabra": 19,
+              "escena": "c3-e06"
+            }
+          ]
         },
         {
           "id": "f24",
-          "texto": "Para llevarlo a la tienda: los economistas estimaron que los precios se duplicaban más o menos cada día. Lo que hoy costaba cien, mañana podía costar doscientos."
+          "escena": "c3-e07",
+          "texto": "Para llevarlo a la tienda: los economistas estimaron que los precios se duplicaban más o menos cada día. Lo que hoy costaba cien, mañana podía costar doscientos.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c3-e08"
+            },
+            {
+              "palabra": 18,
+              "escena": "c3-e09"
+            }
+          ]
         },
         {
           "id": "f25",
-          "texto": "Subirse a un bus era una lotería. Los periodistas de entonces contaron que el pasaje podía subir mientras el pasajero seguía sentado en su puesto."
+          "escena": "c3-e10",
+          "texto": "Subirse a un bus era una lotería. Los periodistas de entonces contaron que el pasaje podía subir mientras el pasajero seguía sentado en su puesto.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c3-e11"
+            },
+            {
+              "palabra": 17,
+              "escena": "c3-e12"
+            }
+          ]
         },
         {
           "id": "f26",
-          "texto": "Mientras tanto, en las tiendas faltaban la comida y el combustible, y el banco central seguía sacando billetes más y más grandes."
+          "escena": "c3-e13",
+          "texto": "Mientras tanto, en las tiendas faltaban la comida y el combustible, y el banco central seguía sacando billetes más y más grandes.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c3-e14"
+            }
+          ]
         },
         {
           "id": "f27",
-          "texto": "El dieciséis de enero de dos mil nueve salió el más grande de todos: cien billones de dólares zimbabuenses. Cien billones son cien millones de millones."
+          "escena": "c3-e15",
+          "texto": "El dieciséis de enero de dos mil nueve salió el más grande de todos: cien billones de dólares zimbabuenses. Cien billones son cien millones de millones.",
+          "cortes": [
+            {
+              "palabra": 14,
+              "escena": "c3-e16"
+            },
+            {
+              "palabra": 19,
+              "escena": "c3-e17"
+            }
+          ]
         },
         {
           "id": "f28",
-          "texto": "Ese día valía unos treinta dólares de los de Estados Unidos, según la prensa de entonces. Treinta dólares por un papel con catorce ceros."
+          "escena": "c3-e18",
+          "texto": "Ese día valía unos treinta dólares de los de Estados Unidos, según la prensa de entonces. Treinta dólares por un papel con catorce ceros.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c3-e19"
+            },
+            {
+              "palabra": 16,
+              "escena": "c3-e20"
+            }
+          ]
         },
         {
           "id": "f29",
-          "texto": "Y aquí cae la trampa. Más ceros en el papel, menos pan en la bolsa. NO CUADRA."
+          "escena": "c3-e21",
+          "texto": "Y aquí cae la trampa. Más ceros en el papel, menos pan en la bolsa. NO CUADRA.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c3-e22"
+            },
+            {
+              "palabra": 15,
+              "escena": "c3-e23"
+            }
+          ]
         }
       ],
-      "escenas": {},
-      "tarjeta": false
+      "escenas": {
+        "c3-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 3",
+            "t": "Zimbabue, dos mil ocho",
+            "dibujo": "mundo"
+          }
+        },
+        "c3-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "titulo": "SUR DE ÁFRICA",
+            "centro": [
+              30,
+              -13
+            ],
+            "ancho": 40,
+            "puntos": [
+              {
+                "t": "Zimbabue",
+                "lugar": [
+                  29.9,
+                  -19
+                ],
+                "lado": "der",
+                "palabra": "Zimbabue"
+              }
+            ]
+          }
+        },
+        "c3-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "miedo",
+                "brazos": "lleva",
+                "lleva": "libreta"
+              },
+              {
+                "q": "billetes",
+                "pos": 1380,
+                "tam": 1.4,
+                "palabra": "cuenta"
+              }
+            ],
+            "vuelan": {
+              "q": "billete",
+              "de": 1,
+              "palabra": "cabía"
+            },
+            "rotulo": {
+              "t": "LA CUENTA YA NO CABE",
+              "palabra": "pueblo"
+            }
+          }
+        },
+        "c3-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "sorpresa",
+            "t": "Ni en mi libreta cabe",
+            "palabra": "ninguna"
+          }
+        },
+        "c3-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "Fondo Monetario Intl.",
+            "renglones": [
+              [
+                "Dato de",
+                "2008"
+              ],
+              [
+                "Fuente",
+                "FMI",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "Según"
+              },
+              {
+                "palabra": "Fondo"
+              }
+            ],
+            "cara": "listo"
+          }
+        },
+        "c3-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Precios en un año, casi:",
+            "valor": "500.000",
+            "unidad": "millones por ciento",
+            "palabra": "quinientos",
+            "dibujo": "grafica_sube"
+          }
+        },
+        "c3-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "sorpresa",
+            "t": "Casi quinientos mil millones",
+            "palabra": "Casi"
+          }
+        },
+        "c3-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "mostrador": true,
+            "cosas": [
+              {
+                "q": "contador",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "calculadora"
+              },
+              {
+                "q": "etiqueta",
+                "pos": 1300,
+                "sobre": "mostrador",
+                "palabra": "precios"
+              }
+            ],
+            "rotulo": {
+              "t": "LOS ECONOMISTAS ESTIMARON",
+              "palabra": "economistas",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c3-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "calendario",
+                "pos": 520,
+                "hace": "gira"
+              },
+              {
+                "q": "etiqueta",
+                "pos": 1380,
+                "palabra": "duplicaban"
+              }
+            ],
+            "rotulo": {
+              "t": "CADA DÍA, EL DOBLE",
+              "palabra": "duplicaban"
+            }
+          }
+        },
+        "c3-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Un día después",
+            "pasos": [
+              {
+                "dibujo": "billete",
+                "t": "Hoy: cien",
+                "palabra": "hoy"
+              },
+              {
+                "dibujo": "billetes",
+                "t": "Mañana: doscientos",
+                "palabra": "mañana",
+                "color": "rojo"
+              }
+            ]
+          }
+        },
+        "c3-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "joven",
+                "pos": 520,
+                "cara": "sorpresa",
+                "brazos": "susto"
+              },
+              {
+                "q": "autobus",
+                "pos": 1380,
+                "entra": "der"
+              },
+              {
+                "q": "ruleta",
+                "pos": 960,
+                "arriba": true,
+                "tam": 0.6,
+                "palabra": "lotería"
+              }
+            ]
+          }
+        },
+        "c3-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "periodico",
+            "titulo": "El pasaje podía subir",
+            "dibujo": "autobus",
+            "quien": "periodista",
+            "cara": "habla"
+          }
+        },
+        "c3-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "autobus",
+                "pos": 1380
+              },
+              {
+                "q": "joven",
+                "pos": 520,
+                "cara": "sorpresa",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "grafica_sube",
+                "pos": 960,
+                "arriba": true,
+                "tam": 0.7,
+                "palabra": "seguía"
+              }
+            ],
+            "rotulo": {
+              "t": "SENTADO EN SU PUESTO",
+              "palabra": "sentado",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c3-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "COMIDA",
+              "dibujo": "pan",
+              "t": "Faltaba",
+              "color": "rojo",
+              "palabra": "comida",
+              "marca": "equis"
+            },
+            "der": {
+              "titulo": "COMBUSTIBLE",
+              "dibujo": "carro",
+              "t": "Faltaba",
+              "color": "rojo",
+              "palabra": "combustible",
+              "marca": "equis"
+            }
+          }
+        },
+        "c3-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 420,
+                "tam": 0.9
+              },
+              {
+                "q": "imprenta",
+                "pos": 1000
+              },
+              {
+                "q": "billete_ceros",
+                "pos": 1560,
+                "tam": 0.8,
+                "palabra": "grandes",
+                "entra": "der"
+              }
+            ],
+            "vuelan": {
+              "q": "billete",
+              "de": 1,
+              "palabra": "sacando"
+            },
+            "rotulo": {
+              "t": "MÁS Y MÁS GRANDES",
+              "palabra": "seguía"
+            }
+          }
+        },
+        "c3-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Enero",
+            "tachar": 16,
+            "globo": {
+              "t": "16 de enero, 2009",
+              "palabra": "dieciséis"
+            },
+            "cara": "habla"
+          }
+        },
+        "c3-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "billete_ceros",
+                "pos": 1300,
+                "tam": 1.2,
+                "hace": "late"
+              },
+              {
+                "q": "inspector",
+                "pos": 420,
+                "cara": "sorpresa",
+                "entra": "izq",
+                "seg": 0.3
+              }
+            ],
+            "rotulo": {
+              "t": "CIEN BILLONES",
+              "palabra": "billones"
+            }
+          }
+        },
+        "c3-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "100 BILLONES",
+              "dibujo": "billete_ceros",
+              "t": "El billete",
+              "color": "rojo",
+              "palabra": "Cien"
+            },
+            "der": {
+              "titulo": "SON",
+              "dibujo": "fajos",
+              "t": "Cien millones de millones",
+              "color": "verde",
+              "palabra": "millones"
+            }
+          }
+        },
+        "c3-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Ese día valía unos:",
+            "valor": "30",
+            "unidad": "dólares de EE. UU.",
+            "palabra": "treinta",
+            "dibujo": "dolar"
+          }
+        },
+        "c3-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "periodista",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "lleva",
+                "lleva": "periodico"
+              },
+              {
+                "q": "libreta",
+                "pos": 1380,
+                "palabra": "entonces"
+              }
+            ],
+            "rotulo": {
+              "t": "SEGÚN LA PRENSA",
+              "palabra": "prensa"
+            }
+          }
+        },
+        "c3-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "UN PAPEL",
+              "dibujo": "billete_ceros",
+              "t": "Catorce ceros",
+              "color": "rojo",
+              "palabra": "papel"
+            },
+            "der": {
+              "titulo": "SU VALOR",
+              "dibujo": "dolar",
+              "t": "Unos treinta dólares",
+              "color": "verde",
+              "palabra": "Treinta"
+            }
+          }
+        },
+        "c3-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "sospecha",
+            "t": "Aquí cae la trampa",
+            "palabra": "trampa"
+          }
+        },
+        "c3-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "MÁS CEROS",
+              "dibujo": "billete_ceros",
+              "t": "En el papel",
+              "color": "rojo",
+              "palabra": "ceros"
+            },
+            "der": {
+              "titulo": "MENOS PAN",
+              "dibujo": "pan",
+              "t": "En la bolsa",
+              "color": "rojo",
+              "palabra": "menos",
+              "marca": "equis"
+            }
+          }
+        },
+        "c3-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "enojo",
+            "t": "Más ceros, menos pan",
+            "palabra": "NO",
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "CUADRA",
+              "tam": 1.5,
+              "y": 850
+            }
+          }
+        }
+      },
+      "tarjeta": "c3-tarjeta"
     },
     {
       "id": "c4",
@@ -398,41 +2566,637 @@
       "frases": [
         {
           "id": "f30",
-          "texto": "Ahora, ¿quién pagó esa cuenta? No fue el alcalde de un pueblo imaginario. Fueron personas de verdad."
+          "escena": "c4-e01",
+          "texto": "Ahora, ¿quién pagó esa cuenta? No fue el alcalde de un pueblo imaginario. Fueron personas de verdad.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c4-e02"
+            },
+            {
+              "palabra": 13,
+              "escena": "c4-e03"
+            }
+          ]
         },
         {
           "id": "f31",
-          "texto": "Quien tenía ahorros en el banco, en la moneda del país, veía cómo cada mes le alcanzaban para menos."
+          "escena": "c4-e04",
+          "texto": "Quien tenía ahorros en el banco, en la moneda del país, veía cómo cada mes le alcanzaban para menos.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c4-e05"
+            }
+          ]
         },
         {
           "id": "f32",
-          "texto": "Quien cobraba un sueldo fijo recibía su pago y, al llegar a la tienda, ya valía menos que el día anterior."
+          "escena": "c4-e06",
+          "texto": "Quien cobraba un sueldo fijo recibía su pago y, al llegar a la tienda, ya valía menos que el día anterior.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c4-e07"
+            }
+          ]
         },
         {
           "id": "f33",
-          "texto": "Cuando los precios cambian dentro del mismo día, hasta hacer el mercado se vuelve un problema de matemáticas. Cada vez que sacas la cuenta, ya cambió el precio."
+          "escena": "c4-e08",
+          "texto": "Cuando los precios cambian dentro del mismo día, hasta hacer el mercado se vuelve un problema de matemáticas. Cada vez que sacas la cuenta, ya cambió el precio.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c4-e09"
+            },
+            {
+              "palabra": 18,
+              "escena": "c4-e10"
+            }
+          ]
         },
         {
           "id": "f34",
-          "texto": "Por eso esta historia no es para burlarse del billete. Es para entender lo que vivió la gente, familia por familia, día por día."
+          "escena": "c4-e11",
+          "texto": "Por eso esta historia no es para burlarse del billete. Es para entender lo que vivió la gente, familia por familia, día por día.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c4-e12"
+            },
+            {
+              "palabra": 18,
+              "escena": "c4-e13"
+            }
+          ]
         },
         {
           "id": "f35",
+          "escena": "c4-e14",
           "texto": "¿Mito o realidad? «Si imprimen más billetes, hay más riqueza para todos».",
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f36",
-          "texto": "Mito. En el pueblo de los diez panes ya lo viste: el doble de billetes y los mismos panes. La riqueza son las cosas que se hacen y se pueden comprar, no el papel con ceros."
+          "escena": "c4-e15",
+          "texto": "Mito. En el pueblo de los diez panes ya lo viste: el doble de billetes y los mismos panes. La riqueza son las cosas que se hacen y se pueden comprar, no el papel con ceros.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c4-e16"
+            },
+            {
+              "palabra": 19,
+              "escena": "c4-e17"
+            },
+            {
+              "palabra": 31,
+              "escena": "c4-e18"
+            }
+          ]
         },
         {
           "id": "f37",
-          "texto": "Con una aclaración justa: una economía que crece necesita más billetes con el tiempo, porque hay más cosas para comprar. El problema aparece cuando los billetes crecen mucho más rápido que el pan."
+          "escena": "c4-e19",
+          "texto": "Con una aclaración justa: una economía que crece necesita más billetes con el tiempo, porque hay más cosas para comprar. El problema aparece cuando los billetes crecen mucho más rápido que el pan.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c4-e20"
+            },
+            {
+              "palabra": 20,
+              "escena": "c4-e21"
+            },
+            {
+              "palabra": 26,
+              "escena": "c4-e22"
+            }
+          ]
         }
       ],
-      "escenas": {},
-      "tarjeta": false
+      "escenas": {
+        "c4-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 4",
+            "t": "Quién pagó la cuenta",
+            "dibujo": "alcancia"
+          }
+        },
+        "c4-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "lleva": "lupa",
+                "cara": "sospecha"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1400,
+                "palabra": "cuenta",
+                "hace": "flota"
+              }
+            ],
+            "rotulo": {
+              "t": "¿QUIÉN PAGÓ?",
+              "palabra": "quién"
+            }
+          }
+        },
+        "c4-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 560,
+                "cara": "neutral"
+              },
+              {
+                "q": "equis",
+                "pos": 1300,
+                "palabra": "fue",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "UN PUEBLO IMAGINARIO",
+              "palabra": "pueblo"
+            }
+          }
+        },
+        "c4-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 24,
+            "desde": 4,
+            "rotulo": {
+              "t": "PERSONAS DE VERDAD",
+              "palabra": "personas"
+            }
+          }
+        },
+        "c4-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 420,
+                "cara": "neutral",
+                "brazos": "lleva",
+                "lleva": "alcancia"
+              },
+              {
+                "q": "banco",
+                "pos": 960,
+                "palabra": "banco",
+                "tam": 0.9
+              },
+              {
+                "q": "billete",
+                "pos": 1500,
+                "palabra": "moneda",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "SUS AHORROS",
+              "palabra": "ahorros"
+            }
+          }
+        },
+        "c4-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "ANTES",
+              "dibujo": "panes",
+              "t": "Alcanzaba para más",
+              "seg": 0.3
+            },
+            "der": {
+              "titulo": "CADA MES",
+              "dibujo": "pan",
+              "t": "Alcanza para menos",
+              "marca": "equis",
+              "palabra": "menos",
+              "color": "rojo"
+            }
+          }
+        },
+        "c4-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "empleado",
+                "pos": 520,
+                "cara": "neutral",
+                "brazos": "lleva",
+                "lleva": "billete"
+              },
+              {
+                "q": "calendario",
+                "pos": 1350,
+                "palabra": "fijo",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "SUELDO FIJO",
+              "palabra": "sueldo"
+            }
+          }
+        },
+        "c4-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "cosas": [
+              {
+                "q": "empleado",
+                "pos": 520,
+                "cara": "triste"
+              },
+              {
+                "q": "panes",
+                "pos": 1350,
+                "palabra": "tienda",
+                "tam": 0.9
+              }
+            ],
+            "globo": {
+              "t": "¡Ya vale menos!",
+              "de": 0,
+              "palabra": "valía"
+            }
+          }
+        },
+        "c4-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "cosas": [
+              {
+                "q": "tendero",
+                "pos": 1350,
+                "cara": "sorpresa",
+                "mira": "izq"
+              },
+              {
+                "q": "reloj",
+                "pos": 520,
+                "palabra": "día",
+                "hace": "gira"
+              }
+            ],
+            "rotulo": {
+              "t": "PRECIOS DEL MISMO DÍA",
+              "palabra": "precios",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c4-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "miedo",
+                "brazos": "piensa"
+              },
+              {
+                "q": "calculadora",
+                "pos": 1350,
+                "palabra": "matemáticas",
+                "tam": 1.1,
+                "hace": "late"
+              }
+            ],
+            "globo": {
+              "t": "¿Cuánto es?",
+              "de": 0,
+              "palabra": "problema"
+            }
+          }
+        },
+        "c4-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "La cuenta",
+            "quien": "senora",
+            "cara": "sorpresa",
+            "renglones": [
+              [
+                "Pan",
+                "?"
+              ],
+              [
+                "Precio nuevo",
+                "?",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "sacas"
+              },
+              {
+                "palabra": "cambió"
+              }
+            ]
+          }
+        },
+        "c4-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "billete",
+                "pos": 520,
+                "tam": 1.1,
+                "hace": "tiembla"
+              },
+              {
+                "q": "equis",
+                "pos": 1300,
+                "palabra": "burlarse"
+              }
+            ],
+            "rotulo": {
+              "t": "SIN BURLAS",
+              "palabra": "historia"
+            }
+          }
+        },
+        "c4-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "triste"
+              },
+              {
+                "q": "joven",
+                "pos": 1300,
+                "cara": "triste",
+                "seg": 0.4
+              }
+            ],
+            "rotulo": {
+              "t": "LO QUE VIVIÓ LA GENTE",
+              "palabra": "entender"
+            }
+          }
+        },
+        "c4-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "casa",
+            "n": 18,
+            "desde": 3,
+            "rotulo": {
+              "t": "FAMILIA POR FAMILIA",
+              "palabra": "familia"
+            }
+          }
+        },
+        "c4-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "¿Mito o realidad?",
+            "t": "Si imprimen más billetes, hay más riqueza para todos",
+            "opciones": [
+              "Mito",
+              "Realidad"
+            ],
+            "correcta": 0,
+            "respuesta": {
+              "seg": 7.16
+            },
+            "cuenta": true,
+            "cara": "sospecha",
+            "dibujo": "imprenta"
+          }
+        },
+        "c4-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "cosas": [
+              {
+                "q": "tendero",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "panes",
+                "pos": 1350,
+                "palabra": "panes",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "MITO",
+              "seg": 0.1,
+              "pos": "abajo"
+            }
+          }
+        },
+        "c4-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "BILLETES",
+              "dibujo": "billetes",
+              "t": "El doble",
+              "palabra": "doble"
+            },
+            "der": {
+              "titulo": "PANES",
+              "dibujo": "panes",
+              "t": "Los mismos de siempre",
+              "palabra": "mismos"
+            }
+          }
+        },
+        "c4-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "fabrica",
+            "cosas": [
+              {
+                "q": "obrero",
+                "pos": 520,
+                "cara": "listo"
+              },
+              {
+                "q": "panes",
+                "pos": 1350,
+                "palabra": "cosas",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "LA RIQUEZA SE HACE",
+              "palabra": "riqueza"
+            }
+          }
+        },
+        "c4-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "billete_ceros",
+                "pos": 960,
+                "tam": 1.2
+              },
+              {
+                "q": "equis",
+                "pos": 960,
+                "palabra": "papel",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "PAPEL CON CEROS",
+              "palabra": "ceros"
+            }
+          }
+        },
+        "c4-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "abre"
+              },
+              {
+                "q": "grafica_sube",
+                "pos": 1350,
+                "palabra": "crece",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "UNA ACLARACIÓN JUSTA",
+              "seg": 0.1
+            }
+          }
+        },
+        "c4-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Una economía que crece",
+            "pasos": [
+              {
+                "dibujo": "billetes",
+                "t": "Más billetes",
+                "palabra": "billetes"
+              },
+              {
+                "dibujo": "panes",
+                "t": "Más cosas",
+                "palabra": "cosas"
+              }
+            ]
+          }
+        },
+        "c4-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "billetes",
+                "pos": 520,
+                "tam": 1.2,
+                "hace": "late"
+              },
+              {
+                "q": "pan",
+                "pos": 1350,
+                "tam": 0.7,
+                "seg": 0.8
+              }
+            ],
+            "vuelan": "billete",
+            "rotulo": {
+              "t": "EL PROBLEMA",
+              "palabra": "problema"
+            }
+          }
+        },
+        "c4-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "BILLETES",
+              "dibujo": "grafica_sube",
+              "t": "Crecen muy rápido",
+              "palabra": "rápido",
+              "color": "rojo"
+            },
+            "der": {
+              "titulo": "PAN",
+              "dibujo": "pan",
+              "t": "No alcanza a crecer igual",
+              "palabra": "pan"
+            }
+          }
+        }
+      },
+      "tarjeta": "c4-tarjeta"
     },
     {
       "id": "c5",
@@ -440,49 +3204,732 @@
       "frases": [
         {
           "id": "f38",
-          "texto": "Entre octubre y noviembre de dos mil ocho, la moneda del país casi había desaparecido de la calle, según el Fondo Monetario Internacional. La gente empezaba a pagar con otras monedas."
+          "escena": "c5-e01",
+          "texto": "Entre octubre y noviembre de dos mil ocho, la moneda del país casi había desaparecido de la calle, según el Fondo Monetario Internacional. La gente empezaba a pagar con otras monedas.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c5-e02"
+            },
+            {
+              "palabra": 18,
+              "escena": "c5-e03"
+            },
+            {
+              "palabra": 23,
+              "escena": "c5-e04"
+            }
+          ]
         },
         {
           "id": "f39",
-          "texto": "En enero de dos mil nueve se permitió usar monedas extranjeras, como el dólar de Estados Unidos y el rand de Sudáfrica."
+          "escena": "c5-e05",
+          "texto": "En enero de dos mil nueve se permitió usar monedas extranjeras, como el dólar de Estados Unidos y el rand de Sudáfrica.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c5-e06"
+            }
+          ]
         },
         {
           "id": "f40",
-          "texto": "Y el doce de abril de dos mil nueve se anunció que el dólar zimbabuense quedaba suspendido por lo menos un año. Esa moneda quedó atrás."
+          "escena": "c5-e07",
+          "texto": "Y el doce de abril de dos mil nueve se anunció que el dólar zimbabuense quedaba suspendido por lo menos un año. Esa moneda quedó atrás.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c5-e08"
+            },
+            {
+              "palabra": 17,
+              "escena": "c5-e09"
+            }
+          ]
         },
         {
           "id": "f41",
-          "texto": "Pero seguía una pregunta: ¿qué hacer con las cuentas en esa moneda y con los billetes guardados en las casas? La respuesta llegó seis años después, en dos mil quince."
+          "escena": "c5-e10",
+          "texto": "Pero seguía una pregunta: ¿qué hacer con las cuentas en esa moneda y con los billetes guardados en las casas? La respuesta llegó seis años después, en dos mil quince.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c5-e11"
+            },
+            {
+              "palabra": 20,
+              "escena": "c5-e12"
+            }
+          ]
         },
         {
           "id": "f42",
-          "texto": "En junio de ese año, el banco central abrió el cambio. Por cada dólar de Estados Unidos pedía doscientos cincuenta billones de dólares zimbabuenses."
+          "escena": "c5-e13",
+          "texto": "En junio de ese año, el banco central abrió el cambio. Por cada dólar de Estados Unidos pedía doscientos cincuenta billones de dólares zimbabuenses.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c5-e14"
+            },
+            {
+              "palabra": 18,
+              "escena": "c5-e15"
+            }
+          ]
         },
         {
           "id": "f43",
+          "escena": "c5-e16",
           "texto": "Entonces, ¿cuánto pagaron por el billete de cien billones, el más grande de todos?",
           "interaccion": "revela-cifra",
           "pausa_despues": 2.5
         },
         {
           "id": "f44",
-          "texto": "Cuarenta centavos de dólar. No cuarenta dólares: cuarenta centavos. Ese es el segundo NO CUADRA, el grande: catorce ceros, y ni un dólar."
+          "escena": "c5-e17",
+          "texto": "Cuarenta centavos de dólar. No cuarenta dólares: cuarenta centavos. Ese es el segundo NO CUADRA, el grande: catorce ceros, y ni un dólar.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c5-e18"
+            }
+          ]
         },
         {
           "id": "f45",
-          "texto": "Las cuentas de banco abiertas antes de marzo de dos mil nueve recibieron cinco dólares por un saldo de hasta ciento setenta y cinco mil billones."
+          "escena": "c5-e19",
+          "texto": "Las cuentas de banco abiertas antes de marzo de dos mil nueve recibieron cinco dólares por un saldo de hasta ciento setenta y cinco mil billones.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c5-e20"
+            }
+          ]
         },
         {
           "id": "f46",
-          "texto": "Así se responde la pregunta del principio. Imprimir plata para todos no nos hace ricos, porque la riqueza no sale de la imprenta: sale del pan, del trabajo y de lo que se produce. Eso lo sabe hasta el panadero del pueblo."
+          "escena": "c5-e21",
+          "texto": "Así se responde la pregunta del principio. Imprimir plata para todos no nos hace ricos, porque la riqueza no sale de la imprenta: sale del pan, del trabajo y de lo que se produce. Eso lo sabe hasta el panadero del pueblo.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c5-e22"
+            },
+            {
+              "palabra": 15,
+              "escena": "c5-e23"
+            },
+            {
+              "palabra": 23,
+              "escena": "c5-e24"
+            },
+            {
+              "palabra": 34,
+              "escena": "c5-e25"
+            }
+          ]
         },
         {
           "id": "f47",
-          "texto": "Y detrás de esos números hay gente que ahorró toda una vida. Merece respeto, no chiste."
+          "escena": "c5-e26",
+          "texto": "Y detrás de esos números hay gente que ahorró toda una vida. Merece respeto, no chiste.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c5-e27"
+            }
+          ]
         }
       ],
-      "escenas": {},
-      "tarjeta": false
+      "escenas": {
+        "c5-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 5",
+            "t": "Cómo terminó",
+            "dibujo": "billete_ceros"
+          }
+        },
+        "c5-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Noviembre",
+            "cara": "habla",
+            "globo": {
+              "t": "Año 2008",
+              "palabra": "ocho"
+            }
+          }
+        },
+        "c5-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "billete",
+                "pos": 520,
+                "tam": 1.1,
+                "hasta": "desaparecido"
+              },
+              {
+                "q": "senora",
+                "pos": 1300,
+                "cara": "sospecha",
+                "mira": "izq",
+                "seg": 0.4
+              }
+            ],
+            "rotulo": {
+              "t": "CASI DESAPARECIÓ",
+              "palabra": "casi"
+            }
+          }
+        },
+        "c5-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "lleva",
+                "lleva": "documento"
+              },
+              {
+                "q": "edificio",
+                "pos": 1350,
+                "palabra": "Fondo",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "FONDO MONETARIO",
+              "palabra": "Monetario"
+            }
+          }
+        },
+        "c5-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "listo"
+              },
+              {
+                "q": "tendero",
+                "pos": 1400,
+                "cara": "neutral",
+                "seg": 0.4,
+                "mira": "izq"
+              },
+              {
+                "q": "monedas",
+                "pos": 960,
+                "palabra": "monedas",
+                "tam": 0.8,
+                "hace": "flota"
+              }
+            ],
+            "rotulo": {
+              "t": "OTRAS MONEDAS",
+              "palabra": "otras"
+            }
+          }
+        },
+        "c5-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "periodico",
+            "titulo": "Monedas extranjeras",
+            "dibujo": "monedas",
+            "cara": "habla",
+            "globo": {
+              "t": "Enero 2009",
+              "palabra": "enero"
+            }
+          }
+        },
+        "c5-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "dolar",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "moneda",
+                "pos": 1350,
+                "palabra": "rand",
+                "tam": 1.1,
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "DÓLAR Y RAND",
+              "palabra": "dólar"
+            }
+          }
+        },
+        "c5-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Abril",
+            "cara": "habla",
+            "globo": {
+              "t": "12 de abril",
+              "palabra": "doce"
+            }
+          }
+        },
+        "c5-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "billete_ceros",
+                "pos": 620,
+                "tam": 1.2
+              },
+              {
+                "q": "candado",
+                "pos": 1450,
+                "palabra": "suspendido",
+                "entra": "cae"
+              }
+            ],
+            "rotulo": {
+              "t": "EL DÓLAR ZIMBABUENSE",
+              "palabra": "zimbabuense",
+              "pos": "arriba"
+            }
+          }
+        },
+        "c5-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "calendario",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "billete_ceros",
+                "pos": 1350,
+                "palabra": "moneda",
+                "tam": 0.9,
+                "hasta": "atrás"
+              }
+            ],
+            "rotulo": {
+              "t": "AL MENOS UN AÑO",
+              "palabra": "menos"
+            }
+          }
+        },
+        "c5-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "lleva",
+                "lleva": "alcancia"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "pregunta",
+                "hace": "flota"
+              }
+            ],
+            "globo": {
+              "t": "¿Y mis cuentas?",
+              "de": 0,
+              "palabra": "cuentas"
+            }
+          }
+        },
+        "c5-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "billetes",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "casa",
+                "pos": 1350,
+                "palabra": "casas",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "BILLETES GUARDADOS",
+              "palabra": "guardados"
+            }
+          }
+        },
+        "c5-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "linea",
+            "titulo": "Hasta el cambio",
+            "puntos": [
+              {
+                "fecha": "2009",
+                "t": "Moneda suspendida",
+                "dibujo": "candado",
+                "palabra": "respuesta"
+              },
+              {
+                "fecha": "2015",
+                "t": "Llega la respuesta",
+                "dibujo": "banco",
+                "palabra": "seis"
+              }
+            ]
+          }
+        },
+        "c5-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "calendario",
+                "pos": 480,
+                "tam": 0.9
+              },
+              {
+                "q": "banco",
+                "pos": 1400,
+                "palabra": "banco",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "JUNIO DE 2015",
+              "palabra": "junio"
+            }
+          }
+        },
+        "c5-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "dolar",
+                "pos": 960,
+                "tam": 1.3,
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "POR CADA DÓLAR",
+              "seg": 0.1
+            }
+          }
+        },
+        "c5-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Por cada dólar de EE. UU.:",
+            "valor": "250",
+            "unidad": "billones de dólares zimbabuenses",
+            "palabra": "doscientos",
+            "dibujo": "billetes",
+            "hace": "late"
+          }
+        },
+        "c5-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Adivina",
+            "t": "¿Cuánto pagaron por el billete de 100 billones?",
+            "cuenta": true,
+            "dibujo": "billete_ceros"
+          }
+        },
+        "c5-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "valor": "40",
+            "unidad": "centavos de dólar",
+            "palabra": "Cuarenta",
+            "dibujo": "monedas",
+            "hace": "late",
+            "nota": "No dólares: centavos"
+          }
+        },
+        "c5-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "billete_ceros",
+                "pos": 960,
+                "tam": 1.3,
+                "hace": "tiembla"
+              }
+            ],
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "CUADRA",
+              "tam": 1.6,
+              "y": 850
+            },
+            "rotulo": {
+              "t": "CATORCE CEROS",
+              "palabra": "catorce",
+              "pos": "arriba"
+            }
+          }
+        },
+        "c5-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "neutral",
+                "brazos": "lleva",
+                "lleva": "alcancia"
+              },
+              {
+                "q": "calendario",
+                "pos": 1350,
+                "palabra": "marzo",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "ANTES DE MARZO 2009",
+              "palabra": "antes"
+            }
+          }
+        },
+        "c5-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "Cuentas viejas",
+            "quien": "senora",
+            "cara": "sorpresa",
+            "renglones": [
+              [
+                "Reciben",
+                "5 dólares"
+              ],
+              [
+                "Saldo",
+                "hasta 175 mil billones",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "cinco"
+              },
+              {
+                "palabra": "saldo"
+              }
+            ]
+          }
+        },
+        "c5-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "pregunta",
+                "hace": "flota"
+              }
+            ],
+            "rotulo": {
+              "t": "LA PREGUNTA DEL PRINCIPIO",
+              "palabra": "principio"
+            }
+          }
+        },
+        "c5-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "billetes",
+                "pos": 520,
+                "tam": 1.2,
+                "hace": "late"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "no",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "NO NOS HACE RICOS",
+              "palabra": "ricos"
+            }
+          }
+        },
+        "c5-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "imprenta",
+                "pos": 520,
+                "tam": 1.1
+              },
+              {
+                "q": "equis",
+                "pos": 520,
+                "palabra": "imprenta",
+                "tam": 1
+              }
+            ],
+            "rotulo": {
+              "t": "NO SALE DE AQUÍ",
+              "palabra": "riqueza"
+            }
+          }
+        },
+        "c5-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "La riqueza sale de",
+            "cara": "habla",
+            "pasos": [
+              {
+                "dibujo": "pan",
+                "t": "El pan",
+                "palabra": "pan"
+              },
+              {
+                "dibujo": "fabrica",
+                "t": "El trabajo",
+                "palabra": "trabajo"
+              },
+              {
+                "dibujo": "cajas",
+                "t": "Lo que se produce",
+                "palabra": "produce"
+              }
+            ]
+          }
+        },
+        "c5-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "cosas": [
+              {
+                "q": "tendero",
+                "pos": 960,
+                "cara": "risa",
+                "brazos": "abre"
+              },
+              {
+                "q": "panes",
+                "pos": 1500,
+                "palabra": "pueblo",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "EL PANADERO LO SABE",
+              "palabra": "panadero",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c5-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 24,
+            "desde": 4,
+            "rotulo": {
+              "t": "UNA VIDA DE AHORRO",
+              "palabra": "ahorró"
+            }
+          }
+        },
+        "c5-e27": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "senora",
+            "cara": "triste",
+            "t": "Merece respeto, no chiste",
+            "palabra": "respeto"
+          }
+        }
+      },
+      "tarjeta": "c5-tarjeta"
     },
     {
       "id": "c6",
@@ -490,43 +3937,485 @@
       "frases": [
         {
           "id": "f48",
+          "escena": "c6-e01",
           "texto": "Para cerrar, tres señales que el Inspector anota en su libreta cuando mira una historia de billetes."
         },
         {
           "id": "f49",
-          "texto": "Primera señal: el billete tiene más ceros, pero con él se compra lo mismo o menos. Los ceros del papel no son el pan."
+          "escena": "c6-e02",
+          "texto": "Primera señal: el billete tiene más ceros, pero con él se compra lo mismo o menos. Los ceros del papel no son el pan.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c6-e03"
+            },
+            {
+              "palabra": 16,
+              "escena": "c6-e04"
+            }
+          ]
         },
         {
           "id": "f50",
-          "texto": "Segunda señal: los precios cambian varias veces en el mismo día, y nadie se atreve a poner un letrero fijo."
+          "escena": "c6-e05",
+          "texto": "Segunda señal: los precios cambian varias veces en el mismo día, y nadie se atreve a poner un letrero fijo.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c6-e06"
+            }
+          ]
         },
         {
           "id": "f51",
-          "texto": "Tercera señal: la gente deja de querer ese billete, y los negocios prefieren cobrar con otra cosa."
+          "escena": "c6-e07",
+          "texto": "Tercera señal: la gente deja de querer ese billete, y los negocios prefieren cobrar con otra cosa.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c6-e08"
+            }
+          ]
         },
         {
           "id": "f52",
+          "escena": "c6-e09",
           "texto": "Repasa conmigo, en cadena: más billetes, los mismos panes, precios que suben, billetes con más ceros, ceros borrados y, al final, una moneda que se queda atrás.",
+          "cortes": [
+            {
+              "palabra": 4,
+              "escena": "c6-e10"
+            },
+            {
+              "palabra": 21,
+              "escena": "c6-e11"
+            }
+          ],
           "interaccion": "repaso",
           "pausa_despues": 2
         },
         {
           "id": "f53",
-          "texto": "Y una aclaración: el Inspector no te dice qué hacer con tu plata. Solo te enseña la cuenta de los panes."
+          "escena": "c6-e12",
+          "texto": "Y una aclaración: el Inspector no te dice qué hacer con tu plata. Solo te enseña la cuenta de los panes.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c6-e13"
+            }
+          ]
         },
         {
           "id": "f54",
+          "escena": "c6-e14",
           "texto": "Ahora te toca a ti. Si pudieras poner un letrero en la panadería del pueblo de los diez panes para que todos entiendan la cuenta, ¿qué diría? Cuéntalo en los comentarios.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c6-e15"
+            }
+          ],
           "interaccion": "comentar",
           "pausa_despues": 3
         },
         {
           "id": "f55",
+          "escena": "c6-e16",
           "texto": "Y suscríbete a El Inspector Billete. Hasta la próxima cuenta."
         }
       ],
-      "escenas": {},
-      "tarjeta": false
+      "escenas": {
+        "c6-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 6",
+            "t": "Cómo se reconoce",
+            "dibujo": "libreta"
+          }
+        },
+        "c6-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 420,
+                "lleva": "lupa",
+                "cara": "listo"
+              },
+              {
+                "q": "libreta",
+                "pos": 1000,
+                "palabra": "libreta",
+                "tam": 1.1
+              },
+              {
+                "q": "billetes",
+                "pos": 1560,
+                "palabra": "billetes",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "TRES SEÑALES",
+              "palabra": "tres"
+            }
+          }
+        },
+        "c6-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "billete_ceros",
+                "pos": 960,
+                "tam": 1.2,
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "SEÑAL 1: MÁS CEROS",
+              "seg": 0.1
+            }
+          }
+        },
+        "c6-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "MÁS CEROS",
+              "dibujo": "billete_ceros",
+              "t": "Mucho más papel",
+              "seg": 0.1
+            },
+            "der": {
+              "titulo": "LO MISMO",
+              "dibujo": "pan",
+              "t": "Compra igual o menos",
+              "marca": "equis",
+              "palabra": "menos",
+              "color": "rojo"
+            }
+          }
+        },
+        "c6-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "billete",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "equis",
+                "pos": 960,
+                "palabra": "no"
+              },
+              {
+                "q": "pan",
+                "pos": 1400,
+                "palabra": "pan",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "CEROS NO SON PAN",
+              "palabra": "ceros"
+            }
+          }
+        },
+        "c6-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "etiqueta",
+            "n": 24,
+            "desde": 3,
+            "rotulo": {
+              "t": "SEÑAL 2: PRECIOS CAMBIAN",
+              "seg": 0.1
+            }
+          }
+        },
+        "c6-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "letrero": "¿PRECIO?",
+            "cosas": [
+              {
+                "q": "tendero",
+                "pos": 560,
+                "cara": "miedo"
+              },
+              {
+                "q": "pan",
+                "pos": 1400,
+                "palabra": "letrero",
+                "tam": 1.1
+              }
+            ],
+            "globo": {
+              "t": "¿Cuánto cobro?",
+              "de": 0,
+              "palabra": "atreve"
+            }
+          }
+        },
+        "c6-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "sospecha",
+                "mira": "der"
+              },
+              {
+                "q": "billete",
+                "pos": 1350,
+                "palabra": "billete",
+                "tam": 1.1
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "querer",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "SEÑAL 3: LO RECHAZAN",
+              "seg": 0.1
+            }
+          }
+        },
+        "c6-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "ANTES",
+              "dibujo": "billete",
+              "t": "Cobraban con él",
+              "seg": 0.2
+            },
+            "der": {
+              "titulo": "AHORA",
+              "dibujo": "monedas",
+              "t": "Prefieren otra cosa",
+              "marca": "chulo",
+              "palabra": "prefieren"
+            }
+          }
+        },
+        "c6-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 620,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "libreta",
+                "pos": 1300,
+                "palabra": "cadena",
+                "tam": 1.2
+              }
+            ],
+            "globo": {
+              "t": "¡Repasemos!",
+              "de": 0,
+              "palabra": "conmigo",
+              "lado": "der"
+            }
+          }
+        },
+        "c6-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Repaso",
+            "numeros": true,
+            "pasos": [
+              {
+                "dibujo": "billetes",
+                "t": "Más billetes",
+                "palabra": "billetes"
+              },
+              {
+                "dibujo": "panes",
+                "t": "Los mismos panes",
+                "palabra": "panes"
+              },
+              {
+                "dibujo": "grafica_sube",
+                "t": "Precios que suben",
+                "palabra": "suben"
+              },
+              {
+                "dibujo": "billete_ceros",
+                "t": "Más ceros",
+                "palabra": "ceros"
+              },
+              {
+                "dibujo": "tijeras",
+                "t": "Ceros borrados",
+                "palabra": "borrados"
+              }
+            ]
+          }
+        },
+        "c6-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "noche",
+            "cosas": [
+              {
+                "q": "billete_ceros",
+                "pos": 520,
+                "tam": 1.1
+              },
+              {
+                "q": "moneda",
+                "pos": 1350,
+                "palabra": "moneda",
+                "entra": "der"
+              }
+            ],
+            "rotulo": {
+              "t": "UNA MONEDA QUEDA ATRÁS",
+              "palabra": "moneda"
+            }
+          }
+        },
+        "c6-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "habla",
+            "brazos": "abre",
+            "t": "Aclaración: esto no es consejo",
+            "palabra": "aclaración"
+          }
+        },
+        "c6-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "cosas": [
+              {
+                "q": "libreta",
+                "pos": 520,
+                "tam": 1.3
+              },
+              {
+                "q": "panes",
+                "pos": 1350,
+                "palabra": "panes",
+                "tam": 0.9
+              },
+              {
+                "q": "calculadora",
+                "pos": 960,
+                "palabra": "cuenta",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "SOLO LA CUENTA",
+              "palabra": "enseña",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c6-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "letrero": "PANADERÍA",
+            "cosas": [
+              {
+                "q": "tendero",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "muchacha",
+                "pos": 1400,
+                "cara": "listo",
+                "seg": 0.4,
+                "mira": "izq"
+              }
+            ],
+            "globo": {
+              "t": "¡Ahora tú!",
+              "de": 0,
+              "palabra": "ti"
+            }
+          }
+        },
+        "c6-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Te toca a ti",
+            "t": "¿Qué letrero pondrías en la panadería?",
+            "cuenta": true,
+            "dibujo": "panes",
+            "cara": "habla"
+          }
+        },
+        "c6-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "noche",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 620,
+                "cara": "listo",
+                "brazos": "saluda"
+              },
+              {
+                "q": "libreta",
+                "pos": 1380,
+                "palabra": "Inspector"
+              }
+            ],
+            "rotulo": {
+              "t": "SUSCRÍBETE",
+              "palabra": "suscríbete",
+              "color": "rojo"
+            }
+          }
+        }
+      },
+      "tarjeta": "c6-tarjeta"
     }
   ]
 }
