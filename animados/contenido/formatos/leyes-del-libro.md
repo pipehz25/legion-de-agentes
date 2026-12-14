@@ -8,11 +8,11 @@ palabras: 1650-1800
 caracteres_max: 10500    # total de `texto`; con AI33, unos 11.800 créditos (1,12 por carácter); con ElevenLabs Flash directo, unos 5.250
 voz_velocidad: 0.95      # grave y pausada; se ajusta al medir la voz elegida (§6)
 pausa: 0.35              # y pausa_capitulo: 2,5; 0,6 s antes y después de cada cita
-voz: por elegir          # grave, pausada, de hombre y que no use otro canal (§6). Sin voz elegida no se genera nada. No es Jose, aunque sea la de narrador.local.json de esta PC: Jose es la del canal de historia
+voz: elevenlabs hyNQoer8UTzqD00Z2eMq   # «Alcar - Deep, Documentary» (biblioteca de ElevenLabs, latinoamericana, grave), elegida por Santiago el 2026-12-14 entre 3 muestras; modelo eleven_flash_v2_5. Solo para este canal
 musica: historia-intriga # provisional; propuesta: una pista propia, «biblioteca» (§6)
 nicho: libros            # propuesto, todavía no está en nichos.json; mientras tanto mandan los límites de §3 («Línea roja») más los de historia y dinero
 tema_visual: archivo     # con paleta propia (§5); propuesta: un tema nuevo, `grabado`
-canal: por elegir        # §7: Leyes Subrayadas (recomendado), Tinta y Estrategia o Capítulo y Regla
+canal: Leyes Subrayadas   # elegido por Santiago el 2026-12-14
 referencias:
   - https://youtu.be/XQ3-QnbMm9k · 189.994 vistas · 2.980 suscriptores · 2026-12-05
 creado: 2026-12-13 por santiago
@@ -266,3 +266,4 @@ Para 12 o 13 min. La tarjeta de cada capítulo dice «Ley 3» y el título es la
 |---|---|---|---|
 | 2026-12-13 | santiago | «necesito que hagamos videos de esta manera por favor, crear un canal de enseñanza y estrategias según libros famosos de superación y estrategias» | Cabecera (`canal`, `nicho`), §1 (el formato y el banco de autores), §7 (nombre y descripción del canal) |
 | 2026-12-13 | orquestador de /encargo | Cada ley sale de verdad del libro, con su capítulo o aforismo en fuentes; primero los libros de dominio público; de los que tienen derechos, solo las ideas con nuestras palabras, citas muy cortas y nunca el texto ni la portada; cada ley con un ejemplo de hoy (Colombia y Latinoamérica) y un cierre práctico; sin consejos médicos, de psicología clínica ni financieros; la manipulación, solo como defensa; voz grave y pausada; proponer nombre, descripción y estilo | §1 (regla de la casa), §3 (tiempos de cada ley y línea roja), §5, §6, §7 |
+| 2026-12-14 | santiago | «la voz 3» (de las 3 muestras); nombre del canal: Leyes Subrayadas; primer video: «Cómo ganar amigos e influir sobre las personas» | Cabecera (`voz`: Alcar hyNQoer8UTzqD00Z2eMq; `canal`); tema en-carnegie-ganar-amigos |
