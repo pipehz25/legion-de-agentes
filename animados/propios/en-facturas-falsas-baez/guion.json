@@ -253,28 +253,330 @@
       "frases": [
         {
           "id": "f1",
-          "texto": "Una factura por una obra que nunca existió. Y, detrás de papeles así, casi cincuenta y cinco millones de dólares que salieron de un país."
+          "escena": "c0-e01",
+          "texto": "Una factura por una obra que nunca existió. Y, detrás de papeles así, casi cincuenta y cinco millones de dólares que salieron de un país.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c0-e02"
+            }
+          ]
         },
         {
           "id": "f2",
-          "texto": "Una obra se ve. Una factura no: es un papel que dice lo que alguien quiere que diga."
+          "escena": "c0-e03",
+          "texto": "Una obra se ve. Una factura no: es un papel que dice lo que alguien quiere que diga.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c0-e04"
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "Entonces, si el papel dice que se hizo una obra y en el terreno no hay nada, alguien está pagando por aire. No cuadra."
+          "escena": "c0-e05",
+          "texto": "Entonces, si el papel dice que se hizo una obra y en el terreno no hay nada, alguien está pagando por aire. No cuadra.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c0-e06"
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "Pasó en Argentina, entre dos mil diez y dos mil trece, y la justicia condenó por lavado a Lázaro Báez y a otros."
+          "escena": "c0-e07",
+          "texto": "Pasó en Argentina, entre dos mil diez y dos mil trece, y la justicia condenó por lavado a Lázaro Báez y a otros.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c0-e08"
+            }
+          ]
         },
         {
           "id": "f5",
+          "escena": "c0-e09",
           "texto": "Al final sabrás qué mirar en una factura. Antes, una pregunta: ¿cómo saca millones de un país un papel por un trabajo que no se hizo, y qué hizo que lo descubrieran?",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c0-e10"
+            },
+            {
+              "palabra": 26,
+              "escena": "c0-e11"
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c0-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "factura",
+                "pos": 520
+              },
+              {
+                "q": "grua",
+                "pos": 1350,
+                "palabra": "obra"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "existió"
+              }
+            ],
+            "rotulo": {
+              "t": "OBRA QUE NUNCA EXISTIÓ",
+              "palabra": "nunca"
+            }
+          }
+        },
+        "c0-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Casi",
+            "valor": "55",
+            "unidad": "millones de dólares",
+            "palabra": "cincuenta",
+            "dibujo": "fajos",
+            "vuelan": "billete"
+          }
+        },
+        "c0-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "UNA OBRA",
+              "dibujo": "grua",
+              "t": "Se ve",
+              "color": "verde",
+              "palabra": "obra",
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "UNA FACTURA",
+              "dibujo": "factura",
+              "t": "Solo es un papel",
+              "color": "rojo",
+              "palabra": "factura"
+            }
+          }
+        },
+        "c0-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "lleva",
+                "lleva": "factura"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "quiere"
+              }
+            ],
+            "rotulo": {
+              "t": "PAPEL NO ES OBRA",
+              "palabra": "dice"
+            }
+          }
+        },
+        "c0-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "factura",
+                "pos": 520
+              },
+              {
+                "q": "grua",
+                "pos": 1350,
+                "palabra": "obra"
+              }
+            ],
+            "rotulo": {
+              "t": "DICE QUE SE HIZO",
+              "palabra": "hizo"
+            }
+          }
+        },
+        "c0-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "piensa"
+              },
+              {
+                "q": "fajos",
+                "pos": 1350,
+                "palabra": "pagando"
+              }
+            ],
+            "globo": {
+              "t": "¿Y la obra?",
+              "de": 0,
+              "palabra": "terreno"
+            },
+            "vuelan": {
+              "q": "billete",
+              "de": 1,
+              "palabra": "aire"
+            },
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra",
+              "tam": 1.4,
+              "x": 1400,
+              "y": 560
+            }
+          }
+        },
+        "c0-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "centro": [
+              -64,
+              -35
+            ],
+            "ancho": 42,
+            "titulo": "ARGENTINA, 2010 A 2013",
+            "puntos": [
+              {
+                "t": "Buenos Aires",
+                "lugar": [
+                  -58.4,
+                  -34.6
+                ],
+                "lado": "der",
+                "palabra": "Argentina"
+              }
+            ]
+          }
+        },
+        "c0-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral"
+              },
+              {
+                "q": "senor",
+                "pos": 430,
+                "cara": "neutral",
+                "palabra": "Lázaro"
+              },
+              {
+                "q": "persona",
+                "pos": 1520,
+                "palabra": "otros"
+              }
+            ],
+            "rotulo": {
+              "t": "CONDENA POR LAVADO",
+              "palabra": "lavado",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c0-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "factura",
+                "pos": 1350,
+                "palabra": "factura"
+              }
+            ],
+            "globo": {
+              "t": "Antes, una pregunta",
+              "de": 0,
+              "palabra": "Antes"
+            }
+          }
+        },
+        "c0-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "factura",
+                "pos": 520
+              },
+              {
+                "q": "mundo",
+                "pos": 1350,
+                "palabra": "país"
+              }
+            ],
+            "vuelan": {
+              "q": "fajos",
+              "de": 0,
+              "palabra": "millones"
+            },
+            "rotulo": {
+              "t": "¿CÓMO SALE?",
+              "palabra": "saca"
+            }
+          }
+        },
+        "c0-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "La pregunta",
+            "t": "¿Qué hizo que lo descubrieran?",
+            "cuenta": true,
+            "cara": "sospecha",
+            "dibujo": "lupa"
+          }
+        }
+      },
+      "tarjeta": false
     },
     {
       "id": "c1",
@@ -282,52 +584,763 @@
       "frases": [
         {
           "id": "f6",
+          "escena": "c1-e01",
           "texto": "Empecemos con una cuenta inventada, de esas que se hacen en la mesa de una tienda."
         },
         {
           "id": "f7",
-          "texto": "Una factura normal, la del taller o la del restaurante, es el recibo de algo que pasó: compraste, recibiste, pagaste. Aquí el orden se invierte: primero el papel y, si acaso, después la historia."
+          "escena": "c1-e02",
+          "texto": "Una factura normal, la del taller o la del restaurante, es el recibo de algo que pasó: compraste, recibiste, pagaste. Aquí el orden se invierte: primero el papel y, si acaso, después la historia.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c1-e03"
+            },
+            {
+              "palabra": 20,
+              "escena": "c1-e04"
+            }
+          ]
         },
         {
           "id": "f8",
-          "texto": "Una empresa le paga diez a otra por una asesoría. Llega la factura, con su número, su fecha y su firma. Todo en orden."
+          "escena": "c1-e05",
+          "texto": "Una empresa le paga diez a otra por una asesoría. Llega la factura, con su número, su fecha y su firma. Todo en orden.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c1-e06"
+            }
+          ]
         },
         {
           "id": "f9",
-          "texto": "Pero nadie recuerda haber recibido la asesoría. No hay informe, no hay reunión, no hay un solo correo. Solo hay el papel y el pago."
+          "escena": "c1-e07",
+          "texto": "Pero nadie recuerda haber recibido la asesoría. No hay informe, no hay reunión, no hay un solo correo. Solo hay el papel y el pago.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c1-e08"
+            },
+            {
+              "palabra": 18,
+              "escena": "c1-e09"
+            }
+          ]
         },
         {
           "id": "f10",
-          "texto": "Ese pago hace dos cosas. Para quien paga, aparece como un gasto del negocio, y un gasto baja lo que se declara de ganancia. Para quien cobra, son diez que entran a una cuenta."
+          "escena": "c1-e10",
+          "texto": "Ese pago hace dos cosas. Para quien paga, aparece como un gasto del negocio, y un gasto baja lo que se declara de ganancia. Para quien cobra, son diez que entran a una cuenta.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c1-e11"
+            },
+            {
+              "palabra": 24,
+              "escena": "c1-e12"
+            }
+          ]
         },
         {
           "id": "f11",
-          "texto": "Y ahí está lo incómodo: la plata se movió de verdad, pero la razón por la que se movió es mentira."
+          "escena": "c1-e13",
+          "texto": "Y ahí está lo incómodo: la plata se movió de verdad, pero la razón por la que se movió es mentira.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c1-e14"
+            }
+          ]
         },
         {
           "id": "f12",
-          "texto": "El Inspector no mira el pago. Mira lo que debería haber detrás: ¿dónde está lo que compraron?"
+          "escena": "c1-e15",
+          "texto": "El Inspector no mira el pago. Mira lo que debería haber detrás: ¿dónde está lo que compraron?",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c1-e16"
+            }
+          ]
         },
         {
           "id": "f13",
-          "texto": "Ahora, a lo grande. En este caso, los jueces dieron por probado que se lavaron casi cincuenta y cinco millones de dólares entre diciembre de dos mil diez y abril de dos mil trece."
+          "escena": "c1-e17",
+          "texto": "Ahora, a lo grande. En este caso, los jueces dieron por probado que se lavaron casi cincuenta y cinco millones de dólares entre diciembre de dos mil diez y abril de dos mil trece.",
+          "cortes": [
+            {
+              "palabra": 14,
+              "escena": "c1-e18"
+            },
+            {
+              "palabra": 22,
+              "escena": "c1-e19"
+            }
+          ]
         },
         {
           "id": "f14",
+          "escena": "c1-e20",
           "texto": "Adivina antes de que lo diga: casi cincuenta y cinco millones de dólares en veintiocho meses. En promedio, ¿cuánto es cada mes?",
+          "cortes": [
+            {
+              "palabra": 14,
+              "escena": "c1-e21"
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f15",
-          "texto": "Casi dos millones de dólares cada mes, durante más de dos años. Una cuenta que hacemos nosotros, dividiendo la cifra de la sentencia."
+          "escena": "c1-e22",
+          "texto": "Casi dos millones de dólares cada mes, durante más de dos años. Una cuenta que hacemos nosotros, dividiendo la cifra de la sentencia.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c1-e23"
+            }
+          ]
         },
         {
           "id": "f16",
-          "texto": "Una sola factura no logra eso. Hace falta una cadena de papeles, empresas y cuentas, funcionando mes tras mes. Veamos cómo funciona."
+          "escena": "c1-e24",
+          "texto": "Una sola factura no logra eso. Hace falta una cadena de papeles, empresas y cuentas, funcionando mes tras mes. Veamos cómo funciona.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c1-e25"
+            },
+            {
+              "palabra": 16,
+              "escena": "c1-e26"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c1-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 1",
+            "t": "El papel sin obra",
+            "dibujo": "factura"
+          }
+        },
+        "c1-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "calculadora"
+              },
+              {
+                "q": "facturas",
+                "pos": 1350,
+                "palabra": "cuenta"
+              }
+            ],
+            "mostrador": true,
+            "rotulo": {
+              "t": "CUENTA INVENTADA",
+              "palabra": "inventada"
+            }
+          }
+        },
+        "c1-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "factura",
+            "titulo": "Una factura normal",
+            "renglones": [
+              "Taller",
+              "Restaurante"
+            ],
+            "momentos": [
+              {
+                "palabra": "taller"
+              },
+              {
+                "palabra": "restaurante"
+              }
+            ],
+            "cara": "listo"
+          }
+        },
+        "c1-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Un papel de algo real",
+            "numeros": true,
+            "pasos": [
+              {
+                "dibujo": "caja",
+                "t": "Compraste",
+                "palabra": "compraste"
+              },
+              {
+                "dibujo": "paquete",
+                "t": "Recibiste",
+                "palabra": "recibiste"
+              },
+              {
+                "dibujo": "billetes",
+                "t": "Pagaste",
+                "palabra": "pagaste"
+              }
+            ]
+          }
+        },
+        "c1-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "NORMAL",
+              "dibujo": "paquete",
+              "t": "Primero pasa algo",
+              "color": "verde",
+              "palabra": "orden",
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "AQUÍ",
+              "dibujo": "factura",
+              "t": "Primero el papel",
+              "color": "rojo",
+              "palabra": "primero",
+              "marca": "equis"
+            }
+          }
+        },
+        "c1-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "edificio",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "edificio",
+                "pos": 1400,
+                "tam": 0.9,
+                "palabra": "otra"
+              }
+            ],
+            "vuelan": {
+              "q": "fajo",
+              "de": 0,
+              "palabra": "paga"
+            },
+            "rotulo": {
+              "t": "PAGO POR ASESORÍA",
+              "palabra": "asesoría"
+            }
+          }
+        },
+        "c1-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "factura",
+            "titulo": "La factura",
+            "renglones": [
+              "Número",
+              "Fecha",
+              "Firma"
+            ],
+            "momentos": [
+              {
+                "palabra": "número"
+              },
+              {
+                "palabra": "fecha"
+              },
+              {
+                "palabra": "firma"
+              }
+            ],
+            "firma": {
+              "palabra": "firma"
+            },
+            "sello": {
+              "t": "TODO EN ORDEN",
+              "palabra": "orden",
+              "tam": 1.3,
+              "y": 850
+            },
+            "cara": "sospecha"
+          }
+        },
+        "c1-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "empleado",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "piensa"
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "asesoría"
+              }
+            ],
+            "globo": {
+              "t": "¿Qué asesoría?",
+              "de": 0,
+              "palabra": "recuerda"
+            }
+          }
+        },
+        "c1-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Lo que no hay",
+            "pasos": [
+              {
+                "dibujo": "documento",
+                "t": "Informe",
+                "palabra": "informe",
+                "marca": "equis"
+              },
+              {
+                "dibujo": "gente",
+                "t": "Reunión",
+                "palabra": "reunión",
+                "marca": "equis"
+              },
+              {
+                "dibujo": "carta",
+                "t": "Correo",
+                "palabra": "correo",
+                "marca": "equis"
+              }
+            ]
+          }
+        },
+        "c1-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "factura",
+                "pos": 520
+              },
+              {
+                "q": "fajo",
+                "pos": 1350,
+                "palabra": "pago"
+              }
+            ],
+            "rotulo": {
+              "t": "SOLO PAPEL Y PAGO",
+              "palabra": "Solo"
+            }
+          }
+        },
+        "c1-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "billete",
+                "pos": 1350,
+                "palabra": "dos"
+              }
+            ],
+            "rotulo": {
+              "t": "DOS COSAS",
+              "palabra": "dos"
+            }
+          }
+        },
+        "c1-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "contador",
+                "pos": 520,
+                "cara": "miedo",
+                "brazos": "susto"
+              },
+              {
+                "q": "factura",
+                "pos": 960,
+                "palabra": "gasto"
+              },
+              {
+                "q": "grafica_baja",
+                "pos": 1400,
+                "palabra": "baja"
+              }
+            ],
+            "rotulo": {
+              "t": "SE DECLARA MENOS",
+              "palabra": "declara"
+            }
+          }
+        },
+        "c1-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "libreta",
+                "pos": 520
+              },
+              {
+                "q": "alcancia",
+                "pos": 1350,
+                "palabra": "cuenta"
+              }
+            ],
+            "vuelan": {
+              "q": "fajo",
+              "de": 0,
+              "palabra": "entran"
+            }
+          }
+        },
+        "c1-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "piensa"
+              },
+              {
+                "q": "fajos",
+                "pos": 1350,
+                "palabra": "plata"
+              }
+            ],
+            "vuelan": {
+              "q": "billete",
+              "de": 1,
+              "palabra": "movió"
+            }
+          }
+        },
+        "c1-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "factura",
+                "pos": 960
+              },
+              {
+                "q": "equis",
+                "pos": 960,
+                "tam": 0.9,
+                "palabra": "mentira"
+              }
+            ],
+            "rotulo": {
+              "t": "LA RAZÓN ES MENTIRA",
+              "palabra": "razón"
+            }
+          }
+        },
+        "c1-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "fajo",
+                "pos": 1350
+              },
+              {
+                "q": "inspector",
+                "pos": 520,
+                "entra": "izq",
+                "cara": "sospecha",
+                "brazos": "senala_der",
+                "seg": 0.4
+              }
+            ],
+            "rotulo": {
+              "t": "NO MIRA EL PAGO",
+              "palabra": "mira"
+            }
+          }
+        },
+        "c1-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "bodega",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "cajas",
+                "pos": 1350,
+                "palabra": "compraron"
+              }
+            ],
+            "globo": {
+              "t": "¿Dónde está?",
+              "de": 0,
+              "palabra": "dónde"
+            }
+          }
+        },
+        "c1-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral"
+              },
+              {
+                "q": "documento",
+                "pos": 430,
+                "palabra": "probado"
+              }
+            ],
+            "rotulo": {
+              "t": "A LO GRANDE",
+              "palabra": "grande",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c1-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Lavado, probado:",
+            "valor": "55",
+            "unidad": "millones de dólares",
+            "palabra": "cincuenta",
+            "dibujo": "fajos",
+            "vuelan": "billete"
+          }
+        },
+        "c1-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "linea",
+            "titulo": "El período",
+            "puntos": [
+              {
+                "fecha": "Dic. 2010",
+                "t": "Empieza",
+                "dibujo": "calendario",
+                "palabra": "diciembre"
+              },
+              {
+                "fecha": "Abril 2013",
+                "t": "Termina",
+                "dibujo": "calendario",
+                "palabra": "abril"
+              }
+            ]
+          }
+        },
+        "c1-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "abre"
+              },
+              {
+                "q": "fajos",
+                "pos": 1350,
+                "palabra": "millones"
+              }
+            ],
+            "globo": {
+              "t": "¡Adivina!",
+              "de": 0,
+              "palabra": "Adivina"
+            }
+          }
+        },
+        "c1-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Adivina",
+            "t": "55 millones en 28 meses: ¿cuánto por mes?",
+            "cuenta": true,
+            "cara": "listo",
+            "dibujo": "calculadora"
+          }
+        },
+        "c1-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Casi",
+            "valor": "2",
+            "unidad": "millones de dólares al mes",
+            "palabra": "dos",
+            "dibujo": "calendario",
+            "vuelan": "billete"
+          }
+        },
+        "c1-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "lleva",
+                "lleva": "calculadora"
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "sentencia"
+              }
+            ],
+            "rotulo": {
+              "t": "CUENTA PROPIA",
+              "palabra": "hacemos"
+            }
+          }
+        },
+        "c1-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "factura",
+                "pos": 960
+              },
+              {
+                "q": "equis",
+                "pos": 960,
+                "tam": 0.9,
+                "palabra": "logra"
+              }
+            ],
+            "rotulo": {
+              "t": "UNA SOLA NO ALCANZA",
+              "palabra": "sola"
+            }
+          }
+        },
+        "c1-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Una cadena",
+            "pasos": [
+              {
+                "dibujo": "facturas",
+                "t": "Papeles",
+                "palabra": "papeles"
+              },
+              {
+                "dibujo": "edificio",
+                "t": "Empresas",
+                "palabra": "empresas"
+              },
+              {
+                "dibujo": "libreta",
+                "t": "Cuentas",
+                "palabra": "cuentas"
+              }
+            ]
+          }
+        },
+        "c1-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "calendario",
+                "pos": 1350,
+                "hace": "gira",
+                "palabra": "mes"
+              },
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "senala_der"
+              }
+            ],
+            "globo": {
+              "t": "Veamos cómo funciona",
+              "de": 1,
+              "palabra": "Veamos"
+            }
+          }
+        }
+      },
+      "tarjeta": "c1-tarjeta"
     },
     {
       "id": "c2",
@@ -335,46 +1348,804 @@
       "frases": [
         {
           "id": "f17",
-          "texto": "La justicia argentina describió el mecanismo en tres pasos, y en cada uno hay un papel por delante."
+          "escena": "c2-e01",
+          "texto": "La justicia argentina describió el mecanismo en tres pasos, y en cada uno hay un papel por delante.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c2-e02"
+            }
+          ]
         },
         {
           "id": "f18",
-          "texto": "Paso uno: las facturas falsas. Según la prensa que cubrió el fallo, el dinero original salió de evasión de impuestos hecha con facturas que no correspondían a nada real."
+          "escena": "c2-e03",
+          "texto": "Paso uno: las facturas falsas. Según la prensa que cubrió el fallo, el dinero original salió de evasión de impuestos hecha con facturas que no correspondían a nada real.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c2-e04"
+            },
+            {
+              "palabra": 12,
+              "escena": "c2-e05"
+            },
+            {
+              "palabra": 20,
+              "escena": "c2-e06"
+            }
+          ]
         },
         {
           "id": "f19",
-          "texto": "Un gasto que no existió baja lo que se declara, y lo que no se declara queda sin pagar."
+          "escena": "c2-e07",
+          "texto": "Un gasto que no existió baja lo que se declara, y lo que no se declara queda sin pagar.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c2-e08"
+            }
+          ]
         },
         {
           "id": "f20",
-          "texto": "Paso dos: sacarla del país. Según el fallo, el dinero salió por empresas de Uruguay y de España hacia cuentas en Suiza. Casación las llamó sociedades pantalla."
+          "escena": "c2-e09",
+          "texto": "Paso dos: sacarla del país. Según el fallo, el dinero salió por empresas de Uruguay y de España hacia cuentas en Suiza. Casación las llamó sociedades pantalla.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c2-e10"
+            },
+            {
+              "palabra": 22,
+              "escena": "c2-e11"
+            }
+          ]
         },
         {
           "id": "f21",
-          "texto": "Una sociedad pantalla es una empresa que está para que otra cosa no se vea. Tiene nombre y tiene cuenta. Lo que no tiene es un negocio de verdad detrás."
+          "escena": "c2-e12",
+          "texto": "Una sociedad pantalla es una empresa que está para que otra cosa no se vea. Tiene nombre y tiene cuenta. Lo que no tiene es un negocio de verdad detrás.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c2-e13"
+            },
+            {
+              "palabra": 15,
+              "escena": "c2-e14"
+            },
+            {
+              "palabra": 20,
+              "escena": "c2-e15"
+            }
+          ]
         },
         {
           "id": "f22",
-          "texto": "Paso tres: traerla de vuelta con cara limpia. El dinero regresó por una operación en la bolsa, con bonos argentinos, y así parecía una inversión de las de siempre."
+          "escena": "c2-e16",
+          "texto": "Paso tres: traerla de vuelta con cara limpia. El dinero regresó por una operación en la bolsa, con bonos argentinos, y así parecía una inversión de las de siempre.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c2-e17"
+            },
+            {
+              "palabra": 20,
+              "escena": "c2-e18"
+            }
+          ]
         },
         {
           "id": "f23",
-          "texto": "Salió como gasto, viajó como empresa y regresó como inversión. Tres disfraces para el mismo dinero. No cuadra."
+          "escena": "c2-e19",
+          "texto": "Salió como gasto, viajó como empresa y regresó como inversión. Tres disfraces para el mismo dinero. No cuadra.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c2-e20"
+            }
+          ]
         },
         {
           "id": "f24",
-          "texto": "Cómo se hace una factura así o cómo se mueven esas cuentas, no lo vamos a explicar. Esto no es un manual: es la cuenta de cómo los atraparon."
+          "escena": "c2-e21",
+          "texto": "Cómo se hace una factura así o cómo se mueven esas cuentas, no lo vamos a explicar. Esto no es un manual: es la cuenta de cómo los atraparon.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c2-e22"
+            },
+            {
+              "palabra": 22,
+              "escena": "c2-e23"
+            }
+          ]
         },
         {
           "id": "f25",
-          "texto": "Lo que sí se puede decir es que todo el truco depende de una sola cosa: que nadie compare el papel con la realidad."
+          "escena": "c2-e24",
+          "texto": "Lo que sí se puede decir es que todo el truco depende de una sola cosa: que nadie compare el papel con la realidad.",
+          "cortes": [
+            {
+              "palabra": 16,
+              "escena": "c2-e25"
+            }
+          ]
         },
         {
           "id": "f26",
-          "texto": "Y para romper esa cadena, el Inspector necesita una sola pregunta: ¿qué había en el terreno?"
+          "escena": "c2-e26",
+          "texto": "Y para romper esa cadena, el Inspector necesita una sola pregunta: ¿qué había en el terreno?",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c2-e27"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c2-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 2",
+            "t": "La cadena de papeles",
+            "dibujo": "facturas"
+          }
+        },
+        "c2-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral"
+              },
+              {
+                "q": "documento",
+                "pos": 430,
+                "palabra": "mecanismo"
+              }
+            ],
+            "rotulo": {
+              "t": "EL MECANISMO",
+              "palabra": "mecanismo",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c2-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Tres pasos",
+            "numeros": true,
+            "pasos": [
+              {
+                "dibujo": "facturas",
+                "t": "Facturas",
+                "palabra": "tres"
+              },
+              {
+                "dibujo": "edificio",
+                "t": "Empresas",
+                "palabra": "cada"
+              },
+              {
+                "dibujo": "grafica_real",
+                "t": "Bolsa",
+                "palabra": "papel"
+              }
+            ]
+          }
+        },
+        "c2-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "facturas",
+                "pos": 960
+              },
+              {
+                "q": "equis",
+                "pos": 960,
+                "tam": 0.9,
+                "palabra": "falsas"
+              }
+            ],
+            "rotulo": {
+              "t": "PASO 1: FACTURAS FALSAS",
+              "palabra": "uno"
+            }
+          }
+        },
+        "c2-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "periodico",
+            "titulo": "Según la prensa",
+            "dibujo": "facturas",
+            "nombre": "Prensa",
+            "cara": "neutral"
+          }
+        },
+        "c2-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "fajos",
+                "pos": 520
+              },
+              {
+                "q": "calculadora",
+                "pos": 1350,
+                "palabra": "impuestos"
+              }
+            ],
+            "rotulo": {
+              "t": "EVASIÓN DE IMPUESTOS",
+              "palabra": "evasión"
+            }
+          }
+        },
+        "c2-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "factura",
+            "titulo": "Factura sin nada",
+            "renglones": [
+              [
+                "Obra",
+                "No existe",
+                "rojo"
+              ],
+              [
+                "Cobrado",
+                "Sí"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "facturas"
+              },
+              {
+                "palabra": "real"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c2-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "factura",
+                "pos": 520
+              },
+              {
+                "q": "grafica_baja",
+                "pos": 1350,
+                "palabra": "baja"
+              }
+            ],
+            "rotulo": {
+              "t": "DECLARA MENOS",
+              "palabra": "declara"
+            }
+          }
+        },
+        "c2-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "fajos",
+                "pos": 520
+              },
+              {
+                "q": "edificio",
+                "pos": 1350,
+                "palabra": "pagar"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "tam": 0.8,
+                "palabra": "sin"
+              }
+            ],
+            "rotulo": {
+              "t": "SIN PAGAR",
+              "palabra": "queda"
+            }
+          }
+        },
+        "c2-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "fajos",
+                "pos": 520
+              },
+              {
+                "q": "mundo",
+                "pos": 1350,
+                "palabra": "sacarla"
+              }
+            ],
+            "rotulo": {
+              "t": "PASO 2: SACARLA",
+              "palabra": "dos"
+            }
+          }
+        },
+        "c2-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "centro": [
+              -28,
+              4
+            ],
+            "ancho": 230,
+            "titulo": "EL RECORRIDO",
+            "puntos": [
+              {
+                "t": "Argentina",
+                "lugar": [
+                  -63,
+                  -36
+                ],
+                "lado": "abajo",
+                "palabra": "Según"
+              },
+              {
+                "t": "Uruguay",
+                "lugar": [
+                  -56,
+                  -33
+                ],
+                "lado": "der",
+                "palabra": "Uruguay"
+              },
+              {
+                "t": "España",
+                "lugar": [
+                  -3.7,
+                  40.4
+                ],
+                "lado": "izq",
+                "palabra": "España"
+              },
+              {
+                "t": "Suiza",
+                "lugar": [
+                  8.2,
+                  46.8
+                ],
+                "lado": "der",
+                "palabra": "Suiza"
+              }
+            ],
+            "rutas": [
+              {
+                "de": 0,
+                "a": 1,
+                "dibujo": "avion",
+                "palabra": "Uruguay"
+              },
+              {
+                "de": 1,
+                "a": 2,
+                "palabra": "España"
+              },
+              {
+                "de": 2,
+                "a": 3,
+                "palabra": "Suiza"
+              }
+            ]
+          }
+        },
+        "c2-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "edificio",
+                "pos": 520
+              },
+              {
+                "q": "edificio",
+                "pos": 1350,
+                "palabra": "pantalla"
+              }
+            ],
+            "rotulo": {
+              "t": "SOCIEDADES PANTALLA",
+              "palabra": "sociedades"
+            }
+          }
+        },
+        "c2-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "edificio",
+                "pos": 960,
+                "tam": 1.3
+              }
+            ],
+            "rotulo": {
+              "t": "SOCIEDAD PANTALLA",
+              "palabra": "pantalla"
+            },
+            "vuelan": {
+              "q": "billete",
+              "palabra": "empresa"
+            }
+          }
+        },
+        "c2-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "edificio",
+                "pos": 1350,
+                "tam": 1.3
+              },
+              {
+                "q": "maletin",
+                "pos": 520,
+                "palabra": "cosa"
+              },
+              {
+                "q": "candado",
+                "pos": 520,
+                "tam": 0.8,
+                "palabra": "vea"
+              }
+            ]
+          }
+        },
+        "c2-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "La sociedad",
+            "renglones": [
+              "Nombre",
+              "Cuenta"
+            ],
+            "momentos": [
+              {
+                "palabra": "nombre"
+              },
+              {
+                "palabra": "cuenta"
+              }
+            ],
+            "cara": "listo"
+          }
+        },
+        "c2-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "tienda",
+                "pos": 520
+              },
+              {
+                "q": "equis",
+                "pos": 520,
+                "tam": 0.9,
+                "palabra": "negocio"
+              },
+              {
+                "q": "inspector",
+                "pos": 1350,
+                "entra": "der",
+                "cara": "sospecha",
+                "brazos": "piensa",
+                "palabra": "detrás"
+              }
+            ]
+          }
+        },
+        "c2-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "fajos",
+                "pos": 520
+              },
+              {
+                "q": "banco",
+                "pos": 1350,
+                "palabra": "vuelta"
+              }
+            ],
+            "rotulo": {
+              "t": "PASO 3: DE VUELTA",
+              "palabra": "tres"
+            }
+          }
+        },
+        "c2-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "grafica_real",
+                "pos": 520,
+                "tam": 1.1
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "bonos"
+              }
+            ],
+            "rotulo": {
+              "t": "LA BOLSA Y BONOS",
+              "palabra": "operación"
+            }
+          }
+        },
+        "c2-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "fajos",
+                "pos": 520
+              },
+              {
+                "q": "chulo",
+                "pos": 1350,
+                "palabra": "inversión"
+              }
+            ],
+            "rotulo": {
+              "t": "CARA LIMPIA",
+              "palabra": "así"
+            }
+          }
+        },
+        "c2-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Tres disfraces",
+            "pasos": [
+              {
+                "dibujo": "factura",
+                "t": "Gasto",
+                "palabra": "gasto"
+              },
+              {
+                "dibujo": "edificio",
+                "t": "Empresa",
+                "palabra": "empresa"
+              },
+              {
+                "dibujo": "grafica_sube",
+                "t": "Inversión",
+                "palabra": "inversión"
+              }
+            ]
+          }
+        },
+        "c2-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "El mismo dinero",
+            "renglones": [
+              "Gasto",
+              "Empresa",
+              "Inversión"
+            ],
+            "momentos": [
+              {
+                "palabra": "Tres"
+              },
+              {
+                "palabra": "disfraces"
+              },
+              {
+                "palabra": "mismo"
+              }
+            ],
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra",
+              "tam": 1.6,
+              "y": 850
+            },
+            "cara": "sospecha"
+          }
+        },
+        "c2-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "frente"
+              },
+              {
+                "q": "factura",
+                "pos": 1350,
+                "palabra": "factura"
+              }
+            ],
+            "globo": {
+              "t": "Eso no se explica",
+              "de": 0,
+              "palabra": "cómo"
+            }
+          }
+        },
+        "c2-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "habla",
+            "t": "Esto no es un manual",
+            "palabra": "Esto"
+          }
+        },
+        "c2-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "lupa",
+                "pos": 520
+              },
+              {
+                "q": "esposas",
+                "pos": 1350,
+                "palabra": "atraparon"
+              }
+            ],
+            "rotulo": {
+              "t": "ASÍ LOS ATRAPARON",
+              "palabra": "cuenta"
+            }
+          }
+        },
+        "c2-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "sola"
+              }
+            ],
+            "rotulo": {
+              "t": "UNA SOLA COSA",
+              "palabra": "una"
+            }
+          }
+        },
+        "c2-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "EL PAPEL",
+              "dibujo": "factura",
+              "t": "Lo que dice",
+              "color": "rojo",
+              "palabra": "papel"
+            },
+            "der": {
+              "titulo": "LA REALIDAD",
+              "dibujo": "carretera",
+              "t": "Lo que hay",
+              "color": "verde",
+              "palabra": "realidad"
+            }
+          }
+        },
+        "c2-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "tijeras",
+                "pos": 1300,
+                "palabra": "romper"
+              }
+            ],
+            "globo": {
+              "t": "Una sola pregunta",
+              "de": 0,
+              "palabra": "sola"
+            }
+          }
+        },
+        "c2-e27": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "sospecha",
+            "t": "¿Qué había en el terreno?",
+            "palabra": "terreno"
+          }
+        }
+      },
+      "tarjeta": "c2-tarjeta"
     },
     {
       "id": "c3",
@@ -382,46 +2153,813 @@
       "frases": [
         {
           "id": "f27",
-          "texto": "Vamos con el caso real. El protagonista es Lázaro Báez, un empresario argentino, dueño de la constructora Austral Construcciones."
+          "escena": "c3-e01",
+          "texto": "Vamos con el caso real. El protagonista es Lázaro Báez, un empresario argentino, dueño de la constructora Austral Construcciones.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c3-e02"
+            }
+          ]
         },
         {
           "id": "f28",
-          "texto": "La justicia determinó que entre diciembre de dos mil diez y abril de dos mil trece se lavaron casi cincuenta y cinco millones de dólares. Exactamente, cincuenta y cuatro millones ochocientos setenta y dos mil."
+          "escena": "c3-e03",
+          "texto": "La justicia determinó que entre diciembre de dos mil diez y abril de dos mil trece se lavaron casi cincuenta y cinco millones de dólares. Exactamente, cincuenta y cuatro millones ochocientos setenta y dos mil.",
+          "cortes": [
+            {
+              "palabra": 18,
+              "escena": "c3-e04"
+            },
+            {
+              "palabra": 25,
+              "escena": "c3-e05"
+            }
+          ]
         },
         {
           "id": "f29",
-          "texto": "Una aclaración honesta: el origen de ese dinero se discutió dentro del propio tribunal. La mayoría de los jueces de Casación lo vinculó con evasión de impuestos. Un juez, en minoría, consideró que podía venir también de la obra pública."
+          "escena": "c3-e06",
+          "texto": "Una aclaración honesta: el origen de ese dinero se discutió dentro del propio tribunal. La mayoría de los jueces de Casación lo vinculó con evasión de impuestos. Un juez, en minoría, consideró que podía venir también de la obra pública.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c3-e07"
+            },
+            {
+              "palabra": 14,
+              "escena": "c3-e08"
+            },
+            {
+              "palabra": 27,
+              "escena": "c3-e09"
+            }
+          ]
         },
         {
           "id": "f30",
-          "texto": "Por eso, en este video, usamos la versión segura, la que quedó firme: lavado de dinero, con la evasión fiscal como delito anterior."
+          "escena": "c3-e10",
+          "texto": "Por eso, en este video, usamos la versión segura, la que quedó firme: lavado de dinero, con la evasión fiscal como delito anterior.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c3-e11"
+            }
+          ]
         },
         {
           "id": "f31",
-          "texto": "La historia no empezó en un tribunal. En dos mil trece, un informe de un programa periodístico de televisión puso a Austral en el centro de las preguntas."
+          "escena": "c3-e12",
+          "texto": "La historia no empezó en un tribunal. En dos mil trece, un informe de un programa periodístico de televisión puso a Austral en el centro de las preguntas.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c3-e13"
+            },
+            {
+              "palabra": 19,
+              "escena": "c3-e14"
+            }
+          ]
         },
         {
           "id": "f32",
-          "texto": "En dos mil dieciséis salió un video de cámaras de seguridad de una financiera en Puerto Madero, en Buenos Aires, con operaciones de dinero registradas."
+          "escena": "c3-e15",
+          "texto": "En dos mil dieciséis salió un video de cámaras de seguridad de una financiera en Puerto Madero, en Buenos Aires, con operaciones de dinero registradas.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c3-e16"
+            },
+            {
+              "palabra": 20,
+              "escena": "c3-e17"
+            }
+          ]
         },
         {
           "id": "f33",
-          "texto": "Con los años, la causa creció. El Tribunal Oral Federal número cuatro juzgó, entre dos mil dieciocho y dos mil veintiuno, a veintidós personas."
+          "escena": "c3-e18",
+          "texto": "Con los años, la causa creció. El Tribunal Oral Federal número cuatro juzgó, entre dos mil dieciocho y dos mil veintiuno, a veintidós personas.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c3-e19"
+            }
+          ]
         },
         {
           "id": "f34",
-          "texto": "Entre ellas, un hijo del empresario, su abogado y su contador. Una cadena así necesita muchas manos, y cada una recibió una pena distinta."
+          "escena": "c3-e20",
+          "texto": "Entre ellas, un hijo del empresario, su abogado y su contador. Una cadena así necesita muchas manos, y cada una recibió una pena distinta.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c3-e21"
+            },
+            {
+              "palabra": 18,
+              "escena": "c3-e22"
+            }
+          ]
         },
         {
           "id": "f35",
-          "texto": "El Inspector mira el mapa del dinero. Sale de Argentina, pasa por Uruguay y por España, descansa en Suiza y regresa por la bolsa. Cada parada, con su papel."
+          "escena": "c3-e23",
+          "texto": "El Inspector mira el mapa del dinero. Sale de Argentina, pasa por Uruguay y por España, descansa en Suiza y regresa por la bolsa. Cada parada, con su papel.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c3-e24"
+            },
+            {
+              "palabra": 24,
+              "escena": "c3-e25"
+            }
+          ]
         },
         {
           "id": "f36",
-          "texto": "Todo suena lejano, pero tiene un dueño cercano. Los impuestos que no se pagan son plata que no llega al Estado: la que se usa en caminos, escuelas y hospitales."
+          "escena": "c3-e26",
+          "texto": "Todo suena lejano, pero tiene un dueño cercano. Los impuestos que no se pagan son plata que no llega al Estado: la que se usa en caminos, escuelas y hospitales.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c3-e27"
+            },
+            {
+              "palabra": 21,
+              "escena": "c3-e28"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c3-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 3",
+            "t": "Austral y la financiera",
+            "dibujo": "edificio"
+          }
+        },
+        "c3-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Caso real",
+            "renglones": [
+              [
+                "Caso",
+                "Real"
+              ],
+              [
+                "Protagonista",
+                "Lázaro Báez"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "real"
+              },
+              {
+                "palabra": "Báez"
+              }
+            ],
+            "cara": "listo"
+          }
+        },
+        "c3-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "edificio",
+                "pos": 1000,
+                "tam": 0.9,
+                "palabra": "constructora"
+              },
+              {
+                "q": "grua",
+                "pos": 1450,
+                "palabra": "Austral"
+              }
+            ],
+            "rotulo": {
+              "t": "AUSTRAL CONSTRUCCIONES",
+              "palabra": "Austral"
+            }
+          }
+        },
+        "c3-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "linea",
+            "titulo": "El período",
+            "puntos": [
+              {
+                "fecha": "Dic. 2010",
+                "t": "Empieza",
+                "dibujo": "calendario",
+                "palabra": "diciembre"
+              },
+              {
+                "fecha": "Abril 2013",
+                "t": "Termina",
+                "dibujo": "calendario",
+                "palabra": "abril"
+              }
+            ]
+          }
+        },
+        "c3-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "fajos",
+                "pos": 960,
+                "tam": 1.4
+              }
+            ],
+            "rotulo": {
+              "t": "CASI 55 MILLONES",
+              "palabra": "cincuenta"
+            },
+            "vuelan": {
+              "q": "billete",
+              "palabra": "millones"
+            }
+          }
+        },
+        "c3-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Exactamente:",
+            "valor": "54.872.866",
+            "unidad": "dólares",
+            "palabra": "cincuenta",
+            "dibujo": "fajos"
+          }
+        },
+        "c3-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "habla",
+            "t": "Una aclaración honesta",
+            "palabra": "aclaración"
+          }
+        },
+        "c3-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "piensa"
+              },
+              {
+                "q": "balanza",
+                "pos": 1350,
+                "palabra": "discutió"
+              }
+            ],
+            "rotulo": {
+              "t": "SE DISCUTIÓ EL ORIGEN",
+              "palabra": "dentro"
+            }
+          }
+        },
+        "c3-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral"
+              },
+              {
+                "q": "persona",
+                "pos": 430,
+                "palabra": "mayoría"
+              },
+              {
+                "q": "facturas",
+                "pos": 1520,
+                "palabra": "evasión"
+              }
+            ],
+            "rotulo": {
+              "t": "MAYORÍA: EVASIÓN",
+              "palabra": "jueces",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c3-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": 520,
+                "cara": "neutral",
+                "palabra": "juez"
+              },
+              {
+                "q": "grua",
+                "pos": 1350,
+                "palabra": "obra"
+              }
+            ],
+            "rotulo": {
+              "t": "UN JUEZ, EN MINORÍA",
+              "palabra": "minoría"
+            }
+          }
+        },
+        "c3-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "abre"
+              },
+              {
+                "q": "candado",
+                "pos": 1350,
+                "palabra": "segura"
+              }
+            ],
+            "rotulo": {
+              "t": "LA VERSIÓN SEGURA",
+              "palabra": "versión"
+            }
+          }
+        },
+        "c3-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "Lo que quedó firme",
+            "cara": "habla",
+            "pasos": [
+              {
+                "dibujo": "fajos",
+                "t": "Lavado de dinero",
+                "palabra": "lavado",
+                "marca": "chulo"
+              },
+              {
+                "dibujo": "facturas",
+                "t": "Antes: evasión fiscal",
+                "palabra": "evasión",
+                "marca": "chulo"
+              }
+            ]
+          }
+        },
+        "c3-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral"
+              },
+              {
+                "q": "equis",
+                "pos": 1520,
+                "palabra": "tribunal"
+              },
+              {
+                "q": "calendario",
+                "pos": 430,
+                "palabra": "trece"
+              }
+            ]
+          }
+        },
+        "c3-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "periodista",
+                "pos": 520,
+                "cara": "habla"
+              },
+              {
+                "q": "television",
+                "pos": 1350,
+                "palabra": "televisión"
+              }
+            ],
+            "rotulo": {
+              "t": "INFORME PERIODÍSTICO",
+              "palabra": "informe"
+            }
+          }
+        },
+        "c3-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "edificio",
+                "pos": 960,
+                "tam": 1.3
+              }
+            ],
+            "rotulo": {
+              "t": "AUSTRAL",
+              "palabra": "Austral"
+            },
+            "vuelan": {
+              "q": "pregunta",
+              "palabra": "preguntas"
+            }
+          }
+        },
+        "c3-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "camara",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "television",
+                "pos": 1350,
+                "palabra": "video"
+              }
+            ],
+            "rotulo": {
+              "t": "VIDEO DE 2016",
+              "palabra": "dieciséis"
+            }
+          }
+        },
+        "c3-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "centro": [
+              -60,
+              -36
+            ],
+            "ancho": 22,
+            "titulo": "BUENOS AIRES",
+            "puntos": [
+              {
+                "t": "Puerto Madero",
+                "lugar": [
+                  -58.36,
+                  -34.61
+                ],
+                "lado": "der",
+                "palabra": "financiera"
+              }
+            ]
+          }
+        },
+        "c3-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "camara",
+                "pos": 520
+              },
+              {
+                "q": "fajos",
+                "pos": 1350,
+                "palabra": "dinero"
+              }
+            ],
+            "rotulo": {
+              "t": "OPERACIONES REGISTRADAS",
+              "palabra": "operaciones"
+            }
+          }
+        },
+        "c3-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "documento",
+                "pos": 430,
+                "tam": 0.8
+              },
+              {
+                "q": "documento",
+                "pos": 1520,
+                "tam": 1.2,
+                "palabra": "creció"
+              },
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "palabra": "Tribunal"
+              }
+            ],
+            "rotulo": {
+              "t": "TRIBUNAL ORAL FEDERAL 4",
+              "palabra": "número",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c3-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 22,
+            "desde": 3,
+            "t": "2018 A 2021: 22 PERSONAS"
+          }
+        },
+        "c3-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "joven",
+                "pos": 400,
+                "cara": "neutral",
+                "palabra": "hijo"
+              },
+              {
+                "q": "abogado",
+                "pos": 960,
+                "cara": "neutral",
+                "palabra": "abogado"
+              },
+              {
+                "q": "contador",
+                "pos": 1500,
+                "cara": "neutral",
+                "palabra": "contador"
+              }
+            ],
+            "rotulo": {
+              "t": "ENTRE LOS JUZGADOS",
+              "palabra": "ellas"
+            }
+          }
+        },
+        "c3-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Una cadena así",
+            "pasos": [
+              {
+                "dibujo": "persona",
+                "t": "Una mano",
+                "palabra": "cadena"
+              },
+              {
+                "dibujo": "persona",
+                "t": "Otra mano",
+                "palabra": "necesita"
+              },
+              {
+                "dibujo": "persona",
+                "t": "Y muchas más",
+                "palabra": "muchas"
+              }
+            ]
+          }
+        },
+        "c3-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "balanza",
+                "pos": 520
+              },
+              {
+                "q": "martillo",
+                "pos": 1350,
+                "palabra": "pena"
+              }
+            ],
+            "rotulo": {
+              "t": "PENAS DISTINTAS",
+              "palabra": "distinta"
+            }
+          }
+        },
+        "c3-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "mundo",
+                "pos": 1350,
+                "palabra": "mapa"
+              }
+            ],
+            "rotulo": {
+              "t": "EL MAPA DEL DINERO",
+              "palabra": "dinero"
+            }
+          }
+        },
+        "c3-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "El recorrido",
+            "circulo": false,
+            "pasos": [
+              {
+                "dibujo": "casa",
+                "t": "Argentina",
+                "palabra": "Argentina"
+              },
+              {
+                "dibujo": "edificio",
+                "t": "Uruguay",
+                "palabra": "Uruguay"
+              },
+              {
+                "dibujo": "edificio",
+                "t": "España",
+                "palabra": "España"
+              },
+              {
+                "dibujo": "banco",
+                "t": "Suiza",
+                "palabra": "Suiza"
+              },
+              {
+                "dibujo": "grafica_real",
+                "t": "La bolsa",
+                "palabra": "bolsa"
+              }
+            ]
+          }
+        },
+        "c3-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "facturas",
+                "pos": 960,
+                "tam": 1.3
+              }
+            ],
+            "rotulo": {
+              "t": "CADA PARADA, SU PAPEL",
+              "palabra": "parada"
+            }
+          }
+        },
+        "c3-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "mundo",
+                "pos": 520
+              },
+              {
+                "q": "senora",
+                "pos": 1350,
+                "cara": "triste",
+                "palabra": "dueño"
+              }
+            ],
+            "rotulo": {
+              "t": "LEJANO, PERO CERCANO",
+              "palabra": "lejano"
+            }
+          }
+        },
+        "c3-e27": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "fajos",
+                "pos": 520
+              },
+              {
+                "q": "edificio",
+                "pos": 1350,
+                "palabra": "Estado"
+              },
+              {
+                "q": "equis",
+                "pos": 960,
+                "tam": 0.8,
+                "palabra": "llega"
+              }
+            ],
+            "rotulo": {
+              "t": "IMPUESTOS SIN PAGAR",
+              "palabra": "impuestos"
+            }
+          }
+        },
+        "c3-e28": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "carretera",
+                "pos": 400,
+                "palabra": "caminos"
+              },
+              {
+                "q": "edificio",
+                "pos": 960,
+                "palabra": "escuelas"
+              },
+              {
+                "q": "casa",
+                "pos": 1520,
+                "palabra": "hospitales"
+              }
+            ],
+            "rotulo": {
+              "t": "LO QUE SE PIERDE",
+              "palabra": "usa"
+            }
+          }
+        }
+      },
+      "tarjeta": "c3-tarjeta"
     },
     {
       "id": "c4",
@@ -429,44 +2967,595 @@
       "frases": [
         {
           "id": "f37",
-          "texto": "¿Por qué nadie lo vio antes? Primero, porque cada papel, por separado, parecía normal. Una factura es algo que existe millones de veces al día."
+          "escena": "c4-e01",
+          "texto": "¿Por qué nadie lo vio antes? Primero, porque cada papel, por separado, parecía normal. Una factura es algo que existe millones de veces al día.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c4-e02"
+            }
+          ]
         },
         {
           "id": "f38",
-          "texto": "Segundo, porque las empresas pantalla, según Casación, estaban hechas para eludir los controles fiscales."
+          "escena": "c4-e03",
+          "texto": "Segundo, porque las empresas pantalla, según Casación, estaban hechas para eludir los controles fiscales.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c4-e04"
+            }
+          ]
         },
         {
           "id": "f39",
-          "texto": "Tercero, porque el recorrido tuvo varias paradas en varios países. Para seguirlo completo hay que juntar los papeles de todas."
+          "escena": "c4-e05",
+          "texto": "Tercero, porque el recorrido tuvo varias paradas en varios países. Para seguirlo completo hay que juntar los papeles de todas.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c4-e06"
+            }
+          ]
         },
         {
           "id": "f40",
-          "texto": "Y mientras tanto, ¿quién pagó? Cuando un impuesto no se paga, lo que falta es plata del Estado. Nadie perdió una billetera. El daño es silencioso: un servicio público que cuesta más o que nunca llega."
+          "escena": "c4-e07",
+          "texto": "Y mientras tanto, ¿quién pagó? Cuando un impuesto no se paga, lo que falta es plata del Estado. Nadie perdió una billetera. El daño es silencioso: un servicio público que cuesta más o que nunca llega.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c4-e08"
+            },
+            {
+              "palabra": 18,
+              "escena": "c4-e09"
+            },
+            {
+              "palabra": 26,
+              "escena": "c4-e10"
+            }
+          ]
         },
         {
           "id": "f41",
+          "escena": "c4-e11",
           "texto": "¿Mito o realidad? Si una factura tiene número, sello y fecha, entonces el trabajo sí se hizo.",
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f42",
-          "texto": "Mito. Una factura es un papel, y un papel aguanta lo que le escriban. En este caso, la justicia confirmó que detrás del dinero hubo facturas falsas."
+          "escena": "c4-e12",
+          "texto": "Mito. Una factura es un papel, y un papel aguanta lo que le escriban. En este caso, la justicia confirmó que detrás del dinero hubo facturas falsas.",
+          "cortes": [
+            {
+              "palabra": 14,
+              "escena": "c4-e13"
+            }
+          ]
         },
         {
           "id": "f43",
-          "texto": "Lo que sí es real es el control: comparar el papel con el mundo. Si la factura dice que se construyó un camino, alguien tiene que haber visto el camino."
+          "escena": "c4-e14",
+          "texto": "Lo que sí es real es el control: comparar el papel con el mundo. Si la factura dice que se construyó un camino, alguien tiene que haber visto el camino.",
+          "cortes": [
+            {
+              "palabra": 14,
+              "escena": "c4-e15"
+            }
+          ]
         },
         {
           "id": "f44",
-          "texto": "Por eso las autoridades de impuestos verifican si quien factura existe, si tiene un domicilio que se pueda visitar y si tiene capacidad para hacer lo que cobra."
+          "escena": "c4-e16",
+          "texto": "Por eso las autoridades de impuestos verifican si quien factura existe, si tiene un domicilio que se pueda visitar y si tiene capacidad para hacer lo que cobra.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c4-e17"
+            }
+          ]
         },
         {
           "id": "f45",
+          "escena": "c4-e18",
           "texto": "Esa es la diferencia entre un papel y un hecho, y el Inspector la busca en cada renglón."
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c4-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 4",
+            "t": "Por qué nadie lo vio",
+            "dibujo": "lupa"
+          }
+        },
+        "c4-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 450,
+                "cara": "sospecha"
+              },
+              {
+                "q": "factura",
+                "pos": 960,
+                "palabra": "papel",
+                "tam": 0.9
+              },
+              {
+                "q": "pregunta",
+                "pos": 1450,
+                "palabra": "nadie",
+                "tam": 0.9,
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "¿NADIE LO VIO?",
+              "palabra": "vio"
+            }
+          }
+        },
+        "c4-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "factura",
+            "n": 30,
+            "desde": 2,
+            "t": "UNA FACTURA MÁS"
+          }
+        },
+        "c4-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "edificio",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "edificio",
+                "pos": 1400,
+                "palabra": "pantalla",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "SEGÚN CASACIÓN",
+              "palabra": "según"
+            }
+          }
+        },
+        "c4-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "edificio",
+                "pos": 560,
+                "tam": 0.9
+              },
+              {
+                "q": "lupa",
+                "pos": 1350,
+                "palabra": "controles",
+                "tam": 0.9,
+                "hace": "late"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "fiscales",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "ELUDIR CONTROLES",
+              "palabra": "eludir"
+            }
+          }
+        },
+        "c4-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "titulo": "El recorrido",
+            "centro": [
+              -25,
+              12
+            ],
+            "ancho": 200,
+            "puntos": [
+              {
+                "t": "Uruguay",
+                "lugar": [
+                  -56,
+                  -33
+                ],
+                "lado": "der",
+                "palabra": "recorrido"
+              },
+              {
+                "t": "España",
+                "lugar": [
+                  -3.7,
+                  40
+                ],
+                "lado": "izq",
+                "palabra": "paradas"
+              },
+              {
+                "t": "Suiza",
+                "lugar": [
+                  8.5,
+                  46.8
+                ],
+                "lado": "der",
+                "palabra": "países"
+              }
+            ],
+            "rutas": [
+              {
+                "de": 0,
+                "a": 1,
+                "dibujo": "billete",
+                "palabra": "varias",
+                "curva": 0.2
+              },
+              {
+                "de": 1,
+                "a": 2,
+                "dibujo": "billete",
+                "palabra": "varios",
+                "curva": 0.2
+              }
+            ]
+          }
+        },
+        "c4-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 450,
+                "cara": "habla",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "facturas",
+                "pos": 1000,
+                "palabra": "juntar"
+              },
+              {
+                "q": "mundo",
+                "pos": 1500,
+                "palabra": "todas",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "PAPELES DE TODAS",
+              "palabra": "completo"
+            }
+          }
+        },
+        "c4-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "triste"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "pagó",
+                "tam": 0.9,
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "¿QUIÉN PAGÓ?",
+              "palabra": "quién"
+            }
+          }
+        },
+        "c4-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "Se paga",
+              "dibujo": "edificio",
+              "t": "Llega al Estado",
+              "marca": "chulo",
+              "palabra": "impuesto"
+            },
+            "der": {
+              "titulo": "No se paga",
+              "dibujo": "grafica_baja",
+              "t": "Falta plata del Estado",
+              "marca": "equis",
+              "palabra": "no"
+            }
+          }
+        },
+        "c4-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "sorpresa",
+                "brazos": "abre"
+              },
+              {
+                "q": "bolsa",
+                "pos": 1300,
+                "palabra": "perdió",
+                "tam": 0.9
+              },
+              {
+                "q": "chulo",
+                "pos": 1300,
+                "palabra": "billetera",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "DAÑO SILENCIOSO",
+              "palabra": "silencioso"
+            }
+          }
+        },
+        "c4-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "nina",
+                "pos": 520,
+                "cara": "triste"
+              },
+              {
+                "q": "edificio",
+                "pos": 1000,
+                "palabra": "servicio",
+                "tam": 0.9
+              },
+              {
+                "q": "candado",
+                "pos": 1450,
+                "palabra": "nunca",
+                "entra": "cae",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "SERVICIO PÚBLICO",
+              "palabra": "público"
+            }
+          }
+        },
+        "c4-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "¿Mito o realidad?",
+            "t": "Con número, sello y fecha, el trabajo sí se hizo",
+            "opciones": [
+              "Mito",
+              "Realidad"
+            ],
+            "correcta": 0,
+            "cuenta": true,
+            "respuesta": {
+              "seg": 7.8
+            },
+            "cara": "sospecha",
+            "dibujo": "factura"
+          }
+        },
+        "c4-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "factura",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "equis",
+                "pos": 520,
+                "palabra": "aguanta",
+                "tam": 1
+              },
+              {
+                "q": "libreta",
+                "pos": 1400,
+                "palabra": "escriban",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "UN PAPEL AGUANTA TODO",
+              "seg": 0.5
+            }
+          }
+        },
+        "c4-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "factura",
+            "titulo": "Factura",
+            "quien": "fiscal",
+            "renglones": [
+              [
+                "Dice",
+                "Una obra"
+              ],
+              [
+                "Hay",
+                "Nada",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "caso"
+              },
+              {
+                "palabra": "facturas"
+              }
+            ],
+            "globo": {
+              "t": "Facturas falsas: probado",
+              "palabra": "falsas"
+            },
+            "cara": "neutral"
+          }
+        },
+        "c4-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "El papel",
+              "dibujo": "factura",
+              "t": "Dice que hay obra",
+              "palabra": "papel"
+            },
+            "der": {
+              "titulo": "El mundo",
+              "dibujo": "mundo",
+              "t": "Lo que de verdad hay",
+              "palabra": "mundo"
+            }
+          }
+        },
+        "c4-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "factura",
+                "pos": 450,
+                "tam": 0.9
+              },
+              {
+                "q": "carretera",
+                "pos": 1450,
+                "palabra": "construyó",
+                "tam": 0.9
+              },
+              {
+                "q": "obrero",
+                "pos": 960,
+                "palabra": "alguien",
+                "cara": "sorpresa"
+              }
+            ],
+            "rotulo": {
+              "t": "¿Y EL CAMINO?",
+              "palabra": "visto"
+            }
+          }
+        },
+        "c4-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "lleva": "lupa",
+                "cara": "sospecha"
+              },
+              {
+                "q": "persona",
+                "pos": 1350,
+                "palabra": "existe"
+              }
+            ],
+            "rotulo": {
+              "t": "¿EXISTE QUIEN FACTURA?",
+              "palabra": "verifican"
+            }
+          }
+        },
+        "c4-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "Qué verifican",
+            "cara": "listo",
+            "pasos": [
+              {
+                "dibujo": "casa",
+                "t": "¿Domicilio?",
+                "palabra": "domicilio"
+              },
+              {
+                "dibujo": "casco",
+                "t": "¿Capacidad?",
+                "palabra": "capacidad"
+              }
+            ]
+          }
+        },
+        "c4-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "sospecha",
+            "brazos": "piensa",
+            "t": "Un papel no es un hecho",
+            "palabra": "diferencia",
+            "caras": [
+              {
+                "cara": "listo",
+                "palabra": "busca"
+              }
+            ]
+          }
+        }
+      },
+      "tarjeta": "c4-tarjeta"
     },
     {
       "id": "c5",
@@ -474,52 +3563,779 @@
       "frases": [
         {
           "id": "f46",
-          "texto": "Volvamos a la pregunta del principio: ¿cómo saca millones de un país un papel por un trabajo que no se hizo, y qué hizo que lo descubrieran?"
+          "escena": "c5-e01",
+          "texto": "Volvamos a la pregunta del principio: ¿cómo saca millones de un país un papel por un trabajo que no se hizo, y qué hizo que lo descubrieran?",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c5-e02"
+            },
+            {
+              "palabra": 17,
+              "escena": "c5-e03"
+            }
+          ]
         },
         {
           "id": "f47",
+          "escena": "c5-e04",
           "texto": "La primera parte ya la viste: un papel falso, una empresa pantalla y una cuenta lejana. La segunda vino de afuera."
         },
         {
           "id": "f48",
-          "texto": "En dos mil trece, un informe periodístico señaló a la empresa. Y en dos mil dieciséis salió a la luz el video de las cámaras de la financiera. Según Casación, algunas operaciones quedaron registradas en esas cámaras."
+          "escena": "c5-e05",
+          "texto": "En dos mil trece, un informe periodístico señaló a la empresa. Y en dos mil dieciséis salió a la luz el video de las cámaras de la financiera. Según Casación, algunas operaciones quedaron registradas en esas cámaras.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c5-e06"
+            },
+            {
+              "palabra": 28,
+              "escena": "c5-e07"
+            }
+          ]
         },
         {
           "id": "f49",
-          "texto": "Con las dos cosas juntas, el papel y lo que mostró la cámara, la cuenta ya no cabía. Esta vez el sello cae de verdad. No cuadra."
+          "escena": "c5-e08",
+          "texto": "Con las dos cosas juntas, el papel y lo que mostró la cámara, la cuenta ya no cabía. Esta vez el sello cae de verdad. No cuadra.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c5-e09"
+            }
+          ]
         },
         {
           "id": "f50",
+          "escena": "c5-e10",
           "texto": "Después del juicio, el tribunal condenó al empresario a doce años de prisión."
         },
         {
           "id": "f51",
-          "texto": "En febrero de dos mil veintitrés, la Cámara de Casación redujo la pena a diez años. Y absolvió a dos de sus hijas, porque no se acreditó su participación con la certeza necesaria. Ante la ley, ellas son inocentes."
+          "escena": "c5-e11",
+          "texto": "En febrero de dos mil veintitrés, la Cámara de Casación redujo la pena a diez años. Y absolvió a dos de sus hijas, porque no se acreditó su participación con la certeza necesaria. Ante la ley, ellas son inocentes.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c5-e12"
+            },
+            {
+              "palabra": 16,
+              "escena": "c5-e13"
+            },
+            {
+              "palabra": 23,
+              "escena": "c5-e14"
+            },
+            {
+              "palabra": 29,
+              "escena": "c5-e15"
+            }
+          ]
         },
         {
           "id": "f52",
-          "texto": "En mayo de dos mil veinticinco, la Corte Suprema rechazó los recursos de las defensas y dejó firme la condena: diez años de prisión."
+          "escena": "c5-e16",
+          "texto": "En mayo de dos mil veinticinco, la Corte Suprema rechazó los recursos de las defensas y dejó firme la condena: diez años de prisión.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c5-e17"
+            },
+            {
+              "palabra": 18,
+              "escena": "c5-e18"
+            }
+          ]
         },
         {
           "id": "f53",
-          "texto": "Otros condenados recibieron desde unos pocos años hasta seis años y medio, algunas en suspenso."
+          "escena": "c5-e19",
+          "texto": "Otros condenados recibieron desde unos pocos años hasta seis años y medio, algunas en suspenso.",
+          "cortes": [
+            {
+              "palabra": 4,
+              "escena": "c5-e20"
+            }
+          ]
         },
         {
           "id": "f54",
+          "escena": "c5-e21",
           "texto": "Una última cuenta. Además de la cárcel, la justicia ordenó quitarle bienes. Comparado con los casi cincuenta y cinco millones lavados, ¿cuánto fue el decomiso?",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c5-e22"
+            },
+            {
+              "palabra": 12,
+              "escena": "c5-e23"
+            }
+          ],
           "interaccion": "revela-cifra",
           "pausa_despues": 2.5
         },
         {
           "id": "f55",
-          "texto": "Sesenta y cinco millones de dólares: más que lo lavado. Esa es la cifra del decomiso que confirmó la sentencia."
+          "escena": "c5-e24",
+          "texto": "Sesenta y cinco millones de dólares: más que lo lavado. Esa es la cifra del decomiso que confirmó la sentencia.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c5-e25"
+            }
+          ]
         },
         {
           "id": "f56",
-          "texto": "Hubo también multas de hasta trescientos veintiocho millones de dólares, según la prensa. La cadena de papeles terminó con otros papeles: sentencias."
+          "escena": "c5-e26",
+          "texto": "Hubo también multas de hasta trescientos veintiocho millones de dólares, según la prensa. La cadena de papeles terminó con otros papeles: sentencias.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c5-e27"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c5-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 5",
+            "t": "Lo que no cuadró",
+            "dibujo": "documento"
+          }
+        },
+        "c5-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "habla",
+            "brazos": "senala_der",
+            "t": "La pregunta del principio",
+            "palabra": "pregunta",
+            "caras": [
+              {
+                "cara": "listo",
+                "palabra": "principio"
+              }
+            ]
+          }
+        },
+        "c5-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "factura",
+                "pos": 520
+              },
+              {
+                "q": "mundo",
+                "pos": 1400,
+                "palabra": "país",
+                "tam": 0.9
+              }
+            ],
+            "vuelan": "billete",
+            "rotulo": {
+              "t": "¿CÓMO SALE LA PLATA?",
+              "palabra": "saca"
+            }
+          }
+        },
+        "c5-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "grua",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "equis",
+                "pos": 520,
+                "palabra": "hizo",
+                "tam": 0.9
+              },
+              {
+                "q": "lupa",
+                "pos": 1400,
+                "palabra": "descubrieran",
+                "hace": "late",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "¿QUÉ LO DELATÓ?",
+              "seg": 1
+            }
+          }
+        },
+        "c5-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Dos partes",
+            "numeros": false,
+            "pasos": [
+              {
+                "dibujo": "factura",
+                "t": "Papel falso",
+                "palabra": "papel"
+              },
+              {
+                "dibujo": "edificio",
+                "t": "Empresa pantalla",
+                "palabra": "pantalla"
+              },
+              {
+                "dibujo": "banco",
+                "t": "Cuenta lejana",
+                "palabra": "cuenta"
+              },
+              {
+                "dibujo": "periodico",
+                "t": "Lo de afuera",
+                "palabra": "segunda",
+                "color": "rojo"
+              }
+            ]
+          }
+        },
+        "c5-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "periodico",
+            "titulo": "Informe sobre Austral",
+            "dibujo": "television",
+            "quien": "periodista",
+            "cara": "habla",
+            "globo": {
+              "t": "Año 2013",
+              "palabra": "trece"
+            }
+          }
+        },
+        "c5-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "edificio",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "television",
+                "pos": 1000,
+                "palabra": "video",
+                "tam": 0.8
+              },
+              {
+                "q": "camara",
+                "pos": 1450,
+                "palabra": "cámaras",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "AÑO 2016",
+              "palabra": "dieciséis"
+            }
+          }
+        },
+        "c5-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Según Casación",
+            "renglones": [
+              [
+                "Cámaras",
+                "Financiera"
+              ],
+              [
+                "Operaciones",
+                "Registradas",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "Casación"
+              },
+              {
+                "palabra": "registradas"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c5-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "El papel",
+              "dibujo": "factura",
+              "t": "Dice una cosa",
+              "palabra": "papel"
+            },
+            "der": {
+              "titulo": "La cámara",
+              "dibujo": "camara",
+              "t": "Registró operaciones",
+              "palabra": "cámara",
+              "marca": "equis"
+            }
+          }
+        },
+        "c5-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "La cuenta",
+            "renglones": [
+              [
+                "Papel",
+                "Una obra"
+              ],
+              [
+                "Cámara",
+                "Operaciones",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "cuenta"
+              },
+              {
+                "palabra": "cabía"
+              }
+            ],
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra",
+              "tam": 1.6,
+              "y": 850
+            },
+            "cara": "sospecha"
+          }
+        },
+        "c5-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "senor",
+                "pos": 430,
+                "cara": "neutral",
+                "seg": 0.3
+              },
+              {
+                "q": "martillo",
+                "pos": 1520,
+                "palabra": "condenó",
+                "tam": 0.9,
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "12 AÑOS DE PRISIÓN",
+              "palabra": "doce",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c5-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Febrero",
+            "globo": {
+              "t": "Año 2023",
+              "palabra": "veintitrés"
+            },
+            "cara": "habla"
+          }
+        },
+        "c5-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "Tribunal",
+              "dibujo": "martillo",
+              "t": "12 años de prisión",
+              "palabra": "Cámara"
+            },
+            "der": {
+              "titulo": "Casación",
+              "dibujo": "balanza",
+              "t": "10 años de prisión",
+              "palabra": "diez"
+            }
+          }
+        },
+        "c5-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Casación, 2023",
+            "quien": "juez",
+            "renglones": [
+              [
+                "Dos hijas",
+                "Absueltas"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "absolvió"
+              }
+            ],
+            "cara": "neutral"
+          }
+        },
+        "c5-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "documento",
+                "pos": 520
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "acreditó"
+              }
+            ],
+            "rotulo": {
+              "t": "SIN LA CERTEZA NECESARIA",
+              "seg": 0.4
+            }
+          }
+        },
+        "c5-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "balanza",
+                "pos": 650,
+                "tam": 1.1
+              },
+              {
+                "q": "ley",
+                "pos": 1300,
+                "palabra": "ley",
+                "tam": 0.9
+              },
+              {
+                "q": "chulo",
+                "pos": 1650,
+                "palabra": "inocentes",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "INOCENTES ANTE LA LEY",
+              "palabra": "Ante"
+            }
+          }
+        },
+        "c5-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Mayo",
+            "globo": {
+              "t": "Año 2025",
+              "palabra": "veinticinco"
+            },
+            "cara": "habla"
+          }
+        },
+        "c5-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "documento",
+                "pos": 430,
+                "palabra": "recursos",
+                "tam": 0.8
+              },
+              {
+                "q": "equis",
+                "pos": 430,
+                "palabra": "defensas",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "RECURSOS RECHAZADOS",
+              "palabra": "rechazó",
+              "pos": "arriba"
+            }
+          }
+        },
+        "c5-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "valor": "10",
+            "unidad": "años de prisión",
+            "nota": "Condena firme",
+            "palabra": "diez",
+            "dibujo": "esposas"
+          }
+        },
+        "c5-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "joven",
+                "pos": 450,
+                "cara": "triste"
+              },
+              {
+                "q": "abogado",
+                "pos": 960,
+                "cara": "triste",
+                "seg": 0.3
+              },
+              {
+                "q": "contador",
+                "pos": 1470,
+                "cara": "triste",
+                "seg": 0.6
+              }
+            ],
+            "rotulo": {
+              "t": "OTROS CONDENADOS",
+              "palabra": "Otros"
+            }
+          }
+        },
+        "c5-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "Desde",
+              "dibujo": "calendario",
+              "t": "Unos pocos años",
+              "palabra": "pocos"
+            },
+            "der": {
+              "titulo": "Hasta",
+              "dibujo": "esposas",
+              "t": "Seis años y medio",
+              "palabra": "seis"
+            }
+          }
+        },
+        "c5-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "calculadora",
+                "pos": 520
+              },
+              {
+                "q": "esposas",
+                "pos": 1350,
+                "palabra": "cárcel",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "UNA ÚLTIMA CUENTA",
+              "palabra": "última"
+            }
+          }
+        },
+        "c5-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "casa",
+                "pos": 450,
+                "tam": 0.9
+              },
+              {
+                "q": "carro",
+                "pos": 960,
+                "palabra": "ordenó",
+                "tam": 0.9
+              },
+              {
+                "q": "candado",
+                "pos": 1450,
+                "palabra": "quitarle",
+                "entra": "cae",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "BIENES DECOMISADOS",
+              "palabra": "bienes"
+            }
+          }
+        },
+        "c5-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Adivina",
+            "t": "¿Cuánto fue el decomiso?",
+            "cuenta": true,
+            "cara": "listo",
+            "dibujo": "dolar"
+          }
+        },
+        "c5-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "valor": "65",
+            "unidad": "millones de dólares",
+            "nota": "Más que lo lavado",
+            "palabra": "Sesenta",
+            "dibujo": "fajos"
+          }
+        },
+        "c5-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "Sentencia",
+            "quien": "juez",
+            "renglones": [
+              [
+                "Decomiso",
+                "65 millones",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "decomiso"
+              }
+            ],
+            "cara": "neutral"
+          }
+        },
+        "c5-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "periodista",
+                "pos": 480,
+                "cara": "habla"
+              },
+              {
+                "q": "periodico",
+                "pos": 1000,
+                "palabra": "según",
+                "tam": 0.9
+              },
+              {
+                "q": "billetes",
+                "pos": 1450,
+                "palabra": "multas",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "MULTAS HASTA 328 MILLONES",
+              "palabra": "hasta"
+            }
+          }
+        },
+        "c5-e27": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Papeles",
+            "numeros": false,
+            "pasos": [
+              {
+                "dibujo": "facturas",
+                "t": "Papeles falsos",
+                "palabra": "cadena"
+              },
+              {
+                "dibujo": "documento",
+                "t": "Otros papeles",
+                "palabra": "otros"
+              },
+              {
+                "dibujo": "martillo",
+                "t": "Sentencias",
+                "palabra": "sentencias"
+              }
+            ]
+          }
+        }
+      },
+      "tarjeta": "c5-tarjeta"
     },
     {
       "id": "c6",
@@ -527,42 +4343,599 @@
       "frases": [
         {
           "id": "f57",
-          "texto": "Antes de cerrar, tres señales para reconocer una factura que huele raro. Son las que revisan las autoridades de impuestos."
+          "escena": "c6-e01",
+          "texto": "Antes de cerrar, tres señales para reconocer una factura que huele raro. Son las que revisan las autoridades de impuestos.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c6-e02"
+            }
+          ]
         },
         {
           "id": "f58",
-          "texto": "Primera: no se ve lo comprado. Si el papel habla de asesorías, estudios o servicios y no hay ni un informe ni un correo ni nada que se pueda mostrar, el papel flota sin nada debajo."
+          "escena": "c6-e03",
+          "texto": "Primera: no se ve lo comprado. Si el papel habla de asesorías, estudios o servicios y no hay ni un informe ni un correo ni nada que se pueda mostrar, el papel flota sin nada debajo.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c6-e04"
+            },
+            {
+              "palabra": 18,
+              "escena": "c6-e05"
+            },
+            {
+              "palabra": 30,
+              "escena": "c6-e06"
+            }
+          ]
         },
         {
           "id": "f59",
-          "texto": "Segunda: quien factura no existe en la vida real. No tiene domicilio que se pueda visitar, ni capacidad para hacer el trabajo, o fue creado hace poco para eso."
+          "escena": "c6-e07",
+          "texto": "Segunda: quien factura no existe en la vida real. No tiene domicilio que se pueda visitar, ni capacidad para hacer el trabajo, o fue creado hace poco para eso.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c6-e08"
+            },
+            {
+              "palabra": 22,
+              "escena": "c6-e09"
+            }
+          ]
         },
         {
           "id": "f60",
-          "texto": "Tercera: el recorrido del dinero da vueltas. Pasa por otras empresas y otros países antes de volver, sin una razón de negocio que lo explique."
+          "escena": "c6-e10",
+          "texto": "Tercera: el recorrido del dinero da vueltas. Pasa por otras empresas y otros países antes de volver, sin una razón de negocio que lo explique.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c6-e11"
+            },
+            {
+              "palabra": 17,
+              "escena": "c6-e12"
+            }
+          ]
         },
         {
           "id": "f61",
-          "texto": "Eso no es un consejo legal: es lo que miran los investigadores. Ante una duda concreta, responde la autoridad de impuestos."
+          "escena": "c6-e13",
+          "texto": "Eso no es un consejo legal: es lo que miran los investigadores. Ante una duda concreta, responde la autoridad de impuestos.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c6-e14"
+            }
+          ]
         },
         {
           "id": "f62",
+          "escena": "c6-e15",
           "texto": "Repasa conmigo, en cadena: factura falsa, empresa pantalla, cuenta en Suiza, bolsa y condena.",
           "interaccion": "repaso",
           "pausa_despues": 2.5
         },
         {
           "id": "f63",
+          "escena": "c6-e16",
           "texto": "Y ahora tú. De esas tres señales, ¿cuál habías visto alguna vez en un papel de verdad? Cuéntalo en los comentarios.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c6-e17"
+            }
+          ],
           "interaccion": "comentar",
           "pausa_despues": 2.5
         },
         {
           "id": "f64",
-          "texto": "Una factura puede mentir. Un terreno vacío, no. Hasta la próxima cuenta, con el Inspector Billete."
+          "escena": "c6-e18",
+          "texto": "Una factura puede mentir. Un terreno vacío, no. Hasta la próxima cuenta, con el Inspector Billete.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c6-e19"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c6-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 6",
+            "t": "Cómo se reconoce",
+            "dibujo": "lupa"
+          }
+        },
+        "c6-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 450,
+                "cara": "listo",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "alerta",
+                "pos": 1000,
+                "palabra": "señales",
+                "tam": 0.9,
+                "hace": "late"
+              },
+              {
+                "q": "factura",
+                "pos": 1500,
+                "palabra": "factura",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "TRES SEÑALES",
+              "palabra": "tres"
+            }
+          }
+        },
+        "c6-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "lleva": "lupa",
+                "cara": "neutral"
+              },
+              {
+                "q": "edificio",
+                "pos": 1350,
+                "palabra": "impuestos",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "AUTORIDAD DE IMPUESTOS",
+              "palabra": "autoridades"
+            }
+          }
+        },
+        "c6-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "El papel",
+              "dibujo": "factura",
+              "t": "Dice que se compró",
+              "palabra": "Primera"
+            },
+            "der": {
+              "titulo": "Lo que hay",
+              "dibujo": "caja",
+              "t": "No se ve lo comprado",
+              "palabra": "comprado",
+              "marca": "equis"
+            }
+          }
+        },
+        "c6-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "factura",
+            "titulo": "Factura",
+            "renglones": [
+              "Asesorías",
+              "Estudios",
+              "Servicios"
+            ],
+            "momentos": [
+              {
+                "palabra": "asesorías"
+              },
+              {
+                "palabra": "estudios"
+              },
+              {
+                "palabra": "servicios"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c6-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "documento",
+                "pos": 450,
+                "tam": 0.9
+              },
+              {
+                "q": "carta",
+                "pos": 960,
+                "palabra": "correo",
+                "tam": 0.9
+              },
+              {
+                "q": "equis",
+                "pos": 1450,
+                "palabra": "nada",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "NADA PARA MOSTRAR",
+              "palabra": "mostrar"
+            }
+          }
+        },
+        "c6-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "factura",
+                "pos": 700,
+                "hace": "flota",
+                "tam": 1.1
+              },
+              {
+                "q": "pregunta",
+                "pos": 1300,
+                "palabra": "debajo",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "SIN NADA DEBAJO",
+              "palabra": "sin"
+            }
+          }
+        },
+        "c6-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "sospecha",
+            "brazos": "piensa",
+            "t": "¿Existe quien factura?",
+            "palabra": "Segunda",
+            "caras": [
+              {
+                "cara": "sorpresa",
+                "palabra": "real"
+              }
+            ]
+          }
+        },
+        "c6-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "casa",
+                "pos": 450,
+                "tam": 0.9
+              },
+              {
+                "q": "equis",
+                "pos": 450,
+                "palabra": "domicilio",
+                "tam": 0.9
+              },
+              {
+                "q": "casco",
+                "pos": 1450,
+                "palabra": "capacidad",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "SIN DOMICILIO",
+              "palabra": "visitar"
+            }
+          }
+        },
+        "c6-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Empresa",
+            "renglones": [
+              [
+                "Creada",
+                "Hace poco",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "creado"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c6-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "fajos",
+                "pos": 700,
+                "hace": "gira"
+              },
+              {
+                "q": "mundo",
+                "pos": 1350,
+                "palabra": "vueltas",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "EL DINERO DA VUELTAS",
+              "palabra": "dinero"
+            }
+          }
+        },
+        "c6-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Recorrido",
+            "numeros": false,
+            "pasos": [
+              {
+                "dibujo": "edificio",
+                "t": "Otra empresa",
+                "palabra": "empresas"
+              },
+              {
+                "dibujo": "mundo",
+                "t": "Otro país",
+                "palabra": "países"
+              },
+              {
+                "dibujo": "fajos",
+                "t": "Vuelve",
+                "palabra": "volver"
+              }
+            ]
+          }
+        },
+        "c6-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "cosas": [
+              {
+                "q": "tienda",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "explique",
+                "tam": 0.9,
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "SIN RAZÓN DE NEGOCIO",
+              "palabra": "razón"
+            }
+          }
+        },
+        "c6-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "neutral",
+            "brazos": "normal",
+            "t": "No es un consejo legal",
+            "palabra": "consejo",
+            "caras": [
+              {
+                "cara": "habla",
+                "palabra": "miran"
+              }
+            ]
+          }
+        },
+        "c6-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "habla"
+              },
+              {
+                "q": "pregunta",
+                "pos": 960,
+                "palabra": "duda",
+                "tam": 0.8,
+                "hace": "late"
+              },
+              {
+                "q": "edificio",
+                "pos": 1450,
+                "palabra": "autoridad",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "RESPONDE LA AUTORIDAD",
+              "palabra": "responde"
+            }
+          }
+        },
+        "c6-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Repaso",
+            "numeros": false,
+            "circulo": true,
+            "pasos": [
+              {
+                "dibujo": "factura",
+                "t": "Factura",
+                "palabra": "factura"
+              },
+              {
+                "dibujo": "edificio",
+                "t": "Pantalla",
+                "palabra": "pantalla"
+              },
+              {
+                "dibujo": "banco",
+                "t": "Cuenta en Suiza",
+                "palabra": "Suiza"
+              },
+              {
+                "dibujo": "grafica_real",
+                "t": "Bolsa",
+                "palabra": "bolsa"
+              },
+              {
+                "dibujo": "martillo",
+                "t": "Condena",
+                "palabra": "condena"
+              }
+            ]
+          }
+        },
+        "c6-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 450,
+                "cara": "habla",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "alerta",
+                "pos": 1450,
+                "palabra": "tres",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "AHORA TE TOCA",
+              "palabra": "ahora"
+            }
+          }
+        },
+        "c6-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Cuéntalo en los comentarios",
+            "t": "¿Cuál señal habías visto?",
+            "opciones": [
+              "Nada comprado",
+              "No existe",
+              "Da vueltas"
+            ],
+            "cuenta": true,
+            "cara": "listo"
+          }
+        },
+        "c6-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "factura",
+                "pos": 480
+              },
+              {
+                "q": "equis",
+                "pos": 480,
+                "palabra": "mentir"
+              },
+              {
+                "q": "carretera",
+                "pos": 1400,
+                "palabra": "terreno",
+                "tam": 0.9
+              },
+              {
+                "q": "chulo",
+                "pos": 1400,
+                "palabra": "no",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "UN TERRENO NO MIENTE",
+              "palabra": "vacío"
+            }
+          }
+        },
+        "c6-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 960,
+                "cara": "risa",
+                "brazos": "saluda"
+              },
+              {
+                "q": "libreta",
+                "pos": 1350,
+                "palabra": "próxima"
+              }
+            ],
+            "rotulo": {
+              "t": "HASTA LA PRÓXIMA CUENTA",
+              "palabra": "Hasta"
+            }
+          }
+        }
+      },
+      "tarjeta": "c6-tarjeta"
     }
   ]
 }
