@@ -308,28 +308,369 @@
       "frases": [
         {
           "id": "f1",
-          "texto": "Diecisiete mil cuentas bancarias que el fisco de sus dueños no podía ver."
+          "escena": "c0-e01",
+          "texto": "Diecisiete mil cuentas bancarias que el fisco de sus dueños no podía ver.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c0-e02"
+            }
+          ]
         },
         {
           "id": "f2",
-          "texto": "Una cuenta fácil: alguien gana cien monedas, le dice a su fisco que ganó sesenta, y las otras cuarenta duermen en otro país. No cuadra."
+          "escena": "c0-e03",
+          "texto": "Una cuenta fácil: alguien gana cien monedas, le dice a su fisco que ganó sesenta, y las otras cuarenta duermen en otro país. No cuadra.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c0-e04"
+            },
+            {
+              "palabra": 18,
+              "escena": "c0-e05"
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "Es un ejemplo inventado, pero la historia es real: un banco suizo, un banquero que se volvió informante y un acuerdo con la justicia de Estados Unidos."
+          "escena": "c0-e06",
+          "texto": "Es un ejemplo inventado, pero la historia es real: un banco suizo, un banquero que se volvió informante y un acuerdo con la justicia de Estados Unidos.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c0-e07"
+            },
+            {
+              "palabra": 18,
+              "escena": "c0-e08"
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "En dos mil nueve, ese banco, UBS, reconoció que de unos veinte mil clientes de Estados Unidos, unos diecisiete mil habían ocultado su identidad y sus cuentas."
+          "escena": "c0-e09",
+          "texto": "En dos mil nueve, ese banco, UBS, reconoció que de unos veinte mil clientes de Estados Unidos, unos diecisiete mil habían ocultado su identidad y sus cuentas.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c0-e10"
+            },
+            {
+              "palabra": 17,
+              "escena": "c0-e11"
+            }
+          ]
         },
         {
           "id": "f5",
+          "escena": "c0-e12",
           "texto": "Al final sabrás qué señales dejó el caso. Antes, una pregunta: si el secreto es justo lo que impide mirar, ¿cómo se supo cuántas cuentas escondía un solo banco?",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c0-e13"
+            },
+            {
+              "palabra": 20,
+              "escena": "c0-e14"
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         }
       ],
-      "escenas": {},
+      "escenas": {
+        "c0-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Cuentas que el fisco no veía:",
+            "valor": "17.000",
+            "unidad": "cuentas bancarias",
+            "palabra": "Diecisiete",
+            "dibujo": "banco"
+          }
+        },
+        "c0-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "libreta",
+            "n": 30,
+            "desde": 3,
+            "rotulo": {
+              "t": "EL FISCO NO LAS VE",
+              "palabra": "fisco"
+            }
+          }
+        },
+        "c0-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "abre"
+              },
+              {
+                "q": "monedas",
+                "pos": 1350,
+                "tam": 1.3,
+                "palabra": "monedas",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "GANA 100 MONEDAS",
+              "palabra": "gana"
+            }
+          }
+        },
+        "c0-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "normal"
+              },
+              {
+                "q": "agente",
+                "pos": 1350,
+                "cara": "sospecha",
+                "lleva": "lupa",
+                "brazos": "lleva",
+                "seg": 0.3
+              }
+            ],
+            "globo": {
+              "t": "Gané 60",
+              "de": 0,
+              "palabra": "sesenta"
+            }
+          }
+        },
+        "c0-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "Ejemplo inventado",
+            "renglones": [
+              [
+                "Ganó",
+                "100"
+              ],
+              [
+                "Declaró",
+                "60"
+              ],
+              [
+                "Otro país",
+                "40",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "seg": 0.1
+              },
+              {
+                "seg": 0.6
+              },
+              {
+                "seg": 1.2
+              }
+            ],
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra",
+              "tam": 1.6,
+              "y": 850
+            },
+            "cara": "sospecha"
+          }
+        },
+        "c0-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "habla",
+            "t": "Inventado, pero real",
+            "palabra": "inventado"
+          }
+        },
+        "c0-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 1.1
+              },
+              {
+                "q": "banquero",
+                "pos": 1400,
+                "cara": "neutral",
+                "palabra": "banquero",
+                "entra": "izq"
+              }
+            ],
+            "rotulo": {
+              "t": "BANCO SUIZO",
+              "palabra": "suizo"
+            }
+          }
+        },
+        "c0-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "documento",
+                "pos": 430,
+                "y": 700,
+                "palabra": "acuerdo",
+                "tam": 0.8
+              },
+              {
+                "q": "ley",
+                "pos": 1520,
+                "y": 700,
+                "palabra": "justicia",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "ACUERDO CON EE. UU.",
+              "pos": "abajo",
+              "palabra": "acuerdo"
+            }
+          }
+        },
+        "c0-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "periodico",
+            "titulo": "UBS lo reconoció",
+            "dibujo": "banco",
+            "nombre": "Año 2009",
+            "quien": "agente",
+            "cara": "sospecha"
+          }
+        },
+        "c0-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 40,
+            "desde": 4,
+            "rotulo": {
+              "t": "UNOS 20.000 CLIENTES",
+              "palabra": "veinte"
+            }
+          }
+        },
+        "c0-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Ocultaron identidad y cuentas:",
+            "valor": "17.000",
+            "unidad": "de unos 20.000 clientes",
+            "palabra": "diecisiete",
+            "dibujo": "documento"
+          }
+        },
+        "c0-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "alerta",
+                "pos": 1350,
+                "palabra": "señales",
+                "entra": "aparece"
+              }
+            ],
+            "rotulo": {
+              "t": "AL FINAL: 3 SEÑALES",
+              "palabra": "señales"
+            }
+          }
+        },
+        "c0-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "candado",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "lupa",
+                "pos": 1350,
+                "palabra": "impide",
+                "hace": "late"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "mirar",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "EL SECRETO",
+              "palabra": "secreto"
+            }
+          }
+        },
+        "c0-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Pregunta",
+            "t": "¿Cómo se supo cuántas cuentas escondía un banco?",
+            "cuenta": true,
+            "cara": "habla",
+            "dibujo": "banco"
+          }
+        }
+      },
       "tarjeta": false
     },
     {
@@ -338,48 +679,801 @@
       "frases": [
         {
           "id": "f6",
-          "texto": "Empecemos con la cuenta, que es lo que mejor sabe hacer el Inspector. Es un ejemplo inventado, con números redondos: no es el caso de nadie."
+          "escena": "c1-e01",
+          "texto": "Empecemos con la cuenta, que es lo que mejor sabe hacer el Inspector. Es un ejemplo inventado, con números redondos: no es el caso de nadie.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c1-e02"
+            }
+          ]
         },
         {
           "id": "f7",
-          "texto": "Una persona gana cien monedas en su país. Al fisco le cuenta que ganó sesenta, y las otras cuarenta las pone en otra parte."
+          "escena": "c1-e03",
+          "texto": "Una persona gana cien monedas en su país. Al fisco le cuenta que ganó sesenta, y las otras cuarenta las pone en otra parte.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c1-e04"
+            },
+            {
+              "palabra": 15,
+              "escena": "c1-e05"
+            }
+          ]
         },
         {
           "id": "f8",
-          "texto": "Para el fisco de su país, esas cuarenta no existen. No hay un papel, no hay un recibo y no hay a quién preguntarle."
+          "escena": "c1-e06",
+          "texto": "Para el fisco de su país, esas cuarenta no existen. No hay un papel, no hay un recibo y no hay a quién preguntarle.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c1-e07"
+            }
+          ]
         },
         {
           "id": "f9",
-          "texto": "Y ahí está el truco de fondo: nadie lo puede ver desde afuera. No es que la plata esté muy bien escondida. Es que el fisco no tiene dónde mirar."
+          "escena": "c1-e08",
+          "texto": "Y ahí está el truco de fondo: nadie lo puede ver desde afuera. No es que la plata esté muy bien escondida. Es que el fisco no tiene dónde mirar.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c1-e09"
+            },
+            {
+              "palabra": 22,
+              "escena": "c1-e10"
+            }
+          ]
         },
         {
           "id": "f10",
+          "escena": "c1-e11",
           "texto": "Adivina antes de que lo diga: la persona ganó cien y el fisco conoce sesenta. ¿Cuántas monedas existen que el fisco no sabe que existen?",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c1-e12"
+            },
+            {
+              "palabra": 15,
+              "escena": "c1-e13"
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f11",
-          "texto": "Cuarenta. Dos de cada cinco monedas que ganó, fuera de toda cuenta."
+          "escena": "c1-e14",
+          "texto": "Cuarenta. Dos de cada cinco monedas que ganó, fuera de toda cuenta.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c1-e15"
+            }
+          ]
         },
         {
           "id": "f12",
-          "texto": "Si el Inspector pone lado a lado lo que ganó y lo que declaró, las dos columnas no se parecen: cien contra sesenta. No cuadra."
+          "escena": "c1-e16",
+          "texto": "Si el Inspector pone lado a lado lo que ganó y lo que declaró, las dos columnas no se parecen: cien contra sesenta. No cuadra.",
+          "cortes": [
+            {
+              "palabra": 14,
+              "escena": "c1-e17"
+            }
+          ]
         },
         {
           "id": "f13",
-          "texto": "Y esto no es cosa solo de Suiza ni de Estados Unidos. En Colombia, la ley habla de «jurisdicciones no cooperantes y de baja o nula imposición», lo que mucha gente llama paraísos fiscales."
+          "escena": "c1-e18",
+          "texto": "Y esto no es cosa solo de Suiza ni de Estados Unidos. En Colombia, la ley habla de «jurisdicciones no cooperantes y de baja o nula imposición», lo que mucha gente llama paraísos fiscales.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c1-e19"
+            },
+            {
+              "palabra": 19,
+              "escena": "c1-e20"
+            },
+            {
+              "palabra": 27,
+              "escena": "c1-e21"
+            }
+          ]
         },
         {
           "id": "f14",
-          "texto": "Un decreto de diciembre de dos mil veinticuatro trae la lista vigente, con veinticinco jurisdicciones. Y uno de los criterios para estar en ella es la falta de un intercambio efectivo de información."
+          "escena": "c1-e22",
+          "texto": "Un decreto de diciembre de dos mil veinticuatro trae la lista vigente, con veinticinco jurisdicciones. Y uno de los criterios para estar en ella es la falta de un intercambio efectivo de información.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c1-e23"
+            },
+            {
+              "palabra": 20,
+              "escena": "c1-e24"
+            }
+          ]
         },
         {
           "id": "f15",
-          "texto": "Fíjate en esa palabra: información. Para la ley, uno de los criterios es si el fisco de afuera puede preguntar y recibir respuesta."
+          "escena": "c1-e25",
+          "texto": "Fíjate en esa palabra: información. Para la ley, uno de los criterios es si el fisco de afuera puede preguntar y recibir respuesta.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c1-e26"
+            },
+            {
+              "palabra": 13,
+              "escena": "c1-e27"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c1-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 1",
+            "t": "La cuenta que nadie ve",
+            "dibujo": "libreta"
+          }
+        },
+        "c1-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "calculadora"
+              },
+              {
+                "q": "libreta",
+                "pos": 1350,
+                "palabra": "cuenta",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "LA CUENTA",
+              "palabra": "cuenta"
+            }
+          }
+        },
+        "c1-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "Ejemplo inventado",
+            "renglones": [
+              [
+                "Números",
+                "redondos"
+              ],
+              [
+                "Es un",
+                "ejemplo"
+              ],
+              [
+                "Caso de alguien",
+                "Nadie",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "redondos"
+              },
+              {
+                "palabra": "ejemplo"
+              },
+              {
+                "palabra": "nadie"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c1-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "abre"
+              },
+              {
+                "q": "monedas",
+                "pos": 1350,
+                "tam": 1.4,
+                "palabra": "cien",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "GANA 100 EN SU PAÍS",
+              "palabra": "gana"
+            }
+          }
+        },
+        "c1-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LO QUE GANÓ",
+              "dibujo": "monedas",
+              "t": "100 monedas",
+              "color": "verde",
+              "seg": 0.2
+            },
+            "der": {
+              "titulo": "LO QUE DICE",
+              "dibujo": "documento",
+              "t": "60 monedas",
+              "color": "rojo",
+              "palabra": "sesenta"
+            }
+          }
+        },
+        "c1-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 480,
+                "cara": "listo",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "monedas",
+                "pos": 960,
+                "tam": 0.9,
+                "palabra": "cuarenta",
+                "entra": "salto"
+              },
+              {
+                "q": "mundo",
+                "pos": 1450,
+                "palabra": "otra",
+                "hace": "flota"
+              }
+            ],
+            "rotulo": {
+              "t": "40 EN OTRA PARTE",
+              "palabra": "cuarenta"
+            }
+          }
+        },
+        "c1-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "sospecha",
+                "lleva": "lupa",
+                "brazos": "lleva"
+              },
+              {
+                "q": "monedas",
+                "pos": 1350,
+                "tam": 1.2,
+                "palabra": "cuarenta"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "existen",
+                "tam": 1
+              }
+            ],
+            "rotulo": {
+              "t": "PARA EL FISCO: NADA",
+              "palabra": "fisco"
+            }
+          }
+        },
+        "c1-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Lo que no hay",
+            "pasos": [
+              {
+                "dibujo": "documento",
+                "t": "Ni un papel",
+                "palabra": "No",
+                "marca": "equis"
+              },
+              {
+                "dibujo": "recibo",
+                "t": "Ni un recibo",
+                "palabra": "recibo",
+                "marca": "equis"
+              },
+              {
+                "dibujo": "persona",
+                "t": "Nadie a quién",
+                "palabra": "preguntarle",
+                "marca": "equis"
+              }
+            ]
+          }
+        },
+        "c1-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "sospecha",
+            "t": "El truco de fondo: nadie lo ve",
+            "palabra": "truco"
+          }
+        },
+        "c1-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "caja_fuerte",
+                "pos": 520,
+                "tam": 1.1
+              },
+              {
+                "q": "equis",
+                "pos": 520,
+                "palabra": "escondida",
+                "tam": 0.9
+              },
+              {
+                "q": "lupa",
+                "pos": 1350,
+                "palabra": "muy",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "NO ES UN ESCONDITE",
+              "palabra": "plata"
+            }
+          }
+        },
+        "c1-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "Lo que ve el fisco",
+            "renglones": [
+              [
+                "Declarado",
+                "60"
+              ],
+              [
+                "Sin datos",
+                "?",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "seg": 0.2
+              },
+              {
+                "palabra": "mirar"
+              }
+            ],
+            "quien": "agente",
+            "cara": "sospecha",
+            "lupa": {
+              "renglon": 2,
+              "t": "?",
+              "palabra": "dónde"
+            }
+          }
+        },
+        "c1-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "abre"
+              },
+              {
+                "q": "calculadora",
+                "pos": 1350,
+                "palabra": "persona",
+                "hace": "late"
+              }
+            ],
+            "globo": {
+              "t": "¡Adivina!",
+              "de": 0,
+              "palabra": "Adivina"
+            }
+          }
+        },
+        "c1-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "GANÓ",
+              "dibujo": "monedas",
+              "t": "Cien monedas",
+              "color": "verde",
+              "palabra": "cien"
+            },
+            "der": {
+              "titulo": "EL FISCO CONOCE",
+              "dibujo": "documento",
+              "t": "Sesenta monedas",
+              "color": "rojo",
+              "palabra": "sesenta"
+            }
+          }
+        },
+        "c1-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Adivina",
+            "t": "¿Cuántas monedas no conoce el fisco?",
+            "cuenta": true,
+            "cara": "listo",
+            "dibujo": "calculadora"
+          }
+        },
+        "c1-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "El fisco no las ve:",
+            "valor": "40",
+            "unidad": "monedas",
+            "palabra": "Cuarenta",
+            "dibujo": "monedas",
+            "hace": "late",
+            "nota": "Dos de cada cinco"
+          }
+        },
+        "c1-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "moneda",
+            "n": 5,
+            "desde": 5,
+            "rotulo": {
+              "t": "FUERA DE TODA CUENTA",
+              "palabra": "fuera"
+            }
+          }
+        },
+        "c1-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LO QUE GANÓ",
+              "dibujo": "fajos",
+              "t": "Cien monedas",
+              "color": "verde",
+              "palabra": "ganó"
+            },
+            "der": {
+              "titulo": "LO QUE DECLARÓ",
+              "dibujo": "documento",
+              "t": "Sesenta monedas",
+              "color": "rojo",
+              "palabra": "declaró"
+            }
+          }
+        },
+        "c1-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "Dos columnas",
+            "renglones": [
+              [
+                "Ganó",
+                "100"
+              ],
+              [
+                "Declaró",
+                "60",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "cien"
+              },
+              {
+                "palabra": "sesenta"
+              }
+            ],
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra",
+              "tam": 1.6,
+              "y": 850
+            },
+            "cara": "sospecha"
+          }
+        },
+        "c1-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "titulo": "NO SOLO DE ALLÁ",
+            "centro": [
+              -48,
+              40
+            ],
+            "ancho": 170,
+            "puntos": [
+              {
+                "t": "Suiza",
+                "lugar": [
+                  8.2,
+                  46.8
+                ],
+                "lado": "der",
+                "palabra": "Suiza"
+              },
+              {
+                "t": "Estados Unidos",
+                "lugar": [
+                  -98,
+                  39
+                ],
+                "lado": "abajo",
+                "palabra": "Estados"
+              }
+            ]
+          }
+        },
+        "c1-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "neutral",
+                "lleva": "documento",
+                "brazos": "lleva"
+              },
+              {
+                "q": "ley",
+                "pos": 1300,
+                "tam": 1.2,
+                "palabra": "ley"
+              }
+            ],
+            "rotulo": {
+              "t": "COLOMBIA",
+              "palabra": "Colombia"
+            }
+          }
+        },
+        "c1-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Jurisdicciones",
+            "renglones": [
+              [
+                "No cooperantes",
+                "Lista"
+              ],
+              [
+                "Baja o nula imposición",
+                "Lista",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "cooperantes"
+              },
+              {
+                "palabra": "baja"
+              }
+            ],
+            "quien": "empleado",
+            "cara": "habla"
+          }
+        },
+        "c1-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "mundo",
+                "pos": 1350,
+                "tam": 1.2,
+                "palabra": "paraísos",
+                "hace": "flota"
+              }
+            ],
+            "rotulo": {
+              "t": "PARAÍSOS FISCALES",
+              "palabra": "paraísos"
+            }
+          }
+        },
+        "c1-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "Un decreto",
+            "renglones": [
+              [
+                "Fecha",
+                "Diciembre de 2024"
+              ],
+              [
+                "Trae",
+                "La lista vigente"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "diciembre"
+              },
+              {
+                "palabra": "lista"
+              }
+            ],
+            "quien": "agente",
+            "cara": "habla"
+          }
+        },
+        "c1-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "La lista vigente trae:",
+            "valor": "25",
+            "unidad": "jurisdicciones",
+            "palabra": "veinticinco",
+            "dibujo": "ley"
+          }
+        },
+        "c1-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "sospecha",
+                "lleva": "documento",
+                "brazos": "lleva"
+              },
+              {
+                "q": "mundo",
+                "pos": 1350,
+                "palabra": "intercambio",
+                "hace": "flota"
+              }
+            ],
+            "rotulo": {
+              "t": "SIN INTERCAMBIO EFECTIVO",
+              "palabra": "falta"
+            }
+          }
+        },
+        "c1-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "habla",
+            "t": "Fíjate en esa palabra: información",
+            "palabra": "información"
+          }
+        },
+        "c1-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "neutral",
+                "lleva": "documento",
+                "brazos": "lleva"
+              },
+              {
+                "q": "ley",
+                "pos": 1300,
+                "tam": 1.2,
+                "palabra": "ley"
+              }
+            ],
+            "rotulo": {
+              "t": "UN CRITERIO",
+              "palabra": "criterios"
+            }
+          }
+        },
+        "c1-e27": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "¿Puede el fisco de afuera?",
+            "pasos": [
+              {
+                "dibujo": "mundo",
+                "t": "Fisco de afuera",
+                "palabra": "si"
+              },
+              {
+                "dibujo": "documento",
+                "t": "Pregunta",
+                "palabra": "preguntar"
+              },
+              {
+                "dibujo": "carta",
+                "t": "Respuesta",
+                "palabra": "respuesta"
+              }
+            ]
+          }
+        }
+      },
+      "tarjeta": "c1-tarjeta"
     },
     {
       "id": "c2",
@@ -387,38 +1481,731 @@
       "frases": [
         {
           "id": "f16",
-          "texto": "Dibujemos el mecanismo con las cuarenta monedas de nuestro ejemplo. Primero: hay un banco, en otro país, para el que el secreto es parte del servicio."
+          "escena": "c2-e01",
+          "texto": "Dibujemos el mecanismo con las cuarenta monedas de nuestro ejemplo. Primero: hay un banco, en otro país, para el que el secreto es parte del servicio.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c2-e02"
+            },
+            {
+              "palabra": 17,
+              "escena": "c2-e03"
+            }
+          ]
         },
         {
           "id": "f17",
-          "texto": "Segundo: ese país mantiene el secreto bancario y lo defiende. En dos mil nueve, el gobierno suizo dijo que seguía intacto, que servía para proteger la privacidad y que no protegía a quienes defraudan al fisco."
+          "escena": "c2-e04",
+          "texto": "Segundo: ese país mantiene el secreto bancario y lo defiende. En dos mil nueve, el gobierno suizo dijo que seguía intacto, que servía para proteger la privacidad y que no protegía a quienes defraudan al fisco.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c2-e05"
+            },
+            {
+              "palabra": 20,
+              "escena": "c2-e06"
+            },
+            {
+              "palabra": 27,
+              "escena": "c2-e07"
+            }
+          ]
         },
         {
           "id": "f18",
-          "texto": "Tercero: el fisco de origen no puede ver esa cuenta. Pregunta, pero nadie le responde. Solo se abre con una denuncia, una investigación o un acuerdo entre países."
+          "escena": "c2-e08",
+          "texto": "Tercero: el fisco de origen no puede ver esa cuenta. Pregunta, pero nadie le responde. Solo se abre con una denuncia, una investigación o un acuerdo entre países.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c2-e09"
+            },
+            {
+              "palabra": 15,
+              "escena": "c2-e10"
+            }
+          ]
         },
         {
           "id": "f19",
-          "texto": "Y cuarto, el detalle que lo explica todo: el secreto no es un efecto secundario. Es lo que se vende. Un profesor de Wharton lo resumió en dos mil nueve: el secreto está en el corazón de la banca suiza."
+          "escena": "c2-e11",
+          "texto": "Y cuarto, el detalle que lo explica todo: el secreto no es un efecto secundario. Es lo que se vende. Un profesor de Wharton lo resumió en dos mil nueve: el secreto está en el corazón de la banca suiza.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c2-e12"
+            },
+            {
+              "palabra": 20,
+              "escena": "c2-e13"
+            },
+            {
+              "palabra": 30,
+              "escena": "c2-e14"
+            }
+          ]
         },
         {
           "id": "f20",
-          "texto": "Fíjate en lo que falta en este tablero. No hay un ladrón entrando por la ventana. Hay una cuenta, una ley y un silencio."
+          "escena": "c2-e15",
+          "texto": "Fíjate en lo que falta en este tablero. No hay un ladrón entrando por la ventana. Hay una cuenta, una ley y un silencio.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c2-e16"
+            },
+            {
+              "palabra": 16,
+              "escena": "c2-e17"
+            }
+          ]
         },
         {
           "id": "f21",
-          "texto": "Ojo con la línea: el secreto bancario, por sí solo, no fue lo que se juzgó. El cargo fue conspirar para engañar al fisco de Estados Unidos y ocultarle cuentas."
+          "escena": "c2-e18",
+          "texto": "Ojo con la línea: el secreto bancario, por sí solo, no fue lo que se juzgó. El cargo fue conspirar para engañar al fisco de Estados Unidos y ocultarle cuentas.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c2-e19"
+            },
+            {
+              "palabra": 20,
+              "escena": "c2-e20"
+            }
+          ]
         },
         {
           "id": "f22",
-          "texto": "Y este tablero sirve para entender, no para copiar. El Inspector no explica cómo se abre una cuenta ni cómo se evita un reporte. Explica cómo funciona el engaño y cómo cayó."
+          "escena": "c2-e21",
+          "texto": "Y este tablero sirve para entender, no para copiar. El Inspector no explica cómo se abre una cuenta ni cómo se evita un reporte. Explica cómo funciona el engaño y cómo cayó.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c2-e22"
+            },
+            {
+              "palabra": 24,
+              "escena": "c2-e23"
+            }
+          ]
         },
         {
           "id": "f23",
-          "texto": "Para eso hace falta un caso real, uno con acuerdo y con condena. Y empieza con un banquero."
+          "escena": "c2-e24",
+          "texto": "Para eso hace falta un caso real, uno con acuerdo y con condena. Y empieza con un banquero.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c2-e25"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c2-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 2",
+            "t": "El secreto es el producto",
+            "dibujo": "candado"
+          }
+        },
+        "c2-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "monedas",
+                "pos": 1350,
+                "tam": 1.2,
+                "palabra": "cuarenta",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "EL MECANISMO",
+              "palabra": "mecanismo"
+            }
+          }
+        },
+        "c2-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 1.1
+              },
+              {
+                "q": "mundo",
+                "pos": 1400,
+                "palabra": "otro",
+                "hace": "flota"
+              }
+            ],
+            "rotulo": {
+              "t": "PRIMERO: UN BANCO",
+              "palabra": "Primero"
+            }
+          }
+        },
+        "c2-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "banquero",
+            "cara": "neutral",
+            "t": "El secreto es parte del servicio",
+            "palabra": "secreto"
+          }
+        },
+        "c2-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "candado",
+                "pos": 520,
+                "tam": 1.3
+              },
+              {
+                "q": "banco",
+                "pos": 1380,
+                "palabra": "bancario",
+                "tam": 1
+              }
+            ],
+            "rotulo": {
+              "t": "SEGUNDO: SECRETO BANCARIO",
+              "palabra": "Segundo"
+            }
+          }
+        },
+        "c2-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "periodico",
+            "titulo": "Suiza: secreto intacto",
+            "dibujo": "candado",
+            "nombre": "Dice el gobierno suizo, 2009",
+            "quien": "empleado",
+            "cara": "habla"
+          }
+        },
+        "c2-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "normal"
+              },
+              {
+                "q": "candado",
+                "pos": 1350,
+                "palabra": "proteger",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "PROTEGER LA PRIVACIDAD",
+              "palabra": "proteger"
+            }
+          }
+        },
+        "c2-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "PRIVACIDAD",
+              "dibujo": "candado",
+              "t": "Sí la protege",
+              "color": "verde",
+              "seg": 0.2,
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "DEFRAUDAR",
+              "dibujo": "documento",
+              "t": "No lo protege",
+              "color": "rojo",
+              "palabra": "protegía",
+              "marca": "equis"
+            }
+          }
+        },
+        "c2-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "sospecha",
+                "lleva": "lupa",
+                "brazos": "lleva"
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1350,
+                "tam": 1.1,
+                "palabra": "origen"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "ver",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "TERCERO: EL FISCO NO VE",
+              "palabra": "Tercero"
+            }
+          }
+        },
+        "c2-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "agente",
+            "cara": "sospecha",
+            "t": "Pregunta, pero nadie responde",
+            "palabra": "Pregunta"
+          }
+        },
+        "c2-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Solo se abre con",
+            "pasos": [
+              {
+                "dibujo": "documento",
+                "t": "Denuncia",
+                "palabra": "Solo"
+              },
+              {
+                "dibujo": "lupa",
+                "t": "Investigación",
+                "palabra": "investigación"
+              },
+              {
+                "dibujo": "ley",
+                "t": "Acuerdo",
+                "palabra": "acuerdo"
+              }
+            ]
+          }
+        },
+        "c2-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "listo",
+            "t": "El detalle que lo explica todo",
+            "palabra": "detalle"
+          }
+        },
+        "c2-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "tienda",
+            "cosas": [
+              {
+                "q": "candado",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "equis",
+                "pos": 520,
+                "palabra": "efecto",
+                "tam": 0.9
+              },
+              {
+                "q": "etiqueta",
+                "pos": 1350,
+                "palabra": "vende",
+                "tam": 1.2,
+                "entra": "cae"
+              }
+            ],
+            "rotulo": {
+              "t": "EL SECRETO SE VENDE",
+              "palabra": "secundario"
+            }
+          }
+        },
+        "c2-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "libreta",
+                "pos": 1350,
+                "palabra": "Wharton",
+                "tam": 1
+              }
+            ],
+            "rotulo": {
+              "t": "UN PROFESOR DE WHARTON",
+              "palabra": "profesor"
+            }
+          }
+        },
+        "c2-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "Profesor, 2009",
+            "renglones": [
+              "El secreto está en el corazón",
+              "de la banca suiza"
+            ],
+            "momentos": [
+              {
+                "palabra": "secreto"
+              },
+              {
+                "palabra": "banca"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c2-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "El mecanismo",
+            "pasos": [
+              {
+                "dibujo": "banco",
+                "t": "Un banco",
+                "seg": 0.1
+              },
+              {
+                "dibujo": "candado",
+                "t": "Un secreto",
+                "seg": 0.6
+              },
+              {
+                "dibujo": "agente",
+                "t": "Un fisco que no ve",
+                "seg": 1.1
+              },
+              {
+                "dibujo": "etiqueta",
+                "t": "Todo se vende",
+                "seg": 1.6
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c2-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "noche",
+            "cosas": [
+              {
+                "q": "ladron",
+                "pos": 560,
+                "cara": "neutral"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "ladrón",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "SIN LADRÓN",
+              "palabra": "ladrón"
+            }
+          }
+        },
+        "c2-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Lo que sí hay",
+            "pasos": [
+              {
+                "dibujo": "libreta",
+                "t": "Una cuenta",
+                "palabra": "Hay"
+              },
+              {
+                "dibujo": "ley",
+                "t": "Una ley",
+                "palabra": "ley"
+              },
+              {
+                "dibujo": "candado",
+                "t": "Un silencio",
+                "palabra": "silencio"
+              }
+            ]
+          }
+        },
+        "c2-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "candado",
+                "pos": 430,
+                "y": 640,
+                "tam": 0.8
+              },
+              {
+                "q": "equis",
+                "pos": 430,
+                "y": 640,
+                "palabra": "solo",
+                "tam": 0.7
+              }
+            ],
+            "rotulo": {
+              "t": "NO SE JUZGÓ EL SECRETO",
+              "pos": "abajo",
+              "palabra": "secreto"
+            }
+          }
+        },
+        "c2-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "EL SECRETO",
+              "dibujo": "candado",
+              "t": "No fue lo juzgado",
+              "color": "rojo",
+              "seg": 0.2,
+              "marca": "equis"
+            },
+            "der": {
+              "titulo": "EL CARGO",
+              "dibujo": "documento",
+              "t": "Conspirar y engañar",
+              "color": "verde",
+              "palabra": "cargo"
+            }
+          }
+        },
+        "c2-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "El cargo",
+            "renglones": [
+              [
+                "Cargo",
+                "Conspirar"
+              ],
+              [
+                "Contra",
+                "El fisco de EE. UU."
+              ],
+              [
+                "Ocultar",
+                "Cuentas",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "seg": 0.1
+              },
+              {
+                "palabra": "fisco"
+              },
+              {
+                "palabra": "ocultarle"
+              }
+            ],
+            "quien": "agente",
+            "cara": "sospecha"
+          }
+        },
+        "c2-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "ENTENDER",
+              "dibujo": "libreta",
+              "t": "Para eso sirve",
+              "color": "verde",
+              "palabra": "entender",
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "COPIAR",
+              "dibujo": "documento",
+              "t": "Para eso no",
+              "color": "rojo",
+              "palabra": "copiar",
+              "marca": "equis"
+            }
+          }
+        },
+        "c2-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "frente"
+              },
+              {
+                "q": "libreta",
+                "pos": 1100,
+                "palabra": "cuenta",
+                "tam": 0.9
+              },
+              {
+                "q": "documento",
+                "pos": 1650,
+                "palabra": "reporte",
+                "tam": 0.9
+              },
+              {
+                "q": "equis",
+                "pos": 1375,
+                "palabra": "ni",
+                "tam": 1.7
+              }
+            ],
+            "rotulo": {
+              "t": "NO ES UNA GUÍA",
+              "palabra": "explica"
+            }
+          }
+        },
+        "c2-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Lo que sí explica",
+            "pasos": [
+              {
+                "dibujo": "libreta",
+                "t": "Cómo funciona",
+                "palabra": "Explica"
+              },
+              {
+                "dibujo": "grafica_baja",
+                "t": "Cómo cayó",
+                "palabra": "cayó"
+              }
+            ]
+          }
+        },
+        "c2-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Un caso real",
+            "renglones": [
+              [
+                "Con",
+                "Acuerdo"
+              ],
+              [
+                "Con",
+                "Condena",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "acuerdo"
+              },
+              {
+                "palabra": "condena"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c2-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 960,
+                "cara": "neutral",
+                "entra": "salto",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "EMPIEZA CON UN BANQUERO",
+              "palabra": "banquero"
+            }
+          }
+        }
+      },
+      "tarjeta": "c2-tarjeta"
     },
     {
       "id": "c3",
@@ -426,42 +2213,952 @@
       "frases": [
         {
           "id": "f24",
-          "texto": "El banco se llama UBS y es suizo. En su negocio con clientes de Estados Unidos trabajaban banqueros privados, y uno de ellos se llamaba Bradley Birkenfeld."
+          "escena": "c3-e01",
+          "texto": "El banco se llama UBS y es suizo. En su negocio con clientes de Estados Unidos trabajaban banqueros privados, y uno de ellos se llamaba Bradley Birkenfeld.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c3-e02"
+            },
+            {
+              "palabra": 19,
+              "escena": "c3-e03"
+            }
+          ]
         },
         {
           "id": "f25",
-          "texto": "Según la Comisión de Valores de Estados Unidos, de mil novecientos noventa y nueve a dos mil ocho el banco atendió a miles de clientes de ese país sin el registro que exige la ley."
+          "escena": "c3-e04",
+          "texto": "Según la Comisión de Valores de Estados Unidos, de mil novecientos noventa y nueve a dos mil ocho el banco atendió a miles de clientes de ese país sin el registro que exige la ley.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c3-e05"
+            },
+            {
+              "palabra": 18,
+              "escena": "c3-e06"
+            },
+            {
+              "palabra": 28,
+              "escena": "c3-e07"
+            }
+          ]
         },
         {
           "id": "f26",
-          "texto": "Sus asesores viajaban a Estados Unidos a atender a esos clientes. Según los documentos que Birkenfeld entregó después, esos viajes eran secretos."
+          "escena": "c3-e08",
+          "texto": "Sus asesores viajaban a Estados Unidos a atender a esos clientes. Según los documentos que Birkenfeld entregó después, esos viajes eran secretos.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c3-e09"
+            },
+            {
+              "palabra": 18,
+              "escena": "c3-e10"
+            }
+          ]
         },
         {
           "id": "f27",
-          "texto": "En dos mil siete, Birkenfeld buscó al Departamento de Justicia y al IRS, el fisco de Estados Unidos, y les ofreció información sobre ese negocio."
+          "escena": "c3-e11",
+          "texto": "En dos mil siete, Birkenfeld buscó al Departamento de Justicia y al IRS, el fisco de Estados Unidos, y les ofreció información sobre ese negocio.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c3-e12"
+            },
+            {
+              "palabra": 13,
+              "escena": "c3-e13"
+            }
+          ]
         },
         {
           "id": "f28",
-          "texto": "Pero no era un testigo cualquiera. También había ayudado a un cliente multimillonario a esconder unos doscientos millones de dólares. En junio de dos mil ocho se declaró culpable de conspirar para defraudar a Estados Unidos."
+          "escena": "c3-e14",
+          "texto": "Pero no era un testigo cualquiera. También había ayudado a un cliente multimillonario a esconder unos doscientos millones de dólares. En junio de dos mil ocho se declaró culpable de conspirar para defraudar a Estados Unidos.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c3-e15"
+            },
+            {
+              "palabra": 13,
+              "escena": "c3-e16"
+            },
+            {
+              "palabra": 20,
+              "escena": "c3-e17"
+            },
+            {
+              "palabra": 30,
+              "escena": "c3-e18"
+            }
+          ]
         },
         {
           "id": "f29",
-          "texto": "Ese mismo año, el IRS le pidió a un tribunal de Florida que obligara a UBS a entregar los nombres de sus clientes de Estados Unidos."
+          "escena": "c3-e19",
+          "texto": "Ese mismo año, el IRS le pidió a un tribunal de Florida que obligara a UBS a entregar los nombres de sus clientes de Estados Unidos.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c3-e20"
+            },
+            {
+              "palabra": 18,
+              "escena": "c3-e21"
+            }
+          ]
         },
         {
           "id": "f30",
-          "texto": "En febrero de dos mil nueve, UBS firmó un acuerdo con la justicia de Estados Unidos. Pagó setecientos ochenta millones de dólares, entregó los datos de algunos clientes y se comprometió a dejar de atender a clientes de Estados Unidos con cuentas sin declarar."
+          "escena": "c3-e22",
+          "texto": "En febrero de dos mil nueve, UBS firmó un acuerdo con la justicia de Estados Unidos. Pagó setecientos ochenta millones de dólares, entregó los datos de algunos clientes y se comprometió a dejar de atender a clientes de Estados Unidos con cuentas sin declarar.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c3-e23"
+            },
+            {
+              "palabra": 16,
+              "escena": "c3-e24"
+            },
+            {
+              "palabra": 22,
+              "escena": "c3-e25"
+            },
+            {
+              "palabra": 29,
+              "escena": "c3-e26"
+            },
+            {
+              "palabra": 37,
+              "escena": "c3-e27"
+            }
+          ]
         },
         {
           "id": "f31",
-          "texto": "No fue una condena. Fue un acuerdo para suspender el proceso: si cumplía durante dieciocho meses, la fiscalía pediría archivar los cargos."
+          "escena": "c3-e28",
+          "texto": "No fue una condena. Fue un acuerdo para suspender el proceso: si cumplía durante dieciocho meses, la fiscalía pediría archivar los cargos.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c3-e29"
+            },
+            {
+              "palabra": 16,
+              "escena": "c3-e30"
+            }
+          ]
         },
         {
           "id": "f32",
-          "texto": "Los primeros datos fueron unos doscientos cincuenta nombres. En agosto, otro acuerdo entre Suiza y Estados Unidos permitió pedir unas cuatro mil cuatrocientas cincuenta cuentas más, a cambio de que el IRS retirara su demanda contra el banco."
+          "escena": "c3-e31",
+          "texto": "Los primeros datos fueron unos doscientos cincuenta nombres. En agosto, otro acuerdo entre Suiza y Estados Unidos permitió pedir unas cuatro mil cuatrocientas cincuenta cuentas más, a cambio de que el IRS retirara su demanda contra el banco.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c3-e32"
+            },
+            {
+              "palabra": 17,
+              "escena": "c3-e33"
+            },
+            {
+              "palabra": 25,
+              "escena": "c3-e34"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c3-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 3",
+            "t": "Un banco y un banquero",
+            "dibujo": "banco"
+          }
+        },
+        "c3-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1400,
+                "palabra": "suizo"
+              }
+            ],
+            "rotulo": {
+              "t": "UBS: BANCO SUIZO",
+              "palabra": "UBS"
+            }
+          }
+        },
+        "c3-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "titulo": "UBS Y SUS CLIENTES",
+            "centro": [
+              -45,
+              40
+            ],
+            "ancho": 150,
+            "puntos": [
+              {
+                "t": "Suiza",
+                "lugar": [
+                  8.2,
+                  46.8
+                ],
+                "lado": "der",
+                "seg": 0.1
+              },
+              {
+                "t": "Estados Unidos",
+                "lugar": [
+                  -98,
+                  39
+                ],
+                "lado": "abajo",
+                "palabra": "Estados"
+              }
+            ]
+          }
+        },
+        "c3-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "banquero",
+            "cara": "neutral",
+            "t": "Bradley Birkenfeld, banquero privado",
+            "palabra": "Bradley"
+          }
+        },
+        "c3-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "sospecha",
+                "lleva": "lupa",
+                "brazos": "lleva"
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "Valores",
+                "tam": 1
+              }
+            ],
+            "rotulo": {
+              "t": "COMISIÓN DE VALORES",
+              "palabra": "Comisión"
+            }
+          }
+        },
+        "c3-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "linea",
+            "titulo": "EL PERIODO",
+            "puntos": [
+              {
+                "fecha": "1999",
+                "t": "Desde aquí",
+                "dibujo": "banco",
+                "palabra": "novecientos"
+              },
+              {
+                "fecha": "2008",
+                "t": "Hasta aquí",
+                "dibujo": "calendario",
+                "palabra": "ocho"
+              }
+            ]
+          }
+        },
+        "c3-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 40,
+            "desde": 5,
+            "rotulo": {
+              "t": "MILES DE CLIENTES",
+              "palabra": "miles"
+            }
+          }
+        },
+        "c3-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "documento",
+                "pos": 520,
+                "tam": 1.1
+              },
+              {
+                "q": "equis",
+                "pos": 520,
+                "palabra": "registro",
+                "tam": 1
+              },
+              {
+                "q": "ley",
+                "pos": 1350,
+                "palabra": "ley",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "SIN REGISTRO",
+              "palabra": "sin"
+            }
+          }
+        },
+        "c3-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 480,
+                "cara": "neutral"
+              },
+              {
+                "q": "avion",
+                "pos": 1000,
+                "palabra": "viajaban",
+                "entra": "izq",
+                "arriba": true
+              },
+              {
+                "q": "senora",
+                "pos": 1500,
+                "palabra": "clientes",
+                "cara": "listo"
+              }
+            ],
+            "rotulo": {
+              "t": "VIAJES A EE. UU.",
+              "pos": "abajo",
+              "palabra": "Estados"
+            }
+          }
+        },
+        "c3-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "Según Birkenfeld",
+            "renglones": [
+              [
+                "Entregó",
+                "Documentos"
+              ],
+              [
+                "Sobre",
+                "Los viajes"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "entregó"
+              },
+              {
+                "palabra": "después"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c3-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "noche",
+            "cosas": [
+              {
+                "q": "avion",
+                "pos": 560,
+                "tam": 1.2,
+                "hace": "flota"
+              },
+              {
+                "q": "candado",
+                "pos": 1350,
+                "palabra": "secretos",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "VIAJES SECRETOS",
+              "palabra": "viajes"
+            }
+          }
+        },
+        "c3-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "2007",
+            "quien": "banquero",
+            "cara": "neutral"
+          }
+        },
+        "c3-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "JUSTICIA",
+              "dibujo": "balanza",
+              "t": "Departamento de Justicia",
+              "color": "verde",
+              "palabra": "Justicia"
+            },
+            "der": {
+              "titulo": "EL IRS",
+              "dibujo": "edificio",
+              "t": "El fisco de EE. UU.",
+              "color": "verde",
+              "palabra": "IRS"
+            }
+          }
+        },
+        "c3-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 480,
+                "cara": "neutral",
+                "lleva": "documento",
+                "brazos": "lleva"
+              },
+              {
+                "q": "agente",
+                "pos": 1400,
+                "cara": "sospecha",
+                "seg": 0.3
+              }
+            ],
+            "rotulo": {
+              "t": "OFRECIÓ INFORMACIÓN",
+              "palabra": "ofreció"
+            }
+          }
+        },
+        "c3-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "banquero",
+            "cara": "neutral",
+            "t": "No era un testigo cualquiera",
+            "palabra": "testigo"
+          }
+        },
+        "c3-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 480,
+                "cara": "neutral"
+              },
+              {
+                "q": "senor",
+                "pos": 1000,
+                "palabra": "cliente",
+                "cara": "neutral"
+              },
+              {
+                "q": "fajos",
+                "pos": 1500,
+                "palabra": "multimillonario",
+                "tam": 1
+              }
+            ],
+            "rotulo": {
+              "t": "CLIENTE MULTIMILLONARIO",
+              "palabra": "multimillonario"
+            }
+          }
+        },
+        "c3-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Esconder unos",
+            "valor": "200",
+            "unidad": "millones de dólares",
+            "palabra": "doscientos"
+          }
+        },
+        "c3-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Junio",
+            "quien": "banquero",
+            "cara": "neutral",
+            "globo": {
+              "t": "Culpable",
+              "palabra": "culpable"
+            }
+          }
+        },
+        "c3-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "banquero",
+                "pos": 430,
+                "cara": "neutral",
+                "seg": 0.3
+              },
+              {
+                "q": "documento",
+                "pos": 1520,
+                "palabra": "defraudar",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "CONSPIRAR PARA DEFRAUDAR",
+              "pos": "abajo",
+              "palabra": "conspirar"
+            }
+          }
+        },
+        "c3-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "agente",
+                "pos": 430,
+                "cara": "sospecha",
+                "seg": 0.3
+              },
+              {
+                "q": "documento",
+                "pos": 1520,
+                "palabra": "pidió",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "IRS ANTE UN TRIBUNAL",
+              "pos": "abajo",
+              "palabra": "tribunal"
+            }
+          }
+        },
+        "c3-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "titulo": "FLORIDA",
+            "centro": [
+              -83,
+              28
+            ],
+            "ancho": 14,
+            "puntos": [
+              {
+                "t": "Florida",
+                "lugar": [
+                  -81.5,
+                  28.3
+                ],
+                "lado": "der",
+                "palabra": "Florida"
+              }
+            ]
+          }
+        },
+        "c3-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Lo que pidió",
+            "renglones": [
+              [
+                "Entregar",
+                "Los nombres"
+              ],
+              [
+                "Clientes",
+                "De EE. UU.",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "nombres"
+              },
+              {
+                "palabra": "clientes"
+              }
+            ],
+            "quien": "agente",
+            "cara": "sospecha"
+          }
+        },
+        "c3-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "calendario",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "banco",
+                "pos": 1350,
+                "palabra": "UBS",
+                "tam": 1
+              }
+            ],
+            "rotulo": {
+              "t": "FEBRERO DE 2009",
+              "palabra": "febrero"
+            }
+          }
+        },
+        "c3-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "documento",
+                "pos": 960,
+                "palabra": "acuerdo",
+                "tam": 0.9
+              },
+              {
+                "q": "ley",
+                "pos": 1400,
+                "palabra": "justicia",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "ACUERDO CON LA JUSTICIA",
+              "palabra": "acuerdo"
+            }
+          }
+        },
+        "c3-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Pagó:",
+            "valor": "780",
+            "unidad": "millones de dólares",
+            "palabra": "setecientos",
+            "dibujo": "banco"
+          }
+        },
+        "c3-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "agente",
+                "pos": 1400,
+                "cara": "sospecha",
+                "seg": 0.3
+              }
+            ],
+            "vuelan": {
+              "q": "documento",
+              "de": 0,
+              "palabra": "datos"
+            },
+            "rotulo": {
+              "t": "DATOS DE ALGUNOS CLIENTES",
+              "palabra": "datos"
+            }
+          }
+        },
+        "c3-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "SE COMPROMETIÓ",
+              "dibujo": "ley",
+              "t": "A dejar de atender",
+              "color": "verde",
+              "palabra": "comprometió"
+            },
+            "der": {
+              "titulo": "EXCLUIDOS",
+              "dibujo": "libreta",
+              "t": "Cuentas sin declarar",
+              "color": "rojo",
+              "palabra": "clientes",
+              "marca": "equis"
+            }
+          }
+        },
+        "c3-e27": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "sospecha",
+                "lleva": "lupa",
+                "brazos": "lleva"
+              },
+              {
+                "q": "libreta",
+                "pos": 1350,
+                "palabra": "cuentas",
+                "tam": 1.1
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "declarar",
+                "tam": 1
+              }
+            ],
+            "rotulo": {
+              "t": "SIN DECLARAR",
+              "palabra": "sin"
+            }
+          }
+        },
+        "c3-e28": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "martillo",
+                "pos": 430,
+                "y": 640,
+                "tam": 0.8
+              },
+              {
+                "q": "equis",
+                "pos": 430,
+                "y": 640,
+                "palabra": "condena",
+                "tam": 0.7
+              },
+              {
+                "q": "documento",
+                "pos": 1520,
+                "palabra": "acuerdo",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "NO FUE CONDENA",
+              "pos": "abajo",
+              "palabra": "condena"
+            }
+          }
+        },
+        "c3-e29": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Si cumplía durante:",
+            "valor": "18",
+            "unidad": "meses",
+            "palabra": "dieciocho"
+          }
+        },
+        "c3-e30": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Los cargos",
+            "renglones": [
+              [
+                "Fiscalía",
+                "Pediría archivar"
+              ],
+              [
+                "Cargos",
+                "Archivados",
+                "verde"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "fiscalía"
+              },
+              {
+                "palabra": "archivar"
+              }
+            ],
+            "quien": "agente",
+            "cara": "neutral"
+          }
+        },
+        "c3-e31": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 25,
+            "desde": 3,
+            "rotulo": {
+              "t": "UNOS 250 NOMBRES",
+              "palabra": "doscientos"
+            }
+          }
+        },
+        "c3-e32": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 420,
+                "cara": "neutral"
+              },
+              {
+                "q": "empleado",
+                "pos": 1500,
+                "cara": "neutral",
+                "seg": 0.3
+              },
+              {
+                "q": "documento",
+                "pos": 960,
+                "palabra": "acuerdo",
+                "tam": 1
+              }
+            ],
+            "rotulo": {
+              "t": "AGOSTO: OTRO ACUERDO",
+              "palabra": "agosto"
+            }
+          }
+        },
+        "c3-e33": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Podían pedir unas",
+            "valor": "4.450",
+            "unidad": "cuentas más",
+            "palabra": "unas"
+          }
+        },
+        "c3-e34": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "SE PIDEN",
+              "dibujo": "libreta",
+              "t": "Unas 4.450 cuentas más",
+              "color": "verde",
+              "seg": 0.2
+            },
+            "der": {
+              "titulo": "A CAMBIO",
+              "dibujo": "documento",
+              "t": "El IRS retira su demanda",
+              "color": "verde",
+              "palabra": "retirara"
+            }
+          }
+        }
+      },
+      "tarjeta": "c3-tarjeta"
     },
     {
       "id": "c4",
@@ -469,44 +3166,737 @@
       "frases": [
         {
           "id": "f33",
-          "texto": "¿Por qué nadie lo vio? Porque a casi todos los que estaban cerca les convenía no mirar."
+          "escena": "c4-e01",
+          "texto": "¿Por qué nadie lo vio? Porque a casi todos los que estaban cerca les convenía no mirar.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c4-e02"
+            }
+          ]
         },
         {
           "id": "f34",
-          "texto": "Al banco le convenía. Según la Comisión de Valores, ese negocio con clientes de Estados Unidos dejaba entre ciento veinte y ciento cuarenta millones de dólares al año."
+          "escena": "c4-e03",
+          "texto": "Al banco le convenía. Según la Comisión de Valores, ese negocio con clientes de Estados Unidos dejaba entre ciento veinte y ciento cuarenta millones de dólares al año.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c4-e04"
+            },
+            {
+              "palabra": 16,
+              "escena": "c4-e05"
+            }
+          ]
         },
         {
           "id": "f35",
-          "texto": "Al cliente que escondía una cuenta le convenía: se ahorraba lo que le tocaba pagar, y mientras nadie preguntara, no pasaba nada."
+          "escena": "c4-e06",
+          "texto": "Al cliente que escondía una cuenta le convenía: se ahorraba lo que le tocaba pagar, y mientras nadie preguntara, no pasaba nada.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c4-e07"
+            },
+            {
+              "palabra": 15,
+              "escena": "c4-e08"
+            }
+          ]
         },
         {
           "id": "f36",
-          "texto": "Y el fisco, desde afuera, solo veía sesenta de las cien monedas. Para él no había nada que preguntar."
+          "escena": "c4-e09",
+          "texto": "Y el fisco, desde afuera, solo veía sesenta de las cien monedas. Para él no había nada que preguntar.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c4-e10"
+            },
+            {
+              "palabra": 12,
+              "escena": "c4-e11"
+            }
+          ]
         },
         {
           "id": "f36b",
-          "texto": "Cuando se firmó el acuerdo, el regulador suizo ordenó entregar una parte de los datos para evitar consecuencias drásticas para el banco y para todo el sistema financiero suizo."
+          "escena": "c4-e12",
+          "texto": "Cuando se firmó el acuerdo, el regulador suizo ordenó entregar una parte de los datos para evitar consecuencias drásticas para el banco y para todo el sistema financiero suizo.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c4-e13"
+            },
+            {
+              "palabra": 15,
+              "escena": "c4-e14"
+            },
+            {
+              "palabra": 24,
+              "escena": "c4-e15"
+            }
+          ]
         },
         {
           "id": "f36c",
-          "texto": "El presidente del banco dijo entonces: «Aceptamos plena responsabilidad por estas actividades indebidas». Y un funcionario del Departamento de Justicia respondió: «El velo del secreto ha sido corrido»."
+          "escena": "c4-e16",
+          "texto": "El presidente del banco dijo entonces: «Aceptamos plena responsabilidad por estas actividades indebidas». Y un funcionario del Departamento de Justicia respondió: «El velo del secreto ha sido corrido».",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c4-e17"
+            },
+            {
+              "palabra": 13,
+              "escena": "c4-e18"
+            },
+            {
+              "palabra": 20,
+              "escena": "c4-e19"
+            }
+          ]
         },
         {
           "id": "f37",
-          "texto": "¿Quién paga entonces la diferencia? Cada moneda que no se declara es una moneda que el fisco no recibe, y ese hueco lo termina cubriendo alguien más."
+          "escena": "c4-e20",
+          "texto": "¿Quién paga entonces la diferencia? Cada moneda que no se declara es una moneda que el fisco no recibe, y ese hueco lo termina cubriendo alguien más.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c4-e21"
+            },
+            {
+              "palabra": 19,
+              "escena": "c4-e22"
+            }
+          ]
         },
         {
           "id": "f38",
+          "escena": "c4-e23",
           "texto": "¿Mito o realidad? Si el banquero fue quien avisó a las autoridades, entonces quedó libre de castigo.",
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f39",
-          "texto": "Mito. Birkenfeld fue condenado por su papel en el engaño, aunque había ayudado a las autoridades."
+          "escena": "c4-e23",
+          "texto": "Mito. Birkenfeld fue condenado por su papel en el engaño, aunque había ayudado a las autoridades.",
+          "cortes": [
+            {
+              "palabra": 1,
+              "escena": "c4-e24"
+            },
+            {
+              "palabra": 10,
+              "escena": "c4-e25"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c4-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 4",
+            "t": "Por qué nadie lo vio",
+            "dibujo": "lupa"
+          }
+        },
+        "c4-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "piensa"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "nadie"
+              }
+            ],
+            "rotulo": {
+              "t": "NADIE LO VIO",
+              "palabra": "vio"
+            }
+          }
+        },
+        "c4-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 14,
+            "desde": 3,
+            "rotulo": {
+              "t": "CONVENÍA NO MIRAR",
+              "palabra": "estaban"
+            }
+          }
+        },
+        "c4-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "Comisión"
+              }
+            ],
+            "rotulo": {
+              "t": "COMISIÓN DE VALORES",
+              "palabra": "Comisión"
+            }
+          }
+        },
+        "c4-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "titulo": "EL NEGOCIO",
+            "centro": [
+              -45,
+              42
+            ],
+            "ancho": 150,
+            "puntos": [
+              {
+                "t": "Suiza",
+                "lugar": [
+                  8.2,
+                  46.8
+                ],
+                "lado": "abajo",
+                "palabra": "negocio"
+              },
+              {
+                "t": "Estados Unidos",
+                "lugar": [
+                  -98,
+                  39
+                ],
+                "lado": "abajo",
+                "palabra": "Estados"
+              }
+            ],
+            "rutas": [
+              {
+                "de": 0,
+                "a": 1,
+                "dibujo": "dolar",
+                "palabra": "clientes",
+                "curva": 0.2
+              }
+            ]
+          }
+        },
+        "c4-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Según la Comisión, cada año:",
+            "valor": "120 a 140",
+            "unidad": "millones de dólares",
+            "palabra": "ciento",
+            "dibujo": "fajos",
+            "hace": "late"
+          }
+        },
+        "c4-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "codicia",
+                "brazos": "normal"
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1350,
+                "palabra": "cuenta"
+              }
+            ],
+            "rotulo": {
+              "t": "LA CLIENTA (EJEMPLO)",
+              "palabra": "cliente"
+            }
+          }
+        },
+        "c4-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "Ejemplo inventado",
+            "renglones": [
+              [
+                "Ganó",
+                "100"
+              ],
+              [
+                "Declara",
+                "60"
+              ],
+              [
+                "Sin declarar",
+                "40",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "seg": 0.1
+              },
+              {
+                "seg": 0.8
+              },
+              {
+                "palabra": "tocaba"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c4-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "neutral",
+                "brazos": "cadera",
+                "mira": "der"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "nadie"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "preguntara"
+              }
+            ],
+            "rotulo": {
+              "t": "NADIE PREGUNTABA",
+              "palabra": "mientras"
+            }
+          }
+        },
+        "c4-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "sospecha",
+                "lleva": "lupa",
+                "brazos": "lleva"
+              },
+              {
+                "q": "banco",
+                "pos": 1400,
+                "tam": 0.9,
+                "palabra": "afuera"
+              }
+            ],
+            "rotulo": {
+              "t": "DESDE AFUERA",
+              "palabra": "desde"
+            }
+          }
+        },
+        "c4-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "EL FISCO VE",
+              "dibujo": "monedas",
+              "t": "60 monedas",
+              "color": "rojo",
+              "palabra": "sesenta"
+            },
+            "der": {
+              "titulo": "LO REAL",
+              "dibujo": "fajos",
+              "t": "100 monedas",
+              "color": "verde",
+              "palabra": "cien"
+            }
+          }
+        },
+        "c4-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "neutral",
+                "brazos": "cadera"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "había"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "nada"
+              }
+            ],
+            "rotulo": {
+              "t": "NADA QUE PREGUNTAR",
+              "palabra": "Para"
+            }
+          }
+        },
+        "c4-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "El acuerdo",
+            "renglones": [
+              [
+                "Entre",
+                "UBS y Justicia"
+              ]
+            ],
+            "momentos": [
+              {
+                "seg": 0.1
+              }
+            ],
+            "firma": {
+              "palabra": "firmó"
+            },
+            "cara": "neutral"
+          }
+        },
+        "c4-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "empleado",
+                "pos": 520,
+                "cara": "neutral",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "libreta",
+                "pos": 1350,
+                "palabra": "datos"
+              }
+            ],
+            "vuelan": {
+              "q": "documento",
+              "de": 0,
+              "palabra": "entregar"
+            },
+            "rotulo": {
+              "t": "REGULADOR SUIZO",
+              "palabra": "regulador"
+            }
+          }
+        },
+        "c4-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 1.2,
+                "hace": "tiembla"
+              },
+              {
+                "q": "alerta",
+                "pos": 1350,
+                "palabra": "consecuencias",
+                "entra": "cae"
+              }
+            ],
+            "rotulo": {
+              "t": "CONSECUENCIAS DRÁSTICAS",
+              "palabra": "drásticas"
+            }
+          }
+        },
+        "c4-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "banco",
+            "n": 12,
+            "desde": 3,
+            "rotulo": {
+              "t": "SISTEMA FINANCIERO SUIZO",
+              "palabra": "todo"
+            }
+          }
+        },
+        "c4-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "periodico",
+                "pos": 1350,
+                "palabra": "dijo"
+              }
+            ],
+            "rotulo": {
+              "t": "EL PRESIDENTE DEL BANCO",
+              "palabra": "presidente"
+            }
+          }
+        },
+        "c4-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "periodico",
+            "titulo": "«Plena responsabilidad»",
+            "dibujo": "banco",
+            "nombre": "Cita del presidente del banco",
+            "quien": false
+          }
+        },
+        "c4-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "balanza",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "edificio",
+                "pos": 1350,
+                "palabra": "Departamento"
+              }
+            ],
+            "rotulo": {
+              "t": "DEPARTAMENTO DE JUSTICIA",
+              "palabra": "Departamento"
+            }
+          }
+        },
+        "c4-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "periodico",
+            "titulo": "«El velo ha sido corrido»",
+            "dibujo": "ley",
+            "nombre": "Cita de Justicia",
+            "quien": false
+          }
+        },
+        "c4-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "piensa"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "paga"
+              }
+            ],
+            "rotulo": {
+              "t": "¿QUIÉN PAGA?",
+              "palabra": "Quién"
+            }
+          }
+        },
+        "c4-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Una moneda sin declarar",
+            "pasos": [
+              {
+                "dibujo": "moneda",
+                "t": "Cada moneda",
+                "palabra": "Cada"
+              },
+              {
+                "dibujo": "documento",
+                "t": "No se declara",
+                "palabra": "declara"
+              },
+              {
+                "dibujo": "edificio",
+                "t": "El fisco",
+                "palabra": "fisco"
+              },
+              {
+                "dibujo": "alcancia",
+                "t": "No recibe",
+                "palabra": "recibe",
+                "marca": "equis"
+              }
+            ]
+          }
+        },
+        "c4-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "balde",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "gente",
+                "pos": 1350,
+                "palabra": "alguien"
+              }
+            ],
+            "rotulo": {
+              "t": "ALGUIEN MÁS LO CUBRE",
+              "palabra": "hueco"
+            }
+          }
+        },
+        "c4-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "¿Mito o realidad?",
+            "t": "El banquero avisó, así que quedó libre",
+            "opciones": [
+              "Mito",
+              "Realidad"
+            ],
+            "correcta": 0,
+            "cuenta": true,
+            "respuesta": {
+              "seg": 7.75
+            },
+            "cara": "sospecha",
+            "dibujo": "balanza"
+          }
+        },
+        "c4-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "banquero",
+                "pos": 430,
+                "cara": "neutral",
+                "seg": 0.2
+              },
+              {
+                "q": "martillo",
+                "pos": 1520,
+                "palabra": "condenado",
+                "tam": 0.9,
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "BIRKENFELD",
+              "palabra": "Birkenfeld"
+            }
+          }
+        },
+        "c4-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "agente",
+                "pos": 1350,
+                "cara": "neutral",
+                "lleva": "documento",
+                "brazos": "lleva",
+                "palabra": "autoridades"
+              }
+            ],
+            "rotulo": {
+              "t": "AYUDÓ A LAS AUTORIDADES",
+              "palabra": "ayudado"
+            }
+          }
+        }
+      },
+      "tarjeta": "c4-tarjeta"
     },
     {
       "id": "c5",
@@ -514,44 +3904,882 @@
       "frases": [
         {
           "id": "f40",
-          "texto": "Entonces, ¿cómo se supo? La respuesta a la pregunta del principio: no porque alguien entrara al banco por la fuerza, sino porque alguien de adentro habló."
+          "escena": "c5-e01",
+          "texto": "Entonces, ¿cómo se supo? La respuesta a la pregunta del principio: no porque alguien entrara al banco por la fuerza, sino porque alguien de adentro habló.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c5-e02"
+            },
+            {
+              "palabra": 11,
+              "escena": "c5-e03"
+            }
+          ]
         },
         {
           "id": "f41",
-          "texto": "Birkenfeld entregó documentos a las autoridades. Con eso, el IRS fue a un tribunal por los nombres, y el banco terminó reconociendo lo que había pasado."
+          "escena": "c5-e04",
+          "texto": "Birkenfeld entregó documentos a las autoridades. Con eso, el IRS fue a un tribunal por los nombres, y el banco terminó reconociendo lo que había pasado.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c5-e05"
+            },
+            {
+              "palabra": 17,
+              "escena": "c5-e06"
+            }
+          ]
         },
         {
           "id": "f42",
-          "texto": "El IRS dijo después que la información de Birkenfeld fue excepcional por su amplitud y su profundidad, y que fue la base de acciones sin precedentes contra UBS."
+          "escena": "c5-e07",
+          "texto": "El IRS dijo después que la información de Birkenfeld fue excepcional por su amplitud y su profundidad, y que fue la base de acciones sin precedentes contra UBS.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c5-e08"
+            },
+            {
+              "palabra": 17,
+              "escena": "c5-e09"
+            }
+          ]
         },
         {
           "id": "f43",
-          "texto": "Aun así, en agosto de dos mil nueve un juez de Florida lo condenó por conspirar para defraudar a Estados Unidos. La fiscalía había pedido treinta meses de cárcel, y la defensa, libertad vigilada."
+          "escena": "c5-e10",
+          "texto": "Aun así, en agosto de dos mil nueve un juez de Florida lo condenó por conspirar para defraudar a Estados Unidos. La fiscalía había pedido treinta meses de cárcel, y la defensa, libertad vigilada.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c5-e11"
+            },
+            {
+              "palabra": 15,
+              "escena": "c5-e12"
+            },
+            {
+              "palabra": 21,
+              "escena": "c5-e13"
+            }
+          ]
         },
         {
           "id": "f44",
+          "escena": "c5-e14",
           "texto": "Y ahora la cifra. ¿Cuántos meses le dio el juez: más o menos de los treinta que pedía la fiscalía?",
+          "cortes": [
+            {
+              "palabra": 4,
+              "escena": "c5-e15"
+            }
+          ],
           "interaccion": "revela-cifra",
           "pausa_despues": 2.5
         },
         {
           "id": "f45",
-          "texto": "Más. Cuarenta meses, diez por encima de lo pedido. Entró a prisión en enero de dos mil diez y salió de la prisión el primero de agosto de dos mil doce."
+          "escena": "c5-e16",
+          "texto": "Más. Cuarenta meses, diez por encima de lo pedido. Entró a prisión en enero de dos mil diez y salió de la prisión el primero de agosto de dos mil doce.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c5-e17"
+            },
+            {
+              "palabra": 18,
+              "escena": "c5-e18"
+            }
+          ]
         },
         {
           "id": "f46",
-          "texto": "Ahora, la cuenta que el Inspector sella en grande: de unos veinte mil clientes de Estados Unidos, unos diecisiete mil escondían sus cuentas. Y fue el propio banco quien lo reconoció. No cuadra."
+          "escena": "c5-e19",
+          "texto": "Ahora, la cuenta que el Inspector sella en grande: de unos veinte mil clientes de Estados Unidos, unos diecisiete mil escondían sus cuentas. Y fue el propio banco quien lo reconoció. No cuadra.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c5-e20"
+            },
+            {
+              "palabra": 17,
+              "escena": "c5-e21"
+            },
+            {
+              "palabra": 23,
+              "escena": "c5-e22"
+            },
+            {
+              "palabra": 29,
+              "escena": "c5-e23"
+            }
+          ]
         },
         {
           "id": "f47",
-          "texto": "UBS no tuvo condena. Tuvo un acuerdo para suspender el proceso, setecientos ochenta millones de dólares de pago y la entrega de datos de clientes."
+          "escena": "c5-e24",
+          "texto": "UBS no tuvo condena. Tuvo un acuerdo para suspender el proceso, setecientos ochenta millones de dólares de pago y la entrega de datos de clientes.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c5-e25"
+            },
+            {
+              "palabra": 11,
+              "escena": "c5-e26"
+            },
+            {
+              "palabra": 18,
+              "escena": "c5-e27"
+            }
+          ]
         },
         {
           "id": "f48",
-          "texto": "Y el hombre que lo destapó recibió dos cosas a la vez: cárcel y un premio. En dos mil doce, el IRS le pagó ciento cuatro millones de dólares por su información."
+          "escena": "c5-e28",
+          "texto": "Y el hombre que lo destapó recibió dos cosas a la vez: cárcel y un premio. En dos mil doce, el IRS le pagó ciento cuatro millones de dólares por su información.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c5-e29"
+            },
+            {
+              "palabra": 16,
+              "escena": "c5-e30"
+            },
+            {
+              "palabra": 24,
+              "escena": "c5-e31"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c5-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 5",
+            "t": "Lo que no cuadró",
+            "dibujo": "documento"
+          }
+        },
+        "c5-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "piensa"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "supo"
+              }
+            ],
+            "rotulo": {
+              "t": "¿CÓMO SE SUPO?",
+              "palabra": "cómo"
+            }
+          }
+        },
+        "c5-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "Al principio",
+            "renglones": [
+              [
+                "La pregunta",
+                "¿Cómo se supo?"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "pregunta"
+              }
+            ],
+            "quien": false
+          }
+        },
+        "c5-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "POR LA FUERZA",
+              "dibujo": "candado",
+              "t": "Nadie entró así",
+              "color": "rojo",
+              "marca": "equis",
+              "seg": 0.2
+            },
+            "der": {
+              "titulo": "DE ADENTRO",
+              "dibujo": "persona",
+              "t": "Alguien habló",
+              "color": "verde",
+              "marca": "chulo",
+              "palabra": "adentro"
+            }
+          }
+        },
+        "c5-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 520,
+                "cara": "neutral",
+                "brazos": "lleva",
+                "lleva": "documento"
+              },
+              {
+                "q": "agente",
+                "pos": 1350,
+                "cara": "neutral",
+                "entra": "der",
+                "palabra": "autoridades"
+              }
+            ],
+            "vuelan": {
+              "q": "documento",
+              "de": 0,
+              "palabra": "documentos"
+            },
+            "rotulo": {
+              "t": "BIRKENFELD",
+              "palabra": "Birkenfeld"
+            }
+          }
+        },
+        "c5-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "agente",
+                "pos": 430,
+                "cara": "neutral",
+                "lleva": "documento",
+                "brazos": "lleva",
+                "seg": 0.2
+              },
+              {
+                "q": "libreta",
+                "pos": 1520,
+                "palabra": "nombres",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "EL IRS AL TRIBUNAL",
+              "palabra": "IRS"
+            }
+          }
+        },
+        "c5-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "El banco reconoció",
+            "renglones": [
+              [
+                "UBS",
+                "Reconoció lo ocurrido"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "reconociendo"
+              }
+            ],
+            "quien": false
+          }
+        },
+        "c5-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "tam": 1.2,
+                "palabra": "información"
+              }
+            ],
+            "rotulo": {
+              "t": "SEGÚN EL IRS",
+              "palabra": "IRS"
+            }
+          }
+        },
+        "c5-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "Según el IRS",
+            "renglones": [
+              [
+                "Información",
+                "Excepcional"
+              ],
+              [
+                "Por su",
+                "amplitud"
+              ],
+              [
+                "Y su",
+                "profundidad"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "excepcional"
+              },
+              {
+                "palabra": "amplitud"
+              },
+              {
+                "palabra": "profundidad"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c5-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "Base de acciones",
+            "pasos": [
+              {
+                "dibujo": "documento",
+                "t": "La base",
+                "palabra": "base"
+              },
+              {
+                "dibujo": "martillo",
+                "t": "Sin precedentes",
+                "palabra": "precedentes"
+              },
+              {
+                "dibujo": "banco",
+                "t": "Contra UBS",
+                "palabra": "UBS"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c5-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "calendario",
+                "pos": 700,
+                "tam": 1.3
+              },
+              {
+                "q": "reloj",
+                "pos": 1450,
+                "hace": "gira",
+                "palabra": "mil"
+              }
+            ],
+            "rotulo": {
+              "t": "AGOSTO DE 2009",
+              "palabra": "agosto"
+            }
+          }
+        },
+        "c5-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "banquero",
+                "pos": 430,
+                "cara": "triste",
+                "seg": 0.2
+              },
+              {
+                "q": "martillo",
+                "pos": 1520,
+                "palabra": "condenó",
+                "tam": 0.9,
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "JUEZ DE FLORIDA",
+              "palabra": "juez"
+            }
+          }
+        },
+        "c5-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Cargo",
+            "renglones": [
+              [
+                "Delito",
+                "Conspirar"
+              ],
+              [
+                "Contra",
+                "Estados Unidos",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "conspirar"
+              },
+              {
+                "palabra": "Estados"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c5-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LA FISCALÍA",
+              "dibujo": "esposas",
+              "t": "Pidió 30 meses de cárcel",
+              "color": "rojo",
+              "palabra": "fiscalía"
+            },
+            "der": {
+              "titulo": "LA DEFENSA",
+              "dibujo": "llave",
+              "t": "Pidió libertad vigilada",
+              "color": "verde",
+              "palabra": "defensa"
+            }
+          }
+        },
+        "c5-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "listo",
+            "brazos": "abre",
+            "t": "Y ahora, la cifra",
+            "palabra": "cifra"
+          }
+        },
+        "c5-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Adivina",
+            "t": "¿Más o menos de 30 meses?",
+            "cuenta": true,
+            "cara": "listo",
+            "dibujo": "calendario"
+          }
+        },
+        "c5-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "El juez le dio:",
+            "valor": "40",
+            "unidad": "meses de cárcel",
+            "palabra": "Cuarenta",
+            "dibujo": "esposas",
+            "hace": "tiembla",
+            "nota": "Diez más que lo pedido"
+          }
+        },
+        "c5-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "carcel",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 700,
+                "cara": "triste"
+              },
+              {
+                "q": "calendario",
+                "pos": 1350,
+                "tam": 0.9,
+                "palabra": "enero"
+              }
+            ],
+            "rotulo": {
+              "t": "ENERO DE 2010",
+              "palabra": "enero"
+            }
+          }
+        },
+        "c5-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "linea",
+            "titulo": "Su paso por prisión",
+            "puntos": [
+              {
+                "fecha": "Enero 2010",
+                "t": "Entró a prisión",
+                "dibujo": "candado",
+                "seg": 0.1
+              },
+              {
+                "fecha": "1 agosto 2012",
+                "t": "Salió de la prisión",
+                "dibujo": "llave",
+                "palabra": "agosto"
+              }
+            ]
+          }
+        },
+        "c5-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "libreta"
+              },
+              {
+                "q": "calculadora",
+                "pos": 1350,
+                "palabra": "cuenta"
+              }
+            ],
+            "rotulo": {
+              "t": "LA CUENTA GRANDE",
+              "palabra": "Ahora"
+            }
+          }
+        },
+        "c5-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 40,
+            "desde": 4,
+            "rotulo": {
+              "t": "UNOS 20.000 CLIENTES",
+              "palabra": "veinte"
+            }
+          }
+        },
+        "c5-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Escondían sus cuentas:",
+            "valor": "17.000",
+            "unidad": "de unos 20.000 clientes",
+            "palabra": "diecisiete",
+            "dibujo": "caja_fuerte",
+            "hace": "late"
+          }
+        },
+        "c5-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "propio"
+              }
+            ],
+            "rotulo": {
+              "t": "LO DIJO EL BANCO",
+              "palabra": "fue"
+            }
+          }
+        },
+        "c5-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "Los clientes",
+            "renglones": [
+              [
+                "Clientes de EE. UU.",
+                "unos 20.000"
+              ],
+              [
+                "Escondían cuentas",
+                "unos 17.000",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "seg": 0.1
+              },
+              {
+                "seg": 0.6
+              }
+            ],
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra",
+              "tam": 1.6,
+              "y": 850
+            },
+            "cara": "listo"
+          }
+        },
+        "c5-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "esposas",
+                "pos": 1350,
+                "palabra": "tuvo"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "condena"
+              }
+            ],
+            "rotulo": {
+              "t": "UBS: SIN CONDENA",
+              "palabra": "UBS"
+            }
+          }
+        },
+        "c5-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "El acuerdo",
+            "renglones": [
+              [
+                "UBS",
+                "Acuerdo"
+              ],
+              [
+                "El proceso",
+                "Suspendido",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "acuerdo"
+              },
+              {
+                "palabra": "suspender"
+              }
+            ],
+            "cara": "neutral"
+          }
+        },
+        "c5-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "UBS pagó:",
+            "valor": "780",
+            "unidad": "millones de dólares",
+            "palabra": "setecientos",
+            "dibujo": "fajos",
+            "hace": "late"
+          }
+        },
+        "c5-e27": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 480,
+                "tam": 1
+              },
+              {
+                "q": "agente",
+                "pos": 1400,
+                "cara": "neutral",
+                "lleva": "libreta",
+                "brazos": "lleva",
+                "seg": 0.3
+              }
+            ],
+            "vuelan": {
+              "q": "documento",
+              "de": 0,
+              "palabra": "entrega"
+            },
+            "rotulo": {
+              "t": "DATOS DE CLIENTES",
+              "palabra": "datos"
+            }
+          }
+        },
+        "c5-e28": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "banco",
+                "pos": 1350,
+                "tam": 0.9,
+                "palabra": "destapó"
+              }
+            ],
+            "rotulo": {
+              "t": "EL QUE LO DESTAPÓ",
+              "palabra": "hombre"
+            }
+          }
+        },
+        "c5-e29": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "CÁRCEL",
+              "dibujo": "esposas",
+              "t": "Su condena",
+              "color": "rojo",
+              "palabra": "cárcel"
+            },
+            "der": {
+              "titulo": "PREMIO",
+              "dibujo": "dolar",
+              "t": "Pago del IRS",
+              "color": "verde",
+              "palabra": "premio"
+            }
+          }
+        },
+        "c5-e30": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "neutral",
+                "lleva": "maletin",
+                "brazos": "lleva"
+              },
+              {
+                "q": "banquero",
+                "pos": 1400,
+                "cara": "neutral",
+                "seg": 0.3
+              }
+            ],
+            "vuelan": {
+              "q": "billete",
+              "de": 0,
+              "palabra": "pagó"
+            },
+            "rotulo": {
+              "t": "EN 2012",
+              "palabra": "En"
+            }
+          }
+        },
+        "c5-e31": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Por su información:",
+            "valor": "104",
+            "unidad": "millones de dólares",
+            "palabra": "ciento",
+            "dibujo": "maleta",
+            "vuelan": "billete"
+          }
+        }
+      },
+      "tarjeta": "c5-tarjeta"
     },
     {
       "id": "c6",
@@ -559,42 +4787,694 @@
       "frases": [
         {
           "id": "f49",
-          "texto": "¿Cómo se reconoce este mecanismo cuando aparece en un titular? Tres señales que dejó el caso."
+          "escena": "c6-e01",
+          "texto": "¿Cómo se reconoce este mecanismo cuando aparece en un titular? Tres señales que dejó el caso.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c6-e02"
+            }
+          ]
         },
         {
           "id": "f50",
-          "texto": "Primera señal: lo que se ofrece es el secreto. Si el argumento central es que nadie se va a enterar, y no lo que se hace con la plata, hay una cuenta que no cuadra."
+          "escena": "c6-e03",
+          "texto": "Primera señal: lo que se ofrece es el secreto. Si el argumento central es que nadie se va a enterar, y no lo que se hace con la plata, hay una cuenta que no cuadra.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c6-e04"
+            },
+            {
+              "palabra": 20,
+              "escena": "c6-e05"
+            },
+            {
+              "palabra": 29,
+              "escena": "c6-e06"
+            }
+          ]
         },
         {
           "id": "f51",
-          "texto": "Segunda: la plata está donde el fisco de su dueño no puede preguntar. En Colombia, la ley mira justamente eso: si hay un intercambio efectivo de información."
+          "escena": "c6-e07",
+          "texto": "Segunda: la plata está donde el fisco de su dueño no puede preguntar. En Colombia, la ley mira justamente eso: si hay un intercambio efectivo de información.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c6-e08"
+            },
+            {
+              "palabra": 13,
+              "escena": "c6-e09"
+            },
+            {
+              "palabra": 20,
+              "escena": "c6-e10"
+            }
+          ]
         },
         {
           "id": "f52",
-          "texto": "Tercera: lo declarado y lo real no se parecen. Cien contra sesenta, o diecisiete mil de veinte mil. Cuando las dos columnas se separan, el Inspector saca el sello."
+          "escena": "c6-e11",
+          "texto": "Tercera: lo declarado y lo real no se parecen. Cien contra sesenta, o diecisiete mil de veinte mil. Cuando las dos columnas se separan, el Inspector saca el sello.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c6-e12"
+            },
+            {
+              "palabra": 18,
+              "escena": "c6-e13"
+            }
+          ]
         },
         {
           "id": "f53",
-          "texto": "Y algo cambió. Suiza se comprometió en dos mil catorce a intercambiar información financiera desde dos mil dieciocho. En dos mil diecinueve dijo que ese intercambio, con setenta y cinco países, cubría unos tres millones cien mil cuentas."
+          "escena": "c6-e14",
+          "texto": "Y algo cambió. Suiza se comprometió en dos mil catorce a intercambiar información financiera desde dos mil dieciocho. En dos mil diecinueve dijo que ese intercambio, con setenta y cinco países, cubría unos tres millones cien mil cuentas.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c6-e15"
+            },
+            {
+              "palabra": 18,
+              "escena": "c6-e16"
+            },
+            {
+              "palabra": 31,
+              "escena": "c6-e17"
+            }
+          ]
         },
         {
           "id": "f54",
+          "escena": "c6-e18",
           "texto": "Repasa conmigo, en cadena: secreto, cuenta, denuncia, acuerdo, condena e intercambio de información.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c6-e19"
+            }
+          ],
           "interaccion": "repaso",
           "pausa_despues": 2.5
         },
         {
           "id": "f55",
+          "escena": "c6-e20",
           "texto": "Y ahora tú. En la cuenta de las monedas, ¿qué número te cuadró menos: las cuarenta escondidas o los diecisiete mil clientes? Cuéntalo en los comentarios.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c6-e21"
+            },
+            {
+              "palabra": 22,
+              "escena": "c6-e22"
+            }
+          ],
           "interaccion": "comentar",
           "pausa_despues": 2.5
         },
         {
           "id": "f56",
-          "texto": "Esto es información sobre cómo funciona un engaño y cómo cayó: no es asesoría de impuestos ni legal. Soy el Inspector Billete. Hasta la próxima cuenta."
+          "escena": "c6-e23",
+          "texto": "Esto es información sobre cómo funciona un engaño y cómo cayó: no es asesoría de impuestos ni legal. Soy el Inspector Billete. Hasta la próxima cuenta.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c6-e24"
+            },
+            {
+              "palabra": 18,
+              "escena": "c6-e25"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c6-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 6",
+            "t": "Cómo se reconoce",
+            "dibujo": "lupa"
+          }
+        },
+        "c6-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "periodico",
+                "pos": 1350,
+                "palabra": "aparece"
+              }
+            ],
+            "rotulo": {
+              "t": "¿CÓMO SE RECONOCE?",
+              "palabra": "reconoce"
+            }
+          }
+        },
+        "c6-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "alerta",
+            "n": 3,
+            "desde": 1,
+            "rotulo": {
+              "t": "TRES SEÑALES",
+              "palabra": "Tres"
+            }
+          }
+        },
+        "c6-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "candado",
+                "pos": 520,
+                "tam": 1.3,
+                "hace": "tiembla"
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1350,
+                "palabra": "secreto"
+              }
+            ],
+            "rotulo": {
+              "t": "SEÑAL 1: EL SECRETO",
+              "palabra": "Primera"
+            }
+          }
+        },
+        "c6-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "cajero_banco",
+                "pos": 520,
+                "cara": "codicia"
+              },
+              {
+                "q": "senora",
+                "pos": 1350,
+                "cara": "sospecha",
+                "palabra": "enterar"
+              }
+            ],
+            "rotulo": {
+              "t": "EL SECRETO COMO ARGUMENTO",
+              "palabra": "argumento"
+            }
+          }
+        },
+        "c6-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "SE OFRECE",
+              "dibujo": "candado",
+              "t": "El secreto",
+              "color": "rojo",
+              "seg": 0.2
+            },
+            "der": {
+              "titulo": "SE HACE",
+              "dibujo": "billetes",
+              "t": "Con la plata",
+              "color": "verde",
+              "palabra": "plata"
+            }
+          }
+        },
+        "c6-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "sospecha",
+            "t": "Una cuenta que no cuadra",
+            "palabra": "cuenta"
+          }
+        },
+        "c6-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "mundo",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "billetes",
+                "pos": 1350,
+                "palabra": "plata"
+              }
+            ],
+            "rotulo": {
+              "t": "SEÑAL 2: DÓNDE ESTÁ",
+              "palabra": "Segunda"
+            }
+          }
+        },
+        "c6-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "sospecha",
+                "lleva": "lupa",
+                "brazos": "lleva",
+                "mira": "der"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "puede"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "preguntar"
+              }
+            ],
+            "rotulo": {
+              "t": "NO PUEDE PREGUNTAR",
+              "palabra": "dueño"
+            }
+          }
+        },
+        "c6-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "titulo": "COLOMBIA",
+            "centro": [
+              -73,
+              4.5
+            ],
+            "ancho": 22,
+            "puntos": [
+              {
+                "t": "Colombia",
+                "lugar": [
+                  -74.08,
+                  4.6
+                ],
+                "lado": "abajo",
+                "palabra": "Colombia",
+                "dibujo": "ley"
+              }
+            ]
+          }
+        },
+        "c6-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Intercambio efectivo",
+            "pasos": [
+              {
+                "dibujo": "libreta",
+                "t": "Información",
+                "palabra": "si"
+              },
+              {
+                "dibujo": "mundo",
+                "t": "Intercambio",
+                "palabra": "intercambio"
+              },
+              {
+                "dibujo": "chulo",
+                "t": "Efectivo",
+                "palabra": "efectivo",
+                "marca": "chulo"
+              }
+            ]
+          }
+        },
+        "c6-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "DECLARADO",
+              "dibujo": "documento",
+              "t": "Lo que dice el papel",
+              "color": "rojo",
+              "palabra": "declarado"
+            },
+            "der": {
+              "titulo": "REAL",
+              "dibujo": "fajos",
+              "t": "Lo que hay",
+              "color": "verde",
+              "palabra": "real"
+            }
+          }
+        },
+        "c6-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "Dos columnas",
+            "renglones": [
+              [
+                "Ejemplo",
+                "100 contra 60"
+              ],
+              [
+                "UBS",
+                "17.000 de 20.000",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "Cien"
+              },
+              {
+                "palabra": "diecisiete"
+              }
+            ],
+            "quien": false
+          }
+        },
+        "c6-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "abre"
+              },
+              {
+                "q": "grafica_pareja",
+                "pos": 1050,
+                "tam": 0.9,
+                "palabra": "columnas"
+              },
+              {
+                "q": "grafica_sube",
+                "pos": 1550,
+                "tam": 0.9,
+                "palabra": "separan"
+              }
+            ],
+            "rotulo": {
+              "t": "CUANDO SE SEPARAN",
+              "palabra": "Cuando"
+            }
+          }
+        },
+        "c6-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "llave",
+                "pos": 1350,
+                "palabra": "cambió"
+              }
+            ],
+            "rotulo": {
+              "t": "ALGO CAMBIÓ",
+              "palabra": "algo"
+            }
+          }
+        },
+        "c6-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "linea",
+            "titulo": "Suiza",
+            "puntos": [
+              {
+                "fecha": "2014",
+                "t": "Se compromete",
+                "dibujo": "documento",
+                "palabra": "catorce"
+              },
+              {
+                "fecha": "2018",
+                "t": "Empieza el intercambio",
+                "dibujo": "mundo",
+                "palabra": "dieciocho"
+              }
+            ]
+          }
+        },
+        "c6-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "mundo",
+            "n": 30,
+            "desde": 3,
+            "rotulo": {
+              "t": "75 PAÍSES EN 2019",
+              "palabra": "diecinueve"
+            }
+          }
+        },
+        "c6-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Según Suiza, cubría:",
+            "valor": "3.100.000",
+            "unidad": "cuentas",
+            "palabra": "tres",
+            "dibujo": "libreta",
+            "hace": "late"
+          }
+        },
+        "c6-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Repasa conmigo",
+            "pasos": [
+              {
+                "dibujo": "candado",
+                "t": "Secreto",
+                "palabra": "Repasa"
+              },
+              {
+                "dibujo": "libreta",
+                "t": "Cuenta",
+                "palabra": "cuenta"
+              },
+              {
+                "dibujo": "alerta",
+                "t": "Denuncia",
+                "palabra": "denuncia"
+              }
+            ]
+          }
+        },
+        "c6-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Repasa conmigo",
+            "pasos": [
+              {
+                "dibujo": "documento",
+                "t": "Acuerdo",
+                "palabra": "acuerdo"
+              },
+              {
+                "dibujo": "martillo",
+                "t": "Condena",
+                "palabra": "condena"
+              },
+              {
+                "dibujo": "mundo",
+                "t": "Intercambio",
+                "palabra": "intercambio"
+              }
+            ]
+          }
+        },
+        "c6-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "monedas",
+                "pos": 1350,
+                "tam": 1.2,
+                "palabra": "monedas"
+              }
+            ],
+            "rotulo": {
+              "t": "AHORA TÚ",
+              "palabra": "ahora"
+            }
+          }
+        },
+        "c6-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LAS ESCONDIDAS",
+              "dibujo": "monedas",
+              "t": "40 de 100 monedas",
+              "color": "rojo",
+              "seg": 0.2
+            },
+            "der": {
+              "titulo": "LOS CLIENTES",
+              "dibujo": "gente",
+              "t": "17.000 de 20.000",
+              "color": "rojo",
+              "palabra": "diecisiete"
+            }
+          }
+        },
+        "c6-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "celular",
+            "titulo": "Comentarios",
+            "renglones": [
+              "¿Cuál te cuadró menos?",
+              [
+                "",
+                "Cuéntalo aquí"
+              ]
+            ],
+            "cara": "risa"
+          }
+        },
+        "c6-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "Aviso",
+            "renglones": [
+              [
+                "Esto es",
+                "Información"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "información"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c6-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "calculadora",
+                "pos": 380,
+                "palabra": "impuestos"
+              },
+              {
+                "q": "ley",
+                "pos": 1540,
+                "palabra": "legal"
+              },
+              {
+                "q": "equis",
+                "pos": 960,
+                "tam": 1.1,
+                "palabra": "asesoría"
+              }
+            ],
+            "rotulo": {
+              "t": "NO ES ASESORÍA",
+              "palabra": "no"
+            }
+          }
+        },
+        "c6-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "risa",
+                "brazos": "saluda"
+              },
+              {
+                "q": "libreta",
+                "pos": 1350,
+                "palabra": "Billete"
+              }
+            ],
+            "rotulo": {
+              "t": "INSPECTOR BILLETE",
+              "palabra": "Inspector"
+            }
+          }
+        }
+      },
+      "tarjeta": "c6-tarjeta"
     }
   ]
 }
