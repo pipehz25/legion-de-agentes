@@ -290,28 +290,432 @@
       "frases": [
         {
           "id": "f1",
-          "texto": "Un banco con diez ahorradores, diez monedas anotadas en sus libretas y solo dos monedas en la caja fuerte."
+          "escena": "c0-e01",
+          "texto": "Un banco con diez ahorradores, diez monedas anotadas en sus libretas y solo dos monedas en la caja fuerte.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c0-e02"
+            },
+            {
+              "palabra": 11,
+              "escena": "c0-e03"
+            }
+          ]
         },
         {
           "id": "f2",
-          "texto": "Cada libreta dice una moneda. La caja no las tiene. No cuadra."
+          "escena": "c0-e04",
+          "texto": "Cada libreta dice una moneda. La caja no las tiene. No cuadra.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c0-e05"
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "Y esto no es un fraude: es la idea con la que funcionan los bancos. Funciona, hasta el día en que todos llegan a la vez."
+          "escena": "c0-e06",
+          "texto": "Y esto no es un fraude: es la idea con la que funcionan los bancos. Funciona, hasta el día en que todos llegan a la vez.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c0-e07"
+            },
+            {
+              "palabra": 15,
+              "escena": "c0-e08"
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "Ese día llegó a Ecuador en marzo de mil novecientos noventa y nueve. Cerró el Banco del Progreso, con más de setecientos mil clientes, y su dueño, Fernando Aspiazu, terminó condenado por peculado."
+          "escena": "c0-e09",
+          "texto": "Ese día llegó a Ecuador en marzo de mil novecientos noventa y nueve. Cerró el Banco del Progreso, con más de setecientos mil clientes, y su dueño, Fernando Aspiazu, terminó condenado por peculado.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c0-e10"
+            },
+            {
+              "palabra": 18,
+              "escena": "c0-e11"
+            },
+            {
+              "palabra": 24,
+              "escena": "c0-e12"
+            }
+          ]
         },
         {
           "id": "f5",
+          "escena": "c0-e13",
           "texto": "Al final sabrás qué señales dejó ese caso. Antes, una pregunta: si un banco presta más plata de la que guarda, ¿qué pasa el día que todos van a la vez por la suya?",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c0-e14"
+            },
+            {
+              "palabra": 21,
+              "escena": "c0-e15"
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c0-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 960,
+                "tam": 1.3
+              },
+              {
+                "q": "senora",
+                "pos": 520,
+                "entra": "izq",
+                "palabra": "ahorradores",
+                "cara": "neutral"
+              },
+              {
+                "q": "senor",
+                "pos": 1400,
+                "entra": "der",
+                "palabra": "diez",
+                "cara": "neutral"
+              }
+            ],
+            "rotulo": {
+              "t": "UN BANCO",
+              "palabra": "banco"
+            }
+          }
+        },
+        "c0-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "libreta",
+            "n": 10,
+            "desde": 2,
+            "rotulo": {
+              "t": "10 MONEDAS ANOTADAS",
+              "palabra": "anotadas"
+            }
+          }
+        },
+        "c0-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "caja_fuerte",
+                "pos": 960,
+                "tam": 1.3
+              },
+              {
+                "q": "moneda",
+                "pos": 540,
+                "palabra": "dos",
+                "entra": "cae"
+              },
+              {
+                "q": "moneda",
+                "pos": 1380,
+                "palabra": "monedas",
+                "entra": "cae"
+              }
+            ],
+            "rotulo": {
+              "t": "SOLO 2 MONEDAS",
+              "palabra": "solo"
+            }
+          }
+        },
+        "c0-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 560,
+                "cara": "neutral",
+                "brazos": "lleva",
+                "lleva": "libreta"
+              },
+              {
+                "q": "moneda",
+                "pos": 1300,
+                "palabra": "moneda",
+                "tam": 1.4,
+                "entra": "salto"
+              }
+            ],
+            "rotulo": {
+              "t": "1 LIBRETA, 1 MONEDA",
+              "palabra": "libreta"
+            }
+          }
+        },
+        "c0-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "La cuenta",
+            "renglones": [
+              [
+                "Libretas",
+                "10 monedas"
+              ],
+              [
+                "En la caja",
+                "2 monedas",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "seg": 0.2
+              },
+              {
+                "palabra": "caja"
+              }
+            ],
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra"
+            },
+            "cara": "sospecha"
+          }
+        },
+        "c0-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "esposas",
+                "pos": 1350,
+                "palabra": "fraude"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "no",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "NO ES UN FRAUDE",
+              "palabra": "fraude"
+            }
+          }
+        },
+        "c0-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 1.3
+              },
+              {
+                "q": "bombilla",
+                "pos": 1350,
+                "palabra": "funcionan",
+                "hace": "flota"
+              },
+              {
+                "q": "monedas",
+                "pos": 1000,
+                "palabra": "bancos",
+                "arriba": true
+              }
+            ],
+            "rotulo": {
+              "t": "LA IDEA DEL BANCO",
+              "palabra": "funcionan"
+            }
+          }
+        },
+        "c0-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 40,
+            "desde": 3,
+            "rotulo": {
+              "t": "TODOS A LA VEZ",
+              "palabra": "todos"
+            }
+          }
+        },
+        "c0-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "centro": [
+              -78.5,
+              -1.5
+            ],
+            "ancho": 14,
+            "titulo": "MARZO DE 1999",
+            "puntos": [
+              {
+                "t": "Ecuador",
+                "lugar": [
+                  -78.2,
+                  -1.4
+                ],
+                "lado": "der",
+                "palabra": "Ecuador"
+              }
+            ]
+          }
+        },
+        "c0-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 960,
+                "tam": 1.3
+              },
+              {
+                "q": "candado",
+                "pos": 960,
+                "palabra": "Cerró",
+                "tam": 0.8
+              },
+              {
+                "q": "cajera",
+                "pos": 520,
+                "cara": "miedo"
+              }
+            ],
+            "rotulo": {
+              "t": "BANCO DEL PROGRESO",
+              "palabra": "Progreso"
+            }
+          }
+        },
+        "c0-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Más de",
+            "valor": "700.000",
+            "unidad": "clientes",
+            "palabra": "setecientos",
+            "dibujo": "gente"
+          }
+        },
+        "c0-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral"
+              },
+              {
+                "q": "banquero",
+                "pos": 430,
+                "cara": "neutral"
+              },
+              {
+                "q": "martillo",
+                "pos": 1500,
+                "palabra": "condenado"
+              }
+            ],
+            "rotulo": {
+              "t": "ASPIAZU, CONDENADO",
+              "palabra": "Aspiazu",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c0-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "listo",
+            "t": "Al final: las señales del caso",
+            "palabra": "señales"
+          }
+        },
+        "c0-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha"
+              },
+              {
+                "q": "banco",
+                "pos": 1350,
+                "palabra": "banco"
+              }
+            ],
+            "vuelan": {
+              "q": "monedas",
+              "de": 1,
+              "palabra": "presta"
+            },
+            "rotulo": {
+              "t": "PRESTA MÁS",
+              "palabra": "presta"
+            }
+          }
+        },
+        "c0-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "La pregunta",
+            "t": "¿Qué pasa si todos van a la vez por la suya?",
+            "cuenta": true,
+            "cara": "listo",
+            "dibujo": "banco"
+          }
+        }
+      },
+      "tarjeta": false
     },
     {
       "id": "c1",
@@ -319,48 +723,925 @@
       "frases": [
         {
           "id": "f6",
-          "texto": "Empecemos con una cuenta inventada, con muñecos, de esas que el Inspector hace en una servilleta."
+          "escena": "c1-e01",
+          "texto": "Empecemos con una cuenta inventada, con muñecos, de esas que el Inspector hace en una servilleta.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c1-e02"
+            }
+          ]
         },
         {
           "id": "f7",
-          "texto": "Diez ahorradores llegan al banco y cada uno deja una moneda. Son diez monedas, y cada uno se va tranquilo: su moneda está anotada en su libreta."
+          "escena": "c1-e03",
+          "texto": "Diez ahorradores llegan al banco y cada uno deja una moneda. Son diez monedas, y cada uno se va tranquilo: su moneda está anotada en su libreta.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c1-e04"
+            },
+            {
+              "palabra": 20,
+              "escena": "c1-e05"
+            }
+          ]
         },
         {
           "id": "f8",
-          "texto": "Pero un banco no es solo una caja fuerte. Un banco vive de prestar. Así que guarda dos monedas por si alguien pasa a retirar, y presta las otras ocho."
+          "escena": "c1-e06",
+          "texto": "Pero un banco no es solo una caja fuerte. Un banco vive de prestar. Así que guarda dos monedas por si alguien pasa a retirar, y presta las otras ocho.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c1-e07"
+            },
+            {
+              "palabra": 17,
+              "escena": "c1-e08"
+            },
+            {
+              "palabra": 24,
+              "escena": "c1-e09"
+            }
+          ]
         },
         {
           "id": "f9",
-          "texto": "Esa parte que se guarda se llama encaje. El Banco de la República de Colombia lo define como un porcentaje de los depósitos que las entidades deben guardar como reserva, para que los depositantes puedan disponer de su plata."
+          "escena": "c1-e10",
+          "texto": "Esa parte que se guarda se llama encaje. El Banco de la República de Colombia lo define como un porcentaje de los depósitos que las entidades deben guardar como reserva, para que los depositantes puedan disponer de su plata.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c1-e11"
+            },
+            {
+              "palabra": 17,
+              "escena": "c1-e12"
+            },
+            {
+              "palabra": 26,
+              "escena": "c1-e13"
+            },
+            {
+              "palabra": 30,
+              "escena": "c1-e14"
+            }
+          ]
         },
         {
           "id": "f10",
-          "texto": "El que recibió el préstamo paga a alguien, y ese alguien deja las monedas en otro banco, que también guarda una parte y presta el resto. Cada vez, una persona más ve su plata anotada en una libreta."
+          "escena": "c1-e15",
+          "texto": "El que recibió el préstamo paga a alguien, y ese alguien deja las monedas en otro banco, que también guarda una parte y presta el resto. Cada vez, una persona más ve su plata anotada en una libreta.",
+          "cortes": [
+            {
+              "palabra": 17,
+              "escena": "c1-e16"
+            },
+            {
+              "palabra": 26,
+              "escena": "c1-e17"
+            }
+          ]
         },
         {
           "id": "f11",
-          "texto": "Sumando las libretas de todos los bancos, hay más plata anotada que monedas de verdad en las cajas."
+          "escena": "c1-e18",
+          "texto": "Sumando las libretas de todos los bancos, hay más plata anotada que monedas de verdad en las cajas.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c1-e19"
+            }
+          ]
         },
         {
           "id": "f12",
+          "escena": "c1-e20",
           "texto": "Adivina antes de que lo diga: diez ahorradores con una moneda cada uno, y solo dos monedas en la caja. Si hoy llegan seis a retirar la suya, ¿a cuántos les alcanza?",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c1-e21"
+            },
+            {
+              "palabra": 13,
+              "escena": "c1-e22"
+            },
+            {
+              "palabra": 20,
+              "escena": "c1-e23"
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f13",
-          "texto": "A dos. Seis en la fila, dos monedas en la caja y cuatro que se quedan mirando la ventanilla. Es una cuenta inventada para entenderla."
+          "escena": "c1-e24",
+          "texto": "A dos. Seis en la fila, dos monedas en la caja y cuatro que se quedan mirando la ventanilla. Es una cuenta inventada para entenderla.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c1-e25"
+            },
+            {
+              "palabra": 19,
+              "escena": "c1-e26"
+            }
+          ]
         },
         {
           "id": "f14",
-          "texto": "Mientras llegan uno o dos por día, nadie lo nota, porque las monedas que salen se reponen con las que entran. Funciona porque casi nadie pide su plata a la vez."
+          "escena": "c1-e27",
+          "texto": "Mientras llegan uno o dos por día, nadie lo nota, porque las monedas que salen se reponen con las que entran. Funciona porque casi nadie pide su plata a la vez.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c1-e28"
+            },
+            {
+              "palabra": 21,
+              "escena": "c1-e29"
+            }
+          ]
         },
         {
           "id": "f15",
-          "texto": "El Inspector no mira lo que dice la libreta. Mira la caja. Y cuando muchos la miran al mismo tiempo, eso tiene nombre: corrida bancaria."
+          "escena": "c1-e30",
+          "texto": "El Inspector no mira lo que dice la libreta. Mira la caja. Y cuando muchos la miran al mismo tiempo, eso tiene nombre: corrida bancaria.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c1-e31"
+            },
+            {
+              "palabra": 14,
+              "escena": "c1-e32"
+            },
+            {
+              "palabra": 20,
+              "escena": "c1-e33"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c1-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 1",
+            "t": "La cuenta de las monedas",
+            "dibujo": "monedas"
+          }
+        },
+        "c1-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "abre"
+              },
+              {
+                "q": "calculadora",
+                "pos": 1350,
+                "palabra": "cuenta"
+              }
+            ],
+            "rotulo": {
+              "t": "CUENTA INVENTADA",
+              "palabra": "inventada"
+            }
+          }
+        },
+        "c1-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "En una servilleta",
+            "renglones": [
+              [
+                "Ahorradores",
+                "10"
+              ],
+              [
+                "Monedas",
+                "10"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "muñecos"
+              },
+              {
+                "palabra": "servilleta"
+              }
+            ],
+            "cara": "listo"
+          }
+        },
+        "c1-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "cajera",
+                "pos": 1450,
+                "cara": "neutral"
+              },
+              {
+                "q": "senora",
+                "pos": 520,
+                "entra": "izq",
+                "palabra": "ahorradores"
+              },
+              {
+                "q": "senor",
+                "pos": 850,
+                "entra": "izq",
+                "seg": 0.9
+              },
+              {
+                "q": "moneda",
+                "pos": 1050,
+                "palabra": "moneda",
+                "arriba": true
+              }
+            ],
+            "mostrador": [
+              1250,
+              560
+            ],
+            "rotulo": {
+              "t": "10 AHORRADORES",
+              "palabra": "Diez"
+            }
+          }
+        },
+        "c1-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "moneda",
+            "n": 10,
+            "desde": 1,
+            "rotulo": {
+              "t": "10 MONEDAS",
+              "palabra": "diez"
+            }
+          }
+        },
+        "c1-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 560,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "libreta"
+              },
+              {
+                "q": "libreta",
+                "pos": 1350,
+                "palabra": "libreta",
+                "tam": 1.3
+              }
+            ],
+            "globo": {
+              "t": "Está anotada",
+              "de": 0,
+              "palabra": "anotada"
+            }
+          }
+        },
+        "c1-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "cajera",
+                "pos": 520,
+                "cara": "habla"
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1400,
+                "tam": 1.1
+              },
+              {
+                "q": "equis",
+                "pos": 1400,
+                "palabra": "solo",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "NO SOLO UNA CAJA",
+              "palabra": "caja"
+            }
+          }
+        },
+        "c1-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "CAJA FUERTE",
+              "dibujo": "caja_fuerte",
+              "t": "Solo guardar",
+              "color": "rojo",
+              "seg": 0.3,
+              "marca": "equis"
+            },
+            "der": {
+              "titulo": "BANCO",
+              "dibujo": "banco",
+              "t": "Vive de prestar",
+              "color": "verde",
+              "palabra": "prestar",
+              "marca": "chulo"
+            }
+          }
+        },
+        "c1-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "caja_fuerte",
+                "pos": 1450,
+                "tam": 1.1
+              },
+              {
+                "q": "moneda",
+                "pos": 1080,
+                "palabra": "dos",
+                "entra": "cae"
+              },
+              {
+                "q": "moneda",
+                "pos": 1800,
+                "palabra": "monedas",
+                "entra": "cae"
+              },
+              {
+                "q": "senor",
+                "pos": 520,
+                "entra": "izq",
+                "palabra": "alguien",
+                "cara": "neutral"
+              }
+            ],
+            "rotulo": {
+              "t": "GUARDA DOS",
+              "palabra": "dos"
+            }
+          }
+        },
+        "c1-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Presta",
+            "valor": "8",
+            "unidad": "monedas",
+            "palabra": "presta",
+            "dibujo": "monedas"
+          }
+        },
+        "c1-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "caja_fuerte",
+                "pos": 960,
+                "tam": 1.3
+              },
+              {
+                "q": "moneda",
+                "pos": 540,
+                "palabra": "guarda",
+                "entra": "cae"
+              },
+              {
+                "q": "moneda",
+                "pos": 1380,
+                "palabra": "llama",
+                "entra": "cae"
+              }
+            ],
+            "rotulo": {
+              "t": "ENCAJE",
+              "palabra": "encaje"
+            }
+          }
+        },
+        "c1-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "Qué es el encaje",
+            "renglones": [
+              [
+                "Lo define",
+                "Banco de la República"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "República"
+              }
+            ],
+            "cara": "listo"
+          }
+        },
+        "c1-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "El encaje",
+            "pasos": [
+              {
+                "dibujo": "monedas",
+                "t": "Un porcentaje",
+                "palabra": "porcentaje"
+              },
+              {
+                "dibujo": "banco",
+                "t": "De los depósitos",
+                "palabra": "depósitos"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c1-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "caja_fuerte",
+                "pos": 1350,
+                "tam": 1.2
+              },
+              {
+                "q": "candado",
+                "pos": 1000,
+                "palabra": "guardar",
+                "tam": 0.8
+              },
+              {
+                "q": "cajera",
+                "pos": 520,
+                "cara": "listo"
+              }
+            ],
+            "rotulo": {
+              "t": "RESERVA",
+              "palabra": "reserva"
+            }
+          }
+        },
+        "c1-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "senor",
+                "pos": 1450,
+                "cara": "neutral",
+                "entra": "der",
+                "palabra": "depositantes"
+              },
+              {
+                "q": "monedas",
+                "pos": 960,
+                "palabra": "disponer"
+              }
+            ],
+            "globo": {
+              "t": "Mi plata",
+              "de": 0,
+              "palabra": "depositantes"
+            }
+          }
+        },
+        "c1-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "pasos": [
+              {
+                "dibujo": "documento",
+                "t": "Recibe préstamo",
+                "palabra": "préstamo"
+              },
+              {
+                "dibujo": "fajos",
+                "t": "Paga a alguien",
+                "palabra": "paga"
+              },
+              {
+                "dibujo": "banco",
+                "t": "Otro banco",
+                "palabra": "banco,"
+              }
+            ]
+          }
+        },
+        "c1-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 1100,
+                "tam": 1.3
+              },
+              {
+                "q": "cajera",
+                "pos": 420,
+                "cara": "listo"
+              }
+            ],
+            "vuelan": {
+              "q": "monedas",
+              "de": 0,
+              "palabra": "presta"
+            },
+            "rotulo": {
+              "t": "GUARDA UNA PARTE",
+              "palabra": "guarda"
+            }
+          }
+        },
+        "c1-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "libreta",
+            "n": 12,
+            "desde": 1,
+            "rotulo": {
+              "t": "PLATA ANOTADA",
+              "palabra": "anotada"
+            }
+          }
+        },
+        "c1-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 560
+              },
+              {
+                "q": "banco",
+                "pos": 960,
+                "seg": 0.5
+              },
+              {
+                "q": "banco",
+                "pos": 1360,
+                "seg": 1
+              }
+            ],
+            "rotulo": {
+              "t": "TODOS LOS BANCOS",
+              "palabra": "todos"
+            }
+          }
+        },
+        "c1-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LIBRETAS",
+              "dibujo": "libreta",
+              "t": "Plata anotada",
+              "color": "rojo",
+              "palabra": "anotada"
+            },
+            "der": {
+              "titulo": "CAJAS",
+              "dibujo": "caja_fuerte",
+              "t": "Monedas de verdad",
+              "color": "verde",
+              "palabra": "verdad"
+            }
+          }
+        },
+        "c1-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "abre"
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1350
+              }
+            ],
+            "globo": {
+              "t": "¡Adivina!",
+              "de": 0,
+              "palabra": "Adivina"
+            }
+          }
+        },
+        "c1-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 10,
+            "desde": 2,
+            "rotulo": {
+              "t": "1 MONEDA CADA UNO",
+              "palabra": "moneda"
+            }
+          }
+        },
+        "c1-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "caja_fuerte",
+                "pos": 960,
+                "tam": 1.2
+              },
+              {
+                "q": "moneda",
+                "pos": 560,
+                "palabra": "dos",
+                "entra": "cae"
+              },
+              {
+                "q": "moneda",
+                "pos": 1360,
+                "palabra": "monedas",
+                "entra": "cae"
+              }
+            ],
+            "rotulo": {
+              "t": "SOLO 2 EN LA CAJA",
+              "palabra": "solo"
+            }
+          }
+        },
+        "c1-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Adivina",
+            "t": "Llegan 6 a retirar: ¿a cuántos les alcanza?",
+            "cuenta": true,
+            "cara": "listo",
+            "dibujo": "caja_fuerte"
+          }
+        },
+        "c1-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Les alcanza a",
+            "valor": "2",
+            "unidad": "ahorradores",
+            "palabra": "dos",
+            "dibujo": "monedas"
+          }
+        },
+        "c1-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "cajera",
+                "pos": 1450,
+                "cara": "neutral"
+              },
+              {
+                "q": "senor",
+                "pos": 480,
+                "cara": "triste"
+              },
+              {
+                "q": "senora",
+                "pos": 800,
+                "cara": "sorpresa",
+                "seg": 0.8
+              }
+            ],
+            "mostrador": [
+              1200,
+              620
+            ],
+            "rotulo": {
+              "t": "SE QUEDAN MIRANDO",
+              "palabra": "quedan"
+            }
+          }
+        },
+        "c1-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "listo",
+            "t": "Una cuenta inventada",
+            "palabra": "inventada"
+          }
+        },
+        "c1-e27": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "cajera",
+                "pos": 1450,
+                "cara": "listo"
+              },
+              {
+                "q": "senor",
+                "pos": 520,
+                "entra": "izq",
+                "cara": "neutral",
+                "palabra": "llegan"
+              }
+            ],
+            "mostrador": [
+              1200,
+              620
+            ],
+            "rotulo": {
+              "t": "1 O 2 POR DÍA",
+              "palabra": "uno"
+            }
+          }
+        },
+        "c1-e28": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "SALEN",
+              "dibujo": "moneda",
+              "t": "Las que se retiran",
+              "color": "rojo",
+              "palabra": "salen"
+            },
+            "der": {
+              "titulo": "ENTRAN",
+              "dibujo": "monedas",
+              "t": "Las que llegan",
+              "color": "verde",
+              "palabra": "entran"
+            }
+          }
+        },
+        "c1-e29": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "Por qué funciona",
+            "pasos": [
+              {
+                "dibujo": "persona",
+                "t": "Casi nadie pide",
+                "palabra": "nadie"
+              },
+              {
+                "dibujo": "reloj",
+                "t": "A la vez",
+                "palabra": "vez"
+              }
+            ],
+            "cara": "listo"
+          }
+        },
+        "c1-e30": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "mira": "der"
+              },
+              {
+                "q": "libreta",
+                "pos": 1350,
+                "palabra": "libreta"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "mira",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "NO MIRA LA LIBRETA",
+              "palabra": "dice"
+            }
+          }
+        },
+        "c1-e31": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1350,
+                "palabra": "caja"
+              }
+            ]
+          }
+        },
+        "c1-e32": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 30,
+            "desde": 4,
+            "rotulo": {
+              "t": "TODOS MIRAN LA CAJA",
+              "palabra": "muchos"
+            }
+          }
+        },
+        "c1-e33": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "listo",
+            "t": "Eso tiene nombre: corrida bancaria",
+            "palabra": "corrida"
+          }
+        }
+      },
+      "tarjeta": "c1-tarjeta"
     },
     {
       "id": "c2",
@@ -368,46 +1649,742 @@
       "frases": [
         {
           "id": "f16",
+          "escena": "c2-e01",
           "texto": "Una corrida bancaria es sencilla de explicar. Empieza con un rumor."
         },
         {
           "id": "f17",
-          "texto": "Alguien oye que el banco tiene problemas. No sabe si es verdad. Pero piensa: si los demás van por su plata y yo me quedo esperando, yo soy el que se queda afuera."
+          "escena": "c2-e02",
+          "texto": "Alguien oye que el banco tiene problemas. No sabe si es verdad. Pero piensa: si los demás van por su plata y yo me quedo esperando, yo soy el que se queda afuera.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c2-e03"
+            },
+            {
+              "palabra": 21,
+              "escena": "c2-e04"
+            }
+          ]
         },
         {
           "id": "f18",
-          "texto": "Y ese es el problema: no hace falta que el banco esté mal. Basta con que muchos crean que lo está. Cada uno que retira hace más probable que al siguiente no le alcance."
+          "escena": "c2-e05",
+          "texto": "Y ese es el problema: no hace falta que el banco esté mal. Basta con que muchos crean que lo está. Cada uno que retira hace más probable que al siguiente no le alcance.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c2-e06"
+            },
+            {
+              "palabra": 21,
+              "escena": "c2-e07"
+            }
+          ]
         },
         {
           "id": "f19",
-          "texto": "Dibujémoslo. Primero, los ahorradores en la fila. Segundo, la caja fuerte, que se vacía. Tercero, el banco, que para pagar necesita plata que no tiene a mano."
+          "escena": "c2-e08",
+          "texto": "Dibujémoslo. Primero, los ahorradores en la fila. Segundo, la caja fuerte, que se vacía. Tercero, el banco, que para pagar necesita plata que no tiene a mano.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c2-e09"
+            },
+            {
+              "palabra": 14,
+              "escena": "c2-e10"
+            }
+          ]
         },
         {
           "id": "f20",
-          "texto": "Porque lo que prestó no espera en una bóveda. Está en una casa, en un negocio, en una deuda a varios años. No se puede devolver el mismo lunes."
+          "escena": "c2-e11",
+          "texto": "Porque lo que prestó no espera en una bóveda. Está en una casa, en un negocio, en una deuda a varios años. No se puede devolver el mismo lunes.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c2-e12"
+            },
+            {
+              "palabra": 22,
+              "escena": "c2-e13"
+            }
+          ]
         },
         {
           "id": "f21",
-          "texto": "Por eso un banco lleno de préstamos puede quedarse sin plata para pagar hoy. Liquidez quiere decir justo eso: plata disponible hoy."
+          "escena": "c2-e14",
+          "texto": "Por eso un banco lleno de préstamos puede quedarse sin plata para pagar hoy. Liquidez quiere decir justo eso: plata disponible hoy.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c2-e15"
+            },
+            {
+              "palabra": 14,
+              "escena": "c2-e16"
+            }
+          ]
         },
         {
           "id": "f22",
-          "texto": "Entonces hay dos salidas. O alguien le presta plata al banco para que pague, o el banco deja de pagar. Dejar de pagar es cerrar las puertas."
+          "escena": "c2-e17",
+          "texto": "Entonces hay dos salidas. O alguien le presta plata al banco para que pague, o el banco deja de pagar. Dejar de pagar es cerrar las puertas.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c2-e18"
+            },
+            {
+              "palabra": 14,
+              "escena": "c2-e19"
+            }
+          ]
         },
         {
           "id": "f23",
-          "texto": "En Ecuador hubo préstamos del Estado para atender retiros masivos. Y para frenarlos, una pausa general: un feriado bancario."
+          "escena": "c2-e20",
+          "texto": "En Ecuador hubo préstamos del Estado para atender retiros masivos. Y para frenarlos, una pausa general: un feriado bancario.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c2-e21"
+            }
+          ]
         },
         {
           "id": "f24",
-          "texto": "Y ahí cae el sello del Inspector. Una moneda anotada en tu libreta que hoy no puedes cambiar por una moneda de verdad. No cuadra."
+          "escena": "c2-e22",
+          "texto": "Y ahí cae el sello del Inspector. Una moneda anotada en tu libreta que hoy no puedes cambiar por una moneda de verdad. No cuadra.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c2-e23"
+            },
+            {
+              "palabra": 18,
+              "escena": "c2-e24"
+            }
+          ]
         },
         {
           "id": "f25",
-          "texto": "Ahora lo que viene no es una cuenta inventada: es un banco de verdad y un país entero."
+          "escena": "c2-e25",
+          "texto": "Ahora lo que viene no es una cuenta inventada: es un banco de verdad y un país entero.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c2-e26"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c2-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 2",
+            "t": "Cuando todos piden",
+            "dibujo": "fila"
+          }
+        },
+        "c2-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "senora",
+                "pos": 1250,
+                "entra": "der",
+                "palabra": "rumor",
+                "brazos": "secreto",
+                "cara": "sospecha"
+              },
+              {
+                "q": "oreja",
+                "pos": 1650,
+                "palabra": "rumor",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "CORRIDA BANCARIA",
+              "palabra": "corrida"
+            }
+          }
+        },
+        "c2-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "sorpresa"
+              },
+              {
+                "q": "oreja",
+                "pos": 960,
+                "palabra": "oye",
+                "arriba": true
+              },
+              {
+                "q": "banco",
+                "pos": 1400,
+                "palabra": "banco"
+              }
+            ],
+            "rotulo": {
+              "t": "PROBLEMAS",
+              "palabra": "problemas"
+            }
+          }
+        },
+        "c2-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 20,
+            "desde": 3,
+            "rotulo": {
+              "t": "LOS DEMÁS VAN",
+              "palabra": "demás"
+            }
+          }
+        },
+        "c2-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "senor",
+            "cara": "miedo",
+            "t": "Yo me quedo afuera",
+            "palabra": "afuera"
+          }
+        },
+        "c2-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "banco",
+                "pos": 1350,
+                "palabra": "banco",
+                "tam": 1.2
+              }
+            ],
+            "rotulo": {
+              "t": "EL PROBLEMA",
+              "palabra": "problema"
+            }
+          }
+        },
+        "c2-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "pregunta",
+            "n": 24,
+            "desde": 3,
+            "rotulo": {
+              "t": "BASTA CON CREERLO",
+              "palabra": "crean"
+            }
+          }
+        },
+        "c2-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "pasos": [
+              {
+                "dibujo": "persona",
+                "t": "Uno retira",
+                "palabra": "retira"
+              },
+              {
+                "dibujo": "alerta",
+                "t": "Más probable",
+                "palabra": "probable"
+              },
+              {
+                "dibujo": "caja_fuerte",
+                "t": "No alcanza",
+                "palabra": "alcance"
+              }
+            ]
+          }
+        },
+        "c2-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "fila",
+                "pos": 1350,
+                "palabra": "fila"
+              }
+            ],
+            "rotulo": {
+              "t": "PASO 1: LA FILA",
+              "palabra": "Primero"
+            }
+          }
+        },
+        "c2-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LA CAJA",
+              "dibujo": "caja_fuerte",
+              "t": "Con monedas",
+              "color": "verde",
+              "seg": 0.2
+            },
+            "der": {
+              "titulo": "PASO 2",
+              "dibujo": "caja_fuerte",
+              "t": "Se vacía",
+              "color": "rojo",
+              "palabra": "vacía",
+              "marca": "equis"
+            }
+          }
+        },
+        "c2-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 960,
+                "tam": 1.3
+              },
+              {
+                "q": "cajera",
+                "pos": 520,
+                "cara": "miedo"
+              }
+            ],
+            "rotulo": {
+              "t": "PASO 3: SIN PLATA",
+              "palabra": "Tercero"
+            }
+          }
+        },
+        "c2-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1400
+              },
+              {
+                "q": "equis",
+                "pos": 1400,
+                "palabra": "bóveda",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "NO ESTÁ AHÍ",
+              "palabra": "espera"
+            }
+          }
+        },
+        "c2-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "pasos": [
+              {
+                "dibujo": "casa",
+                "t": "Una casa",
+                "palabra": "casa"
+              },
+              {
+                "dibujo": "tienda",
+                "t": "Un negocio",
+                "palabra": "negocio"
+              },
+              {
+                "dibujo": "calendario",
+                "t": "Deuda a años",
+                "palabra": "años"
+              }
+            ]
+          }
+        },
+        "c2-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "calendario",
+                "pos": 1350,
+                "tam": 1.3
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "devolver"
+              },
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "triste",
+                "entra": "izq"
+              }
+            ],
+            "rotulo": {
+              "t": "NO ES UN LUNES",
+              "palabra": "lunes"
+            }
+          }
+        },
+        "c2-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "documento",
+                "pos": 1400,
+                "palabra": "préstamos"
+              }
+            ],
+            "rotulo": {
+              "t": "LLENO DE PRÉSTAMOS",
+              "palabra": "lleno"
+            }
+          }
+        },
+        "c2-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "cajera",
+            "cara": "miedo",
+            "t": "Sin plata para pagar hoy",
+            "palabra": "plata"
+          }
+        },
+        "c2-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "Liquidez",
+            "renglones": [
+              [
+                "Liquidez",
+                "Plata disponible hoy"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "disponible"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c2-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "banco",
+                "pos": 1400
+              }
+            ],
+            "rotulo": {
+              "t": "DOS SALIDAS",
+              "palabra": "salidas"
+            }
+          }
+        },
+        "c2-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "pasos": [
+              {
+                "dibujo": "fajos",
+                "t": "Alguien presta",
+                "palabra": "presta"
+              },
+              {
+                "dibujo": "banco",
+                "t": "Al banco",
+                "palabra": "banco"
+              }
+            ]
+          }
+        },
+        "c2-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 1100,
+                "tam": 1.3
+              },
+              {
+                "q": "candado",
+                "pos": 1100,
+                "palabra": "cerrar",
+                "tam": 0.8
+              },
+              {
+                "q": "cajera",
+                "pos": 520,
+                "cara": "triste"
+              }
+            ],
+            "rotulo": {
+              "t": "DEJA DE PAGAR",
+              "palabra": "deja"
+            }
+          }
+        },
+        "c2-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "edificio",
+                "pos": 520,
+                "palabra": "Estado"
+              },
+              {
+                "q": "banco",
+                "pos": 1400
+              }
+            ],
+            "vuelan": {
+              "q": "fajos",
+              "de": 0,
+              "palabra": "préstamos"
+            },
+            "rotulo": {
+              "t": "PRÉSTAMOS DEL ESTADO",
+              "palabra": "préstamos"
+            }
+          }
+        },
+        "c2-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Feriado",
+            "cara": "sorpresa",
+            "tachar": 5
+          }
+        },
+        "c2-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "arriba"
+              },
+              {
+                "q": "libreta",
+                "pos": 1350,
+                "palabra": "sello"
+              }
+            ],
+            "rotulo": {
+              "t": "CAE EL SELLO",
+              "palabra": "sello"
+            }
+          }
+        },
+        "c2-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 560,
+                "cara": "triste",
+                "brazos": "lleva",
+                "lleva": "libreta"
+              },
+              {
+                "q": "moneda",
+                "pos": 1350,
+                "palabra": "hoy"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "puedes",
+                "tam": 1.1
+              }
+            ],
+            "globo": {
+              "t": "¿Mi moneda?",
+              "de": 0,
+              "palabra": "anotada"
+            }
+          }
+        },
+        "c2-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "Tu libreta",
+            "renglones": [
+              [
+                "Anotada",
+                "1 moneda"
+              ],
+              [
+                "Cambiar hoy",
+                "No se puede",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "seg": 0.1
+              },
+              {
+                "palabra": "verdad"
+              }
+            ],
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra"
+            },
+            "cara": "sospecha"
+          }
+        },
+        "c2-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "calculadora",
+                "pos": 1350,
+                "palabra": "cuenta"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "inventada",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "NO ES INVENTADA",
+              "palabra": "inventada"
+            }
+          }
+        },
+        "c2-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "centro": [
+              -78.5,
+              -1.5
+            ],
+            "ancho": 14,
+            "titulo": "ECUADOR",
+            "puntos": [
+              {
+                "t": "Ecuador",
+                "lugar": [
+                  -78.2,
+                  -1.4
+                ],
+                "lado": "der",
+                "palabra": "país"
+              }
+            ]
+          }
+        }
+      },
+      "tarjeta": "c2-tarjeta"
     },
     {
       "id": "c3",
@@ -415,42 +2392,727 @@
       "frases": [
         {
           "id": "f26",
-          "texto": "Ecuador, finales de los años noventa. Cae el precio del petróleo, golpea el fenómeno de El Niño y el sistema financiero, según la Asociación de Bancos, estaba mal vigilado."
+          "escena": "c3-e01",
+          "texto": "Ecuador, finales de los años noventa. Cae el precio del petróleo, golpea el fenómeno de El Niño y el sistema financiero, según la Asociación de Bancos, estaba mal vigilado.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c3-e02"
+            },
+            {
+              "palabra": 11,
+              "escena": "c3-e03"
+            },
+            {
+              "palabra": 21,
+              "escena": "c3-e04"
+            }
+          ]
         },
         {
           "id": "f27",
-          "texto": "Durante semanas, la gente retira sus depósitos. Se habla del rescate de otro banco grande y de temores sobre el Banco del Progreso."
+          "escena": "c3-e05",
+          "texto": "Durante semanas, la gente retira sus depósitos. Se habla del rescate de otro banco grande y de temores sobre el Banco del Progreso.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c3-e06"
+            },
+            {
+              "palabra": 15,
+              "escena": "c3-e07"
+            }
+          ]
         },
         {
           "id": "f28",
-          "texto": "A comienzos de marzo de mil novecientos noventa y nueve, los ecuatorianos se enteran de que los bancos no van a abrir. Es un feriado bancario: cinco días con las puertas cerradas."
+          "escena": "c3-e08",
+          "texto": "A comienzos de marzo de mil novecientos noventa y nueve, los ecuatorianos se enteran de que los bancos no van a abrir. Es un feriado bancario: cinco días con las puertas cerradas.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c3-e09"
+            },
+            {
+              "palabra": 22,
+              "escena": "c3-e10"
+            }
+          ]
         },
         {
           "id": "f29",
-          "texto": "Después viene lo más duro: el congelamiento. Una parte de la plata que la gente tenía en los bancos queda retenida durante un año."
+          "escena": "c3-e11",
+          "texto": "Después viene lo más duro: el congelamiento. Una parte de la plata que la gente tenía en los bancos queda retenida durante un año.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c3-e12"
+            }
+          ]
         },
         {
           "id": "f30",
-          "texto": "En esos días, la pregunta de todos era una sola: ¿mi plata sigue en el banco o ya la prestaron? La libreta decía que sí. La caja no podía responder."
+          "escena": "c3-e13",
+          "texto": "En esos días, la pregunta de todos era una sola: ¿mi plata sigue en el banco o ya la prestaron? La libreta decía que sí. La caja no podía responder.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c3-e14"
+            },
+            {
+              "palabra": 20,
+              "escena": "c3-e15"
+            }
+          ]
         },
         {
           "id": "f31",
-          "texto": "El veintidós de marzo, el Banco del Progreso cierra sus puertas por falta de liquidez. Tenía más de setecientos mil clientes."
+          "escena": "c3-e16",
+          "texto": "El veintidós de marzo, el Banco del Progreso cierra sus puertas por falta de liquidez. Tenía más de setecientos mil clientes.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c3-e17"
+            },
+            {
+              "palabra": 15,
+              "escena": "c3-e18"
+            }
+          ]
         },
         {
           "id": "f32",
-          "texto": "Su dueño era Fernando Aspiazu. Lo nombramos porque la justicia lo condenó, y porque su condena quedó firme: peculado, que es apropiarse de dinero público."
+          "escena": "c3-e19",
+          "texto": "Su dueño era Fernando Aspiazu. Lo nombramos porque la justicia lo condenó, y porque su condena quedó firme: peculado, que es apropiarse de dinero público.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c3-e20"
+            },
+            {
+              "palabra": 18,
+              "escena": "c3-e21"
+            }
+          ]
         },
         {
           "id": "f33",
-          "texto": "Mientras tanto, la moneda del país, el sucre, perdía valor semana tras semana. Para quien tenía sus ahorros en sucres, esperar un año era esperar mientras cada sucre valía menos."
+          "escena": "c3-e22",
+          "texto": "Mientras tanto, la moneda del país, el sucre, perdía valor semana tras semana. Para quien tenía sus ahorros en sucres, esperar un año era esperar mientras cada sucre valía menos.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c3-e23"
+            },
+            {
+              "palabra": 13,
+              "escena": "c3-e24"
+            },
+            {
+              "palabra": 20,
+              "escena": "c3-e25"
+            }
+          ]
         },
         {
           "id": "f34",
-          "texto": "Y el Progreso no cayó solo: otras entidades financieras también se vinieron abajo en esa crisis."
+          "escena": "c3-e26",
+          "texto": "Y el Progreso no cayó solo: otras entidades financieras también se vinieron abajo en esa crisis.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c3-e27"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c3-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 3",
+            "t": "El Banco del Progreso",
+            "dibujo": "banco"
+          }
+        },
+        "c3-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "centro": [
+              -78.5,
+              -1.5
+            ],
+            "ancho": 14,
+            "titulo": "AÑOS NOVENTA",
+            "puntos": [
+              {
+                "t": "Ecuador",
+                "lugar": [
+                  -78.2,
+                  -1.4
+                ],
+                "lado": "der",
+                "palabra": "Ecuador"
+              }
+            ]
+          }
+        },
+        "c3-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "grafica_baja",
+                "pos": 960,
+                "tam": 1.3
+              },
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sorpresa",
+                "entra": "izq",
+                "seg": 0.4
+              }
+            ],
+            "rotulo": {
+              "t": "EL PETRÓLEO CAE",
+              "palabra": "petróleo"
+            }
+          }
+        },
+        "c3-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "EL NIÑO",
+              "dibujo": "alerta",
+              "t": "Golpea",
+              "color": "rojo",
+              "palabra": "Niño"
+            },
+            "der": {
+              "titulo": "FINANCIERO",
+              "dibujo": "banco",
+              "t": "Sistema financiero",
+              "color": "rojo",
+              "palabra": "financiero"
+            }
+          }
+        },
+        "c3-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "banco",
+                "pos": 1350,
+                "palabra": "vigilado"
+              }
+            ],
+            "rotulo": {
+              "t": "ASOCIACIÓN DE BANCOS",
+              "palabra": "Asociación"
+            }
+          }
+        },
+        "c3-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 30,
+            "desde": 3,
+            "rotulo": {
+              "t": "SEMANAS DE RETIROS",
+              "palabra": "semanas"
+            }
+          }
+        },
+        "c3-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "cajera",
+                "pos": 520,
+                "cara": "miedo"
+              },
+              {
+                "q": "banco",
+                "pos": 1350,
+                "tam": 1.2
+              }
+            ],
+            "vuelan": {
+              "q": "fajos",
+              "de": 1,
+              "palabra": "rescate"
+            },
+            "rotulo": {
+              "t": "OTRO BANCO GRANDE",
+              "palabra": "otro"
+            }
+          }
+        },
+        "c3-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 960,
+                "tam": 1.3
+              },
+              {
+                "q": "alerta",
+                "pos": 1350,
+                "palabra": "temores"
+              }
+            ],
+            "rotulo": {
+              "t": "BANCO DEL PROGRESO",
+              "palabra": "Progreso"
+            }
+          }
+        },
+        "c3-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "periodico",
+            "titulo": "Feriado bancario",
+            "dibujo": "candado",
+            "nombre": "Marzo de 1999",
+            "cara": "sorpresa"
+          }
+        },
+        "c3-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 1400,
+                "tam": 1.3
+              },
+              {
+                "q": "candado",
+                "pos": 1400,
+                "palabra": "abrir",
+                "tam": 0.8
+              },
+              {
+                "q": "senor",
+                "pos": 450,
+                "entra": "izq",
+                "palabra": "ecuatorianos",
+                "cara": "sorpresa"
+              },
+              {
+                "q": "senora",
+                "pos": 760,
+                "entra": "izq",
+                "seg": 0.9,
+                "cara": "sorpresa"
+              }
+            ],
+            "globo": {
+              "t": "¿No abre?",
+              "de": 0,
+              "palabra": "bancos"
+            }
+          }
+        },
+        "c3-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Feriado bancario:",
+            "valor": "5",
+            "unidad": "días con las puertas cerradas",
+            "palabra": "cinco",
+            "dibujo": "candado"
+          }
+        },
+        "c3-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "miedo",
+                "brazos": "susto"
+              },
+              {
+                "q": "candado",
+                "pos": 1350,
+                "palabra": "congelamiento"
+              },
+              {
+                "q": "termometro",
+                "pos": 960,
+                "palabra": "duro",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "EL CONGELAMIENTO",
+              "palabra": "congelamiento"
+            }
+          }
+        },
+        "c3-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "triste"
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1450,
+                "palabra": "plata"
+              },
+              {
+                "q": "candado",
+                "pos": 1150,
+                "palabra": "retenida",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "UN AÑO RETENIDO",
+              "palabra": "año"
+            }
+          }
+        },
+        "c3-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "pregunta",
+            "n": 20,
+            "desde": 3,
+            "rotulo": {
+              "t": "UNA SOLA PREGUNTA",
+              "palabra": "sola"
+            }
+          }
+        },
+        "c3-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "miedo"
+              },
+              {
+                "q": "banco",
+                "pos": 1350,
+                "tam": 1.2
+              }
+            ],
+            "globo": {
+              "t": "¿Sigue ahí?",
+              "de": 0,
+              "palabra": "sigue"
+            },
+            "vuelan": {
+              "q": "monedas",
+              "de": 1,
+              "palabra": "prestaron"
+            }
+          }
+        },
+        "c3-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LA LIBRETA",
+              "dibujo": "libreta",
+              "t": "Decía que sí",
+              "color": "verde",
+              "palabra": "libreta",
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "LA CAJA",
+              "dibujo": "caja_fuerte",
+              "t": "No podía responder",
+              "color": "rojo",
+              "palabra": "caja",
+              "marca": "equis"
+            }
+          }
+        },
+        "c3-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Marzo",
+            "tachar": [
+              22
+            ],
+            "cara": "sorpresa"
+          }
+        },
+        "c3-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 960,
+                "tam": 1.3
+              },
+              {
+                "q": "candado",
+                "pos": 960,
+                "palabra": "puertas",
+                "tam": 0.8
+              },
+              {
+                "q": "cajera",
+                "pos": 520,
+                "cara": "miedo"
+              }
+            ],
+            "rotulo": {
+              "t": "FALTA DE LIQUIDEZ",
+              "palabra": "falta"
+            }
+          }
+        },
+        "c3-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Más de",
+            "valor": "700.000",
+            "unidad": "clientes",
+            "palabra": "setecientos",
+            "dibujo": "gente"
+          }
+        },
+        "c3-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "banco",
+                "pos": 1350,
+                "tam": 1.2
+              }
+            ],
+            "rotulo": {
+              "t": "FERNANDO ASPIAZU",
+              "palabra": "Fernando"
+            }
+          }
+        },
+        "c3-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral"
+              },
+              {
+                "q": "banquero",
+                "pos": 430,
+                "cara": "neutral"
+              },
+              {
+                "q": "martillo",
+                "pos": 1500,
+                "palabra": "condenó"
+              }
+            ],
+            "rotulo": {
+              "t": "CONDENA FIRME",
+              "palabra": "firme",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c3-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "Peculado",
+            "pasos": [
+              {
+                "dibujo": "fajos",
+                "t": "Dinero público",
+                "palabra": "público"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c3-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "billete",
+                "pos": 1350,
+                "tam": 1.3
+              }
+            ],
+            "rotulo": {
+              "t": "EL SUCRE",
+              "palabra": "sucre"
+            }
+          }
+        },
+        "c3-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "billete",
+                "pos": 620,
+                "hace": "tiembla"
+              },
+              {
+                "q": "grafica_baja",
+                "pos": 1450,
+                "palabra": "valor"
+              }
+            ],
+            "rotulo": {
+              "t": "SEMANA TRAS SEMANA",
+              "palabra": "semana"
+            }
+          }
+        },
+        "c3-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "senor",
+            "cara": "triste",
+            "t": "Mis ahorros en sucres",
+            "palabra": "ahorros"
+          }
+        },
+        "c3-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "ESPERAR",
+              "dibujo": "reloj",
+              "t": "Un año entero",
+              "color": "rojo",
+              "palabra": "año"
+            },
+            "der": {
+              "titulo": "CADA SUCRE",
+              "dibujo": "billete",
+              "t": "Valía menos",
+              "color": "rojo",
+              "palabra": "menos",
+              "marca": "equis"
+            }
+          }
+        },
+        "c3-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 960,
+                "tam": 1.2,
+                "hace": "tiembla"
+              },
+              {
+                "q": "cajera",
+                "pos": 520,
+                "cara": "miedo"
+              }
+            ],
+            "rotulo": {
+              "t": "NO CAYÓ SOLO",
+              "palabra": "solo"
+            }
+          }
+        },
+        "c3-e27": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "banco",
+            "n": 8,
+            "desde": 1,
+            "rotulo": {
+              "t": "OTRAS ENTIDADES",
+              "palabra": "entidades"
+            }
+          }
+        }
+      },
+      "tarjeta": "c3-tarjeta"
     },
     {
       "id": "c4",
@@ -458,36 +3120,584 @@
       "frases": [
         {
           "id": "f35",
-          "texto": "¿Por qué nadie lo vio venir? Porque un banco, por dentro, se ve igual el día antes y el día después. La libreta de cada ahorrador dice lo mismo, hasta que deja de decirlo."
+          "escena": "c4-e01",
+          "texto": "¿Por qué nadie lo vio venir? Porque un banco, por dentro, se ve igual el día antes y el día después. La libreta de cada ahorrador dice lo mismo, hasta que deja de decirlo.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c4-e02"
+            },
+            {
+              "palabra": 21,
+              "escena": "c4-e03"
+            }
+          ]
         },
         {
           "id": "f36",
-          "texto": "Cada quien miraba su pedacito. Quien tenía plata, que su saldo estaba ahí. Y la gente de la calle ve su libreta, no la caja."
+          "escena": "c4-e04",
+          "texto": "Cada quien miraba su pedacito. Quien tenía plata, que su saldo estaba ahí. Y la gente de la calle ve su libreta, no la caja.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c4-e05"
+            },
+            {
+              "palabra": 13,
+              "escena": "c4-e06"
+            }
+          ]
         },
         {
           "id": "f37",
+          "escena": "c4-e07",
           "texto": "¿Mito o realidad? Si tu saldo aparece en la cuenta, entonces tu plata está guardada en la caja del banco.",
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f38",
-          "texto": "Mito. El saldo es una promesa anotada: el banco te debe esa plata. Una parte la tiene guardada, y la otra la prestó. Por eso el encaje es un porcentaje y no el total."
+          "escena": "c4-e08",
+          "texto": "Mito. El saldo es una promesa anotada: el banco te debe esa plata. Una parte la tiene guardada, y la otra la prestó. Por eso el encaje es un porcentaje y no el total.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c4-e09"
+            },
+            {
+              "palabra": 13,
+              "escena": "c4-e10"
+            },
+            {
+              "palabra": 23,
+              "escena": "c4-e11"
+            }
+          ]
         },
         {
           "id": "f39",
-          "texto": "Ese es el riesgo de vivir de prestar: el banco depende de que la fila nunca sea larga."
+          "escena": "c4-e12",
+          "texto": "Ese es el riesgo de vivir de prestar: el banco depende de que la fila nunca sea larga.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c4-e13"
+            }
+          ]
         },
         {
           "id": "f40",
-          "texto": "Quienes pagaron de verdad fueron los ahorradores: más de setecientos mil clientes de un banco cerrado, con la plata anotada y sin poder usarla."
+          "escena": "c4-e14",
+          "texto": "Quienes pagaron de verdad fueron los ahorradores: más de setecientos mil clientes de un banco cerrado, con la plata anotada y sin poder usarla.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c4-e15"
+            },
+            {
+              "palabra": 16,
+              "escena": "c4-e16"
+            }
+          ]
         },
         {
           "id": "f41",
-          "texto": "Y la entidad del Estado que respondía por los depósitos, la Agencia de Garantía de Depósitos, tuvo con este banco más problemas que con ningún otro para pagar a los ahorradores, según la prensa de dos mil seis. Sus deudas con ellos sumaban doscientos setenta y cuatro coma tres millones de dólares."
+          "escena": "c4-e17",
+          "texto": "Y la entidad del Estado que respondía por los depósitos, la Agencia de Garantía de Depósitos, tuvo con este banco más problemas que con ningún otro para pagar a los ahorradores, según la prensa de dos mil seis. Sus deudas con ellos sumaban doscientos setenta y cuatro coma tres millones de dólares.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c4-e18"
+            },
+            {
+              "palabra": 16,
+              "escena": "c4-e19"
+            },
+            {
+              "palabra": 26,
+              "escena": "c4-e20"
+            },
+            {
+              "palabra": 31,
+              "escena": "c4-e21"
+            },
+            {
+              "palabra": 38,
+              "escena": "c4-e22"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c4-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 4",
+            "t": "Por qué nadie lo vio",
+            "dibujo": "lupa"
+          }
+        },
+        "c4-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sorpresa",
+                "brazos": "piensa"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "nadie"
+              }
+            ],
+            "rotulo": {
+              "t": "¿NADIE LO VIO?",
+              "palabra": "vio"
+            }
+          }
+        },
+        "c4-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "EL DÍA ANTES",
+              "dibujo": "banco",
+              "t": "Se ve igual",
+              "color": "verde",
+              "palabra": "antes"
+            },
+            "der": {
+              "titulo": "EL DÍA DESPUÉS",
+              "dibujo": "banco",
+              "t": "Se ve igual",
+              "color": "verde",
+              "palabra": "después"
+            }
+          }
+        },
+        "c4-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "neutral",
+                "caras": [
+                  {
+                    "cara": "triste",
+                    "palabra": "deja"
+                  }
+                ]
+              },
+              {
+                "q": "libreta",
+                "pos": 1350,
+                "palabra": "libreta"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "tam": 0.9,
+                "palabra": "deja"
+              }
+            ],
+            "globo": {
+              "t": "Mi saldo sigue ahí",
+              "de": 0,
+              "palabra": "libreta"
+            }
+          }
+        },
+        "c4-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 14,
+            "desde": 3,
+            "rotulo": {
+              "t": "CADA QUIEN SU PEDACITO",
+              "palabra": "pedacito"
+            }
+          }
+        },
+        "c4-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "libreta"
+              },
+              {
+                "q": "chulo",
+                "pos": 1350,
+                "palabra": "ahí"
+              }
+            ],
+            "globo": {
+              "t": "Mi saldo está ahí",
+              "de": 0,
+              "palabra": "saldo"
+            }
+          }
+        },
+        "c4-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LA LIBRETA",
+              "dibujo": "libreta",
+              "t": "Esa sí la ven",
+              "color": "verde",
+              "palabra": "libreta",
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "LA CAJA",
+              "dibujo": "caja_fuerte",
+              "t": "Esa no la ven",
+              "color": "rojo",
+              "palabra": "caja",
+              "marca": "equis"
+            }
+          }
+        },
+        "c4-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "¿Mito o realidad?",
+            "t": "Si tu saldo aparece, tu plata está en la caja",
+            "opciones": [
+              {
+                "t": "Mito"
+              },
+              {
+                "t": "Realidad"
+              }
+            ],
+            "correcta": 0,
+            "respuesta": {
+              "seg": 8.65
+            },
+            "cuenta": true,
+            "cara": "sospecha",
+            "dibujo": "libreta"
+          }
+        },
+        "c4-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "listo",
+            "caras": [
+              {
+                "cara": "habla",
+                "palabra": "saldo"
+              }
+            ],
+            "t": "Mito: una promesa anotada",
+            "palabra": "Mito",
+            "lado": "izq"
+          }
+        },
+        "c4-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "banco",
+                "pos": 1350,
+                "palabra": "banco"
+              }
+            ],
+            "rotulo": {
+              "t": "EL BANCO TE DEBE",
+              "palabra": "debe"
+            }
+          }
+        },
+        "c4-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "GUARDADA",
+              "dibujo": "caja_fuerte",
+              "t": "Una parte",
+              "color": "verde",
+              "palabra": "guardada"
+            },
+            "der": {
+              "titulo": "PRESTADA",
+              "dibujo": "casa",
+              "t": "La otra parte",
+              "color": "rojo",
+              "palabra": "prestó"
+            }
+          }
+        },
+        "c4-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "El encaje",
+            "pasos": [
+              {
+                "dibujo": "caja_fuerte",
+                "t": "Un porcentaje",
+                "palabra": "porcentaje"
+              },
+              {
+                "dibujo": "equis",
+                "t": "No el total",
+                "palabra": "total"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c4-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "cajera",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "monedas",
+                "pos": 1350,
+                "palabra": "prestar"
+              }
+            ],
+            "rotulo": {
+              "t": "EL RIESGO DE PRESTAR",
+              "palabra": "riesgo"
+            }
+          }
+        },
+        "c4-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 40,
+            "desde": 8,
+            "rotulo": {
+              "t": "FILA NUNCA LARGA",
+              "palabra": "nunca"
+            }
+          }
+        },
+        "c4-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "triste"
+              },
+              {
+                "q": "senor",
+                "pos": 1400,
+                "cara": "triste",
+                "seg": 0.4
+              }
+            ],
+            "rotulo": {
+              "t": "PAGARON LOS AHORRADORES",
+              "palabra": "ahorradores"
+            }
+          }
+        },
+        "c4-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Más de",
+            "valor": "700.000",
+            "unidad": "clientes",
+            "palabra": "setecientos",
+            "dibujo": "banco",
+            "nota": "de un banco cerrado"
+          }
+        },
+        "c4-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "triste",
+                "brazos": "lleva",
+                "lleva": "libreta"
+              },
+              {
+                "q": "candado",
+                "pos": 1350,
+                "palabra": "sin",
+                "entra": "cae"
+              }
+            ],
+            "rotulo": {
+              "t": "SIN PODER USARLA",
+              "palabra": "poder"
+            }
+          }
+        },
+        "c4-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "edificio",
+                "pos": 1350,
+                "tam": 1.1
+              },
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "sospecha",
+                "palabra": "depósitos"
+              }
+            ],
+            "rotulo": {
+              "t": "ENTIDAD DEL ESTADO",
+              "palabra": "Estado"
+            }
+          }
+        },
+        "c4-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Garantía de Depósitos",
+            "renglones": [
+              [
+                "Es",
+                "Agencia del Estado"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "Agencia"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c4-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "ESTE BANCO",
+              "dibujo": "banco",
+              "t": "Más problemas",
+              "color": "rojo",
+              "palabra": "problemas"
+            },
+            "der": {
+              "titulo": "OTROS BANCOS",
+              "dibujo": "banco",
+              "t": "Menos problemas",
+              "color": "verde",
+              "palabra": "ningún"
+            }
+          }
+        },
+        "c4-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "sospecha"
+              },
+              {
+                "q": "fajos",
+                "pos": 1350,
+                "palabra": "pagar"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "tam": 0.9,
+                "palabra": "ahorradores"
+              }
+            ],
+            "rotulo": {
+              "t": "PROBLEMAS PARA PAGAR",
+              "palabra": "pagar"
+            }
+          }
+        },
+        "c4-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "periodico",
+            "titulo": "Problemas para pagar",
+            "nombre": "La prensa, 2006",
+            "dibujo": "banco",
+            "quien": false
+          }
+        },
+        "c4-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Deudas con ellos:",
+            "valor": "274,3",
+            "unidad": "millones de dólares",
+            "palabra": "doscientos",
+            "dibujo": "libreta",
+            "hace": "late"
+          }
+        }
+      },
+      "tarjeta": "c4-tarjeta"
     },
     {
       "id": "c5",
@@ -495,44 +3705,965 @@
       "frases": [
         {
           "id": "f42",
-          "texto": "Volvamos a la pregunta del principio: ¿qué pasa el día que todos van a la vez? Pasa lo que la cuenta de las monedas ya mostró: no alcanza. Pero en el Progreso eso era solo la mitad de la historia."
+          "escena": "c5-e01",
+          "texto": "Volvamos a la pregunta del principio: ¿qué pasa el día que todos van a la vez? Pasa lo que la cuenta de las monedas ya mostró: no alcanza. Pero en el Progreso eso era solo la mitad de la historia.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c5-e02"
+            },
+            {
+              "palabra": 16,
+              "escena": "c5-e03"
+            },
+            {
+              "palabra": 28,
+              "escena": "c5-e04"
+            }
+          ]
         },
         {
           "id": "f43",
-          "texto": "La otra mitad está en un papel. El dos de marzo de mil novecientos noventa y nueve, días antes de que cerrara el banco, una operación de crédito internacional de trescientos ochenta y nueve coma siete millones de dólares quedó registrada como deuda del banco."
+          "escena": "c5-e05",
+          "texto": "La otra mitad está en un papel. El dos de marzo de mil novecientos noventa y nueve, días antes de que cerrara el banco, una operación de crédito internacional de trescientos ochenta y nueve coma siete millones de dólares quedó registrada como deuda del banco.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c5-e06"
+            },
+            {
+              "palabra": 17,
+              "escena": "c5-e07"
+            },
+            {
+              "palabra": 24,
+              "escena": "c5-e08"
+            },
+            {
+              "palabra": 29,
+              "escena": "c5-e09"
+            },
+            {
+              "palabra": 39,
+              "escena": "c5-e10"
+            }
+          ]
         },
         {
           "id": "f44",
-          "texto": "Según la investigación, Aspiazu hizo que se registrara así para que esa deuda la cubriera la Agencia de Garantía de Depósitos, es decir, el Estado."
+          "escena": "c5-e11",
+          "texto": "Según la investigación, Aspiazu hizo que se registrara así para que esa deuda la cubriera la Agencia de Garantía de Depósitos, es decir, el Estado.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c5-e12"
+            },
+            {
+              "palabra": 16,
+              "escena": "c5-e13"
+            }
+          ]
         },
         {
           "id": "f45",
-          "texto": "Pon las dos hojas lado a lado: la deuda anotada en los libros del banco y la razón por la que se anotó. Y esta vez el sello cae de verdad. NO CUADRA."
+          "escena": "c5-e14",
+          "texto": "Pon las dos hojas lado a lado: la deuda anotada en los libros del banco y la razón por la que se anotó. Y esta vez el sello cae de verdad. NO CUADRA.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c5-e15"
+            },
+            {
+              "palabra": 15,
+              "escena": "c5-e16"
+            },
+            {
+              "palabra": 23,
+              "escena": "c5-e17"
+            }
+          ]
         },
         {
           "id": "f46",
-          "texto": "El veintiséis de agosto de dos mil dos, el Tribunal Quinto Penal del Guayas condenó a Aspiazu a ocho años de prisión por peculado en ese caso."
+          "escena": "c5-e18",
+          "texto": "El veintiséis de agosto de dos mil dos, el Tribunal Quinto Penal del Guayas condenó a Aspiazu a ocho años de prisión por peculado en ese caso.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c5-e19"
+            },
+            {
+              "palabra": 17,
+              "escena": "c5-e20"
+            }
+          ]
         },
         {
           "id": "f47",
-          "texto": "Tuvo varias condenas por peculado, y la justicia las unificó en una pena única de nueve años. Estuvo preso siete años y cinco meses, y salió en diciembre de dos mil seis."
+          "escena": "c5-e21",
+          "texto": "Tuvo varias condenas por peculado, y la justicia las unificó en una pena única de nueve años. Estuvo preso siete años y cinco meses, y salió en diciembre de dos mil seis.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c5-e22"
+            },
+            {
+              "palabra": 17,
+              "escena": "c5-e23"
+            },
+            {
+              "palabra": 24,
+              "escena": "c5-e24"
+            }
+          ]
         },
         {
           "id": "f48",
+          "escena": "c5-e25",
           "texto": "Y hay una última cuenta. El veinticinco de julio de dos mil seis, la Corte Suprema desestimó el último recurso de su defensa, y quedó obligado a pagar una indemnización a la Agencia de Garantía de Depósitos. Comparada con los trescientos ochenta y nueve coma siete millones de la operación, ¿era más o menos?",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c5-e26"
+            },
+            {
+              "palabra": 23,
+              "escena": "c5-e27"
+            },
+            {
+              "palabra": 37,
+              "escena": "c5-e28"
+            },
+            {
+              "palabra": 50,
+              "escena": "c5-e29"
+            }
+          ],
           "interaccion": "revela-cifra",
           "pausa_despues": 2.5
         },
         {
           "id": "f49",
-          "texto": "Más: cuatrocientos cuarenta y dos coma dos millones de dólares. Una cifra que fijó la justicia, no el Inspector."
+          "escena": "c5-e30",
+          "texto": "Más: cuatrocientos cuarenta y dos coma dos millones de dólares. Una cifra que fijó la justicia, no el Inspector.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c5-e31"
+            }
+          ]
         },
         {
           "id": "f50",
-          "texto": "Mientras tanto, el país había tomado otro camino. El nueve de enero de dos mil, anunció que cambiaba el sucre por el dólar, a veinticinco mil sucres por dólar."
+          "escena": "c5-e32",
+          "texto": "Mientras tanto, el país había tomado otro camino. El nueve de enero de dos mil, anunció que cambiaba el sucre por el dólar, a veinticinco mil sucres por dólar.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c5-e33"
+            },
+            {
+              "palabra": 15,
+              "escena": "c5-e34"
+            },
+            {
+              "palabra": 23,
+              "escena": "c5-e35"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c5-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 5",
+            "t": "Lo que no cuadró",
+            "dibujo": "documento"
+          }
+        },
+        "c5-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "pregunta"
+              }
+            ],
+            "rotulo": {
+              "t": "LA PREGUNTA DEL INICIO",
+              "palabra": "pregunta"
+            }
+          }
+        },
+        "c5-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 40,
+            "desde": 6,
+            "rotulo": {
+              "t": "TODOS A LA VEZ",
+              "palabra": "todos"
+            }
+          }
+        },
+        "c5-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "libreta",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "caja_fuerte",
+                "pos": 1350,
+                "palabra": "monedas"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "tam": 0.9,
+                "palabra": "no"
+              }
+            ],
+            "rotulo": {
+              "t": "NO ALCANZA",
+              "palabra": "alcanza"
+            }
+          }
+        },
+        "c5-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "UNA MITAD",
+              "dibujo": "caja_fuerte",
+              "t": "La caja no alcanza",
+              "color": "rojo",
+              "palabra": "Progreso"
+            },
+            "der": {
+              "titulo": "LA OTRA",
+              "dibujo": "documento",
+              "t": "Está en un papel",
+              "color": "verde",
+              "palabra": "historia"
+            }
+          }
+        },
+        "c5-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "papel"
+              }
+            ],
+            "rotulo": {
+              "t": "LA OTRA MITAD",
+              "palabra": "mitad"
+            }
+          }
+        },
+        "c5-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Marzo",
+            "tachar": 1,
+            "marcas": [
+              1
+            ],
+            "globo": {
+              "t": "Año 1999",
+              "palabra": "novecientos"
+            },
+            "cara": "habla"
+          }
+        },
+        "c5-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "calendario",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "banco",
+                "pos": 1250,
+                "tam": 0.9,
+                "palabra": "banco"
+              },
+              {
+                "q": "candado",
+                "pos": 1650,
+                "tam": 0.7,
+                "palabra": "cerrara",
+                "entra": "cae"
+              }
+            ],
+            "rotulo": {
+              "t": "DÍAS ANTES",
+              "palabra": "antes"
+            }
+          }
+        },
+        "c5-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "documento",
+                "pos": 520
+              },
+              {
+                "q": "mundo",
+                "pos": 1350,
+                "palabra": "internacional"
+              }
+            ],
+            "vuelan": {
+              "q": "billete",
+              "de": 0,
+              "palabra": "operación"
+            },
+            "rotulo": {
+              "t": "CRÉDITO INTERNACIONAL",
+              "palabra": "crédito"
+            }
+          }
+        },
+        "c5-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Crédito internacional:",
+            "valor": "389,7",
+            "unidad": "millones de dólares",
+            "palabra": "trescientos",
+            "dibujo": "documento"
+          }
+        },
+        "c5-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "Libros del banco",
+            "renglones": [
+              [
+                "Deuda del banco",
+                "389,7 millones",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "registrada"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c5-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "registrara"
+              }
+            ],
+            "rotulo": {
+              "t": "SEGÚN LA INVESTIGACIÓN",
+              "palabra": "investigación"
+            }
+          }
+        },
+        "c5-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "documento",
+                "pos": 520,
+                "tam": 1.1
+              },
+              {
+                "q": "fajos",
+                "pos": 1350,
+                "palabra": "cubriera"
+              }
+            ],
+            "rotulo": {
+              "t": "QUE OTRO LA CUBRA",
+              "palabra": "deuda"
+            }
+          }
+        },
+        "c5-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Quién cubría",
+            "pasos": [
+              {
+                "dibujo": "edificio",
+                "t": "La Agencia",
+                "palabra": "Agencia"
+              },
+              {
+                "dibujo": "monedas",
+                "t": "Plata del Estado",
+                "palabra": "decir"
+              }
+            ]
+          }
+        },
+        "c5-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "documento",
+                "pos": 520
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "lado"
+              }
+            ],
+            "rotulo": {
+              "t": "DOS HOJAS",
+              "palabra": "hojas"
+            }
+          }
+        },
+        "c5-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "factura",
+            "titulo": "Deuda anotada",
+            "renglones": [
+              [
+                "En los libros",
+                "389,7 millones",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "deuda"
+              }
+            ],
+            "cara": "listo",
+            "quien": false
+          }
+        },
+        "c5-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "razón"
+              }
+            ],
+            "rotulo": {
+              "t": "¿POR QUÉ SE ANOTÓ?",
+              "palabra": "razón"
+            }
+          }
+        },
+        "c5-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "EN LOS LIBROS",
+              "dibujo": "libreta",
+              "t": "La deuda anotada",
+              "color": "rojo",
+              "seg": 0.2
+            },
+            "der": {
+              "titulo": "LA RAZÓN",
+              "dibujo": "documento",
+              "t": "Por qué se anotó",
+              "color": "rojo",
+              "seg": 0.5
+            },
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra",
+              "x": 960,
+              "y": 560,
+              "tam": 0.9
+            }
+          }
+        },
+        "c5-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Agosto",
+            "tachar": 1,
+            "marcas": [
+              7
+            ],
+            "globo": {
+              "t": "Año 2002",
+              "palabra": "mil"
+            },
+            "cara": "habla"
+          }
+        },
+        "c5-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "banquero",
+                "pos": 430,
+                "cara": "neutral",
+                "seg": 0.3
+              },
+              {
+                "q": "martillo",
+                "pos": 1520,
+                "palabra": "condenó",
+                "tam": 0.9,
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "TRIBUNAL QUINTO PENAL",
+              "palabra": "Tribunal",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c5-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Condena por peculado:",
+            "valor": "8",
+            "unidad": "años de prisión",
+            "palabra": "ocho",
+            "dibujo": "esposas",
+            "hace": "tiembla"
+          }
+        },
+        "c5-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "documento",
+            "n": 10,
+            "desde": 3,
+            "rotulo": {
+              "t": "VARIAS CONDENAS",
+              "palabra": "varias"
+            }
+          }
+        },
+        "c5-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Una sola pena",
+            "pasos": [
+              {
+                "dibujo": "documento",
+                "t": "Varias condenas",
+                "palabra": "justicia"
+              },
+              {
+                "dibujo": "balanza",
+                "t": "Unificadas",
+                "palabra": "unificó"
+              },
+              {
+                "dibujo": "esposas",
+                "t": "Pena de 9 años",
+                "palabra": "nueve"
+              }
+            ]
+          }
+        },
+        "c5-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "carcel",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "calendario",
+                "pos": 1350,
+                "tam": 0.8,
+                "palabra": "años"
+              }
+            ],
+            "rotulo": {
+              "t": "SIETE AÑOS, CINCO MESES",
+              "palabra": "siete"
+            }
+          }
+        },
+        "c5-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 520,
+                "cara": "neutral",
+                "mira": "der"
+              },
+              {
+                "q": "calendario",
+                "pos": 1350,
+                "tam": 0.8,
+                "palabra": "diciembre"
+              }
+            ],
+            "rotulo": {
+              "t": "DICIEMBRE DE 2006",
+              "palabra": "diciembre"
+            }
+          }
+        },
+        "c5-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Julio",
+            "tachar": 1,
+            "marcas": [
+              6
+            ],
+            "globo": {
+              "t": "Una última cuenta",
+              "palabra": "última"
+            },
+            "cara": "listo"
+          }
+        },
+        "c5-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "banquero",
+                "pos": 430,
+                "cara": "neutral",
+                "seg": 0.3
+              },
+              {
+                "q": "documento",
+                "pos": 1520,
+                "tam": 0.8,
+                "palabra": "recurso"
+              },
+              {
+                "q": "equis",
+                "pos": 1520,
+                "tam": 0.9,
+                "palabra": "desestimó"
+              }
+            ],
+            "rotulo": {
+              "t": "CORTE SUPREMA",
+              "palabra": "Corte",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c5-e27": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "banquero",
+                "pos": 480,
+                "cara": "neutral"
+              },
+              {
+                "q": "fajos",
+                "pos": 1000,
+                "tam": 0.8,
+                "palabra": "pagar"
+              },
+              {
+                "q": "edificio",
+                "pos": 1520,
+                "tam": 0.8,
+                "palabra": "Agencia"
+              }
+            ],
+            "rotulo": {
+              "t": "INDEMNIZACIÓN",
+              "palabra": "indemnización"
+            }
+          }
+        },
+        "c5-e28": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "Comparemos con la operación",
+            "pasos": [
+              {
+                "dibujo": "fajos",
+                "t": "389,7 millones",
+                "palabra": "trescientos"
+              },
+              {
+                "dibujo": "documento",
+                "t": "La operación",
+                "palabra": "operación"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c5-e29": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Adivina",
+            "t": "¿Más o menos de 389,7 millones?",
+            "opciones": [
+              {
+                "t": "Más"
+              },
+              {
+                "t": "Menos"
+              }
+            ],
+            "correcta": 0,
+            "respuesta": {
+              "seg": 3.15
+            },
+            "cuenta": true,
+            "cara": "sospecha",
+            "dibujo": "balanza"
+          }
+        },
+        "c5-e30": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "La indemnización:",
+            "valor": "442,2",
+            "unidad": "millones de dólares",
+            "palabra": "cuatrocientos",
+            "dibujo": "fajos",
+            "hace": "late",
+            "vuelan": "billete"
+          }
+        },
+        "c5-e31": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "inspector",
+                "pos": 430,
+                "cara": "listo",
+                "brazos": "abre",
+                "seg": 0.3
+              },
+              {
+                "q": "martillo",
+                "pos": 1520,
+                "tam": 0.9,
+                "palabra": "fijó",
+                "hace": "late"
+              }
+            ],
+            "globo": {
+              "t": "Esa cifra no es mía",
+              "de": 1,
+              "palabra": "Inspector"
+            },
+            "rotulo": {
+              "t": "LA FIJÓ LA JUSTICIA",
+              "palabra": "justicia",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c5-e32": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "neutral",
+                "mira": "der"
+              },
+              {
+                "q": "carretera",
+                "pos": 1350,
+                "palabra": "camino"
+              }
+            ],
+            "rotulo": {
+              "t": "OTRO CAMINO",
+              "palabra": "otro"
+            }
+          }
+        },
+        "c5-e33": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Enero",
+            "tachar": 1,
+            "marcas": [
+              8
+            ],
+            "globo": {
+              "t": "Año 2000",
+              "palabra": "dos"
+            },
+            "cara": "listo"
+          }
+        },
+        "c5-e34": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "EL SUCRE",
+              "dibujo": "billete",
+              "t": "La moneda de antes",
+              "color": "rojo",
+              "palabra": "sucre"
+            },
+            "der": {
+              "titulo": "EL DÓLAR",
+              "dibujo": "dolar",
+              "t": "La moneda nueva",
+              "color": "verde",
+              "palabra": "dólar"
+            }
+          }
+        },
+        "c5-e35": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Un dólar =",
+            "valor": "25.000",
+            "unidad": "sucres",
+            "palabra": "veinticinco",
+            "dibujo": "dolar"
+          }
+        }
+      },
+      "tarjeta": "c5-tarjeta"
     },
     {
       "id": "c6",
@@ -540,42 +4671,700 @@
       "frases": [
         {
           "id": "f51",
-          "texto": "Tres señales que dejó este caso. No son consejos para nadie: son lo que la prensa y la justicia contaron cuando miraron hacia atrás."
+          "escena": "c6-e01",
+          "texto": "Tres señales que dejó este caso. No son consejos para nadie: son lo que la prensa y la justicia contaron cuando miraron hacia atrás.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c6-e02"
+            },
+            {
+              "palabra": 11,
+              "escena": "c6-e03"
+            }
+          ]
         },
         {
           "id": "f52",
-          "texto": "Primera: los retiros se aceleran durante semanas y el banco necesita préstamos del Estado para poder pagar. Eso se vio antes del feriado."
+          "escena": "c6-e04",
+          "texto": "Primera: los retiros se aceleran durante semanas y el banco necesita préstamos del Estado para poder pagar. Eso se vio antes del feriado.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c6-e05"
+            },
+            {
+              "palabra": 17,
+              "escena": "c6-e06"
+            }
+          ]
         },
         {
           "id": "f53",
-          "texto": "Segunda: el miedo salta de un banco a otro. Primero un rescate, luego temores sobre otro banco, luego un feriado que afecta a todos."
+          "escena": "c6-e07",
+          "texto": "Segunda: el miedo salta de un banco a otro. Primero un rescate, luego temores sobre otro banco, luego un feriado que afecta a todos.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c6-e08"
+            },
+            {
+              "palabra": 17,
+              "escena": "c6-e09"
+            }
+          ]
         },
         {
           "id": "f54",
-          "texto": "Tercera: los papeles dicen una cosa y la caja otra. Una deuda anotada de manera que su costo termine en manos de otro. Eso fue lo que el tribunal castigó."
+          "escena": "c6-e10",
+          "texto": "Tercera: los papeles dicen una cosa y la caja otra. Una deuda anotada de manera que su costo termine en manos de otro. Eso fue lo que el tribunal castigó.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c6-e11"
+            },
+            {
+              "palabra": 23,
+              "escena": "c6-e12"
+            }
+          ]
         },
         {
           "id": "f55",
+          "escena": "c6-e13",
           "texto": "Repasa conmigo, en cadena: depósito, préstamo, corrida, feriado, congelamiento, dolarización y condena.",
+          "cortes": [
+            {
+              "palabra": 4,
+              "escena": "c6-e14"
+            },
+            {
+              "palabra": 9,
+              "escena": "c6-e15"
+            }
+          ],
           "interaccion": "repaso",
           "pausa_despues": 2.5
         },
         {
           "id": "f56",
+          "escena": "c6-e16",
           "texto": "Y ahora tú. En la cuenta de las monedas, ¿qué parte no te cuadraba más: lo que decía la libreta o lo que había en la caja? Cuéntalo en los comentarios.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c6-e17"
+            },
+            {
+              "palabra": 27,
+              "escena": "c6-e18"
+            }
+          ],
           "interaccion": "comentar",
           "pausa_despues": 2.5
         },
         {
           "id": "f57",
-          "texto": "Este video explica cómo funciona una idea y cómo cayó un banco en mil novecientos noventa y nueve. No habla de ningún banco de hoy ni de qué hacer con tu plata."
+          "escena": "c6-e19",
+          "texto": "Este video explica cómo funciona una idea y cómo cayó un banco en mil novecientos noventa y nueve. No habla de ningún banco de hoy ni de qué hacer con tu plata.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c6-e20"
+            },
+            {
+              "palabra": 18,
+              "escena": "c6-e21"
+            }
+          ]
         },
         {
           "id": "f58",
-          "texto": "Si te sirvió la cuenta, suscríbete a El Inspector Billete. Aquí la plata siempre tiene que cuadrar."
+          "escena": "c6-e22",
+          "texto": "Si te sirvió la cuenta, suscríbete a El Inspector Billete. Aquí la plata siempre tiene que cuadrar.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c6-e23"
+            }
+          ]
         }
       ],
-      "escenas": {}
+      "escenas": {
+        "c6-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 6",
+            "t": "Cómo se reconoce",
+            "dibujo": "alerta"
+          }
+        },
+        "c6-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "abre"
+              },
+              {
+                "q": "alerta",
+                "pos": 1350,
+                "palabra": "señales"
+              }
+            ],
+            "rotulo": {
+              "t": "TRES SEÑALES",
+              "palabra": "Tres"
+            }
+          }
+        },
+        "c6-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "neutral",
+                "brazos": "abre"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "tam": 1.2,
+                "palabra": "consejos"
+              }
+            ],
+            "rotulo": {
+              "t": "NO SON CONSEJOS",
+              "palabra": "No"
+            }
+          }
+        },
+        "c6-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LA PRENSA",
+              "dibujo": "periodico",
+              "t": "Lo contó",
+              "color": "verde",
+              "palabra": "prensa"
+            },
+            "der": {
+              "titulo": "LA JUSTICIA",
+              "dibujo": "martillo",
+              "t": "Lo sentenció",
+              "color": "verde",
+              "palabra": "justicia"
+            }
+          }
+        },
+        "c6-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "calendario",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "grafica_sube",
+                "pos": 1350,
+                "palabra": "aceleran"
+              }
+            ],
+            "vuelan": {
+              "q": "moneda",
+              "de": 1,
+              "palabra": "retiros"
+            },
+            "rotulo": {
+              "t": "SEÑAL 1: RETIROS",
+              "palabra": "Primera"
+            }
+          }
+        },
+        "c6-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "edificio",
+                "pos": 1350,
+                "tam": 0.9,
+                "palabra": "Estado"
+              }
+            ],
+            "vuelan": {
+              "q": "billete",
+              "de": 1,
+              "palabra": "préstamos"
+            },
+            "rotulo": {
+              "t": "PRÉSTAMOS DEL ESTADO",
+              "palabra": "préstamos"
+            }
+          }
+        },
+        "c6-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Feriado",
+            "tachar": 1,
+            "marcas": [
+              7
+            ],
+            "globo": {
+              "t": "Antes del feriado",
+              "palabra": "antes"
+            },
+            "cara": "listo"
+          }
+        },
+        "c6-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "banco",
+                "pos": 1350,
+                "tam": 0.9,
+                "palabra": "otro"
+              }
+            ],
+            "vuelan": {
+              "q": "alerta",
+              "de": 0,
+              "palabra": "salta"
+            },
+            "rotulo": {
+              "t": "EL MIEDO SALTA",
+              "palabra": "miedo"
+            }
+          }
+        },
+        "c6-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "De banco en banco",
+            "pasos": [
+              {
+                "dibujo": "banco",
+                "t": "Un rescate",
+                "palabra": "rescate"
+              },
+              {
+                "dibujo": "alerta",
+                "t": "Temores en otro",
+                "palabra": "temores"
+              }
+            ]
+          }
+        },
+        "c6-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 520,
+                "tam": 0.8
+              },
+              {
+                "q": "candado",
+                "pos": 1000,
+                "palabra": "feriado",
+                "entra": "cae"
+              },
+              {
+                "q": "gente",
+                "pos": 1450,
+                "tam": 0.8,
+                "palabra": "todos"
+              }
+            ],
+            "rotulo": {
+              "t": "FERIADO PARA TODOS",
+              "palabra": "feriado"
+            }
+          }
+        },
+        "c6-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LOS PAPELES",
+              "dibujo": "documento",
+              "t": "Dicen una cosa",
+              "color": "verde",
+              "palabra": "papeles"
+            },
+            "der": {
+              "titulo": "LA CAJA",
+              "dibujo": "caja_fuerte",
+              "t": "Dice otra",
+              "color": "rojo",
+              "palabra": "caja"
+            }
+          }
+        },
+        "c6-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "El costo de la deuda",
+            "pasos": [
+              {
+                "dibujo": "documento",
+                "t": "Deuda anotada",
+                "palabra": "deuda"
+              },
+              {
+                "dibujo": "fajos",
+                "t": "El costo",
+                "palabra": "costo"
+              },
+              {
+                "dibujo": "gente",
+                "t": "En manos de otro",
+                "palabra": "otro"
+              }
+            ]
+          }
+        },
+        "c6-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "documento",
+                "pos": 430,
+                "tam": 0.8
+              },
+              {
+                "q": "martillo",
+                "pos": 1520,
+                "tam": 0.9,
+                "palabra": "castigó",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "EL TRIBUNAL CASTIGÓ",
+              "palabra": "tribunal",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c6-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "libreta",
+                "pos": 1350,
+                "palabra": "conmigo"
+              }
+            ],
+            "rotulo": {
+              "t": "REPASO EN CADENA",
+              "palabra": "cadena"
+            }
+          }
+        },
+        "c6-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "El caso, paso a paso",
+            "numeros": true,
+            "pasos": [
+              {
+                "dibujo": "alcancia",
+                "t": "Depósito",
+                "palabra": "depósito"
+              },
+              {
+                "dibujo": "monedas",
+                "t": "Préstamo",
+                "palabra": "préstamo"
+              },
+              {
+                "dibujo": "gente",
+                "t": "Corrida",
+                "palabra": "corrida"
+              },
+              {
+                "dibujo": "candado",
+                "t": "Feriado",
+                "palabra": "feriado"
+              },
+              {
+                "dibujo": "calendario",
+                "t": "Congelamiento",
+                "palabra": "congelamiento"
+              }
+            ]
+          }
+        },
+        "c6-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "linea",
+            "titulo": "Y al final",
+            "puntos": [
+              {
+                "fecha": "Enero 2000",
+                "t": "Dolarización",
+                "dibujo": "dolar",
+                "palabra": "dolarización"
+              },
+              {
+                "fecha": "Agosto 2002",
+                "t": "Condena",
+                "dibujo": "martillo",
+                "palabra": "condena"
+              }
+            ]
+          }
+        },
+        "c6-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "monedas",
+                "pos": 1350,
+                "palabra": "monedas"
+              }
+            ],
+            "rotulo": {
+              "t": "Y AHORA, TÚ",
+              "palabra": "ahora"
+            }
+          }
+        },
+        "c6-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Cuéntanos",
+            "t": "¿Qué parte no te cuadraba más?",
+            "opciones": [
+              {
+                "t": "La libreta",
+                "palabra": "libreta"
+              },
+              {
+                "t": "La caja",
+                "palabra": "caja"
+              }
+            ],
+            "cara": "habla",
+            "dibujo": "caja_fuerte"
+          }
+        },
+        "c6-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "celular",
+            "titulo": "Comentarios",
+            "renglones": [
+              "Yo digo la libreta",
+              [
+                "",
+                "Yo, la caja"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "comentarios"
+              },
+              {
+                "seg": 1.6
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c6-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "habla",
+            "t": "Cómo funciona una idea",
+            "palabra": "funciona",
+            "lado": "izq"
+          }
+        },
+        "c6-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "banco",
+            "cosas": [
+              {
+                "q": "calendario",
+                "pos": 520
+              },
+              {
+                "q": "banco",
+                "pos": 1350,
+                "tam": 1.1,
+                "palabra": "cayó",
+                "entra": "cae"
+              }
+            ],
+            "rotulo": {
+              "t": "BANCO, 1999",
+              "palabra": "mil"
+            }
+          }
+        },
+        "c6-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "banco",
+                "pos": 480,
+                "tam": 0.8
+              },
+              {
+                "q": "equis",
+                "pos": 480,
+                "tam": 0.9,
+                "palabra": "banco"
+              },
+              {
+                "q": "alcancia",
+                "pos": 1400,
+                "tam": 0.9,
+                "palabra": "hacer"
+              },
+              {
+                "q": "equis",
+                "pos": 1400,
+                "tam": 0.9,
+                "palabra": "plata"
+              }
+            ],
+            "rotulo": {
+              "t": "NI BANCOS DE HOY",
+              "palabra": "ningún"
+            }
+          }
+        },
+        "c6-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "listo",
+            "caras": [
+              {
+                "cara": "risa",
+                "palabra": "suscríbete"
+              }
+            ],
+            "t": "Suscríbete a El Inspector Billete",
+            "palabra": "suscríbete",
+            "lado": "izq"
+          }
+        },
+        "c6-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "risa",
+                "brazos": "abre"
+              },
+              {
+                "q": "balanza",
+                "pos": 1350,
+                "palabra": "plata"
+              },
+              {
+                "q": "chulo",
+                "pos": 960,
+                "tam": 0.8,
+                "palabra": "cuadrar"
+              }
+            ],
+            "rotulo": {
+              "t": "QUE LA PLATA CUADRE",
+              "palabra": "siempre"
+            }
+          }
+        }
+      },
+      "tarjeta": "c6-tarjeta"
     }
   ]
 }
