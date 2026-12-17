@@ -20,6 +20,26 @@ creado: 2026-12-13 por santiago
 
 # Leyes del libro: N reglas de un autor clásico, con la página (video largo)
 
+> **Cambio del 2026-12-17 (Santiago). Manda sobre §2, §3, §5, §6 y §9 donde choquen.**
+> - **Guion narrado, sin preguntas al espectador.** El video cuenta qué dijo el autor en el libro, ley por ley: la idea, la cita corta con su capítulo, la historia o anécdota que el propio libro usa y el ejemplo de hoy.
+>   - No van `pregunta`, `adivina`, `mito-realidad`, `revela-cifra` ni «¿a ti te pasó?».
+>   - No hay pausas de interacción ni pregunta abierta en el gancho.
+>   - Se conservan dos cosas: al final, una sola invitación a comentar («¿cuál de las siete usas?»), dicha de paso; y la advertencia contra la manipulación.
+> - **Imagen: ilustraciones casi reales hechas con IA, a pantalla completa**, como la referencia.
+>   - El estilo es novela gráfica a tinta y acuarela, con tramado fino, luz cálida de vela o de ventana, paleta sepia y verde oliva, y personajes de época con cara detallada.
+>   - Hay una imagen nueva cada 5 a 7 s, y cada una se mueve un poco: zoom lento, paneo y, cuando se puede, lluvia, polvo o la luz de una vela, hechos con código.
+>   - En el gancho, si hay créditos, de 3 a 6 tomas animadas con IA (imagen a video, 5 s).
+>   - Se pueden mezclar fotos o grabados reales de dominio público (Commons), también a pantalla completa y con movimiento.
+>   - Las escenas, composiciones y personajes son nuestros; de la referencia solo se toma la familia de estilo.
+>   - Al autor real se le dibuja como ilustración, a partir de retratos de dominio público. Las personas de los ejemplos de hoy son inventadas.
+> - **Animación de texto, como la de nuestro motor, solo en los momentos clave:**
+>   - la cita o el versículo del libro, con la palabra clave subrayada en rojo;
+>   - los refranes y frases de cierre de cada ley;
+>   - el número y nombre de cada ley;
+>   - el repaso final.
+>   El resto del tiempo manda la ilustración.
+> - **Costo:** con Higgsfield, entre 0,75 y 1,5 créditos por imagen (unas 100 a 140 por video de 12 min) y unos 7,5 créditos por toma de video de 5 s. Es la cuenta de Daniel: se confirma antes de gastar.
+
 ## 1. Qué es y por qué funciona
 
 Un video horizontal que saca **7 reglas de un solo libro clásico** de estrategia o superación (Gracián, Séneca, Sun Tzu, Marco Aurelio, Schopenhauer, Maquiavelo...). Cada regla trae su cita con capítulo o aforismo, un ejemplo de hoy en Latinoamérica y un cierre práctico. Se escucha casi como un pódcast: la voz va pausada y las imágenes, lentas.
@@ -267,3 +287,4 @@ Para 12 o 13 min. La tarjeta de cada capítulo dice «Ley 3» y el título es la
 | 2026-12-13 | santiago | «necesito que hagamos videos de esta manera por favor, crear un canal de enseñanza y estrategias según libros famosos de superación y estrategias» | Cabecera (`canal`, `nicho`), §1 (el formato y el banco de autores), §7 (nombre y descripción del canal) |
 | 2026-12-13 | orquestador de /encargo | Cada ley sale de verdad del libro, con su capítulo o aforismo en fuentes; primero los libros de dominio público; de los que tienen derechos, solo las ideas con nuestras palabras, citas muy cortas y nunca el texto ni la portada; cada ley con un ejemplo de hoy (Colombia y Latinoamérica) y un cierre práctico; sin consejos médicos, de psicología clínica ni financieros; la manipulación, solo como defensa; voz grave y pausada; proponer nombre, descripción y estilo | §1 (regla de la casa), §3 (tiempos de cada ley y línea roja), §5, §6, §7 |
 | 2026-12-14 | santiago | «la voz 3» (de las 3 muestras); nombre del canal: Leyes Subrayadas; primer video: «Cómo ganar amigos e influir sobre las personas» | Cabecera (`voz`: Alcar hyNQoer8UTzqD00Z2eMq; `canal`); tema en-carnegie-ganar-amigos |
+| 2026-12-17 | santiago | «los videos que gustan son como los que te mostré, que son con personas ilustradas casi reales, no tipo Claude, y a veces imágenes reales, y todo pero todo animado» · «ya no quiero guiones tipo preguntas sino contando qué dijeron esos autores en los libros, con imágenes reales; si se puede, pegar imágenes y que se vayan animando un poco, y meterle animación en algunos versículos y refranes así como Claude» | Recuadro «Cambio del 2026-12-17» al inicio (manda sobre §2, §3, §5, §6 y §9) |
