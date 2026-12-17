@@ -1,0 +1,144 @@
+{
+  "capitulo": "c8",
+  "tarjeta": "c8-tarjeta",
+  "escenas": {
+    "c8-tarjeta": {
+      "plantilla": "capitulo",
+      "datos": { "numero": "Cierre", "titulo": "Repaso y una advertencia" }
+    },
+    "c8-siete": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["Las siete leyes", "en cadena"], "resalta": 1, "dibujo": "pluma" }
+    },
+    "c8-primeras": {
+      "plantilla": "cadena",
+      "datos": {
+        "eslabones": [
+          { "texto": "No critiques", "palabra": "critiques" },
+          { "texto": "Aprecia", "palabra": "Aprecia" },
+          { "texto": "Interésate", "palabra": "Interésate" }
+        ]
+      }
+    },
+    "c8-ultimas": {
+      "plantilla": "linea-tiempo",
+      "datos": {
+        "titulo": "Las otras cuatro",
+        "actual": 3,
+        "palabra_actual": "Y",
+        "hitos": [
+          { "anio": "Ley 4", "texto": "Usa su nombre", "palabra": "nombre" },
+          { "anio": "Ley 5", "texto": "Escucha más", "palabra": "Escucha" },
+          { "anio": "Ley 6", "texto": "Evita la discusión", "palabra": "discusión" },
+          { "anio": "Ley 7", "texto": "Deja que salve la cara", "palabra": "Y" }
+        ]
+      }
+    },
+    "c8-advertencia": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["Ahora, una", "advertencia"], "resalta": 1, "dibujo": "balanza" }
+    },
+    "c8-criticos": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": { "personaje": "carnegie", "expresion": "neutral", "rol": "Autor, 1936", "pose": "neutral" },
+        "derecha": {
+          "nombre": "Algunos críticos", "rol": "Dicen que enseña a manipular", "piel": "#d0a07c", "pelo": "#4a4a4a",
+          "peinado": "corto", "barba": "ninguna", "ropa": "#5a4a6a", "detalle": "#d8d0e0", "cuello": "ninguno",
+          "pose": "senalar", "expresion": "serio"
+        }
+      }
+    },
+    "c8-honestidad": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["La diferencia", "es la honestidad"], "resalta": 1, "dibujo": "balanza" }
+    },
+    "c8-palabras": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Las palabras que más se repiten",
+        "fichas": [
+          { "texto": "Sincero", "dibujo": "pluma", "palabra": "sincero" },
+          { "texto": "Genuino", "dibujo": "documento", "palabra": "genuino", "resalta": true }
+        ]
+      }
+    },
+    "c8-nota": {
+      "plantilla": "dos-personajes",
+      "datos": {
+        "izquierda": {
+          "nombre": "Tú", "piel": "#d2a07a", "pelo": "#2a1d16", "peinado": "corto", "barba": "ninguna",
+          "ropa": "#3d5a6e", "detalle": "#c9a256", "cuello": "ninguno",
+          "rol": "Si no lo sientes", "pose": "saludar", "expresion": "sonrisa"
+        },
+        "derecha": {
+          "nombre": "La gente", "rol": "Lo nota", "piel": "#e0b48c", "pelo": "#3b2a20", "peinado": "recogido",
+          "barba": "ninguna", "ropa": "#6e7f58", "detalle": "#e8e0d0", "cuello": "ninguno",
+          "pose": "brazos-cruzados", "expresion": "pensativo"
+        }
+      }
+    },
+    "c8-cual": {
+      "plantilla": "titular",
+      "datos": { "lineas": ["¿Con cuál de", "las siete te", "cuesta más?"], "resalta": 2, "dibujo": "reloj" }
+    },
+    "c8-comenta": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "En los comentarios",
+        "fichas": [
+          { "texto": "Tu ley más difícil", "dibujo": "pluma", "palabra": "Cuéntalo" },
+          { "texto": "El libro que sigue", "dibujo": "documento", "palabra": "libro", "resalta": true }
+        ]
+      }
+    },
+    "c8-canal": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Lo que sí está escrito",
+        "lineas": ["Leyes", "Subrayadas"], "resalta": 1, "dibujo": "pluma"
+      }
+    },
+    "c8-suscribete": {
+      "plantilla": "fichas",
+      "datos": {
+        "titulo": "Leyes Subrayadas",
+        "fichas": [
+          { "texto": "Siguiente ley", "dibujo": "calendario", "palabra": "siguiente" },
+          { "texto": "Suscríbete", "dibujo": "bandera", "palabra": "suscríbete", "resalta": true }
+        ]
+      }
+    },
+    "c8-costumbre": {
+      "plantilla": "titular",
+      "datos": {
+        "insignia": "Leyes Subrayadas",
+        "lineas": ["Caerle bien", "es una costumbre,", "no un truco"], "resalta": 1, "dibujo": "calendario"
+      }
+    }
+  },
+  "frases": [
+    {
+      "id": "f72", "escena": "c8-siete",
+      "cortes": [ { "escena": "c8-primeras", "palabra": 5 }, { "escena": "c8-ultimas", "palabra": 14 } ]
+    },
+    {
+      "id": "f73", "escena": "c8-advertencia",
+      "cortes": [
+        { "escena": "c8-criticos", "palabra": 6 },
+        { "escena": "c8-honestidad", "palabra": 15 },
+        { "escena": "c8-palabras", "palabra": 21 },
+        { "escena": "c8-nota", "palabra": 34 }
+      ]
+    },
+    {
+      "id": "f74", "escena": "c8-cual",
+      "cortes": [ { "escena": "c8-comenta", "palabra": 8 } ]
+    },
+    {
+      "id": "f75", "escena": "c8-canal",
+      "cortes": [ { "escena": "c8-suscribete", "palabra": 11 } ]
+    },
+    { "id": "f76", "escena": "c8-costumbre" }
+  ]
+}
