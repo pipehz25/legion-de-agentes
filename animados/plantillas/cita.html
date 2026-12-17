@@ -6,6 +6,8 @@
   Datos: texto: la cita, 90 letras o menos (sin comillas: las pone la plantilla)
          autor: 26 letras o menos
          detalle (opcional): debajo del autor, 30 letras o menos ("Carta de 1861", "Medico hungaro")
+         subraya (opcional): palabra (o palabras seguidas) del texto que se subraya en rojo, con un trazo
+              a mano, cuando la voz la dice
 {{?h}}
   Horizontal: propio. La cita en una hoja de papel a la derecha y, a la izquierda, el medallon del
   personaje (su busto dibujado, de la ficha: "personaje": "roosevelt", o con sus rasgos) con su rol
@@ -106,6 +108,61 @@
     const tFirma = tope(Math.max(r.en(0, 0.8), 0.6), 0.8);
     tl.fromTo(el("firma"), { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, tFirma);
     tl.fromTo(el("raya"), { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: 0.4, ease: "power2.out" }, tFirma + 0.1);
+    // Subrayado (opcional): "subraya": "palabra" (o varias seguidas del texto) se subraya en rojo, con un
+    // trazo a mano, cuando la voz la dice. Sin "subraya", la escena queda exactamente como antes.
+    if (D.subraya) {
+      const buscada = String(D.subraya).split(/\s+/).map(normaTxt).filter(Boolean);
+      let marcadas = [];
+      for (let i = 0; buscada.length && i + buscada.length <= palabras.length && !marcadas.length; i++) {
+        const igual = buscada.every((q, k) => {
+          const p = normaTxt(palabras[i + k]);
+          return p === q || (q.length > 3 && p.startsWith(q));
+        });
+        if (igual) marcadas = buscada.map((_, k) => i + k);
+      }
+      if (marcadas.length) {
+        const ROJO = getComputedStyle(document.documentElement).getPropertyValue("--acento").trim() || "#a3302a";
+        const GROSOR = Math.max(5, parseFloat(caja.style.fontSize) * 0.1).toFixed(1);
+        const NS = "http://www.w3.org/2000/svg";
+        const svg = document.createElementNS(NS, "svg");
+        svg.setAttribute("style", "position: absolute; left: 0; top: 0; width: 10px; height: 10px; overflow: visible; pointer-events: none");
+        const trazos = [0, 1, 2].map(() => {
+          const p = document.createElementNS(NS, "path");
+          for (const [k, v] of [["fill", "none"], ["pathLength", "1"], ["stroke-dasharray", "1 1"], ["stroke-linecap", "round"], ["stroke", ROJO], ["stroke-width", GROSOR], ["stroke-opacity", "0.92"]]) p.setAttribute(k, v);
+          svg.appendChild(p);
+          return p;
+        });
+        caja.appendChild(svg);
+        const spans = marcadas.map((i) => $("w" + i));
+        const avance = { p: 0 };
+        // Mide en cada cuadro (por si la letra del tema carga despues): el trazo cae bajo la palabra.
+        const dibuja = () => {
+          const renglones = [];
+          for (const s of spans) {
+            let fila = renglones.find((x) => Math.abs(x.top - s.offsetTop) < s.offsetHeight * 0.5);
+            if (!fila) renglones.push((fila = { top: s.offsetTop, x0: s.offsetLeft, x1: s.offsetLeft + s.offsetWidth, alto: s.offsetHeight }));
+            fila.x0 = Math.min(fila.x0, s.offsetLeft);
+            fila.x1 = Math.max(fila.x1, s.offsetLeft + s.offsetWidth);
+          }
+          const n = Math.min(3, renglones.length);
+          trazos.forEach((path, i) => {
+            const local = Math.max(0, Math.min(1, avance.p * n - i));
+            // Sin avance no hay trazo (ni el punto de la punta redonda).
+            if (i >= n || local <= 0.001) return path.setAttribute("d", "");
+            const f = renglones[i];
+            const y = f.top + f.alto * 0.9;
+            const w = f.x1 - f.x0;
+            path.setAttribute("d", `M${(f.x0 - 6).toFixed(1)} ${(y + 3).toFixed(1)} C${(f.x0 + w * 0.3).toFixed(1)} ${(y - 4).toFixed(1)} ${(f.x0 + w * 0.68).toFixed(1)} ${(y + 6).toFixed(1)} ${(f.x1 + 8).toFixed(1)} ${(y - 1).toFixed(1)}`);
+            path.setAttribute("stroke-dashoffset", (1 - local).toFixed(4));
+          });
+        };
+        const tS = tope(Math.max(0.6, cuando(D.subraya, 0.6) - 0.05), 0.6);
+        tl.to(avance, { p: 1, duration: 0.5 + 0.15 * (marcadas.length - 1), ease: "power1.inOut", onUpdate: dibuja }, tS);
+        tl.to(spans, { opacity: 1, color: ROJO, duration: 0.25, ease: "none" }, tS + 0.1);
+        const reloj = { t: 0 };
+        tl.fromTo(reloj, { t: 0 }, { t: r.dur, duration: r.dur, ease: "none", onUpdate: dibuja }, 0);
+      }
+    }
     fx.golpe(tl, el("comillas"), tope(r.fin(0), 0.5), 1.12);
 
     window.__timelines["{{id}}"] = tl;
@@ -293,6 +350,61 @@
     const tFirma = tope(Math.max(parte(0.8), 0.8), 0.8);
     tl.fromTo(el("firma"), { opacity: 0, x: -50 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, tFirma);
     tl.fromTo(el("raya"), { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: 0.4, ease: "power2.out" }, tFirma + 0.1);
+    // Subrayado (opcional): "subraya": "palabra" (o varias seguidas del texto) se subraya en rojo, con un
+    // trazo a mano, cuando la voz la dice. Sin "subraya", la escena queda exactamente como antes.
+    if (D.subraya) {
+      const buscada = String(D.subraya).split(/\s+/).map(normaTxt).filter(Boolean);
+      let marcadas = [];
+      for (let i = 0; buscada.length && i + buscada.length <= palabras.length && !marcadas.length; i++) {
+        const igual = buscada.every((q, k) => {
+          const p = normaTxt(palabras[i + k]);
+          return p === q || (q.length > 3 && p.startsWith(q));
+        });
+        if (igual) marcadas = buscada.map((_, k) => i + k);
+      }
+      if (marcadas.length) {
+        const ROJO = getComputedStyle(document.documentElement).getPropertyValue("--acento").trim() || "#a3302a";
+        const GROSOR = Math.max(5, parseFloat(caja.style.fontSize) * 0.1).toFixed(1);
+        const NS = "http://www.w3.org/2000/svg";
+        const svg = document.createElementNS(NS, "svg");
+        svg.setAttribute("style", "position: absolute; left: 0; top: 0; width: 10px; height: 10px; overflow: visible; pointer-events: none");
+        const trazos = [0, 1, 2].map(() => {
+          const p = document.createElementNS(NS, "path");
+          for (const [k, v] of [["fill", "none"], ["pathLength", "1"], ["stroke-dasharray", "1 1"], ["stroke-linecap", "round"], ["stroke", ROJO], ["stroke-width", GROSOR], ["stroke-opacity", "0.92"]]) p.setAttribute(k, v);
+          svg.appendChild(p);
+          return p;
+        });
+        caja.appendChild(svg);
+        const spans = marcadas.map((i) => $("w" + i));
+        const avance = { p: 0 };
+        // Mide en cada cuadro (por si la letra del tema carga despues): el trazo cae bajo la palabra.
+        const dibuja = () => {
+          const renglones = [];
+          for (const s of spans) {
+            let fila = renglones.find((x) => Math.abs(x.top - s.offsetTop) < s.offsetHeight * 0.5);
+            if (!fila) renglones.push((fila = { top: s.offsetTop, x0: s.offsetLeft, x1: s.offsetLeft + s.offsetWidth, alto: s.offsetHeight }));
+            fila.x0 = Math.min(fila.x0, s.offsetLeft);
+            fila.x1 = Math.max(fila.x1, s.offsetLeft + s.offsetWidth);
+          }
+          const n = Math.min(3, renglones.length);
+          trazos.forEach((path, i) => {
+            const local = Math.max(0, Math.min(1, avance.p * n - i));
+            // Sin avance no hay trazo (ni el punto de la punta redonda).
+            if (i >= n || local <= 0.001) return path.setAttribute("d", "");
+            const f = renglones[i];
+            const y = f.top + f.alto * 0.9;
+            const w = f.x1 - f.x0;
+            path.setAttribute("d", `M${(f.x0 - 6).toFixed(1)} ${(y + 3).toFixed(1)} C${(f.x0 + w * 0.3).toFixed(1)} ${(y - 4).toFixed(1)} ${(f.x0 + w * 0.68).toFixed(1)} ${(y + 6).toFixed(1)} ${(f.x1 + 8).toFixed(1)} ${(y - 1).toFixed(1)}`);
+            path.setAttribute("stroke-dashoffset", (1 - local).toFixed(4));
+          });
+        };
+        const tS = tope(Math.max(0.6, dicho(D.subraya, 0.6) - 0.05), 0.6);
+        tl.to(avance, { p: 1, duration: 0.5 + 0.15 * (marcadas.length - 1), ease: "power1.inOut", onUpdate: dibuja }, tS);
+        tl.to(spans, { opacity: 1, color: ROJO, duration: 0.25, ease: "none" }, tS + 0.1);
+        const reloj = { t: 0 };
+        tl.fromTo(reloj, { t: 0 }, { t: r.dur, duration: r.dur, ease: "none", onUpdate: dibuja }, 0);
+      }
+    }
     fx.golpe(tl, el("comillas"), tope(parte(1), 0.5), 1.12);
 
     window.__timelines["{{id}}"] = tl;

@@ -18,6 +18,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { planEscenas } from "./largo.mjs";
+import { revisaLamina } from "./prepara-lamina.mjs";
 
 const args = process.argv.slice(2);
 const soloRevisar = args.includes("--revisar");
@@ -45,6 +46,10 @@ for (const archivo of archivos) {
     continue;
   }
   if (!parte.escenas || typeof parte.escenas !== "object") errores.push(`${nombre}: falta "escenas"`);
+  // Laminas: sus datos y que la imagen propia ("img") este en la carpeta del video.
+  for (const [eid, e] of Object.entries(parte.escenas || {})) {
+    if (e && e.plantilla === "lamina") errores.push(...revisaLamina(e.datos, carpeta).map((m) => `${nombre}: escena "${eid}" (lamina): ${m}`));
+  }
   const porId = new Map((parte.frases || []).map((f) => [f.id, f]));
   for (const id of porId.keys()) if (!cap.frases.some((f) => f.id === id)) errores.push(`${nombre}: la frase ${id} no es del capitulo ${cap.id}`);
   for (const f of cap.frases) {

@@ -28,6 +28,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { aplicaCortes, fotosDe } from "./escenas.mjs";
 import { cambiosHud, hudDelCapitulo } from "./hud.mjs";
+import { imagenesLocales, revisaLamina } from "./prepara-lamina.mjs";
 import { idiomaDe } from "./idioma.mjs";
 import { TEMAS } from "./temas.mjs";
 import { cuesDe, mezclaSonido, musicaPara, sonidoActivo } from "./sonido.mjs";
@@ -258,7 +259,7 @@ async function miniaturaDeEscena(trabajo, dir, guion, caps, nombre, avisos) {
 }
 
 // Lo que decide como se ve un capitulo: si nada cambio, su MP4 se reusa.
-function firmaCapitulo(guionCap, tiemposCap) {
+function firmaCapitulo(guionCap, tiemposCap, carpetaVideo) {
   const usadas = new Set(Object.values(guionCap.escenas).map((e) => e.plantilla + ".html"));
   // Lo que solo usan algunos capitulos (HUD, idioma, preparadores de plantilla y sus datos) entra en la
   // firma solo de esos: las firmas de los demas siguen iguales.
@@ -277,7 +278,13 @@ function firmaCapitulo(guionCap, tiemposCap) {
   const plantillas = [...new Set([...usadas, ...comunes])].sort().map((n) => [n, hash(leeTexto(path.join(PLANTILLAS, n)))]);
   const herramientas = [...HERRAMIENTAS, ...extras].map((n) => [n, hash(leeTexto(path.join(AQUI, n)))]);
   const fotos = fotosDe(guionCap.escenas).map((f) => f.titulo);
-  return hash({ v: VERSION_CAPITULO, guion: guionCap, tiempos: tiemposCap, plantillas, herramientas, fotos }).slice(0, 16);
+  // Imagenes propias de las laminas ("img"): si cambia una, el capitulo se vuelve a hacer. Solo entran en
+  // la firma de los capitulos que las usan (las demas firmas siguen iguales).
+  const locales = imagenesLocales(guionCap.escenas).map((img) => {
+    const ruta = path.join(carpetaVideo, ...img.split("/"));
+    return [img, fs.existsSync(ruta) ? hash(fs.readFileSync(ruta).toString("base64")) : "falta"];
+  });
+  return hash({ v: VERSION_CAPITULO, guion: guionCap, tiempos: tiemposCap, plantillas, herramientas, fotos, ...(locales.length ? { locales } : {}) }).slice(0, 16);
 }
 
 // Revision de HyperFrames: muestra los hallazgos y se detiene si hay errores.
@@ -325,6 +332,12 @@ export async function produceLargoEscenas(carpeta, opciones = {}) {
   const plano = planEscenas(guion);
   if (plano.errores.length) throw new Error("El guion largo tiene problemas:\n  - " + plano.errores.join("\n  - "));
   avisos.push(...plano.avisos);
+  // Laminas (ilustraciones a pantalla completa): datos e imagenes propias, antes de empezar.
+  const malas = [];
+  for (const c of plano.capitulos) {
+    for (const [eid, e] of Object.entries(c.escenas)) if (e && e.plantilla === "lamina") malas.push(...revisaLamina(e.datos, carpeta).map((m) => `${c.id}, escena "${eid}": ${m}`));
+  }
+  if (malas.length) throw new Error("Las laminas tienen problemas:\n  - " + malas.join("\n  - "));
   const todos = plano.capitulos.map((c) => c.id);
   const pedidos = opciones.capitulos && opciones.capitulos.length ? opciones.capitulos : todos;
   const raros = pedidos.filter((id) => !todos.includes(id));
@@ -431,7 +444,7 @@ export async function produceLargoEscenas(carpeta, opciones = {}) {
   for (const c of elegidos) {
     const dirCap = path.join(dirCaps, c.id);
     const guionCap = guionDelCapitulo(guion, c, nombre, caps);
-    const firma = firmaCapitulo(guionCap, c.tiempos);
+    const firma = firmaCapitulo(guionCap, c.tiempos, carpeta);
     c.video = path.join(dirCaps, `${c.id}.mp4`);
     const sello = path.join(dirCaps, `${c.id}.firma`);
     if (fs.existsSync(c.video) && leeTexto(sello) === firma) {

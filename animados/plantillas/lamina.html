@@ -1,0 +1,724 @@
+<!--
+  Lamina (videos propios, Narrador): una ilustracion casi real (hecha con IA) o una foto o un grabado de
+  Commons a pantalla completa, que se mueve despacio toda la escena (acercamiento o paneo, sin saltos),
+  con efectos discretos hechos con codigo (lluvia, polvo de luz, la luz de una vela, niebla), vineta y
+  grano fino. El texto va solo en los momentos clave: un rotulo corto, una cita en una tarjeta de papel
+  (con una palabra subrayada en rojo cuando la voz la dice) o un refran grande sobre la imagen oscurecida.
+  Entre dos laminas seguidas, fundido corto (la anterior sigue moviendose debajo mientras se va).
+  Solo horizontal. Necesita "estilo.tema" (letras y colores del tema; pensada para "archivo").
+  Datos: img: imagen propia del video, relativa a su carpeta ("ilustraciones/c1-03.jpg"; la copia
+              prepara-lamina.mjs), o foto: archivo de Commons ("File:...jpg"; solo esta plantilla la
+              muestra a pantalla completa). Una de las dos.
+         mov (opcional): "acerca" (zoom 1 a 1,12), "aleja", "izquierda", "derecha", "sube", "baja" (paneo
+              con zoom 1,08; la camara va hacia ese lado). Sin mov, alterna segun el puesto de la lamina.
+         foco (opcional): [x, y] de 0 a 1, lo importante de la imagen (no se recorta y alli apunta el zoom).
+         efecto (opcional): "lluvia", "polvo", "vela", "niebla" o una lista (["vela", "polvo"]).
+         vela (opcional, con efecto vela): { x, y, radio } de 0 a 1 sobre el cuadro (0,5 / 0,55 / 0,45).
+         rotulo (opcional): 40 letras ("Ley 3 · Sonrie"; lo de antes del punto va en la etiqueta roja);
+              palabra_rotulo (cuando entra).
+         cita (opcional): { texto (170 letras, sin comillas), autor (30), fuente (50), subraya (palabra o
+              palabras del texto que se subrayan en rojo cuando se dicen), lado: "abajo" | "izquierda" |
+              "derecha", palabra|en (cuando entra; por defecto, justo antes de que se diga) }.
+         refran (opcional): texto (110 letras) o { texto, fuente (40), resalta (palabras en oro),
+              palabra|en }. Entra palabra por palabra al paso de la voz sobre la imagen oscurecida.
+         tono (opcional): "natural" quita el viraje calido que une las imagenes; oscuro (0 a 0,6): oscurece.
+         fundido (opcional): segundos del fundido desde la lamina anterior (0,5).
+-->
+<template>
+  <style>
+{{>narrador-css}}
+    #{{id}}-escena {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #120c07;
+    }
+    .{{id}}-capa {
+      position: absolute;
+      inset: 0;
+    }
+    .{{id}}-cam {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1920px;
+      height: 1080px;
+      will-change: transform;
+      backface-visibility: hidden;
+    }
+    .{{id}}-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: sepia(0.14) saturate(0.9) contrast(1.04) brightness(0.98);
+    }
+    #{{id}}-luz {
+      position: absolute;
+      inset: 0;
+      mix-blend-mode: screen;
+      opacity: 0;
+    }
+    #{{id}}-penumbra {
+      position: absolute;
+      inset: 0;
+      mix-blend-mode: multiply;
+      opacity: 0;
+    }
+    #{{id}}-fx {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1920px;
+      height: 1080px;
+    }
+    .{{id}}-bruma {
+      position: absolute;
+      width: 2200px;
+      height: 760px;
+      border-radius: 50%;
+      background: radial-gradient(ellipse at 50% 50%, rgba(238, 232, 220, 0.5) 0%, rgba(238, 232, 220, 0.22) 38%, rgba(238, 232, 220, 0) 70%);
+    }
+    #{{id}}-vineta {
+      background:
+        radial-gradient(ellipse 78% 74% at 50% 46%, rgba(18, 10, 4, 0) 52%, rgba(18, 10, 4, 0.5) 100%),
+        linear-gradient(180deg, rgba(18, 10, 4, 0.16) 0%, rgba(18, 10, 4, 0) 18%, rgba(18, 10, 4, 0) 76%, rgba(18, 10, 4, 0.26) 100%);
+    }
+    #{{id}}-grano {
+      inset: -120px;
+      opacity: 0.075;
+      mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='0.95' numOctaves='2' seed='7' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='240' height='240' filter='url(%23g)'/></svg>");
+      background-size: 240px 240px;
+    }
+    #{{id}}-oscuro {
+      background: radial-gradient(ellipse 80% 70% at 50% 46%, rgba(14, 8, 3, 0.55) 0%, rgba(14, 8, 3, 0.78) 100%);
+      opacity: 0;
+    }
+    /* ---------- Rotulo ---------- */
+    #{{id}}-rotulo {
+      position: absolute;
+      left: 96px;
+      top: 78px;
+      display: flex;
+      align-items: stretch;
+      height: 78px;
+      opacity: 0;
+      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.42);
+    }
+    #{{id}}-rot-ley {
+      display: flex;
+      align-items: center;
+      padding: 0 26px;
+      background: var(--acento);
+      color: var(--hoja-alta, #fbf4e2);
+      font-family: var(--fuente-texto);
+      font-weight: 700;
+      font-size: 30px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    #{{id}}-rot-nombre {
+      display: flex;
+      align-items: center;
+      padding: 0 34px 0 28px;
+      background: linear-gradient(180deg, var(--hoja-alta, #fbf4e2) 0%, var(--hoja-baja, #f3e6c4) 100%);
+      border-left: 0 solid var(--acento);
+      white-space: nowrap;
+    }
+    /* ---------- Cita ---------- */
+    #{{id}}-zona-cita {
+      position: absolute;
+      left: 110px;
+      right: 110px;
+      top: 110px;
+      bottom: 150px;
+      display: flex;
+    }
+    #{{id}}-cita {
+      position: relative;
+      opacity: 0;
+    }
+    #{{id}}-cita-f {
+      position: relative;
+      padding: 40px 60px 36px 128px;
+      background: linear-gradient(180deg, var(--hoja-alta, #fbf4e2) 0%, var(--hoja-baja, #f3e6c4) 100%);
+      border-radius: 6px;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5), 0 6px 16px rgba(0, 0, 0, 0.25), inset 0 0 0 2px rgba(var(--borde-rgb, 59, 36, 21), 0.18), inset 0 0 70px rgba(var(--mancha-rgb, 150, 100, 40), 0.18);
+    }
+    #{{id}}-comillas {
+      position: absolute;
+      left: 34px;
+      top: 34px;
+      width: 72px;
+      height: 58px;
+    }
+    #{{id}}-comillas path {
+      fill: var(--acento);
+    }
+    #{{id}}-cita-texto {
+      position: relative;
+      line-height: 1.18;
+      color: var(--tinta);
+    }
+    .{{id}}-pal {
+      opacity: 0.3;
+    }
+    #{{id}}-firma {
+      display: flex;
+      align-items: baseline;
+      gap: 22px;
+      margin-top: 22px;
+      opacity: 0;
+      white-space: nowrap;
+    }
+    #{{id}}-raya {
+      align-self: center;
+      width: 70px;
+      height: 6px;
+      border-radius: 3px;
+      background: var(--acento2);
+    }
+    #{{id}}-autor {
+      font-size: 40px;
+      color: var(--acento);
+    }
+    #{{id}}-fuente {
+      font-size: 32px;
+      font-style: italic;
+      color: var(--tinta-suave);
+    }
+    /* ---------- Refran ---------- */
+    #{{id}}-zona-refran {
+      position: absolute;
+      left: 170px;
+      right: 170px;
+      top: 150px;
+      bottom: 170px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .{{id}}-orla {
+      width: 520px;
+      height: 22px;
+      opacity: 0;
+    }
+    #{{id}}-refran {
+      margin: 26px 0;
+      text-align: center;
+      line-height: 1.12;
+      color: var(--hoja-alta, #fbf4e2);
+      text-shadow: 0 4px 26px rgba(0, 0, 0, 0.65), 0 2px 4px rgba(0, 0, 0, 0.5);
+    }
+    .{{id}}-rp {
+      display: inline-block;
+      opacity: 0;
+    }
+    .{{id}}-oro {
+      color: var(--luz-ventana, #f2d48a);
+    }
+    #{{id}}-ref-fuente {
+      margin-top: 6px;
+      font-size: 36px;
+      font-style: italic;
+      letter-spacing: 0.04em;
+      color: rgba(251, 243, 223, 0.86);
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.7);
+      opacity: 0;
+      white-space: nowrap;
+    }
+  </style>
+
+  <div id="root" data-composition-id="{{id}}" data-width="{{ancho}}" data-height="{{alto}}">
+    <div id="{{id}}-escena">
+      <div id="{{id}}-previa" class="{{id}}-capa"><div id="{{id}}-previa-cam" class="{{id}}-cam"><img id="{{id}}-previa-img" class="{{id}}-img" alt="" /></div></div>
+      <div id="{{id}}-actual" class="{{id}}-capa">
+        <div id="{{id}}-cam" class="{{id}}-cam">
+          <img id="{{id}}-img" class="{{id}}-img" src="{{d.lamina_src}}" alt="" />
+          <div id="{{id}}-penumbra"></div>
+          <div id="{{id}}-luz"></div>
+        </div>
+      </div>
+      <canvas id="{{id}}-fx" width="1920" height="1080"></canvas>
+      <div id="{{id}}-niebla" class="{{id}}-capa"></div>
+      <div id="{{id}}-vineta" class="{{id}}-capa"></div>
+      <div id="{{id}}-grano" class="{{id}}-capa"></div>
+      <div id="{{id}}-oscuro" class="{{id}}-capa"></div>
+      <div id="{{id}}-rotulo"><div id="{{id}}-rot-ley"></div><div id="{{id}}-rot-nombre" class="{{id}}-titulo"></div></div>
+      <div id="{{id}}-zona-refran">
+        <svg id="{{id}}-orla1" class="{{id}}-orla" viewBox="0 0 520 22"><path d="M0 11 H232 M288 11 H520" stroke="var(--luz-ventana, #f2d48a)" stroke-width="2" /><path d="M260 1 L270 11 L260 21 L250 11 Z" fill="var(--luz-ventana, #f2d48a)" /></svg>
+        <div id="{{id}}-refran" class="{{id}}-titulo"></div>
+        <svg id="{{id}}-orla2" class="{{id}}-orla" viewBox="0 0 520 22"><path d="M0 11 H232 M288 11 H520" stroke="var(--luz-ventana, #f2d48a)" stroke-width="2" /><path d="M260 1 L270 11 L260 21 L250 11 Z" fill="var(--luz-ventana, #f2d48a)" /></svg>
+        <div id="{{id}}-ref-fuente"></div>
+      </div>
+      <div id="{{id}}-zona-cita">
+        <div id="{{id}}-cita">
+          <div id="{{id}}-cita-f">
+            <div id="{{id}}-comillas"><svg class="{{id}}-arte" viewBox="0 0 150 120"><path d="M10 112 V70 C10 34 26 12 60 4 L66 20 C46 28 38 44 38 62 H64 V112 Z M84 112 V70 C84 34 100 12 134 4 L140 20 C120 28 112 44 112 62 H138 V112 Z" /></svg></div>
+            <div id="{{id}}-cita-texto" class="{{id}}-titulo"></div>
+            <div id="{{id}}-firma"><div id="{{id}}-raya"></div><div id="{{id}}-autor" class="{{id}}-titulo"></div><div id="{{id}}-fuente"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+{{>narrador-js}}
+{{>escena-h-js}}
+
+    const ID = "{{id}}";
+    const ANCHO = 1920;
+    const ALTO = 1080;
+    const TE = window.__tiempos.escenas;
+    const L = D._laminas || {};
+    const efectos = Array.isArray(D.efecto) ? D.efecto : D.efecto ? [D.efecto] : [];
+    const con = (e) => efectos.includes(e);
+    if (D.tono === "natural") $("img").style.filter = "none";
+
+    // Numeros al azar pero siempre los mismos (el render tiene que dar igual cada vez): semilla del id.
+    let semilla = 0;
+    for (const c of ID) semilla = (semilla * 31 + c.charCodeAt(0)) % 100003;
+    const azar = (i) => {
+      const x = Math.sin((i + semilla * 0.731) * 12.9898 + 78.233) * 43758.5453;
+      return x - Math.floor(x);
+    };
+    const suave = (x) => {
+      const t = Math.max(0, Math.min(1, x));
+      return t * t * (3 - 2 * t);
+    };
+
+    // ---------- Orden de las escenas: la lamina anterior (para el fundido) y la siguiente ----------
+    const orden = Object.keys(TE).sort((a, b) => TE[a].inicio - TE[b].inicio);
+    const puesto = orden.indexOf(ID);
+    const laminas = orden.filter((k) => L[k]);
+    const previa = puesto > 0 && L[orden[puesto - 1]] && L[orden[puesto - 1]].src ? orden[puesto - 1] : null;
+    const siguienteEsLamina = puesto >= 0 && puesto < orden.length - 1 && Boolean(L[orden[puesto + 1]]);
+    const FUNDIDO = Math.max(0.15, Math.min(1.2, Number(D.fundido) || 0.5, r.dur * 0.3));
+
+    // ---------- Movimiento de camara (Ken Burns), lineal y sin saltos ----------
+    const ORDEN_MOV = ["acerca", "derecha", "aleja", "izquierda"];
+    const movDe = (id, propio) => {
+      const m = propio !== undefined ? propio : L[id] && L[id].mov;
+      if (["acerca", "aleja", "izquierda", "derecha", "sube", "baja"].includes(m)) return m;
+      const k = Math.max(0, laminas.indexOf(id));
+      return ORDEN_MOV[k % ORDEN_MOV.length];
+    };
+    const margenX = (s) => ((s - 1) * ANCHO) / 2;
+    const margenY = (s) => ((s - 1) * ALTO) / 2;
+    const planDe = (mov, foco) => {
+      const fx = foco ? Number(foco[0]) : 0.5;
+      const fy = foco ? Number(foco[1]) : 0.5;
+      const zp = 1.08;
+      const mx = margenX(zp) * 0.9;
+      const my = margenY(zp) * 0.9;
+      // En los paneos la camara va hacia ese lado (la imagen se corre al otro). El foco corre un poco el
+      // paneo para que lo importante quede dentro.
+      const ox = (0.5 - fx) * mx * 0.8;
+      const oy = (0.5 - fy) * my * 0.8;
+      const P = { origen: `${(fx * 100).toFixed(1)}% ${(fy * 100).toFixed(1)}%`, s: [zp, zp], x: [ox, ox], y: [oy, oy] };
+      if (mov === "acerca") Object.assign(P, { s: [1, 1.12], x: [0, 0], y: [0, 0] });
+      else if (mov === "aleja") Object.assign(P, { s: [1.12, 1], x: [0, 0], y: [0, 0] });
+      else if (mov === "izquierda") Object.assign(P, { origen: "50% 50%", x: [-mx, mx] });
+      else if (mov === "derecha") Object.assign(P, { origen: "50% 50%", x: [mx, -mx] });
+      else if (mov === "sube") Object.assign(P, { origen: "50% 50%", y: [-my, my] });
+      else if (mov === "baja") Object.assign(P, { origen: "50% 50%", y: [my, -my] });
+      return P;
+    };
+    // Estado en p (de 0 a 1; mas de 1 sigue igual de rapido, para la lamina anterior durante el fundido).
+    const estado = (P, p) => {
+      const lerp = (a) => a[0] + (a[1] - a[0]) * p;
+      const s = Math.max(1, Math.min(1.16, lerp(P.s)));
+      const x = Math.max(-margenX(s), Math.min(margenX(s), lerp(P.x)));
+      const y = Math.max(-margenY(s), Math.min(margenY(s), lerp(P.y)));
+      return `translate3d(${x.toFixed(3)}px, ${y.toFixed(3)}px, 0) scale(${s.toFixed(5)})`;
+    };
+    const planActual = planDe(movDe(ID, D.mov), Array.isArray(D.foco) ? D.foco : null);
+    const cam = $("cam");
+    cam.style.transformOrigin = planActual.origen;
+    const focoCss = (f) => (Array.isArray(f) ? `${(Number(f[0]) * 100).toFixed(1)}% ${(Number(f[1]) * 100).toFixed(1)}%` : "50% 50%");
+    $("img").style.objectPosition = focoCss(D.foco);
+
+    let planPrevia = null;
+    let durPrevia = 1;
+    if (previa) {
+      const P = L[previa];
+      $("previa-img").src = P.src;
+      $("previa-img").style.objectPosition = focoCss(P.foco);
+      planPrevia = planDe(movDe(previa), P.foco || null);
+      $("previa-cam").style.transformOrigin = planPrevia.origen;
+      durPrevia = Math.max(0.5, TE[previa].fin - TE[previa].inicio);
+    } else $("previa").style.display = "none";
+    // Sin lamina antes: entra con un fundido corto desde el fondo del tema (salvo en el cuadro 0 del video).
+    const entraSola = !previa && ESC.inicio > 0.05;
+
+    // ---------- Efectos ----------
+    const lienzo = $("fx");
+    const ctx = lienzo.getContext("2d");
+    if (!con("lluvia") && !con("polvo")) lienzo.style.display = "none";
+    const gotas = [];
+    if (con("lluvia")) {
+      for (let i = 0; i < 230; i++) {
+        const cerca = i >= 175;
+        gotas.push({
+          x: azar(i * 7 + 1) * (ANCHO + 400) - 200,
+          fase: azar(i * 7 + 2),
+          vel: cerca ? 2100 + azar(i * 7 + 3) * 600 : 1250 + azar(i * 7 + 3) * 500,
+          largo: cerca ? 70 + azar(i * 7 + 4) * 50 : 30 + azar(i * 7 + 4) * 34,
+          ancho: cerca ? 2 + azar(i * 7 + 5) * 0.8 : 1 + azar(i * 7 + 5) * 0.5,
+          alfa: cerca ? 0.26 + azar(i * 7 + 6) * 0.2 : 0.16 + azar(i * 7 + 6) * 0.16,
+        });
+      }
+      // La lluvia apaga un poco los colores (luz de dia nublado).
+      $("vineta").style.background += ", linear-gradient(180deg, rgba(40, 54, 66, 0.18) 0%, rgba(40, 54, 66, 0.1) 100%)";
+    }
+    const motas = [];
+    if (con("polvo")) {
+      for (let i = 0; i < 64; i++) {
+        const grande = i >= 54;
+        motas.push({
+          x: azar(i * 11 + 1) * ANCHO,
+          y: azar(i * 11 + 2) * ALTO,
+          r: grande ? 10 + azar(i * 11 + 3) * 9 : 2.4 + azar(i * 11 + 3) * 3.2,
+          sube: 8 + azar(i * 11 + 4) * 18,
+          vaiven: 10 + azar(i * 11 + 5) * 26,
+          w: 0.25 + azar(i * 11 + 6) * 0.5,
+          fase: azar(i * 11 + 7) * Math.PI * 2,
+          alfa: grande ? 0.1 + azar(i * 11 + 8) * 0.1 : 0.5 + azar(i * 11 + 8) * 0.4,
+        });
+      }
+    }
+    const V = Object.assign({ x: 0.5, y: 0.55, radio: 0.45 }, D.vela || {});
+    if (con("vela")) {
+      const cx = (V.x * 100).toFixed(1) + "%";
+      const cy = (V.y * 100).toFixed(1) + "%";
+      const rr = Math.round(V.radio * ANCHO);
+      $("luz").style.background = `radial-gradient(circle ${rr}px at ${cx} ${cy}, rgba(255, 196, 120, 0.55) 0%, rgba(255, 160, 80, 0.22) 32%, rgba(255, 150, 70, 0) 100%)`;
+      $("penumbra").style.background = `radial-gradient(circle ${Math.round(rr * 1.5)}px at ${cx} ${cy}, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 1) 30%, rgba(70, 45, 25, 1) 100%)`;
+    }
+    const brumas = [];
+    if (con("niebla")) {
+      for (let i = 0; i < 3; i++) {
+        const b = document.createElement("div");
+        b.className = ID + "-bruma";
+        $("niebla").appendChild(b);
+        brumas.push({ el: b, x: -400 + azar(i + 40) * 600 - i * 300, y: 300 + i * 170 + azar(i + 50) * 80, vel: (i % 2 ? -1 : 1) * (18 + azar(i + 60) * 22), alfa: 0.42 + azar(i + 70) * 0.25 });
+      }
+    }
+    const parpadeo = (t) => 0.55 * Math.sin(2 * Math.PI * 1.7 * t + 0.4) + 0.3 * Math.sin(2 * Math.PI * 4.3 * t + 1.9) + 0.15 * Math.sin(2 * Math.PI * 9.1 * t + 3.1);
+    const grano = $("grano");
+    const capaActual = $("actual");
+    const capaPrevia = $("previa");
+    const escena = $("escena");
+
+    // Todo lo que depende del tiempo de la escena se pinta aqui, cuadro a cuadro.
+    let pintaExtra = () => {};
+    const pinta = (t) => {
+      cam.style.transform = estado(planActual, t / Math.max(0.5, r.dur));
+      if (planPrevia) {
+        const p = t / FUNDIDO;
+        capaActual.style.opacity = String(suave(p));
+        capaPrevia.style.opacity = p >= 1 ? "0" : "1";
+        if (p < 1) $("previa-cam").style.transform = estado(planPrevia, 1 + t / durPrevia);
+      }
+      if (entraSola) escena.style.opacity = String(suave(t / 0.4));
+      // Grano: cambia 24 veces por segundo, siempre igual en el mismo cuadro.
+      const k = Math.floor(t * 24);
+      grano.style.backgroundPosition = `${Math.round(azar(k * 2 + 900) * 240)}px ${Math.round(azar(k * 2 + 901) * 240)}px`;
+      if (gotas.length || motas.length) {
+        ctx.clearRect(0, 0, ANCHO, ALTO);
+        ctx.lineCap = "round";
+        for (const g of gotas) {
+          const tramo = ALTO + g.largo + 60;
+          const y = ((g.fase * tramo + t * g.vel) % tramo) - g.largo;
+          const x = g.x + y * 0.16;
+          ctx.strokeStyle = `rgba(214, 224, 234, ${g.alfa.toFixed(3)})`;
+          ctx.lineWidth = g.ancho;
+          ctx.beginPath();
+          ctx.moveTo(x, y);
+          ctx.lineTo(x + g.largo * 0.16, y + g.largo);
+          ctx.stroke();
+        }
+        for (const m of motas) {
+          const alto = ALTO + 40;
+          const y = (((m.y - t * m.sube) % alto) + alto) % alto - 20;
+          const x = m.x + Math.sin(t * m.w + m.fase) * m.vaiven;
+          const a = m.alfa * (0.65 + 0.35 * Math.sin(t * (m.w * 3) + m.fase * 2));
+          const gr = ctx.createRadialGradient(x, y, 0, x, y, m.r);
+          gr.addColorStop(0, `rgba(255, 238, 205, ${a.toFixed(3)})`);
+          gr.addColorStop(0.35, `rgba(255, 230, 190, ${(a * 0.55).toFixed(3)})`);
+          gr.addColorStop(1, "rgba(255, 230, 190, 0)");
+          ctx.fillStyle = gr;
+          ctx.beginPath();
+          ctx.arc(x, y, m.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+      if (con("vela")) {
+        const n = parpadeo(t);
+        $("luz").style.opacity = (0.78 + 0.2 * n).toFixed(3);
+        $("penumbra").style.opacity = (0.5 - 0.08 * n).toFixed(3);
+      }
+      for (const b of brumas) {
+        b.el.style.transform = `translate3d(${(b.x + t * b.vel).toFixed(2)}px, ${b.y.toFixed(1)}px, 0)`;
+        b.el.style.opacity = b.alfa.toFixed(3);
+      }
+      pintaExtra(t);
+    };
+
+    // ---------- Palabras dichas en la escena, para atar el texto a la voz ----------
+    const habladas = [];
+    for (const fid of ESC.frases) {
+      const f = window.__tiempos.frases[fid];
+      f.textos.forEach((w, i) => {
+        const t = f.palabras[i] - ESC.inicio;
+        if (t >= -0.05 && w) habladas.push({ t: Math.max(0.02, t), w });
+      });
+    }
+    habladas.sort((a, b) => a.t - b.t);
+    // Tiempo en que se dice cada palabra de `lista`, en orden (null si no se dice); desde `desde` segundos.
+    // Prueba cada punto de partida posible y se queda con el que mas palabras encuentra (asi un "en" suelto
+    // de la frase anterior no adelanta la cita).
+    const igualDicha = (w, n) => w === n || (n.length > 3 && w.startsWith(n)) || (w.length > 3 && n.startsWith(w));
+    const alineaDesde = (lista, j0) => {
+      const out = [];
+      let j = j0;
+      for (const p of lista) {
+        const n = normaTxt(p);
+        let hallada = -1;
+        if (n) {
+          for (let k = j; k < Math.min(habladas.length, j + 6); k++) {
+            if (igualDicha(habladas[k].w, n)) {
+              hallada = k;
+              break;
+            }
+          }
+        }
+        if (hallada >= 0) {
+          out.push(habladas[hallada].t);
+          j = hallada + 1;
+        } else out.push(null);
+      }
+      return out;
+    };
+    const alinea = (lista, desde = 0) => {
+      let out = lista.map(() => null);
+      let mejor = 0;
+      const inicio = Math.max(0, habladas.findIndex((h) => h.t >= desde - 0.05));
+      for (let j0 = inicio; j0 < habladas.length; j0++) {
+        const prueba = alineaDesde(lista, j0);
+        const hechas = prueba.filter((v) => v !== null).length;
+        if (hechas > mejor) {
+          mejor = hechas;
+          out = prueba;
+        }
+      }
+      // Si se dice al menos la mitad, se rellenan los huecos entre las vecinas; si no, no se ata a la voz.
+      const hechas = out.filter((v) => v !== null).length;
+      if (!lista.length || hechas < Math.max(1, lista.length / 2)) return null;
+      for (let i = 0; i < out.length; i++) {
+        if (out[i] !== null) continue;
+        let a = i - 1;
+        while (a >= 0 && out[a] === null) a--;
+        let b = i + 1;
+        while (b < out.length && out[b] === null) b++;
+        const ta = a >= 0 ? out[a] : null;
+        const tb = b < out.length ? out[b] : null;
+        out[i] = ta !== null && tb !== null ? ta + ((tb - ta) * (i - a)) / (b - a) : ta !== null ? ta + 0.22 * (i - a) : tb - 0.22 * (b - i);
+      }
+      return out;
+    };
+
+    // ---------- Subrayado a mano (rojo) bajo una o varias palabras ----------
+    // Mide la posicion de las palabras en el texto (sin transformaciones) en cada cuadro, por si la letra
+    // del tema termina de cargar despues: asi el trazo cae siempre bajo la palabra.
+    const ROJO = colorTema("--acento", "#a3302a");
+    const subrayado = (caja, spans, grosor) => {
+      const NS = "http://www.w3.org/2000/svg";
+      const svg = document.createElementNS(NS, "svg");
+      svg.setAttribute("style", "position: absolute; left: 0; top: 0; width: 10px; height: 10px; overflow: visible; pointer-events: none");
+      const trazos = [0, 1, 2].map(() => {
+        const p = document.createElementNS(NS, "path");
+        for (const [k, v] of [["fill", "none"], ["pathLength", "1"], ["stroke-dasharray", "1 1"], ["stroke-linecap", "round"], ["stroke", ROJO], ["stroke-width", grosor.toFixed(1)], ["stroke-opacity", "0.92"]]) p.setAttribute(k, v);
+        svg.appendChild(p);
+        return p;
+      });
+      caja.appendChild(svg);
+      const avance = { p: 0 };
+      const dibuja = () => {
+        if (!spans.length) return;
+        const renglones = [];
+        for (const s of spans) {
+          const top = s.offsetTop;
+          let fila = renglones.find((x) => Math.abs(x.top - top) < s.offsetHeight * 0.5);
+          if (!fila) renglones.push((fila = { top, x0: s.offsetLeft, x1: s.offsetLeft + s.offsetWidth, alto: s.offsetHeight }));
+          fila.x0 = Math.min(fila.x0, s.offsetLeft);
+          fila.x1 = Math.max(fila.x1, s.offsetLeft + s.offsetWidth);
+        }
+        const n = Math.min(3, renglones.length);
+        for (let i = 0; i < 3; i++) {
+          const path = trazos[i];
+          const local = Math.max(0, Math.min(1, avance.p * n - i));
+          // Sin avance no hay trazo (ni el punto de la punta redonda).
+          if (i >= n || local <= 0.001) {
+            path.setAttribute("d", "");
+            continue;
+          }
+          const f = renglones[i];
+          const y = f.top + f.alto * 0.9;
+          const w = f.x1 - f.x0;
+          const d = `M${(f.x0 - 6).toFixed(1)} ${(y + 3).toFixed(1)} C${(f.x0 + w * 0.3).toFixed(1)} ${(y - 4).toFixed(1)} ${(f.x0 + w * 0.68).toFixed(1)} ${(y + 6).toFixed(1)} ${(f.x1 + 8).toFixed(1)} ${(y - 1).toFixed(1)}`;
+          path.setAttribute("d", d);
+          path.setAttribute("stroke-dashoffset", (1 - local).toFixed(4));
+        }
+      };
+      return { avance, dibuja };
+    };
+    // Palabras de `texto` que coinciden con `buscada` (una o varias palabras seguidas): sus numeros.
+    const buscaPalabras = (palabras, buscada) => {
+      const b = String(buscada || "").split(/\s+/).map(normaTxt).filter(Boolean);
+      if (!b.length) return [];
+      const igual = (p, q) => p === q || (q.length > 3 && p.startsWith(q));
+      for (let i = 0; i + b.length <= palabras.length; i++) {
+        if (b.every((q, k) => igual(normaTxt(palabras[i + k]), q))) return b.map((_, k) => i + k);
+      }
+      return [];
+    };
+
+    // ---------- Rotulo ("Ley 3 · Sonrie") ----------
+    if (D.rotulo) {
+      const partes = String(D.rotulo).split(/\s*·\s*/);
+      if (partes.length > 1) {
+        $("rot-ley").textContent = partes[0];
+        $("rot-nombre").textContent = partes.slice(1).join(" · ");
+      } else {
+        $("rot-ley").style.display = "none";
+        $("rot-nombre").textContent = partes[0];
+        $("rot-nombre").style.borderLeftWidth = "12px";
+      }
+      $("rot-nombre").style.fontSize = tamPara($("rot-nombre").textContent, 900, 46, 34, T.anchoTitulo) + "px";
+      const tR = tope(D.palabra_rotulo !== undefined ? momento(D.palabra_rotulo, 0.05) : 0.25, 0.8);
+      tl.fromTo(el("rotulo"), { opacity: 0, x: -40, clipPath: "inset(0 100% 0 0)" }, { opacity: 1, x: 0, clipPath: "inset(0 0% 0 0)", duration: 0.55, ease: "power3.out" }, tR);
+    } else $("rotulo").style.display = "none";
+
+    // ---------- Refran: grande, en el centro, palabra por palabra ----------
+    const R = D.refran ? (typeof D.refran === "string" ? { texto: D.refran } : D.refran) : null;
+    if (R) {
+      const palabras = String(R.texto).trim().split(/\s+/);
+      const resaltadas = new Set(buscaPalabras(palabras, R.resalta));
+      const caja = $("refran");
+      // El tamano mas grande con el que cabe en 3 renglones de 1580 px.
+      let tam = 108;
+      const renglones = (t) => Math.ceil((String(R.texto).length * t * T.anchoTitulo) / (1580 * 0.9));
+      while (tam > 60 && (renglones(tam) > 3 || renglones(tam) * tam * 1.12 > 400)) tam -= 4;
+      caja.style.fontSize = tam + "px";
+      palabras.forEach((p, i) => {
+        const s = document.createElement("span");
+        s.id = `${ID}-rp${i}`;
+        s.className = `${ID}-rp` + (resaltadas.has(i) ? ` ${ID}-oro` : "");
+        s.textContent = p;
+        if (i) caja.appendChild(document.createTextNode(" "));
+        caja.appendChild(s);
+      });
+      if (R.fuente) $("ref-fuente").textContent = R.fuente;
+      else $("ref-fuente").style.display = "none";
+      const atadas = R.palabra === undefined && R.en === undefined ? alinea(palabras) : null;
+      const t0 = tope(R.palabra !== undefined || R.en !== undefined ? momento(R.palabra ?? { en: R.en }, 0.05) : atadas ? Math.max(0.1, atadas[0] - 0.35) : 0.3, 1.2);
+      tl.fromTo(el("oscuro"), { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "sine.inOut" }, Math.max(0.02, t0 - 0.15));
+      tl.fromTo(el("orla1"), { opacity: 0, scaleX: 0.2 }, { opacity: 1, scaleX: 1, duration: 0.5, ease: "power2.out" }, t0);
+      palabras.forEach((p, i) => {
+        const t = atadas ? Math.max(t0 + 0.05, atadas[i] - 0.08) : t0 + 0.1 + i * 0.2;
+        tl.fromTo(el("rp" + i), { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.32, ease: "power2.out" }, tope(t, 0.5));
+      });
+      const tFin = atadas ? atadas[atadas.length - 1] : t0 + 0.1 + palabras.length * 0.2;
+      tl.fromTo(el("orla2"), { opacity: 0, scaleX: 0.2 }, { opacity: 1, scaleX: 1, duration: 0.5, ease: "power2.out" }, tope(tFin + 0.1, 0.5));
+      if (R.fuente) tl.fromTo(el("ref-fuente"), { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, tope(t0 + 0.3 + (tFin - t0) * 0.55, 0.45));
+    } else $("zona-refran").style.display = "none";
+
+    // ---------- Cita en una tarjeta de papel, con la palabra subrayada ----------
+    const C = D.cita && typeof D.cita === "object" ? D.cita : null;
+    if (C) {
+      const lado = C.lado || "abajo";
+      const zona = $("zona-cita");
+      const tarjeta = $("cita");
+      if (lado === "abajo") Object.assign(zona.style, { alignItems: "flex-end", justifyContent: "center" });
+      else Object.assign(zona.style, { alignItems: "center", justifyContent: lado === "derecha" ? "flex-end" : "flex-start" });
+      const anchoTarjeta = lado === "abajo" ? 1420 : 860;
+      Object.assign(tarjeta.style, { width: "fit-content", maxWidth: anchoTarjeta + "px" });
+      const texto = String(C.texto).trim();
+      const anchoTexto = anchoTarjeta - 128 - 60;
+      const maxRenglones = lado === "abajo" ? 3 : 7;
+      const maxAlto = lado === "abajo" ? 250 : 560;
+      let tam = lado === "abajo" ? 62 : 60;
+      const renglones = (t) => Math.ceil((texto.length * t * T.anchoTitulo) / (anchoTexto * 0.92));
+      while (tam > 38 && (renglones(tam) > maxRenglones || renglones(tam) * tam * 1.18 > maxAlto)) tam -= 2;
+      const caja = $("cita-texto");
+      caja.style.fontSize = tam + "px";
+      const palabras = texto.split(/\s+/).filter(Boolean);
+      const spans = palabras.map((p, i) => {
+        const s = document.createElement("span");
+        s.id = `${ID}-w${i}`;
+        s.className = `${ID}-pal`;
+        s.textContent = p;
+        if (i) caja.appendChild(document.createTextNode(" "));
+        caja.appendChild(s);
+        return s;
+      });
+      const autor = C.autor || "";
+      $("autor").textContent = autor;
+      $("fuente").textContent = C.fuente || "";
+      if (!autor) $("autor").style.display = "none";
+      if (!C.fuente) $("fuente").style.display = "none";
+      if (!autor && !C.fuente) $("firma").style.display = "none";
+      $("autor").style.fontSize = tamPara(autor, anchoTexto * 0.5, 42, 30, T.anchoTitulo) + "px";
+      $("fuente").style.fontSize = tamPara(C.fuente || "", anchoTexto * 0.55, 32, 24, T.anchoTexto) + "px";
+
+      const atadas = alinea(palabras);
+      const tCita = tope(C.palabra !== undefined || C.en !== undefined ? momento(C.palabra ?? { en: C.en }, 0.05) : atadas ? Math.max(0.12, atadas[0] - 0.5) : 0.35, 1.2);
+      tl.fromTo(el("cita"), { opacity: 0, y: 60, rotation: lado === "derecha" ? 1.6 : -1.6 }, { opacity: 1, y: 0, rotation: lado === "derecha" ? 0.5 : -0.5, duration: 0.55, ease: "back.out(1.3)" }, tCita);
+      fx.entra(tl, el("comillas"), tCita + 0.2, { y: -20, rotation: -10 }, 0.36);
+      palabras.forEach((p, i) => {
+        const t = atadas ? Math.max(tCita + 0.25, atadas[i] - 0.05) : Math.max(tCita + 0.3, parte(0.08 + (i / palabras.length) * 0.8));
+        tl.to(el("w" + i), { opacity: 1, duration: 0.18, ease: "power1.out" }, tope(t, 0.6));
+      });
+      const ultima = atadas ? atadas[atadas.length - 1] : parte(0.85);
+      tl.fromTo(el("firma"), { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, tope(Math.max(tCita + 0.6, ultima + 0.15), 0.5));
+      // El subrayado: cuando la voz dice la palabra.
+      const marcadas = buscaPalabras(palabras, C.subraya);
+      if (marcadas.length) {
+        const sub = subrayado(caja, marcadas.map((i) => spans[i]), Math.max(5, tam * 0.1));
+        let tS;
+        if (atadas) tS = atadas[marcadas[0]];
+        else tS = dicho(C.subraya, 0.6);
+        tS = tope(Math.max(tCita + 0.45, tS - 0.05), 0.55);
+        tl.to(sub.avance, { p: 1, duration: 0.5 + 0.15 * (marcadas.length - 1), ease: "power1.inOut", onUpdate: sub.dibuja }, tS);
+        tl.to(spans.filter((_, i) => marcadas.includes(i)), { opacity: 1, color: ROJO, duration: 0.25, ease: "none" }, tS + 0.1);
+        const antes = pintaExtra;
+        pintaExtra = (t) => {
+          antes(t);
+          sub.dibuja();
+        };
+      }
+    } else $("zona-cita").style.display = "none";
+
+    // Si la escena oscurece la imagen (tono "oscuro"), una capa fija.
+    if (Number(D.oscuro) > 0) $("vineta").style.background += `, rgba(14, 8, 3, ${Math.min(0.6, Number(D.oscuro)).toFixed(2)})`;
+
+    // Antes de fundir con la lamina siguiente, el texto se va (la siguiente funde desde la imagen sola).
+    if (siguienteEsLamina && r.dur > 1.2) {
+      const sale = [D.rotulo && el("rotulo"), R && el("zona-refran"), R && el("oscuro"), C && el("zona-cita")].filter(Boolean);
+      if (sale.length) tl.to(sale, { opacity: 0, duration: 0.3, ease: "power1.in" }, r.dur - 0.34);
+    }
+
+    // El reloj de la escena: pinta cada cuadro (camara, fundido, grano y efectos).
+    const reloj = { t: 0 };
+    tl.fromTo(reloj, { t: 0 }, { t: r.dur, duration: r.dur, ease: "none", onUpdate: () => pinta(reloj.t) }, 0);
+    pinta(0);
+
+    window.__timelines["{{id}}"] = tl;
+  </script>
+</template>

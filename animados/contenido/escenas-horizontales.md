@@ -48,7 +48,7 @@ Rasgos (para un personaje nuevo o para cambiar algo en una escena): `piel`, `pel
 
 ### Fotos de Commons como elemento
 
-Un dato `foto` (o `foto_<algo>`) con el nombre exacto del archivo de Commons: `"foto": "File:Uss Nashville PG-7.jpg"`. Al producir se revisa la licencia (solo dominio público, CC0, CC BY, CC BY-SA) y se baja a `animados/.imagenes-cache/` si no estaba; los créditos salen solos. Las de `imagenes` del guion ya están bajadas y comprobadas: úsalas primero. Las fotos nunca van a pantalla completa: solo `recorte`, `fichas`, `tablero`, `dos-personajes` y `vehiculo` las muestran.
+Un dato `foto` (o `foto_<algo>`) con el nombre exacto del archivo de Commons: `"foto": "File:Uss Nashville PG-7.jpg"`. Al producir se revisa la licencia (solo dominio público, CC0, CC BY, CC BY-SA) y se baja a `animados/.imagenes-cache/` si no estaba; los créditos salen solos. Las de `imagenes` del guion ya están bajadas y comprobadas: úsalas primero. Las fotos nunca van a pantalla completa: solo `recorte`, `fichas`, `tablero`, `dos-personajes` y `vehiculo` las muestran. La excepción es `lamina` (ilustraciones casi reales y grabados a pantalla completa, para los formatos que lo piden, como `leyes-del-libro`).
 
 ### Colores, banderas y dibujos
 
@@ -161,9 +161,10 @@ Datos: `personaje` (o `nombre`, 20 letras, y rasgos), `anios` ("1805-1894", 12),
 
 ### `cita` — 5 a 8 s
 Una frase entre comillas en una hoja de papel; a la izquierda, el medallón del personaje con su rol; debajo, autor y fuente. Las palabras se encienden al paso de la voz. Solo citas comprobadas (si se citan con distintas palabras, dilo en la fuente: «traducción», «según…»).
-Datos: `texto` (150 letras, sin comillas), `personaje` (o rasgos; sin él, la hoja sola en el centro), `autor` (por defecto el nombre de la ficha, 30), `fuente` (50), `rol` (30, bajo el medallón), `medallon: false`.
+Datos: `texto` (150 letras, sin comillas), `personaje` (o rasgos; sin él, la hoja sola en el centro), `autor` (por defecto el nombre de la ficha, 30), `fuente` (50), `rol` (30, bajo el medallón), `medallon: false`, `subraya` (opcional: una palabra del texto, o varias seguidas, que se subraya en rojo con un trazo a mano y se pone roja cuando la voz la dice; si la voz no la dice, a mitad de lo hablado).
 ```json
 { "plantilla": "cita", "datos": { "personaje": "roosevelt", "expresion": "astuto", "texto": "Tomé el istmo, empecé el canal y dejé al Congreso debatiendo", "fuente": "Discurso en Berkeley, 1911 (traducción)" } }
+{ "plantilla": "cita", "datos": { "texto": "En vez de condenar a la gente, tratemos de comprenderla", "autor": "Dale Carnegie", "fuente": "Cómo ganar amigos, parte 1, capítulo 1", "subraya": "comprenderla" } }
 ```
 
 ### `cifra` — 4 a 6 s
@@ -286,6 +287,32 @@ Datos: `lineas` (hasta 3, de 36 letras, o { `texto`, `palabra` }), `botin` { `ro
 { "plantilla": "veredicto", "datos": { "tipo": "busted", "lineas": ["ARRESTED · MARCH 1998 · MEXICO", "SENTENCE · 7½ YEARS"], "botin": { "robado": 17300000, "recuperado": 15300000 } } }
 { "plantilla": "veredicto", "datos": { "tipo": "closed", "fecha": "MAY 23, 1934", "linea": "END OF THE ROAD", "lineas": ["Bienville Parish, Louisiana"] } }
 ```
+
+### `lamina` — 5 a 7 s
+Una ilustración casi real (hecha con IA) o un grabado, pintura o foto de Commons **a pantalla completa**, que se mueve despacio toda la escena (acercamiento o paneo lineal, sin saltos), con viñeta suave y grano fino (así las imágenes de distinto origen se ven de la misma familia) y, si se pide, un efecto discreto hecho con código. El texto va solo en los momentos clave: un rótulo corto, una cita en una tarjeta de papel con la palabra clave subrayada en rojo cuando se dice, o un refrán grande que entra palabra por palabra sobre la imagen oscurecida. Entre dos láminas seguidas hay un fundido corto (la anterior sigue moviéndose debajo y su texto se va antes); después de otra plantilla, entra con un fundido desde el fondo del tema. Es la plantilla de `leyes-del-libro` desde el cambio del 2026-12-17.
+Datos:
+- **La imagen** (una de las dos): `img`, imagen propia del video, relativa a su carpeta (`"ilustraciones/c1-03.jpg"`, en `animados/propios/<id>/ilustraciones/`; .jpg, .png o .webp, mejor de 1920×1080 o más), o `foto`, un archivo de Commons (`"File:...jpg"`; se baja y se revisa su licencia como las demás, y sale en los créditos).
+- `mov`: `acerca` (zoom de 1 a 1,12), `aleja` (de 1,12 a 1), `izquierda`, `derecha`, `sube`, `baja` (paneo con zoom 1,08; la cámara va hacia ese lado). Sin `mov`, las láminas alternan `acerca`, `derecha`, `aleja`, `izquierda` según su puesto.
+- `foco`: [x, y] de 0 a 1, lo importante de la imagen (la cara, la vela): no se recorta y hacia allí va el zoom. Por defecto, el centro.
+- `efecto`: `lluvia` (gotas finas inclinadas, y la imagen un poco más fría), `polvo` (motas de luz que flotan y suben), `vela` (luz cálida que parpadea en un punto y penumbra alrededor; el punto en `vela`: { `x`, `y`, `radio` } de 0 a 1 sobre el cuadro, por defecto 0,5 / 0,55 / 0,45), `niebla` (bancos de bruma que se deslizan), o una lista: `["vela", "polvo"]`. Siempre iguales en cada render (sin azar).
+- `rotulo` (40 letras): arriba a la izquierda. Lo de antes del «·» va en la etiqueta roja: `"Ley 3 · Sonríe"`. `palabra_rotulo`: cuándo entra (por defecto, al empezar).
+- `cita`: { `texto` (170 letras, sin comillas), `autor` (30), `fuente` (50, el libro con su parte y capítulo), `subraya` (palabra o palabras seguidas del texto), `lado`: `abajo` (por defecto) | `izquierda` | `derecha`, `palabra`|`en` (cuándo entra) }. Sin `palabra`, la tarjeta entra medio segundo antes de que la voz empiece la cita, las palabras se encienden a su paso y la palabra de `subraya` se subraya en rojo justo cuando se dice. Si la voz no dice la cita, entra al empezar la escena.
+- `refran`: un texto (110 letras) o { `texto`, `resalta` (palabras en oro), `fuente` (40, en cursiva debajo), `palabra`|`en` }. Entra palabra por palabra al paso de la voz (si la voz lo dice; si no, una palabra cada 0,2 s) entre dos filetes dorados, sobre la imagen oscurecida.
+- `tono: "natural"` quita el viraje cálido suave de la imagen; `oscuro` (0 a 0,6) la oscurece toda la escena; `fundido` (s, 0,5 por defecto) es el fundido desde la lámina anterior.
+
+Reglas:
+- **Una lámina cada 5 a 7 s**, partiendo las frases con `cortes`. La cita y el refrán no van en la misma lámina (se tapan): pártela con un corte.
+- **Texto solo en los momentos clave** (la cita del libro, el refrán o la frase de cierre de cada ley, el número y nombre de la ley, el repaso final). El resto del tiempo, la imagen sola.
+- La tarjeta de la cita (`abajo`) llega hasta los 930 px de alto (con dos renglones empieza hacia los 630): pon `foco` arriba o `lado: "izquierda"`/`"derecha"` si tapa lo importante. En la frase de la cita, `"subtitulos": false` evita leer dos veces lo mismo.
+- Las imágenes propias (`img`) viven en la carpeta del video y no viajan por GitHub (la carpeta del video solo versiona `guion.json` y `escenas/`): guárdalas aparte. `une-escenas.mjs` y `producir.mjs` revisan antes de empezar que existan y que los datos estén bien. Si cambias una imagen, el capítulo se vuelve a renderizar solo.
+- Las personas de las ilustraciones: el autor, a partir de retratos de dominio público; las de los ejemplos de hoy, inventadas (`leyes-del-libro`, recuadro del 2026-12-17).
+```json
+{ "plantilla": "lamina", "datos": { "img": "ilustraciones/c1-01.jpg", "mov": "acerca", "foco": [0.5, 0.42], "efecto": "polvo", "rotulo": "Ley 1 · No critiques", "refran": { "texto": "No critiques, no condenes y no te quejes", "resalta": "no te quejes", "fuente": "Dale Carnegie, 1936" } } }
+{ "plantilla": "lamina", "datos": { "foto": "File:Gustave Caillebotte - Paris Street; Rainy Day - Google Art Project.jpg", "mov": "izquierda", "efecto": "lluvia" } }
+{ "plantilla": "lamina", "datos": { "foto": "File:Wright of Derby, The Orrery.jpg", "mov": "aleja", "efecto": "vela", "vela": { "x": 0.47, "y": 0.52, "radio": 0.42 }, "cita": { "texto": "En vez de condenar a la gente, tratemos de comprenderla", "autor": "Dale Carnegie", "fuente": "Cómo ganar amigos, parte 1, cap. 1", "subraya": "comprenderla" } } }
+{ "plantilla": "lamina", "datos": { "img": "ilustraciones/c2-04.jpg", "mov": "sube", "efecto": "niebla" } }
+```
+La prueba con las cuatro variantes es `animados/propios/prueba-lamina` (c0: polvo con rótulo y refrán, lluvia, vela con cita; c1: `cita` con `subraya` y una lámina con imagen propia y niebla).
 
 ### `capitulo` — la pausa antes del capítulo
 Tarjeta de capítulo (marco doble, «Capítulo II» y el título; «Chapter II» en inglés). Normalmente no se escribe: es automática (con `leonida`, en su lugar va `mision`). Datos: `numero` ("Capítulo II", 20 letras), `titulo` (26).

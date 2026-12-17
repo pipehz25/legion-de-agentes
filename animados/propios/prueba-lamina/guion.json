@@ -1,0 +1,141 @@
+{
+  "tipo": "largo",
+  "orientacion": "horizontal",
+  "titulo": "Prueba de la plantilla lamina (no se publica)",
+  "nota": "Prueba del motor: plantilla lamina (ilustraciones o grabados a pantalla completa con movimiento, efectos, cita con subrayado y refran) y subraya en cita. Las frases son de en-carnegie-ganar-amigos copiadas sin cambios para que la voz salga de la cache (tope 0: no se paga nada). La lamina l-local usa una imagen propia (copia de File:Laguna de Siecha 1855, dominio publico) para probar img y niebla.",
+  "motor": "elevenlabs",
+  "voz": "hyNQoer8UTzqD00Z2eMq",
+  "modelo_voz": "eleven_flash_v2_5",
+  "tope_caracteres": 0,
+  "velocidad": 0.95,
+  "inicio": 0.2,
+  "pausa": 0.35,
+  "pausa_capitulo": 2.5,
+  "respiro_capitulo": 0.5,
+  "cola": 1.5,
+  "estilo": {
+    "tema": "archivo",
+    "fondo": "#e6e2d3",
+    "brillo": "#f5f2e8"
+  },
+  "sonido": false,
+  "capitulos": [
+    {
+      "id": "c0",
+      "titulo": "",
+      "escenas": {
+        "l-ley": {
+          "plantilla": "lamina",
+          "datos": {
+            "foto": "File:An Experiment on a Bird in an Air Pump by Joseph Wright of Derby, 1768.jpg",
+            "mov": "acerca",
+            "foco": [
+              0.5,
+              0.42
+            ],
+            "efecto": "polvo",
+            "rotulo": "Ley 1 · No critiques",
+            "refran": {
+              "texto": "No critiques, no condenes y no te quejes",
+              "resalta": "no te quejes",
+              "fuente": "Dale Carnegie, 1936"
+            }
+          }
+        },
+        "l-lluvia": {
+          "plantilla": "lamina",
+          "datos": {
+            "foto": "File:Gustave Caillebotte - Paris Street; Rainy Day - Google Art Project.jpg",
+            "mov": "izquierda",
+            "efecto": "lluvia"
+          }
+        },
+        "l-vela": {
+          "plantilla": "lamina",
+          "datos": {
+            "foto": "File:Wright of Derby, The Orrery.jpg",
+            "mov": "aleja",
+            "foco": [
+              0.5,
+              0.5
+            ],
+            "efecto": "vela",
+            "vela": {
+              "x": 0.47,
+              "y": 0.52,
+              "radio": 0.42
+            },
+            "cita": {
+              "texto": "En vez de condenar a la gente, tratemos de comprenderla",
+              "autor": "Dale Carnegie",
+              "fuente": "Cómo ganar amigos, parte 1, cap. 1",
+              "subraya": "comprenderla"
+            }
+          }
+        }
+      },
+      "frases": [
+        {
+          "id": "f5",
+          "texto": "Ley uno: no critiques, no condenes y no te quejes.",
+          "escena": "l-ley"
+        },
+        {
+          "id": "f6",
+          "texto": "Casi todos creemos que el sermón corrige. Tu hermano llega tarde otra vez, le sueltas todo, y él se pasa la tarde buscando en qué te equivocaste tú.",
+          "escena": "l-lluvia"
+        },
+        {
+          "id": "f7",
+          "texto": "Carnegie lo pone en la parte uno, capítulo uno, y lo resume con esta idea.",
+          "escena": "l-vela"
+        },
+        {
+          "id": "f8",
+          "texto": "«En vez de condenar a la gente, tratemos de comprenderla.»",
+          "pausa_antes": 0.6,
+          "pausa_despues": 0.6,
+          "escena": "l-vela"
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "titulo": "Prueba de cita con subraya",
+      "tarjeta": false,
+      "escenas": {
+        "cita-subraya": {
+          "plantilla": "cita",
+          "datos": {
+            "texto": "En vez de condenar a la gente, tratemos de comprenderla",
+            "autor": "Dale Carnegie",
+            "fuente": "Cómo ganar amigos, parte 1, capítulo 1",
+            "subraya": "comprenderla"
+          }
+        },
+        "l-local": {
+          "plantilla": "lamina",
+          "datos": {
+            "img": "ilustraciones/prueba-local.jpg",
+            "mov": "sube",
+            "efecto": "niebla",
+            "rotulo": "Prueba · Imagen propia"
+          }
+        }
+      },
+      "frases": [
+        {
+          "id": "f9",
+          "texto": "La razón es simple. Quien se siente atacado se defiende, y defenderse es lo contrario de pensar en cambiar. Gasta su energía en justificarse.",
+          "escena": "cita-subraya",
+          "cortes": [
+            {
+              "escena": "l-local",
+              "palabra": "defenderse"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
