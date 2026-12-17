@@ -290,32 +290,437 @@
       "frases": [
         {
           "id": "f1",
-          "texto": "Más de un millón de dólares en seis años, calculó el fisco. Cero declaraciones de impuestos."
+          "escena": "c0-e01",
+          "texto": "Más de un millón de dólares en seis años, calculó el fisco. Cero declaraciones de impuestos.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c0-e02"
+            }
+          ]
         },
         {
           "id": "f2",
-          "texto": "El Inspector pone al lado lo que gastaba: trajes, teléfono, una casa con muelle. No cuadra."
+          "escena": "c0-e03",
+          "texto": "El Inspector pone al lado lo que gastaba: trajes, teléfono, una casa con muelle. No cuadra.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c0-e04"
+            }
+          ]
         },
         {
           "id": "f3",
-          "texto": "Esa es la cuenta que hundió a Al Capone, el criminal más famoso de Chicago, al que las autoridades no lograron condenar por su negocio del licor."
+          "escena": "c0-e05",
+          "texto": "Esa es la cuenta que hundió a Al Capone, el criminal más famoso de Chicago, al que las autoridades no lograron condenar por su negocio del licor.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c0-e06"
+            },
+            {
+              "palabra": 13,
+              "escena": "c0-e07"
+            },
+            {
+              "palabra": 19,
+              "escena": "c0-e08"
+            }
+          ]
         },
         {
           "id": "f4",
-          "texto": "En octubre de mil novecientos treinta y uno, un tribunal federal lo mandó once años a la cárcel por no pagar impuestos."
+          "escena": "c0-e09",
+          "texto": "En octubre de mil novecientos treinta y uno, un tribunal federal lo mandó once años a la cárcel por no pagar impuestos.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c0-e10"
+            },
+            {
+              "palabra": 13,
+              "escena": "c0-e11"
+            }
+          ]
         },
         {
           "id": "f5",
-          "texto": "Es una historia de recibos, de una resta y de lo que hacen hoy los fiscos. Al final sabrás qué señales dejó el caso."
+          "escena": "c0-e12",
+          "texto": "Es una historia de recibos, de una resta y de lo que hacen hoy los fiscos. Al final sabrás qué señales dejó el caso.",
+          "cortes": [
+            {
+              "palabra": 16,
+              "escena": "c0-e13"
+            }
+          ]
         },
         {
           "id": "f6",
+          "escena": "c0-e14",
           "texto": "Antes, una pregunta: si nadie pudo probar sus crímenes, ¿cómo lo hundió una cuenta de lo que ganaba contra lo que gastaba?",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c0-e15"
+            }
+          ],
           "interaccion": "pregunta",
           "pausa_despues": 2.5
         }
       ],
-      "escenas": {},
+      "escenas": {
+        "c0-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Más de",
+            "valor": "1.000.000",
+            "unidad": "dólares en seis años",
+            "nota": "lo calculó el fisco",
+            "palabra": "millón",
+            "dibujo": "fajos",
+            "hace": "late"
+          }
+        },
+        "c0-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Impuestos",
+            "renglones": [
+              [
+                "Declaraciones presentadas",
+                "0",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "Cero"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c0-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "libreta"
+              },
+              {
+                "q": "abrigo",
+                "pos": 1350,
+                "palabra": "gastaba",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "LO QUE GASTABA",
+              "palabra": "gastaba"
+            }
+          }
+        },
+        "c0-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "Sus gastos",
+            "renglones": [
+              "Trajes",
+              "Teléfono",
+              "Casa con muelle"
+            ],
+            "momentos": [
+              {
+                "palabra": "trajes"
+              },
+              {
+                "palabra": "teléfono"
+              },
+              {
+                "palabra": "casa"
+              }
+            ],
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra",
+              "tam": 1.5,
+              "y": 850
+            },
+            "cara": "sospecha"
+          }
+        },
+        "c0-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "calculadora",
+                "pos": 480,
+                "tam": 1.2,
+                "hace": "late"
+              },
+              {
+                "q": "inspector",
+                "pos": 1350,
+                "entra": "der",
+                "seg": 0.3,
+                "cara": "habla",
+                "brazos": "abre"
+              }
+            ],
+            "rotulo": {
+              "t": "LA CUENTA",
+              "palabra": "cuenta"
+            }
+          }
+        },
+        "c0-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "capo",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "gente",
+                "pos": 1350,
+                "palabra": "famoso",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "AL CAPONE",
+              "palabra": "Capone"
+            }
+          }
+        },
+        "c0-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "titulo": "CHICAGO",
+            "centro": [
+              -95,
+              39
+            ],
+            "ancho": 50,
+            "puntos": [
+              {
+                "t": "Chicago",
+                "lugar": [
+                  -87.63,
+                  41.88
+                ],
+                "lado": "der",
+                "palabra": "Chicago"
+              }
+            ]
+          }
+        },
+        "c0-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "capo",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "cajas",
+                "pos": 1350,
+                "palabra": "licor",
+                "tam": 0.9
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "condenar",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "SIN CONDENA POR LICOR",
+              "palabra": "lograron"
+            }
+          }
+        },
+        "c0-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Octubre",
+            "globo": {
+              "t": "Año 1931",
+              "palabra": "treinta"
+            },
+            "cara": "habla"
+          }
+        },
+        "c0-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "documento",
+                "pos": 430,
+                "y": 520,
+                "palabra": "tribunal",
+                "tam": 0.7
+              },
+              {
+                "q": "ley",
+                "pos": 1520,
+                "y": 520,
+                "palabra": "federal",
+                "tam": 0.7
+              }
+            ],
+            "rotulo": {
+              "t": "TRIBUNAL FEDERAL",
+              "palabra": "tribunal",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c0-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "carcel",
+            "cosas": [
+              {
+                "q": "capo",
+                "pos": 560,
+                "cara": "triste"
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "impuestos",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "11 AÑOS DE CÁRCEL",
+              "palabra": "once"
+            }
+          }
+        },
+        "c0-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Esta historia",
+            "pasos": [
+              {
+                "dibujo": "facturas",
+                "t": "Recibos",
+                "palabra": "Es"
+              },
+              {
+                "dibujo": "calculadora",
+                "t": "Una resta",
+                "palabra": "resta"
+              },
+              {
+                "dibujo": "edificio",
+                "t": "Los fiscos hoy",
+                "palabra": "fiscos"
+              }
+            ]
+          }
+        },
+        "c0-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "alerta",
+                "pos": 1350,
+                "palabra": "señales",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "LAS SEÑALES DEL CASO",
+              "palabra": "señales"
+            }
+          }
+        },
+        "c0-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "capo",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "pregunta",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "SIN CONDENA POR SU NEGOCIO",
+              "palabra": "probar"
+            }
+          }
+        },
+        "c0-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "La pregunta",
+            "t": "¿Cómo lo hundió lo que ganaba contra lo que gastaba?",
+            "cuenta": true,
+            "cara": "sospecha",
+            "dibujo": "balanza"
+          }
+        }
+      },
       "tarjeta": false
     },
     {
@@ -324,61 +729,865 @@
       "frases": [
         {
           "id": "f7",
-          "texto": "Primero, la cuenta del Inspector. Es un ejemplo inventado, con números redondos, y no es el caso de nadie."
+          "escena": "c1-e01",
+          "texto": "Primero, la cuenta del Inspector. Es un ejemplo inventado, con números redondos, y no es el caso de nadie.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c1-e02"
+            }
+          ]
         },
         {
           "id": "f8",
-          "texto": "Una vecina cuenta que este año ganó diez monedas. Hasta ahí, nada raro."
+          "escena": "c1-e03",
+          "texto": "Una vecina cuenta que este año ganó diez monedas. Hasta ahí, nada raro.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c1-e04"
+            }
+          ]
         },
         {
           "id": "f9",
-          "texto": "Pero ese mismo año la ves estrenar carro, pagar las fiestas de los hijos y ampliar la casa. Todo eso suma treinta monedas."
+          "escena": "c1-e05",
+          "texto": "Pero ese mismo año la ves estrenar carro, pagar las fiestas de los hijos y ampliar la casa. Todo eso suma treinta monedas.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c1-e06"
+            },
+            {
+              "palabra": 18,
+              "escena": "c1-e07"
+            }
+          ]
         },
         {
           "id": "f10",
-          "texto": "El Inspector no pregunta de dónde salió la plata. Primero hace lo que mejor sabe: restar."
+          "escena": "c1-e08",
+          "texto": "El Inspector no pregunta de dónde salió la plata. Primero hace lo que mejor sabe: restar.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c1-e09"
+            }
+          ]
         },
         {
           "id": "f11",
+          "escena": "c1-e10",
           "texto": "Adivina antes de que lo diga: ella dice que ganó diez y se ve que gastó treinta. ¿Cuántas monedas salieron de un lugar que nadie anotó?",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c1-e11"
+            },
+            {
+              "palabra": 17,
+              "escena": "c1-e12"
+            }
+          ],
           "interaccion": "adivina",
           "pausa_despues": 3
         },
         {
           "id": "f12",
-          "texto": "Veinte. Veinte monedas gastadas que no aparecen en ningún papel."
+          "escena": "c1-e13",
+          "texto": "Veinte. Veinte monedas gastadas que no aparecen en ningún papel.",
+          "cortes": [
+            {
+              "palabra": 4,
+              "escena": "c1-e14"
+            }
+          ]
         },
         {
           "id": "f13",
-          "texto": "Ahí cae el sello: no cuadra. Es un hueco de veinte monedas entre lo que se ve y lo que se cuenta."
+          "escena": "c1-e15",
+          "texto": "Ahí cae el sello: no cuadra. Es un hueco de veinte monedas entre lo que se ve y lo que se cuenta.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c1-e16"
+            }
+          ]
         },
         {
           "id": "f14",
-          "texto": "Fíjate en la pregunta que hace el fisco, que es muy simple: con lo que dijo que ganaba, ¿cómo pagó lo que gastó?"
+          "escena": "c1-e17",
+          "texto": "Fíjate en la pregunta que hace el fisco, que es muy simple: con lo que dijo que ganaba, ¿cómo pagó lo que gastó?",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c1-e18"
+            }
+          ]
         },
         {
           "id": "f15",
-          "texto": "Mira cómo funciona: no hace falta ser detective, solo papel, lápiz y los recibos a la mano."
+          "escena": "c1-e19",
+          "texto": "Mira cómo funciona: no hace falta ser detective, solo papel, lápiz y los recibos a la mano.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c1-e20"
+            }
+          ]
         },
         {
           "id": "f16",
-          "texto": "Cuando la respuesta no está en los papeles, la diferencia empieza a parecer ingreso que nadie declaró."
+          "escena": "c1-e21",
+          "texto": "Cuando la respuesta no está en los papeles, la diferencia empieza a parecer ingreso que nadie declaró.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c1-e22"
+            }
+          ]
         },
         {
           "id": "f17",
-          "texto": "Y para armar esa resta se pueden usar cosas muy comunes: recibos de una tienda, de una casa, de una cuenta de teléfono."
+          "escena": "c1-e23",
+          "texto": "Y para armar esa resta se pueden usar cosas muy comunes: recibos de una tienda, de una casa, de una cuenta de teléfono.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c1-e24"
+            }
+          ]
         },
         {
           "id": "f18",
-          "texto": "No es un invento moderno. Los investigadores del fisco de Estados Unidos hicieron esta resta hace casi cien años, con un solo cliente y muchos recibos."
+          "escena": "c1-e25",
+          "texto": "No es un invento moderno. Los investigadores del fisco de Estados Unidos hicieron esta resta hace casi cien años, con un solo cliente y muchos recibos.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c1-e26"
+            },
+            {
+              "palabra": 13,
+              "escena": "c1-e27"
+            },
+            {
+              "palabra": 19,
+              "escena": "c1-e28"
+            }
+          ]
         },
         {
           "id": "f19",
-          "texto": "Ese cliente tenía el apellido más famoso de Chicago: Capone."
+          "escena": "c1-e29",
+          "texto": "Ese cliente tenía el apellido más famoso de Chicago: Capone.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c1-e30"
+            }
+          ]
         }
       ],
-      "escenas": {},
-      "tarjeta": false
+      "escenas": {
+        "c1-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 1",
+            "t": "La cuenta que no da",
+            "dibujo": "calculadora"
+          }
+        },
+        "c1-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "calculadora"
+              },
+              {
+                "q": "libreta",
+                "pos": 1350,
+                "palabra": "cuenta",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "LA CUENTA DEL INSPECTOR",
+              "palabra": "Inspector"
+            }
+          }
+        },
+        "c1-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "Un ejemplo",
+            "renglones": [
+              [
+                "Ejemplo",
+                "inventado"
+              ],
+              [
+                "Números",
+                "redondos"
+              ],
+              [
+                "Caso real",
+                "ninguno",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "ejemplo"
+              },
+              {
+                "palabra": "redondos"
+              },
+              {
+                "palabra": "nadie"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c1-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "monedas",
+                "pos": 1350,
+                "palabra": "cuenta",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "LA VECINA (EJEMPLO)",
+              "palabra": "vecina"
+            }
+          }
+        },
+        "c1-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Dice que ganó",
+            "valor": "10",
+            "unidad": "monedas",
+            "palabra": "diez",
+            "dibujo": "monedas",
+            "hace": "late"
+          }
+        },
+        "c1-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "risa",
+                "brazos": "abre"
+              },
+              {
+                "q": "carro",
+                "pos": 1350,
+                "palabra": "carro",
+                "entra": "der"
+              }
+            ],
+            "rotulo": {
+              "t": "ESTRENA CARRO",
+              "palabra": "estrenar"
+            }
+          }
+        },
+        "c1-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "casa",
+                "pos": 480,
+                "tam": 1.1
+              },
+              {
+                "q": "regalo",
+                "pos": 1350,
+                "palabra": "fiestas",
+                "entra": "cae"
+              },
+              {
+                "q": "senora",
+                "pos": 960,
+                "palabra": "ampliar",
+                "cara": "risa"
+              }
+            ]
+          }
+        },
+        "c1-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Todo eso suma",
+            "valor": "30",
+            "unidad": "monedas",
+            "palabra": "treinta",
+            "dibujo": "facturas",
+            "hace": "tiembla"
+          }
+        },
+        "c1-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "cadera"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "pregunta"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "plata",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "NO PREGUNTA POR LA PLATA",
+              "palabra": "pregunta"
+            }
+          }
+        },
+        "c1-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "Lo que mejor sabe",
+            "pasos": [
+              {
+                "dibujo": "calculadora",
+                "t": "Restar",
+                "palabra": "restar"
+              }
+            ],
+            "cara": "listo"
+          }
+        },
+        "c1-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "abre"
+              },
+              {
+                "q": "senora",
+                "pos": 1350,
+                "cara": "neutral",
+                "seg": 0.4
+              }
+            ],
+            "globo": {
+              "t": "¡Adivina!",
+              "de": 0,
+              "palabra": "Adivina"
+            }
+          }
+        },
+        "c1-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "Su cuenta",
+            "renglones": [
+              [
+                "Dice que ganó",
+                "10"
+              ],
+              [
+                "Se ve que gastó",
+                "30"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "diez"
+              },
+              {
+                "palabra": "treinta"
+              }
+            ],
+            "cara": "listo"
+          }
+        },
+        "c1-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Adivina",
+            "t": "¿Cuántas monedas salieron de un lugar que nadie anotó?",
+            "cuenta": true,
+            "cara": "listo",
+            "dibujo": "calculadora"
+          }
+        },
+        "c1-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Sin anotar:",
+            "valor": "20",
+            "unidad": "monedas",
+            "palabra": "Veinte",
+            "dibujo": "monedas",
+            "hace": "late",
+            "nota": "gastadas sin papel"
+          }
+        },
+        "c1-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha"
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "papel",
+                "tam": 0.9
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "ningún",
+                "tam": 0.9
+              }
+            ]
+          }
+        },
+        "c1-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "Un ejemplo",
+            "renglones": [
+              [
+                "Dice que ganó",
+                "10"
+              ],
+              [
+                "Se ve que gastó",
+                "30"
+              ],
+              [
+                "Hueco",
+                "20",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "seg": 0.1
+              },
+              {
+                "seg": 0.6
+              },
+              {
+                "palabra": "sello"
+              }
+            ],
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra",
+              "tam": 1.5,
+              "y": 850
+            },
+            "cara": "sospecha"
+          }
+        },
+        "c1-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LO QUE SE VE",
+              "dibujo": "facturas",
+              "t": "Gastó 30 monedas",
+              "color": "rojo",
+              "palabra": "ve"
+            },
+            "der": {
+              "titulo": "LO QUE SE CUENTA",
+              "dibujo": "documento",
+              "t": "Ganó 10 monedas",
+              "color": "verde",
+              "palabra": "cuenta"
+            }
+          }
+        },
+        "c1-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "edificio",
+                "pos": 1350,
+                "palabra": "fisco"
+              },
+              {
+                "q": "pregunta",
+                "pos": 960,
+                "palabra": "pregunta",
+                "tam": 0.7
+              }
+            ]
+          }
+        },
+        "c1-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "La pregunta del fisco",
+            "pasos": [
+              {
+                "dibujo": "documento",
+                "t": "Lo que dijo ganar",
+                "palabra": "ganaba"
+              },
+              {
+                "dibujo": "facturas",
+                "t": "Lo que gastó",
+                "palabra": "gastó"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c1-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "abre"
+              },
+              {
+                "q": "lupa",
+                "pos": 1350,
+                "palabra": "detective",
+                "tam": 1.1
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "falta",
+                "tam": 0.9
+              }
+            ]
+          }
+        },
+        "c1-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "recibo",
+            "n": 24,
+            "desde": 3,
+            "rotulo": {
+              "t": "PAPEL Y RECIBOS",
+              "palabra": "recibos"
+            }
+          }
+        },
+        "c1-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "documento",
+                "pos": 520,
+                "tam": 1.1
+              },
+              {
+                "q": "equis",
+                "pos": 520,
+                "palabra": "no",
+                "tam": 0.9
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "papeles",
+                "tam": 0.9
+              }
+            ]
+          }
+        },
+        "c1-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "Cuando no hay respuesta",
+            "pasos": [
+              {
+                "dibujo": "balanza",
+                "t": "La diferencia",
+                "palabra": "la"
+              },
+              {
+                "dibujo": "billetes",
+                "t": "Parece ingreso",
+                "palabra": "ingreso"
+              },
+              {
+                "dibujo": "documento",
+                "t": "Sin declarar",
+                "palabra": "declaró"
+              }
+            ]
+          }
+        },
+        "c1-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "calculadora"
+              },
+              {
+                "q": "factura",
+                "pos": 1350,
+                "palabra": "cosas",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "ARMAR LA RESTA",
+              "palabra": "resta"
+            }
+          }
+        },
+        "c1-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "tienda",
+                "pos": 400,
+                "tam": 0.8
+              },
+              {
+                "q": "casa",
+                "pos": 960,
+                "palabra": "casa",
+                "tam": 0.8
+              },
+              {
+                "q": "telefono",
+                "pos": 1500,
+                "palabra": "teléfono",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "RECIBOS COMUNES",
+              "palabra": "recibos"
+            }
+          }
+        },
+        "c1-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "reloj",
+                "pos": 520
+              },
+              {
+                "q": "equis",
+                "pos": 520,
+                "palabra": "moderno",
+                "tam": 0.9
+              },
+              {
+                "q": "bombilla",
+                "pos": 1350,
+                "palabra": "invento",
+                "tam": 0.9
+              }
+            ]
+          }
+        },
+        "c1-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "titulo": "ESTADOS UNIDOS",
+            "centro": [
+              -90,
+              38.5
+            ],
+            "ancho": 55,
+            "puntos": [
+              {
+                "t": "El fisco",
+                "lugar": [
+                  -77.04,
+                  38.9
+                ],
+                "lado": "izq",
+                "palabra": "fisco",
+                "dibujo": "edificio"
+              },
+              {
+                "t": "Chicago",
+                "lugar": [
+                  -87.63,
+                  41.88
+                ],
+                "lado": "arriba",
+                "palabra": "Unidos"
+              }
+            ]
+          }
+        },
+        "c1-e27": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Hace casi",
+            "valor": "100",
+            "unidad": "años",
+            "palabra": "cien",
+            "dibujo": "calendario",
+            "hace": "late"
+          }
+        },
+        "c1-e28": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "facturas",
+                "pos": 1350,
+                "palabra": "muchos",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "UN CLIENTE, MUCHOS RECIBOS",
+              "palabra": "cliente"
+            }
+          }
+        },
+        "c1-e29": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "etiqueta",
+                "pos": 1350,
+                "palabra": "apellido",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "EL CLIENTE",
+              "palabra": "cliente"
+            }
+          }
+        },
+        "c1-e30": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "capo",
+            "cara": "neutral",
+            "t": "El más famoso de Chicago",
+            "palabra": "Capone"
+          }
+        }
+      },
+      "tarjeta": "c1-tarjeta"
     },
     {
       "id": "c2",
@@ -386,59 +1595,721 @@
       "frases": [
         {
           "id": "f20",
-          "texto": "Chicago, años veinte. En Estados Unidos estaba prohibido vender licor, y Al Capone era el nombre que todos asociaban con ese negocio."
+          "escena": "c2-e01",
+          "texto": "Chicago, años veinte. En Estados Unidos estaba prohibido vender licor, y Al Capone era el nombre que todos asociaban con ese negocio.",
+          "cortes": [
+            {
+              "palabra": 3,
+              "escena": "c2-e02"
+            },
+            {
+              "palabra": 10,
+              "escena": "c2-e03"
+            }
+          ]
         },
         {
           "id": "f21",
-          "texto": "Había redadas, había titulares y había mucha fama. Lo que no había era una condena por violar esa prohibición."
+          "escena": "c2-e04",
+          "texto": "Había redadas, había titulares y había mucha fama. Lo que no había era una condena por violar esa prohibición.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c2-e05"
+            }
+          ]
         },
         {
           "id": "f22",
-          "texto": "Los Archivos Nacionales de Estados Unidos lo dicen claro: Capone nunca fue condenado por violar la ley seca."
+          "escena": "c2-e06",
+          "texto": "Los Archivos Nacionales de Estados Unidos lo dicen claro: Capone nunca fue condenado por violar la ley seca.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c2-e07"
+            }
+          ]
         },
         {
           "id": "f23",
-          "texto": "Pero había un detalle que el Inspector subraya en rojo: nunca había presentado una declaración de impuestos."
+          "escena": "c2-e08",
+          "texto": "Pero había un detalle que el Inspector subraya en rojo: nunca había presentado una declaración de impuestos.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c2-e09"
+            }
+          ]
         },
         {
           "id": "f24",
+          "escena": "c2-e10",
           "texto": "Según los mismos archivos, tampoco compraba bienes a su nombre."
         },
         {
           "id": "f25",
-          "texto": "Un hombre que vive a lo grande y, en el papel, casi no existe. Para el Inspector, eso es una invitación."
+          "escena": "c2-e11",
+          "texto": "Un hombre que vive a lo grande y, en el papel, casi no existe. Para el Inspector, eso es una invitación.",
+          "cortes": [
+            {
+              "palabra": 14,
+              "escena": "c2-e12"
+            }
+          ]
         },
         {
           "id": "f26",
-          "texto": "Entonces entró en escena la Unidad de Inteligencia del servicio de impuestos de Estados Unidos, el IRS."
+          "escena": "c2-e13",
+          "texto": "Entonces entró en escena la Unidad de Inteligencia del servicio de impuestos de Estados Unidos, el IRS.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c2-e14"
+            }
+          ]
         },
         {
           "id": "f27",
+          "escena": "c2-e15",
           "texto": "Su trabajo era seguir el dinero y los papeles, no a las bandas."
         },
         {
           "id": "f28",
-          "texto": "Uno de esos agentes, Frank Wilson, recibió el caso de Capone. La investigación duró unos tres años, según el IRS."
+          "escena": "c2-e16",
+          "texto": "Uno de esos agentes, Frank Wilson, recibió el caso de Capone. La investigación duró unos tres años, según el IRS.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c2-e17"
+            }
+          ]
         },
         {
           "id": "f29",
-          "texto": "Wilson revisó recibos, registros y gastos. Un resumen del juicio dice que analizó el patrimonio y los gastos de Capone."
+          "escena": "c2-e18",
+          "texto": "Wilson revisó recibos, registros y gastos. Un resumen del juicio dice que analizó el patrimonio y los gastos de Capone.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c2-e19"
+            }
+          ]
         },
         {
           "id": "f30",
-          "texto": "El Inspector abre una hoja nueva para él: ingresos declarados, cero. Gastos conocidos, muchos."
+          "escena": "c2-e20",
+          "texto": "El Inspector abre una hoja nueva para él: ingresos declarados, cero. Gastos conocidos, muchos.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c2-e21"
+            }
+          ]
         },
         {
           "id": "f31",
+          "escena": "c2-e22",
           "texto": "En otras palabras, la misma resta de la vecina, pero con un cliente de mucho más cuidado."
         },
         {
           "id": "f32",
-          "texto": "Y esa resta necesitaba pruebas con firma. Tocaba salir a buscar los papeles."
+          "escena": "c2-e23",
+          "texto": "Y esa resta necesitaba pruebas con firma. Tocaba salir a buscar los papeles.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c2-e24"
+            }
+          ]
         }
       ],
-      "escenas": {},
-      "tarjeta": false
+      "escenas": {
+        "c2-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 2",
+            "t": "El hombre sin papeles",
+            "dibujo": "documento"
+          }
+        },
+        "c2-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "titulo": "CHICAGO, AÑOS VEINTE",
+            "centro": [
+              -88,
+              41.5
+            ],
+            "ancho": 25,
+            "puntos": [
+              {
+                "t": "Chicago",
+                "lugar": [
+                  -87.63,
+                  41.88
+                ],
+                "lado": "abajo",
+                "palabra": "Chicago"
+              }
+            ]
+          }
+        },
+        "c2-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "noche",
+            "cosas": [
+              {
+                "q": "camion",
+                "pos": 520,
+                "hace": "mece"
+              },
+              {
+                "q": "cajas",
+                "pos": 1350,
+                "palabra": "licor",
+                "tam": 0.9
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "prohibido",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "LICOR PROHIBIDO",
+              "palabra": "prohibido"
+            }
+          }
+        },
+        "c2-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "capo",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "gente",
+                "pos": 1350,
+                "palabra": "todos",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "AL CAPONE",
+              "palabra": "Capone"
+            }
+          }
+        },
+        "c2-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "periodico",
+            "titulo": "Redadas y fama",
+            "dibujo": "camara",
+            "cara": "habla"
+          }
+        },
+        "c2-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "martillo",
+                "pos": 430,
+                "palabra": "condena",
+                "tam": 0.9
+              },
+              {
+                "q": "equis",
+                "pos": 1520,
+                "palabra": "no",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "SIN CONDENA POR LICOR",
+              "palabra": "prohibición",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c2-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Archivos Nacionales",
+            "renglones": [
+              [
+                "Fuente",
+                "Archivos Nacionales"
+              ],
+              [
+                "Capone",
+                "Sin condena por ley seca",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "Archivos"
+              },
+              {
+                "palabra": "claro"
+              }
+            ],
+            "cara": "listo"
+          }
+        },
+        "c2-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "capo",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "ley",
+                "pos": 1350,
+                "palabra": "ley",
+                "tam": 1.1
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "nunca",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "NUNCA POR LEY SECA",
+              "palabra": "condenado"
+            }
+          }
+        },
+        "c2-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "detalle",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "UN DETALLE EN ROJO",
+              "palabra": "subraya"
+            }
+          }
+        },
+        "c2-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "Impuestos",
+            "renglones": [
+              [
+                "Capone",
+                "declaración de impuestos"
+              ],
+              [
+                "Presentada",
+                "nunca",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "rojo"
+              },
+              {
+                "palabra": "nunca"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c2-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "capo",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "casa",
+                "pos": 1350,
+                "palabra": "bienes",
+                "tam": 0.9
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "tampoco",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "SEGÚN LOS ARCHIVOS",
+              "palabra": "Según"
+            }
+          }
+        },
+        "c2-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "SU VIDA",
+              "dibujo": "carro",
+              "t": "A lo grande",
+              "color": "rojo",
+              "palabra": "grande"
+            },
+            "der": {
+              "titulo": "EN EL PAPEL",
+              "dibujo": "documento",
+              "t": "Casi no existe",
+              "color": "verde",
+              "palabra": "existe",
+              "marca": "equis"
+            }
+          }
+        },
+        "c2-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "codicia",
+            "t": "Para él, una invitación",
+            "palabra": "invitación"
+          }
+        },
+        "c2-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "libreta"
+              },
+              {
+                "q": "edificio",
+                "pos": 1350,
+                "palabra": "Unidad"
+              }
+            ],
+            "rotulo": {
+              "t": "UNIDAD DE INTELIGENCIA",
+              "palabra": "Inteligencia"
+            }
+          }
+        },
+        "c2-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "agente",
+            "cara": "habla",
+            "t": "IRS: el servicio de impuestos",
+            "palabra": "IRS"
+          }
+        },
+        "c2-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "fajos",
+                "pos": 1000,
+                "palabra": "dinero",
+                "tam": 0.9
+              },
+              {
+                "q": "documento",
+                "pos": 1500,
+                "palabra": "papeles",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "SEGUIR EL DINERO",
+              "palabra": "seguir"
+            }
+          }
+        },
+        "c2-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "neutral",
+                "brazos": "lleva",
+                "lleva": "documento"
+              },
+              {
+                "q": "placa",
+                "pos": 1350,
+                "palabra": "Wilson",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "FRANK WILSON, DEL IRS",
+              "palabra": "Frank"
+            }
+          }
+        },
+        "c2-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Según el IRS:",
+            "valor": "3",
+            "unidad": "años de investigación",
+            "palabra": "tres",
+            "dibujo": "lupa",
+            "hace": "late"
+          }
+        },
+        "c2-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "facturas",
+                "pos": 1000,
+                "palabra": "recibos",
+                "tam": 0.9
+              },
+              {
+                "q": "libreta",
+                "pos": 1500,
+                "palabra": "registros",
+                "tam": 0.9
+              }
+            ]
+          }
+        },
+        "c2-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Resumen del juicio",
+            "renglones": [
+              [
+                "Analizó",
+                "el patrimonio"
+              ],
+              [
+                "Y también",
+                "los gastos de Capone"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "patrimonio"
+              },
+              {
+                "palabra": "gastos"
+              }
+            ],
+            "cara": "listo"
+          }
+        },
+        "c2-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "libreta"
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "hoja",
+                "entra": "cae"
+              }
+            ],
+            "globo": {
+              "t": "Hoja nueva",
+              "de": 0,
+              "palabra": "abre"
+            }
+          }
+        },
+        "c2-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "Capone",
+            "renglones": [
+              [
+                "Ingresos declarados",
+                "0",
+                "rojo"
+              ],
+              [
+                "Gastos conocidos",
+                "muchos"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "declarados"
+              },
+              {
+                "palabra": "Gastos"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c2-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LA VECINA",
+              "dibujo": "casa",
+              "t": "Ejemplo inventado",
+              "color": "verde",
+              "palabra": "vecina"
+            },
+            "der": {
+              "titulo": "CAPONE",
+              "dibujo": "facturas",
+              "t": "La misma resta",
+              "color": "rojo",
+              "palabra": "cliente"
+            }
+          }
+        },
+        "c2-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "Pruebas",
+            "renglones": [
+              [
+                "Pruebas",
+                "con firma"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "pruebas"
+              }
+            ],
+            "firma": {
+              "palabra": "firma"
+            },
+            "cara": "habla"
+          }
+        },
+        "c2-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "cajas",
+                "pos": 1350,
+                "palabra": "papeles",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "A BUSCAR PAPELES",
+              "palabra": "buscar"
+            }
+          }
+        }
+      },
+      "tarjeta": "c2-tarjeta"
     },
     {
       "id": "c3",
@@ -446,59 +2317,794 @@
       "frases": [
         {
           "id": "f33",
-          "texto": "¿Qué encontraron? Por un lado, recibos de efectivo de un negocio de juego, según los Archivos Nacionales."
+          "escena": "c3-e01",
+          "texto": "¿Qué encontraron? Por un lado, recibos de efectivo de un negocio de juego, según los Archivos Nacionales.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c3-e02"
+            }
+          ]
         },
         {
           "id": "f34",
-          "texto": "Por otro, libros de cuentas de salones de juego de Cicero, un suburbio de Chicago, que mostraban ganancias importantes."
+          "escena": "c3-e03",
+          "texto": "Por otro, libros de cuentas de salones de juego de Cicero, un suburbio de Chicago, que mostraban ganancias importantes.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c3-e04"
+            }
+          ]
         },
         {
           "id": "f35",
-          "texto": "Unir esas ganancias con Capone era la parte difícil, y la defensa lo discutió en el juicio."
+          "escena": "c3-e05",
+          "texto": "Unir esas ganancias con Capone era la parte difícil, y la defensa lo discutió en el juicio.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c3-e06"
+            }
+          ]
         },
         {
           "id": "f36",
+          "escena": "c3-e07",
           "texto": "La defensa dijo, según un resumen del juicio, que Capone había tenido pérdidas de juego."
         },
         {
           "id": "f37",
+          "escena": "c3-e08",
           "texto": "La fiscalía respondió que, para restar pérdidas, primero hay que haber tenido ganancias."
         },
         {
           "id": "f38",
-          "texto": "Por eso la otra mitad de la cuenta fue tan importante: los gastos. Y los gastos sí tenían recibo."
+          "escena": "c3-e09",
+          "texto": "Por eso la otra mitad de la cuenta fue tan importante: los gastos. Y los gastos sí tenían recibo.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c3-e10"
+            }
+          ]
         },
         {
           "id": "f39",
-          "texto": "Sastres, joyeros y corredores declararon como testigos. Hablaron de trajes hechos a la medida, de carros con chofer y de cuentas de teléfono."
+          "escena": "c3-e11",
+          "texto": "Sastres, joyeros y corredores declararon como testigos. Hablaron de trajes hechos a la medida, de carros con chofer y de cuentas de teléfono.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c3-e12"
+            },
+            {
+              "palabra": 15,
+              "escena": "c3-e13"
+            }
+          ]
         },
         {
           "id": "f40",
-          "texto": "También apareció una casa en Palm Island, en Miami, con muelle, cobertizo para botes y un garaje de sobra."
+          "escena": "c3-e14",
+          "texto": "También apareció una casa en Palm Island, en Miami, con muelle, cobertizo para botes y un garaje de sobra.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c3-e15"
+            }
+          ]
         },
         {
           "id": "f41",
-          "texto": "Cada recibo, solo, era una pieza pequeña. Puestos en fila, dibujaban el gasto de un hombre rico."
+          "escena": "c3-e16",
+          "texto": "Cada recibo, solo, era una pieza pequeña. Puestos en fila, dibujaban el gasto de un hombre rico.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c3-e17"
+            }
+          ]
         },
         {
           "id": "f42",
-          "texto": "Y al otro lado de la hoja estaba lo declarado. No era poco. Era cero."
+          "escena": "c3-e18",
+          "texto": "Y al otro lado de la hoja estaba lo declarado. No era poco. Era cero.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c3-e19"
+            }
+          ]
         },
         {
           "id": "f43",
-          "texto": "La acusación calculó que Capone había ganado más de un millón de dólares entre mil novecientos veinticuatro y mil novecientos veintinueve."
+          "escena": "c3-e20",
+          "texto": "La acusación calculó que Capone había ganado más de un millón de dólares entre mil novecientos veinticuatro y mil novecientos veintinueve.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c3-e21"
+            }
+          ]
         },
         {
           "id": "f44",
-          "texto": "Y que debía más de doscientos mil dólares en impuestos que nunca llegaron al fisco."
+          "escena": "c3-e23",
+          "texto": "Y que debía más de doscientos mil dólares en impuestos que nunca llegaron al fisco.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c3-e24"
+            }
+          ]
         },
         {
           "id": "f45",
-          "texto": "Ahora el Inspector tiene su cuenta armada. Falta saber si un juez la aceptará, porque había una duda legal enorme."
+          "escena": "c3-e25",
+          "texto": "Ahora el Inspector tiene su cuenta armada. Falta saber si un juez la aceptará, porque había una duda legal enorme.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c3-e26"
+            },
+            {
+              "palabra": 14,
+              "escena": "c3-e27"
+            }
+          ]
         }
       ],
-      "escenas": {},
-      "tarjeta": false
+      "escenas": {
+        "c3-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 3",
+            "t": "Los recibos de Chicago",
+            "dibujo": "facturas"
+          }
+        },
+        "c3-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "recibo",
+                "pos": 1350,
+                "palabra": "recibos",
+                "tam": 1.1
+              }
+            ],
+            "rotulo": {
+              "t": "¿QUÉ ENCONTRARON?",
+              "palabra": "encontraron"
+            }
+          }
+        },
+        "c3-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "recibo",
+            "titulo": "Recibo en efectivo",
+            "renglones": [
+              [
+                "Negocio",
+                "de juego"
+              ],
+              [
+                "Fuente",
+                "Archivos Nacionales"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "juego"
+              },
+              {
+                "palabra": "Archivos"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c3-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "libreta",
+                "pos": 520,
+                "tam": 1.2,
+                "hace": "late"
+              },
+              {
+                "q": "ruleta",
+                "pos": 1350,
+                "palabra": "salones",
+                "tam": 0.9
+              },
+              {
+                "q": "ficha",
+                "pos": 960,
+                "palabra": "juego",
+                "tam": 0.7
+              }
+            ],
+            "rotulo": {
+              "t": "LIBROS DE CUENTAS",
+              "palabra": "libros"
+            }
+          }
+        },
+        "c3-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "titulo": "CICERO Y CHICAGO",
+            "centro": [
+              -87.7,
+              41.85
+            ],
+            "ancho": 3,
+            "puntos": [
+              {
+                "t": "Chicago",
+                "lugar": [
+                  -87.63,
+                  41.88
+                ],
+                "lado": "arriba",
+                "palabra": "Chicago"
+              },
+              {
+                "t": "Cicero",
+                "lugar": [
+                  -87.75,
+                  41.845
+                ],
+                "lado": "abajo",
+                "palabra": "Cicero"
+              }
+            ]
+          }
+        },
+        "c3-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "fajos",
+                "pos": 420,
+                "palabra": "ganancias",
+                "tam": 0.9
+              },
+              {
+                "q": "capo",
+                "pos": 1500,
+                "palabra": "Capone",
+                "cara": "neutral"
+              },
+              {
+                "q": "pregunta",
+                "pos": 960,
+                "palabra": "difícil",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "UNIRLAS ERA DIFÍCIL",
+              "palabra": "parte"
+            }
+          }
+        },
+        "c3-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "abogado",
+                "pos": 430,
+                "cara": "habla",
+                "brazos": "abre"
+              }
+            ],
+            "rotulo": {
+              "t": "LA DEFENSA LO DISCUTIÓ",
+              "palabra": "defensa",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c3-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LA DEFENSA DIJO",
+              "dibujo": "grafica_baja",
+              "t": "Pérdidas de juego",
+              "color": "rojo",
+              "palabra": "pérdidas"
+            },
+            "der": {
+              "titulo": "SEGÚN EL JUICIO",
+              "dibujo": "documento",
+              "t": "Un resumen del juicio",
+              "color": "verde",
+              "palabra": "resumen"
+            }
+          }
+        },
+        "c3-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "fiscal",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "calculadora",
+                "pos": 1000,
+                "palabra": "restar",
+                "tam": 0.8
+              },
+              {
+                "q": "fajos",
+                "pos": 1500,
+                "palabra": "ganancias",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "PRIMERO, GANANCIAS",
+              "palabra": "primero"
+            }
+          }
+        },
+        "c3-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "balanza",
+                "pos": 1350,
+                "palabra": "mitad"
+              }
+            ],
+            "rotulo": {
+              "t": "LA OTRA MITAD",
+              "palabra": "otra"
+            }
+          }
+        },
+        "c3-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "facturas",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "chulo",
+                "pos": 1350,
+                "palabra": "sí"
+              }
+            ],
+            "rotulo": {
+              "t": "GASTOS CON RECIBO",
+              "palabra": "recibo"
+            }
+          }
+        },
+        "c3-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "tendero",
+                "pos": 480,
+                "cara": "habla"
+              },
+              {
+                "q": "vendedora",
+                "pos": 960,
+                "palabra": "joyeros",
+                "cara": "habla"
+              },
+              {
+                "q": "empleado",
+                "pos": 1440,
+                "palabra": "corredores",
+                "cara": "habla"
+              }
+            ],
+            "rotulo": {
+              "t": "TESTIGOS",
+              "palabra": "testigos"
+            }
+          }
+        },
+        "c3-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "abrigo",
+            "n": 12,
+            "desde": 3,
+            "rotulo": {
+              "t": "TRAJES A LA MEDIDA",
+              "palabra": "medida"
+            }
+          }
+        },
+        "c3-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "carro",
+                "pos": 480,
+                "tam": 1.1
+              },
+              {
+                "q": "telefono",
+                "pos": 1350,
+                "palabra": "teléfono",
+                "tam": 0.9
+              },
+              {
+                "q": "recibo",
+                "pos": 960,
+                "palabra": "cuentas",
+                "tam": 0.8
+              }
+            ],
+            "rotulo": {
+              "t": "CARROS CON CHOFER",
+              "palabra": "chofer"
+            }
+          }
+        },
+        "c3-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "titulo": "MIAMI",
+            "centro": [
+              -80.5,
+              27
+            ],
+            "ancho": 14,
+            "puntos": [
+              {
+                "t": "Palm Island, Miami",
+                "lugar": [
+                  -80.15,
+                  25.78
+                ],
+                "lado": "izq",
+                "palabra": "Palm",
+                "dibujo": "casa"
+              }
+            ]
+          }
+        },
+        "c3-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "puerto",
+            "cosas": [
+              {
+                "q": "casa",
+                "pos": 480,
+                "tam": 1.1
+              },
+              {
+                "q": "barco",
+                "pos": 1400,
+                "palabra": "botes",
+                "tam": 0.9
+              },
+              {
+                "q": "carro",
+                "pos": 960,
+                "palabra": "garaje",
+                "tam": 0.7
+              }
+            ],
+            "rotulo": {
+              "t": "UNA CASA CON MUELLE",
+              "palabra": "muelle"
+            }
+          }
+        },
+        "c3-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "recibo",
+                "pos": 960,
+                "tam": 1.5,
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "UNA PIEZA PEQUEÑA",
+              "palabra": "pieza"
+            }
+          }
+        },
+        "c3-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "recibo",
+            "n": 40,
+            "desde": 2,
+            "rotulo": {
+              "t": "EL GASTO DE UN RICO",
+              "palabra": "rico"
+            }
+          }
+        },
+        "c3-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "titulo": "Capone",
+            "renglones": [
+              [
+                "Lo gastado",
+                "mucho"
+              ],
+              [
+                "Lo declarado",
+                "0",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "seg": 0.2
+              },
+              {
+                "palabra": "declarado"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c3-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "documento",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "equis",
+                "pos": 520,
+                "palabra": "cero",
+                "tam": 0.9
+              },
+              {
+                "q": "inspector",
+                "pos": 1350,
+                "cara": "sospecha",
+                "seg": 0.3
+              }
+            ],
+            "rotulo": {
+              "t": "LO DECLARADO: CERO",
+              "palabra": "poco"
+            }
+          }
+        },
+        "c3-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "La acusación calculó más de",
+            "valor": "1.000.000",
+            "unidad": "dólares ganados",
+            "nota": "según la acusación",
+            "palabra": "millón",
+            "dibujo": "fajos",
+            "hace": "late"
+          }
+        },
+        "c3-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "linea",
+            "titulo": "El periodo calculado",
+            "puntos": [
+              {
+                "fecha": "1924",
+                "t": "Desde",
+                "palabra": "veinticuatro"
+              },
+              {
+                "fecha": "1929",
+                "t": "Hasta",
+                "palabra": "veintinueve"
+              }
+            ]
+          }
+        },
+        "c3-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "antes": "Debía más de",
+            "valor": "200.000",
+            "unidad": "dólares en impuestos",
+            "nota": "según la acusación",
+            "palabra": "doscientos",
+            "dibujo": "balanza",
+            "hace": "tiembla"
+          }
+        },
+        "c3-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "fajos",
+                "pos": 520,
+                "tam": 1.1
+              },
+              {
+                "q": "edificio",
+                "pos": 1350
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "palabra": "nunca",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "NUNCA LLEGARON",
+              "palabra": "llegaron"
+            }
+          }
+        },
+        "c3-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "libreta"
+              },
+              {
+                "q": "calculadora",
+                "pos": 1350,
+                "palabra": "cuenta",
+                "tam": 0.9
+              }
+            ],
+            "rotulo": {
+              "t": "CUENTA ARMADA",
+              "palabra": "armada"
+            }
+          }
+        },
+        "c3-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "balanza",
+                "pos": 430,
+                "y": 520,
+                "palabra": "juez",
+                "tam": 0.6
+              }
+            ],
+            "rotulo": {
+              "t": "¿LA ACEPTARÁ UN JUEZ?",
+              "palabra": "saber",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c3-e27": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "ley",
+                "pos": 520,
+                "palabra": "legal",
+                "tam": 1.1
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "palabra": "duda",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "UNA DUDA LEGAL ENORME",
+              "palabra": "enorme"
+            }
+          }
+        }
+      },
+      "tarjeta": "c3-tarjeta"
     },
     {
       "id": "c4",
@@ -506,49 +3112,619 @@
       "frases": [
         {
           "id": "f46",
-          "texto": "La duda era esta: si la plata viene de un negocio prohibido, ¿se pueden cobrar impuestos sobre ella?"
+          "escena": "c4-e01",
+          "texto": "La duda era esta: si la plata viene de un negocio prohibido, ¿se pueden cobrar impuestos sobre ella?",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c4-e02"
+            }
+          ]
         },
         {
           "id": "f47",
+          "escena": "c4-e03",
           "texto": "¿Mito o realidad? El dinero que viene de un negocio ilegal no paga impuestos.",
           "interaccion": "mito-realidad",
           "pausa_despues": 2.5
         },
         {
           "id": "f48",
-          "texto": "Mito. En mil novecientos veintisiete, cuatro años antes del juicio, la Corte Suprema dijo que las ganancias del licor ilegal sí están sujetas al impuesto sobre la renta."
+          "escena": "c4-e04",
+          "texto": "Mito. En mil novecientos veintisiete, cuatro años antes del juicio, la Corte Suprema dijo que las ganancias del licor ilegal sí están sujetas al impuesto sobre la renta.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c4-e05"
+            },
+            {
+              "palabra": 10,
+              "escena": "c4-e06"
+            },
+            {
+              "palabra": 17,
+              "escena": "c4-e07"
+            }
+          ]
         },
         {
           "id": "f49",
-          "texto": "El caso era de otro vendedor de licor, que alegaba que declarar su ingreso era confesar un delito."
+          "escena": "c4-e08",
+          "texto": "El caso era de otro vendedor de licor, que alegaba que declarar su ingreso era confesar un delito.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c4-e09"
+            }
+          ]
         },
         {
           "id": "f50",
-          "texto": "La Corte, con el juez Holmes, respondió que por eso no podía negarse a presentar cualquier declaración."
+          "escena": "c4-e10",
+          "texto": "La Corte, con el juez Holmes, respondió que por eso no podía negarse a presentar cualquier declaración.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c4-e11"
+            }
+          ]
         },
         {
           "id": "f51",
-          "texto": "Ese fallo decía algo incómodo para cualquiera que viviera del licor: la ley que lo prohibía y la ley del impuesto podían aplicarse a la vez."
+          "escena": "c4-e12",
+          "texto": "Ese fallo decía algo incómodo para cualquiera que viviera del licor: la ley que lo prohibía y la ley del impuesto podían aplicarse a la vez.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c4-e13"
+            }
+          ]
         },
         {
           "id": "f52",
+          "escena": "c4-e14",
           "texto": "Traducción para el cuaderno: de dónde venga la plata no borra la cuenta."
         },
         {
           "id": "f53",
-          "texto": "Piensa en lo que eso significa: para el fisco, la plata es plata, venga de una tienda o de una bodega clandestina."
+          "escena": "c4-e15",
+          "texto": "Piensa en lo que eso significa: para el fisco, la plata es plata, venga de una tienda o de una bodega clandestina.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c4-e16"
+            }
+          ]
         },
         {
           "id": "f54",
-          "texto": "Esa decisión le abrió una puerta al fisco: podía perseguir los impuestos sin tener que probar el resto de los delitos."
+          "escena": "c4-e17",
+          "texto": "Esa decisión le abrió una puerta al fisco: podía perseguir los impuestos sin tener que probar el resto de los delitos.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c4-e18"
+            }
+          ]
         },
         {
           "id": "f55",
-          "texto": "Con esa puerta abierta, la cuenta del Inspector ya tenía permiso para presentarse en un tribunal."
+          "escena": "c4-e19",
+          "texto": "Con esa puerta abierta, la cuenta del Inspector ya tenía permiso para presentarse en un tribunal.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c4-e20"
+            }
+          ]
         }
       ],
-      "escenas": {},
-      "tarjeta": false
+      "escenas": {
+        "c4-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 4",
+            "t": "El dinero que sí paga",
+            "dibujo": "recibo"
+          }
+        },
+        "c4-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "noche",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 420,
+                "cara": "sospecha",
+                "brazos": "piensa"
+              },
+              {
+                "q": "fajos",
+                "pos": 960,
+                "tam": 0.9,
+                "palabra": "plata"
+              },
+              {
+                "q": "bodega",
+                "pos": 1500,
+                "palabra": "negocio"
+              }
+            ],
+            "rotulo": {
+              "t": "NEGOCIO PROHIBIDO",
+              "palabra": "prohibido"
+            }
+          }
+        },
+        "c4-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "¿Impuestos?",
+            "renglones": [
+              [
+                "Negocio prohibido",
+                "Plata"
+              ],
+              [
+                "Impuestos",
+                "¿Se cobran?",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "seg": 0.2
+              },
+              {
+                "palabra": "impuestos"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c4-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "¿Mito o realidad?",
+            "t": "Dinero ilegal: ¿no paga impuestos?",
+            "opciones": [
+              {
+                "t": "Mito"
+              },
+              {
+                "t": "Realidad"
+              }
+            ],
+            "correcta": 0,
+            "respuesta": {
+              "seg": 6.66
+            },
+            "cuenta": true,
+            "cara": "listo",
+            "dibujo": "recibo"
+          }
+        },
+        "c4-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "calendario",
+                "pos": 1350,
+                "palabra": "veintisiete"
+              }
+            ],
+            "rotulo": {
+              "t": "MITO: AÑO 1927",
+              "palabra": "mil"
+            }
+          }
+        },
+        "c4-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "linea",
+            "titulo": "CUATRO AÑOS ANTES",
+            "puntos": [
+              {
+                "fecha": "1927",
+                "t": "La Corte Suprema decide",
+                "dibujo": "ley",
+                "palabra": "cuatro"
+              },
+              {
+                "fecha": "1931",
+                "t": "El juicio de Capone",
+                "dibujo": "martillo",
+                "palabra": "juicio"
+              }
+            ]
+          }
+        },
+        "c4-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "martillo",
+                "pos": 1520,
+                "tam": 0.9,
+                "palabra": "Corte",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "CORTE SUPREMA",
+              "palabra": "Suprema",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c4-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "Renta",
+            "renglones": [
+              [
+                "Licor ilegal",
+                "Ganancias"
+              ],
+              [
+                "Impuesto sobre la renta",
+                "Sí paga",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "ilegal"
+              },
+              {
+                "palabra": "impuesto"
+              }
+            ],
+            "quien": false
+          }
+        },
+        "c4-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "cajas",
+                "pos": 1350,
+                "palabra": "licor"
+              }
+            ],
+            "rotulo": {
+              "t": "OTRO VENDEDOR",
+              "palabra": "otro"
+            }
+          }
+        },
+        "c4-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "senor",
+            "cara": "neutral",
+            "caras": [
+              {
+                "cara": "miedo",
+                "palabra": "confesar"
+              }
+            ],
+            "t": "Declarar es confesar un delito",
+            "palabra": "declarar"
+          }
+        },
+        "c4-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "ley",
+                "pos": 1520,
+                "tam": 0.9,
+                "palabra": "Corte"
+              },
+              {
+                "q": "martillo",
+                "pos": 430,
+                "tam": 0.7,
+                "seg": 0.6
+              }
+            ],
+            "rotulo": {
+              "t": "JUEZ HOLMES",
+              "palabra": "Holmes",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c4-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "Respuesta",
+            "renglones": [
+              [
+                "Negarse a declarar",
+                "No se puede",
+                "rojo"
+              ],
+              [
+                "Presentar la declaración",
+                "Sí"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "negarse"
+              },
+              {
+                "palabra": "presentar"
+              }
+            ],
+            "quien": false
+          }
+        },
+        "c4-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "miedo",
+                "brazos": "susto"
+              },
+              {
+                "q": "cajas",
+                "pos": 1400,
+                "palabra": "licor"
+              }
+            ],
+            "globo": {
+              "t": "Algo incómodo",
+              "de": 0,
+              "palabra": "incómodo"
+            }
+          }
+        },
+        "c4-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LEY DEL LICOR",
+              "dibujo": "ley",
+              "t": "Prohibía el licor",
+              "color": "rojo",
+              "palabra": "prohibía"
+            },
+            "der": {
+              "titulo": "LEY IMPUESTO",
+              "dibujo": "documento",
+              "t": "Cobra el impuesto",
+              "color": "verde",
+              "palabra": "impuesto"
+            }
+          }
+        },
+        "c4-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "Traducción del cuaderno",
+            "pasos": [
+              {
+                "dibujo": "fajos",
+                "t": "De dónde venga",
+                "palabra": "dónde"
+              },
+              {
+                "dibujo": "libreta",
+                "t": "No borra la cuenta",
+                "palabra": "borra"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c4-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "piensa"
+              },
+              {
+                "q": "edificio",
+                "pos": 1350,
+                "tam": 0.9,
+                "palabra": "fisco"
+              }
+            ],
+            "rotulo": {
+              "t": "PLATA ES PLATA",
+              "palabra": "plata"
+            }
+          }
+        },
+        "c4-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "UNA TIENDA",
+              "dibujo": "tienda",
+              "t": "La plata cuenta igual",
+              "color": "verde",
+              "palabra": "tienda"
+            },
+            "der": {
+              "titulo": "UNA BODEGA",
+              "dibujo": "bodega",
+              "t": "La plata cuenta igual",
+              "color": "verde",
+              "palabra": "bodega"
+            }
+          }
+        },
+        "c4-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "agente",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "normal"
+              },
+              {
+                "q": "llave",
+                "pos": 1350,
+                "tam": 1.1,
+                "palabra": "abrió",
+                "entra": "cae"
+              }
+            ],
+            "rotulo": {
+              "t": "UNA PUERTA ABIERTA",
+              "palabra": "puerta"
+            }
+          }
+        },
+        "c4-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "LA PUERTA DEL FISCO",
+            "pasos": [
+              {
+                "dibujo": "lupa",
+                "t": "Los impuestos",
+                "palabra": "podía"
+              },
+              {
+                "dibujo": "equis",
+                "t": "Sin probar más",
+                "palabra": "sin"
+              }
+            ]
+          }
+        },
+        "c4-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "entra": "izq",
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "libreta"
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "permiso"
+              }
+            ],
+            "globo": {
+              "t": "Ya tengo permiso",
+              "de": 0,
+              "palabra": "tenía"
+            }
+          }
+        },
+        "c4-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "inspector",
+                "pos": 430,
+                "cara": "listo",
+                "seg": 0.3
+              },
+              {
+                "q": "ley",
+                "pos": 1520,
+                "tam": 0.9,
+                "palabra": "presentarse"
+              }
+            ],
+            "rotulo": {
+              "t": "AL TRIBUNAL",
+              "palabra": "tribunal",
+              "pos": "abajo"
+            }
+          }
+        }
+      },
+      "tarjeta": "c4-tarjeta"
     },
     {
       "id": "c5",
@@ -556,73 +3732,997 @@
       "frases": [
         {
           "id": "f56",
-          "texto": "Octubre de mil novecientos treinta y uno. El juicio empieza en Chicago, con una larga lista de testigos del fisco."
+          "escena": "c5-e01",
+          "texto": "Octubre de mil novecientos treinta y uno. El juicio empieza en Chicago, con una larga lista de testigos del fisco.",
+          "cortes": [
+            {
+              "palabra": 7,
+              "escena": "c5-e02"
+            },
+            {
+              "palabra": 13,
+              "escena": "c5-e03"
+            }
+          ]
         },
         {
           "id": "f57",
-          "texto": "Según los Archivos Nacionales, cuando fracasó un acuerdo con la fiscalía, Capone intentó sobornar al jurado."
+          "escena": "c5-e04",
+          "texto": "Según los Archivos Nacionales, cuando fracasó un acuerdo con la fiscalía, Capone intentó sobornar al jurado.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c5-e05"
+            }
+          ]
         },
         {
           "id": "f58",
+          "escena": "c5-e06",
           "texto": "El juez respondió cambiando el grupo de jurados antes de que empezara el juicio."
         },
         {
           "id": "f59",
-          "texto": "Declararon contadores, sastres y joyeros. Cada uno sumaba un renglón a la cuenta."
+          "escena": "c5-e07",
+          "texto": "Declararon contadores, sastres y joyeros. Cada uno sumaba un renglón a la cuenta.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c5-e08"
+            }
+          ]
         },
         {
           "id": "f60",
-          "texto": "Después de horas de deliberación, el jurado lo declaró culpable de cinco cargos de evasión de impuestos."
+          "escena": "c5-e09",
+          "texto": "Después de horas de deliberación, el jurado lo declaró culpable de cinco cargos de evasión de impuestos.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c5-e10"
+            }
+          ]
         },
         {
           "id": "f61",
-          "texto": "Fue el diecisiete o el dieciocho de octubre, según la fuente. Lo seguro es que fue en octubre de mil novecientos treinta y uno."
+          "escena": "c5-e11",
+          "texto": "Fue el diecisiete o el dieciocho de octubre, según la fuente. Lo seguro es que fue en octubre de mil novecientos treinta y uno.",
+          "cortes": [
+            {
+              "palabra": 11,
+              "escena": "c5-e12"
+            }
+          ]
         },
         {
           "id": "f62",
+          "escena": "c5-e13",
           "texto": "Y ahora la cifra. ¿Cuántos años de cárcel le dio el juez: más o menos de diez?",
           "interaccion": "revela-cifra",
           "pausa_despues": 2.5
         },
         {
           "id": "f63",
-          "texto": "Once años de cárcel federal y una multa de cincuenta mil dólares."
+          "escena": "c5-e14",
+          "texto": "Once años de cárcel federal y una multa de cincuenta mil dólares.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c5-e15"
+            }
+          ]
         },
         {
           "id": "f64",
-          "texto": "Ahí cae el sello grande del Inspector: no cuadra. Quien nunca declaró y gastaba a manos llenas cayó por la cuenta, no por el licor."
+          "escena": "c5-e16",
+          "texto": "Ahí cae el sello grande del Inspector: no cuadra. Quien nunca declaró y gastaba a manos llenas cayó por la cuenta, no por el licor.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c5-e17"
+            },
+            {
+              "palabra": 17,
+              "escena": "c5-e18"
+            }
+          ]
         },
         {
           "id": "f65",
-          "texto": "Según el mismo resumen, un abogado de la defensa dijo que lo único probado era que Capone era un derrochador."
+          "escena": "c5-e19",
+          "texto": "Según el mismo resumen, un abogado de la defensa dijo que lo único probado era que Capone era un derrochador.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c5-e20"
+            }
+          ]
         },
         {
           "id": "f66",
-          "texto": "Y derrochar sin declarar es exactamente lo que el Inspector llama una cuenta que no da."
+          "escena": "c5-e21",
+          "texto": "Y derrochar sin declarar es exactamente lo que el Inspector llama una cuenta que no da.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c5-e22"
+            }
+          ]
         },
         {
           "id": "f67",
-          "texto": "Al dictar la pena, el juez dijo que era hora de que alguien le enseñara al acusado que no se puede negociar con un tribunal federal."
+          "escena": "c5-e23",
+          "texto": "Al dictar la pena, el juez dijo que era hora de que alguien le enseñara al acusado que no se puede negociar con un tribunal federal.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c5-e24"
+            },
+            {
+              "palabra": 17,
+              "escena": "c5-e25"
+            }
+          ]
         },
         {
           "id": "f68",
-          "texto": "Los registros del negocio de juego y los gastos pesaron en la condena. Del resto de lo que se decía de él, no hubo condena."
+          "escena": "c5-e26",
+          "texto": "Los registros del negocio de juego y los gastos pesaron en la condena. Del resto de lo que se decía de él, no hubo condena.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c5-e27"
+            }
+          ]
         },
         {
           "id": "f69",
-          "texto": "Cumplió unos siete años y medio, parte de ellos en Alcatraz, y quedó libre en mil novecientos treinta y nueve."
+          "escena": "c5-e28",
+          "texto": "Cumplió unos siete años y medio, parte de ellos en Alcatraz, y quedó libre en mil novecientos treinta y nueve.",
+          "cortes": [
+            {
+              "palabra": 6,
+              "escena": "c5-e29"
+            },
+            {
+              "palabra": 11,
+              "escena": "c5-e30"
+            }
+          ]
         },
         {
           "id": "f70",
+          "escena": "c5-e31",
           "texto": "También tuvo que pagar los impuestos atrasados con sus intereses."
         },
         {
           "id": "f71",
-          "texto": "Así responde el cuaderno a la pregunta del principio: no se probó de dónde venía cada moneda; se mostró que gastaba mucho más de lo que declaraba, que era nada."
+          "escena": "c5-e32",
+          "texto": "Así responde el cuaderno a la pregunta del principio: no se probó de dónde venía cada moneda; se mostró que gastaba mucho más de lo que declaraba, que era nada.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c5-e33"
+            },
+            {
+              "palabra": 17,
+              "escena": "c5-e34"
+            }
+          ]
         }
       ],
-      "escenas": {},
-      "tarjeta": false
+      "escenas": {
+        "c5-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 5",
+            "t": "Lo que no cuadró",
+            "dibujo": "documento"
+          }
+        },
+        "c5-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "calendario",
+            "titulo": "Octubre",
+            "globo": {
+              "t": "Año 1931",
+              "palabra": "treinta"
+            },
+            "cara": "habla"
+          }
+        },
+        "c5-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "titulo": "EL JUICIO",
+            "centro": [
+              -95,
+              39
+            ],
+            "ancho": 55,
+            "puntos": [
+              {
+                "t": "Chicago",
+                "lugar": [
+                  -87.63,
+                  41.88
+                ],
+                "lado": "der",
+                "palabra": "Chicago"
+              }
+            ]
+          }
+        },
+        "c5-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "persona",
+            "n": 14,
+            "desde": 3,
+            "rotulo": {
+              "t": "TESTIGOS DEL FISCO",
+              "palabra": "testigos"
+            }
+          }
+        },
+        "c5-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Archivos Nacionales",
+            "renglones": [
+              [
+                "Fuente",
+                "Archivos Nacionales"
+              ],
+              [
+                "Acuerdo con la fiscalía",
+                "Fracasó",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "Archivos"
+              },
+              {
+                "palabra": "fracasó"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c5-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "capo",
+                "pos": 430,
+                "cara": "codicia"
+              },
+              {
+                "q": "gente",
+                "pos": 1520,
+                "palabra": "jurado"
+              }
+            ],
+            "rotulo": {
+              "t": "SEGÚN ARCHIVOS NACIONALES",
+              "palabra": "intentó",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c5-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "GRUPO ORIGINAL",
+              "dibujo": "gente",
+              "t": "Los primeros jurados",
+              "color": "rojo",
+              "palabra": "cambiando",
+              "marca": "equis"
+            },
+            "der": {
+              "titulo": "GRUPO NUEVO",
+              "dibujo": "gente",
+              "t": "Otros jurados",
+              "color": "verde",
+              "palabra": "antes",
+              "marca": "chulo"
+            }
+          }
+        },
+        "c5-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "contador",
+                "pos": 380,
+                "cara": "habla"
+              },
+              {
+                "q": "tendero",
+                "pos": 900,
+                "palabra": "sastres",
+                "lleva": "abrigo",
+                "brazos": "lleva"
+              },
+              {
+                "q": "vendedora",
+                "pos": 1420,
+                "palabra": "joyeros",
+                "lleva": "anillo",
+                "brazos": "lleva"
+              }
+            ],
+            "rotulo": {
+              "t": "LOS TESTIGOS",
+              "palabra": "Declararon"
+            }
+          }
+        },
+        "c5-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "La cuenta",
+            "renglones": [
+              [
+                "Contador",
+                "Un renglón"
+              ],
+              [
+                "Sastre",
+                "Un renglón"
+              ],
+              [
+                "Joyero",
+                "Un renglón"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "Cada"
+              },
+              {
+                "palabra": "sumaba"
+              },
+              {
+                "palabra": "renglón"
+              }
+            ],
+            "quien": false
+          }
+        },
+        "c5-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "gente",
+                "pos": 1350
+              },
+              {
+                "q": "reloj",
+                "pos": 520,
+                "palabra": "horas",
+                "hace": "gira"
+              }
+            ],
+            "rotulo": {
+              "t": "HORAS DE DELIBERACIÓN",
+              "palabra": "deliberación"
+            }
+          }
+        },
+        "c5-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "expediente",
+            "titulo": "Veredicto",
+            "renglones": [
+              [
+                "Jurado",
+                "Culpable",
+                "rojo"
+              ],
+              [
+                "Evasión de impuestos",
+                "5 cargos"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "culpable"
+              },
+              {
+                "palabra": "cinco"
+              }
+            ],
+            "cara": "sospecha"
+          }
+        },
+        "c5-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "calendario",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "inspector",
+                "pos": 1350,
+                "seg": 0.4,
+                "cara": "habla",
+                "brazos": "senala_izq"
+              }
+            ],
+            "globo": {
+              "t": "Según la fuente",
+              "de": 1,
+              "palabra": "según"
+            },
+            "rotulo": {
+              "t": "17 O 18 DE OCTUBRE",
+              "palabra": "dieciocho"
+            }
+          }
+        },
+        "c5-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "senala_der"
+              },
+              {
+                "q": "calendario",
+                "pos": 1350,
+                "palabra": "octubre"
+              }
+            ],
+            "rotulo": {
+              "t": "SEGURO: OCTUBRE 1931",
+              "palabra": "seguro"
+            }
+          }
+        },
+        "c5-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "Adivina",
+            "t": "¿Cuántos años de cárcel le dio el juez?",
+            "opciones": [
+              {
+                "t": "Más de diez"
+              },
+              {
+                "t": "Menos de diez"
+              }
+            ],
+            "correcta": 0,
+            "respuesta": {
+              "seg": 7.33
+            },
+            "cuenta": true,
+            "cara": "listo",
+            "dibujo": "esposas"
+          }
+        },
+        "c5-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "valor": "11",
+            "unidad": "años de cárcel federal",
+            "palabra": "Once",
+            "dibujo": "esposas",
+            "hace": "tiembla"
+          }
+        },
+        "c5-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "fajos",
+                "pos": 520,
+                "tam": 1.2
+              },
+              {
+                "q": "capo",
+                "pos": 1350,
+                "cara": "triste",
+                "seg": 0.3
+              }
+            ],
+            "rotulo": {
+              "t": "MULTA: 50.000 DÓLARES",
+              "palabra": "multa",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c5-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "Gastos y declaración",
+            "renglones": [
+              [
+                "Gastos",
+                "Muchísimos"
+              ],
+              [
+                "Declarado",
+                "Nada",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "seg": 0.2
+              },
+              {
+                "palabra": "Inspector"
+              }
+            ],
+            "sello": {
+              "t": "NO CUADRA",
+              "palabra": "cuadra",
+              "tam": 1.6,
+              "y": 850
+            },
+            "cara": "sospecha"
+          }
+        },
+        "c5-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "capo",
+                "pos": 420,
+                "cara": "neutral"
+              },
+              {
+                "q": "abrigo",
+                "pos": 960,
+                "palabra": "gastaba"
+              },
+              {
+                "q": "anillo",
+                "pos": 1450,
+                "palabra": "manos"
+              }
+            ],
+            "rotulo": {
+              "t": "NUNCA DECLARÓ",
+              "palabra": "nunca"
+            }
+          }
+        },
+        "c5-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LA CUENTA",
+              "dibujo": "libreta",
+              "t": "Cayó por la cuenta",
+              "color": "verde",
+              "palabra": "cuenta",
+              "marca": "chulo"
+            },
+            "der": {
+              "titulo": "EL LICOR",
+              "dibujo": "cajas",
+              "t": "No fue por el licor",
+              "color": "rojo",
+              "palabra": "licor",
+              "marca": "equis"
+            }
+          }
+        },
+        "c5-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "resumen"
+              },
+              {
+                "q": "abogado",
+                "pos": 520,
+                "palabra": "abogado",
+                "cara": "habla"
+              }
+            ],
+            "rotulo": {
+              "t": "SEGÚN EL RESUMEN",
+              "palabra": "Según"
+            }
+          }
+        },
+        "c5-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "capo",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "abogado",
+                "pos": 1400,
+                "cara": "habla",
+                "brazos": "abre",
+                "seg": 0.3
+              }
+            ],
+            "globo": {
+              "t": "Solo un derrochador",
+              "de": 1,
+              "palabra": "derrochador"
+            }
+          }
+        },
+        "c5-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "Gastar sin declarar",
+            "renglones": [
+              [
+                "Gastar",
+                "Mucho"
+              ],
+              [
+                "Declarar",
+                "Nada",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "derrochar"
+              },
+              {
+                "palabra": "declarar"
+              }
+            ],
+            "quien": false
+          }
+        },
+        "c5-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "sospecha",
+            "caras": [
+              {
+                "cara": "enojo",
+                "palabra": "no"
+              }
+            ],
+            "t": "Una cuenta que no da",
+            "palabra": "cuenta"
+          }
+        },
+        "c5-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "juzgado",
+            "cosas": [
+              {
+                "q": "juez",
+                "pos": "estrado",
+                "cara": "neutral",
+                "tam": 1.35
+              },
+              {
+                "q": "capo",
+                "pos": 430,
+                "cara": "triste",
+                "seg": 0.3
+              },
+              {
+                "q": "martillo",
+                "pos": 1520,
+                "tam": 0.9,
+                "palabra": "pena",
+                "hace": "late"
+              }
+            ],
+            "rotulo": {
+              "t": "LA SENTENCIA",
+              "palabra": "dictar",
+              "pos": "abajo"
+            }
+          }
+        },
+        "c5-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "juez",
+            "cara": "neutral",
+            "caras": [
+              {
+                "cara": "enojo",
+                "palabra": "enseñara"
+              }
+            ],
+            "t": "Una lección para el acusado",
+            "palabra": "alguien"
+          }
+        },
+        "c5-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "Lo que dijo el juez",
+            "quien": "juez",
+            "cara": "habla",
+            "pasos": [
+              {
+                "dibujo": "equis",
+                "t": "No se negocia",
+                "palabra": "negociar"
+              },
+              {
+                "dibujo": "ley",
+                "t": "Tribunal federal",
+                "palabra": "tribunal"
+              }
+            ]
+          }
+        },
+        "c5-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "Registros del juicio",
+            "renglones": [
+              [
+                "Negocio de juego",
+                "Registros"
+              ],
+              [
+                "Gastos",
+                "Pesaron",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "juego"
+              },
+              {
+                "palabra": "gastos"
+              }
+            ],
+            "quien": false
+          }
+        },
+        "c5-e27": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "capo",
+                "pos": 520,
+                "cara": "neutral"
+              },
+              {
+                "q": "periodico",
+                "pos": 1200,
+                "palabra": "decía"
+              },
+              {
+                "q": "equis",
+                "pos": 1200,
+                "tam": 0.9,
+                "palabra": "hubo"
+              }
+            ],
+            "rotulo": {
+              "t": "SIN CONDENA DEL RESTO",
+              "palabra": "resto"
+            }
+          }
+        },
+        "c5-e28": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cifra",
+            "valor": "7,5",
+            "unidad": "años cumplidos",
+            "palabra": "siete",
+            "dibujo": "esposas",
+            "hace": "tiembla"
+          }
+        },
+        "c5-e29": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "titulo": "ALCATRAZ",
+            "centro": [
+              -120,
+              38
+            ],
+            "ancho": 14,
+            "puntos": [
+              {
+                "t": "Alcatraz",
+                "lugar": [
+                  -122.423,
+                  37.827
+                ],
+                "lado": "der",
+                "palabra": "Alcatraz"
+              }
+            ]
+          }
+        },
+        "c5-e30": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "linea",
+            "titulo": "1931 A 1939",
+            "puntos": [
+              {
+                "fecha": "1931",
+                "t": "Condenado",
+                "dibujo": "martillo",
+                "seg": 0.1
+              },
+              {
+                "fecha": "1939",
+                "t": "Queda libre",
+                "dibujo": "llave",
+                "palabra": "libre"
+              }
+            ]
+          }
+        },
+        "c5-e31": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "capo",
+                "pos": 520,
+                "cara": "triste"
+              },
+              {
+                "q": "facturas",
+                "pos": 1350,
+                "palabra": "impuestos"
+              }
+            ],
+            "vuelan": {
+              "q": "billete",
+              "de": 0,
+              "palabra": "intereses"
+            },
+            "rotulo": {
+              "t": "IMPUESTOS ATRASADOS",
+              "palabra": "atrasados"
+            }
+          }
+        },
+        "c5-e32": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "lleva",
+                "lleva": "libreta"
+              },
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "tam": 1.2,
+                "palabra": "pregunta"
+              }
+            ],
+            "rotulo": {
+              "t": "LA PREGUNTA DEL INICIO",
+              "palabra": "responde"
+            }
+          }
+        },
+        "c5-e33": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "muchos",
+            "dibujo": "moneda",
+            "n": 24,
+            "desde": 3,
+            "rotulo": {
+              "t": "¿DE DÓNDE VENÍA?",
+              "palabra": "dónde"
+            }
+          }
+        },
+        "c5-e34": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LO QUE GASTABA",
+              "dibujo": "facturas",
+              "t": "Mucho más",
+              "color": "rojo",
+              "palabra": "gastaba"
+            },
+            "der": {
+              "titulo": "LO DECLARADO",
+              "dibujo": "documento",
+              "t": "Nada",
+              "color": "verde",
+              "palabra": "declaraba"
+            }
+          }
+        }
+      },
+      "tarjeta": "c5-tarjeta"
     },
     {
       "id": "c6",
@@ -630,55 +4730,855 @@
       "frases": [
         {
           "id": "f72",
-          "texto": "Tres señales que dejó el caso, vistas desde afuera. No son consejos: son lo que el fisco miró."
+          "escena": "c6-e01",
+          "texto": "Tres señales que dejó el caso, vistas desde afuera. No son consejos: son lo que el fisco miró.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c6-e02"
+            }
+          ]
         },
         {
           "id": "f73",
-          "texto": "Y una aclaración del cuaderno: el caso no enseña a esquivar nada. Enseña que la diferencia entre lo gastado y lo declarado es una pregunta que alguien puede hacer."
+          "escena": "c6-e03",
+          "texto": "Y una aclaración del cuaderno: el caso no enseña a esquivar nada. Enseña que la diferencia entre lo gastado y lo declarado es una pregunta que alguien puede hacer.",
+          "cortes": [
+            {
+              "palabra": 12,
+              "escena": "c6-e04"
+            },
+            {
+              "palabra": 22,
+              "escena": "c6-e05"
+            }
+          ]
         },
         {
           "id": "f74",
-          "texto": "Primera: un gasto que no cabe en lo declarado. Trajes, casas, fiestas y un papel que dice casi nada."
+          "escena": "c6-e06",
+          "texto": "Primera: un gasto que no cabe en lo declarado. Trajes, casas, fiestas y un papel que dice casi nada.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c6-e07"
+            }
+          ]
         },
         {
           "id": "f75",
-          "texto": "Segunda: una diferencia sin explicación. La resta entre lo que se gasta y lo que se declara es la pregunta del fisco."
+          "escena": "c6-e08",
+          "texto": "Segunda: una diferencia sin explicación. La resta entre lo que se gasta y lo que se declara es la pregunta del fisco.",
+          "cortes": [
+            {
+              "palabra": 5,
+              "escena": "c6-e09"
+            }
+          ]
         },
         {
           "id": "f76",
-          "texto": "Tercera: la ausencia. Aquí lo más llamativo era la declaración que nunca existió."
+          "escena": "c6-e10",
+          "texto": "Tercera: la ausencia. Aquí lo más llamativo era la declaración que nunca existió.",
+          "cortes": [
+            {
+              "palabra": 3,
+              "escena": "c6-e11"
+            }
+          ]
         },
         {
           "id": "f77",
-          "texto": "Y no es cosa de Chicago ni del pasado. En Colombia, la DIAN aplica la renta por comparación de patrimonios, del artículo doscientos treinta y seis del Estatuto Tributario."
+          "escena": "c6-e12",
+          "texto": "Y no es cosa de Chicago ni del pasado. En Colombia, la DIAN aplica la renta por comparación de patrimonios, del artículo doscientos treinta y seis del Estatuto Tributario.",
+          "cortes": [
+            {
+              "palabra": 9,
+              "escena": "c6-e13"
+            },
+            {
+              "palabra": 15,
+              "escena": "c6-e14"
+            },
+            {
+              "palabra": 20,
+              "escena": "c6-e15"
+            }
+          ]
         },
         {
           "id": "f78",
-          "texto": "La idea, según un concepto de la DIAN: si el patrimonio de una persona crece más de lo que explican sus ingresos declarados, la diferencia se considera renta gravable."
+          "escena": "c6-e16",
+          "texto": "La idea, según un concepto de la DIAN: si el patrimonio de una persona crece más de lo que explican sus ingresos declarados, la diferencia se considera renta gravable.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c6-e17"
+            },
+            {
+              "palabra": 19,
+              "escena": "c6-e18"
+            },
+            {
+              "palabra": 23,
+              "escena": "c6-e19"
+            }
+          ]
         },
         {
           "id": "f79",
-          "texto": "A menos que la persona demuestre que el aumento tiene causas que lo justifiquen. Esto es solo para entender la lógica: no es asesoría de impuestos ni legal."
+          "escena": "c6-e20",
+          "texto": "A menos que la persona demuestre que el aumento tiene causas que lo justifiquen. Esto es solo para entender la lógica: no es asesoría de impuestos ni legal.",
+          "cortes": [
+            {
+              "palabra": 8,
+              "escena": "c6-e21"
+            },
+            {
+              "palabra": 14,
+              "escena": "c6-e22"
+            },
+            {
+              "palabra": 21,
+              "escena": "c6-e23"
+            }
+          ]
         },
         {
           "id": "f80",
+          "escena": "c6-e24",
           "texto": "Repasa conmigo, en cadena: recibos, resta, hueco, juicio y condena.",
           "interaccion": "repaso",
           "pausa_despues": 2.5
         },
         {
           "id": "f81",
+          "escena": "c6-e25",
           "texto": "Y ahora tú. En la cuenta de la vecina, ¿qué te cuadró menos: las diez monedas que dijo ganar o las treinta que gastó? Cuéntalo en los comentarios.",
+          "cortes": [
+            {
+              "palabra": 13,
+              "escena": "c6-e26"
+            },
+            {
+              "palabra": 24,
+              "escena": "c6-e27"
+            }
+          ],
           "interaccion": "comentar",
           "pausa_despues": 2.5
         },
         {
           "id": "f82",
-          "texto": "El hombre más temido de Chicago cayó por una resta. El Inspector cierra el cuaderno y nos vemos en la próxima cuenta."
+          "escena": "c6-e28",
+          "texto": "El hombre más temido de Chicago cayó por una resta. El Inspector cierra el cuaderno y nos vemos en la próxima cuenta.",
+          "cortes": [
+            {
+              "palabra": 10,
+              "escena": "c6-e29"
+            }
+          ]
         }
       ],
-      "escenas": {},
-      "tarjeta": false
+      "escenas": {
+        "c6-tarjeta": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "titulo",
+            "numero": "Capítulo 6",
+            "t": "Cómo se reconoce",
+            "dibujo": "lupa"
+          }
+        },
+        "c6-e01": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "listo",
+                "brazos": "lleva",
+                "lleva": "lupa"
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "caso"
+              }
+            ],
+            "rotulo": {
+              "t": "TRES SEÑALES",
+              "palabra": "señales"
+            }
+          }
+        },
+        "c6-e02": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "habla",
+            "caras": [
+              {
+                "cara": "sospecha",
+                "palabra": "fisco"
+              }
+            ],
+            "t": "No son consejos",
+            "palabra": "consejos"
+          }
+        },
+        "c6-e03": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "documento",
+                "pos": 1350,
+                "tam": 1.1
+              },
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "tam": 1.1,
+                "palabra": "esquivar"
+              }
+            ],
+            "rotulo": {
+              "t": "NO ENSEÑA A ESQUIVAR",
+              "palabra": "enseña"
+            }
+          }
+        },
+        "c6-e04": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "LO GASTADO",
+              "dibujo": "facturas",
+              "t": "Lo que se gasta",
+              "color": "rojo",
+              "palabra": "gastado"
+            },
+            "der": {
+              "titulo": "LO DECLARADO",
+              "dibujo": "documento",
+              "t": "Lo que se declara",
+              "color": "verde",
+              "palabra": "declarado"
+            }
+          }
+        },
+        "c6-e05": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "pregunta",
+                "pos": 1350,
+                "tam": 1.4,
+                "hace": "late"
+              },
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "piensa",
+                "seg": 0.3
+              }
+            ],
+            "globo": {
+              "t": "¿Y esa diferencia?",
+              "de": 1,
+              "palabra": "alguien"
+            }
+          }
+        },
+        "c6-e06": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "PRIMERA SEÑAL",
+            "cara": "habla",
+            "pasos": [
+              {
+                "dibujo": "facturas",
+                "t": "Un gasto grande",
+                "palabra": "gasto"
+              },
+              {
+                "dibujo": "documento",
+                "t": "No cabe en lo declarado",
+                "palabra": "declarado",
+                "marca": "equis"
+              }
+            ]
+          }
+        },
+        "c6-e07": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "abrigo",
+                "pos": 380,
+                "palabra": "Trajes"
+              },
+              {
+                "q": "casa",
+                "pos": 800,
+                "tam": 0.9,
+                "palabra": "casas"
+              },
+              {
+                "q": "regalo",
+                "pos": 1150,
+                "palabra": "fiestas"
+              },
+              {
+                "q": "documento",
+                "pos": 1530,
+                "tam": 0.9,
+                "palabra": "papel"
+              }
+            ],
+            "rotulo": {
+              "t": "CASI NADA",
+              "palabra": "casi"
+            }
+          }
+        },
+        "c6-e08": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "inspector",
+                "pos": 520,
+                "cara": "sospecha",
+                "brazos": "piensa"
+              },
+              {
+                "q": "calculadora",
+                "pos": 1350,
+                "tam": 1.2,
+                "palabra": "diferencia"
+              }
+            ],
+            "rotulo": {
+              "t": "SEGUNDA: SIN EXPLICACIÓN",
+              "palabra": "Segunda"
+            }
+          }
+        },
+        "c6-e09": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "La resta",
+            "renglones": [
+              [
+                "Lo que se gasta",
+                "Mucho"
+              ],
+              [
+                "Lo que se declara",
+                "Poco",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "gasta"
+              },
+              {
+                "palabra": "declara"
+              }
+            ],
+            "globo": {
+              "t": "¿Y la diferencia?",
+              "palabra": "pregunta"
+            },
+            "quien": false
+          }
+        },
+        "c6-e10": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "TERCERA SEÑAL",
+            "cara": "habla",
+            "pasos": [
+              {
+                "dibujo": "documento",
+                "t": "La declaración que falta",
+                "palabra": "ausencia"
+              }
+            ]
+          }
+        },
+        "c6-e11": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "capo",
+                "pos": 520,
+                "cara": "neutral",
+                "brazos": "cadera"
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "tam": 1.2,
+                "palabra": "declaración"
+              },
+              {
+                "q": "equis",
+                "pos": 1350,
+                "tam": 1.2,
+                "palabra": "nunca"
+              }
+            ],
+            "rotulo": {
+              "t": "NUNCA EXISTIÓ",
+              "palabra": "llamativo"
+            }
+          }
+        },
+        "c6-e12": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "capo",
+                "pos": 520,
+                "cara": "neutral",
+                "brazos": "cadera"
+              },
+              {
+                "q": "reloj",
+                "pos": 1350,
+                "palabra": "pasado",
+                "hace": "gira"
+              }
+            ],
+            "rotulo": {
+              "t": "NI CHICAGO NI 1931",
+              "palabra": "Chicago"
+            }
+          }
+        },
+        "c6-e13": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "mapa",
+            "titulo": "COLOMBIA",
+            "centro": [
+              -74,
+              4.5
+            ],
+            "ancho": 20,
+            "puntos": [
+              {
+                "t": "Bogotá",
+                "lugar": [
+                  -74.07,
+                  4.71
+                ],
+                "lado": "der",
+                "palabra": "Colombia"
+              }
+            ]
+          }
+        },
+        "c6-e14": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "contador",
+                "pos": 520,
+                "cara": "habla",
+                "lleva": "lupa",
+                "brazos": "lleva"
+              },
+              {
+                "q": "balanza",
+                "pos": 1350,
+                "palabra": "comparación"
+              }
+            ],
+            "rotulo": {
+              "t": "LA DIAN COMPARA",
+              "palabra": "renta"
+            }
+          }
+        },
+        "c6-e15": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "ley",
+                "pos": 560,
+                "tam": 1.2
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "Estatuto"
+              }
+            ],
+            "rotulo": {
+              "t": "ARTÍCULO 236",
+              "palabra": "artículo"
+            }
+          }
+        },
+        "c6-e16": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "carta",
+            "titulo": "Concepto de la DIAN",
+            "renglones": [
+              [
+                "Idea",
+                "Según la DIAN"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "concepto"
+              }
+            ],
+            "cara": "habla"
+          }
+        },
+        "c6-e17": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "papel",
+            "cosas": [
+              {
+                "q": "casa",
+                "pos": 520,
+                "tam": 0.9
+              },
+              {
+                "q": "grafica_sube",
+                "pos": 1350,
+                "tam": 1.2,
+                "palabra": "crece"
+              }
+            ],
+            "rotulo": {
+              "t": "EL PATRIMONIO CRECE",
+              "palabra": "patrimonio"
+            }
+          }
+        },
+        "c6-e18": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "INGRESOS",
+              "dibujo": "documento",
+              "t": "Lo declarado",
+              "color": "verde",
+              "palabra": "ingresos"
+            },
+            "der": {
+              "titulo": "PATRIMONIO",
+              "dibujo": "grafica_sube",
+              "t": "Crece más",
+              "color": "rojo",
+              "seg": 0.1
+            }
+          }
+        },
+        "c6-e19": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "hoja",
+            "clase": "cuentas",
+            "titulo": "Según la DIAN",
+            "renglones": [
+              [
+                "La diferencia",
+                "Renta gravable",
+                "rojo"
+              ]
+            ],
+            "momentos": [
+              {
+                "palabra": "diferencia"
+              }
+            ],
+            "cara": "listo"
+          }
+        },
+        "c6-e20": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "piso",
+            "cosas": [
+              {
+                "q": "senor",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "documento",
+                "pos": 1350,
+                "palabra": "demuestre"
+              }
+            ],
+            "rotulo": {
+              "t": "A MENOS QUE",
+              "palabra": "menos"
+            }
+          }
+        },
+        "c6-e21": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "tablero",
+            "titulo": "Aumento justificado",
+            "cara": "habla",
+            "pasos": [
+              {
+                "dibujo": "grafica_sube",
+                "t": "El aumento",
+                "palabra": "aumento"
+              },
+              {
+                "dibujo": "balanza",
+                "t": "Tiene causas",
+                "palabra": "causas",
+                "marca": "chulo"
+              }
+            ]
+          }
+        },
+        "c6-e22": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "oficina",
+            "cosas": [
+              {
+                "q": "contador",
+                "pos": 520,
+                "cara": "habla",
+                "brazos": "abre"
+              },
+              {
+                "q": "bombilla",
+                "pos": 1350,
+                "palabra": "lógica"
+              }
+            ],
+            "rotulo": {
+              "t": "SOLO LA LÓGICA",
+              "palabra": "solo"
+            }
+          }
+        },
+        "c6-e23": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "habla",
+            "caras": [
+              {
+                "cara": "neutral",
+                "palabra": "legal"
+              }
+            ],
+            "t": "No es asesoría de impuestos ni legal",
+            "palabra": "asesoría"
+          }
+        },
+        "c6-e24": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "cadena",
+            "titulo": "REPASO",
+            "numeros": true,
+            "pasos": [
+              {
+                "dibujo": "recibo",
+                "t": "Recibos",
+                "palabra": "Repasa"
+              },
+              {
+                "dibujo": "calculadora",
+                "t": "Resta",
+                "palabra": "resta"
+              },
+              {
+                "dibujo": "pregunta",
+                "t": "Hueco",
+                "palabra": "hueco"
+              },
+              {
+                "dibujo": "balanza",
+                "t": "Juicio",
+                "palabra": "juicio"
+              },
+              {
+                "dibujo": "esposas",
+                "t": "Condena",
+                "palabra": "condena"
+              }
+            ]
+          }
+        },
+        "c6-e25": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "casa",
+            "cosas": [
+              {
+                "q": "senora",
+                "pos": 520,
+                "cara": "habla"
+              },
+              {
+                "q": "libreta",
+                "pos": 1350,
+                "tam": 1.1
+              },
+              {
+                "q": "pregunta",
+                "pos": 960,
+                "tam": 0.9,
+                "palabra": "cuadró"
+              }
+            ],
+            "rotulo": {
+              "t": "EJEMPLO INVENTADO",
+              "palabra": "vecina"
+            }
+          }
+        },
+        "c6-e26": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "compara",
+            "izq": {
+              "titulo": "DIJO GANAR",
+              "dibujo": "monedas",
+              "t": "10 monedas",
+              "color": "verde",
+              "palabra": "diez"
+            },
+            "der": {
+              "titulo": "GASTÓ",
+              "dibujo": "monedas",
+              "t": "30 monedas",
+              "color": "rojo",
+              "palabra": "treinta"
+            }
+          }
+        },
+        "c6-e27": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "pregunta",
+            "etiqueta": "En los comentarios",
+            "t": "¿Qué te cuadró menos?",
+            "opciones": [
+              {
+                "t": "Las 10 que dijo ganar"
+              },
+              {
+                "t": "Las 30 que gastó"
+              }
+            ],
+            "cuenta": true,
+            "cara": "listo",
+            "dibujo": "monedas"
+          }
+        },
+        "c6-e28": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "momento",
+            "lugar": "calle",
+            "cosas": [
+              {
+                "q": "capo",
+                "pos": 520,
+                "cara": "triste"
+              },
+              {
+                "q": "calculadora",
+                "pos": 1350,
+                "tam": 1.2,
+                "palabra": "resta"
+              }
+            ],
+            "rotulo": {
+              "t": "CAYÓ POR UNA RESTA",
+              "palabra": "cayó"
+            }
+          }
+        },
+        "c6-e29": {
+          "plantilla": "cuaderno",
+          "datos": {
+            "tipo": "primer_plano",
+            "quien": "inspector",
+            "cara": "listo",
+            "brazos": "saluda",
+            "caras": [
+              {
+                "cara": "risa",
+                "palabra": "próxima"
+              }
+            ],
+            "t": "Hasta la próxima cuenta",
+            "palabra": "cierra"
+          }
+        }
+      },
+      "tarjeta": "c6-tarjeta"
     }
   ]
 }
