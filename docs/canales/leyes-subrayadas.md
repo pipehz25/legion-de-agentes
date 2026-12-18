@@ -29,7 +29,7 @@ Carnegie, Gracián, Séneca, Sun Tzu, Marco Aurelio, Schopenhauer y más: cada r
 
 Nada de frases inventadas ni de trucos para manipular a nadie: lo que enseñan estos libros también sirve para darte cuenta cuando te lo hacen a ti.
 
-Contenido educativo. Las escenas son recreaciones dibujadas.
+Contenido educativo. Las imágenes son obras de arte de dominio público.
 ```
 
 ## 3. Palabras clave del canal (Settings > Channel > Basic info > Keywords)
