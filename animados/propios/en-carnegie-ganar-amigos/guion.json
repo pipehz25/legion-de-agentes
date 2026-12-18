@@ -40,7 +40,7 @@
         "efecto": "papel"
       },
       {
-        "palabra": "adivina",
+        "palabra": "furiosa",
         "frase": "f10",
         "efecto": "tension"
       },
@@ -65,7 +65,7 @@
         "efecto": "tic"
       },
       {
-        "palabra": "Piénsalo",
+        "palabra": "agotado",
         "frase": "f29",
         "efecto": "tension"
       },
@@ -75,12 +75,12 @@
         "efecto": "papel"
       },
       {
-        "palabra": "mito",
+        "palabra": "pariente",
         "frase": "f38",
         "efecto": "tension"
       },
       {
-        "palabra": "Mito",
+        "palabra": "Carnagey",
         "frase": "f39",
         "efecto": "revelacion"
       },
@@ -788,8 +788,8 @@
           "plantilla": "titular",
           "datos": {
             "lineas": [
-              "Y ahora,",
-              "adivina"
+              "Una carta",
+              "furiosa"
             ],
             "resalta": 1,
             "calendario": {
@@ -846,8 +846,8 @@
           "plantilla": "titular",
           "datos": {
             "lineas": [
-              "¿Qué hizo",
-              "con la carta?"
+              "Lo que hizo",
+              "con la carta"
             ],
             "resalta": 1,
             "dibujo": "documento"
@@ -1066,7 +1066,7 @@
         {
           "id": "f10",
           "escena": "c1-adivina",
-          "texto": "Y ahora, adivina: en julio de 1863, Abraham Lincoln escribió una carta furiosa al general Meade, por dejar escapar al ejército enemigo. ¿Qué crees que hizo con la carta?",
+          "texto": "En julio de 1863, Abraham Lincoln escribió una carta furiosa al general Meade, por dejar escapar al ejército enemigo. Pero lo que hizo con esa carta es lo que importa.",
           "cortes": [
             {
               "escena": "c1-carta",
@@ -1080,9 +1080,7 @@
               "escena": "c1-que-hizo",
               "palabra": 22
             }
-          ],
-          "interaccion": "adivina",
-          "pausa_despues": 3
+          ]
         },
         {
           "id": "f11",
@@ -1708,10 +1706,10 @@
         "c3-pregunta": {
           "plantilla": "titular",
           "datos": {
-            "insignia": "Para pensar",
+            "insignia": "Nos ha pasado",
             "lineas": [
-              "¿A ti también",
-              "te pasó?"
+              "Una conversación",
+              "que cansa"
             ],
             "resalta": 1
           }
@@ -1731,19 +1729,6 @@
             "expresion": "sonrisa",
             "anios": "",
             "palabra_rol": "Una"
-          }
-        },
-        "c3-pienso": {
-          "plantilla": "titular",
-          "datos": {
-            "insignia": "Tómate un momento",
-            "lineas": [
-              "Piénsalo",
-              "un momento"
-            ],
-            "resalta": 0,
-            "dibujo": "reloj",
-            "palabra_dibujo": "Piénsalo"
           }
         },
         "c3-camila-mapa": {
@@ -1963,19 +1948,13 @@
         {
           "id": "f29",
           "escena": "c3-pregunta",
-          "texto": "¿A ti también te pasó? Una conversación en la que la otra persona solo hablaba de sí misma. Piénsalo un momento.",
+          "texto": "A todos nos ha pasado: una conversación en la que la otra persona solo hablaba de sí misma, y uno terminaba agotado.",
           "cortes": [
             {
               "escena": "c3-solo-habla",
               "palabra": 5
-            },
-            {
-              "escena": "c3-pienso",
-              "palabra": 18
             }
-          ],
-          "interaccion": "pregunta",
-          "pausa_despues": 2.5
+          ]
         },
         {
           "id": "f30",
@@ -2169,17 +2148,17 @@
         "c4-votar": {
           "plantilla": "fichas",
           "datos": {
-            "titulo": "¿Mito o realidad?",
+            "titulo": "Dos apellidos",
             "fichas": [
               {
-                "texto": "Mito",
-                "dibujo": "cruz",
-                "palabra": "mito"
+                "texto": "Dale Carnegie",
+                "dibujo": "pluma",
+                "palabra": "Carnegie"
               },
               {
-                "texto": "Realidad",
-                "dibujo": "documento",
-                "palabra": "realidad?"
+                "texto": "Andrew Carnegie",
+                "dibujo": "balanza",
+                "palabra": "Andrew"
               }
             ]
           }
@@ -2212,7 +2191,7 @@
         "c4-veredicto": {
           "plantilla": "fichas",
           "datos": {
-            "titulo": "Veredicto: mito",
+            "titulo": "Lo que dicen las biografías",
             "fichas": [
               {
                 "texto": "Nació como Carnagey",
@@ -2427,20 +2406,18 @@
         {
           "id": "f38",
           "escena": "c4-votar",
-          "texto": "Antes de seguir, hora de votar: ¿mito o realidad? «Dale Carnegie era pariente del magnate Andrew Carnegie.» Piénsalo.",
+          "texto": "Una curiosidad sobre el apellido: Dale Carnegie no era pariente del magnate Andrew Carnegie, aunque mucha gente lo cree.",
           "cortes": [
             {
               "escena": "c4-parientes",
               "palabra": 9
             }
-          ],
-          "interaccion": "mito-realidad",
-          "pausa_despues": 2.5
+          ]
         },
         {
           "id": "f39",
           "escena": "c4-veredicto",
-          "texto": "Mito. Nació como Dale Carnagey, con otra ortografía, y las biografías no registran ningún parentesco. Cambió la letra de su apellido, y se cuenta que fue para parecerse al del famoso empresario.",
+          "texto": "Nació como Dale Carnagey, con otra ortografía, y las biografías no registran ningún parentesco. Cambió la letra de su apellido, y se cuenta que fue para parecerse al del famoso empresario.",
           "cortes": [
             {
               "escena": "c4-apellido",
@@ -2694,9 +2671,9 @@
           "datos": {
             "insignia": "Antes de 1955",
             "lineas": [
-              "¿Cuántas copias",
-              "vendió el libro",
-              "en vida?"
+              "Antes de 1955",
+              "el libro ya",
+              "vendía por millones"
             ],
             "resalta": 2,
             "calendario": {
@@ -2704,7 +2681,7 @@
               "numero": "1",
               "abajo": "nov. 1955",
               "lado": "derecha",
-              "palabra": "1955?"
+              "palabra": "1955,"
             }
           }
         },
@@ -2863,15 +2840,13 @@
         {
           "id": "f49",
           "escena": "c5-carnegie",
-          "texto": "Y ahora una cifra del libro. ¿Cuántas copias crees que vendió antes de que Carnegie muriera, en 1955? Piénsalo.",
+          "texto": "Y ahora una cifra del libro: ya en vida de Carnegie, antes de 1955, se habían vendido por millones sus copias.",
           "cortes": [
             {
               "escena": "c5-adivina",
               "palabra": 6
             }
-          ],
-          "interaccion": "revela-cifra",
-          "pausa_despues": 3
+          ]
         },
         {
           "id": "f50",
